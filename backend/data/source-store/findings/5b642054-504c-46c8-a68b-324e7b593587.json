@@ -994,6 +994,32 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "58c3c9b3bd89e3cb2773311e699f8f891d5fd27c1c2c840a942cea877a2ee94a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-03",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2022-05-03): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
     }
   ],
   "searches": []

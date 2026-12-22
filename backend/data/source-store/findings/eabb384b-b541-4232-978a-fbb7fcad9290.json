@@ -282,6 +282,34 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "872872770e30017dd89ddc79fca2eed35926a895cffcafdd2ec9df89199a2f7a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/116",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-116-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-16",
+      "note": "co sponsor of US-HR-116-2025 (cosponsor 2025-12-16): HR 116 (119th Congress): Stopping Border Surges Act.",
+      "subjects": [
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Bars people who passed through another country, unless they sought protection and were denied there, were trafficking victims, or crossed only non-treaty countries",
+        "Raises the credible fear screening standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr116ih.txt",
+          "sha256": "21e838df638d242249e00efa2811e89d45833da50d54c609858fa09f6b55ca82"
+        }
+      }
     }
   ],
   "searches": [

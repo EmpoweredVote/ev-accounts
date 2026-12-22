@@ -937,6 +937,60 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "cb25657c93df896a1219b98cee98265ce90a0c927d24053e229f2e0766ac862a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-215-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HJRES-215-2026 (cosponsor 2026-09-14): HJRES 215 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hjres215ih.txt",
+          "sha256": "8db42f7d1ef16689e1adf70d4cc5bb0d4130761e9eadccef8b40e27ff6828023"
+        }
+      }
+    },
+    {
+      "id": "8471341ac620074a0d0895b308521ecf0e0e3d101211dffcac752c0278b212ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6577",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6577-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-10",
+      "note": "co sponsor of US-HR-6577-2022 (cosponsor 2022-05-10): HR 6577 (117th Congress): Real Courts, Rule of Law Act of 2022.",
+      "subjects": [
+        "Creation of an independent immigration court system",
+        "including its judges",
+        "budget and procedures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6577ih.xml",
+          "sha256": "0714101acce658234ded854398a74e68467c29dd3db4fdb32fbc2ef535a0e656"
+        }
+      }
     }
   ],
   "searches": []

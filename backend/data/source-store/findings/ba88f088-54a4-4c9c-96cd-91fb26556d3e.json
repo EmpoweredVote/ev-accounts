@@ -691,6 +691,165 @@
           "sha256": "956e5f8eb857804e25089a765234f0d85edf8f6acc1803db879f4ed2e9fb30f3"
         }
       }
+    },
+    {
+      "id": "3e5f4e8673bdfef4ad399629ffb4ec5cfea13cdd099d79d725ce6e6a1588b3cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1259",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-10-22",
+      "note": "co sponsor of US-HR-1259-2021 (cosponsor 2021-10-22): HR 1259 (117th Congress): REMAIN in Mexico Act of 2021.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1259ih.txt",
+          "sha256": "c1766fee8e352f21370321e781b4f87271198a4582e9cadf94157627ef5bbcde"
+        }
+      }
+    },
+    {
+      "id": "5c8f4cc8b792758295ac564777fc124b4d34fcb89d4346c3f7190f146ab44304",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7458",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7458-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-25",
+      "note": "co sponsor of US-HR-7458-2022 (cosponsor 2022-04-25): HR 7458 (117th Congress): Public Health and Border Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health suspension of entries in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7458ih.txt",
+          "sha256": "521c58ce208bc786472b28cfd418d11876731553fb810f99d78cdaa1f9f3cf13"
+        }
+      }
+    },
+    {
+      "id": "fd613d691a88de32b66548f4a82f427d61f236bcd2ae44e46f5a790737363915",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7760",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7760-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-05-19",
+      "note": "co sponsor of US-HR-7760-2022 (cosponsor 2022-05-19): HR 7760 (117th Congress): Strengthening Our Health Security Act of 2022.",
+      "subjects": [
+        "Keeps the COVID-19 public health order suspending entry in place until at least 60 days after notice that the emergency has ended"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr7760ih.txt",
+          "sha256": "d229d85150eef3c3982664a73eda3471323d0057cc43ed6554166c7d158faa3d"
+        }
+      }
+    },
+    {
+      "id": "3e28b219856abb357daa196efdd3313fd9be78a24fed771c179e63496413b4d6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/676",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-676-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-23",
+      "note": "co sponsor of US-HRES-676-2021 (cosponsor 2021-09-23): HRES 676 (117th Congress): Expressing the sense of the House of Representatives that the migrant surge in Del Rio, Texas, must be met by the Federal Government's obligation to fully enforce our immigration laws.",
+      "subjects": [
+        "Urges rapid expulsion of migrants under the Title 42 public health order",
+        "Urges bringing back the Remain in Mexico policy"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hres676ih.txt",
+          "sha256": "0ccedcd24de86ec8ff421ca24277469eac1b8a194675e915d0590a3c69423b6e"
+        }
+      }
+    },
+    {
+      "id": "bb0d8c0ce85f32edd82343c86d79fabf64cac4a8e46c364649bb34f943aea28a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2839",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2839-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-21",
+      "note": "co sponsor of US-HR-2839-2021 (cosponsor 2021-07-21): HR 2839 (117th Congress): Bipartisan Border Solutions Act of 2021.",
+      "subjects": [
+        "sponsor checks and custody fraud for unaccompanied children",
+        "agency hiring",
+        "migrant transport"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr2839ih.xml",
+          "sha256": "3fb0a4c90c362fd8fc65a0944d3ee457585a597cdf9c294a2f4d01be26bf7a43"
+        }
+      }
+    },
+    {
+      "id": "ba20634f3340eb50019bb419041ee517c329fe53e21258cf70547dff92657f63",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6239",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6239-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-09",
+      "note": "co sponsor of US-HR-6239-2021 (cosponsor 2021-12-09): HR 6239 (117th Congress): Upholding the Law at Our Border Act.",
+      "subjects": [
+        "Inspector General reports on border processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6239ih.xml",
+          "sha256": "9f05248529d79285eb26c467042a43962fef04d5dfb6d4bdb61f2d6dc8811b73"
+        }
+      }
     }
   ],
   "searches": []

@@ -56,7 +56,154 @@
           "sha256": "fa1ff70ba178164165b54edc4d889da9c2c6179318956c59d78b3700d1c443f4"
         }
       }
+    },
+    {
+      "id": "5d6984bc2a272a0c518d7a2e50700ba34368fed9823d7a8481adafdf4ac80f8d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5672",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5672-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-27",
+      "note": "co sponsor of US-HR-5672-2023 (cosponsor 2023-09-27): HR 5672 (118th Congress): Bipartisan Keep America Open Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5672ih.xml",
+          "sha256": "8318973ec6f2e614282eca2bf5fdbb248d94956862ffc0246aa3c2b72b59f20b"
+        }
+      }
+    },
+    {
+      "id": "051f0c5c475a55bbae3d8556d6794561f71e8e5d9a3fe519fc686137d90e1e0d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2025-12-03): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
+    },
+    {
+      "id": "ab2d6918e93e479d68d8fb51fd31faa818d5fcf7061b5637f53021d1a6dcc446",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg56733/html/CHRG-118hhrg56733.htm",
+      "date": "2023-12-06",
+      "date_precision": "day",
+      "passage": "Illegal migration is not unique to our Northern and Southern Borders. In Guam, every coastline is a potential point of entry for illegal migrants to step foot onto the island without documentation or alerting relevant authorities.",
+      "note": "Statement to the House Homeland Security Committee Member Day hearing. He describes illegal migration by sea into Guam and calls the southern border a case of lacking border policy. It does not address asylum claims or procedure.",
+      "subjects": [
+        "illegal migration",
+        "border security",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:34.465Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "92b8daa9d5c87d717093ca929809141bc816e0d94595a7e0ce776e8733706100",
+      "kind": "own-words",
+      "url": "https://moylan.house.gov/media/press-releases/moylan-introduces-securing-guams-shores-reimbursement-act-2023",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "We experienced an influx of migrants who entered through our shores illegally in 2022 and may continue to be doing so. Whether it was due to human or drug trafficking, or something greater, protecting our shores is vital and we will continue to advocate for Guam's support whenever border measures are being discussed here in the halls of congress",
+      "note": "Release on his bill to reimburse Guam for local spending on migrants entering illegally, with grants up to $500,000 a year for 10 years. It is about funding and border enforcement, not the asylum process.",
+      "subjects": [
+        "illegal migration",
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:34.465Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a4a9489b809b49dcda2485fca377653a7c1c59ad93541865373cfd834446aa73",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/us-delegate-warns-guam-sees-influx-illegal-chinese-migrants-says-island-show-strength-nation",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "With the rising tensions of the PRC within the Indo-Pacific region, where Guam's proximity plays an integral role, it is concerning that PRC Nationals are entering the island through such precarious routes,",
+      "note": "A news story quoting his January 2024 letter to ICE asking it to look into Chinese nationals entering Guam illegally by boat. Quoted by Fox News. Not about asylum.",
+      "subjects": [
+        "illegal migration",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:24:34.465Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "illegal migration by sea to Guam",
+        "border emergency declaration",
+        "border security funding"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (\"James Moylan\" asylum): returned only history-of-mental-asylum pages; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned general policy pages and hearings; none named him",
+        "search 3 (Title 42 border): returned general Title 42 pages; none named him",
+        "search 4 (border bill asylum 2024): returned bill analyses and UK pages; none named him; the two votes on file were not re-collected",
+        "search 5 (immigration issues border): returned his own press releases and news stories on illegal migrant landings in Guam, his 2023 Mexican border visit and a letter to DHS; read three of them",
+        "search 6 (official site only, asylum border): returned no pages from his own site; surfaced a Dec 2023 House Homeland Security Member Day hearing where he gave a statement, which I read",
+        "his official site (https://moylan.house.gov) press releases pages 0-5 checked for asylum, border and immigration titles; no asylum item found; read the Aug 2026 DHS meeting release, the Oct 2026 customs equipment release and the Feb 2026 State of the Union release (nothing on asylum)",
+        "congress.gov for sponsorships: the two on file already cover it; no other asylum bill found",
+        "blocked: https://ballotpedia.org/James_Moylan (fetch returned no text)",
+        "not reviewed: https://kuam.com/story/52270789/congressman-moylan-calls-state-of-emergency-to-protect-guams-shores (page text loads by script; only a headline), same for the KUAM 2023 Mexican border visit story and the Jan 2025 letter to the DHS secretary",
+        "scope: search results show he was on the 3 Nov 2026 general ballot and unofficial returns had him narrowly behind; he still holds the seat until the new term, so he is kept in scope"
+      ],
+      "found": 3,
+      "at": "2026-12-22T19:24:34.465Z",
+      "by": "source-collector"
+    }
+  ]
 }

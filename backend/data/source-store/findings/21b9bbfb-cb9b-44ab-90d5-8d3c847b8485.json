@@ -860,6 +860,165 @@
           "sha256": "62975a69d2dbd4e5d0c0fdd14053e22034073acc62712d4f783bd6a5adb031b2"
         }
       }
+    },
+    {
+      "id": "710a83003a870697e068e29e6043ef3130fe7b76e57bc38cf062b45a0abf3911",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/273",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-273-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-09",
+      "note": "co sponsor of US-HR-273-2025 (cosponsor 2025-01-09): HR 273 (119th Congress): REMAIN in Mexico Act of 2025.",
+      "subjects": [
+        "Requires the Remain in Mexico program, under which people wait outside the country for their hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr273ih.txt",
+          "sha256": "357701ed508c42199f1f28b27fadb4f75e65a5a6bced5d5f2198868e87bc40ef"
+        }
+      }
+    },
+    {
+      "id": "bda5b2326c4aa92f00ccbdc42de36088a64c9fcfc49bca5e05236765cab5a548",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/551",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-551-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-551-2025 (cosponsor 2025-01-16): HR 551 (119th Congress): Make the Migrant Protection Protocols Mandatory Act of 2025.",
+      "subjects": [
+        "Makes the Migrant Protection Protocols, under which people wait outside the country, mandatory"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr551ih.txt",
+          "sha256": "995fed8a65324ed33fca2733a2dd814146339caaa27eec71e8e61c8cda8e5de5"
+        }
+      }
+    },
+    {
+      "id": "62ba826a7288cb1975d56fcb9870b94dcc54fd5d473ccbb68c9b63decaa27265",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-586-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-20",
+      "note": "co sponsor of US-HR-586-2019 (cosponsor 2019-05-20): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
+        }
+      }
+    },
+    {
+      "id": "aaae6fa4b376b39d5d83b855a7e1b57810642f4ad86c4ad66c6e0385137ed889",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/698",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-698-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-HR-698-2025 (cosponsor 2025-01-23): HR 698 (119th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr698ih.txt",
+          "sha256": "e888e8cab1841e735c328a402f2add15239593a3d4e8defc471c8ed35cd3eea4"
+        }
+      }
+    },
+    {
+      "id": "9106011b92d6a4ef3d7de41df751f1898f3baa9bdc1099fa1c2671b41dfae877",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/3591",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3591-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-22",
+      "note": "co sponsor of US-HR-3591-2023 (cosponsor 2024-03-22): HR 3591 (118th Congress): Asylum Accountability Act.",
+      "subjects": [
+        "bar on later immigration relief after a missed removal hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr3591ih.txt",
+          "sha256": "68ce9ed6c1fc0670fb4c1ec06bd7b6477a84dcb1113315b681c4204b8ad088e4"
+        }
+      }
+    },
+    {
+      "id": "6934bf58a8849f784e64151eee637e30e0e02603cf78c1f18060bda1e4b78809",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6477",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6477-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-21",
+      "note": "co sponsor of US-HR-6477-2023 (cosponsor 2023-11-21): HR 6477 (118th Congress): To amend the Immigration and Nationality Act to reform the process for inspection of applicants for admission.",
+      "subjects": [
+        "Lets the Secretary bar entry of people inadmissible for illegal entry, fraud or lacking documents, for as long as judged necessary",
+        "Allows, and in some cases requires, return to a neighboring country to wait while the case is pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6477ih.xml",
+          "sha256": "83e78794e67106bf639b577c44ea1725a9323d8a63648c67a2e71d4339138209"
+        }
+      }
     }
   ],
   "searches": []

@@ -452,6 +452,173 @@
         "fetched_at": "2026-12-03T00:26:14.028Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "beffe2f44f13f039bb63a9e0b28f235f882514c6195bf915c83b9de6a475dbc2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7372",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7372-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-06",
+      "note": "co sponsor of US-HR-7372-2024 (cosponsor 2024-03-06): HR 7372 (118th Congress): Defending Borders, Defending Democracies Act.",
+      "subjects": [
+        "Temporarily expels people arriving at the Mexico border without valid documents or by fraud, with no hearing",
+        "Lets the Secretary suspend entry of covered aliens at a land or maritime border",
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7372ih.xml",
+          "sha256": "0c3135ddab332604cb0fdb2040e117076fce5ae766c02dda16b43dbe3a0b2793"
+        }
+      }
+    },
+    {
+      "id": "e85cc307c77defb4e48f9a1910a26643d001a1bc5ffe11b966898b0b80b0745e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4393",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4393-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-21",
+      "note": "co sponsor of US-HR-4393-2025 (cosponsor 2026-01-21): HR 4393 (119th Congress): DIGNIDAD (Dignity) Act of 2025.",
+      "subjects": [
+        "Lets two asylum officers deny a claim after screening without a judge's hearing",
+        "Sends people denied by officers to fast-track removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr4393ih.xml",
+          "sha256": "2ab627d12b887e408cfff00b18647b639f34f4ec5fe659ca8933c5ea24a4ac5e"
+        }
+      }
+    },
+    {
+      "id": "44ecdf99061c439fd82d4a87310a96410f21aedb6ce3f54302d23c09af278fe8",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/biden-enforce-border",
+      "date": "2024-02-23",
+      "date_precision": "day",
+      "passage": "“TODAY, with a stroke of a pen, President Biden could secure the border. Don’t let them fool you. This Administration could take real action, instead of talking, by canceling mass parole, stopping the repositioning of border agents away from the border, resuming construction of the border wall, and banning asylum claims between ports of entry,”",
+      "note": "Statement from his office calling on the President to act by order, including banning asylum claims made between ports of entry, ending mass parole and resuming the border wall.",
+      "subjects": [
+        "asylum bar for crossing between ports of entry",
+        "border wall, agents",
+        "mass parole"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "614ce7538425028f919461912bd382f0e00ed0fc7a18bf97e13fb02de57af31b",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/jan24border",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "“The President must reinstate the Remain in Mexico policy, the Senate must pass the Secure the Border Act, and blue cities must end their sanctuary policies. The American people need their leaders to act.”",
+      "note": "Statement after his third border trip, calling for the Remain in Mexico policy to be reinstated and for the Senate to pass H.R. 2.",
+      "subjects": [
+        "waiting in Mexico",
+        "border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ab209c7990d392ba008dd9fc20f125ac1bafc5636691ca2ad38b4bb1d9f7270",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“Our border security, asylum process, and immigration system have been broken for decades and there is plenty of blame to go around for how bad it has gotten. Today’s Secure the Border Act takes real action to support the dedicated men and women of our Border Patrol, invest in technology to end this Administration’s reckless catch-and-release policies, and seeks to renegotiate proven policies like Remain in Mexico and the Asylum Cooperation Agreements,”",
+      "note": "Statement on voting for H.R. 2; says the asylum process is broken and that the bill seeks to renegotiate Remain in Mexico and Asylum Cooperation Agreements.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum cooperation agreements",
+        "asylum process broken",
+        "agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "82ac77b95e97d3e220cdfe3f5fc1eb1c499ebb738f725c70151877bd4fb68f72",
+      "kind": "record",
+      "url": "https://lalota.house.gov/media/press-releases/hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "Passage of H.R. 2, the Secure the Border Act",
+      "note": "His office reports he voted yes on H.R. 2, which his later releases describe as ending fraudulent asylum claims, ending catch and release, resuming the border wall and adding Border Patrol resources.",
+      "subjects": [
+        "asylum claims",
+        "waiting in Mexico",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ad53b2a382b094f9acb2f2096364cd528326c76659598cf613c77abcb869684",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/securityalliesborder",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "First, he called on the President to issue Executive Orders that would reinstate Remain in Mexico, resume border wall construction, and end mass parole.",
+      "note": "Background paragraph in his office's release on cosponsoring H.R. 7372 (already on file); says he asked the President to reinstate Remain in Mexico by executive order.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents",
+        "mass parole"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:08.538Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -477,6 +644,34 @@
       ],
       "found": 1,
       "at": "2026-12-03T00:26:14.028Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum bar between ports of entry",
+        "waiting in Mexico",
+        "asylum claims and the asylum process",
+        "asylum cooperation agreements",
+        "border wall, agents",
+        "mass parole"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract script returned no appearances)",
+        "search 1 (name + asylum): returned his office's press-release pages on schools and a migrant letter plus unrelated asylum stories; nothing new beyond office pages",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): no result named him; only general policy pages",
+        "search 3 (Title 42 border): no result named him; only other members' pages and general explainers",
+        "search 4 (border bill asylum 2024): led to his office's March 2024 cosponsor release and Congressional Record pages",
+        "search 5 (immigration issues border): led to several of his office's border press releases (Feb 2024, Jan 2024, May 2023, April 2023)",
+        "search 6 (official site only, asylum border): returned no pages from his own site; only hearing records and other members' pages",
+        "his official site: read press releases https://lalota.house.gov/media/press-releases/biden-enforce-border, /hr-2, /jan24border, /securityalliesborder, /border-reinforcement-act, /lettermigrants; issues page https://lalota.house.gov/issues had nothing on the subject",
+        "blocked: https://ballotpedia.org/Nick_LaLota (empty response)",
+        "congress.gov not fetched; bill text for on-file bills not re-collected",
+        "https://lalota.house.gov/media/press-releases/lettermigrants: asylum sentence there is by a different member, not saved"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:23:08.538Z",
       "by": "source-collector"
     }
   ]

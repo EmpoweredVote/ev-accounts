@@ -389,6 +389,85 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "fc04fa08a820900169dbf64a580645b2d1b52a67149df48b29183a01774df84a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/213",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-213-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-SJRES-213-2026 (cosponsor 2026-09-14): SJRES 213 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:28:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres213is.xml",
+          "sha256": "762dd26512185469cb163224ff880100605be4973179ada14c58ea1b7922cfba"
+        }
+      }
+    },
+    {
+      "id": "77d6dbab619a3a87218fa50bb1a3f8655c2296db5dda9b734df42fb6310a05cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/99",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-99-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-10",
+      "note": "co sponsor of US-SJRES-99-2026 (cosponsor 2025-12-10): SJRES 99 (119th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services relating to \"Removal of the Automatic Extension of Employment Authorization Documents\".",
+      "subjects": [
+        "cancels a rule ending automatic work-permit extensions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:27:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119sjres99is.xml",
+          "sha256": "33fda666670a74e6cff7879792589d3018a2d56b04a2e1514560d6a2a352e75b"
+        }
+      }
+    },
+    {
+      "id": "3b99444b26f62316e994c3367f76fc05969258df05db9a904e5fc8109c2876ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/1445",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-1445-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-05-14",
+      "note": "co sponsor of US-S-1445-2019 (cosponsor 2019-05-14): S 1445 (116th Congress): Central America Reform and Enforcement Act.",
+      "subjects": [
+        "States that people who enter from Mexico and ask for protection cannot be sent back there to wait",
+        "Sets up regional processing centers for refugee applications"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s1445is.xml",
+          "sha256": "2ff3d2d60d8bdb948830d785e8c82c9cac3e061ee67bbcfd34e60b9ca1cf3b3b"
+        }
+      }
     }
   ],
   "searches": [

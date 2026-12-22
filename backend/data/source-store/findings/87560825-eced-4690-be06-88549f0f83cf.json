@@ -384,6 +384,47 @@
         "fetched_at": "2026-12-03T00:26:55.914Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fb13f7bc4adc6f35372286bbef8f01d4381d4a723bda820a5a9c6910b4018cbb",
+      "kind": "own-words",
+      "url": "https://elfreth.house.gov/media/press-releases/elfreth-votes-no-funding-ice-urges-funding-tsa-fema-cisa-and-coast-guard",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "passage": "I have always been clear that we cannot fund President Trump’s weaponization of ICE and the brutality they have unleashed on communities around our country.",
+      "note": "Statement from her House office on voting against a continuing resolution that funded DHS including ICE and CBP. Concerns enforcement agents and funding; says nothing about asylum terms.",
+      "subjects": [
+        "border agents and enforcement funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:58.580Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "389f90ce0f6d00d923feea4f5c0a32d7114cb22f98892f2c74fec5a47d531d5c",
+      "kind": "record",
+      "url": "https://elfreth.house.gov/media/press-releases/elfreth-votes-no-funding-ice-urges-funding-tsa-fema-cisa-and-coast-guard",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House continuing resolution to fund the Department of Homeland Security, including ICE and CBP",
+      "note": "Her office reports she voted against the House continuing resolution funding DHS, including ICE and CBP, after the Senate passed DHS funding without those two agencies.",
+      "subjects": [
+        "border agents and enforcement funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:23:58.580Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -456,6 +497,36 @@
       ],
       "found": 4,
       "at": "2026-12-03T00:26:55.914Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border agents and enforcement funding",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + asylum): returned only her House press releases on ICE oversight, a deportation case and work permits; nothing on asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): nothing on Title 42; surfaced her March 2026 release on a vote against DHS funding that includes ICE and CBP",
+        "search 4 (border bill asylum 2024): nothing; she took office in January 2025, so no 2024 border votes",
+        "search 5 (immigration issues border): her House press releases on ICE oversight and funding, no asylum text",
+        "search 6 (site search of her official site for asylum border): the site operator returned no pages from her site; nothing",
+        "her official site issues list: nine issue pages, none on immigration or border",
+        "https://elfreth.house.gov/media/press-releases/elfreth-statement-weaponization-ice-minnesota: nothing on asylum or border",
+        "https://elfreth.house.gov/media/press-releases/elfreth-stands-survivors-domestic-violence: about H.R. 30, not asylum",
+        "blocked: https://ballotpedia.org/Sarah_Elfreth (page came back empty)",
+        "not reviewed: congress.gov sponsorship lists (not fetched)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T19:23:58.580Z",
       "by": "source-collector"
     }
   ]

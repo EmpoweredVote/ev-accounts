@@ -1666,6 +1666,27 @@
           "sha256": "778d66861a6b5c0f4934c3e68087088dfb2b3b92d1e55bd0e638b0d8e088e209"
         }
       }
+    },
+    {
+      "id": "e9b0bf9ddd905bc607b2184bb8722611822a8a2d9c58469a17493a296dece19b",
+      "kind": "own-words",
+      "url": "https://ca.news.yahoo.com/california-latino-lawmakers-hiding-under-154449465.html",
+      "date": "2024-06-07",
+      "date_precision": "day",
+      "passage": "Are you allowed to put 0.5 on each one?",
+      "note": "A news story (a Sacramento newsroom piece republished by Yahoo) quotes her answer when asked whether she supported or opposed the June 2024 federal executive order restricting asylum at the border. The story adds, in the reporter's words, that she worries the ban will impose barriers for asylum seekers and acknowledged the country lacks resources to process all the migrants seeking help; those added lines are the reporter's, not her quote.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:33:29.423Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1693,6 +1714,35 @@
       "found": 0,
       "at": "2026-10-28T15:56:52.206Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "June 2024 executive order limiting asylum",
+        "waiting in Mexico",
+        "Title 42",
+        "stopping asylum claims at the border",
+        "hearing before a judge"
+      ],
+      "places": [
+        "On the Record: 0 appearances, 0 candidates",
+        "search 1 \"Caroline Menjivar\" asylum: nothing on her; returned a different person (a UCLA sociologist, Cecilia Menjivar) and general asylum material",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing on her",
+        "search 3 Title 42 border: nothing on her; only a different person's court declaration",
+        "search 4 border bill asylum 2024: nothing on her; federal bill coverage only",
+        "search 5 immigration issues border: nothing on her; a different person again",
+        "search 6 site:sd20.senate.ca.gov asylum border: nothing from her site on the subject; led to a news story quoting her",
+        "her official site https://sd20.senate.ca.gov/ read: home page news has nothing on asylum or border; https://sd20.senate.ca.gov/immigration-resources has nothing on asylum or border",
+        "Ballotpedia https://ballotpedia.org/Caroline_Menjivar: page fetched, nothing on asylum; a follow-up search showed she advanced from the June 2026 primary to the November 2026 general election (seen in search results, not confirmed on an official results page)",
+        "news story https://ca.news.yahoo.com/california-latino-lawmakers-hiding-under-154449465.html read: quotes her on the June 2024 asylum order",
+        "legislature bill pages and CalMatters Digital Democracy: not opened; no asylum bill of hers turned up in any search",
+        "campaign site: not found in searches"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:33:29.423Z",
+      "by": "source-collector"
     }
   ]
 }

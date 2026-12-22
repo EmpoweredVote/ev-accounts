@@ -251,7 +251,335 @@
           "sha256": "01e71824e8991c247f827837d8852968be726f4c2b3d843bf11bbb3a396d8f75"
         }
       }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "47993fe568e6890359938a4df4f7f239511d40b7912d2cf2d9f2aa303809fee1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/348",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-348-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-09",
+      "note": "co sponsor of US-S-348-2023 (cosponsor 2023-02-09): S 348 (118th Congress): Asylum Abuse Reduction Act.",
+      "subjects": [
+        "Bars asylum for people who reach the southern land border through another country, unless they sought and were denied protection there or another exception applies",
+        "People without documents at land ports must pass screening through an embassy or consulate before entering"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s348is.txt",
+          "sha256": "4a109503b4223d83678dc4b3c8bf81560864070602c5e31206d982aff80e791c"
+        }
+      }
+    },
+    {
+      "id": "5a46bd9b328aebacb36c6aedc06172629de37d23a6c4f658b01415256b36435c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/716",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-716-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-08",
+      "note": "co sponsor of US-S-716-2023 (cosponsor 2023-03-08): S 716 (118th Congress): Solving the Border Crisis Act.",
+      "subjects": [
+        "Requires returning people to the neighboring territory or a safe third country during their case, or detaining them",
+        "Delays the end of the existing pandemic expulsion order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s716is.xml",
+          "sha256": "57cc70ccf5e76119855b2185496718487596017e34e773116566a42b06fc1e6e"
+        }
+      }
+    },
+    {
+      "id": "45811625c5fa5d0f6349c6c953cca4892f338aa42b5df7ae3fbb068e806e440e",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2022/4/boozman-joins-resolution-to-repeal-biden-administration-policy-upending-asylum-process",
+      "date": "2022-04-29",
+      "date_precision": "day",
+      "passage": "As record numbers of illegal immigrants attempt to enter our country, short-circuiting the asylum process to weaken efforts to vet their claims will only serve to incentivize more border crossing.",
+      "note": "Statement in his name on a joint resolution to overturn a rule letting asylum officers, not immigration judges, approve claims from people who crossed illegally and not detaining them while pending. He says the rule weakens vetting.",
+      "subjects": [
+        "asylum decided by officer instead of judge",
+        "stricter asylum vetting",
+        "detention during asylum case"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7222fc533ca444569f17a8e7c061d06085eef89e4098443392a8186aa4068a2a",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2021/11/boozman-cruz-colleagues-dhs-must-not-release-migrant-caravanners-with-invalid-asylum-claims-into-u-s",
+      "date": "2021-11-05",
+      "date_precision": "day",
+      "passage": "We must enforce our immigration laws as we do any other laws and ensure migrants in this caravan with nonexistent asylum claims will not be released into the United States.",
+      "note": "Passage from a letter to the Homeland Security Secretary that he co-signed, saying migrants with weak asylum claims should not be released into the country.",
+      "subjects": [
+        "no release of asylum seekers",
+        "stricter asylum vetting",
+        "enforcement at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ea6ee7df04da41c4597f427b09b4c0be55945d6388572d7f4bc5190afe796d3e",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2021/7/boozman-calls-on-biden-to-uphold-title-42-border-expulsions",
+      "date": "2021-07-14",
+      "date_precision": "day",
+      "passage": "I call on the administration to use some common sense to keep this tool in the toolbox as we face a truly unprecedented surge on our border,",
+      "note": "He asks the administration to keep the Title 42 order that allows quick expulsion of people at the southern border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d3425c5d4bef4ef1d01320994b0625dee5fd7d1428abf910dc180ce558c1847a",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2022/4/boozman-sounds-alarm-on-biden-s-border-policy-reversal",
+      "date": "2022-04-14",
+      "date_precision": "day",
+      "passage": "Blocking CBP from using Title 42 to deny entry into our country is greenlighting another surge of illegal border crossings. This will exacerbate the national security and humanitarian crisis on our southern border,",
+      "note": "He opposes ending Title 42, which let border agents deny entry, and warns of more crossings.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7eb2476c862514fd80370391805fe21fac5565b6c2115c9973e91bb7bd16fa53",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2023/11/boozman-presses-dhs-secretary-on-border-failures",
+      "date": "2023-11-08",
+      "date_precision": "day",
+      "passage": "The senator demanded changes to the open door policy instead of funneling more taxpayer dollars to process asylum claims of illegal immigrants.",
+      "note": "Release text (his words in quotes: \"What you're proposing, at best, just maintains the status quo\") saying he opposed the $14 billion border request and wanted policy changes rather than more money to process asylum claims. The quoted sentence is the release's wording about him, not his direct quote.",
+      "subjects": [
+        "asylum processing funding",
+        "policy changes before funding",
+        "border funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e7048de446b379d456e7d76797e9555d25d6be2833d304f712dd9e6b4361eb20",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/immigration-reform-border-security",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "He supported the Trump administration’s efforts to secure our southern border through a strong border system that includes a physical wall as well as other useful tools and strategies that our Customs and Border Patrol agents indicate are helpful in deterring or apprehending those who seek to illegally enter our country.",
+      "note": "His official issue page (undated, read on this date) describes his support for a border wall plus other tools. Nothing on asylum terms on this page.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7f449f72603136d48a3004872b63b357b5c01cc850b94c3952424559a346bbfe",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2026/6/ensuring-full-resources-for-border-security-and-immigration-enforcement",
+      "date": "2026-06-15",
+      "date_precision": "day",
+      "passage": "Last month, the Trump administration marked a full year of zero releases at our country’s southern border. Finally, the era of catch-and-release for illegal border crossers into the U.S. has ended.",
+      "note": "His June 2026 column welcoming the end of releasing border crossers and calling for full funding of border and immigration enforcement. No statement on asylum hearings or terms.",
+      "subjects": [
+        "no release of border crossers",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "97ea3d2f11d06813178ee9410c404a54bb98a6a312ccfb145a8241c7e9e96ef7",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00039.xml",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-815-2024",
+      "act": "nay",
+      "note": "Voted no on cloture on the motion to proceed to H.R. 815, the vehicle for the 2024 Senate package that paired foreign aid with border and asylum changes; the motion failed 49-50. The roll-call page lists only the vehicle bill's title, so the border content is inferred from the vehicle's use that day.",
+      "subjects": [
+        "2024 border package with asylum changes",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "57ab1b5caa2294ab834ba506277835d68dca84def15acdc8462e6998e4b7fbf3",
+      "kind": "record",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2024/3/boozman-helps-introduce-laken-riley-act",
+      "date": "2024-03-14",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Laken Riley Act, Senate companion, original cosponsor",
+      "note": "Original cosponsor of a bill requiring ICE to arrest and detain people in the country illegally who are charged with theft-type offenses. Not an asylum-terms bill.",
+      "subjects": [
+        "detention and enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:27:19.177Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum decided by officer instead of judge",
+        "asylum claims and release or detention",
+        "Title 42 expulsions",
+        "stricter asylum rules",
+        "asylum processing funding",
+        "border funding and enforcement"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"John Boozman\" asylum: returned his Senate-site releases on asylum claims, caravans and Title 42; opened the relevant ones",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing in his own words naming the policy; one 2021 release on releasing caravan migrants with weak asylum claims",
+        "search 3 Title 42 border: returned several of his 2021-2022 releases urging Title 42 stay in place; opened two",
+        "search 4 border bill asylum 2024: returned Laken Riley Act release and floor-record pages; no statement from him on the 2024 border bill's asylum provisions, so used the Senate roll-call record",
+        "search 5 immigration issues border: returned his issue page and a 2026 funding release; opened both",
+        "search 6 official site only asylum border: returned 2021-2023 releases plus a June 2026 column; opened them",
+        "his official Senate site (issue page, press releases 2021-2026)",
+        "Senate roll-call vote record (vote 39, 118th Congress, 2nd session)",
+        "blocked: https://ballotpedia.org/John_Boozman",
+        "blocked: https://www.congress.gov/member/john-boozman/B001236",
+        "Sitting senator (term runs to January 2029), so no 2026 ballot check needed; official pages name him as Senator for Arkansas"
+      ],
+      "found": 9,
+      "at": "2026-12-22T19:27:19.177Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -327,6 +327,63 @@
         "fetched_at": "2026-12-03T00:28:37.986Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0429ca615dfecab56db1bee21853ffc3c68454ba1c69ad63697bb9b7ed2dd65b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/391",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-391-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-10",
+      "note": "co sponsor of US-HR-391-2017 (cosponsor 2017-01-10): HR 391 (115th Congress): Asylum Reform and Border Protection Act of 2017.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Makes it easier to find someone firmly resettled in another country, which bars asylum",
+        "Treats persecution over homeschooling and similar parental choices as grounds for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr391ih.txt",
+          "sha256": "632719e02e08b7cee5d58c168d5f89ce32cb54427c8e39733093f3d256c5907c"
+        }
+      }
+    },
+    {
+      "id": "92e538863129b5c5a16f269e5846b67e569a79a426a91816b63e58c747ceb964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4760",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-26",
+      "note": "co sponsor of US-HR-4760-2018 (cosponsor 2018-02-26): HR 4760 (115th Congress): Securing America's Future Act of 2018.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are probably true",
+        "Allows removal to a safe third country without an agreement with that country",
+        "Bars asylum for people covered by the new gang-related grounds"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr4760ih.xml",
+          "sha256": "3cc6d26b8238953dfc3a4117f498848fa5d10efa68ba23bda5c25bf4fc5400b1"
+        }
+      }
     }
   ],
   "searches": [

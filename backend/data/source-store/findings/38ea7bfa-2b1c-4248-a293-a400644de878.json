@@ -1,6 +1,28 @@
 {
   "politician_id": "38ea7bfa-2b1c-4248-a293-a400644de878",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f2c1b3a2314b89eec55473b73f1474cc52d3ae4bfb0b836340457dc6a2030282",
+      "kind": "own-words",
+      "url": "https://dombelza.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’ve been to the border and witnessed the flood of people coming into our country under the Biden administration. I support the decisive actions taken by President Trump to restore order and ensure our country’s security. We must secure the border to stop illegal immigration, drug trafficking, cartel members and human smuggling. This requires an end to sanctuary laws, better enforcement of laws, enhanced infrastructure, smarter technology, and support for law enforcement to protect our country and communities.",
+      "note": "Issues page of his campaign site, undated (campaign year). Says he backs the current President's border actions and wants more enforcement, infrastructure, technology and law enforcement support. Does not mention asylum directly.",
+      "subjects": [
+        "border enforcement, infrastructure and technology",
+        "general border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:36:42.289Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -25,6 +47,39 @@
       ],
       "found": 0,
       "at": "2026-11-13T01:27:26.503Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to ask for asylum",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + asylum): returned only unrelated pages about historic buildings and hospitals; nothing about him",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): general policy explainers only; nothing about him",
+        "search 3 (name + Title 42 border): general news about the policy only; nothing about him",
+        "search 4 (name + border bill asylum 2024): general coverage of 2024 federal bills only; nothing about him",
+        "search 5 (name + immigration issues border): other officials' issue pages only; nothing about him. A follow-up search with his name and California found his campaign site, a news story on his endorsements, and a legislative-tracking profile",
+        "search 6 (site search of his campaign site for asylum border): the search tool returned no pages from the site; I then fetched the campaign site's issues page directly (https://dombelza.com/issues/) and its own site search (https://dombelza.com/?s=immigration)",
+        "campaign site https://dombelza.com/issues/ and https://dombelza.com/?p=24: issues page has a Secure the Border section (saved); about page has nothing on the subject; no mention of asylum, Remain in Mexico, Title 42 or ports of entry",
+        "blocked: https://www.tehama.gov/wp-content/uploads/2026/03/Dom-Belza-Tehama-candidate-statement-3.4.2026.pdf (fetch returned unreadable PDF; text search of a downloaded copy found no immigration words)",
+        "blocked: https://ballotpedia.org/Dom_Belza (empty page returned)",
+        "blocked: https://calmatters.digitaldemocracy.org/legislators/dom-belza-p-1289204 (403)",
+        "not reviewed: official Assembly page and bill sponsorship list; he appears to be a member-elect from the November 2026 election, so I did not check for bills",
+        "Office check: search result describes him as winning the 2026 Assembly District 3 general election; page not fetched"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:36:42.289Z",
       "by": "source-collector"
     }
   ]

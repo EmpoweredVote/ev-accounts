@@ -251,7 +251,381 @@
           "sha256": "01e71824e8991c247f827837d8852968be726f4c2b3d843bf11bbb3a396d8f75"
         }
       }
+    },
+    {
+      "id": "9640214a0035b50086d86fdff5af5339ba208656bbe0a691e78aea02cc294d54",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/41",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-41-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-16",
+      "note": "co sponsor of US-SJRES-41-2023 (cosponsor 2023-10-16): SJRES 41 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Citizenship and Immigration Services and the Executive Officer for Immigration Review relating to \"Circumvention of Lawful Pathways\".",
+      "subjects": [
+        "Cancels the Circumvention of Lawful Pathways rule, which limited asylum based on how people came"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres41is.txt",
+          "sha256": "7220b613c5934c600ff9fb4a535a631ee46d3f228b03658c4f313b064f9a3146"
+        }
+      }
+    },
+    {
+      "id": "57f0840f5bdaac5469cec752e157868730a0bd10e3d0763f80c39374b5e3c78d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-joint-resolution/46",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-46-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-28",
+      "note": "co sponsor of US-SJRES-46-2022 (cosponsor 2022-04-28): SJRES 46 (117th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Department of Justice and the Department of Homeland Security relating to \"Procedures for Credible Fear Screening and Consideration of Asylum, Withholding of Removal, and CAT Protection Claims by Asylum Officers\".",
+      "subjects": [
+        "Cancels the 2022 rule on credible fear screening and on asylum officers considering protection claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors) + LegiScan dataset on disk (member votes)",
+        "fetched_at": "2026-12-04T21:26:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117sjres46is.xml",
+          "sha256": "e11504746a0e7fadec5c9fed5a4bb02e1335b35a18ee7c6025432c49279b21df"
+        }
+      }
+    },
+    {
+      "id": "387ad9eacbbe943f98fe283e6c3d83a5936001d39ccec90134da4d5cd7506971",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-joint-resolution/94",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-94-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-05",
+      "note": "co sponsor of US-SJRES-94-2024 (cosponsor 2024-06-05): SJRES 94 (118th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the proposed rule submitted by the Office of Refugee Resettlement of the Administration for Children and Families of the Department of Health and Human Services relating to the Unaccompanied Children Program Foundational Rule.",
+      "subjects": [
+        "cancels a rule on care of unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sjres94is.txt",
+          "sha256": "53cc3a0adf6004c1b56a83bf284ecffb98b900f1207b440dcc9e63dbace5e809"
+        }
+      }
+    },
+    {
+      "id": "96919386fd26344e7eeda550ec198caa296ee7bb5e149c142e19a70a3b721a3f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2824",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-2824-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-14",
+      "note": "co sponsor of US-S-2824-2023 (cosponsor 2023-09-14): S 2824 (118th Congress): Secure the Border Act of 2023.",
+      "subjects": [
+        "Bars asylum for people who passed through another country without seeking and being finally denied protection there, with narrow exceptions",
+        "Limits asylum applications to people who arrived at a port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Requires an asylum application fee of at least $50"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T19:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s2824is.txt",
+          "sha256": "a6d5ad60f9409e04f11d97b50b75e8c984557f67ffd8397233b20ac9e7f24ff9"
+        }
+      }
+    },
+    {
+      "id": "b3225d675e666cc0d316643af20c96bdd9931b5741deb9521b7722559de5aed8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/4022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-4022-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-06",
+      "note": "co sponsor of US-S-4022-2022 (cosponsor 2022-04-06): S 4022 (117th Congress): A bill to codify in statute the CDC title 42 expulsion order, which suspends the right for certain aliens to enter the United States along United States land borders, until February 1, 2025.",
+      "subjects": [
+        "Keeps the Title 42 expulsion policy until February 1, 2025, so covered people cannot be admitted",
+        "Applies the policy to people without proper documents who come to ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); text is the placed-on-calendar print, the only introduced text there is: the bill went straight to the calendar",
+        "fetched_at": "2026-12-22T19:02:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4022pcs.txt",
+          "sha256": "3c1cc9249b44296b7bd54c92c3e8f4c6002301e08756d0c80e9848ecda08695c"
+        }
+      }
+    },
+    {
+      "id": "3e975ce9f65e0c5300c9c87df74321faec63feb0f5ea869028e83a75e3d210cd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/608",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-608-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-21",
+      "note": "co sponsor of US-SRES-608-2024 (cosponsor 2024-03-21): SRES 608 (118th Congress): A resolution denouncing the Biden Administration's immigration policies.",
+      "subjects": [
+        "Names restoring the Migrant Protection Protocols (waiting outside the country) and asylum cooperative agreements among the authorities it wants used",
+        "Says fast-track removal at the border could be expanded, and lists its use among the authorities",
+        "Urges the administration to start using the listed authorities at once"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118sres608is.txt",
+          "sha256": "a26c3dec21912d46749b5c861a285e5698309c20a481be4a14514117bb61d980"
+        }
+      }
+    },
+    {
+      "id": "c5c66255d5587c7fb5e7b395b25e1887c6ca70729ae72c3dccc0e12ab92ca06b",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-votes-to-prevent-biden-administration-from-weakening-the-asylum-process",
+      "date": "2022-05-26",
+      "date_precision": "day",
+      "passage": "The Biden administration needs to enforce the law and secure the border, rather than weaken our asylum process and prevent our border professionals from detaining illegal immigrants,",
+      "note": "Statement after a Senate vote on a resolution to nullify a proposed rule that would let USCIS officials, not immigration judges, approve asylum claims and release applicants while pending. The same release lists Title 42, Remain in Mexico and Safe Third Country Agreements as tools he is pressing for.",
+      "subjects": [
+        "hearing before a judge",
+        "asylum officer decides instead of judge",
+        "detention during asylum case",
+        "waiting in Mexico",
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "50e488bfc0dcd48f8a65f098365af90f96870b25e277f31d60f72b21a87e1857",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-helps-introduce-resolution-to-repeal-biden-administrations-policy-to-upend-asylum-process",
+      "date": "2022-05-02",
+      "date_precision": "day",
+      "passage": "The Biden administration is encouraging individuals to not only cross our border illegally but also removing the ability to detain them,",
+      "note": "Statement on joining a resolution to dissolve a proposed rule moving asylum decisions for people who crossed illegally from immigration judges to USCIS officials, with no detention while pending.",
+      "subjects": [
+        "hearing before a judge",
+        "asylum officer decides instead of judge",
+        "detention during asylum case",
+        "asylum for people who crossed illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "650ca7277ef762af017a98ca249c1e1ba75abf4f1d060e714f52a55a23fd989e",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-statement-on-scotus-decision-allowing-biden-administration-to-discontinue-remain-in-mexico-policy",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "passage": "Today’s ruling from the Supreme Court will make the problem worse by allowing the administration to not require people seeking asylum at the southern border to wait in Mexico while their case is adjudicated.",
+      "note": "Statement on the Supreme Court decision in Biden v. Texas letting the administration end Remain in Mexico; he calls for continued border measures including the wall, personnel and technology.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3080b9c9a1c30ce8c8ab90394931da3d4d881cf3b93005fe6e789c9147d7b412",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=11204",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "By returning to the Remain in Mexico Protocol and strictly enforcing the Third Safe Country protocol, which we had under the prior administration, the professionals on the border can and will secure the border.",
+      "note": "Remarks at a press conference as Title 42 was set to expire. The release says he wants Remain in Mexico reinstated and the Safe Third Country Agreements enforced so people from El Salvador, Honduras and Guatemala seek asylum there first.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c3322b3a5fe21a46e0afa598000bd1ab713a8a38752fdb3302215ec4657ad22d",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-helps-introduce-secure-the-border-act",
+      "date": "2023-09-15",
+      "date_precision": "day",
+      "passage": "The legislation will resume construction on the border wall, tighten asylum standards, criminalize visa overstays, increase the number of Border Patrol Agents, prohibit DHS from using its CBP One app to send migrants into the country more quickly, and more.",
+      "note": "Release on his joining the Secure the Border Act of 2023. It describes tighter asylum standards: asylum only for those who present at ports of entry and proof they are more likely than not to qualify. The quote is from the release's description of the bill.",
+      "subjects": [
+        "asylum only at ports of entry",
+        "stricter asylum interview",
+        "border wall, agents or troops",
+        "CBP One app"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54e25ac3e6e095969f878702f01ad9681d0c916397dbc2a5750651e98260d2c9",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=10950",
+      "date": "2024-03-25",
+      "date_precision": "day",
+      "passage": "That means reinstating the Remain in Mexico Policy, strictly enforcing Third Safe Country Agreements and resuming construction of the border wall, using funding Congress has already provided.",
+      "note": "Statement on cosponsoring a Senate resolution that lists reinstating Migrant Protection Protocols and entering asylum cooperative agreements among steps the administration could take.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3a61cbac18a2eba5fb4eb6075cd6478e488303cecceca57b593cb9dd82f3ae94",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=10996",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "Unfortunately, this legislation does not include provisions to ensure that the Biden administration will enforce the law and close the border.",
+      "note": "Statement opposing the Senate border and security supplemental, saying it lacked metrics and strong enforcement provisions. He did not name asylum provisions.",
+      "subjects": [
+        "border bill opposed",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d254a2f49e05846e2744773276568170c155d6089b2a093a8021f3bca1ed8a2a",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=10891",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "The Biden administration has created the crisis at the border by failing to uphold existing immigration laws or enforce policies like Remain in Mexico and Safe Third Country Agreements.",
+      "note": "Statement after voting against a May 2024 immigration bill; he says the administration needs to enforce existing laws rather than pass new ones.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "border bill opposed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:28:51.820Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "asylum only at ports of entry",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "Search 1 'asylum': returned his Senate-site releases on the 2022 asylum rule resolution, Secure the Border Act, and a 2021 TV interview (interview page not opened)",
+        "Search 2 'Remain in Mexico': returned many releases on his Senate site; opened the 2022, 2023 and 2024 ones",
+        "Search 3 'Title 42': returned Senate-site releases on extending Title 42 and border visits; one opened (2023); others are about extension bills already partly on file",
+        "Search 4 'border bill asylum 2024': returned Senate-site statements on the 2024 supplemental, May 2024 vote and Secure the Border Act; opened three",
+        "Search 5 'immigration issues border': returned Senate-site releases 2021-2025 only, no separate campaign issue page; no new asylum material beyond those opened",
+        "Search 6 site search of his official site: returned the same releases as above",
+        "his official Senate site (read)",
+        "congress.gov: not opened; sponsorships already on file",
+        "blocked: https://ballotpedia.org/John_Hoeven (403)",
+        "not reviewed: https://www.foxnews.com/politics/sen-hoeven-illegal-immigrants-being-given-court-dates-three-to-four-years-away-as-crisis-worsens (2021 interview, not opened)"
+      ],
+      "found": 8,
+      "at": "2026-12-22T19:28:51.820Z",
+      "by": "source-collector"
+    }
+  ]
 }

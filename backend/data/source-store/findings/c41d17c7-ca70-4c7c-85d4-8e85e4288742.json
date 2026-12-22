@@ -299,5 +299,31 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border"
+      ],
+      "places": [
+        "status: lost the 2026-03-03 primary (Dennis Geesaman won 57.4% to 42.6%); page: https://en.wikipedia.org/wiki/Stan_Kitzman",
+        "On the Record: 0 appearances",
+        "search 1 (name + asylum): only psychiatric-hospital pages, nothing on this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages, nothing naming this person",
+        "search 3 (Title 42 border): general pages, nothing naming this person",
+        "search 4 (border bill asylum 2024): congressional and policy-group pages, nothing naming this person",
+        "search 5 (immigration issues border): other officials' issue pages, nothing on this person",
+        "search 6 (official site only): not run, because the person lost the primary and is out of scope",
+        "extra search confirming office: the Texas House member page for District 85 and Ballotpedia appear in results",
+        "blocked: https://ballotpedia.org/Stan_Kitzman (page came back empty)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:29:33.500Z",
+      "by": "source-collector"
+    }
+  ]
 }

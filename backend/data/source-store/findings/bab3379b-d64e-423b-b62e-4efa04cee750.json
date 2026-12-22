@@ -1,0 +1,36 @@
+{
+  "politician_id": "bab3379b-d64e-423b-b62e-4efa04cee750",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Ricardo Lara\" asylum: returned only general asylum pages and an unrelated asylum-seeker profile; nothing on this person",
+        "search 2 \"Ricardo Lara\" Remain in Mexico / Migrant Protection Protocols: returned only general policy pages; nothing on this person",
+        "search 3 \"Ricardo Lara\" Title 42 border: returned only pages about other officials and the policy; nothing on this person",
+        "search 4 \"Ricardo Lara\" border bill asylum 2024: returned only federal border bill analyses; nothing on this person",
+        "search 5 \"Ricardo Lara\" immigration issues border: surfaced a 2017 news story about his state Senate bill on a border wall; the page returned 403 to curl, and the fetch tool gave only a summary, so no passage could be copied: blocked: https://capitalandmain.com/state-senator-ricardo-laras-bill-says-no-to-wall-in-california-0130",
+        "search 6 site:insurance.ca.gov asylum border: nothing on the subject from the department site (consumer alerts and code pages only)",
+        "official department site, press release index (https://www.insurance.ca.gov/0400-news/0100-press-releases/): index only, nothing on the subject",
+        "blocked: https://leginfo.legislature.ca.gov (bill text for the 2017 border wall bill refused by robots rules, via bill-text tool)",
+        "blocked: https://ballotpedia.org/Ricardo_Lara (page came back empty)",
+        "Wikipedia page for the person: not found at the address tried (404)",
+        "He holds statewide insurance regulator office, which does not touch asylum; no asylum or border material found anywhere"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:31:49.350Z",
+      "by": "source-collector"
+    }
+  ]
+}

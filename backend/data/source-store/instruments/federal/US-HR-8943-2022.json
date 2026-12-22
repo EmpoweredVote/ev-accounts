@@ -1,0 +1,74 @@
+{
+  "id": "US-HR-8943-2022",
+  "scope": "federal",
+  "title": "HR 8943 (117th Congress): Asylum Accountability Act",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/house-bill/8943",
+    "https://www.govinfo.gov/content/pkg/BILLS-117hr8943ih/html/BILLS-117hr8943ih.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Asylum Accountability Act''.\nSEC. 2. PERMANENT INELIGIBILITY FOR ADJUSTMENT OF STATUS AFTER FAILURE \n TO APPEAR AT REMOVAL PROCEEDING.\n Section 240(b)(7) of the Immigration and Nationality Act (8 U.S.C. \n1229a(b)(7)) is amended by striking ``for a period of 10 years after \nthe date of the entry of the final order of removal''.",
+  "sponsors": [
+    {
+      "name": "David Rouzer",
+      "politician_id": "1fd041d0-473c-45f5-bbfb-54b42aaabc8d",
+      "role": "prime",
+      "version": "introduced 2022-09-21"
+    },
+    {
+      "name": "Dan Crenshaw",
+      "politician_id": "deae1b6d-3aa5-43fe-aff3-df73052cc434",
+      "role": "co",
+      "version": "cosponsor 2022-09-21"
+    },
+    {
+      "name": "Pete Stauber",
+      "politician_id": "f96903fe-3379-49f3-bec3-8e761db88ff2",
+      "role": "co",
+      "version": "cosponsor 2022-09-21"
+    },
+    {
+      "name": "Jefferson Van Drew",
+      "politician_id": "ac328544-b0d7-4714-8487-e2467f9713e8",
+      "role": "co",
+      "version": "cosponsor 2022-09-21"
+    },
+    {
+      "name": "Gregory F. Murphy",
+      "politician_id": "6c2a7eee-dd04-4844-801d-5acddc4facba",
+      "role": "co",
+      "version": "cosponsor 2022-09-21"
+    },
+    {
+      "name": "Ted Budd",
+      "politician_id": "401f1fab-c996-4b1a-92f7-2817c5dd4619",
+      "role": "co",
+      "version": "cosponsor 2022-10-21"
+    },
+    {
+      "name": "Byron Donalds",
+      "politician_id": "13972902-fa8a-4ebc-91f6-b451db77c7d1",
+      "role": "co",
+      "version": "cosponsor 2022-11-29"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:03.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8943ih.txt",
+      "sha256": "b2093b2ae581d7874bc8e746e4003d6818b046cd97ad26d92b8d7353b1d5dbce"
+    }
+  }
+}

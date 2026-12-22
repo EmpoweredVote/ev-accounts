@@ -449,6 +449,26 @@
           "sha256": "79af2b9f1e3b2967b40f051ee7540cd4f3d0d7f9ae0f8c6802c5cd20ab4d37f4"
         }
       }
+    },
+    {
+      "id": "5cd63b1824aadecc6169d04326777bf9392ec63dc480673a0406a1a664822bcd",
+      "kind": "own-words",
+      "url": "https://tx3dnews.com/keresa-richardson-texas-house-61-interview/",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "“When we have illegals here, it taxes our school system,” Richardson said. “It also puts a strain on our medical system and our hospitals.”",
+      "note": "A local news interview quotes her on the costs of illegal immigration to schools and hospitals. It says nothing on who may ask for asylum or on what terms.",
+      "subjects": [
+        "illegal immigration costs"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:30:03.028Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -515,6 +535,39 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "illegal immigration costs"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person)",
+        "search 1 \"Keresa Richardson\" asylum: returned only other people named Richardson; nothing on her",
+        "search 2 \"Keresa Richardson\" Remain in Mexico / Migrant Protection Protocols: general policy pages, nothing naming her",
+        "search 3 \"Keresa Richardson\" Title 42 border: general Title 42 coverage, nothing naming her",
+        "search 4 \"Keresa Richardson\" border bill asylum 2024: federal bill analyses, nothing naming her",
+        "search 5 \"Keresa Richardson\" immigration issues border: other officials' issue pages, nothing naming her",
+        "search 6 official site: the Texas House member biography page (https://www.house.texas.gov/members/4735/biography) read; it has nothing on border, immigration or asylum; she has no separate site found in results",
+        "Ballotpedia: blocked: https://ballotpedia.org/Keresa_Richardson (empty response); a search summary shows her as House District 61 member, took office January 2025",
+        "https://tx3dnews.com/keresa-richardson-texas-house-61-interview/ read in full HTML (Feb 2026 interview); only a general remark on immigration costs",
+        "https://branch.vote/races/2026-texas-general-election-tx-state-state-representative-tx-state-house-61/candidates/keresa-richardson read: lists her in the 2026 general election race for House District 61; says she supports using every legal state tool to secure the border (page summary, not copied)",
+        "blocked: https://texasscorecard.com/state/meet-the-freshmen-keresa-richardson (403)",
+        "blocked: https://dallasexpress.com/profiles/texans-fight-tx-house-candidate-keresa-richardson/ (403)",
+        "blocked: https://voterguide.dallasnews.com/2024-primary/candidates/3806 (host not reachable)",
+        "legislature bill pages: a search suggested she may have co-sponsored a 2025 bill raising state penalties for illegal entry, but I could not confirm the bill number or her name on it, so nothing saved",
+        "nothing found on asylum, hearings, interviews, waiting in Mexico, crossing-point rules or stopping claims"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:30:03.028Z",
+      "by": "source-collector"
     }
   ]
 }

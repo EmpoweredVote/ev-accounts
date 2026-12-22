@@ -418,6 +418,28 @@
           "sha256": "61c277d8f18470a4bdb2ff50e0479fb5688be2e5cc82c8b5ffac77fa24122558"
         }
       }
+    },
+    {
+      "id": "c4ff5f6dc58e670409a7b091f080b9463948fc444b9ef457061a1ddd6f36da85",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hcr12",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HCR-12-2023",
+      "act": "sponsor",
+      "note": "Listed as one of 57 cosponsors of House Concurrent Resolution 12, titled 'Express that Ohio stands with Texas; denounce open-border policy'. The resolution was offered in the House and sent to committee; the page shows no adoption vote. The resolution text could not be read, so what it says about asylum is not known. Date is the 2023 session; the exact day was not on the page.",
+      "subjects": [
+        "opposing open-border policy",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:34:57.874Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -458,6 +480,38 @@
       "found": 7,
       "at": "2026-11-06T16:28:34.681Z",
       "by": "identity-oh-2026-11-06"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "border bill",
+        "border wall, agents or troops",
+        "state resolution on open-border policy"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 \"Roy Klopfenstein\" asylum: returned nothing about this person",
+        "search 2 \"Roy Klopfenstein\" Remain in Mexico / Migrant Protection Protocols: returned nothing about this person",
+        "search 3 \"Roy Klopfenstein\" Title 42 border: returned nothing about this person (results were about a different official)",
+        "search 4 \"Roy Klopfenstein\" border bill asylum 2024: returned nothing about this person",
+        "search 5 \"Roy Klopfenstein\" immigration issues border: returned nothing about this person; no campaign or issue page found",
+        "search 6 site search of the Ohio House site for asylum border immigration: surfaced House Concurrent Resolution 12 (135th General Assembly), which lists him as a cosponsor",
+        "https://ohiohouse.gov/members/roy-klopfenstein/legislation: his member page, read; only immigration-related item besides HCR 12 is H.B. 42 on citizenship data reporting, not on the subject",
+        "https://ohiohouse.gov/members/roy-klopfenstein/news: nothing on the subject",
+        "https://www.legislature.ohio.gov/legislation/135/hcr12: read; lists him among 57 cosponsors; page shows no date and no text",
+        "https://www.legislature.ohio.gov/legislation/135/hb671: read; he is not a sponsor of the America First Act",
+        "blocked: https://ballotpedia.org/Roy_Klopfenstein (page body came back empty)",
+        "blocked: https://www.legiscan.com/OH/sponsors/HCR12/2023 (403)",
+        "blocked: bill text of HCR 12 (our saved copy not found, state site returned 404, and the download link returned a bot check)",
+        "no campaign site found; no own-words statement on asylum found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T19:34:57.874Z",
+      "by": "source-collector"
     }
   ]
 }

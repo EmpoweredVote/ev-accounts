@@ -505,6 +505,37 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "state illegal-entry arrest law"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person, no unlinked-name candidates)",
+        "search 1 \"Erin Zwiener\" asylum: returned only unrelated asylum pages, nothing naming her",
+        "search 2 \"Erin Zwiener\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\": nothing naming her",
+        "search 3 \"Erin Zwiener\" \"Title 42\" border: nothing naming her",
+        "search 4 \"Erin Zwiener\" border bill asylum 2024: nothing naming her; only national border-bill coverage",
+        "search 5 \"Erin Zwiener\" immigration issues border: nothing naming her; results were about a different person with a similar name",
+        "search 6 site:erinzwiener.com asylum border: no pages from her site returned",
+        "blocked: https://www.erinzwiener.com (campaign site, connection refused on every try)",
+        "blocked: https://ballotpedia.org/Erin_Zwiener (empty response; search results show she is the sitting House District 45 member and was on the 2026 general-election ballot)",
+        "https://house.texas.gov/members/member-page/?district=45 (official House page, fetched; confirms her seat in District 45, no asylum or border content on the page)",
+        "news search on her 2026 race: a local news report says she won the November 2026 general election for District 45",
+        "news and House journal search on the 2023 state illegal-entry bill (SB 4, fourth special session): state arrest law, not about asylum; her vote on the final passage was not clearly established, so not saved",
+        "not reviewed: Texas Legislature Online bill-author pages for asylum-related sponsorships (a state legislature has no asylum authority; no asylum bill surfaced in any search)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:31:03.946Z",
+      "by": "source-collector"
     }
   ]
 }

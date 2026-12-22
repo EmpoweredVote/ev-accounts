@@ -626,6 +626,37 @@
       "found": 4,
       "at": "2026-10-30T20:04:24.661Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to seek asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings, no appearances found)",
+        "search 1 \"Ron Reynolds\" Texas asylum: returned only pages about his legal and financial history and his office; nothing on asylum as immigration",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned only general pages about the policy; nothing naming him",
+        "search 3 Title 42 border: returned pages about other officials with the same surname; nothing about him",
+        "search 4 border bill asylum 2024: returned federal bill materials; nothing naming him",
+        "search 5 immigration issues border (Texas House District 27): returned his member page, Ballotpedia and other members' issue pages; no issue page of his on immigration",
+        "search 6 official site asylum border (house.texas.gov): nothing on the subject",
+        "https://house.texas.gov/members/27 (official member page, read): confirms him as District 27 member; no mention of asylum, immigration or border",
+        "https://defendernetwork.com/news/local-state/texas-ron-reynolds-maga-policies/ (news story, read): covers other policy areas; nothing on asylum or the border",
+        "https://branch.vote/races/2026-texas-primary-election-tx-state-state-representative-tx-state-house-27-d (read): shows him winning the March 2026 primary; general election ballot status not separately confirmed",
+        "blocked: https://ballotpedia.org/Ron_Reynolds (page came back empty by fetch and by curl)",
+        "no campaign site found; capitol.texas.gov bill lists not reviewed in detail (no immigration sponsorship surfaced in search)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:29:08.859Z",
+      "by": "source-collector"
     }
   ]
 }

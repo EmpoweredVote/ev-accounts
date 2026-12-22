@@ -202,6 +202,117 @@
         "fetched_at": "2026-12-03T00:46:34.921Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "df33ac5f67fe381951fcf1b740785e60aaa58d92f5e64bea0f31ab70ef8e4281",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-22/html/CREC-2024-05-22-pt1-PgS3838-4.htm",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "If the Senate fails to pass border security legislation, refuses to tighten asylum standards, refuses to hire more Border Patrol officers, refuses to expedite the removal of those who abuse our asylum system to enter the country unlawfully, our Nation faces a grave national security risk.",
+      "note": "Senate floor remarks urging debate on the Border Act of 2024; he names tighter asylum standards and faster removal of those who abuse asylum as parts of the bill he supports.",
+      "subjects": [
+        "stricter asylum standards",
+        "faster removal of asylum abusers",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:34.610Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "992b846e704c7b8409769fdaacd954167041f1eddcfdf5745224e51654785a97",
+      "kind": "own-words",
+      "url": "https://www.ossoff.senate.gov/?p=23226",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "Yet today Senate Republicans blocked the Senate even from debating and considering amendments to the bipartisan Border Act, which would have rushed enforcement resources to the border, tightened asylum standards, expedited the removal of those who abuse the asylum system to enter the country unlawfully, and hired more Border Patrol officers.",
+      "note": "Statement issued in his name after the failed procedural vote on the Border Act; describes the bill's asylum changes and criticizes the block.",
+      "subjects": [
+        "stricter asylum standards",
+        "faster removal of asylum abusers",
+        "border security bill",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:34.610Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "00116110059414ceee28b3d43c821c1fad994f3dfd2168ae813ff213fb97ad43",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.xml",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to S. 4361, the Border Act of 2024 (border security and fentanyl supplemental)",
+      "note": "Voted yes on the motion to begin debate on the Border Act; the motion failed 43-50, short of the 3/5 needed.",
+      "subjects": [
+        "stricter asylum standards",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:34.610Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6dbc3f4e8a8c4370808bf6ca4682e40822e7b80f06306dd9300f426bef8b7e13",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2022/04/26/ossoff-we-have-serious-deficiency-in-border-security-and-democrats-are-afraid-to-talk-about-it",
+      "date": "2022-04-26",
+      "date_precision": "day",
+      "passage": "I expect we’re going to vote on Title 42 this week. I’m doing my due diligence, reviewing the ruling from the Louisiana district judge. I was briefed earlier today by Secretary Mayorkas. I’ll make a well-informed decision when that vote is on the floor.",
+      "note": "Quoted in a news clip of a TV interview (Breitbart, transcribing Fox News Special Report). He says he has not yet decided on Title 42, and says the issue is deeper than Title 42 or Remain in Mexico and needs legislation on border security.",
+      "subjects": [
+        "Title 42",
+        "Remain in Mexico",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:34.610Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eeb664dd93f605314138e27c916d65396fa58f1e9df986918d77a0f0ef71c72e",
+      "kind": "own-words",
+      "url": "https://www.ossoff.senate.gov/?p=13090",
+      "date": "2022-05-05",
+      "date_precision": "day",
+      "passage": "Ms. Tierney, the United States must know and control who enters and exits our territory. That’s a basic condition of sovereignty. The Department expects, does it not, a significant increase in attempted unauthorized entry along the Southern border this summer?",
+      "note": "Question to a DHS official at a Senate Homeland Security hearing, posted on his site, about readiness for more crossings once Title 42 ended.",
+      "subjects": [
+        "Title 42",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:22:34.610Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -229,6 +340,36 @@
       ],
       "found": 3,
       "at": "2026-12-03T00:46:34.921Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum standards",
+        "faster removal of asylum abusers",
+        "Title 42",
+        "Remain in Mexico",
+        "border security bill",
+        "border agents",
+        "illegal entry"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Jon Ossoff\" asylum: returned opposition pieces, his office's immigration-raid releases, a 2020 fact-check and Ballotpedia; no asylum-policy statement of his own",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing connecting him to the policy; none of the results mention him",
+        "search 3 Title 42 border: returned his May 2022 hearing release and an April 2022 TV interview; both saved",
+        "search 4 border bill asylum 2024: returned his May 2024 releases and floor speech on the Border Act; saved, plus the Senate roll call",
+        "search 5 immigration issues border: returned his office's border-security releases (staffing, fentanyl, oversight); nothing more specific on asylum",
+        "search 6 site search of his official Senate site for asylum border: same May 2024 releases and floor speech",
+        "his official Senate site (read press releases 23226, 23186, 13090)",
+        "congressional record May 22 2024 floor remarks (govinfo)",
+        "Senate roll call vote 182 of the 118th Congress, 2nd session (senate.gov)",
+        "not reviewed: congress.gov sponsorship pages and Ballotpedia (not opened; allowance used on primary sources)",
+        "not reviewed: the February 2024 cloture vote on the earlier border package (roll call not located)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:22:34.610Z",
       "by": "source-collector"
     }
   ]

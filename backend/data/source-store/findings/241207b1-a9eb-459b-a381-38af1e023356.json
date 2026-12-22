@@ -743,6 +743,59 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "cb25657c93df896a1219b98cee98265ce90a0c927d24053e229f2e0766ac862a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/215",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-215-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-14",
+      "note": "co sponsor of US-HJRES-215-2026 (cosponsor 2026-09-14): HJRES 215 (119th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to \"Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media\".",
+      "subjects": [
+        "cancels a rule on length of stay for students, exchange visitors and foreign media"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hjres215ih.txt",
+          "sha256": "8db42f7d1ef16689e1adf70d4cc5bb0d4130761e9eadccef8b40e27ff6828023"
+        }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
     }
   ],
   "searches": [
@@ -820,6 +873,40 @@
       ],
       "found": 6,
       "at": "2026-10-30T19:38:49.810Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or third country",
+        "stopping asylum claims at the border",
+        "asking for asylum after illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways or appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person (also searched by name)",
+        "search 1 'Gabe Amo' asylum: returned his House press releases on a January 2025 immigration bill vote and on ICE and DHS funding; nothing on asylum terms; the rest were other people",
+        "search 2 'Gabe Amo' Remain in Mexico / Migrant Protection Protocols: nothing naming him, only general material on the policy",
+        "search 3 'Gabe Amo' Title 42 border: nothing naming him",
+        "search 4 'Gabe Amo' border bill asylum 2024: nothing naming him on asylum; only general analyses of the 2024 Senate border bill and a House roll call page that I did not confirm as his",
+        "search 5 'Gabe Amo' immigration issues border: his House press releases on a January 2025 immigration bill vote, the January 2026 DHS funding vote, and a June 2026 ICE and Border Patrol funding vote; nothing on who may ask for asylum",
+        "search 6 site:amo.house.gov asylum border: no pages from his site returned; other searches turned up no asylum release on his site",
+        "his official site: read https://amo.house.gov/press-release/amo-slams-bad-faith-gop-immigration-proposal, https://amo.house.gov/press-release/amo-votes-no-on-funding-department-of-homeland-security, https://amo.house.gov/press-release/amo-convenes-local-faith-leaders-to-call-out-trump-s-ice-attacks-and-discuss-protecting-our-communities, https://amo.house.gov/press-release/amo-slams-republican-scheme-to-fund-trump-s-masked-ice-agents-while-families-face-rising-costs; all on enforcement or funding, none on asylum; his issues page has no immigration section (https://amo.house.gov/issues, and /issues/immigration is a 404)",
+        "blocked: https://amo.house.gov/search?search_api_fulltext=asylum (403)",
+        "blocked: https://www.congress.gov/member/gabe-amo/A000380 (403); the two bills already on file were not re-collected",
+        "blocked: https://ballotpedia.org/Gabe_Amo (empty response)",
+        "one extra news search on his name with asylum and border votes: only his own press releases on ICE and DHS funding, a Laken Riley Act statement, and a refugee-program letter; none on asylum terms",
+        "not reviewed: https://amo.house.gov/news/amo-magaziner-defend-no-votes-on-laken-riley-act (about detention of accused people, not asylum)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T19:22:49.027Z",
       "by": "source-collector"
     }
   ]

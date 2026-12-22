@@ -1,0 +1,73 @@
+{
+  "id": "US-S-4636-2022",
+  "scope": "federal",
+  "title": "S 4636 (117th Congress): Asylum Accountability Act",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/4636",
+    "https://www.govinfo.gov/content/pkg/BILLS-117s4636is/html/BILLS-117s4636is.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "Be it enacted by the Senate and House of Representatives of the \nUnited States of America in Congress assembled,\nSECTION 1. SHORT TITLE.\n This Act may be cited as the ``Asylum Accountability Act''.\nSEC. 2. PERMANENT INELIGIBILITY FOR ADJUSTMENT OF STATUS AFTER FAILURE \n TO APPEAR AT REMOVAL PROCEEDING.\n Section 240(b)(7) of the Immigration and Nationality Act (8 U.S.C. \n1229a(b)(7)) is amended by striking ``for a period of 10 years after \nthe date of the entry of the final order of removal''.",
+  "sponsors": [
+    {
+      "name": "Thom Tillis",
+      "politician_id": "f1271c9d-fad4-4e1e-9c22-e6e2333a8a3e",
+      "role": "prime",
+      "version": "introduced 2022-07-27"
+    },
+    {
+      "name": "Kevin Cramer",
+      "politician_id": "88c06231-8e34-43ff-befb-8868b44383e6",
+      "role": "co",
+      "version": "cosponsor 2022-07-27"
+    },
+    {
+      "name": "Bill Hagerty",
+      "politician_id": "0dd5daa6-87cf-43a7-a1ee-25349ae35e27",
+      "role": "co",
+      "version": "cosponsor 2022-07-27"
+    },
+    {
+      "name": "Ted Cruz",
+      "politician_id": "a8bda21a-a5ca-4c15-9612-10fad5d5c9d6",
+      "role": "co",
+      "version": "cosponsor 2022-07-27"
+    },
+    {
+      "name": "Cindy Hyde-Smith",
+      "politician_id": "4d83f985-9248-4905-a9b6-5742e2df77a8",
+      "role": "co",
+      "version": "cosponsor 2022-07-27"
+    },
+    {
+      "name": "Deb Fischer",
+      "politician_id": "3149d855-8d85-4080-b0d6-fb83be500533",
+      "role": "co",
+      "version": "cosponsor 2022-08-02"
+    },
+    {
+      "name": "Mike Braun",
+      "role": "co",
+      "version": "cosponsor 2022-08-02"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-22T19:02:03.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117s4636is.txt",
+      "sha256": "12831aaca9fc4dbd2d93c1aa426a6f619951134b326c3de92024316088b1160e"
+    }
+  }
+}

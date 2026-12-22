@@ -1058,6 +1058,413 @@
           "sha256": "fa9a6a3ff43f10789ffb693e2cbc1da1a6862db36f40118af2fd54826117d6a8"
         }
       }
+    },
+    {
+      "id": "078e0cd677619d6ac25db74a1efa9f614ca21e8a34d71b041e4548b59d2bc887",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/5618",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5618-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-13",
+      "note": "co sponsor of US-HR-5618-2021 (cosponsor 2021-12-13): HR 5618 (117th Congress): Reimagining Asylum Processing Act of 2021.",
+      "subjects": [
+        "Gives adult asylum seekers the same processing and screening whether or not they came through an official crossing",
+        "Keeps credible fear screening but bars officers from applying the asylum bars at that stage",
+        "Stops old removal orders from being reinstated against people who say they want asylum or fear persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr5618ih.txt",
+          "sha256": "27ef4c37dc725d03c7626a4aa5133b21cc64be0460a0068493f9b112fe6b17d3"
+        }
+      }
+    },
+    {
+      "id": "cba420ee0b63c4dffd8873c9a4feabe9456e74b1fae8a7b2055491fa2ae919b7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6577",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6577-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-15",
+      "note": "co sponsor of US-HR-6577-2022 (cosponsor 2022-02-15): HR 6577 (117th Congress): Real Courts, Rule of Law Act of 2022.",
+      "subjects": [
+        "Creation of an independent immigration court system",
+        "including its judges",
+        "budget and procedures"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr6577ih.xml",
+          "sha256": "0714101acce658234ded854398a74e68467c29dd3db4fdb32fbc2ef535a0e656"
+        }
+      }
+    },
+    {
+      "id": "d79b22b9bf1458899ca5294a27d6b6243a0411a904a712b138d094d522ff0b1b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2760",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2760-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-20",
+      "note": "co sponsor of US-HR-2760-2023 (cosponsor 2023-04-20): HR 2760 (118th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Makes people who pass a credible fear interview a protected group who generally may not be detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2760ih.txt",
+          "sha256": "62aa1d1a5d074e286a8fb9a8658289c4c55b253a51f471173b5b0bb6dd1574d1"
+        }
+      }
+    },
+    {
+      "id": "f26325f3a986cf6aa97e25b8698ad8a24fa8d20f10681fb761323f2db3ec8de4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/541",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-541-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-14",
+      "note": "co sponsor of US-HR-541-2019 (cosponsor 2019-01-14): HR 541 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Delays illegal entry and reentry prosecutions of asylum seekers until their claims are finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:02:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr541ih.txt",
+          "sha256": "eef276a4a8957c3274bf6718bb8ab209fccac5a5c07b105a5da0b8bdef775690"
+        }
+      }
+    },
+    {
+      "id": "8c4f3d934f25bba7692e29b04b9ad22b47a4e853ab99a19eeb4dbe64768dd1fe",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/3923",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3923-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-11-27",
+      "note": "co sponsor of US-HR-3923-2017 (cosponsor 2018-11-27): HR 3923 (115th Congress): Dignity for Detained Immigrants Act of 2017.",
+      "subjects": [
+        "detention facility standards",
+        "oversight",
+        "custody hearings and alternatives to detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:23:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr3923ih.xml",
+          "sha256": "b1a16e51779d02bdea2259215272c4d7ae79b290394065246f43ee9c74e2fa5e"
+        }
+      }
+    },
+    {
+      "id": "ff3d5a58b4540e9f27846b6386fcece90d4fd31ca263e483e6ea13789efa6c35",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3524",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3524-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-27",
+      "note": "co sponsor of US-HR-3524-2019 (cosponsor 2019-06-27): HR 3524 (116th Congress): Northern Triangle and Border Stabilization Act.",
+      "subjects": [
+        "Forbids denying or restricting asylum seekers' access to ports of entry",
+        "Ends making people wait outside the country during their cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr3524ih.xml",
+          "sha256": "ee88aa21a49a4a82c22ed06add4b2c6adfe487b7d0b9ad9c82bec449f6d1c3d6"
+        }
+      }
+    },
+    {
+      "id": "89ff797df7e0a3c5f2ac3f837fd3216b51736986f60135823f324a88512c9bd8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/5383",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5383-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-12-10",
+      "note": "co sponsor of US-HR-5383-2019 (cosponsor 2019-12-10): HR 5383 (116th Congress): New Way Forward Act.",
+      "subjects": [
+        "Replaces mandatory detention, including during asylum screening, with custody review"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr5383ih.xml",
+          "sha256": "0356f1a48688384b35e65f344534016075d816cc29748c0f7e6018920c6863cb"
+        }
+      }
+    },
+    {
+      "id": "b03674c3275a0cc0d584644e202fbaf99cd8e2b806f269bc0d0e01ecb5d81ad4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/536",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-536-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-28",
+      "note": "co sponsor of US-HR-536-2021 (cosponsor 2021-01-28): HR 536 (117th Congress): New Way Forward Act.",
+      "subjects": [
+        "Replaces mandatory detention, including during asylum screening, with custody review"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr536ih.xml",
+          "sha256": "4fdf81ad363cbe5e8f08b8fea09ad853831bd326a33559dcd1545cd6e148e97c"
+        }
+      }
+    },
+    {
+      "id": "642ed3febbcda8547113119c224242fb251a568adf2f5be0fa205be76ca8a8cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1177",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1177-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-25",
+      "note": "co sponsor of US-HR-1177-2021 (cosponsor 2021-02-25): HR 1177 (117th Congress): U.S. Citizenship Act.",
+      "subjects": [
+        "Ends the one-year asylum filing deadline and lets people denied only for missing it reopen their claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr1177ih.xml",
+          "sha256": "aed9408940de41f6750cfbdc13ec2e31f892bbee94d41a39d2f72b9b88f01dfa"
+        }
+      }
+    },
+    {
+      "id": "4591951067b491195f62c0e56a1a38232c981f14406b7bf74f31e150d3804c56",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2374",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2374-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-29",
+      "note": "co sponsor of US-HR-2374-2023 (cosponsor 2023-03-29): HR 2374 (118th Congress): New Way Forward Act.",
+      "subjects": [
+        "immigration detention",
+        "arrests",
+        "criminal grounds for removal",
+        "local enforcement",
+        "repeal of migration crimes",
+        "reopening past cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2374ih.xml",
+          "sha256": "c020789e30c012c438b920733963b27138f2dca968f86811692ce661198824e5"
+        }
+      }
+    },
+    {
+      "id": "5d24e338c519d56ee04c8551d2fbd298b561af361ec973e8645b39644606065b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6397",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6397-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-03",
+      "note": "co sponsor of US-HR-6397-2025 (cosponsor 2025-12-03): HR 6397 (119th Congress): Dignity for Detained Immigrants Act.",
+      "subjects": [
+        "Ends mandatory detention during asylum screening but keeps the screening",
+        "Requires release of people a judge has granted relief, including asylum, while the order is on appeal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr6397ih.xml",
+          "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
+        }
+      }
+    },
+    {
+      "id": "f294f0c672aa0cd6e9ddfec5b5ba0cc56c15fdbe1330ea4467712d967894e831",
+      "kind": "own-words",
+      "url": "https://meng.house.gov/media-center/press-releases/meng-statement-on-voting-against-senate-s-border-spending-bill",
+      "date": "2019-06-28",
+      "date_precision": "day",
+      "passage": "My heart and head tells me that I cannot trust this Administration that has from day one instituted an anti-immigrant, anti-asylee, anti-family agenda.",
+      "note": "In a statement on voting against the Senate's border spending bill, she criticizes the administration's treatment of asylum seekers and families at the border and cites the Statue of Liberty inscription.",
+      "subjects": [
+        "general support for the right to asylum",
+        "treatment of asylum seekers at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:03.277Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0e766216c2b5d3031bc4f643fb809e4d330a5dd390e594f0b39c0a4fc919ac48",
+      "kind": "own-words",
+      "url": "https://espaillat.house.gov/media/press-releases/reps-espaillat-lee-torres-watson-coleman-aguilar-meng-decry-adoption-title-42",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "passage": "Title 42 prevents the ordinary operation of our asylum laws in the United States, and immigration and public health professionals have shown that the order does not function as a border management tool and was never really about public health but rather was cloaked in bigotry and hate.",
+      "note": "Joint statement from six House members including her, opposing an amendment that would extend Title 42 border expulsions and calling for asylum access to be fully restored. Issued by another member's office, in the names of all six.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border",
+        "restoring asylum access"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:03.277Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d73296e137692587cc11decb4df736b6560e1ee772c222f3c5068ef87c4ea3cd",
+      "kind": "own-words",
+      "url": "https://meng.house.gov/media-center/press-releases/meng-introduces-legislation-to-help-families-and-children-at-the-border",
+      "date": "2019-07-23",
+      "date_precision": "day",
+      "passage": "The Trump administration's lack of empathy and compassion for migrant families and children at the U.S.-Mexico border is heartbreaking and demands action by Congress,",
+      "note": "On introducing the Stop Cruelty to Migrant Children Act, she says those who come should be treated with dignity and that officials need resources while respecting dignity of those in care. The bill sets treatment standards, expands alternatives to detention, and keeps legal counsel and initial asylum case review for unaccompanied children.",
+      "subjects": [
+        "treatment of asylum seekers at the border",
+        "alternatives to detention",
+        "legal counsel for children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:03.277Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "89dde7b5a025db36ce62548b6e6f0be1d8a8c84d84e522e8e145c25edbb06c05",
+      "kind": "own-words",
+      "url": "https://meng.house.gov/media-center/press-releases/meng-issues-statement-supreme-court-allowing-president-trump-end",
+      "date": "2026-06-29",
+      "date_precision": "day",
+      "passage": "Haitians and Syrians fled violence, persecution, and terror to seek safety here. Forcing them back—especially as gang violence in Haiti escalates—could be a death sentence, especially for women and girls.",
+      "note": "Statement on a Supreme Court ruling allowing an end to temporary protections for Haitians and Syrians; says forcing people back to violence and persecution is wrong. About protected status, not asylum at the border directly.",
+      "subjects": [
+        "general support for protecting people fleeing persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:03.277Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b7754e8329ccfec42702761b975e4af940d97bab0578563c6447df756daf420",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "motion": "On Passage, H.R. 2 (border bill, 2023)",
+      "note": "Roll call 209: she voted no on passage of H.R. 2, a border bill that includes asylum changes. On the motion to recommit (roll 208) the clerk's record shows yea.",
+      "subjects": [
+        "border bill vote",
+        "asylum changes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T19:26:03.277Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1081,6 +1488,37 @@
       ],
       "found": 4,
       "at": "2026-10-30T23:51:33.714Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum access",
+        "Remain in Mexico",
+        "Title 42 expulsions",
+        "asylum bar",
+        "border bill votes",
+        "treatment of asylum seekers at the border",
+        "humanitarian parole",
+        "protections for people fleeing persecution"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Grace Meng\" asylum: mostly stories about a different person of the same name (wife of a former Interpol chief); a few of the member's own press releases",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming the member",
+        "search 3 Title 42 border: one joint statement from six House members including her (fetched)",
+        "search 4 border bill asylum 2024: only a roll-call page listing, no statement from her; nothing on the subject beyond that",
+        "search 5 immigration issues border: her own press releases and caucus releases (several fetched)",
+        "search 6 site search of her official site: returned no pages from her site; I read her press release pages directly instead",
+        "her official site press releases (meng.house.gov): read four releases, saved three",
+        "House Clerk roll call records for the 2023 border bill vote (fetched)",
+        "ontheissues.org: lead only, not cited",
+        "Ballotpedia: not reviewed",
+        "congress.gov: not reviewed"
+      ],
+      "found": 5,
+      "at": "2026-12-22T19:26:03.277Z",
       "by": "source-collector"
     }
   ]
