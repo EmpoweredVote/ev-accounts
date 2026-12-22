@@ -100,10 +100,12 @@ Then, for each change, ask before anything is coded again:
 | A ruling was edited or withdrawn | `where_used.py --records <jsonl> --ruling <id>`; `--changed` lists every ruling edited since a run |
 | A rung was reworded | `where_used.py --records <jsonl> --rung <n> --text "<today's wording>"` |
 | A model was retired | `where_used.py --records <jsonl> --model <name>` |
+| A NEW ruling, or the full list to read again after any change | `recheck.py` (below) |
 
 - "OLDER" means read the bill again, not that it is wrong. Any edit to a ruling makes a new version, a new example too.
 - Read the LIMITS lines. They count the decisions that name no rule. A new or wider ruling can also reach bills that never
-  cited it, and no record shows those. The live bill tables are not covered: there, use `checker.py reverse`.
+  cited it, and no record shows those. `where_used.py` does not cover the live bill tables; `recheck.py --tables` does, as far
+  as the rows name a ruling.
 - A changed answer still goes through the impact check ([rule-impact.md](rule-impact.md)).
 
 **The reader's record** (an option, off by default): `bill_readers.py prompts --with-record`, with `"reader_record": true` in
@@ -111,3 +113,39 @@ the run's `exam.json`. Each reader then also lists every change, every rule that
 neighbouring rungs do not fit, and the direction; `NO RULE` marks a change no rule covers. Without it those fields are
 "unknown". No gate reads the record, and its faults are printed (`READER RECORD ...`). It makes the prompt longer and could
 change answers, so no scored run may use it until a test of its own supports it.
+
+### 5a. The list to read again
+
+```
+python3 -I scripts/stage5/recheck.py --records <jsonl> --tables <stage5> --out <new tsv> \
+  --ruling <id> | --changed | --new <draft file> [--id <id>] | --rung <n> --text "<new wording>" | --model <new name>
+```
+
+- **New ruling:** decisions that cite a ruling in its `nearest` list, that are on a bill it names, or that name no rule. So
+  fill `nearest` with care: a decision that rests on a rule missing there is not found.
+- **Rung:** decisions on it and on the rungs beside it. **New model:** every decision another model made.
+- **Live tables:** a row counts only when it names the ruling's full id. Most rows name none; the tool prints how many. Never
+  read the list as complete.
+- `checker.py reverse` already reopens rows the checker settled when a ruling's example bills turn against them. Use it for
+  that. It does not see new wording, a reworded rung or a new model.
+- Nothing is erased. Read the bills, then add the new run with `build_record.py`: it marks each old record replaced.
+
+### 5b. The permanent set: what did the change do?
+
+`core_set.py` reads the same known bills before and after a change. Its data stays in the research folder.
+
+```
+python3 -I scripts/stage5/core_set.py prepare --size CORE --set … --key … --reasons … --map … --profile … --pre … \
+  --opus <id> --sonnet <id> --out <new folder>          # no model runs; prints the token estimate
+python3 -I scripts/stage5/core_set.py compare --base <run> --new <run> --set … --reasons …
+```
+
+- It shows **change, not accuracy**: the bills have been seen. Never quote it as a success rate. It prints none.
+- Run it from a checkout with `node_modules`; without it, marks in PDF bills that have no saved marks file are not read.
+- CORE (39 bills) for a rule or prompt change; FULL for a new model. Change one thing at a time.
+- `core-reasons.jsonl` and `map.json` hold the answers. `prepare` refuses when a word of theirs is in a prompt.
+
+**Hiding a bill whole** (an option, off by default; `_hide.py`): `--hide-whole --twins <json>` with `--leave-out`, or
+`"hide_whole_example": true` in `exam.json`. The usual way leaves "[a bill]" beside the rule's answer, which hints at it. This
+way cuts the example of the bill and its twins. A line it cannot cut cleanly is dropped and listed in `leave-out.json`. A
+rule that names only the bill is dropped, as before. Use it for any run on bills that a ruling names.

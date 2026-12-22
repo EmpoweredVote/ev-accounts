@@ -38,6 +38,8 @@ decide   For every bill flagged in --table (a flag about an earlier version, per
          Reader's record (an option, off by default; _reader_record.py): when the prompts asked for it, each fault in a
          returned record is printed and kept in `record_faults`. No gate reads it. Prompts and exam.json that disagree on
          the option stop the command. `replay prepare` and `canary add` take --with-record; the exam they lead to says so.
+         They also take --hide-whole [--twins <json>] (off by default; _hide.py): the example that names the bill or a
+         twin is cut from the rules whole, instead of showing "[a bill]" beside its answer.
          Text fault (ruling gun-policy.s5-unshown-change-prior-law): a bill for which `bill_readers.py prompts` wrote
          <dir>/<bill>/text-fault.json instead of reader prompts is held at G0, kind text-fault, with its reason ("cannot
          read the change: ..."), whatever reader files the folder holds; apply files it as a fault; the panel never
@@ -61,7 +63,7 @@ reverse  G1 again on every row settled by the checker in the topic's stage5 tabl
 import functools, glob, hashlib, json, os, re, shutil, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import bill_readers as br, bill_table, rule_impact as ri, _precedent, _models, _reader_record as rr
+import bill_readers as br, bill_table, rule_impact as ri, _precedent, _models, _hide, _reader_record as rr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'checker.py decide|apply|reverse|third|panel|spot|canary|replay (see the file header)'
@@ -267,6 +269,7 @@ def decide():
     if opt('--bills'): only = set(open(opt('--bills')).read().split()); flagged = [b for b in flagged if b in only]
     _models.check_readers(D, flagged)
     with_record = rr.check_prompts(D, flagged)   # the readers were asked for their record, and the exam says so
+    if leave: _hide.check(D, flagged)   # and how the bill was hidden in its rules ("[a bill]", or the whole example cut)
     old = read_decisions(D)
     base_rows, findings, index, key = ri.load_rows(S5), None, None, None
     out, asked, third_tokens, verdict_panel = {}, 0, 0, None
@@ -1997,7 +2000,7 @@ def canary():
         print(f'{len(pick)} canary bill(s) for {live} live bill(s): readers ~{len(pick) * READER_TOKENS:,} tokens, third model up to {len(pick) * THIRD_TOKENS:,}')
         replay_prepare(prof, rungs, C, {b: tr[b] for b in pick}, os.path.abspath(opt('--pre', required=True, usage=USAGE)), canary=True)
         mode = independence(prof); cm = claude_model(opt('--model')) if mode == 'claude-only' else _or().MODEL
-        json.dump({'kind': 'canary', 'model': cm, 'independence': mode, 'seed': seed, 'bills': pick, **_models.exam_fields(), **rr.exam_fields(os.path.join(C, 'run'))}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
+        json.dump({'kind': 'canary', 'model': cm, 'independence': mode, 'seed': seed, 'bills': pick, **_models.exam_fields(), **rr.exam_fields(os.path.join(C, 'run')), **_hide.exam_fields(os.path.join(C, 'run'))}, open(os.path.join(C, 'exam.json'), 'w'), indent=1)
         live_rows = {b: r for b, (r, _) in ri.load_rows(prof['stage5'].rstrip('/')).items()}
         canary_tamper(C, live_rows); return
     if sub == 'decide':
@@ -2115,6 +2118,18 @@ def truth_rows(path):
     return {r['bill'].strip(): r for r in csv.DictReader(open(path), delimiter='\t')}
 
 
+def replay_twins(S5, X, truth, store):
+    """<X>/twins.json for --hide-whole: each bill's twins among the replay's bills and the bills its rules name (the same
+    text and change marks, audit_twins), and the pairs of a given --twins file (near-identical texts a person listed)."""
+    given = json.load(open(opt(_hide.TWINS))) if opt(_hide.TWINS) else {}
+    named = set(re.findall(r'\b[A-Z]{2}-[A-Z]+(?:\d+-)?-?\d+-\d{4}\b', open(os.path.join(S5, 'coder-rulings.md')).read()))
+    same = audit_twins(sorted(set(truth) | named), store, opt('--saved-root'))
+    tw = {b: sorted({*given.get(b, []), *same.get(b, [])} - {b}) for b in sorted(truth)}
+    f = os.path.join(X, 'twins.json'); json.dump(tw, open(f, 'w'), indent=1)
+    print(f'twins to hide with the bill: {sum(map(bool, tw.values()))} of {len(tw)} bill(s) have one' + ('' if given else ' (same text only: no --twins file)'))
+    return f
+
+
 def replay_prepare(prof, rungs, X, truth, pre, canary=False):
     import random, shutil
     S5 = prof['stage5'].rstrip('/'); topic = prof['topic_key']; store = opt('--store', bill_table.STORE)
@@ -2135,6 +2150,7 @@ def replay_prepare(prof, rungs, X, truth, pre, canary=False):
         json.dump({'topic_key': topic, 'bills': rows}, open(os.path.join(X, 'tables', f'bill-table-{xx}.json'), 'w'), indent=1, ensure_ascii=False)
     if missing: die(f'{len(missing)} truth bill(s) have no pre-stop-1 row, e.g. {missing[0]}')
     extra = [x for k in ('--ds', '--dates', '--saved-root') if opt(k) for x in (k, opt(k))] + [x for x in (rr.FLAG,) if x in sys.argv]
+    if _hide.on(os.path.join(X, 'run')): extra += [_hide.FLAG, _hide.TWINS, replay_twins(S5, X, truth, store)]
     reuse = '--reuse-prompts' in sys.argv; reused = []
     def one(b):   # each bill writes only its own folder; several run at once (one at a time took ~87 s a bill)
         xx = truth[b]['unit'].strip()
@@ -2251,7 +2267,7 @@ def replay_exam(prof, X, truth):
           'g2_premeasure_share': round(always / len(pre), 4) if pre else 0, 'examined': len(truth),
           'pilot': open(os.path.join(X, 'pilot.txt')).read().split(), 'inputs': replay_inputs(prof, X),
           'tuning': sorted(open(os.path.join(X, 'bakeoff', 'bills.txt')).read().split()) if os.path.exists(os.path.join(X, 'bakeoff', 'bills.txt')) else [],
-          **rr.exam_fields(os.path.join(X, 'run'))}
+          **rr.exam_fields(os.path.join(X, 'run')), **_hide.exam_fields(os.path.join(X, 'run'))}
     json.dump(ex, open(p, 'w'), indent=1); os.chmod(p, 0o444)
     print(f'wrote {p}: bar {BAR}, {len(truth)} examined, model {ex["model"]}')
 

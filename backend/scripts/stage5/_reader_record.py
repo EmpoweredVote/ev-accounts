@@ -61,21 +61,21 @@ def _exams(path):
         d = os.path.dirname(d)
 
 
-def recorded(path):
-    """(on, the exam that says so or the nearest exam or None)."""
+def recorded(path, key=KEY):
+    """(on, the exam that says so or the nearest exam or None). _hide.py asks for its own key."""
     first = None
     for f, ex in _exams(path):
         first = first or f
-        if isinstance(ex, dict) and KEY in ex:
-            if not isinstance(ex[KEY], bool): refuse(f'{f}: "{KEY}" must be true or false, not {json.dumps(ex[KEY])[:80]}. Nothing run.')
-            return ex[KEY], f
+        if isinstance(ex, dict) and key in ex:
+            if not isinstance(ex[key], bool): refuse(f'{f}: "{key}" must be true or false, not {json.dumps(ex[key])[:80]}. Nothing run.')
+            return ex[key], f
     return False, first
 
 
-def setting(path, flag=None):
-    flag = FLAG in sys.argv if flag is None else flag
-    on, f = recorded(path)
-    if flag and not on and f: refuse(f'{FLAG}: {f} does not say "{KEY}": true. The exam must record what the readers are asked: write it there first, or drop the flag. Nothing written.')
+def setting(path, flag=None, key=KEY, name=FLAG):
+    flag = name in sys.argv if flag is None else flag
+    on, f = recorded(path, key)
+    if flag and not on and f: refuse(f'{name}: {f} does not say "{key}": true. The exam must record what the readers are asked: write it there first, or drop the flag. Nothing written.')
     return on or flag
 
 
