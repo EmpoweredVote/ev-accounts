@@ -101,7 +101,9 @@ her position on abortion, even if she can't change the laws on that."* Memo:
   reason not to. Named exclusions: judges keep the judicial topics only and judicial topics stay
   judge-only; **school boards keep the school topics only** (the 2026-09-24 rung-by-rung school ruling
   stands, for now); local-only topics ("your community") are not asked of federal or state officials
-  until their question text reads at every level. Recorded in `compass_topic_roles` (CA_0302).
+  until their question text reads at every level. Recorded in `compass_topic_roles` (CA_0302). "Local" says where
+  evidence is expected, not who is placed (ruling 2026-12-22, `process.local-topics-place-everyone`): once the draft
+  question reads at every level, list the topic in `DRAFT_EXTRA_LEVELS` and place everyone in the draft season.
 - **What evidence can seat a chair** — still a per-rung question. **A record needs a lever**: a rung no
   officeholder at this level can act on cannot be evidenced at this level by a record. **The person's
   own words can** (codebook V2 "No-lever level"). `compass_topic_roles.evidence_basis` marks a
@@ -114,7 +116,8 @@ her position on abortion, even if she can't change the laws on that."* Memo:
   never covers it; own-words rows go to review until that stratum has its own blind gold. **Passed for
   `voting-rights`** (Season 3, 2026-10-31: blind check run 4, 35 of 35 against a pre-set 34; `.claude/skills/
   season-topic-prep/RULINGS.md` "Own-words seats: the hold ends after a blind check"), and for **`gun-policy`**
-  (Season 3, 2026-11-04: blind check run 1, 24 of 24 against a pre-set 23), so their own-words seats are approved
+  (Season 3, 2026-11-04: blind check run 1, 24 of 24 against a pre-set 23), and for the topics listed in
+  `stage5.own-words-hold` (`ranked-choice-voting`, `homelessness-response`), so their own-words seats are approved
   like any other row. Every other topic keeps the hold until its own blind check passes.
 - The election-cycle rule for statements (codebook V5, Q4) applies unchanged.
 - **What a voter sees is decided by the lenses, not by `compass_topic_roles`.** The essentials compass
