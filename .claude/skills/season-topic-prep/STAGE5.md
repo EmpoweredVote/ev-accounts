@@ -306,6 +306,14 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   said they carried it (#1289). Check the journal for the version and for separate votes on the topic part
   (W3-R25). A House-added part was never in the Senate-passed or as-introduced version, so its sponsors did not
   sponsor it.
+- **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
+  took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
+  clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
+- **Prove an act with the official record.** News only locates an act or names a person. For a council, look for its
+  minutes by meeting date before searching member by member, and note for each vote: own item or consent list, own
+  motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
+  the news gave 7-2, an amendment vote; passage was 8-1). For a signature, pair the state's status page with a page
+  that names the governor. If the official site refuses, stop there and say so in the entry.
 - **Linking votes.** A concurrence motion is not an amendment vote. On a same-day failed-then-passed roll call, take
   the later one. A cross-chamber sponsor fallback needs the printed first name to agree. Skip a vote taken before
   the topic's text existed.
