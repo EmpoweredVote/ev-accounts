@@ -104,6 +104,7 @@ import { withOtrTranscripts } from '../src/lib/otrTranscript.js';
 import { createLegiscanRecordFetcher, withLegiscanRecords } from '../src/lib/legiscanEvidence.js';
 import { loadGovernorTerms } from '../src/lib/governorTerms.js';
 import { loadMemberIds, MN_LRL } from '../src/lib/memberIds.js';
+import { readOfficialRecords } from '../src/lib/officialRecordPages.js';
 import { legiscanQuery } from '../src/lib/legiscan/client.js';
 import {
   buildEvidenceRowsForInsert,
@@ -551,6 +552,12 @@ try {
   const manifest = JSON.parse(readFileSync(join(DIR, 'sources.json'), 'utf8')) as { sources?: { url: string; source_kind?: string }[] };
   for (const src of manifest.sources ?? []) if (src.source_kind === 'own-site') ownSiteUrls.add(src.url);
 } catch { /* no manifest: nothing is waived */ }
+// Saved official vote and sponsor lists (src/lib/officialRecordEvidence.ts): --official-records <file>, or
+// <dir>/official-records.json. Saved pages only, never the live site. With no file, every official line is refused.
+const officialArg = process.argv.indexOf('--official-records');
+const officialPath = officialArg !== -1 ? process.argv[officialArg + 1] : join(DIR, 'official-records.json');
+if (officialArg !== -1 && (!officialPath || !existsSync(officialPath))) { console.error(`ERROR: --official-records file not found: ${officialPath}`); process.exit(2); }
+const officialRecords = existsSync(officialPath) ? await readOfficialRecords(officialPath) : null;
 const { pushable, needsReResearch } = await verifyEvidence({
   stanceRows,
   evidenceRows,
@@ -560,6 +567,7 @@ const { pushable, needsReResearch } = await verifyEvidence({
   ownSiteUrls,
   // Minnesota Revisor author lists: attribution by the member link (ruling 2026-11-19).
   memberLinkCheck: createRevisorAuthorCheck(),
+  officialRecords,
 });
 
 const failedUrls = (row: VerifiedRow) => row.failedSources.map((s) => s.url);

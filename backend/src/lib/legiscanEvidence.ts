@@ -307,7 +307,7 @@ function personFit(p: Json, fullName: string, lastName: string): 0 | 1 | 2 {
  * Does this person of the record fit the politician? `all` is every person the record lists beside them (a bill's
  * sponsors, a roll call's voters): a middle-name fit counts only when it is the one fit of that surname there.
  */
-function fitsAmong(p: Json, all: Json[], fullName: string, lastName: string): boolean {
+export function fitsAmong(p: Json, all: Json[], fullName: string, lastName: string): boolean {
   const fit = personFit(p, fullName, lastName);
   if (fit !== 1) return fit === 2;
   return all.filter((o) => personFit(o, fullName, lastName) > 0).length === 1;

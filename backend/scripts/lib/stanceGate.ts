@@ -27,6 +27,7 @@ import { BLANK_REASONS } from '../../src/lib/blankReasons.js';
 import { namesPartyTagOrColour } from '../../src/lib/partyLabels.js';
 import { isRollCallXmlUrl, parseRollCallLine } from '../../src/lib/rollCallEvidence.js';
 import { isLegiscanUrl, parseLegiscanLine } from '../../src/lib/legiscanEvidence.js';
+import { isOfficialHost, parseOfficialLine } from '../../src/lib/officialRecordEvidence.js';
 import { isIgaRollCallUrl, parseIgaRollCallLine } from '../../src/lib/igaRollCallEvidence.js';
 import { isMaRollCallUrl, parseMaRollCallLine } from '../../src/lib/maRollCallEvidence.js';
 import { isStateRollCallUrl, parseStateRollCallLine } from '../../src/lib/stateRollCallEvidence.js';
@@ -180,6 +181,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // Maine's bill texts head the bill "Legislative Document No. 1103" (me-01, 2026-12-01: a sponsorship cited on the
   // bill as printed, the only page that names its sponsors). Folds to "ld1103" through SPELLED_OUT.
   /\bLegislative Document No\.\s?\d{1,4}\b/,
+  // Massachusetts dockets, spelled out only: a bare "HD 815" is also a House district. Folds to "hd815" / "sd391".
+  /\b(?:House|Senate) Docket No\.\s?\d{1,5}\b/,
   /\bSJR\s?\d+\b/,
   // Ohio (oh-01, 2026-11-06): the official texts head a bill "Sub. S. J. R. No. 10", "H. C. R. No. 18" and, on enrolled
   // copies, "(Substitute House Bill Number 458)" / "(Substitute Senate Joint Resolution Number 10)"; coders write the
@@ -269,7 +272,7 @@ export function extractInstrumentIdentifiers(text: string): string[] {
 const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
   [/^senateresolution/, 'sr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
-  [/^legislativedocumentno/, 'ld'],
+  [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'],
 ];
 
 /**
@@ -358,6 +361,8 @@ export function checkStanceRow(
       // A canonical roll-call or LegiScan line is checked field by field by the verifier, not by length.
       if (isRollCallXmlUrl(url) && parseRollCallLine(e.snippet)) continue;
       if (isLegiscanUrl(url) && parseLegiscanLine(e.snippet)) continue;
+      // A saved official vote or sponsor list (officialRecordEvidence.ts): the verifier refuses it without the page.
+      if (isOfficialHost(url) && parseOfficialLine(e.snippet)) continue;
       if (isIgaRollCallUrl(url) && parseIgaRollCallLine(e.snippet)) continue;
       if (isMaRollCallUrl(url) && parseMaRollCallLine(e.snippet)) continue;
       // A legislature's own roll-call page (le.utah.gov svotes.jsp; stateRollCallEvidence.ts), Open States runs.
@@ -436,8 +441,13 @@ export function checkStanceRow(
     // South Carolina (2026-11-14): a coder's "HB 3594" is "hb3594" but the LegiScan line prints "H3594" ("h3594").
     // Same bill, so the House/Senate "B" is dropped on both sides before comparing (as strangeBills does).
     const loose = (t: string) => t.replace(/^([hs])b(?=\d)/, '$1');
+    // An official record line names its bill in a field of its own ("H179" in Idaho, "HD815" in Massachusetts).
+    const lineBill = (e: EvidenceRow): string[] => {
+      const line = isOfficialHost(e.source_url.trim()) ? parseOfficialLine(e.snippet) : null;
+      return line ? [line.bill] : [];
+    };
     const snippetIdentifierSet = new Set(
-      citedEvidence.flatMap((e) => [...extractInstrumentIdentifiers(e.snippet), ...officialBillPageIdentifiers(e.source_url)]
+      citedEvidence.flatMap((e) => [...extractInstrumentIdentifiers(e.snippet), ...officialBillPageIdentifiers(e.source_url), ...lineBill(e)]
         .map((x) => loose(canonicalizeInstrumentId(x)))),
     );
     for (const id of identifiers) {
