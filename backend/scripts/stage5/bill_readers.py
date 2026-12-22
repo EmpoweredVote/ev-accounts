@@ -5,6 +5,7 @@ by two separate Opus agents instead of stopping the run for Chris (stop 1). They
 usage: python3 -I scripts/stage5/bill_readers.py prompts   --profile <json> --table <bill-table-xx.json> --out <dir>
                                                            [--store <dir>] [--state xx] [--worktree <dir>]
                                                            [--ds <dir>] [--dates <tsv>] [--with-record]
+                                                           [--leave-out <bill> [--hide-whole --twins <json>]]
        python3 -I scripts/stage5/bill_readers.py calibrate --truth <tsv> --dir <dir> (--profile <json> | --rungs <n>)
 
 prompts    for every bill still flagged in the table, writes <out>/<bill>/reader-1.md and reader-2.md from
@@ -78,6 +79,8 @@ settle     RETIRED (decision checker spec 2026-12-16 §4.5): exit 2, nothing wri
            Reader 2's prompt is reader 1's re-ordered: the bill before the rulings, the rulings reversed (stability).
            `prompts --leave-out <bill>` (the replay): only that bill, its own state section left out, a rulings line
            naming only it dropped, one naming it among others blanked; <out>/<bill>/leave-out.json says which.
+           With --hide-whole --twins <json>, or "hide_whole_example": true in the exam.json at or above --out (off by
+           default; _hide.py), such a line loses the whole example instead, the bill's twins too, and shows no "[a bill]".
            --with-record, or "reader_record": true in the exam.json at or above --out (off by default; _reader_record.py,
            templates/stage5-bill-reader-record.md): each reader also returns `record`, every change with every rule that
            fits it, which one decides, the neighbouring rungs and the direction. Off: the prompts are byte for byte what
@@ -104,7 +107,7 @@ calibrate  The answers allowed are rung 1..rung <n>, n the ladder length from --
 import csv, glob, html, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import bill_table, _reader_record as rr
+import bill_table, _hide, _reader_record as rr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USAGE = 'bill_readers.py prompts|settle|calibrate (see the file header)'
@@ -1485,10 +1488,14 @@ def prompts():
     mine = '{federal}' if xx == 'us' else f'state:{xx}'
     secs = [s for s in re.split(r'(?m)^(?=## )', open(sheet).read()) if s.startswith('## ') and ('{all}' in s.splitlines()[0] or mine in s.splitlines()[0])]
     flagged = sorted(b for b, r in table['bills'].items() if (r.get('flag') or '').strip())
+    hidden = None
     lo = opt('--leave-out')   # decision checker spec §5.1: one bill, its own state section and sole lines left out
     if lo:
         if lo not in flagged: die(f'--leave-out {lo}: not a flagged bill of {opt("--table")}. Nothing written.')
-        flagged = [lo]; secs, lo_rec = leave_out(secs, lo, mine)
+        flagged = [lo]; cut_whole = _hide.on(out); twins = _hide.twins_of(opt(_hide.TWINS), lo) if cut_whole else []
+        secs, lo_rec = _hide.leave_out(secs, lo, mine, twins) if cut_whole else leave_out(secs, lo, mine)
+        hidden = cut_whole and [lo, *twins]
+    elif _hide.FLAG in sys.argv: die(f'{_hide.FLAG} is a way to hide one bill: it needs --leave-out <bill>. Nothing written.')
     runner = [b for b in flagged if for_the_runner(table['bills'][b])]
     flagged = [b for b in flagged if b not in runner]
     gone = [b for b in flagged if b not in paths]
@@ -1539,6 +1546,7 @@ def prompts():
         # the bill may be named only in its own section (id, title, text, the file to write): render without those
         rest = fill(T, {**vals, 'BILL_ID': '', 'TITLE': '', 'OFFICIAL_TITLE': '', 'ACT_DATE': '', 'TEXT': '', 'FULL_KIND': '', 'FULL': '', 'CITED': '', 'OUT': ''})
         if pat.search(rest): faults.append(f'{b}: the bill is still named outside its own section ("{pat.search(rest).group(0)}")')
+        if hidden and (seen := _hide.left(vals['RULINGS'] + '\n' + r2, hidden[0], hidden[1:])): faults.append(f'{b}: hidden whole, but the rules still show {", ".join(sorted(set(seen)))}')
         # the template is ours and names no one: only what was filled in can hold a person (replay 2026-12-16: a
         # surname-only member "Read" matched the heading "# Read one bill" and refused MS-HB-786-2016)
         filled = {1: list(vals.values()), 2: [*vals.values(), r2]}

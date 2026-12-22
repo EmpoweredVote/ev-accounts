@@ -1,6 +1,7 @@
 """Checks for the Stage 5 Python batch tools, on small made-up batches in a temporary folder. Each check pins one rule;
 a tool is run as a subprocess, the way a batch runs it.
-python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder; point it at a tampered copy to watch
+python3 -I scripts/stage5/check_tools.py [--jobs <n>] [--tools <dir>]   (--jobs: processes side by side, by default half the
+cores, at most 8. --tools: default: this folder; point it at a tampered copy to watch
 a check fail, and keep that copy inside a worktree of the repo: some checks read repo files, such as the reader prompt,
 and fail in a copy outside it for that reason alone). Exit 1 when any check fails. Needs no database, network or
 node_modules."""
@@ -13100,6 +13101,212 @@ def where_used_finds_a_known_decision_and_says_how_many_name_no_rule(t):
         p = ask(*x); assert p.returncode == 2 and 'NOT KNOWN' in p.stdout, (x, p.stdout)
 
 
+# ---- a bill hidden whole, the permanent set and the list to read again (2026-12-22, trail D133, D135) ----
+
+HW_SHEET = ('## General {all}\n\n- [g.one] A wait is rung 3 (rung 3: XX-SB-915-2025, XX-HB-7-2024; rung 4: XX-HB-3-2024). A study is not.\n'
+            '- [g.two] A fee cut makes it easier: rung 4, even when tests stay (SB 915: \'may\' becomes \'shall\'). It is so (XX-HB-3-2024).\n'
+            '- [g.three] A type ban stands (XX-HB-3-2024). The sponsors of HB12/SB915-2023/2024 stay; those bills keep rung 4. Nothing else moves.\n'
+            '- [g.sole] Only this kind (XX-SB-915-2023, HB 12): SOLE.\n- [g.none] A plain rule: NONE (XX-HB-3-2024).\n')
+
+
+def hide_module():
+    sys.path.insert(0, TOOLS); import importlib; importlib.reload(importlib.import_module('_reader_record')); m = importlib.reload(importlib.import_module('_hide')); sys.path.remove(TOOLS)
+    return m
+
+
+@check
+def hide_whole_cuts_the_example_of_the_bill_and_its_twin(t):
+    """The bracket clause, the bracket or the sentence that holds the bill or its twin goes, with every form of the name
+    ("HB12/SB915"); no "[a bill]" is left, the rest of the rule is word for word, and the record says what was cut."""
+    h = hide_module(); secs, rec = h.leave_out([HW_SHEET], 'XX-SB-915-2025', 'state:xx', ['XX-HB-12-2025']); out = '\n'.join(secs)
+    for want in ('- [g.one] A wait is rung 3 (rung 4: XX-HB-3-2024). A study is not.\n', '- [g.two] A fee cut makes it easier: rung 4, even when tests stay. It is so (XX-HB-3-2024).\n',
+                 '- [g.three] A type ban stands (XX-HB-3-2024). Nothing else moves.\n', '- [g.none] A plain rule: NONE (XX-HB-3-2024).'): assert want in out, (want, out)
+    for gone in ('[a bill]', '915', 'HB12', 'HB 12', 'SOLE', '()', 'keep rung 4'): assert gone not in out, gone
+    assert rec['hiding'] == 'whole' and len(rec['redacted_lines']) == len(rec['cut_to']) == 3 and len(rec['dropped_lines']) == 1 and rec['not_cut_cleanly'] == [] and rec['stratum'] == 'shared', rec
+    assert h.left(out, 'XX-SB-915-2025', ['XX-HB-12-2025']) == [] and h.left('x HB 12', 'XX-SB-915-2025', ['XX-HB-12-2025']) == ['HB 12'] and h.left('[a bill]', 'XX-SB-915-2025', []) == ['[a bill]']
+    one, r1 = h.leave_out([HW_SHEET], 'XX-SB-915-2025', 'state:xx', []); assert 'SOLE' in '\n'.join(one), 'HB 12 is another bill when nobody named it a twin'
+
+
+@check
+def hide_whole_drops_and_records_a_line_it_cannot_cut_cleanly(t):
+    """A name in the rule's own sentence, a next sentence or a phrase that points back at the bill, a bare number, and
+    brackets that do not pair: the line goes whole, with its reason, and never stays with a hint."""
+    h = hide_module()
+    for line, why in (('**SB 915 and XX-HB-3-2024 are rung 3.** Others are not.', 'the rule itself'), ('A rule holds (XX-HB-3-2024). SB 915 is rung 3. It keeps the test.', 'points back'),
+                      ('A rule holds for that bill too (SB 915; XX-HB-3-2024).', 'still points at it'), ('A rule holds (SB 915; XX-HB-3-2024). Numbers 914 and 915 are rung 4.', 'bare number'),
+                      ('A rule (holds for SB 915 and XX-HB-3-2024.', 'do not pair'), ('The rung 3 bills are: (SB 915). XX-HB-3-2024 is not.', 'not a whole sentence')):
+        secs, rec = h.leave_out([f'## G {{all}}\n\n- [g.x] {line}\n- [g.y] KEPT.\n'], 'XX-SB-915-2025', 'state:xx', []); out = '\n'.join(secs)
+        assert 'g.x' not in out and 'KEPT' in out and len(rec['not_cut_cleanly']) == 1 and why in rec['not_cut_cleanly'][0]['why'], (line, rec['not_cut_cleanly'], out)
+        assert rec['dropped_lines'] == [rec['not_cut_cleanly'][0]['line']] and rec['stratum'] == 'shared'
+
+
+def hw_sheet(t):
+    f = f'{t}/research/stage5/coder-rulings.md'; s = open(f).read(); a = '- [g.fees] A fee waiver alone is direction only.\n'; assert a in s
+    open(f, 'w').write(s.replace(a, a + '- [g.wait] A wait is rung 3 (XX-HB-2-2025, XX-HB-8-2024; XX-HB-9-2023). A study is not.\n- [g.far] A far rule (XX-HB-8-2024).\n'))
+
+
+@check
+def hide_whole_is_off_by_default_and_reaches_both_prompts_when_on(t):
+    """Off: "[a bill]" stands in the rule and the record names no hiding, as before. On: neither prompt shows the bill, its
+    twin or the marker. The option needs its twins file and one hidden bill, and an exam that says so."""
+    os.makedirs(t); P, S, S5, T, R = readers_fixture(t); hw_sheet(t); B = 'XX-HB-2-2025'; tw = f'{t}/tw.json'; json.dump({B: ['XX-HB-8-2024']}, open(tw, 'w'))
+    go = lambda D, *x: rr_prompts(P, S, T, D, '--leave-out', B, *x)
+    assert go(f'{t}/off').returncode == 0
+    for n in (1, 2): assert '- [g.wait] A wait is rung 3 ([a bill], XX-HB-8-2024; XX-HB-9-2023). A study is not.' in rr_md(f'{t}/off', n), n
+    assert set(json.load(open(f'{t}/off/{B}/leave-out.json'))) == {'bill', 'state_section_dropped', 'dropped_lines', 'redacted_lines', 'stratum'}
+    p = go(f'{t}/on', '--hide-whole', '--twins', tw); assert p.returncode == 0, p.stderr
+    for n in (1, 2):
+        md = rr_md(f'{t}/on', n); assert '- [g.wait] A wait is rung 3 (XX-HB-9-2023). A study is not.' in md and '[a bill]' not in md and 'XX-HB-8-2024' not in md and '[g.far]' not in md, md
+    for x, why in (((), 'needs --twins'), (('--twins', f'{t}/no.json'), 'does not read')):
+        p = go(f'{t}/z', '--hide-whole', *x); assert p.returncode == 2 and why in p.stderr and not os.path.exists(f'{t}/z'), p.stderr
+    json.dump({'XX-HB-1-2025': []}, open(tw, 'w')); p = go(f'{t}/z', '--hide-whole', '--twins', tw); assert p.returncode == 2 and f'does not name {B}' in p.stderr, p.stderr
+    p = rr_prompts(P, S, T, f'{t}/z', '--hide-whole'); assert p.returncode == 2 and 'needs --leave-out' in p.stderr, p.stderr
+    json.dump({B: []}, open(tw, 'w')); os.makedirs(f'{t}/e/run'); json.dump({'a': 1}, open(f'{t}/e/exam.json', 'w'))
+    p = go(f'{t}/e/run', '--hide-whole', '--twins', tw); assert p.returncode == 2 and '"hide_whole_example": true' in p.stderr, p.stderr
+    json.dump({'hide_whole_example': True}, open(f'{t}/e/exam.json', 'w')); p = go(f'{t}/e/run', '--twins', tw); assert p.returncode == 0 and '[a bill]' not in rr_md(f'{t}/e/run', 1), p.stderr
+
+
+@check
+def hide_whole_setting_stands_in_the_replay_exam_and_decide_checks_it(t):
+    """`replay prepare --hide-whole` finds same-text twins itself; the exam says so; an exam and prompts that disagree,
+    and a run with both ways of hiding, stop decide. Without the option the exam does not name it."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t); hw_sheet(t); B = 'XX-HB-2-2025'; X = f'{t}/replay'
+    ins = f'{S}/instruments/state-xx/'; d = json.load(open(f'{ins}{B}.json')); d.update(bill_key='XX-HB-8-2024'); json.dump(d, open(f'{ins}XX-HB-8-2024.json', 'w'))
+    assert replay(t, P, S, pre, truth, 'prepare').returncode == 0 and '[a bill]' in open(f'{X}/run/{B}/reader-1.md').read() and not os.path.exists(f'{X}/twins.json')
+    replay(t, P, S, pre, truth, 'exam', ok=True); assert 'hide_whole_example' not in json.load(open(f'{X}/exam.json')); shutil.rmtree(X)
+    p = replay(t, P, S, pre, truth, 'prepare', '--hide-whole'); assert p.returncode == 0, p.stderr
+    assert json.load(open(f'{X}/twins.json'))[B] == ['XX-HB-8-2024'], open(f'{X}/twins.json').read(); assert 'XX-HB-8-2024' not in open(f'{X}/run/{B}/reader-1.md').read()
+    replay(t, P, S, pre, truth, 'exam', ok=True); E = f'{X}/exam.json'; ex = json.load(open(E)); assert ex['hide_whole_example'] is True; os.chmod(E, 0o644)
+    dec = lambda: run('checker.py', 'decide', '--profile', P, '--table', f'{X}/tables/bill-table-xx.json', '--dir', f'{X}/run', '--store', S, '--rulings', RD, '--leave-out', '--row-dir', f'{X}/rows', '--no-third', '--model', ex['model'], ok=False)
+    p = dec(); assert 'hidden' not in p.stderr, p.stderr
+    json.dump({**ex, 'hide_whole_example': False}, open(E, 'w')); p = dec(); assert p.returncode == 2 and 'were hidden whole' in p.stderr, p.stderr
+    json.dump(ex, open(E, 'w')); f = f'{X}/run/{B}/leave-out.json'; r = json.load(open(f)); r.pop('hiding'); json.dump(r, open(f, 'w')); p = dec(); assert p.returncode == 2 and 'one way to hide' in p.stderr, p.stderr
+
+
+CS = {'XX-HB-2-2025': ('CORE', 'rung 3', 'past', 'no-rung'), 'XX-HB-6-2025': ('FULL', 'rung 3', 'right', '')}
+CS_WHY = 'The bill puts a wait of three days before each sale, and no words on the page make that wait smaller.'
+
+
+def cs_reason(b, **kw): return {'bill': b, 'packet': 'P01', 'expected': 'rung 3', 'key_answer': 'rung 3', 'blind_answers': ['rung 3'], 'needs_rules_not_filed': [], 'needs_rule_that_names_the_bill': [], 'past_mistake': True,
+                                'reason': CS_WHY, 'why_not_others': 'No.', 'weak_point': 'None.', 'changes': [{'words': 'w', 'before': 'b', 'after': 'a'}], **kw}
+
+
+def cs_files(t, rows=None, reasons=None):
+    rows = rows or CS
+    open(f'{t}/set.tsv', 'w').write('bill\tsize\tkey_answer\treason\talso\twrong_answers_given\n' + ''.join(f'{b}\t{s}\t{k}\t{r}\t\t{w}\n' for b, (s, k, r, w) in rows.items()))
+    open(f'{t}/key.tsv', 'w').write('bill\tchris_answer_value\tchris_words\n' + ''.join(f'{b}\t{k}\tKEY-WORDS\n' for b, (s, k, r, w) in rows.items()))
+    open(f'{t}/core-reasons.jsonl', 'w').writelines(json.dumps(r) + '\n' for r in reasons or [cs_reason('XX-HB-2-2025')])
+    json.dump({'note': 'n', 'packets': {f'P{i:02d}': {'bill': b, 'twins_hidden': ['XX-HB-8-2024'] if i == 1 else [], 'sha256': f'{i:064x}'} for i, b in enumerate(rows, 1)}}, open(f'{t}/map.json', 'w'))
+    return ('--set', f'{t}/set.tsv', '--reasons', f'{t}/core-reasons.jsonl')
+
+
+@check
+def core_set_prepare_hides_whole_estimates_and_lets_no_private_word_through(t):
+    """CORE or FULL through the usual prompt code, hidden whole, the record on or off, an exam that says so, an estimate.
+    A sentence of core-reasons.jsonl or a field of map.json in a prompt: refused, with no exam and no jobs file."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t); hw_sheet(t); two = cs_files(t)
+    go = lambda X, size, *x: run('core_set.py', 'prepare', '--size', size, *two, '--key', f'{t}/key.tsv', '--map', f'{t}/map.json', '--profile', P, '--pre', pre, '--store', S, '--rulings', RD,
+                                 '--opus', O6, '--sonnet', 'claude-sonnet-5-6', '--out', X, *x, ok=False)
+    p = go(f'{t}/core', 'CORE', '--with-record'); assert p.returncode == 0, p.stderr
+    ex = json.load(open(f'{t}/core/exam.json')); assert ex['bills'] == ['XX-HB-2-2025'] and ex['hide_whole_example'] is True and ex['reader_record'] is True and ex['models']['opus'] == O6 and ex['rulings_dir'] == RD, ex
+    md = rr_md(f'{t}/core/run', 1); assert '[a bill]' not in md and 'XX-HB-8-2024' not in md and rr_module().asked(md) and len(jobs_tsv(f'{t}/core/run/jobs.tsv')) == 2
+    est = re.search(r'TOKEN ESTIMATE: about ([\d,]+)', p.stdout); assert est and int(est[1].replace(',', '')) == sum(round(2 * (6905 + .351 * len(rr_md(f'{t}/core/run', n))) + 2600) for n in (1, 2)) and 'CHANGE, NOT ACCURACY' in p.stdout, p.stdout
+    p = go(f'{t}/full', 'FULL'); assert p.returncode == 0 and len(json.load(open(f'{t}/full/exam.json'))['bills']) == 2 and json.load(open(f'{t}/full/exam.json'))['reader_record'] is False, p.stderr
+    p = go(f'{t}/core', 'CORE'); assert p.returncode == 2 and 'is not empty' in p.stderr, p.stderr
+    f = f'{S5}/coder-rulings.md'; clean = open(f).read()
+    for i, plant in enumerate((CS_WHY, 'x "twins_hidden" y', 'see core-reasons.jsonl')):
+        open(f, 'w').write(clean.replace('- [g.far]', f'- [g.leak] {plant}\n- [g.far]')); p = go(f'{t}/leak{i}', 'FULL')
+        assert p.returncode == 2 and 'private files' in p.stderr and not os.path.exists(f'{t}/leak{i}/exam.json') and not os.path.exists(f'{t}/leak{i}/run/jobs.tsv'), (plant, p.stderr)
+    open(f, 'w').write(clean); k = open(f'{t}/key.tsv').read(); open(f'{t}/key.tsv', 'w').write(k.replace('XX-HB-2-2025\trung 3', 'XX-HB-2-2025\trung 4')); p = go(f'{t}/z', 'CORE'); assert p.returncode == 2 and 'disagree' in p.stderr, p.stderr
+
+
+@check
+def core_set_compare_shows_change_and_never_one_accuracy_figure(t):
+    """Better, worse and same against `expected`, by kind of past mistake; held is right for "unsettled"; a bill that needs a
+    rule its readers did not see stands apart, and counts again once the rule is on the page."""
+    P, S, S5, T, R, RD, pre, truth = replay_fixture(t); hw_sheet(t); b = [f'XX-HB-{n}-2025' for n in range(11, 18)]; N2 = 'XX-HB-2-2025'
+    rows = {N2: ('CORE', 'rung 3', 'past', 'no-rung'), **{x: ('CORE', 'rung 3', 'past' if i < 3 else 'right', 'rung 4' if i < 3 else '') for i, x in enumerate(b)}}
+    ans = {N2: ('rung 3', 'rung 4'), b[0]: ('rung 4', 'rung 3'), b[1]: ('rung 3', 'held'), b[2]: ('rung 3', 'rung 3'), b[3]: ('rung 4', 'rung 5'), b[4]: ('rung 4', 'held'), b[5]: ('held', 'rung 3'), b[6]: ('rung 3', 'rung 4')}
+    why = [cs_reason(x) for x in (N2, *b[:4])] + [cs_reason(b[4], expected='unsettled'), cs_reason(b[5], expected='unsettled'), cs_reason(b[6], needs_rules_not_filed=['g.new'])]
+    why[0]['needs_rule_that_names_the_bill'] = ['tp.s5-seen']   # on the page of the prompt below, so it counts
+    f = f'{S5}/coder-rulings.md'; s = open(f).read(); open(f, 'w').write(s.replace('- [g.far]', '- [tp.s5-seen] A seen rule.\n- [g.far]')); two = cs_files(t, rows, why)
+    tb = json.load(open(T)); tb['bills'][N2]['flag'] = 'q'; json.dump(tb, open(T, 'w'))
+    for k, X in enumerate((f'{t}/base', f'{t}/new')):
+        assert rr_prompts(P, S, T, f'{X}/run').returncode == 0 and '[tp.s5-seen]' in rr_md(f'{X}/run', 1); json.dump({**GEN6, 'reader_record': bool(k)}, open(f'{X}/exam.json', 'w'))
+        open(f'{X}/run/decisions.jsonl', 'w').writelines(json.dumps({'bill': x, 'answer': v[k] if v[k] != 'held' else 'rung 3', 'result': 'hold' if v[k] == 'held' else 'apply'}) + '\n' for x, v in ans.items())
+    go = lambda *x: run('core_set.py', 'compare', '--base', f'{t}/base', '--new', f'{t}/new', *two, *x, ok=False); p = go(); o = p.stdout; assert p.returncode == 0, p.stderr
+    part = lambda h: re.search(rf'(?ms)^{h}.*?(?=^\s*$)', o)[0]
+    assert b[0] in part('BETTER') and b[4] in part('BETTER') and part('BETTER').count('XX-') == 2 and re.search(rf'{b[4]}.*\| wrong -> right \|', o), o   # held is right, not half right
+    assert all(x in part('WORSE') for x in (N2, b[1], b[5])) and part('WORSE').count('XX-') == 3 and 'holding is right' in part('WORSE'), o
+    assert b[2] in part('SAME') and 'still wrong, another answer' in part('SAME') and part('SAME').count('XX-') == 2 and b[6] in part('APART') and 'did not see g.new' in part('APART'), o
+    assert 'rung 3 <- rung 4 | 1 | 1 | 1' in o and 'rung 3 <- no-rung | 0 | 1 | 0' in o and "reader's record: False -> True" in o and o.count('CHANGE, NOT ACCURACY') == 2, o
+    assert '%' not in o and not re.search(r'\b\d+ (?:of|/) ?\d+\b|\baccuracy (?:is|of)\b|right:? \d', o), 'no overall figure'
+    os.remove(f'{t}/new/run/decisions.jsonl')
+    for n in (1, 2): reader_answer(f'{t}/base/run', N2, n, 'rung 3'); reader_answer(f'{t}/new/run', N2, n, 'rung 3' if n == 1 else 'no-rung')
+    p = go(); assert 'read at: the two readers' in p.stdout and 'right -> held' in p.stdout and f'{len(b)} read in neither' in p.stdout, p.stdout
+    assert go('--stage', 'final').returncode == 2
+
+
+RC_DRAFT = '''# Drafts
+
+```yaml
+---
+id: tp.s5-new-one
+kind: ladder
+coder_line: 'A new line (XX-HB-1-2025).'
+status: proposed
+proposal:
+  nearest:
+    - id: tp.s5-any-limit
+      why: 'near'
+    - id: tp.s5-unknown
+      why: 'gone'
+  searched: 'x'
+---
+```
+'''
+
+
+@check
+def recheck_lists_every_decision_a_change_can_reach_and_writes_to_no_table(t):
+    """Edited, withdrawn and new rulings, a rung with its neighbours, a new model; the live rows that name the ruling, and
+    how many name none. Old decisions stay, and the tables are byte for byte what they were."""
+    N = 'XX-HB-6-2025'; P, S, T, D = rr_run(t, bills=(RR_BILL, N)); q6 = 'A study is ordered on firearm injuries in the state'; rr_answers(D, RR_BILL, 'rung 3', RR_QUOTE, (rr_record(), rr_record()))
+    none = rr_record(deciding_rule='NO RULE', direction='neither', other_rungs=[{'rung': 'rung 3', 'why_not': 'x'}]); none['changes'][0].update(words=q6, rules=[], decides=None, result='NO RULE', direction='neither')
+    rr_answers(D, N, 'no-rung', q6, (none, none), rulings=()); assert claude_decide(t, P, T, D, S, '--no-third').returncode == 0
+    F = f'{t}/rec.jsonl'; run('build_record.py', '--root', t, '--run', f'{t}/x', '--out', F); RD, S5 = f'{t}/rulings', f'{t}/research/stage5'
+    tb = json.load(open(T)); tb['bills']['XX-HB-1-2025'].update(why=f'It rests on {RR_ANY}.', settled_by='checker'); tb['bills'][N].update(history=[{'why': f'was {RR_ANY}'}]); tb['bills'][RR_BILL]['why'] = f'See {RR_ANY}-too.'; json.dump(tb, open(T, 'w'))
+    was = {f: open(f'{S5}/{f}', 'rb').read() for f in os.listdir(S5) if f.endswith('.json')}; n = len(tb['bills']); L = f'{t}/list.tsv'
+    def go(*x, tables=True):
+        if os.path.exists(L): os.remove(L)
+        p = run('recheck.py', '--records', F, '--rulings', RD, '--out', L, *x, *(('--tables', S5) if tables else ()), ok=False); return p, list(csv.DictReader(open(L), delimiter='\t')) if os.path.exists(L) else []
+    p, r = go('--changed'); assert p.returncode == 0 and r == [] and 'READ AGAIN: 0 current' in p.stdout, p.stdout
+    rr_rule(RD, RR_ANY, RR_LINES[RR_ANY], 'Edited.')
+    for x in (('--changed',), ('--ruling', RR_ANY)):
+        p, r = go(*x); assert [(y['bill'], y['where'][:6]) for y in r] == [('XX-HB-1-2025', 'table '), (RR_BILL, 'record')] and 'OLDER' in r[1]['why_read_again'] and RR_ANY in r[0]['why_read_again'], (r, p.stdout)
+        assert f'NOT COMPLETE: {n - 2} of {n} rows name no rule' in p.stdout and '1 more row(s) name it only in their history' in p.stdout and 'reverse already does the job for 1 of these rows' in p.stdout, p.stdout
+    os.remove(f'{RD}/{RR_ANY}.md'); p, r = go('--ruling', RR_ANY, tables=False); assert len(r) == 1 and 'gone' in r[0]['why_read_again'] and 'NOT covered' in p.stdout, (r, p.stdout)
+    open(f'{t}/d.md', 'w').write(RC_DRAFT); p, r = go('--new', f'{t}/d.md'); w = {y['bill'] + y['where'][:1]: y['why_read_again'] for y in r}
+    assert set(w) == {RR_BILL + 'r', N + 'r', 'XX-HB-1-2025t'} and f'cites {RR_ANY}' in w[RR_BILL + 'r'] and 'names no rule' in w[N + 'r'] and 'names this bill' in w['XX-HB-1-2025t'] and 'tp.s5-unknown: no such ruling' in p.stdout, (w, p.stdout)
+    p, r = go('--rung', '4', tables=False); assert [y['bill'] for y in r] == [RR_BILL] and 'rung 3, beside rung 4' in r[0]['why_read_again'], r
+    p, r = go('--rung', '1', tables=False); assert r == [], r
+    p, r = go('--rung', '2'); assert {y['bill'] for y in r if y['where'] == 'table xx'} == {b for b, x in tb['bills'].items() if x['rung'] in (1, 2, 3)}, r
+    p, r = go('--model', 'claude-opus-6-0'); assert {y['bill'] for y in r} == {RR_BILL, N} and O6 in r[0]['why_read_again'], r
+    p, r = go('--model', O6); assert not [y for y in r if O6 in y['why_read_again']], r
+    for x in (('--ruling', 'made-up'), ('--rung', '9'), ('--new', f'{t}/d.md', '--id', 'tp.other')): p, r = go(*x); assert p.returncode == 2 and 'NOT KNOWN' in p.stdout and not os.path.exists(L), (x, p.stdout)
+    assert {f: open(f'{S5}/{f}', 'rb').read() for f in was} == was, 'a table changed'
+    open(L, 'w').write('kept'); p = run('recheck.py', '--records', F, '--rulings', RD, '--ruling', RR_WAIT, '--out', L, ok=False); assert p.returncode == 2 and open(L).read() == 'kept'
+
+
+@check
+def check_tools_side_by_side_runs_every_check_and_keeps_each_verdict(t):
+    """--jobs 3 gives the same checks and verdicts as --jobs 1, on the real tools and on a folder where every check fails."""
+    os.makedirs(f'{t}/empty'); me = os.path.join(HERE, 'check_tools.py'); env = {k: v for k, v in os.environ.items() if k != 'CHECK_TOOLS_PART'}
+    def go(jobs, *x): p = subprocess.run([sys.executable, '-I', me, '--jobs', jobs, *x], capture_output=True, text=True, env={**env, 'CHECK_TOOLS_ONLY': 'leave_out_'}); return p.returncode, sorted(re.findall(r'(?m)^(?:ok  |FAIL) \w+$', p.stdout)), p.stdout.splitlines()[-1]
+    a, b = go('1'), go('3'); assert a[0] == b[0] == 0 and a[1] == b[1] and len(a[1]) >= 6 and 'side by side' in b[2] and 'side by side' not in a[2], (a, b)
+    a, b = go('1', '--tools', f'{t}/empty'), go('3', '--tools', f'{t}/empty'); assert a[0] == b[0] == 1 and a[1] == b[1] and sum(x.startswith('FAIL') for x in b[1]) >= 5 and a[2].split()[0] == b[2].split()[0], (a, b)
+
+
 @check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
@@ -13107,14 +13314,45 @@ def check_run_left_the_default_scorecard_alone(t):
     assert now == from_, f'this check run created or changed {SCORECARD_DEFAULT} (before {from_[:2]}, after {now[:2]}): a check ran close_state.py or scorecard.py without --scorecard-out / --out'
 
 
-fails = 0
+# --jobs <n>: run the checks in n processes side by side (default: half the cores, at most 8; 1 = one after another). Each
+# process takes every n-th check, in its own temp and lessons folders; no check changes. The scorecard guard runs here, last.
 GUARD = 'check_run_left_the_default_scorecard_alone'
 CHECKS = [f for f in CHECKS if not ONLY or ONLY in f.__name__ or f.__name__ == GUARD]
-with tempfile.TemporaryDirectory() as root:
-    for i, f in enumerate(CHECKS):
-        try:
-            f(os.path.join(root, str(i))); print('ok  ', f.__name__)
-        except Exception:
-            fails += 1; print('FAIL', f.__name__); traceback.print_exc(limit=3)
-print(f'{len(CHECKS) - fails}/{len(CHECKS)} checks pass')
+PART = os.environ.get('CHECK_TOOLS_PART', '')   # "<i>/<n>", set for the processes below
+
+
+def run_checks(checks):
+    fails = 0
+    with tempfile.TemporaryDirectory() as root:
+        for i, f in checks:
+            try:
+                f(os.path.join(root, str(i))); print('ok  ', f.__name__)
+            except Exception:
+                fails += 1; print('FAIL', f.__name__); traceback.print_exc(limit=3)
+            sys.stdout.flush()
+    return fails
+
+
+def side_by_side(n):
+    """(checks failed, checks run) of every check but the guard. A process that dies or skips a check counts as failed."""
+    mine = {k: v for k, v in os.environ.items() if k != 'STAGE5_LESSONS_DIR'}
+    ps = [subprocess.Popen([sys.executable, *(['-I'] if sys.flags.isolated else []), os.path.abspath(__file__), *sys.argv[1:]], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                           env={**mine, 'CHECK_TOOLS_PART': f'{i}/{n}'}) for i in range(n)]
+    good = 0
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(n) as ex:
+        for i, (p, out) in enumerate(zip(ps, ex.map(lambda p: p.communicate()[0], ps))):
+            print(out, end=''); ok = len(re.findall(r'(?m)^ok   \w+$', out)); good += ok; want = len(NUMBERED[i::n])
+            if p.returncode not in (0, 1) or ok + len(re.findall(r'(?m)^FAIL \w+$', out)) != want: print(f'FAIL part {i}/{n}: exit {p.returncode}, not every one of its {want} checks reported')
+    return len(NUMBERED) - good
+
+
+NUMBERED = [(i, f) for i, f in enumerate(CHECKS) if f.__name__ != GUARD]
+if PART:
+    i, n = map(int, PART.split('/')); sys.exit(1 if run_checks(NUMBERED[i::n]) else 0)
+JOBS = int(sys.argv[sys.argv.index('--jobs') + 1]) if '--jobs' in sys.argv else min(8, max(1, (os.cpu_count() or 2) // 2))
+JOBS = max(1, min(JOBS, len(NUMBERED) // 2))
+fails = run_checks(NUMBERED) if JOBS == 1 else side_by_side(JOBS)
+fails += run_checks([(len(CHECKS), f) for f in CHECKS if f.__name__ == GUARD])
+print(f'{len(CHECKS) - fails}/{len(CHECKS)} checks pass' + (f' ({JOBS} side by side)' if JOBS > 1 else ''))
 sys.exit(1 if fails else 0)
