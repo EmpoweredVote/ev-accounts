@@ -414,7 +414,14 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   own-words seats (every one in the codes: 20 written and pending review, 4 held or moved); the pass mark (23 of 24)
   was set before the draw. Six blind Opus coders used the Stage 5 coder brief (revision 5) with their output sent
   elsewhere. Two blind codes reached the same rung on a joint basis (a vote as support); agreement counts the rung.
-  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`. Other topics keep the hold.
+  Record: the local planning folder `s3-prep-gun-policy/stage5/blind-check/`.
+- **Retired for `ranked-choice-voting`** (2026-12-22, Chris Andrews: "go ahead and lift the hold"): blind check run 1
+  agreed on 66 of 67 seats that rest on own words, alone or with an act; the pass mark (64 of 67) was set before the
+  reading. 22 blanks were mixed in and none was given a rung. One fresh Opus reader. The one miss is held until the
+  state's own record shows who requested the bill. The reader was told that a law covering every office and every kind
+  of election is rung 1, so the four D.C. seats test that rule's use, not the rule. A seat that also names a vote, bill
+  or signature still needs the official record of it. Record: the local planning folder
+  `s3-prep-ranked-choice-voting/stage5/blind-check/`. Other topics keep the hold.
 
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
