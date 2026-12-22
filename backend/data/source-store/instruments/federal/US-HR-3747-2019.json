@@ -1,0 +1,43 @@
+{
+  "id": "US-HR-3747-2019",
+  "scope": "federal",
+  "title": "HR 3747 (116th Congress): On or Under Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/house-bill/3747",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/1/hr/BILLS-116hr3747ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 HR 3747 IH: On or Under Act U.S. House of Representatives 2019-07-12 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I116th CONGRESS1st SessionH. R. 3747IN THE HOUSE OF REPRESENTATIVESJuly 12, 2019Mr. Neguse introduced the following bill; which was referred to the Committee on Natural Resources, and in addition to the Committees on Energy and Commerce, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concernedA BILLTo require the Federal Government to acquire mineral rights, and prohibit disturbance, of the subsurface of federally owned sites listed on the National Priorities List to the extent necessary to protect cleanup remedies, and for other purposes. 1.Short titleThis Act may be cited as the On or Under Act. 2.Prohibition on disturbance of the subsurface of NPL sites (a)Acquisition of mineral rightsUpon the date of enactment of this Act, the Federal Government shall acquire all the current existing mineral rights, including lease interests, that exist in the subsurface of federally owned sites listed on the National Priorities List under the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. 9601 et seq.). (b)ProhibitionUpon acquiring such subsurface mineral rights, unless for the purposes of site clean-up, the Administrator of the Environmental Protection Agency shall prohibit, through restrictive covenant or other appropriate mechanism, any drilling, excavation, or other disturbance of the federally owned subsurface beneath a site listed on the National Priorities List under the Comprehensive Environmental Response, Compensation, and Liability Act of 1980 (42 U.S.C. 9601 et seq.).",
+  "sponsors": [
+    {
+      "name": "Joe Neguse",
+      "politician_id": "2c71d91b-7ad8-4984-b9a6-81587c41ea0d",
+      "role": "prime",
+      "version": "introduced 2019-07-12"
+    },
+    {
+      "name": "Ed Perlmutter",
+      "role": "co",
+      "version": "cosponsor 2019-07-17"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:36:52.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-3747-2019.introduced.txt",
+      "sha256": "a641a2f01882dff5806ea86ede41020dd111b1541b8d8197b6130dca91471054"
+    }
+  }
+}

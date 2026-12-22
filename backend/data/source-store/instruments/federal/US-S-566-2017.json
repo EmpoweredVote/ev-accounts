@@ -1,0 +1,44 @@
+{
+  "id": "US-S-566-2017",
+  "scope": "federal",
+  "title": "S 566 (115th Congress): Methow Headwaters Protection Act",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/senate-bill/566",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/s/BILLS-115s566is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 S566 IS: Methow Headwaters Protection Act U.S. Senate 2017-03-08 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II115th CONGRESS1st SessionS. 566IN THE SENATE OF THE UNITED STATESMarch 8, 2017Ms. Cantwell (for herself and Mrs. Murray) introduced the following bill; which was read twice and referred to the Committee on Energy and Natural ResourcesA BILLTo withdraw certain land in Okanogan County, Washington, to protect the land, and for other purposes. 1.Short titleThis Act may be cited as the Methow Headwaters Protection Act . 2.Methow Valley, Washington, Federal land withdrawal (a)Definition of MapIn this Act, the term Map means the Forest Service map entitled Methow Headwaters Withdrawal Proposal Legislative Map and dated May 24, 2016. (b)WithdrawalSubject to valid existing rights, the approximately 340,079 acres of Federal land and interests in the land located in the Okanogan-Wenatchee National Forest within the area depicted on the Map as Proposed Withdrawal is withdrawn from all forms of— (1)entry, appropriation, or disposal under the public land laws; (2)location, entry, and patent under the mining laws; and (3)disposition under the mineral leasing and geothermal leasing laws. (c)Acquired landAny land or interest in land within the area depicted on the Map as Proposed Withdrawal that is acquired by the United States after the date of enactment of this Act shall, on acquisition, be immediately withdrawn in accordance with this section. (d)Availability of mapThe Map shall be kept on file and made available for public inspection in the appropriate offices of the Forest Service and the Bureau of Land Management.",
+  "sponsors": [
+    {
+      "name": "Maria Cantwell",
+      "politician_id": "750717e7-1f22-42a7-86fd-e065caf343de",
+      "role": "prime",
+      "version": "introduced 2017-03-08"
+    },
+    {
+      "name": "Patty Murray",
+      "politician_id": "0f06ced9-84c7-4020-98fd-82ac25d49027",
+      "role": "co",
+      "version": "cosponsor 2017-03-08"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:40:14.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-566-2017.introduced.txt",
+      "sha256": "6b4585eb2002c9805b7cd8bdb58362eff22db1131b47dfd85eceea5a2f6a7b25"
+    }
+  }
+}

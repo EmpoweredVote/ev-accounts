@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-1333-2019",
+  "scope": "federal",
+  "title": "HR 1333 (116th Congress): No Drilling in Our Backyards Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/house-bill/1333",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/1/hr/BILLS-116hr1333ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 HR 1333 IH: No Drilling in Our Backyards Act U.S. House of Representatives 2019-02-25 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I116th CONGRESS1st SessionH. R. 1333IN THE HOUSE OF REPRESENTATIVESFebruary 25, 2019Ms. Barragán introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo amend the Mineral Leasing Act to create a buffer in between oil and gas drilling operations and homes, businesses, schools, and other buildings that require special protection, and for other purposes. 1.Short titleThis Act may be cited as the No Drilling in Our Backyards Act. 2.Buffer from oil and gas drilling operationsThe Mineral Leasing Act (30 U.S.C. 181 et seq.) is amended by— (1)redesignating section 44 as section 45; and (2)inserting after section 44 the following: 45.Buffer from oil and gas drilling operationsThe Secretary of the Interior may not issue a permit for any oil and gas drilling operation that is located within 1,500 feet from a home, business, school, or other building that requires special protection, as determined by the Secretary..",
+  "sponsors": [
+    {
+      "name": "Nanette Diaz Barragán",
+      "politician_id": "5bd54ac0-c8b9-486c-844c-ecc4313e5de7",
+      "role": "prime",
+      "version": "introduced 2019-02-25"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:35:44.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1333-2019.introduced.txt",
+      "sha256": "4541cc5d10cd238cef2a6686649cb96706139ee084aafd6939b7650af15f7c1f"
+    }
+  }
+}

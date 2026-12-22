@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-676-2025",
+  "scope": "federal",
+  "title": "HR 676 (119th Congress): To exempt Federal actions related to energy and mineral activities on certain Federal lands from the requirements of the National Environmental Policy Act of 1969",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/house-bill/676",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/1/hr/BILLS-119hr676ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "119 HR 676 IH: To exempt Federal actions related to energy and mineral activities on certain Federal lands from the requirements of the National Environmental Policy Act of 1969. U.S. House of Representatives 2025-01-23 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I119th CONGRESS1st SessionH. R. 676IN THE HOUSE OF REPRESENTATIVESJanuary 23, 2025Ms. Hageman introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo exempt Federal actions related to energy and mineral activities on certain Federal lands from the requirements of the National Environmental Policy Act of 1969. 1.NEPA exemption for Federal actions related to energy and mineral activities on certain Federal landsNotwithstanding any other provision of law, the following shall not be considered a major Federal action under section 102(2)(C) of the National Environmental Policy Act of 1969 (42 U.S.C. 4332(2)(C)): (1)Issuing, granting, or renewing a lease, easement, or right-of-way under the Mineral Leasing Act (30 U.S.C. 181 et seq.) for the exploration, development, or production of oil, gas, or coal. (2)Issuing, granting, or renewing a permit or other authorization under the Mining Law of 1872 (30 U.S.C. 22 et seq.) for the exploration, location, development, or extraction of a critical mineral on land that is open to mineral entry.",
+  "sponsors": [
+    {
+      "name": "Harriet M. Hageman",
+      "politician_id": "1e08c7c7-68c1-4498-90b2-20850bac1c80",
+      "role": "prime",
+      "version": "introduced 2025-01-23"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:37:44.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-676-2025.introduced.txt",
+      "sha256": "7d0c3b9e55ec9747aa5867360636b0ca1d607c7743d8a4ec991fd9a744ed5068"
+    }
+  }
+}

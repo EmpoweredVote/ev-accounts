@@ -1,0 +1,75 @@
+{
+  "id": "US-HR-2469-2017",
+  "scope": "federal",
+  "title": "HR 2469 (115th Congress): Seismic Moratorium Act",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/house-bill/2469",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/hr/BILLS-115hr2469ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "115 HR 2469 IH: Seismic Moratorium Act U.S. House of Representatives 2017-05-16 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I115th CONGRESS1st SessionH. R. 2469IN THE HOUSE OF REPRESENTATIVESMay 16, 2017Mr. Posey (for himself, Mr. Mast, Ms. Castor of Florida, Ms. Wasserman Schultz, Ms. Ros-Lehtinen, and Mr. Hastings) introduced the following bill; which was referred to the Committee on Natural ResourcesA BILLTo establish a moratorium on oil and gas-related seismic activities off the coastline of the State of Florida, and for other purposes. 1.Short titleThis Act may be cited as the Seismic Moratorium Act. 2.Moratorium on oil and gas-related seismic activities in the exclusive economic zone off the coastline of the State of Florida (a)In generalExcept as provided in subsection (b) and notwithstanding any other provision of law, no person may conduct geological or geophysical activities (as those terms are described in the final programmatic environmental impact statement of the Bureau of Ocean Energy Management entitled Atlantic OCS Proposed Geological and Geophysical Activities, Mid-Atlantic and South Atlantic Planning Areas and completed February 2014) in support of oil or gas exploration and development in any area located within the exclusive economic zone (as defined in section 107 of title 46, United States Code) located off the coastline of the State of Florida. (b)Termination of moratoriumThe moratorium described in subsection (a) shall only be terminated if the Administrator of the National Oceanic and Atmospheric Administration determines that the reasonably foreseeable impacts of the geological or geophysical activities described in subsection (a) to individuals or populations of marine mammals, sea turtles, or fish are minimal.",
+  "sponsors": [
+    {
+      "name": "Bill Posey",
+      "role": "prime",
+      "version": "introduced 2017-05-16"
+    },
+    {
+      "name": "Brian J. Mast",
+      "politician_id": "1b776971-4c34-4453-ba38-6772f6783b1c",
+      "role": "co",
+      "version": "cosponsor 2017-05-16"
+    },
+    {
+      "name": "Kathy Castor",
+      "politician_id": "12623f00-b182-4511-a5a1-c715113b96cc",
+      "role": "co",
+      "version": "cosponsor 2017-05-16"
+    },
+    {
+      "name": "Debbie Wasserman Schultz",
+      "politician_id": "097623b0-3063-4943-a13c-89d213ca5829",
+      "role": "co",
+      "version": "cosponsor 2017-05-16"
+    },
+    {
+      "name": "ILEANA ROS-LEHTINEN",
+      "role": "co",
+      "version": "cosponsor 2017-05-16"
+    },
+    {
+      "name": "ALCEE HASTINGS",
+      "role": "co",
+      "version": "cosponsor 2017-05-16"
+    },
+    {
+      "name": "Val Demings",
+      "role": "co",
+      "version": "cosponsor 2017-09-28"
+    },
+    {
+      "name": "Francis Rooney",
+      "role": "co",
+      "version": "cosponsor 2018-02-20"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:25:24.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2469-2017.introduced.txt",
+      "sha256": "957a0266eb4cf39a435af58e05a231452f004f29e5c67aa20b839bff71b5a8e9"
+    }
+  }
+}

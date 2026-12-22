@@ -1,0 +1,44 @@
+{
+  "id": "US-S-1366-2025",
+  "scope": "federal",
+  "title": "S 1366 (119th Congress): Boundary Waters Wilderness Protection Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/1366",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/1/s/BILLS-119s1366is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "119 S1366 IS: Boundary Waters Wilderness Protection Act U.S. Senate 2025-04-09 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II119th CONGRESS1st SessionS. 1366IN THE SENATE OF THE UNITED STATESApril 9, 2025Ms. Smith introduced the following bill; which was read twice and referred to the Committee on Agriculture, Nutrition, and ForestryA BILLTo protect, for current and future generations, the Boundary Waters Canoe Area Wilderness and interconnected Federal land and waters, including Voyageurs National Park, within the Rainy River Watershed in the State of Minnesota, and for other purposes.1.Short titleThis Act may be cited as the Boundary Waters Wilderness Protection Act.2.Withdrawal of certain Federal land and waters in the State of Minnesota(a)DefinitionsIn this section:(1)MapThe term Map means the map attached to Public Land Order No. 7917 (88 Fed. Reg. 6308 (January 31, 2023)).(2)BoundaryThe term Boundary means the boundary labeled Withdrawal Application Boundary in the legend of the figure entitled Withdrawal application area and identified as figure 1, as included in the environmental assessment prepared by the Forest Service entitled Rainy River Withdrawal Environmental Assessment and dated June 2022.(b)WithdrawalExcept as provided in subsection (c), subject to valid existing rights, the approximately 225,504 acres of Federal land and waters in the Rainy River Watershed of the Superior National Forest in the State of Minnesota, as depicted on the Map (including any land or waters or interest in land or waters that are acquired by the United States after the date of enactment of this Act within the Boundary), are withdrawn from—(1)all forms of entry, appropriation, and disposal under the public land laws;(2)location, entry, and patent under the mining laws; and(3)operation of the mineral leasing, mineral materials, and geothermal leasing laws.(c)Removal of sand, gravel, granite, iron ore, and taconiteThe Chief of the Forest Service may permit the removal of sand, gravel, granite, iron ore, and taconite from National Forest System land within the area withdrawn under subsection (b) if the Chief of the Forest Service determines that the removal is not detrimental to the water quality, air quality, and health of the forest habitat within the Rainy River Watershed.(d)Availability of Map and figureThe Map and the figure depicting the Boundary shall be kept on file and made available for public inspection in the appropriate offices of the Forest Service and the Bureau of Land Management.",
+  "sponsors": [
+    {
+      "name": "Tina Smith",
+      "politician_id": "a8017fcc-f4c0-4b7d-a0fa-9d76ea3d56f6",
+      "role": "prime",
+      "version": "introduced 2025-04-09"
+    },
+    {
+      "name": "Peter Welch",
+      "politician_id": "9a9874ab-159f-4ffb-b88e-f058df02d5fa",
+      "role": "co",
+      "version": "cosponsor 2025-07-08"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:43:35.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-1366-2025.introduced.txt",
+      "sha256": "b69f8792a8095201bc1f29cfd50f3ccce12903b1cd8c8aac6e26e8f1e81b716c"
+    }
+  }
+}

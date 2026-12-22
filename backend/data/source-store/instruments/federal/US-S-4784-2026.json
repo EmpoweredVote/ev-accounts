@@ -1,0 +1,43 @@
+{
+  "id": "US-S-4784-2026",
+  "scope": "federal",
+  "title": "S 4784 (119th Congress): National Defense Authorization Act for Fiscal Year 2027",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+    "https://www.govinfo.gov/bulkdata/BILLS/119/2/s/BILLS-119s4784rs.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "In general Not later than 1 year after the date of enactment of this Act, the Secretary and the Secretary of the Interior shall establish a joint Forest Service-Bureau of Land Management Trail completion team to work in coordination with the administrator of the Trail—(i) to facilitate the completion and optimization of the Trail, consistent with the purposes of the Trail; and(ii) to assist in the development of the comprehensive development plan for the Trail under paragraph (4).(B) Consultation As appropriate, the Trail Completion Team shall consult with other Federal agencies, affected State, Tribal, and local governments, landowners, affected land-grant mercedes owners and users, acequias, and other interested parties in—(i) the completion and optimization of the Trail; and(ii) the development and completion of the comprehensive development plan for the Trail under paragraph (4).(4) Comprehensive development plan for the Continental Divide National Scenic Trail (A) In general Not later than 3 years after the date of establishment of the Trail Completion Team under paragraph (3), the Secretary shall complete a comprehensive development plan for the Trail.(B) Plan inclusions The comprehensive development plan under subparagraph (A) shall—(i) identify any gaps in the Trail for which the Secretary and the Secretary of the Interior have not been able to acquire land;(ii) identify opportunities for the use of easements acquired from willing sellers to facilitate completion of the Trail; and(iii) include general and site-specific Trail development plans, including anticipated costs of the plans.(5) Partnerships The Secretary and the Secretary of the Interior shall seek to enter into agreements with volunteer and nonprofit organizations, as appropriate, to facilitate the completion and administration of the Trail.(6) Effect Nothing in this subsection—(A) provides any authority to acquire land or interests in land for inclusion in the Trail beyond the authorities provided for the Trail in the National Trails System Act (16 U.S.C. 1241 et seq.), including acquisition by eminent domain; or (B) makes the acquisition of land or interests in land for the Trail a priority over other land acquisition authorizations. (e) Withdrawal of certain Bureau of Land Management land, New Mexico (1) In general Subject to valid existing rights, the Federal land described in paragraph (2) is withdrawn from all forms of—(A) location, entry, and patent under the mining laws; and(B) disposition under the mineral leasing, mineral materials, and geothermal leasing laws.(2) Description The Federal land referred to in paragraphs (1) and (3) is the approximately 4,288 acres of land administered by the Director of the Bureau of Land Management and generally depicted as Tract A, Tract B, Tract C, and Tract D on the map entitled Placitas, New Mexico Area Map and dated November 13, 2019.(3) Surface estate (A) In general Subject to the reservation of the mineral estate under subparagraph (B), nothing in this subsection prohibits the Secretary of the Interior from conveying the surface estate of the Federal land described in paragraph (2) in accordance with—(i) the Federal Land Policy and Management Act of 1976 (43 U.S.C. 1701 et seq.); or(ii) the Act of June 14, 1926 (commonly known as the Recreation and Public Purposes Act) (43 U.S.C. 869 et seq.).(B) Mineral estate Any conveyance of the surface estate of the Federal land described in paragraph (2) shall require a reservation of the mineral estate to the United States.1092. Plan for domain awareness at the southern land border (a) Definitions In this section:(1) Common operating picture The term common operating picture means an integrated, interoperable, near-real-time geospatial and temporal display and repository of multi-source sensor, analytic, and operational data and intelligence designed to improve situational awareness, deconfliction, and coordinated response among participating agencies.(2) Domain awareness The term domain awareness means the aggregate understanding of activities, actors, and conditions across the air, land, maritime, cyber, and space domains relevant to border security.(3) Southern land border The term southern land border means the land border of the United States adjacent to Mexico.(b) Plan required (1) In general Not later than 180 days after the date of the enactment of this Act, the Secretary of Defense shall develop and submit to the congressional defense committees a plan for the Department of Defense to contribute to a common operating picture to improve domain awareness at the southern land border.(2) Communication Not later than 60 days after developing the plan required by paragraph (1), the Secretary of Defense shall transmit the plan to such interagency partners as the Secretary considers appropriate. (3) Elements The plan required by paragraph (1) shall include the following: (A) A description of the proposed architecture, data sources (including Department of Defense and non-Department of Defense sensors), technical standards for inte",
+  "sponsors": [
+    {
+      "name": "Roger Wicker",
+      "politician_id": "d53cbad2-d166-4f8d-87a2-f7e5ddc7a237",
+      "role": "prime",
+      "version": "introduced 2026-06-15"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "annual defense authorization",
+        "military personnel",
+        "military construction",
+        "foreign policy"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+    "fetched_at": "2026-12-22T19:49:54.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-4784-2026.rs.txt",
+      "sha256": "8b10d4a7b301baa3c551338ee35c1882be822579a0bb602d8f1b013a9e35a4e2"
+    }
+  }
+}

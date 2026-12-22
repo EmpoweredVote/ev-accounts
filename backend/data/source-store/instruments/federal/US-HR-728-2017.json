@@ -1,0 +1,53 @@
+{
+  "id": "US-HR-728-2017",
+  "scope": "federal",
+  "title": "HR 728 (115th Congress): To prohibit the Secretary of the Interior from issuing oil and gas leases on portions of the Outer Continental Shelf located off the coast of New Jersey",
+  "urls": [
+    "https://www.congress.gov/bill/115th-congress/house-bill/728",
+    "https://www.govinfo.gov/bulkdata/BILLS/115/1/hr/BILLS-115hr728ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "I 115th CONGRESS 1st Session H. R. 728 IN THE HOUSE OF REPRESENTATIVES January 30, 2017 Mr. LoBiondo (for himself, Mr. Frelinghuysen, Mr. Lance, and Mr. Smith of New Jersey) introduced the following bill; which was referred to the Committee on Natural Resources A BILL To prohibit the Secretary of the Interior from issuing oil and gas leases on portions of the Outer Continental Shelf located off the coast of New Jersey. 1. Prohibition on oil and gas leasing off the coast of New Jersey (a) Prohibition The Secretary of the Interior shall not issue a lease, permit, or license for the exploration for or extraction of oil or gas on or from submerged lands described in subsection (b). (b) Lands described The submerged lands with respect to which subsection (a) applies are all submerged lands seaward from the landward boundary of the Outer Continental Shelf that lie within 125 miles of any point of the coastline of the State of New Jersey.",
+  "sponsors": [
+    {
+      "name": "FRANK LOBIONDO",
+      "role": "prime",
+      "version": "introduced 2017-01-30"
+    },
+    {
+      "name": "RODNEY FRELINGHUYSEN",
+      "role": "co",
+      "version": "cosponsor 2017-01-30"
+    },
+    {
+      "name": "Leonard Lance",
+      "role": "co",
+      "version": "cosponsor 2017-01-30"
+    },
+    {
+      "name": "Christopher H. Smith",
+      "politician_id": "99022a78-79ea-417c-8a7c-0bc5f773e329",
+      "role": "co",
+      "version": "cosponsor 2017-01-30"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5 federal)",
+    "fetched_at": "2026-12-22T19:46:21.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-728-2017.introduced.txt",
+      "sha256": "ed0262d669f2c0e78a3c336da68e423095ac74a7234d0ba2314963a2618020fd"
+    }
+  }
+}
