@@ -1194,7 +1194,67 @@
           "sha256": "2521734b6f94593996a6cf21fc8c619be5375da680da9d61d50b7fa43e1e6651"
         }
       }
+    },
+    {
+      "id": "004a2588ef5bcf048810df9a4ad90dafa53411390e2e9d9223272523f6224d5a",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/?p=30047",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "But Joe Biden won and I lost.I’m not the only one to live through that.",
+      "note": "Floor remarks urging colleagues to certify, as published by her Senate office. In the same remarks she says the election should be accepted because that is how democracy works (reason given).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5f7be8047faa0149ec9031dbd46fe503da5b2175a0475993355d5bc3f4b08b9e",
+      "kind": "own-words",
+      "url": "https://www.warren.senate.gov/newsroom/press-releases/icymi-on-senate-floor-warren-reflects-on-the-january-6th-insurrection-and-the-need-to-defend-our-democracy",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Instead, he falsely sowed doubt about the legitimacy of the election and inflamed his most dangerous supporters to attack this Capitol.",
+      "note": "Senate floor remarks of 2022-01-05, posted by Warren's Senate office on 2022-01-06. Partial answer only: she says doubt about the election's legitimacy was falsely sowed. The page does not name the winner or call the election fair in the text read. The quote is the first part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Elizabeth Warren \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Elizabeth Warren January 6 2021 electoral votes statement objection",
+        "opened: https://www.warren.senate.gov/?p=30047",
+        "blocked: https://www.warren.senate.gov/newsroom/press-releases/warren-delivers-floor-speech-urging-colleagues-to-certify-election-results_--not-undermine-democracy-and-the-will-of-voters (404)",
+        "not run: search 3 (interview/debate)",
+        "search: Elizabeth Warren statement January 6 anniversary 2020 election Biden won fair",
+        "opened: https://www.warren.senate.gov/newsroom/press-releases/icymi-on-senate-floor-warren-reflects-on-the-january-6th-insurrection-and-the-need-to-defend-our-democracy (opened twice)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

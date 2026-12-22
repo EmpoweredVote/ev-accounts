@@ -1566,6 +1566,22 @@
       "found": 7,
       "at": "2026-10-30T14:55:34.726Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lauren Underwood \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://underwood.house.gov/media/press-releases/underwood-delivers-floor-speech-baseless-efforts-delegitimize-2020-elections",
+        "opened: https://underwood.house.gov/media/press-releases/underwood-delivers-floor-speech-baseless-efforts-delegitimize-2020-elections (second read, for fuller text)",
+        "blocked: https://www.dailyherald.com/20241031/us-congress-politics/marter-alleges-fraud-in-u-s-elections-but-underwood-insists-theyre-secure/ (404)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -436,6 +436,66 @@
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
       }
+    },
+    {
+      "id": "88dfb228ff2d3299cba56048e23ae2f2ba1e9056bba34fc0f13c4b84683136bc",
+      "kind": "own-words",
+      "url": "https://route-fifty.com/management/2021/01/we-cant-have-different-facts-why-pennsylvania-lt-gov-john-fetterman-still-believes-universal-truths/171649",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "“What has never been in dispute was that this was a free, secure election.",
+      "note": "Route Fifty interview piece, Jan. 26, 2021, as Pennsylvania lieutenant governor. Same piece has him saying of Trump lawyers: 'math doesn’t care about his feelings' (Nov. 11, 2020, CNN).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90df4093739aaff184fce3be2ec628ade7cc74f5557192970fe5cf2f23d7c1df",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/homenews/campaign/4968259-fetterman-mocks-trump-election-validity-claims/amp",
+      "date": "2024-11-03",
+      "date_precision": "day",
+      "passage": "“It’s the same thing that he tried in 2020 and, you know, we had … absolutely a secure election,” Fetterman said in his Sunday CNN appearance.",
+      "note": "The Hill report of Fetterman on CNN's State of the Union, Nov. 3, 2024, on the 2020 election. Fragment of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c733bc4019cd3bce66f63903fca42cf9dc764bbb3310a547dd71d1f61f78847a",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=4654765",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "absolutely secure, fair, and accurate.”",
+      "note": "Washington Examiner report (page date as shown to me; not confirmed) of his remarks on CNN about 2020 and noncitizen voting claims. Fragment only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -489,6 +549,22 @@
       "found": 4,
       "at": "2026-12-22T19:21:02.946Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Fetterman \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://route-fifty.com/management/2021/01/we-cant-have-different-facts-why-pennsylvania-lt-gov-john-fetterman-still-believes-universal-truths/171649",
+        "opened: https://digital-release.thehill.com/homenews/campaign/4968259-fetterman-mocks-trump-election-validity-claims/amp",
+        "opened: https://www.washingtonexaminer.com/?p=4654765"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

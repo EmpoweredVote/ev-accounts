@@ -2153,7 +2153,65 @@
           "sha256": "3ccfaf635abe8f8ebb0ede347a3ac458ae08bbac4a0701654f0cefd2218dd7ed"
         }
       }
+    },
+    {
+      "id": "ee2ac3acef8789c91f4bc09406841555bbe17a3b5a4e36ce713cffd1319c7498",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/titus-prepared-remarks-without-evidence-they-are-seeking-to-overturn-the-will-of-nevadans",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Here is the truth: there was simply no widespread election fraud in Nevada in the 2020 election as has been determined by Nevada's Republican Secretary of State, our Attorney General, and the Nevada Supreme Court.",
+      "note": "Titus's prepared House remarks defending Nevada's electors, published by The Nevada Independent. The page gives no date; context is Jan 6, 2021. Per the page she did not deliver them because no senator joined the objection to Nevada. Excerpt of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ae643312f226886cb540eee3a8e9a945555e2cd11b065251d1d90c3c5d2d9693",
+      "kind": "own-words",
+      "url": "https://titus.house.gov/press-releases/rep-titus-statement-on-domestic-terrorism-at-the-united-states-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "No matter how long it takes, we will reconvene to count the votes and respect the results of the free and fair election.",
+      "note": "Titus's own House press release, Jan 6, 2021. Does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dina Titus \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dina Titus January 6 2021 electoral votes statement objection",
+        "search: Dina Titus \"2020 election\" interview OR debate",
+        "opened: https://thenevadaindependent.com/article/titus-prepared-remarks-without-evidence-they-are-seeking-to-overturn-the-will-of-nevadans",
+        "opened: https://titus.house.gov/press-releases/rep-titus-statement-on-domestic-terrorism-at-the-united-states-capitol"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.240Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

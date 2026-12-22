@@ -1466,6 +1466,46 @@
           "sha256": "072a3976b46d17b4fd0bb949cef0ea29cb96f958108f62dc7cd7c617c913363c"
         }
       }
+    },
+    {
+      "id": "ff5fcb375adffde0ecad7cfd92dae56fa95eb06551da3381826c7e013bb28b09",
+      "kind": "own-words",
+      "url": "https://kaptur.house.gov/media-center/press-releases/kaptur-statement-election-joe-biden-and-kamala-harris",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "I am confident that Joe Biden and Kamala Harris will be President and Vice President for every American.",
+      "note": "Press release on her official House site after the race was called. Names Biden as the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8c533abf8e1db34bd74e54db9f26232307d5bd7199a066ae55dac627cd724cfc",
+      "kind": "own-words",
+      "url": "https://kaptur.house.gov/media-center/press-releases/kaptur-statement-gop-efforts-overturn-2020-presidential-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"Article II and the 12th Amendment of our Constitution make it absolutely clear that Congress cannot overturn the will of the American people in a Presidential election, or any election.",
+      "note": "Her own press release dated Jan 6, 2021, opposing the objections to electors. Reason given: Congress' role is to report certified state results; she calls the challenge based on zero evidence. Quote is a fragment as returned by the page reader.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1520,6 +1560,25 @@
       "found": 3,
       "at": "2026-10-27T19:07:25.907Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Marcy Kaptur \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Marcy Kaptur \"2020 election\" interview OR debate",
+        "search: Rep. Mike Turner Ohio January 6 2021 electoral votes statement objection (Jan 6 results, also covered Kaptur)",
+        "opened: https://kaptur.house.gov/media-center/press-releases/kaptur-statement-gop-efforts-overturn-2020-presidential-election",
+        "opened: https://kaptur.house.gov/media-center/press-releases/kaptur-statement-election-joe-biden-and-kamala-harris",
+        "opened: https://spectrumnews1.com/oh/cleveland/news/2022/09/05/39-years-kaptur-majewski-jan--6-congress (nothing quotable from her)",
+        "opened: https://spectrumnews1.com/oh/dayton/news/2021/01/08/ohio-lawmakers-talk-capitol-hill-attack-and-electoral-vote (her quotes were about the attack, not the result)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.253Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

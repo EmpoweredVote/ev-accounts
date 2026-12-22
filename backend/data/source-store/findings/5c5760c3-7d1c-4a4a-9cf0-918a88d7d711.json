@@ -78,6 +78,24 @@
       "found": 1,
       "at": "2026-12-22T19:20:45.558Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Howard Lutnick\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Howard Lutnick\" January 6 2021 electoral votes statement",
+        "search: \"Howard Lutnick\" \"2020 election\" interview OR debate",
+        "search: Howard Lutnick asked who won 2020 election Trump cabinet",
+        "search: Howard Lutnick Trump won OR stolen election OR Biden won (extended)",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/html/CHRG-119shrg61929.htm (first 100000 characters only; no statement on 2020 found)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

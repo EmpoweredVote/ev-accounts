@@ -2916,6 +2916,90 @@
           "sha256": "3ce4fe1352a646829a7042e7c9affe92500baf26151b56a93c39880f9ff00c53"
         }
       }
+    },
+    {
+      "id": "c4645e0b93666a291e2d8101c0d63e75ea85df39c5d10abefacc5a2da2964f08",
+      "kind": "own-words",
+      "url": "https://velazquez.house.gov/media-center/press-releases/velazquez-today-s-attacks-domestic-terror-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"Tonight, Congress will certify the results of the election cementing Biden as the democratically elected next President.",
+      "note": "Her own press release of Jan 6 2021 on her House website.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a31c319d8bb787b0ece61aae991ff536a72aa223f1e34faf43f4d8662942c8b6",
+      "kind": "own-words",
+      "url": "https://velazquez.house.gov/media-center/press-releases/vel-zquez-one-year-anniversary-january-6th-insurrection-capitol",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "\"The attempt by former President Trump to subvert our democracy by propagating the big lie that he won the election and inciting a violent mob to overthrow the certification of election results cannot go unpunished.",
+      "note": "Her office's one-year anniversary release (page reader's excerpt; words describe Trump's claim). Date inferred from the title (one year after Jan 6 2021).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a4f7a892ca6d16f5344be18d704b6e45a71eb0ae7d3c8f77d7c076d36c0db6b8",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk Roll Call 10 (objection to Arizona electoral votes): Velázquez voted Nay.",
+      "note": "House Clerk Roll Call 10 (objection to Arizona electoral votes): Velázquez voted Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b3dd01fc406a2c651ab795169a8a7df7771a7d5f4752910ad7bad4cda0e4228",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202111",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk Roll Call 11 (objection to Pennsylvania electoral votes): Velázquez voted Nay.",
+      "note": "House Clerk Roll Call 11 (objection to Pennsylvania electoral votes): Velázquez voted Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2947,6 +3031,24 @@
       "found": 5,
       "at": "2026-12-22T19:22:11.350Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nydia Velázquez January 6 2021 electoral votes statement objection",
+        "search: Nydia Velázquez statement Biden election victory 2020 Trump election press release electors",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://clerk.house.gov/Votes/202111",
+        "opened: https://velazquez.house.gov/media-center/press-releases/vel-zquez-one-year-anniversary-january-6th-insurrection-capitol",
+        "opened: https://velazquez.house.gov/media-center/press-releases/velazquez-today-s-attacks-domestic-terror-us-capitol"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.251Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

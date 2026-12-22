@@ -2066,6 +2066,25 @@
       "found": 5,
       "at": "2026-10-30T22:23:40.107Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Raul Ruiz congressman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Raul Ruiz January 6 2021 electoral votes statement objection",
+        "search: Raul Ruiz \"2020 election\" interview OR debate",
+        "search: Rep. Raul Ruiz statement Congress certifies Biden victory January 2021",
+        "opened: https://ruiz.house.gov/es/node/5576 (Desert Sun article of 2021-01-06; only a clipped Ruiz phrase, 'come hell or high water', about voting on certification; not saved)",
+        "opened: https://cronkite.asu.edu/news/2020/cronkites-ruiz-discusses-presidential-election-on-bbc-news (different person, Vanessa Ruiz; discarded)",
+        "opened: https://drraulruiz.com/?p=3902 (2018 page, nothing on 2020; discarded)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

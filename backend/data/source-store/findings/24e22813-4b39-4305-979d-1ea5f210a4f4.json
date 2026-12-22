@@ -1040,5 +1040,23 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Casar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Greg Casar January 6 2021 electoral votes statement objection",
+        "search: Greg Casar \"2020 election\" interview OR debate",
+        "search: Casar Austin council 2021 Jan. 6 Capitol Trump election statement",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (not a member then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

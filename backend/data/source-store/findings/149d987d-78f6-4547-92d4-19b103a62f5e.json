@@ -544,6 +544,21 @@
       "found": 3,
       "at": "2026-12-03T00:25:43.478Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nellie Pou \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nellie Pou January 6 2021 electoral votes statement; 2020 election interview OR debate",
+        "search: Nellie Pou Prempeh debate \"2020\" election Biden won certify"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.238Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

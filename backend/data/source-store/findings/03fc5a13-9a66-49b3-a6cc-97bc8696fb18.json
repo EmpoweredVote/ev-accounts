@@ -1,6 +1,47 @@
 {
   "politician_id": "03fc5a13-9a66-49b3-a6cc-97bc8696fb18",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0b12bbe8a40b8cd4cbb242fcc795c9f0e95ed42f7c0fb199083f0928cbaff0ac",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/chris-wright-2677244687/",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "asked ABC News’ Jonathan Karl, interviewing Wright on ABC News’ “This Week” program.“He was president for four years, clearly so,” Wright admitted.Karl pressed Wright for a more straightforward answer, explicitly asking the energy secretary if Biden “clearly won the election?”“Look, I’m not an election evaluator, but it sure seems to me like he did",
+      "note": "Chris Wright on ABC News' This Week (Jonathan Karl), asked whether Biden won the 2020 election; reported by Raw Story. Newsweek carries the same words. He hedged, saying he is not an election evaluator.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "399ab29ee3ea98fe2474e356b899910d2d227495699a24213b57138292bb8b04",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/chris-wright-2677244687/",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "asked ABC News’ Jonathan Karl, interviewing Wright on ABC News’ “This Week” program.“He was president for four years, clearly so",
+      "note": "Same ABC This Week interview, his first answer to the question; words only call Biden the president, said before the line above. Reported by Raw Story; Newsweek has it as 'Clearly so.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -64,6 +105,25 @@
       "found": 0,
       "at": "2026-12-02T21:51:32.078Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Chris Wright\" Energy Secretary \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Wright Energy Secretary ABC This Week July 2026 Biden won 2020 transcript",
+        "search (leads only): Howard Lutnick asked who won 2020 election Trump cabinet (surfaced Newsweek item on Wright)",
+        "opened: https://www.rawstory.com/chris-wright-2677244687/",
+        "opened: https://www.newsweek.com/chris-wright-jay-clayton-biden-2020-election-12216112",
+        "not searched for: January 6 2021 statement search (Wright held no office then); ABC transcript page itself not opened",
+        "search: Chris Wright Energy Secretary asked Biden won 2020 election"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

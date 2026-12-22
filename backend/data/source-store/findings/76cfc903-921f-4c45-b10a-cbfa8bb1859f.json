@@ -260,6 +260,23 @@
       "found": 4,
       "at": "2026-10-30T22:57:34.508Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Christian Menefee \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Christian Menefee January 6 2021 electoral votes statement objection",
+        "search: Christian Menefee \"2020 election\" interview OR debate",
+        "search: Christian Menefee Harris County Attorney Trump stolen election Biden legitimately won",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (not a member then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

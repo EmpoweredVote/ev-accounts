@@ -1699,7 +1699,66 @@
           "sha256": "3ce4fe1352a646829a7042e7c9affe92500baf26151b56a93c39880f9ff00c53"
         }
       }
+    },
+    {
+      "id": "4dc57635bb33da3e42eb5ab257f3bd8b352627d8ef2ce8b2d4e8e13f5e226881",
+      "kind": "own-words",
+      "url": "https://democrats-homeland.house.gov/news/press-releases/ranking-member-thompson-statement-on-trumps-election-security-lies",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "He lost big, and the President offered no evidence tonight that challenges that conclusion.",
+      "note": "Thompson's own press release (House Homeland Security party). Also on the page: \"relitigate his well-documented 2020 election defeat.\" and \"will not change the outcome of the 2020 election\". Says the 2020 result stands.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ea14edf6eabc77bcdbd9c4eeb91c5c511815efa4f57a2b02719a6777fccfcd55",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/watch-trump-betrayed-trust-of-american-people-jan-6-co-chair-thompson-says",
+      "date": "2022-06-13",
+      "date_precision": "day",
+      "passage": "And he tried to remain in office after the people had voted him out, and the courts upheld the will of the people,\" Thompson said.",
+      "note": "Thompson's opening remarks as chair of the House January 6 committee, as published by PBS NewsHour. Says Trump lost and courts upheld the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bennie Thompson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Bennie Thompson January 6 2021 electoral votes statement objection Mississippi",
+        "search: Bennie Thompson Biden won OR legitimately elected OR big lie 2020 election",
+        "opened: https://democrats-homeland.house.gov/news/press-releases/ranking-member-thompson-statement-on-trumps-election-security-lies",
+        "opened: https://www.pbs.org/newshour/politics/watch-trump-betrayed-trust-of-american-people-jan-6-co-chair-thompson-says",
+        "blocked: https://mississippitoday.org/2021/07/27/january-6-insurrection-investigation-full-opening-statement-from-congressman-bennie-thompson/ (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -931,6 +931,29 @@
       "found": 1,
       "at": "2026-12-22T19:27:02.670Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Cory Mills \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Cory Mills January 6 2021 electoral votes statement objection (not in Congress then)",
+        "search: Cory Mills \"2020 election\" interview OR debate",
+        "search: Cory Mills Orlando Sentinel Biden legitimate fraud audit 2020",
+        "search: Cory Mills \"multitude of fraud\" Biden legitimate president",
+        "search: Cory Mills 2020 election Biden did not win OR legitimate OR stolen candidate 2022",
+        "opened: https://www.fox35orlando.com/news/republican-candidates-clash-district-7-congressional-debate (nothing on 2020 from him)",
+        "opened: https://www.orlandoweekly.com/news/majority-of-orlando-area-gop-congressional-candidates-believe-2020-election-was-illegitimate-32127829/ (reporter paraphrase only; he did not attend the forum; not saved)",
+        "blocked: https://floridianpress.com/2026/08/the-boogie-woogie-showdown-the-fl-cd-7-republican-primary-debate/ (403)",
+        "blocked: https://floridianpress.com/2024/02/mills-assured-that-trump-will-win-2024-election/ (403)",
+        "blocked: https://projects.propublica.org/politwoops/tweet/1519844176984252416 (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.217Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

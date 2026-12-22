@@ -1709,6 +1709,66 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "ba92d5cc8a218e3cd9af0f3ef8fc8c4abe374140f422304ba953b74f86da5b48",
+      "kind": "own-words",
+      "url": "https://www.wrvo.org/post/tenney-trump-capitol-attack-certifying-presidential-election-i-would-ve-been-torn",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "passage": "But then there were so many cases where we didn’t really get to the bottom of it and the cases seemed questionable.",
+      "note": "WRVO Public Media interview (Feb 24, 2021). She was not yet seated on Jan 6, 2021, so no vote. Asked how she would have voted on certifying, she said she would have been torn and may have objected to Pennsylvania. Reason: constitutional role of certified results versus questionable cases. Her preceding sentence: \"On one hand, I'm a constitutionalist,\" she said.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b4b4bb31d1133ee4b9df158d695733e9e472acf01e806d0ba94c255062403f02",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/press-releases/congresswoman-claudia-tenney-comments-one-year-anniversary-january-6",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Their focus is on persecuting former president Donald Trump and vilifying millions of Americans who have legitimate concerns about the security and integrity of our elections.“The US Capitol Police have confirmed that the Capitol building is still vulnerable, and that their workforce remains below appropriate levels of readiness.",
+      "note": "Partial phrase from her official House release on the Jan 6 anniversary. Does not say who won or mention 2020 directly.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "462943d16fb346ac0b015bc54bb9be98e4fa31607f91c8bc9ada95a14e78f776",
+      "kind": "own-words",
+      "url": "https://www.wskg.org/news/2021-02-24/representative-tenney-on-trump-insurrection-certifying-presidential-election",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "passage": "But then there were so many cases where we didn’t really get to the bottom of it and the cases seemed questionable.",
+      "note": "Her words in a WSKG public radio interview, on problems in 2020 election cases. The page tool returned the quote and may have clipped it. In the same interview she said that if the boards of elections certify 'and there's nothing presented to make you turn the other way', her vote would differ, 'But at that point, I really would've been torn.' The reporter's line that she has no objection to Biden being president is a paraphrase and is not saved as evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1734,6 +1794,24 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Claudia Tenney January 6 2021 electoral votes statement objection",
+        "opened: https://www.wrvo.org/post/tenney-trump-capitol-attack-certifying-presidential-election-i-would-ve-been-torn",
+        "opened: https://www.wskg.org/news/2021-02-24/representative-tenney-on-trump-insurrection-certifying-presidential-election",
+        "opened: https://tenney.house.gov/media/press-releases/congresswoman-claudia-tenney-comments-one-year-anniversary-january-6",
+        "search: Claudia Tenney 2020 election Biden won legitimately fraud statement electoral votes Pennsylvania",
+        "opened: https://cityandstateny.com/politics/2020/12/what-nys-gop-members-of-congress-are-saying-about-trumps-election-loss/175399 (no Tenney statement)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.241Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

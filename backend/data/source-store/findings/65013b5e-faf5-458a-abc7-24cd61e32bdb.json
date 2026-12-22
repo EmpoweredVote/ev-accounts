@@ -1244,6 +1244,29 @@
       "found": 3,
       "at": "2026-10-22T22:15:03.240Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Keith Self\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Keith Self\" January 6 2021 electoral votes statement objection",
+        "search: \"Keith Self\" \"2020 election\" interview OR debate",
+        "search: Keith Self congressman stolen OR rigged OR Biden won 2020 election candidate Collin County",
+        "search: Keith Self 2020 presidential election stolen voter fraud Article 2 voter guide answer",
+        "opened: https://www.ketr.org/2024-02-13/republican-collin-county-u-s-rep-keith-self-faces-multiple-primary-challengers (no Self words on 2020)",
+        "opened: https://www.cbsaustin.com/news/local/ted-cruz-and-16-other-texans-refused-to-certify-the-2020-election (Self not mentioned)",
+        "opened: https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647 (Self not mentioned)",
+        "blocked: https://voterguide.dallasnews.com/2024-primary/candidates/3682 (host not found; the answer was seen only in a search summary, so not saved)",
+        "blocked: https://www.keranews.org/news/2024-02-26/collin-county-primary-voter-guide-whats-at-stake (redirected away)",
+        "blocked: https://ballotpedia.org/Keith_Self (empty page)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.262Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

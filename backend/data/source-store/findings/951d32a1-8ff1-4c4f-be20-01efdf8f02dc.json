@@ -1887,7 +1887,112 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "637e3be86078cca5e9ffa72d4638f1e5c1329bbe6ed0addb7d798f0b16d3d223",
+      "kind": "own-words",
+      "url": "https://hudson.house.gov/press-releases/statement-on-the-electoral-college-vote",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "Currently, millions of people do not trust the outcome of this presidential election because there is incontrovertible evidence of voter irregularity- if not outright fraud- in multiple states.",
+      "note": "His House press release announcing he would object to electoral votes on Jan 6 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.232Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ef0a1658b94c6a5cf83085162384ebc053925bb323a968b8356a5fa8c56a03be",
+      "kind": "record",
+      "url": "https://hudson.house.gov/press-releases/statement-on-the-electoral-college-vote",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "The latest example is Facebook disabling the account of the Republican joint fundraising committee for the Georgia Senate special election.For these reasons, I believe it is my Constitutional duty to object to certifying the Electoral College votes of certain states that violated their own election laws.I know there are many who will disagree with my decision to object, and the hyper-partisan hysteria from some on the left and in the media is predictable.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Reason given in his own release for objecting: states changed election laws in ways he said violated the Constitution. He objected to Arizona and Penn",
+      "note": "Reason given in his own release for objecting: states changed election laws in ways he said violated the Constitution. He objected to Arizona and Pennsylvania per WUNC/Salisbury Post. Quote is clipped by the page-reading tool.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.232Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1fe76ffd7b068f1b6566a93a4a830afa7cec13a393043f341f207c0ea7e145fc",
+      "kind": "own-words",
+      "url": "https://hudson.house.gov/press-releases/statement-on-the-electoral-college-vote",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "The American people need to have confidence in the integrity of our election process.",
+      "note": "Same release; his stated reason for the objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.232Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.232Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Richard Hudson \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://hudson.house.gov/press-releases/statement-on-the-electoral-college-vote",
+        "opened: https://www.salisburypost.com/?p=490540",
+        "opened: https://www.salisburypost.com/?p=491185",
+        "opened: https://cardinalpine.com/2024/01/05/how-7-north-carolina-republicans-helped-set-the-stage-for-jan-6/",
+        "opened: https://www.yahoo.com/news/nc-members-congress-agree-donald-025942558.html (reports he did not respond; not saved)",
+        "interview/debate search not run separately; no later statement found",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.232Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

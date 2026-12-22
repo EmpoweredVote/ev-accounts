@@ -1296,6 +1296,23 @@
       "found": 4,
       "at": "2026-12-22T19:22:35.060Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Valerie Foushee \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Valerie Foushee January 6 2021 electoral votes statement; 2020 election certification",
+        "search: Valerie Foushee Jan. 6 anniversary statement democracy 2020 election",
+        "blocked: https://ncnewsline.com/2025/01/06/north-carolina-jan-6-riots-republicans-trump-return/ (HTTP 403)",
+        "nothing found: no page opened with her own words on the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.233Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -765,6 +765,66 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "f20d48add655ce7378808e4934fc4c602fafe6b9a770d112567bd24fe0727a94",
+      "kind": "own-words",
+      "url": "https://www.collins.senate.gov/newsroom/senator-collins-speaks-support-electoral-college-certification-vote",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“The states have done their job by certifying the election results.",
+      "note": "Collins's own floor remarks, published on her Senate site, in support of counting the electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f388f4ca47841f1d84259137f4bee9fe1d6d549a8a47f0e0943ee40bc16ca34d",
+      "kind": "own-words",
+      "url": "https://www.collins.senate.gov/newsroom/senator-collins-speaks-support-electoral-college-certification-vote",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We should affirm the certified results of each state by counting the votes of their electors.",
+      "note": "Same remarks. This is the reason she gave for supporting the count: states certified results, and she also noted the court challenges were rejected.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "25f6b893cbbd0dd604ce72d2c37034defacc344e77c300692850429db8c206b1",
+      "kind": "own-words",
+      "url": "https://www.collins.senate.gov/newsroom/senator-collins%E2%80%99-statement-2020-presidential-election-results",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "Senator Susan Collins released this statement: “First, I would offer my congratulations to President-elect Biden on his apparent victory – he loves this country, and I wish him every success.",
+      "note": "Collins's own statement on her Senate site. The quote is the start of a longer sentence; it calls Biden the apparent winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -793,6 +853,26 @@
       "found": 11,
       "at": "2026-12-03T00:29:31.361Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Susan Collins January 6 2021 electoral votes statement objection",
+        "search: Susan Collins \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.collins.senate.gov/newsroom/senator-collins-speaks-support-electoral-college-certification-vote",
+        "opened: https://www.collins.senate.gov/newsroom/senator-collins%E2%80%99-statement-2020-presidential-election-results",
+        "not run: the interview/debate search",
+        "search: Susan Collins Biden won election legitimately fair interview 2020 election",
+        "opened: https://www.bangordailynews.com/2020/11/20/politics/susan-collins-trump-wrong-to-pressure-gop-officials-over-election-results",
+        "opened: https://digital-release.thehill.com/?p=524790 (2020-11-06: 'We must all respect the outcome of elections' and 'Allegations of irregularities can be adjudicated by the courts'; neither names a winner or speaks to fairness, so not saved)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.227Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

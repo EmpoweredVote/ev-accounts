@@ -1188,7 +1188,68 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "e0ccf524d6e41f7e55b13ff0103ec9b25abb3d0b7eb54acb67cfa4b0a7f73096",
+      "kind": "own-words",
+      "url": "https://feenstra.house.gov/media/press-releases/rep-randy-feenstra-statement-electoral-college-certification",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "To date, no state has sent a new slate of electors -- even though they have the constitutional power to do so. Therefore, the results of the Electoral College will stand.“I will always be a strong advocate and supporter of efforts to uphold the security and trust Americans have in our election system, such as implementing strict voter ID laws like we have here in Iowa.",
+      "note": "Feenstra's own House press release, Jan 7 2021. He gave his oath and the Twelfth Amendment as his reasons. He does not name the winner. Elsewhere in it he says free, fair and legal elections matter and calls for election integrity hearings. News reports in Dec 2020 say he declined to call Biden president-elect, but only paraphrases were opened, so that is a lead, not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8cd19b9bc7d30da89983a61e7e2adda803008e0fb2c41acc5809d67193dc69d2",
+      "kind": "own-words",
+      "url": "https://www.radioiowa.com/?p=154190",
+      "date": "2020-12-21",
+      "date_precision": "day",
+      "passage": "“If you really look at the circumstance and this is the first time ever in our country that we have ever had mail-in ballot predominantly,” Feenstra says, “so I think we all want to make sure protect what we have and there’s still some litigation out there and, for me, all right, let’s make sure that litigation is done and let’s move forward.”",
+      "note": "Feenstra on Iowa PBS Iowa Press, reported by Radio Iowa. Radio Iowa reports he said it was too early to call Biden the winner. This is a reporter's summary and not his words. No later statement found. Open point not settled.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Randy Feenstra January 6 2021 electoral votes statement objection",
+        "search: Randy Feenstra \"2020 election\" interview OR debate Biden won",
+        "opened: https://feenstra.house.gov/media/press-releases/rep-randy-feenstra-statement-electoral-college-certification",
+        "opened: https://whoradio.iheart.com/content/2020-12-18-incoming-iowa-us-rep-feenstra-not-ready-to-call-biden-president-elect (reporter's paraphrase only, no direct quotes; not saved as evidence)",
+        "lead only, not opened: Iowa PBS Iowa Press Dec 18 2020 interview; Gazette Dec 17 2020",
+        "search: Randy Feenstra Did Joe Biden win 2020 election legitimate",
+        "opened: https://whoradio.iheart.com/content/2020-12-18-incoming-iowa-us-rep-feenstra-not-ready-to-call-biden-president-elect (reporter paraphrase only, no direct quotes)",
+        "opened: https://www.radioiowa.com/?p=154190"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

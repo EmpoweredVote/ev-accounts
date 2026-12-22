@@ -1251,6 +1251,46 @@
           "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
         }
       }
+    },
+    {
+      "id": "bfb870ad46085b0571cddff8b15167de95d5546d3fd0364d2c583d0c2885db02",
+      "kind": "own-words",
+      "url": "https://apps.montanafreepress.org/election-guide-2022/ryan-zinke",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I support the reforms signed into law by Governor Gianforte and believe elections should be run by the states.Q2: Do you believe Joe Biden was legitimately elected president in 2020?Ryan Zinke:Joe Biden is the 46th president of the United States.Q3: The cost of health care is a concern for many Montana families.",
+      "note": "Zinke's written answer in the Montana Free Press 2022 election guide to the question \"Do you believe Joe Biden was legitimately elected president in 2020?\" Words only call Biden the president; they do not directly say whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "36c20075acd06380557e8e7903275d050dc4f4dae9ff332b93efd2801c4ed1d1",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/montana-news/2022-10-24/zinke-tranel-lamb-positions",
+      "date": "2022-09-29",
+      "date_precision": "day",
+      "passage": "You the voters need to choose.Ryan Zinke: I think Montana does a pretty good job of elections.",
+      "note": "Montana Public Radio, Oct 24 2022, summarizing the Sept 29 2022 debate answer when asked whether Biden was duly elected. He did not directly answer the question; he spoke of Montana elections and opposed federal takeover of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1298,6 +1338,27 @@
       "found": 1,
       "at": "2026-12-22T19:26:34.387Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ryan Zinke January 6 2021 electoral votes statement objection (not in Congress then; no result)",
+        "search: Ryan Zinke \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ryan Zinke 2022 campaign Biden legitimately elected debate Tranel",
+        "opened: https://apps.montanafreepress.org/election-guide-2022/ryan-zinke",
+        "opened: https://www.mtpr.org/montana-news/2022-10-24/zinke-tranel-lamb-positions",
+        "search: Ryan Zinke 2020 election Biden legitimately won Texas v. Pennsylvania statement",
+        "search: Ryan Zinke Biden 2020 election stolen OR legitimate OR won",
+        "search: Zinke statement electoral college December 2020 Biden president-elect",
+        "no page opened that held his words; results held nothing from him beyond the already-read pages"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

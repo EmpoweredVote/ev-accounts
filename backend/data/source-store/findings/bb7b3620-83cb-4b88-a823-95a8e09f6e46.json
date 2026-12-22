@@ -1403,5 +1403,26 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jake Ellzey \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jake Ellzey January 6 2021 electoral votes statement objection",
+        "search: Jake Ellzey 2021 runoff debate Trump election irregularities",
+        "search: Jake Ellzey says Biden legitimately won 2020 election interview",
+        "opened: https://insurrectionindex.org/records/person/jake-ellzey (password-gated, no content; advocacy group page, lead only)",
+        "opened: https://www.texastribune.org/2021/07/21/jake-ellzey-susan-wright-texas-congressional-6/ (no statement by Ellzey on 2020 election)",
+        "opened: https://www.texastribune.org/2022/01/06/texas-congress-ted-cruz-2020-election-jan-6 (does not mention Ellzey)",
+        "Not in Congress on Jan 6 2021 (took office July 2021), so no objection vote exists."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

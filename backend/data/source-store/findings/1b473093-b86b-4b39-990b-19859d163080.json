@@ -502,6 +502,21 @@
       "found": 1,
       "at": "2026-10-30T14:59:55.107Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adam Gray \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Adam Gray congressman 2020 election Trump lost OR \"Biden won\" OR \"January 6\" statement",
+        "note: the January 6 2021 and interview/debate searches were not run separately for this person; Gray was a state Assembly member in 2020 and the two searches run returned nothing about him"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

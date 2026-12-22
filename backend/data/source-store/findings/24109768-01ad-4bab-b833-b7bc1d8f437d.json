@@ -1302,6 +1302,88 @@
           "sha256": "12faba4016dbd550f3543e122db552e9dd4baa48bcabe933217b5306cb403644"
         }
       }
+    },
+    {
+      "id": "8be8be20d1cc07e5dbc6387a13c75a6f83cc826ca5b60023a9fff607c94fd34c",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2021/01/02/daines-calls-for-election-commission-to-restore-trust-following-irregularities-in-2020-presidential-election/",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Daines issued the following statement: “An unprecedented number of Americans have significant doubts about the integrity of 2020 presidential election results.",
+      "note": "Daines's own press release, before January 6, 2021, announcing he would object absent an election commission; gives his reason (doubts about integrity of results). Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6678eb1616ab97ef4f61481e0d6d988761b748867652acd6bd9ee1dfb115d3e0",
+      "kind": "own-words",
+      "url": "https://www.daines.senate.gov/2021/01/02/daines-calls-for-election-commission-to-restore-trust-following-irregularities-in-2020-presidential-election/",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "By any measure, the allegations of fraud and irregularities in the 2020 election exceed any in our lifetimes.",
+      "note": "Joint statement with other senators posted on his official site, ahead of January 6 certification, explaining the planned objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b8c5233e887feded8975e220b879508d0990cca44a616f524454d9bb155b4f66",
+      "kind": "own-words",
+      "url": "https://www.mtpr.org/post/rosendale-first-montana-congressman-mansfield-metcalf-reject-electoral-votes",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Daines?Rachel Cramer: Daines, along with 10 GOP senators, had been planning to object to votes from certain states unless Congress formed a committee to do an emergency audit, but he reversed course after insurgents mobbed the Capitol Wednesday afternoon.In a statement from Daines’s office Wednesday evening, Daines said, “We must restore confidence in our electoral process. We must, and we will, have a peaceful and orderly transition of power.”Montana’s Democratic Senator Jon Tester certified all of the state’s electoral results.Earlier in the day during a Tele-townhall, Tester condemned lawmakers who said they would make objections.“This is one of the worst days that I’ve spent in Washington, D.C.",
+      "note": "Montana Public Radio report quoting Daines after he withdrew his planned objection once the Capitol was breached; he certified all states.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2c5f0a558113c7dc546766b7916e2cf373166cc6537e78535b098c98997a157",
+      "kind": "record",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "act": "signed",
+      "motion": "Signed a joint statement on the 2020 result",
+      "note": "Signed a joint statement on the 2020 result. It says: Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1334,6 +1416,22 @@
       "found": 10,
       "at": "2026-12-22T19:28:31.369Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steve Daines January 6 2021 electoral votes statement objection Arizona",
+        "opened: https://www.daines.senate.gov/2021/01/02/daines-calls-for-election-commission-to-restore-trust-following-irregularities-in-2020-presidential-election/",
+        "opened: https://www.mtpr.org/post/rosendale-first-montana-congressman-mansfield-metcalf-reject-electoral-votes",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

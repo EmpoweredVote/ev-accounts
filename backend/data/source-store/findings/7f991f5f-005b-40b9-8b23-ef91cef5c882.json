@@ -690,6 +690,22 @@
       "found": 2,
       "at": "2026-10-22T22:18:23.440Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sheri Biggs \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sheri Biggs 2024 Biden won 2020 election legitimate OR stolen debate OR interview Mark Burns",
+        "search: \"Sheri Biggs\" 2020 election Trump won OR \"Biden won\" OR fraud OR \"election integrity\"",
+        "opened: none (no relevant leads; results were namesakes or profile pages)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.259Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

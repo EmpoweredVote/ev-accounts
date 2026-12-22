@@ -638,6 +638,46 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d1a760af5999e77d0352c0ebec9ed8f2a215bc785ab9cf858f58c81020c1f96e",
+      "kind": "own-words",
+      "url": "https://www.azfamily.com/2022/09/29/arizona-attorney-general-candidates-argue-over-2020-election-abortion-during-debate/?outputType=amp",
+      "date": "2022-09-28",
+      "date_precision": "day",
+      "passage": "“At the time with the issues, I said no, I would not have, until it was resolved,” said Hamadeh.",
+      "note": "Hamadeh's words at the Sept 28, 2022 Arizona attorney general debate, as quoted by azfamily (a TV station), on whether he would have certified the 2020 result. Quote is a fragment as printed; it does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aeb55fdeb6912a643cffc0473854954b20909b4027c2de98458c96db61b59e6c",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2022/10/12/arizona-attorney-general-abe-hamadeh-republican-running-against-leftist-mob/",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "“I think it’s interesting that they’ve now changed to email voting. It seemed odd.”",
+      "note": "Hamadeh in a Cronkite News (Arizona PBS) interview, expressing doubt about voting procedures. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -666,6 +706,22 @@
       "found": 5,
       "at": "2026-10-31T00:50:36.456Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Abraham Hamadeh \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Abraham Hamadeh \"2020 election\" interview OR debate",
+        "opened: https://www.azfamily.com/2022/09/29/arizona-attorney-general-candidates-argue-over-2020-election-abortion-during-debate/?outputType=amp",
+        "opened: https://cronkitenews.azpbs.org/2022/10/12/arizona-attorney-general-abe-hamadeh-republican-running-against-leftist-mob/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

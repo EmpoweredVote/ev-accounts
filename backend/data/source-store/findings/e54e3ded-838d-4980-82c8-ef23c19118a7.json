@@ -483,5 +483,23 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Shomari Figures \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Shomari Figures 2024 debate Caroline Wilson \"2020 election\" Biden legitimately won",
+        "search: Shomari Figures election denial OR \"Biden won\" OR \"2020 election\" interview",
+        "not run: January 6 2021 statement search (not in office in 2021; no search for it)",
+        "no pages opened"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

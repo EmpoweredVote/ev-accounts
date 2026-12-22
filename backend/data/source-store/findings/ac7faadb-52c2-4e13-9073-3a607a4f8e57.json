@@ -620,6 +620,66 @@
           "sha256": "582917c5244a0d0f764c5743e636a940994cc5a49430e239ae62f1b6afc08111"
         }
       }
+    },
+    {
+      "id": "2071186be34ec07bc1622b17d893f9e2cbb6d4d11a8edc1babcb7203265edaf1",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/news/tammy-baldwin-cavalier-johnson-milwaukee-votes-elections",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "“Joe Biden won Wisconsin in 2020, and that is indisputable.",
+      "note": "Baldwin, as reported by Wisconsin Public Radio (Anya van Wagtendonk). Same article: 'There was a nonpartisan audit that confirmed that there was no widespread fraud in the state of Wisconsin.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0ab74ae721a08133c43ba3712c69d5e4b54c4e57b0c12e56035cb494323748b3",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2020/nov/17/tammy-baldwin/yes-department-homeland-security-declared-nov-3-el/",
+      "date": "2020-11-15",
+      "date_precision": "day",
+      "passage": "Tammy Baldwin stated on November 15, 2020 in a TV interview: “We heard from the Department of Homeland Security … that this was probably the most secure election that’s ever been run in the United States.”",
+      "note": "Baldwin on WISN-TV 'UpFront', Nov 15, 2020; quoted in a PolitiFact fact-check published Nov 17, 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "28c1f74e6f3118df2e3967f139cd09b4756f2cd2db726d3fd000998c916628ed",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/2021/01/06/sen-baldwin-its-disgraceful/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Baldwin “It’s Disgraceful” By Urban Milwaukee - Jan 6th, 2021 02:38 pm I am safe, but it’s disgraceful that our country has to experience this violence because of Trump’s lies, conspiracies and un-American attacks on our Democracy.",
+      "note": "Baldwin's post on X on Jan 6, 2021, as published by Urban Milwaukee; goes on to blame Trump's lies (per the page). Does not address the electoral votes directly.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -673,6 +733,26 @@
       "found": 3,
       "at": "2026-10-27T21:49:47.816Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tammy Baldwin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tammy Baldwin \"Joe Biden won Wisconsin\" statement",
+        "search: Tammy Baldwin statement Congress certifies Biden victory January 7 2021",
+        "opened: https://urbanmilwaukee.com/2021/01/06/sen-baldwin-its-disgraceful/",
+        "opened: https://politifact.com/factchecks/2020/nov/17/tammy-baldwin/yes-department-homeland-security-declared-nov-3-el/",
+        "opened: https://www.baldwin.senate.gov/news/press-releases/senator-baldwin-votes-for-electoral-count-reform-and-presidential-transition-improvement-act-to-safeguard-presidential-elections",
+        "opened: https://www.wpr.org/news/tammy-baldwin-cavalier-johnson-milwaukee-votes-elections",
+        "opened: https://www.wispolitics.com/2021/dc-wrap-tiffany-fitzgerald-oppose-electoral-votes-as-congress-finalizes-bidens-win-in-bipartisan-vote/"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

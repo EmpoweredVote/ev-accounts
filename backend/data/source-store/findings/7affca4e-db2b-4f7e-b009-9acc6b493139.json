@@ -629,7 +629,107 @@
           "sha256": "c0afea1f0d479b546ee8934d80836438cb6bb8d29013f51af3db1bdb5917fa32"
         }
       }
+    },
+    {
+      "id": "858f8f6597778fa0d67359653fd99d3140e5fd9eebde5895538dfd2ebbe714fc",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/newsroom/press-releases/tuberville-statement-on-electoral-vote-certification",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "I have serious concerns that the state of Arizona did not act in accordance with their own duly enacted laws when conducting this election.",
+      "note": "Tuberville's official Senate press release explaining his vote against seating Arizona and Pennsylvania electors (fragment of sentence as returned by fetch tool). The release does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eef7b29db72939920bdd2e505a3eefd4a717ccba1f3c098531cff885ae639538",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/newsroom/press-releases/tuberville-statement-on-electoral-vote-certification",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Because I promised to raise these concerns on behalf of my constituents, I voted against seating the electors from Arizona and Pennsylvania.",
+      "note": "Same official release; the vote record with his stated reason that he promised to raise constituents' concerns.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "87f816bfadbc41057924751a4a6598de503d45b631e40ed1ef6852308e7800db",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/tommy-tuberville-2675060471",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "passage": "\"They cheated the heck out of President Trump.",
+      "note": "Tuberville quoted in a Raw Story article (news outlet, reporter's page) from Jan. 29, 2026; he also said ballot boxes were stuffed. Raw Story's reporter reported he said Trump legitimately won; fetch tool could not confirm that wording on the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2c5f0a558113c7dc546766b7916e2cf373166cc6537e78535b098c98997a157",
+      "kind": "record",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "act": "signed",
+      "motion": "Signed a joint statement on the 2020 result",
+      "note": "Signed a joint statement on the 2020 result. It says: Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tommy Tuberville January 6 2021 electoral votes statement objection reason",
+        "search: Tommy Tuberville \"2020 election\" interview Biden won legitimately OR stolen OR fraud",
+        "opened: https://www.tuberville.senate.gov/newsroom/press-releases/tuberville-statement-on-electoral-vote-certification",
+        "opened: https://www.rawstory.com/tommy-tuberville-2675060471",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

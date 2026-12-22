@@ -692,6 +692,46 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d38eadaf07ed07db4eb4d6d67e0f7ec00d4d6aec903d579338e3c5dae31127fc",
+      "kind": "own-words",
+      "url": "https://www.wnmufm.org/government/2021-01-07/peters-statement-on-siege-at-capitol-congress-certifying-the-electoral-college-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "His words and actions incited domestic terrorists who endangered democratically elected leaders, staff and law enforcement.“It was horrific that as members carried out their constitutional duty they were disrupted and threatened by armed rioters in a desperate attempt to keep President Trump in power.“We had a secure, free and fair election that was certified by Michigan and every other state.",
+      "note": "Peters's own statement on the night Congress certified the vote, reposted by WNMU-FM (Northern Michigan University public radio). Says the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ab6d263eafcc99c0cfe4bece48c1ce48a53a9adbc48baf9ca352c08fa3c6c61",
+      "kind": "own-words",
+      "url": "https://www.wnmufm.org/government/2021-01-07/peters-statement-on-siege-at-capitol-congress-certifying-the-electoral-college-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "There is no question that Joe Biden and Kamala Harris will be sworn into office on January 20th.“We cannot allow these events to deter us from doing the important work ahead of us.",
+      "note": "Same statement, reposted by WNMU-FM. Says Biden won and will take office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -719,6 +759,21 @@
       "found": 7,
       "at": "2026-12-03T00:29:29.690Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gary Peters January 6 2021 certification electoral votes statement 2020 election",
+        "blocked: https://www.peters.senate.gov/newsroom/press-releases/peters-statement-on-siege-at-capitol-congress-certifying-the-electoral-college-votes (403)",
+        "opened: https://www.wnmufm.org/government/2021-01-07/peters-statement-on-siege-at-capitol-congress-certifying-the-electoral-college-votes (repost of his statement)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.228Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

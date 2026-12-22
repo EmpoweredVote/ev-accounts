@@ -1586,5 +1586,24 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: David Schweikert \"2020 election\" Biden won OR stolen OR fraud",
+        "search: David Schweikert January 6 2021 electoral votes statement objection",
+        "opened: https://cronkitenews.azpbs.org/2021/01/09/arizona-lawmakers-split-on-party-lines-over-challenges-to-electoral-votes/ (no Schweikert quote)",
+        "blocked: https://www.phoenixnewtimes.com/news/david-schweikert-says-fact-tree-determined-his-votes-on-2020-election-results-11527883 (403)",
+        "blocked: https://www.phoenixnewtimes.com/news/most-arizona-congressional-republicans-voted-to-overturn-states-election-results-11524037 (403)",
+        "lead only, not saved: reports that he voted against the Arizona objection and for the Pennsylvania objection; Congressional Record roll call not opened; interview/debate search not run"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

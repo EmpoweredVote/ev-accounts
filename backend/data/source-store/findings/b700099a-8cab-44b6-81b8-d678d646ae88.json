@@ -771,7 +771,63 @@
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
       }
+    },
+    {
+      "id": "2d6c19fc417f599aaff87fcf929ac8cd232505f658ecf02cfeb3e9fad38e22b3",
+      "kind": "own-words",
+      "url": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-the-president-and-congressional-republicans-refusal-to-accept-the-free-and-fair-election-results-is-an-assault-on-our-democracy",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "There was no voter fraud. He lost.",
+      "note": "Murphy's Senate floor remarks of November 11, 2020, posted by his Senate office. He also said the American people 'chose Joe Biden as President of the United States.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "89cb58d321a799dabf02e83a9ad8872f02b1fa9f48113a2dc7983cfdd4671114",
+      "kind": "own-words",
+      "url": "https://www.murphy.senate.gov/newsroom/press-releases/murphy-marks-january-6-anniversary-the-new-republican-mainstream-cares-more-about-preserving-power-not-democracy",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "Trump lost the election. He lost the election by 7 million votes.",
+      "note": "Murphy's Senate floor speech on the eve of the January 6 anniversary, posted by his Senate office (page dated 2022-01-06). Also says party 'believe Joe Biden didn't win, even though they have zero evidence to back this claim.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chris Murphy January 6 2021 electoral votes statement Senate floor",
+        "opened: https://www.murphy.senate.gov/newsroom/press-releases/murphy-the-president-and-congressional-republicans-refusal-to-accept-the-free-and-fair-election-results-is-an-assault-on-our-democracy",
+        "opened: https://www.murphy.senate.gov/newsroom/press-releases/murphy-marks-january-6-anniversary-the-new-republican-mainstream-cares-more-about-preserving-power-not-democracy"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

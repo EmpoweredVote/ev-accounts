@@ -1156,6 +1156,26 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "d5b7cb70e94c96cc46349f7e678865a035c27c445e1cb3b513879f47da4c32ea",
+      "kind": "own-words",
+      "url": "https://jewishinsider.com/2021/12/glenn-ivey-gavels-in/",
+      "date": "2021-12-03",
+      "date_precision": "day",
+      "passage": "“One of the big problems we’ve got right now is leaders in Congress — in the House, the Senate — [and] governors sort of cowering from the responsibility of standing up to the folks who were spouting lies,” said Ivey, referring to claims that “‘the election was stolen,’ [and] the ‘stop the steal’ stuff. I mean, that’s all false.”",
+      "note": "Interview in Jewish Insider; he was a congressional candidate then (not yet in Congress, so no Jan 2021 vote). He calls claims the election was stolen false.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.203Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1180,6 +1200,30 @@
       "found": 3,
       "at": "2026-10-31T00:50:36.602Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Glenn Ivey \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Glenn Ivey January 6 2021 electoral votes statement objection",
+        "search: Glenn Ivey \"2020 election\" interview OR debate",
+        "search: Glenn Ivey Trump stolen election OR election denier",
+        "blocked: https://www.marylandmatters.org/?p=73139 (403)",
+        "opened: https://centermaryland.org/2022/glenn-ivey-enters-the-house-determined-to-prevent-democracy-from-crumbling (nothing on 2020 result)",
+        "opened: https://ivey.house.gov/media/in-the-news/congressman-ivey-trump-biden-and-house-dems (nothing on 2020 result)",
+        "search: Glenn Ivey 2020 election Biden won fair statement January 6",
+        "search: Glenn Ivey candidate Jan 6 Trump lost election stolen",
+        "blocked: https://democrats-homeland.house.gov/download/ivey-opening-statement-oia-051123&download=1 (HTTP 410)",
+        "opened: https://ivey.house.gov/media/press-releases/congressman-glenn-ivey-provides-statement-final-hearing-task-force-attempted - Dec 2024, nothing on the 2020 result",
+        "opened: https://jewishinsider.com/2021/12/glenn-ivey-gavels-in/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.203Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1747,7 +1747,71 @@
           "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
         }
       }
+    },
+    {
+      "id": "5214a1972ebd76768a99d221c48e0eb34d63e83c78208d51c5e788a322d9421b",
+      "kind": "own-words",
+      "url": "https://newstalk1290.com/congressman-ronny-jackson-to-object-to-electoral-college-certification-on-wednesday/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "We don’t stand for FRAUD in Texas, and I will FIGHT it until the end",
+      "note": "NewsTalk 1290 (Townsquare Media), Jan 4 2021: Jackson's tweet announcing he would object to the Electoral College count. Same article quotes him: \"I’m CHALLENGING the Electoral College because the patriotic citizens I represent DESERVE to know\" (page continues; the rest of that sentence, which the article reports as whether the election was fraudulent, was not returned in exact words).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "94a9b3335eaab0fde10d292860b4bea048e7522198ecc974f7a35733c435eda4",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House roll call 10, Jan 6 2021, Clerk of the House. Jackson recorded Yea; failed 121 to 303 (matches the Arizona objection tally; page does not name t",
+      "note": "House roll call 10, Jan 6 2021, Clerk of the House. Jackson recorded Yea; failed 121 to 303 (matches the Arizona objection tally; page does not name the state).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ronny Jackson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ronny Jackson January 6 2021 electoral votes statement objection",
+        "search: Ronny Jackson \"2020 election\" \"was stolen\" OR \"rigged\" OR \"legitimate\" Jackson said",
+        "opened: https://newstalk1290.com/congressman-ronny-jackson-to-object-to-electoral-college-certification-on-wednesday/",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://cbsaustin.com/news/local/dist-13-rep-jackson-among-those-sought-for-questioning-by-house-jan-6-committee (May 2022 statement about the committee only; not about the result; not saved)",
+        "opened: https://www.tpr.org/government-politics/2021-01-07/who-are-the-texas-representatives-that-objected-to-election-results (lists him; no quote)",
+        "not opened: Fox News Radio Nov 2020 interview page (search lead only)",
+        "interview/debate search not run beyond above"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

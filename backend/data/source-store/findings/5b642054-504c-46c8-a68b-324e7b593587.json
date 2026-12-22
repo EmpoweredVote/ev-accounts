@@ -1479,7 +1479,67 @@
           "sha256": "754a69707f6263259eec7125f12308471ebad5dc894ade7c5afea0a2ec73a37a"
         }
       }
+    },
+    {
+      "id": "03b803db0af8b9523b01d7ed91f15913b014f5ea4fc338746289b23ba364b336",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, January 6, 2021 count: she is recorded Nay on this vote on agreeing to an objection to electoral votes. Same on roll011.xml. No",
+      "note": "House Clerk roll call, January 6, 2021 count: she is recorded Nay on this vote on agreeing to an objection to electoral votes. Same on roll011.xml. No reason on the page. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "770d11d8864e04efca8c05784d84df681c8758ed4d8c83d3c4a213ea0185ad13",
+      "kind": "own-words",
+      "url": "https://stevens.house.gov/media/press-releases/rep-haley-stevens-statement-biden-harris-inauguration",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "The inauguration of President Biden and Vice President Harris completed the peaceful transfer of power as required by our Constitution.",
+      "note": "Her office's statement on inauguration day. It calls Biden the president and does not discuss the election result or fairness. Published on her House site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Haley Stevens January 6 2021 electoral votes statement Biden won 2020 election",
+        "opened: https://www.michiganpublic.org/politics-government/2021-01-06/how-michigan-politicians-responded-to-situation-at-the-u-s-capitol (her posts are about sheltering, not the result)",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://stevens.house.gov/media/press-releases/rep-haley-stevens-statement-biden-harris-inauguration"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.228Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

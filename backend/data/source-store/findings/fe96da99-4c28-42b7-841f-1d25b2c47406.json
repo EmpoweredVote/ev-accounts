@@ -1514,6 +1514,70 @@
           "sha256": "0d874cea49b80e2d639ede0894fb120a630b4c5152ac55a217efd53384837856"
         }
       }
+    },
+    {
+      "id": "fa135363a1231cc3e9efc11d3c9ef077ecfcc9bcbddf51c705fb4ce563e39ab7",
+      "kind": "record",
+      "url": "https://jasonsmith.house.gov/2020/12/31/we-will-object",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "We will object. Our hope is that others will join us.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Joint statement posted by Rep. Jason Smith's office; Graves is listed as a co-author with Reps. Smith, Hartzler and Long. Their stated reason: concern",
+      "note": "Joint statement posted by Rep. Jason Smith's office; Graves is listed as a co-author with Reps. Smith, Hartzler and Long. Their stated reason: concern about the integrity of Missouri votes (Georgia signature checks, Pennsylvania late mail ballots, Nevada out-of-state voting). Page also says: \"We must protect the integrity of each vote cast by every law-abiding Missourian.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eee55297e126adf84fcc184cdec2c8d2bb414c557290b0f33bef0577da27d10d",
+      "kind": "own-words",
+      "url": "https://stjosephpost.com/posts/c63e1df8-3423-42ce-8bb7-a0b0ca640f41",
+      "date": "2023-08-28",
+      "date_precision": "day",
+      "passage": "“My vote had more to do with those outcomes in Senate and House races than it did with the president.”The caller challenged Graves on his vote, asking if he regretted it.Graves says he is more concerned about how state voting irregularities might affect the majorities in the Senate and House in Washington, D.C.",
+      "note": "Graves in a St. Joseph Post article (Brent Martin) on his vote against accepting the 2020 Electoral College results, giving his reason. Same article: \"Just the simple fact that states allow mail-in voting with no signature verification is just flat-out wrong,\". Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1538,6 +1602,26 @@
       "found": 0,
       "at": "2026-10-22T21:49:46.970Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sam Graves \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sam Graves January 6 2021 electoral votes statement objection",
+        "search: Sam Graves 2020 election Biden legitimate interview OR town hall OR op-ed",
+        "opened: https://jasonsmith.house.gov/2020/12/31/we-will-object",
+        "opened: https://stjosephpost.com/posts/c63e1df8-3423-42ce-8bb7-a0b0ca640f41",
+        "opened: https://stjosephpost.com/posts/8a399ecb-1e3f-47f7-abe5-d5ab964a6cbd (headline only, no quotes)",
+        "opened: https://clerk.house.gov/Votes/202110 (could not tell Graves MO from Graves LA; vote not saved)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

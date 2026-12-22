@@ -2919,7 +2919,69 @@
           "sha256": "89e5de10bab47f2786500a00c91666db1d944cdd904ac881d4c6e02db8eb7cf8"
         }
       }
+    },
+    {
+      "id": "0399eb01805b1c7f259269c0e90766c7c0f85e36735267ed6831228f1dd264cb",
+      "kind": "record",
+      "url": "https://www.wlrn.org/news/2021-01-07/heres-how-south-florida-representatives-voted-on-decertifying-electoral-college-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Darren Soto (D) - NAYRep.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: WLRN roll-call listing shows Soto voted NAY on both the Arizona and Pennsylvania objections to electors. No reason is on the page. Quote is only his l",
+      "note": "WLRN roll-call listing shows Soto voted NAY on both the Arizona and Pennsylvania objections to electors. No reason is on the page. Quote is only his listed name; the vote is in the page's table.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f5798c977087ff331528cb975c0366dc5992ac0713cb6325f33ba8a7be21b7d7",
+      "kind": "own-words",
+      "url": "https://soto.house.gov/media/press-releases/soto-gives-personal-account-insurrection-house-floor",
+      "date": "2021-02-05",
+      "date_precision": "day",
+      "passage": "We will return to the chamber and we will do our duty.\"Arizona receives its objection, and it goes down.\"Arkansas, California, Colorado, go by as Pence picks up momentum.\"We have a standoff, on Pennsylvania.\"Debates ensue.",
+      "note": "Soto's own House floor speech (Feb 4, 2021), published on his House site Feb 5, 2021, recounting the Jan 6 count; he also says 'Pence fulfills his constitutional duty.' It describes the process, not a statement of who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Darren Soto \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Darren Soto January 6 2021 electoral votes statement objection Biden certified",
+        "search: Darren Soto \"2020 election\" interview OR debate",
+        "search: Soto statement Biden president-elect electoral college press release January 2021",
+        "opened: https://www.wlrn.org/news/2021-01-07/heres-how-south-florida-representatives-voted-on-decertifying-electoral-college-results",
+        "opened: https://soto.house.gov/media/press-releases/soto-gives-personal-account-insurrection-house-floor",
+        "not opened (search lead only): https://soto.house.gov/media/press-releases/soto-statement-inauguration-president-joe-biden-and-vice-president-kamala"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.217Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

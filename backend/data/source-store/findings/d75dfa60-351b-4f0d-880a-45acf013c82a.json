@@ -3241,6 +3241,46 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "67ba7f9389ecb060d99ed68bbb0a448b3af9a0bb20615ab05c75f0655723a04e",
+      "kind": "own-words",
+      "url": "https://chu.house.gov/media-center/press-releases/rep-chu-statement-presidential-certification-and-assault-capitol",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "officially confirming that Joe Biden and Kamala Harris won the Presidential election.",
+      "note": "Her House press release of January 7, 2021, on the certification and the Capitol assault. The quote is the end of a sentence; it may be the release's own summary of the certification.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9a58a31a566034271da7d6fe15713399fb62bdaeb234b08bdbe0215ef6ea6f9c",
+      "kind": "own-words",
+      "url": "https://chu.house.gov/media-center/press-releases/rep-chu-statement-impeachment-president-trump-incitement",
+      "date": "2021-01-27",
+      "date_precision": "day",
+      "passage": "Worse, they were radicalized by the President, who intentionally lied to his supporters that the election was stolen, and then told them when to come to DC, where to protest, and who to direct their anger at.",
+      "note": "Chu's own press release, House site. Says the stolen-election claim was a lie; does not name the winner. Quote is a clause from a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3280,6 +3320,25 @@
       "found": 12,
       "at": "2026-12-22T19:26:11.288Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Judy Chu January 6 2021 electoral votes statement objection",
+        "search: Judy Chu \"2020 election\" Biden won OR stolen OR fraud",
+        "(not run: the 'interview OR debate' search, for lack of time)",
+        "opened: https://chu.house.gov/media-center/press-releases/rep-chu-statement-presidential-certification-and-assault-capitol",
+        "search: Judy Chu Texas v. Pennsylvania statement (nothing found)",
+        "search: Judy Chu January 6 anniversary statements",
+        "opened: https://chu.house.gov/media-center/press-releases/rep-chu-statement-impeachment-president-trump-incitement"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

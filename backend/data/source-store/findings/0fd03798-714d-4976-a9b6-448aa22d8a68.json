@@ -2008,6 +2008,66 @@
           "sha256": "aa87c9db0ad4aa60607a066f0399ca2b5d69be4505c00d48b2a9b31d11801fd8"
         }
       }
+    },
+    {
+      "id": "253c0061b8260bb4320f7bb6ede320e81dc0a636468c675b1a663aec6163d701",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "So I am not asking my Republican colleagues to help me and stop this objection to Arizona; I am asking you to get off all these objections.",
+      "note": "Gallego's House floor speech, Congressional Record, GPO. He asked colleagues to drop the objection to Arizona's electors and called a claim about border-area registration in Arizona absurd.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c251b9881326cb6527eab902c8605bd744d9d68daf275b10049c0de7dd52ccf8",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2021/01/09/arizona-lawmakers-split-on-party-lines-over-challenges-to-electoral-votes/",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "passage": "Ruben Gallego, D-Phoenix: “Today, there was treason in this House.",
+      "note": "Gallego's floor remark on January 6 2021 as quoted by Cronkite News (Arizona PBS).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "77faad360a95a69ed0ecbf311e70a476fef9ee21888cc95c2e79405c02eeb913",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2020/11/07/presidential-race-called-for-biden-arizona-plays-pivotal-role-in-historic-election",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Ruben Gallego, D-Phoenix, tweeted, “We did it!! Arizona for the win!!! #adiostrump” Gallego added in a separate tweet: “Kind of feels surreal, closest thing I can remember feeling like this is landing in America after my time in Iraq.",
+      "note": "Gallego's own post, quoted on a Cronkite News (Arizona PBS) page the day the race was called for Biden. Celebrates the result; does not say 'fair' or discuss problems. Official release text not found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2039,6 +2099,30 @@
       "found": 4,
       "at": "2026-10-30T15:01:41.313Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ruben Gallego January 6 2021 electoral votes objection statement Arizona",
+        "search: Ruben Gallego press release electoral college objections free and fair election 2021",
+        "blocked: https://justfacts.votesmart.org/public-statement/1636185/gallego-votes-to-protect-americas-electoral-system (403)",
+        "opened: https://www.nbcbayarea.com/news/national-international/rep-gallego-to-house-it-is-time-for-you-to-save-your-soul-it-is-time-for-you-to-save-your-country/2439088/?amp=1 (headline only)",
+        "opened: https://cronkitenews.azpbs.org/2021/01/09/arizona-lawmakers-split-on-party-lines-over-challenges-to-electoral-votes/",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (offset 100000)",
+        "not run: separate 2020 election Biden won search and interview/debate search",
+        "search: Ruben Gallego 2020 election Biden legitimately won free and fair",
+        "search: Gallego statement congratulate President-elect Biden November 7 2020",
+        "search: Rep. Ruben Gallego press release Biden Harris win",
+        "opened: https://votesmart.org/candidate/public-statements/123732/ruben-gallego/12/elections?p=2&s=date (404)",
+        "opened: https://cronkitenews.azpbs.org/2020/11/07/presidential-race-called-for-biden-arizona-plays-pivotal-role-in-historic-election"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

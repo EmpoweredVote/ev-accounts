@@ -1185,6 +1185,66 @@
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
       }
+    },
+    {
+      "id": "12ed2591f9923601e069e7e5f1c7e670353dd451f444af95a64e391522bc3931",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "These efforts are profoundly unpatriotic and stand no chance of succeeding, but their certain outcome is the undermining of the faith of Americans in their democratic system – and dividing our people for short-term personal or partisan gain.“The President lost the election, decisively.",
+      "note": "King's own press release on his Senate site, ahead of the Jan 6 count.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a61347f77c3ddcba831db6b9454affe9d3a48b7ba64e8d261bdc339a04e06a36",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "And yet, with each passing day, the allegations grow more shrill, the misinformation more intense, the threats more explicit.“Allegations do not prove fraud, evidence does, and such evidence has simply not been produced by the President or his allies.",
+      "note": "Same King press release; says no evidence of fraud was produced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e1a68f84a4b8c6fddcad9d71e3af4edaf1e92b549dea6635d0e924bd467c4501",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/as-congress-considers-baseless-objections-to-2020-presidential-election-king-emphasizes-fragility-of-american-experiment-in-self-government",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "This is a power reserved to the states, not to the Congress.",
+      "note": "King's own press release on his Senate site, giving his reason for opposing the objections. The page does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1220,6 +1280,21 @@
       "found": 12,
       "at": "2026-10-30T22:23:07.988Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Angus King \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.king.senate.gov/newsroom/press-releases/as-congress-considers-baseless-objections-to-2020-presidential-election-king-emphasizes-fragility-of-american-experiment-in-self-government",
+        "opened: https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.227Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

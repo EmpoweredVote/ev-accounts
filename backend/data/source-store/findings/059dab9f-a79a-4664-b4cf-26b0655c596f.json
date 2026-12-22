@@ -839,6 +839,66 @@
           "sha256": "ed0f013c5d8eeaeac8fe74ff2583f5bd6d82bc7d1c3cc03a39e1f5b518a181b9"
         }
       }
+    },
+    {
+      "id": "376613f92c484dda11cb804c0d523dbddc0a9cceff6273b5e816ea46d2c47c32",
+      "kind": "own-words",
+      "url": "https://www.duckworth.senate.gov/news/press-releases/duckworth-speaks-out-against-gop-attempts-to-overturn-the-will-of-the-voters",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Joe Biden won the election with a record number of votes.",
+      "note": "Her prepared remarks on the Jan 6, 2021 count, on her Senate site. States who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7ce917046ea0f269280e56685356eb1e4f731e05bb32418c52c15c51b85d0995",
+      "kind": "own-words",
+      "url": "https://www.duckworth.senate.gov/news/press-releases/duckworth-speaks-out-against-gop-attempts-to-overturn-the-will-of-the-voters",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "With no evidence of their own, they’re asking us to ignore court rulings, ignore Republican election officials and, even worse, ignore the will of the voters across this nation… By trying to overturn this election, they’re placing more trust in Reddit conspiracy threads over the Constitution… Proving that appeasing Trump is more important to them than protecting the most basic tenet of our republic: the adherence to free and fair elections.",
+      "note": "Same remarks; her stated reason for opposing the objections. Fragment, may lack the closing words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f0ccf709ae92ea26c56dd51da861e4473aca5c8328938b10518abc064c5dbdc3",
+      "kind": "own-words",
+      "url": "https://www.duckworth.senate.gov/news/press-releases/duckworth-responds-to-election-outcome-defends-integrity-of-the-american-election-process",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Senator Tammy Duckworth (D-IL) issued the following statement after Joe Biden was projected by multiple outlets including Fox News and the Associated Press to become the 46th President of the United States: “This election was a testament to the strength and integrity of our nation’s democratic process, and now is the moment for true leaders in the Republican Party to condemn any and all efforts to undermine confidence in the legitimacy of these results.",
+      "note": "Clause from a longer sentence in her Nov 7, 2020 Senate press release; says the election was sound.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -916,6 +976,22 @@
       "found": 7,
       "at": "2026-12-03T00:46:00.110Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tammy Duckworth \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.duckworth.senate.gov/news/press-releases/duckworth-speaks-out-against-gop-attempts-to-overturn-the-will-of-the-voters",
+        "opened: https://www.duckworth.senate.gov/news/press-releases/duckworth-statement-after-congress-confirmed-biden-as-46th-president-of-united-states",
+        "opened: https://www.duckworth.senate.gov/news/press-releases/duckworth-responds-to-election-outcome-defends-integrity-of-the-american-election-process"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

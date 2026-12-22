@@ -707,6 +707,24 @@
       "found": 2,
       "at": "2026-12-03T00:28:11.803Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laura Friedman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Laura Friedman January 6 2021 electoral votes statement objection",
+        "search: Laura Friedman \"2020 election\" interview OR debate",
+        "search: Laura Friedman assemblymember January 6 insurrection statement Biden election",
+        "search: asmdc.org Assemblymember Laura Friedman statement Capitol riots January 2021",
+        "no pages opened: no result held her own words on the 2020 result. She was a state Assembly member in January 2021, not in Congress."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

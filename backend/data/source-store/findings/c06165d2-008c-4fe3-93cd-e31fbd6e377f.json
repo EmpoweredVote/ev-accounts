@@ -1129,6 +1129,66 @@
           "sha256": "c61c4fdac987fa23f3911bfd7de1f118f661d14121973e3a5d752e561b9bf3fa"
         }
       }
+    },
+    {
+      "id": "812a5e9d9e35999cdd2f0c5764d1d73f40b9cc722311c06a1d99016cd177238a",
+      "kind": "own-words",
+      "url": "https://correa.house.gov/news/press-releases/rep-lou-correa-introduces-legislation-to-censure-president-trump-over-georgia-election-interference",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "“For months President Trump has consistently alleged election fraud in an attempt to overturn the will of the American Voters. There was no widespread or systematic voter fraud in the 2020 election. The President’s own Attorney General Barr has said so.",
+      "note": "Press release on Rep. Lou Correa's official House site, announcing a censure resolution he introduced. He says there was no widespread or systematic fraud in 2020. The page does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c9cb7bf2f14fe0adabc301ca91b6c05a6934a5777c140eac2c7656f34a7d4d4",
+      "kind": "own-words",
+      "url": "https://correa.house.gov/news/press-releases/correa-releases-statement-on-assault-on-united-states-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We will resume the process of certifying this election, and Joe Biden will become the 46th President of the United States.\"",
+      "note": "Statement on Rep. Lou Correa's official House site, issued on the day of the Capitol attack and the electoral vote count. It says the certification will resume and that Joe Biden will become president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "802b81acdcd8de7b56dd7759f7ef7ef3bf8bd419383c8c57091e6052ed49e2bf",
+      "kind": "own-words",
+      "url": "https://correa.house.gov/news/press-releases/rep-correa-statement-on-the-one-year-anniversary-of-the-january-6-attack-on-the-capitol",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "History will remember that nothing stopped Congress from fulfilling our constitutional duty to certify the results of the 2020 election, preserving our voting process and upholding the constitution.",
+      "note": "One-year anniversary statement on Rep. Lou Correa's official House site. It says Congress certified the 2020 results.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1155,6 +1215,25 @@
       "found": 4,
       "at": "2026-10-30T15:02:28.988Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lou Correa \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Lou Correa January 6 2021 electoral votes statement objection",
+        "opened: https://correa.house.gov/news/press-releases/rep-lou-correa-introduces-legislation-to-censure-president-trump-over-georgia-election-interference",
+        "opened: https://correa.house.gov/news/press-releases/correa-releases-statement-on-assault-on-united-states-capitol",
+        "opened: https://correa.house.gov/news/press-releases/rep-correa-statement-on-the-one-year-anniversary-of-the-january-6-attack-on-the-capitol",
+        "blocked: https://clerk.house.gov roll-call pages (HTTP 503); his January 2021 objection votes were not confirmed",
+        "not run: 'interview OR debate' search, which is the third required search, was not run for him"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

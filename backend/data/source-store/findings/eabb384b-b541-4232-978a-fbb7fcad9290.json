@@ -511,6 +511,26 @@
       "found": 0,
       "at": "2026-10-30T15:01:27.911Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brian Jack \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brian Jack Georgia congressman 2020 election Biden legitimately won interview OR debate",
+        "search: Brian Jack debate raised hand Trump rightful winner 2020 Georgia 3rd district",
+        "search: \"Brian Jack\" Trump rightful winner 2020 debate hand AJC",
+        "opened: https://www.ajc.com/politics/former-trump-aide-brian-jack-elected-to-georgias-3rd-congressional-district/4IIMV3SVLNH5ZFRGHPJSFW4NEY/ (nothing on 2020 result)",
+        "opened: https://en.wikipedia.org/wiki/Brian_Jack (nothing usable)",
+        "opened: https://ajc.com/politics/jan-6-riot-participant-loses-georgia-congressional-race/M3FX7WPPLZA3VBEMQA5ELEYQOA (AJC, 2024-06-19: reporter says at a debate Jack and another candidate indicated Trump was the rightful winner; a reporter's account, so not saved)",
+        "blocked: https://www.ajc.com/politics/trump-renews-stolen-election-claim-with-support-from-georgia-republicans/3HVVJBFCDJBADCRK2BR26ZCDKY-2 (HTTP 404)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

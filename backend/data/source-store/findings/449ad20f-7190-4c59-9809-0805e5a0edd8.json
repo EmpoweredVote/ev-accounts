@@ -1647,7 +1647,49 @@
           "sha256": "01cd1e2f384543c23454303081e839ce2091a8c7acc9657ef5a4c7c6a8b3752b"
         }
       }
+    },
+    {
+      "id": "30802379c74393650afc91a3b6104ef82dc17ec9b2cc155af2fe2bbef9e8e641",
+      "kind": "own-words",
+      "url": "https://algreen.house.gov/media/press-releases/congressman-al-greens-statement-findings-january-6th-committee",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "passage": "He also encouraged his supporters to take the fight to the Capitol building as President Biden’s election was being certified.",
+      "note": "Green's House press release. The page says Trump encouraged supporters to go to the Capitol 'as President Biden's election was being certified'. This is an excerpt, not a full sentence. It calls Biden the president and speaks of his election. It does not discuss fraud claims.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Al Green 2020 election Biden won January 6 2021 electoral votes statement",
+        "search: Al Green Trump 2020 election stolen OR rigged OR legitimate",
+        "search: Al Green Congressional Record January 6 2021 electoral count",
+        "opened: https://algreen.house.gov/media/press-releases/congressman-al-green-proudly-stands-president-biden-and-vice-president-harris (nothing on the 2020 result)",
+        "opened: https://algreen.house.gov/media/press-releases/congressman-al-greens-statement-findings-january-6th-committee",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (no Green remarks in the portion read)",
+        "search: Rep. Al Green 2020 election Biden won legitimate January 6 anniversary statement",
+        "search: Al Green Biden won 2020 election Trump lost OR stolen House floor",
+        "opened: https://algreen.house.gov/media/press-releases/congressman-al-green-reflects-anniversary-january-6-capitol-attack-and-commits (no 2020 result language)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.260Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

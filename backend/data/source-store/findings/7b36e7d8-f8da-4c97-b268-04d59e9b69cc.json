@@ -1503,7 +1503,107 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "e0b5a0ee433cc329c5a37dca12857f1e2cd43fa18f190b4197f62cca75621842",
+      "kind": "own-words",
+      "url": "https://aderholt.house.gov/media-center/press-releases/aderholt-statement-congressional-role-certifying-electoral-process",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Mo Brooks, along with several my colleagues, that there are too many reports of serious fraud for this not to be debated in the House and Senate.\"In addition, I also support the efforts by Texas Senator Ted Cruz, newly elected Alabama Senator Tommy Tuberville, and other Senators, to go a step further and create a bi-cameral commission to more closely examine the election results.",
+      "note": "Aderholt's own press release on objecting to electors, with his reason (reports of serious fraud). Published on his official House site. Fragment only, as returned by fetch tool.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6a1399624ab739c5ac8c04e46ff241dfb00381e543893cc2c00fe33fe23a0bff",
+      "kind": "own-words",
+      "url": "https://aderholt.house.gov/media-center/press-releases/aderholt-statement-congressional-role-certifying-electoral-process",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "We owe it to the American people to investigate what exactly transpired during this election year, and if state laws were broken by activist judges who decided to make election law on their own.",
+      "note": "Same press release on his official site; calls for investigating the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d0da7fb4e2d7ccb44ff4e1ff83dfc59bb690380519ac4ba7258992cd76cb3f2",
+      "kind": "own-words",
+      "url": "https://aderholt.house.gov/media-center/press-releases/aderholt-support-texas-attorney-generals-election-lawsuit-supreme-court",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Our democracy depends on free, fair and accurate elections.",
+      "note": "Aderholt's press release on his official site announcing support for the Texas amicus brief to the Supreme Court; says he was proud to support the brief so the election was conducted fairly and without voter fraud. Does not state who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Robert Aderholt \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Robert Aderholt January 6 2021 electoral votes statement objection",
+        "opened: https://aderholt.house.gov/media-center/press-releases/aderholt-statement-congressional-role-certifying-electoral-process",
+        "opened: https://aderholt.house.gov/media-center/press-releases/aderholt-support-texas-attorney-generals-election-lawsuit-supreme-court",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

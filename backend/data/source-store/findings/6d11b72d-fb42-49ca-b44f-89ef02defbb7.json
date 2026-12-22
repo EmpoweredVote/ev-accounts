@@ -1905,7 +1905,63 @@
           "sha256": "3ccfaf635abe8f8ebb0ede347a3ac458ae08bbac4a0701654f0cefd2218dd7ed"
         }
       }
+    },
+    {
+      "id": "81d45888da4d91e849cea9b37aafb0b8224f334929d3c3bfcb5896f01bec2d84",
+      "kind": "own-words",
+      "url": "https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Joe Biden won by over 80,000 votes.",
+      "note": "Floor speech against the objection to Pennsylvania's electoral votes, published on his House website.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4fe839669fd9c231b0898f09ed772e4c23355d63cacdfa6bd612bdadeaf145a2",
+      "kind": "own-words",
+      "url": "https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "This was certified by bipartisan local elected officials, including Republican officials; And every single court, whether the judge is a Democrat or Republican, has reaffirmed the outcome.Now, the objectors claim we do not know the will of the people because the election in Pennsylvania was somehow conducted corruptly.",
+      "note": "Same floor speech, giving his reason for opposing the objection. Published on his House website.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brendan Boyle January 6 2021 electoral votes statement objection",
+        "opened: https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
+        "note: other searches not run (stopped early after finding his own words on who won)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

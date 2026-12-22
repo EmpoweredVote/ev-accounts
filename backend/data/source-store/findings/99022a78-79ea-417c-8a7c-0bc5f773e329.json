@@ -1688,6 +1688,24 @@
       "found": 2,
       "at": "2026-12-03T00:47:14.344Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Christopher H. Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Smith New Jersey congressman January 6 2021 electoral votes statement objection",
+        "search: Christopher H. Smith \"2020 election\" interview OR debate",
+        "opened: https://patch.com/new-jersey/middletown-nj/parting-van-drew-rep-smith-votes-confirm-biden-win (opened twice)",
+        "opened: https://chrissmith.house.gov/news/documentquery.aspx?Page=119 (wrong dates, nothing)",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (no Smith statement in the part read; only NJ objection signer is Van Drew)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.237Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

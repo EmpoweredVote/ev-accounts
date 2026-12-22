@@ -2306,7 +2306,48 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "10078aff4f4477ce121e8188776828133797a21ac4d373790c5a0639f6b915e2",
+      "kind": "own-words",
+      "url": "https://chuygarcia.house.gov/media/press-releases/congressman-garcias-statement-election-president-elect-joe-biden-and-vice",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "African American voters, especially Black women, helped deliver this victory.",
+      "note": "From García's own House press release on the Biden-Harris election. It speaks of the Biden-Harris win as a victory; the page tool could only return short sentences, so the longer sentences about a mandate were not copied. Published by his office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chuy García \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcias-statement-election-president-elect-joe-biden-and-vice",
+        "not run: separate January 6 statement search and interview/debate search (search budget used on others; only one search run for this person)",
+        "search: Chuy García statement January 6 anniversary 2020 election Trump lies",
+        "search: Chuy García Biden won election free and fair 2020",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcia-condemns-trump-s-ongoing-election-subversion (2026 matter)",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcia-s-statement-on-the-second-anniversary-of-the-attack-on-the-us-capitol",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcia-participates-in-election-certification-process (2025 matter)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

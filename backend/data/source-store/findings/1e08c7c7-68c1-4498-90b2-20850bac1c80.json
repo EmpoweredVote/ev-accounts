@@ -1440,7 +1440,68 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "4714dfa1de67ccd063ccbc39ec2327339dacf4c86a062713cb09d750c6e7b8a8",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2022/08/04/harriet-hageman-calls-2020-presidential-election-rigged-and-travesty/",
+      "date": "2022-08-04",
+      "date_precision": "day",
+      "passage": "“What happened in 2020 is a travesty. It should never happen again.",
+      "note": "Cowboy State Daily report of Hageman's remarks at a Casper forum. In the same report she also said the election was 'absolutely' rigged to keep Trump from being re-elected (quote truncated by fetch tool). Article paraphrases that she sees Biden as the sitting president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "db146b708714c29dd502165a64797009dc235e287a35a240e62a66c7e8a54688",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2021/09/16/hageman-wont-acknowledge-bidens-presidency-in-interview/",
+      "date": "2021-09-16",
+      "date_precision": "day",
+      "passage": "“She repeatedly declined to acknowledge that Joe Biden won, and said, ‘I think that there are legitimate questions about what happened during the 2020 election,'” said the article published on CNN’s website.",
+      "note": "Cowboy State Daily, citing her CNN interview. Reported as repeatedly declining to say Biden won; this is a refusal to answer who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Harriet Hageman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Harriet Hageman January 6 2021 electoral votes statement objection",
+        "search: Harriet Hageman \"2020 election\" interview OR debate",
+        "opened: https://cowboystatedaily.com/2022/08/04/harriet-hageman-calls-2020-presidential-election-rigged-and-travesty/",
+        "opened: https://cowboystatedaily.com/2021/09/16/hageman-wont-acknowledge-bidens-presidency-in-interview/",
+        "opened: https://hageman.house.gov/media/press-releases/congress-certifies-2024-election (no 2020 content)",
+        "blocked: https://www.aol.com/cheney-challenger-hageman-takes-firm-180539270.html (404)",
+        "note: not in Congress in Jan 2021, so no Jan 6 2021 vote found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.269Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

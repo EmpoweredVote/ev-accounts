@@ -1098,5 +1098,22 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jonathan Jackson Illinois congressman \"2020 election\" Trump Biden won",
+        "search: Rep. Jonathan Jackson Trump \"2020\" election denied OR \"free and fair\" OR \"January 6\" statement",
+        "opened: https://jonathanjackson.house.gov/media/press-releases/we-must-protect-right-vote (no mention of the 2020 election)",
+        "blocked: https://projects.propublica.org/politwoops/tweet/1346607503887527937 (403, not relevant to Jackson)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

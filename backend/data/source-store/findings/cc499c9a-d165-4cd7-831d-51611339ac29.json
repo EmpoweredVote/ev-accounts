@@ -1679,6 +1679,46 @@
           "sha256": "07f84d6c1a77c16e98cd64ef27671490fff5f83eb8f880e0de6c2e79e8770737"
         }
       }
+    },
+    {
+      "id": "ff7fc5bc38477ec19bdb49daf91ac714149ab158bd61114e3beda3e5fc4b37ed",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/scott-statement-insurrection-united-states-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Those results were certified by Democratic and Republican election officials all across the country.",
+      "note": "Scott's own press release (house.gov) on Jan 6, 2021. It names Biden and Harris as winners and says Congress would count the certified electoral votes; also 'We will not be intimidated from doing our constitutional duty and affirming the will of the People.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9a4e2d82cc9d5c92d3649469581dd8f6ccac39aad4599ff3f681298146f09098",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/scott-statement-2020-election-results",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "announced the winners of the 2020 election.\"This election, Americans made a clear choice.",
+      "note": "Scott's press release of Nov 7, 2020 (house.gov) on Biden and Harris being announced the winners. Quote is a clipped phrase; the fetch limit prevented copying the full sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1754,6 +1794,21 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bobby Scott \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://bobbyscott.house.gov/media-center/press-releases/scott-statement-2020-election-results",
+        "opened: https://bobbyscott.house.gov/media-center/press-releases/scott-statement-insurrection-united-states-capitol"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1127,5 +1127,22 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Val Hoyle January 6 2021 electoral votes statement OR \"2020 election\" Biden won",
+        "search: Rep. Val Hoyle objections electoral votes Pennsylvania Arizona January 2021 Oregon delegation statement",
+        "opened: https://hoyle.house.gov/media/press-releases/hoyle-statement-on-certifying-2024-election-january-6th-anniversary",
+        "note: other searches not run; the 2025 statement does not address the 2020 result. Search results suggest she was not in Congress in January 2021 (unverified from an opened page)."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

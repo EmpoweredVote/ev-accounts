@@ -1650,7 +1650,46 @@
           "sha256": "e430ebeaaa373b39f30fe5ea9dfb0e58c258c92dd8c149f23b777bc8630e1644"
         }
       }
+    },
+    {
+      "id": "58d07a3a93a2c932c1277b3e4507ab84e5b669707cb7aa390274b4a17f5851f0",
+      "kind": "own-words",
+      "url": "https://nebraskapublicmedia.org/es/news/news-articles/rep-don-bacon-on-jan-6-storming-of-capitol-what-happened-that-day-was-wrong/",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Don Bacon, a Nebraska Republican, has acknowledged what some of his colleagues won’t.“I would say Joe Biden won the election,” Bacon said in an interview.Bacon, who represents a congressional district that Biden won in 2020, said Republicans should not downplay what happened on Jan.",
+      "note": "Bacon, in an interview with Nebraska Public Media (Midwest Newsroom), published Jan. 6, 2022, saying who won. No reason for any electoral-vote vote was given on that page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Don Bacon \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Don Bacon January 6 2021 electoral votes statement objection",
+        "search: Don Bacon vote Arizona Pennsylvania objection electoral votes January 6 2021 roll call",
+        "opened: https://nebraskapublicmedia.org/es/news/news-articles/rep-don-bacon-on-jan-6-storming-of-capitol-what-happened-that-day-was-wrong/",
+        "opened: https://www.rasmussenreports.com/public_content/political_commentary/commentary_by_kyle_kondik/the_objectors_versus_the_rejecters (analyst summary only, not saved as evidence; official House roll call not opened)",
+        "not run: the interview/debate search (3rd required search) was not run for this person"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.235Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

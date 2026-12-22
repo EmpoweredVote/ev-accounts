@@ -1719,6 +1719,66 @@
           "sha256": "e5afff0a8ce748994d7c15cdac9adca9d010a7796bba47c1927c04c172cdb7dd"
         }
       }
+    },
+    {
+      "id": "2a453a3c1de3080818074940fde5a85a1792858085458c4c6c18301a83f56100",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Joe Biden has won Arizona.",
+      "note": "Stanton's House floor speech during the joint session, Congressional Record, published by GPO.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d73f58a1b7b3e7c5d18d6698e71490a886686b606e3f8cfa3387187f9d50936a",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "This last election was, once again, safe and secure.",
+      "note": "Stanton's floor speech on Arizona's election, Congressional Record.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "225a95e7813bef70c7e55fa9d301ab496fe971f4f2e8a63e9b007e4549c516fa",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Arizona's Republican attorney general, one of the most partisan in the country, said: ``There is no evidence, there are no facts that would lead anyone to believe the election results will change.''",
+      "note": "Stanton's floor speech, Congressional Record. Reason he gave for opposing the objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1749,6 +1809,25 @@
       "found": 7,
       "at": "2026-10-30T14:59:42.055Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Stanton January 6 2021 electoral votes statement Arizona",
+        "search: Greg Stanton 2020 election Biden won fair statement certify Arizona",
+        "blocked: https://stanton.house.gov/2021/1/rep-stanton-reject-ill-conceived-attack-our-democracy-0 (404)",
+        "blocked: https://stanton.house.gov/2021/1/rep-greg-stanton-arizona-calls-us-capitol-riots-treason-not-protest (404)",
+        "opened: https://stanton.house.gov/2023/10/stanton-opposes-most-important-architect-of-electoral-college-objections-mike-johnson-for-speaker",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (offset 100000)",
+        "not run: separate interview/debate search"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

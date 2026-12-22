@@ -330,7 +330,51 @@
           "sha256": "156e93bcf2af2e3f4da10955b5577e43640473ac7fd5696e8c182bcf41044c74"
         }
       }
+    },
+    {
+      "id": "48e0c6cbbd7ee509f1a930be897b438b92f2138f6d373d7db9217c728f8292f7",
+      "kind": "own-words",
+      "url": "https://www.ksdk.com/article/news/politics/texas-election-lawsuit-missouri-attorney-general-eric-schmitt/63-f429f875-0c3a-4fc4-b0e4-01470c47dc45",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "\"Election integrity is central to our republic. And I will defend it at every turn.",
+      "note": "His tweet, quoted by KSDK, announcing Missouri's support of Texas's Supreme Court filing on the 2020 election. Another line: \"Missouri is in the fight.\" It does not say who won or whether fraud happened; it gives his reason for joining the filing as election integrity. No statement from him saying who won was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Eric Schmitt \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Eric Schmitt Senate Biden legitimately OR won the election 2020 interview",
+        "search: Schmitt Missouri attorney general statement Texas v. Pennsylvania December 2020",
+        "opened: https://missouriindependent.com/2020/12/09/missouri-ag-supports-lawsuit-challenging-presidential-election-results-in-four-states/ (403)",
+        "opened: https://www.kbia.org/news/2020-12-09/missouri-ag-joins-texas-suit-aimed-at-reversing-trump-loss (no direct quote from him)",
+        "blocked: https://missouriindependent.com/2021/09/20/the-big-lie-remains-a-big-part-of-missouri-u-s-senate-race/ (403)",
+        "opened: https://www.ksdk.com/article/news/politics/texas-election-lawsuit-missouri-attorney-general-eric-schmitt/63-f429f875-0c3a-4fc4-b0e4-01470c47dc45",
+        "not opened: the Missouri et al. amicus brief on supremecourt.gov (lead only)",
+        "search: Eric Schmitt Senate campaign 2022 Did Joe Biden win 2020 election legitimately",
+        "blocked (403): https://missouriindependent.com/2021/09/20/the-big-lie-remains-a-big-part-of-missouri-u-s-senate-race/",
+        "opened: https://www.yahoo.com/news/missouri-senate-contenders-peddle-conspiracies-100000210.html (Kansas City Star, 2021-06-20; no direct Schmitt quotes)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.229Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -32,6 +32,13 @@ describe('checkCode', () => {
     expect(checkCode(code({ value: undefined }), person([vote]))).toEqual([expect.stringMatching(/value/)]);
   });
 
+  it('refuses a rung the ladder does not have', () => {
+    const v = { ...vote, topic_keys: ['2020-election'] }; const p = person([v]);
+    expect(checkCode(code({ topic_key: '2020-election', value: 4 }), p)).toEqual([]);
+    expect(checkCode(code({ topic_key: '2020-election', value: 5 }), p)).toEqual([expect.stringMatching(/4 rungs/)]);
+    expect(checkCode(code({ value: 5 }), person([vote]))).toEqual([]);
+  });
+
   it('refuses a value on anything but a seat', () => {
     expect(checkCode(code({ outcome: 'doesnt-fit', open_note: 'x', evidence_basis: 'record' }), person([vote])).join()).toMatch(/value/);
   });

@@ -1924,7 +1924,42 @@
           "sha256": "bb1ae6f6416f32a7b72598a472f93baea3b701fc7c0ebb082c15ea43bd50a0ab"
         }
       }
+    },
+    {
+      "id": "d6e5b5b5e0ad72508f293ed158539129e38e84994d2ae3db63d8c9374f499863",
+      "kind": "own-words",
+      "url": "https://www.welch.senate.gov/welch-statement-on-fourth-anniversary-of-the-january-6-2021-insurrection",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "today released the following statement on the fourth anniversary of the deadly January 6th insurrection: “Four years ago, a violent mob desecrated our Capitol to overturn a free and fair election and upend our democracy.",
+      "note": "Welch's Senate press release. Next sentence: \"Today, Congress rightfully certified the results of the election and respected the will of the American people.\" His January 2021 House statement was not found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Peter Welch January 6 2021 electoral count statement Biden won",
+        "opened: https://www.welch.senate.gov/welch-statement-on-fourth-anniversary-of-the-january-6-2021-insurrection"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

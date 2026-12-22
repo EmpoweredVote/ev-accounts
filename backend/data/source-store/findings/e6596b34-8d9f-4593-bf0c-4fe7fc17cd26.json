@@ -1330,6 +1330,86 @@
           "sha256": "445cfd5449297cc37accbc3475025b76efc38c6f20ad79a80b3d090634cc6a21"
         }
       }
+    },
+    {
+      "id": "a248a16f74c4aa35c975a2144a7c6f1c7be63c6580b1814a699a1e82b912ef19",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-statement-on-electoral-college",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Each state certifies its electoral vote, not Congress.",
+      "note": "Hoeven's Senate press release giving his reason for not objecting on Jan 6 2021 (states certify, courts resolve disputes). It does not say who won or whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.234Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "abf21f1bd3e4f6d9dc5b9e3b590505eb128541ca0d7678b2e2638106f9a60cc7",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-statement-on-electoral-college",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Therefore, I do not plan to object.",
+      "note": "Same Senate press release: his stated decision not to object to electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.234Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "afa86fe5908ec6b55ae37e6dc532b08ebb26d0510ad43793c48673dc3829cded",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/news/news-releases/hoeven-joins-scott-in-introducing-legislation-establishing-election-integrity-commission",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“After the 2020 election, too many North Dakotans and Americans have concerns about irregularities in the presidential election.",
+      "note": "Hoeven's Senate press release on a bill he cosponsored for a commission to examine the 2020 election; quote is the first part of the sentence (page text clipped it).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.234Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f28f57e8df07b0a2a1d030ab7f82aa2f3ab8ab7c665d2f97ce08833a235c5d8c",
+      "kind": "own-words",
+      "url": "https://www.hoeven.senate.gov/?p=12118",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "As we witness the swearing in of Joe Biden as the 46thPresident of the United States, we continue to pray for the success of our nation.",
+      "note": "Hoeven Senate press release on the inauguration. Only calls Joe Biden the president; says nothing about the election's fairness.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.234Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1365,6 +1445,28 @@
       "found": 8,
       "at": "2026-12-22T19:28:51.820Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Hoeven January 6 2021 electoral votes statement objection",
+        "search: John Hoeven \"2020 election\" Biden won OR stolen OR fraud interview",
+        "search: Hoeven Biden won OR legitimate 2020 election Jan 6 statement commission",
+        "opened: https://www.hoeven.senate.gov/news/news-releases/hoeven-statement-on-electoral-college",
+        "opened: https://www.hoeven.senate.gov/news/news-releases/hoeven-joins-scott-in-introducing-legislation-establishing-election-integrity-commission",
+        "opened: https://www.hoeven.senate.gov/?p=12118",
+        "search: John Hoeven 2020 election Biden legitimate won January 6 anniversary statement",
+        "search: Hoeven 2020 election Biden won North Dakota Monitor OR Bismarck Tribune interview fraud",
+        "opened: https://news.prairiepublic.org/post/hoeven-cramer-will-not-object-electoral-college-results",
+        "blocked: https://www.washingtontimes.com/news/2020/nov/7/hundreds-attend-pro-trump-rally-at-north-dakota-ca/ (403)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.234Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

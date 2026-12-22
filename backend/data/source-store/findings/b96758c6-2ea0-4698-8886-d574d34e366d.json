@@ -1630,7 +1630,68 @@
           "sha256": "cc2bfc9fbba2f185e371c30f9ef3b8fc7e6cc73b8aa71701b62fa283c45be272"
         }
       }
+    },
+    {
+      "id": "0e25ee20b32e73a98027ea265da40f2fb966656b16700c260b45dcf0eaad8833",
+      "kind": "own-words",
+      "url": "https://www.wgbh.org/news/politics/2021/01/07/rep-trahan-the-assault-on-our-capitol-is-an-act-of-domestic-terrorism",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "We are undeterred in upholding the integrity of our election.",
+      "note": "GBH interview on the Jan 6 certification. She says she plans to continue counting and certifying the Electoral College votes. Does not name the winner in the words read.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "57396b4a26a171d1e2823c0498c46f20fa4eec620be7b81debc8d55edef1dbe3",
+      "kind": "own-words",
+      "url": "https://massinsider.net/press-releases/35724",
+      "date": "2022-09-21",
+      "date_precision": "day",
+      "passage": "“The January 6th insurrection was fueled by Donald Trump’s Big Lie. Thousands of extremists stormed the United States Capitol with the goal of overturning the 2020 election,” said Congresswoman Trahan.",
+      "note": "Trahan statement in a press release on the House vote on the Presidential Election Reform Act, reposted on MassInsider (links point to her House site). She calls the claims the Big Lie. The page does not name the winner or use the word fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lori Trahan \"2020 election\" Biden won OR stolen OR fraud (nothing on her)",
+        "search: Lori Trahan January 6 2021 electoral votes statement objection (nothing on her)",
+        "search: Lori Trahan statement certify Electoral College January 2021",
+        "search: Lori Trahan election Capitol insurrection statement (extended)",
+        "opened: https://www.wgbh.org/news/politics/2021/01/07/rep-trahan-the-assault-on-our-capitol-is-an-act-of-domestic-terrorism",
+        "not run: search 3 (interview/debate)",
+        "search: Lori Trahan statement electoral college certification Biden won election fair January 6",
+        "opened: https://massinsider.net/press-releases/35724"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

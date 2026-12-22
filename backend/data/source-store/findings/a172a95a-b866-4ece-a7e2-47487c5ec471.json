@@ -1456,6 +1456,46 @@
           "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
         }
       }
+    },
+    {
+      "id": "4411bb581d53eb438937433c45b08b2424e135212f9f4989b4f74c53be23d12a",
+      "kind": "own-words",
+      "url": "https://bishop.house.gov/media-center/press-releases/bishop-statement-on-capitol-occupation-and-certification-of-electoral-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "(GA-02) released the following statement after the Capitol was occupied by Trump supporters on January 6, 2021 in an attempt to stop the certification of the electoral votes from the 2020 Presidential election:\"Yesterday I was prepared to stand up and speak out against my fellow Members of Congress and Senators in their attempt to overturn the legitimate election of Joe Biden as President.",
+      "note": "Fragment from Bishop's own House press release of Jan 7, 2021 on the Capitol occupation and certification; he calls the election of Joe Biden legitimate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4ce400d5981b041ed25c9bfeb84d2e082191f3cd622994257ef331943671ce67",
+      "kind": "own-words",
+      "url": "https://bishop.house.gov/media-center/press-releases/bishop-statement-on-capitol-occupation-and-certification-of-electoral-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "After the attack on the Capitol, we went back in and performed our Constitutional duty—certifying the electors who chose Joe Biden and Kamala Harris to lead us for the next four years.\"However, if we do not handle this now, it will get worse.",
+      "note": "Fragment from the same Jan 7, 2021 House press release by Bishop on certification.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1481,6 +1521,22 @@
       "found": 5,
       "at": "2026-12-03T00:27:35.614Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sanford Bishop \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sanford Bishop \"2020 election\" interview OR debate won Georgia refused say",
+        "opened: https://bishop.house.gov/media-center/press-releases/bishop-statement-on-capitol-occupation-and-certification-of-electoral-votes (opened three times)",
+        "not run: separate Jan 6 statement search (covered by the press release found)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }
