@@ -3182,6 +3182,29 @@
           "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
         }
       }
+    },
+    {
+      "id": "8bd00a920aedb18642c0e9cae3609aabfdfad1428b9a7e8985982abdddd08ea8",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/House%20Joint%20Memorials/4003-Fossil%20fuel%20treaty.htm",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "note": "Named among the House sponsors of House Joint Memorial 4003 (fossil fuel treaty), read first time 2025-01-28. The memorial asks the federal government to join a Fossil Fuel Non-Proliferation Treaty, states the principle of ending the expansion of new coal, oil and gas production, and calls for a plan to phase out existing fossil fuel production with protections for workers and communities.",
+      "subjects": [
+        "end new fossil fuel exploration and expansion",
+        "phase out existing oil, gas and coal production",
+        "clean energy transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:07.102Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3211,6 +3234,38 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:40:30.804Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "end new fossil fuel exploration and expansion",
+        "phase out existing oil, gas and coal production",
+        "no fracking",
+        "offshore drilling",
+        "oil trains and pipelines",
+        "clean energy transition"
+      ],
+      "places": [
+        "status: sitting House member for the 46th district, on the 2026 ballot per a news search and the voter guide pages",
+        "search 1 (name + oil gas drilling): nothing about this person; only general drilling pages",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): nothing naming this person; only federal and state pages on offshore leasing",
+        "search 3 (name + fracking OR coal mining): nothing about this person",
+        "search 4 (name + energy issues): nothing about this person",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Washington): returned the 2025 House Joint Memorial 4003 text that lists him among its sponsors; a Sierra Club profile page also came up",
+        "search 6 (official site only, drilling oil gas energy): nothing by this person on the subject; general pages only",
+        "extra search (name + oil trains / non-proliferation / offshore drilling): no quote from this person",
+        "On the Record: 0 appearances",
+        "sponsor list: covered by bulk bill data",
+        "member page https://housedemocrats.wa.gov/pollet: read through the fetch tool only, nothing on drilling, oil, gas or coal; a direct curl was blocked: Access Denied",
+        "https://ivoterguide.com/candidate/24213/race/35021/election/1502: he left the climate and energy questions unanswered",
+        "blocked: https://ballotpedia.org/Gerry_Pollet (page came back empty)",
+        "https://sierraclub.org/washington/gerry-pollet: a group's profile, not his words; not saved",
+        "no campaign site, floor remarks, interviews or questionnaires with his own words on drilling or mining were found within the search allowance"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:32:07.102Z",
       "by": "source-collector"
     }
   ]

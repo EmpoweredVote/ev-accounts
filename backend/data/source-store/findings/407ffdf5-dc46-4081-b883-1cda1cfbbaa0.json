@@ -1059,6 +1059,49 @@
           "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
         }
       }
+    },
+    {
+      "id": "7e05de2ec27737021f6837b6c6b7000f77a458003b20a8b1094e6577884fa1e0",
+      "kind": "own-words",
+      "url": "https://www.wvtf.org/news/2025-05-22/democratic-leadership-signals-willingness-to-reexamine-virginia-clean-economy-act",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "passage": "We went a long while with more supply than we had demand, now it's flipped upside down. We have much more demand than we have supply,",
+      "note": "Quoted by a public radio outlet after a utility regulation commission meeting. He speaks of electricity supply and demand and of examining policies; he does not mention drilling or mining. Saved only because nothing closer was found.",
+      "subjects": [
+        "energy supply and demand",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:51.210Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e375582edeb6b0fee619951326f278049e7a10a2d63fbafc4a06b62878744909",
+      "kind": "own-words",
+      "url": "https://www.wvtf.org/news/2025-05-22/democratic-leadership-signals-willingness-to-reexamine-virginia-clean-economy-act",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "passage": "We have to look at everything. There are no Holy Grails when we're trying to keep energy reliable and costs down.",
+      "note": "Same news story quotes him on reviewing the state clean energy law; no mention of drilling or mining. Tagged as a general energy remark.",
+      "subjects": [
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:51.210Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1137,6 +1180,38 @@
       ],
       "found": 1,
       "at": "2026-10-30T20:49:41.318Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "faster drilling permits",
+        "pipelines",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "search 1 (oil gas drilling): returned only oil-well and company records for other people named Scott; nothing about this person",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): returned statements by a different Scott, a member of Congress; nothing about this person",
+        "search 3 (fracking or coal mining): returned Australian and Scottish material; nothing about this person",
+        "search 4 (energy issues): returned news on his energy-supply and utility remarks, including one story that quotes him; no drilling or mining statement",
+        "search 5 (fossil fuels, natural gas, coal mine statement): returned advocacy and opinion pieces describing him secondhand; no own words on drilling or mining",
+        "search 6 (official site, drilling oil gas energy): returned only state code and agency pages, none from his site",
+        "On the Record (0 meetings)",
+        "the Speaker's official site https://hodspeak.house.virginia.gov/ read: nothing on the subject",
+        "https://house.virginia.gov/members/?id=del-scott: not reachable",
+        "blocked: https://ballotpedia.org/Don_Scott_(Virginia)",
+        "blocked: https://virginiamercury.com/2026/09/03/va-house-speaker-scott-details-concerns-about-nextera-dominion-merger-in-letter-to-state-regulators/ (bot check)",
+        "sponsor list: covered by bulk bill data",
+        "confirmed in office as House Speaker through a news story captioning him as such (2025); the story is the cited finding"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:32:51.210Z",
       "by": "source-collector"
     }
   ]

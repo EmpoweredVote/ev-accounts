@@ -2419,7 +2419,60 @@
           "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
         }
       }
+    },
+    {
+      "id": "01d144d0c9d230c1fdc6217aa1c77ad37fdedd3c5acf4b3cb6c60f03a1a520d6",
+      "kind": "record",
+      "url": "https://lawfilesext.leg.wa.gov/Biennium/2023-24/Htm/Bills/House%20Joint%20Memorials/4003-Fossil%20fuel%20nonproliferation.htm",
+      "date": "2024-01-10",
+      "date_precision": "day",
+      "instrument_id": "WA-HJM-4003-2023",
+      "act": "sponsor",
+      "note": "Named among the sponsors of House Joint Memorial 4003 (fossil fuel nonproliferation). It says Washington agrees with ending the expansion of new coal, oil and gas production, and calls for a plan to phase out existing fossil fuel production with protections for workers.",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel nonproliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:29:33.579Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "no new leases",
+        "fracking ban",
+        "coal export",
+        "clean energy transition"
+      ],
+      "places": [
+        "search 1 (name + oil gas drilling): nothing on the subject; no result named her",
+        "search 2 (offshore drilling / oil and gas leasing Washington): nothing on the subject; results were other officials' letters",
+        "search 3 (fracking or coal mining): nothing on the subject; no result named her",
+        "search 4 (energy issues): nothing on the subject; no result named her",
+        "search 5 (fossil fuels / natural gas / coal mine statement): led to the 2024 fossil fuel nonproliferation memorial HJM 4003 that she co-sponsored; other hits were her office's climate pages",
+        "search 6 (her House member site, drilling oil gas energy): nothing on drilling in her own words; her member pages returned Access Denied to a direct fetch",
+        "On the Record: 0 appearances",
+        "campaign site https://www.bethdoglio.com/: read; says only clean energy and climate in general terms, nothing on drilling or mining",
+        "blocked: https://housedemocrats.wa.gov/doglio/?p=38840",
+        "blocked: https://www.bethdoglio.com/beth-doglio-endorsed-by-league-of-conservation-voters/ (404 on fetch)",
+        "sponsor list: covered by bulk bill data (HJM 4003 added here because it is a memorial, not a bill)",
+        "Ballotpedia and ontheissues.org: not reviewed, allowance spent on own-site and bill text"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:29:33.579Z",
+      "by": "source-collector"
+    }
+  ]
 }

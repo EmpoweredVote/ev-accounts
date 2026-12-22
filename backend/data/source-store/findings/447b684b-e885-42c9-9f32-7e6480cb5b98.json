@@ -1401,7 +1401,58 @@
           "sha256": "b934bb1db61cbd229a381386a7880599c42ecf0f4f1a345e0d7de8c4a6b5dbb2"
         }
       }
+    },
+    {
+      "id": "bd716c618758914f9a7dc29e993a0439eba9ebc2bce2bd10ebb601b2e2802650",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/hackney/?p=159",
+      "date": "2022-01-16",
+      "date_precision": "day",
+      "passage": "The truth is, we did not all equally contribute to climate change. Giant fossil fuel corporations and their executives, who were warned decades ago that the emissions from their products were likely to cause “globally catastrophic events,” lied to the public, funded climate denial while protecting their own business operations, and continue to deceive consumers about their central role in the crisis.",
+      "note": "From an opinion piece on his official House site. He says fossil fuel companies should be held accountable for climate costs and says state measures have aimed to cut emissions and speed a move to a green economy. It does not address drilling or mining itself. Date taken from the page's address.",
+      "subjects": [
+        "holding fossil fuel companies accountable",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:29:25.252Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "holding fossil fuel companies accountable",
+        "moving to clean energy",
+        "climate pollution costs",
+        "no drilling or mining statement found"
+      ],
+      "places": [
+        "status: sitting state House member for the 11th district; led the Aug 4 2026 primary on election night per a news search summary; I did not confirm the final count or his November ballot line (Ballotpedia returned an empty page)",
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + oil gas drilling): returned nothing about him; results were other people and general drilling pages",
+        "search 2 (offshore drilling / oil and gas leasing Washington): not run as its own search; the fracking/coal/offshore search (3) covered it and returned nothing naming him",
+        "search 3 (fracking OR coal mining OR offshore drilling): nothing naming him",
+        "search 4 (energy issues): returned his official pages and clean-energy bills (solar, clean energy fund); nothing on drilling or mining",
+        "search 5 (fossil fuels / natural gas / coal mine statement): found his opinion piece on holding fossil fuel companies accountable; saved",
+        "search 6 (his official site, drilling oil gas energy): returned nothing from his site on drilling",
+        "official House site: read his opinion piece and news list; nothing on drilling or mining in the news list (a newsletter from 2025-02-28 on clean energy and one from 2024-02-29 on climate bills were not opened)",
+        "sponsor list: covered by bulk bill data",
+        "HJM 4003 (2025, fossil fuel treaty memorial): bill text read; he is not among its sponsors, so nothing saved",
+        "blocked: https://ballotpedia.org/David_Hackney (empty page)",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-11-2026-primary/ (bot check)",
+        "blocked: https://legalnewsline.com/stories/620795993-washington-ag-silent-on-democrat-s-idea-for-attribution-science-climate-change-lawsuit (fetched but no Hackney text could be extracted)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:29:25.252Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1844,6 +1844,27 @@
           "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
         }
       }
+    },
+    {
+      "id": "99f56af2b4b4a20976b79491e15c69aee3b97dfac966fb36d0997fe102e4bfa4",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2024/10/17/2024-election-rep-sahara-hayes",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "Absolutely. We need to focus on renewable energy options that will ensure that Utah continues to have power while preserving environmental resources.",
+      "note": "Her written answer in a Salt Lake Tribune candidate Q&A, asked whether Utah should look for more sustainable, less fossil-fuel and carbon-dependent energy sources. Says nothing directly about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "less fossil fuel dependence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:25:39.923Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1896,6 +1917,36 @@
       ],
       "found": 2,
       "at": "2026-11-23T21:52:05.688Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "less fossil fuel dependence",
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "leasing"
+      ],
+      "places": [
+        "On the Record: 0 meetings found",
+        "search 1 (oil gas drilling): nothing on the subject; results were unrelated companies",
+        "search 2 (offshore drilling or oil and gas leasing Utah): nothing on the subject; only federal lease-sale pages with no mention of her",
+        "search 3 (fracking or coal mining): nothing on the subject",
+        "search 4 (energy issues): nothing on the subject; results were other people with similar names",
+        "search 5 (fossil fuels, natural gas, coal mine statement Utah): nothing naming her; general Utah coverage only",
+        "search 6 (her site, drilling oil gas energy): nothing on the subject; a caucus page search turned up no drilling content",
+        "official House member page https://house.utleg.gov/rep/HAYESS: read, only navigation and contact text, nothing on the subject",
+        "caucus member page https://utahhousedemocrats.utleg.gov/sahara-hayes: read, confirms House District 32 member; bio mentions the environment generally, nothing on drilling or mining",
+        "Salt Lake Tribune 2024 candidate Q&A: one answer on less fossil-fuel-dependent energy, saved",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Sahara_Hayes (fetch returned empty page)",
+        "blocked: https://house.utleg.gov/members/sahara-hayes/ (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:25:39.923Z",
       "by": "source-collector"
     }
   ]

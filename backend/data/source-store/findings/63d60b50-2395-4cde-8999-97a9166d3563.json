@@ -1,6 +1,48 @@
 {
   "politician_id": "63d60b50-2395-4cde-8999-97a9166d3563",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bad6191e4411154bd6ab632c15e99a6a320bc6f0f0ea7b1002a5e4067ef28eed",
+      "kind": "own-words",
+      "url": "https://www.silviacatten.com/",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Silvia’s other environmental priorities include funding mitigation and research for lakebed dust and finding sustainable ways to improve power infrastructure that prioritizes the environment and renewable systems.",
+      "note": "Campaign site priorities line on power infrastructure and renewable systems; does not mention drilling or mining. Date is the year of the 2026 campaign, exact posting date unknown.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:38.659Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "881acc63151410ab704530326387fdb461bfa51326019df2dddec66c471846be",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2026/10/12/silvia-catten-ryan-mahoney-colin/",
+      "date": "2026-10-12",
+      "date_precision": "day",
+      "passage": "There is an urgency for our state to examine and find sustainable solutions to our impending energy crisis. Our needs for electricity and power are going to outweigh what we can produce. We need a plan to diversify outputs for sustainable solutions. Let’s prioritize modernizing our grid and energy infrastructure for reliability.",
+      "note": "Her written answer in a news candidate questionnaire; calls for diversifying energy output and modernizing the grid. Names no fuel and says nothing on drilling or mining.",
+      "subjects": [
+        "moving to clean energy",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:38.659Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -78,6 +120,35 @@
       ],
       "found": 0,
       "at": "2026-11-24T16:21:50.507Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "energy production",
+        "power infrastructure",
+        "no new drilling permits",
+        "coal mining",
+        "fracking"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on her; general industry pages only",
+        "search 2 offshore drilling or oil and gas leasing Utah: nothing on her; only federal lease-sale pages",
+        "search 3 fracking or coal mining: nothing on her",
+        "search 4 energy issues: nothing on her in that query; a separate candidate search confirmed she is the Senate District 13 nominee on the November 2026 ballot after winning the June primary, and led to a news questionnaire",
+        "search 5 fossil fuels or natural gas or coal mine statement Utah: nothing on her; general Utah energy pages",
+        "search 6 site search of the campaign site: no pages returned; homepage read directly instead (https://www.silviacatten.com/)",
+        "campaign site: read; only a line on power infrastructure and renewable systems, nothing on drilling or mining",
+        "news candidate questionnaire (https://www.sltrib.com/news/politics/2026/10/12/silvia-catten-ryan-mahoney-colin/): read; energy answer names no fuel, drilling or mining",
+        "voter guide page (https://www.ballotready.org/people/silvia-catten-1b8918f3-4103-4478-a00b-1b187ea3980e): read; only water conservation",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not reviewed, allowance used on own pages"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:26:38.659Z",
       "by": "source-collector"
     }
   ]

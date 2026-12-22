@@ -2440,6 +2440,28 @@
           "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
         }
       }
+    },
+    {
+      "id": "2fd83943383865b2c1eb8ce25aa2093491965aa281423d4cbbc28dd7eadc9f92",
+      "kind": "own-words",
+      "url": "https://www.utahhousedemocrats.utleg.gov/post/news-release-utah-house-democratic-leader-angela-romero-on-sb-161-energy-security-amendments",
+      "date": "2024-02-29",
+      "date_precision": "day",
+      "passage": "The state of Utah needs to start investing in cleaner energy sources that would better serve Utahns. By prioritizing coal preservation over fiscal responsibility and environmental sustainability, this bill overlooks the opportunity for our state to invest and transition to renewable energy sources for the benefit of current and future generations.",
+      "note": "Statement issued in her name on SB 161 (Energy Security Amendments), which lets the state take over the coal units of the Intermountain Power Project. She says the state should invest in cleaner energy and move to renewable sources rather than preserve coal. It concerns a coal-fired power plant, not coal mining or drilling directly.",
+      "subjects": [
+        "moving to clean energy",
+        "ending or phasing out coal",
+        "coal power plant kept running (related, not mining itself)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:25:49.895Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2483,6 +2505,38 @@
       ],
       "found": 1,
       "at": "2026-11-23T21:51:40.506Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out coal",
+        "keeping coal power running",
+        "moving to clean energy",
+        "no new drilling permits",
+        "limits on drilling",
+        "more drilling",
+        "opening closed public land",
+        "pipelines and export terminals",
+        "methane and old-well clean-up",
+        "severance taxes"
+      ],
+      "places": [
+        "On the Record: script returned 0 appearances and 0 candidates",
+        "search 1 (name + oil gas drilling): returned only New Mexico well records and unrelated pages; nothing on this person",
+        "search 2 (offshore drilling / oil and gas leasing Utah): only federal land-agency lease-sale pages; nothing naming this person",
+        "search 3 (fracking OR coal mining): unrelated results; nothing on this person",
+        "search 4 (energy issues): led to the House caucus news release on SB 161 (fetched, used) and a news story on nuclear incentives (not fetched; snippet only, about nuclear and air quality, not drilling or mining)",
+        "search 5 (fossil fuels / natural gas / coal mine statement): same SB 161 release; a caucus statement on national monument reductions (fetched; about protecting monument land from development, no drilling or mining wording, not saved); a news story on coal leasing near Utah landscapes (page text did not yield a quote from this person)",
+        "search 6 (official site only, drilling oil gas energy): the search tool returned no pages from the House caucus site; the caucus site's member page and two release pages were fetched directly",
+        "the House caucus site (member page, SB 161 release, monument release): read; one on-subject statement found",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Angela_Romero (403)",
+        "status check: a 2026 candidate filing list and a news story show this person as a nominee for House District 25 in the November 2026 general election; the state filing page was not fetched"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:25:49.895Z",
       "by": "source-collector"
     }
   ]

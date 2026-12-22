@@ -448,6 +448,34 @@
       "found": 0,
       "at": "2026-11-23T21:53:53.844Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "lease sales",
+        "drilling permits",
+        "energy production"
+      ],
+      "places": [
+        "On the Record: 0 appearances, no meeting files",
+        "search 1 (name + oil gas drilling): returned only state and federal agency pages; nothing naming her",
+        "search 2 (name + offshore drilling / oil and gas leasing Utah): returned only federal lease-sale notices; nothing naming her",
+        "search 3 (name + fracking / coal mining / natural gas): nothing naming her",
+        "search 4 (name + energy issues, and a campaign-site search): found news and profile pages on her office and race; no energy statement",
+        "search 5 (name + fossil fuels / coal mine statement Utah): returned coal-mine news not naming her",
+        "search 6 (her own site): she has no campaign site that turned up; the House member site (https://house.utleg.gov/) loads but search showed no drilling or energy page from her",
+        "news story on her reelection bid (https://lehifreepress.com/2026/01/01/saratoga-springs-and-west-lehi-rep-leah-hansen-announces-reelection-bid/): confirms seat in House District 51 and a 2026 run; nothing on energy",
+        "news voter guide (https://www.sltrib.com/news/politics/2026/10/12/leah-hansen-faces-brett-nielsen/): confirms she is on the 2026 ballot in District 51; nothing on drilling found",
+        "blocked: https://ballotpedia.org/Leah_Hansen (page came back empty)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:28:05.500Z",
+      "by": "source-collector"
     }
   ]
 }

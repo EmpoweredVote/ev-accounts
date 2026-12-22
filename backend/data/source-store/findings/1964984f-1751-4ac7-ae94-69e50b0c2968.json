@@ -1173,6 +1173,69 @@
           "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
         }
       }
+    },
+    {
+      "id": "97da4a10c21d7f746919c8690f3d3cfb672275d91b6571aaa1f2921f1f30119b",
+      "kind": "own-words",
+      "url": "https://augustafreepress.com/news/virginians-call-solar-rejection-fossil-fuels-ditch-dirty-fuels-rally/",
+      "date": "2017-01-23",
+      "date_precision": "day",
+      "passage": "Virginians are counting on their legislators to protect their health and our Commonwealth's natural resources by requiring the disclosure of fracking chemicals and expanding Virginia's solar industry,",
+      "note": "A news story at a rally quotes him calling for fracking chemicals to be disclosed and for more solar. Date is the story's publication date.",
+      "subjects": [
+        "fracking chemical disclosure",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:20.686Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1c7feeda8b350914161e60910a69c5e4a240dd85b41c9f8f22760ded8d8bc1d1",
+      "kind": "own-words",
+      "url": "https://ripsullivan.com/rip-sullivan-youngkins-energy-plan-would-set-virginia-back/",
+      "date": "2022-11-27",
+      "date_precision": "day",
+      "passage": "He not only wants to slow the effort down, but he abandons the imperative of carefully reducing and eventually ending the use of fossil fuels to generate electricity in Virginia.",
+      "note": "His own newspaper column, posted on his site, criticizes the governor's energy plan for dropping the aim of reducing and ending fossil fuels for electricity. Not about drilling or mining itself.",
+      "subjects": [
+        "ending fossil fuel electricity generation",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:20.686Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ad9ddcceac6bbe9ff8ef3a20017b0dfecc701fe9827804780a96e933bfad852",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2026/10/12/two-different-views-of-the-governors-energy-plan/",
+      "date": "2026-10-12",
+      "date_precision": "day",
+      "passage": "Virginia will need more electricity, including nuclear, natural gas, renewables and new technologies.",
+      "note": "In his opinion column on the governor's 2026 energy plan he says Virginia will need power from several sources, including natural gas. Not about drilling or mining itself.",
+      "subjects": [
+        "all of the above energy",
+        "natural gas fuel costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:20.686Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1226,6 +1289,33 @@
       ],
       "found": 5,
       "at": "2026-10-30T15:16:49.341Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking chemical disclosure",
+        "ending fossil fuel electricity generation",
+        "moving to clean energy",
+        "all of the above energy",
+        "natural gas fuel costs"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject (general Virginia gas and oil pages only)",
+        "search 2 offshore drilling or oil and gas leasing: nothing on the subject",
+        "search 3 fracking or coal mining: nothing on the subject",
+        "search 4 energy issues: campaign finance filings and a Cardinal News column pair; the column was opened",
+        "search 5 fossil fuels or natural gas or coal mine statement: led to a 2017 rally news story and his Richmond Times-Dispatch column on his site; both opened",
+        "search 6 official site drilling oil gas energy: no pages from his site returned; opened his site directly instead (priorities page and the column page)",
+        "his official site: read priorities page and an energy column; nothing on drilling or mining itself",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Richard_C._Sullivan_Jr. (empty page)",
+        "status: sitting House member; Cardinal News column of 2026-10-12 identifies him as a member of the House of Delegates"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:32:20.686Z",
       "by": "source-collector"
     }
   ]

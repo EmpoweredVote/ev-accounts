@@ -1063,12 +1063,34 @@
       ],
       "provenance": {
         "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
-        "fetched_at": "2026-12-22T20:12:59.000Z",
+        "fetched_at": "2026-12-22T22:20:53.000Z",
         "method": "api",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-1573-2019.comm-sub.txt",
-          "sha256": "76c736e5f745c014e53539cee0a4bc0e16d448c13a86b886e5f145cefb27ea08"
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/VA-SB-1573-2019.introduced.txt",
+          "sha256": "b9d9f565a828a07cb3aafc83d0bb50bfd3c774df833095a40a965fbf28edf76b"
         }
+      }
+    },
+    {
+      "id": "76b12c8b4b2f29f1411f17d990292214d2990c8922d62a6ff716ad000c265395",
+      "kind": "own-words",
+      "url": "https://potomaclocal.com/2019/02/03/senate-panel-rejects-ban-on-offshore-oil-drilling",
+      "date": "2019-01-24",
+      "date_precision": "day",
+      "passage": "We rely on having clean beaches,",
+      "note": "A news story (Potomac Local, repeating a Virginia Mercury report) quotes him in a Senate committee hearing on his SB 1573, which would stop permits for oil and gas exploration or drilling in the beds of state waters and repeal the code section backing federal natural gas exploration up to 50 miles offshore. The committee rejected it 9-6.",
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling ban in state waters",
+        "clean beaches"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:34:44.207Z",
+        "method": "webfetch"
       }
     }
   ],
@@ -1122,6 +1144,36 @@
       "found": 1,
       "at": "2026-10-28T17:58:27.794Z",
       "by": "identity-va-2026-10-28"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling ban in state waters",
+        "clean beaches",
+        "tourism and military near coast",
+        "repeal of support for federal offshore natural gas exploration"
+      ],
+      "places": [
+        "In scope: sitting state senator for the 20th District since January 2024 (page: https://apps.senate.virginia.gov/Senator/memberpage.php?id=S96)",
+        "On the Record: 0 appearances found",
+        "search 1 'Bill DeSteph oil gas drilling': returned only general drilling pages, nothing on him",
+        "search 2 'offshore drilling OR oil and gas leasing Virginia': returned 2019 news stories on his offshore drilling ban bill SB 1573; one quote saved from the Potomac Local story",
+        "search 3 'fracking OR coal mining': nothing on him",
+        "search 4 'energy issues': returned other lawmakers' pages, nothing on him",
+        "search 5 'fossil fuels OR natural gas OR coal mine statement Virginia': nothing on him",
+        "search 6 official site only: no indexed pages; https://www.billdesteph.org/ loaded with no issue content; https://desteph.com is an unrelated company site",
+        "official Senate member page read: lists committees only, nothing on the subject",
+        "blocked: https://virginiamercury.com/2019/01/25/senate-panel-rejects-ban-on-offshore-oil-drilling/ (bot check)",
+        "blocked: https://www.theroanokestar.com/2019/01/25/senate-panel-rejects-ban-on-offshore-oil-drilling (bot check)",
+        "blocked: https://ballotpedia.org/Bill_DeSteph (403)",
+        "sponsor list: covered by bulk bill data",
+        "bill text of SB 1573 (2019) read from saved copy; used only to confirm the bill's subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:34:44.207Z",
+      "by": "source-collector"
     }
   ]
 }

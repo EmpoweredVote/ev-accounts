@@ -1096,6 +1096,34 @@
       "found": 1,
       "at": "2026-10-28T17:58:27.795Z",
       "by": "identity-va-2026-10-28"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "energy production"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): returned only companies named Peake in West Virginia; nothing on this person",
+        "search 2 (offshore drilling / oil and gas leasing Virginia): general Virginia offshore drilling pages; nothing naming this person",
+        "search 3 (fracking OR coal mining): only UK fracking and coal papers; nothing on this person",
+        "search 4 (energy issues): vote-tracker pages, campaign-finance pages, Ballotpedia and the state Senate member page; only renewable/utility votes, nothing on drilling or mining",
+        "search 5 (fossil fuels / natural gas / coal mine statement Virginia): general state energy agency pages and advocacy petitions; nothing naming this person",
+        "search 6 (official site, drilling oil gas energy): no official or campaign site turned up; the search returned the state Senate member page and vote trackers, nothing on the subject",
+        "the state Senate member page https://apps.senate.virginia.gov/Senator/memberpage.php?id=S105: read; confirms Senate District 8, biography only, no statements on the subject",
+        "Ballotpedia https://ballotpedia.org/Mark_Peake: not reviewed, fetch returned an empty page",
+        "https://ivoterguide.com/candidate/644/race/18895/election/1054: read; a 2023 voter guide where the fracking and environmental-law questions are marked as not answered by him, so nothing saved",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:34:24.382Z",
+      "by": "source-collector"
     }
   ]
 }

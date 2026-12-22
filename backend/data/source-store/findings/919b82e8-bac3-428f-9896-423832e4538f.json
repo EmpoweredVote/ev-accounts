@@ -1,6 +1,91 @@
 {
   "politician_id": "919b82e8-bac3-428f-9896-423832e4538f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "43068f6e4c8f899be460a69a4eb54234f9b6c4eb38fedf619ef975f56b144a0d",
+      "kind": "own-words",
+      "url": "https://treasurer.utah.gov/featured-news/state-treasurer-marlo-m-oaks-and-state-auditor-john-dougall-join-fellow-state-financial-officers-in-push-back-against-bank-boycotts-of-traditional-energy-industries",
+      "date": "2021-12-01",
+      "date_precision": "day",
+      "passage": "Traditional energy plays an important role in Utah's economy, particularly in rural Utah. Cutting off financing for businesses engaged in economically essential activities to advance a radical social agenda destroys livelihoods, increases costs and does little to advance the desire we all have to breathe cleaner air and improve the environment. Punishing these entities is antithetical to our nation's capitalist system that has developed some of the greatest innovations in human history,",
+      "note": "In an office release, the Treasurer objects to banks cutting off financing for coal, oil and gas businesses and says his office will review bank contracts with institutions that pledged such boycotts. About financing, not drilling rules directly.",
+      "subjects": [
+        "financing for oil, gas and coal industries",
+        "traditional energy in rural Utah"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:27:24.016Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d08cc3260a336ceb9d813325a7d1479172ee5ec804cba2b67cdc1b5a8e664a7",
+      "kind": "own-words",
+      "url": "https://treasurer.utah.gov/featured-news/state-treasurer-marlo-m-oaks-and-state-auditor-john-dougall-join-fellow-state-financial-officers-in-push-back-against-bank-boycotts-of-traditional-energy-industries",
+      "date": "2021-12-01",
+      "date_precision": "day",
+      "passage": "As clean energy technologies improve, the energy sector will naturally shift to cleaner energy sources. Preventing businesses engaged in economically essential activities from accessing capital is unnecessary and could even hinder clean energy development,",
+      "note": "Same release: he says the energy sector will shift to cleaner sources on its own as technology improves, and that denying capital to traditional energy firms is unnecessary.",
+      "subjects": [
+        "moving to clean energy",
+        "financing for oil, gas and coal industries"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:27:24.016Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "73e9d68d9c08f672653d751c10aadcb4be633c22ddab079892d1f67d8b47dabc",
+      "kind": "own-words",
+      "url": "https://treasurer.utah.gov/uncategorized/utah-treasurer-marlo-oaks-signs-onto-letter-urging-biden-administration-to-support-american-energy-production/",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "We urge you to support, promote, and incentivize traditional energy production in the United States, thereby strengthening global stability and prioritizing the needs of American families…",
+      "note": "A letter from 27 state financial officers to the President, which he signed and his office published, urges support and incentives for traditional energy production and warns against replacing Russian oil with oil from other countries.",
+      "subjects": [
+        "more oil and gas production",
+        "support for traditional energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:27:24.016Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "224a0937e7aa6b70eab1094bcc489714b698f4bf7423055367a719507476fbb6",
+      "kind": "record",
+      "url": "https://treasurer.utah.gov/featured-news/state-treasurer-marlo-m-oaks-and-state-auditor-john-dougall-join-fellow-state-financial-officers-in-push-back-against-bank-boycotts-of-traditional-energy-industries",
+      "date": "2021-11-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Open letter from 16 state financial officers to banks against boycotts of coal, oil and natural gas financing",
+      "note": "He signed a joint open letter saying each state will favor financial institutions that have not adopted policies to cut off financing for coal, oil and gas, and Utah's Treasurer will review contracts with banks that pledged such boycotts.",
+      "subjects": [
+        "financing for oil, gas and coal industries"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:27:24.016Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -48,6 +133,33 @@
       ],
       "found": 0,
       "at": "2026-11-24T16:18:38.355Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "financing for oil, gas and coal industries",
+        "support for traditional energy production",
+        "all of the above energy",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Marlo Oaks\" oil gas drilling: returned only unrelated companies named Marlo; nothing on the subject",
+        "search 2 offshore drilling OR oil and gas leasing Utah: returned federal lease-sale pages, none naming him; nothing on the subject",
+        "search 3 fracking OR coal mining: returned unrelated general pages; nothing on the subject",
+        "search 4 energy issues: returned unrelated energy plans; nothing on the subject",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Utah: found his office's releases and news stories on bank boycotts of coal, oil and gas and on a letter urging more energy production; fetched and saved",
+        "search 6 site search of the treasurer's site for drilling oil gas energy: the search tool returned no pages from that site; nothing on the subject",
+        "the state treasurer's official site (news releases, fetched three): two releases saved; a third on net-zero financing is about finance rules only, not saved",
+        "a news story from Deseret News via KSL (May 2025): remarks on ESG and energy costs, nothing on drilling or mining itself, not saved",
+        "blocked: https://ballotpedia.org/Marlo_Oaks (403)",
+        "sponsor list: covered by bulk bill data",
+        "he is the State Treasurer, an office with no direct role in drilling or mining permits; own-words found concern financing of the industries"
+      ],
+      "found": 4,
+      "at": "2026-12-22T22:27:24.016Z",
       "by": "source-collector"
     }
   ]

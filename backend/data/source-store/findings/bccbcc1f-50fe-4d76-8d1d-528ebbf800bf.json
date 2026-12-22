@@ -2003,6 +2003,37 @@
       "found": 0,
       "at": "2026-11-23T21:56:49.315Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "new drilling permits and leases",
+        "fracking",
+        "opening closed public land to drilling",
+        "moving to clean energy",
+        "coal power plant closures"
+      ],
+      "places": [
+        "scope: sitting state senator (minority leader), term runs to 2029, not on the 2026 ballot; confirmed by the Senate bio PDF https://senate.utah.gov/wp-content/uploads/ESCAML_bio.pdf and a web search result",
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): only Texas lease records and unrelated people; nothing on this person",
+        "search 2 (name + offshore drilling or oil and gas leasing Utah): only federal land-office lease-sale notices; nothing naming her",
+        "search 3 (name + fracking or coal mining): only Mexican fracking stories; nothing on this person",
+        "search 4 (name + energy issues): unrelated people with similar names; no campaign or issue page found",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Utah): general Utah energy items; nothing naming her on the subject",
+        "search 6 (official site only): the campaign site domain does not resolve and returned no results; nothing on the subject",
+        "blocked: https://www.luzescamilla.com (domain not found)",
+        "blocked: https://senate.utah.gov/senators/luz-escamilla/ (404); read the Senate bio PDF instead, which lists air quality among her priorities and says nothing on drilling or mining",
+        "blocked: https://ballotpedia.org/Luz_Robles (empty page to curl and to the fetch tool)",
+        "news: a 2024 trade-press story on a Utah bill about early coal power plant closures quotes her briefly; only a fetch-tool summary was available, not the page text, and it concerns power plants not mining, so not saved",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:27:44.750Z",
+      "by": "source-collector"
     }
   ]
 }

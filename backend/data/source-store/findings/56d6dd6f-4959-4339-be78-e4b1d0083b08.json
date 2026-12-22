@@ -1663,6 +1663,37 @@
       "found": 3,
       "at": "2026-11-13T20:43:41.436Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "more drilling or faster permits",
+        "pipelines and export terminals",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): returned only unrelated people and companies; nothing on the subject",
+        "search 2 (name + offshore drilling or oil and gas leasing, Washington): returned general Washington offshore drilling news and federal delegation letters; nothing naming her",
+        "search 3 (name + fracking or coal mining): returned only UK stories about another person; nothing on the subject",
+        "search 4 (name + energy issues): returned her House office newsletters and bill pages on clean energy siting, efficiency, carbon pricing and fuel standards; nothing on drilling or mining",
+        "search 5 (name + fossil fuels, natural gas, coal mine statement): returned her newsletters and general state news; no statement by her on drilling or mining",
+        "search 6 (her official site, drilling oil gas energy): nothing on drilling or mining; only a clean energy siting bill page",
+        "blocked: https://housedemocrats.wa.gov/berry/?p=499 (403 to direct fetch; only a page summary was available, so no passage copied)",
+        "blocked: https://housedemocrats.wa.gov/berry/?p=105 (403 to direct fetch; only a page summary was available, so no passage copied)",
+        "blocked: https://housedemocrats.wa.gov/berry/?p=235 (403 to direct fetch)",
+        "blocked: https://ballotpedia.org/Liz_Berry (empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:29:34.609Z",
+      "by": "source-collector"
     }
   ]
 }

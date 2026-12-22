@@ -229,6 +229,40 @@
       "found": 0,
       "at": "2026-10-30T15:13:19.885Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "clean energy",
+        "energy issues"
+      ],
+      "places": [
+        "identity: sitting Virginia House of Delegates member for the 11th District since January 2026, won the special election on 2026-01-13 (news coverage at https://www.ffxnow.com/2026/01/13/just-in-bulova-to-succeed-bulova-after-winning-house-district-11-special-election/)",
+        "On the Record (0 appearances, 0 candidate meetings)",
+        "search 1 'Gretchen Bulova oil gas drilling': returned only general drilling pages, none naming her",
+        "search 2 'Gretchen Bulova offshore drilling OR oil and gas leasing Virginia': returned general Virginia offshore drilling pages, none naming her",
+        "search 3 'Gretchen Bulova fracking OR coal mining': returned general fracking and coal pages, none naming her",
+        "search 4 'Gretchen Bulova energy issues': returned general national energy pages, none naming her",
+        "search 5 'Gretchen Bulova fossil fuels OR natural gas OR coal mine statement Virginia': only pages about her husband David Bulova's resources role, nothing by her",
+        "search 6 site search of her campaign site for drilling, oil, gas, energy: no pages indexed from the site",
+        "campaign site https://www.gretchenbulova.com: read, no text on energy or drilling",
+        "news story https://patch.com/virginia/fairfaxcity/affordability-top-issue-facing-11th-district-voters-gretchen-bulova: read, her stated issues are affordability, schools and civil liberties, nothing on energy",
+        "news story https://m.connectionnewspapers.com/news/2026/jan/20/two-bulovas-are-now-in-virginias-government/: read, her quoted words are about the election only",
+        "Wikipedia page for her: read, nothing on energy or drilling",
+        "blocked: https://bluevoterguide.org/VA/candidate_Gretchen_Bulova/712419 (403)",
+        "Ballotpedia https://ballotpedia.org/Gretchen_Bulova: page returned empty, not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:32:35.947Z",
+      "by": "source-collector"
     }
   ]
 }

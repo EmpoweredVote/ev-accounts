@@ -2243,6 +2243,36 @@
       "found": 0,
       "at": "2026-11-24T16:21:09.024Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "oil and gas leasing",
+        "all of the above energy",
+        "natural gas"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 'Val Peterson oil gas drilling': returned only state oil and gas agency pages and well records, nothing naming him",
+        "search 2 offshore drilling / oil and gas leasing Utah: returned only federal land lease-sale notices, nothing naming him",
+        "search 3 fracking OR coal mining: returned unrelated national pages, nothing naming him",
+        "search 4 energy issues: returned a 2025 district energy tax credit bill listing him as sponsor (not drilling or mining) and a Ballotpedia page; nothing on drilling or mining",
+        "search 5 fossil fuels / natural gas / coal mine statement: nothing naming him; only people with the surname Peterson",
+        "search 6 official site: the House's own energy page is a chamber-wide statement, not his; nothing naming him on drilling",
+        "official House member page: fetched, nothing on the subject",
+        "blocked: https://valpeterson.com (parked domain behind a bot check)",
+        "blocked: https://ballotpedia.org/Val_Peterson (empty page returned)",
+        "blocked: https://www.sltrib.com/news/politics/2026/10/12/val-l-peterson-faces-natassja/ (no readable text)",
+        "Wikipedia and a search result list show him as the sitting District 56 member (Orem) on the 2026 general-election ballot; not confirmed from a readable page",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:26:33.955Z",
+      "by": "source-collector"
     }
   ]
 }

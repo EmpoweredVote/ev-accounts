@@ -1156,6 +1156,50 @@
           "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
         }
       }
+    },
+    {
+      "id": "19faaa9058478edb0a6cc21fac1c8943b2d27c62e29c0312d3e4188167d694cd",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2025/08/14/virginias-energy-future-cant-wait-we-need-nuclear-and-clean-gas-now/",
+      "date": "2025-08-14",
+      "date_precision": "day",
+      "passage": "But nuclear alone won’t close the gap in time. We also need to use cleaner natural gas technologies as a bridge. Modern gas plants equipped with carbon capture systems can dramatically reduce greenhouse gas emissions while delivering round-the-clock power.",
+      "note": "Op-ed by him in Cardinal News. Backs gas-fired power plants with carbon capture as a bridge alongside nuclear. Says nothing about drilling or mining itself; saved because nothing closer was found.",
+      "subjects": [
+        "natural gas power plants",
+        "carbon capture",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:47.799Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c16fd8094232a8945d276179eab2356bf7cb72b1a13cd40398062f769a5fe908",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2026/04/22/webert-virginias-chasing-the-roadrunner-of-affordability/",
+      "date": "2026-04-22",
+      "date_precision": "day",
+      "passage": "One of the simplest ways to restore affordability is to produce more of our own baseload power right here in the commonwealth.",
+      "note": "Op-ed by him in Cardinal News. Calls for more in-state baseload power and promotes fuel cells that work with existing natural gas infrastructure. Not about drilling or mining; saved as the closest available.",
+      "subjects": [
+        "baseload power",
+        "natural gas infrastructure",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:47.799Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1232,6 +1276,35 @@
       ],
       "found": 3,
       "at": "2026-10-30T20:02:07.473Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "natural gas power plants",
+        "baseload power",
+        "all of the above energy",
+        "carbon capture gas plants",
+        "renewable natural gas",
+        "pipeline infrastructure compatibility"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only other people (an energy professor with a similar name); nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore drilling coverage; none names him",
+        "search 3 fracking or coal mining: nothing about him",
+        "search 4 energy issues: only the similarly named professor; nothing about him",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: led to his opinion-writer page at Cardinal News and a June 2024 release on a vehicle mandate; opened the op-eds",
+        "search 6 official site drilling oil gas energy: no pages from the site returned; nothing on the subject",
+        "blocked: https://michael-webert.com/ (403)",
+        "blocked: https://michael-webert.com/wp-content/uploads/2024/06/EV-Mandate-Release.pdf (403; off subject anyway)",
+        "blocked: https://ballotpedia.org/Michael_Webert (403)",
+        "his Cardinal News author page and three op-eds read (Aug 2025, Apr 2026, Oct 2026 point-counterpoint); gas power-plant material only, nothing on drilling or mining itself",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:32:47.799Z",
       "by": "source-collector"
     }
   ]

@@ -657,7 +657,61 @@
           "sha256": "b7506a6de8f8ae01c3e1293c3cb66a836a94de6d6a443b8f21168ee04d09431e"
         }
       }
+    },
+    {
+      "id": "50c77818ff66570d98c51b90e5da588aa62aa93a9b25842f7c7fef35cd2cda4c",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/mena/2026/02/14/house-passes-mena-bill-to-lower-energy-costs-for-working-families/",
+      "date": "2026-02-14",
+      "date_precision": "day",
+      "passage": "Access to heat and electricity isn’t a luxury — it’s a basic necessity,” Mena said. “When families are forced to choose between paying the power bill and paying for groceries or medicine, something is fundamentally wrong.",
+      "note": "Floor remarks quoted in her House release on HB 1903, a low-income energy bill assistance program. Not about drilling or mining; saved only because nothing closer exists.",
+      "subjects": [
+        "energy bill affordability",
+        "not about drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:28:53.152Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling",
+        "mining",
+        "oil and gas leasing",
+        "offshore drilling",
+        "fracking",
+        "coal",
+        "energy affordability",
+        "utility bill assistance"
+      ],
+      "places": [
+        "On the Record: 0 meetings",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were unrelated Texas lease pages",
+        "search 2 (offshore drilling / oil and gas leasing Washington): nothing on the subject; general federal leasing pages, none naming her",
+        "search 3 (fracking OR coal mining): nothing on the subject; none named her",
+        "search 4 (energy issues): nothing on the subject; results were other countries' energy news",
+        "search 5 (fossil fuels / natural gas / coal mine statement Washington): nothing on the subject; general advocacy and agency pages, none named her",
+        "search 6 (her official site, drilling oil gas energy): found only a House bill release on low-income energy bill assistance, not on drilling or mining",
+        "her official House member page https://housedemocrats.wa.gov/mena/ read: nothing on the subject",
+        "https://housedemocrats.wa.gov/mena/2026/02/14/house-passes-mena-bill-to-lower-energy-costs-for-working-families/ read in full: only utility bill assistance",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Sharlett_Mena (empty page)",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-29-2026-primary/ (403)",
+        "scope: sitting House member for the 29th district; sources disagree on whether her 2026 race is for the state Senate or House, not resolved"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:28:53.152Z",
+      "by": "source-collector"
+    }
+  ]
 }

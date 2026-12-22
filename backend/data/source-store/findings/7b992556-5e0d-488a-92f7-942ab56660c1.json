@@ -91,5 +91,35 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "fossil fuels and natural gas",
+        "no new drilling permits",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances, 0 candidates",
+        "search 1 (name + oil gas drilling): returned only well and lease listings named Leavitt, nothing about this person",
+        "search 2 (name + offshore drilling or oil and gas leasing, Washington): nothing naming her; general offshore leasing pages only",
+        "search 3 (name + fracking or coal mining): nothing naming her",
+        "search 4 (name + energy issues): pages about other people named Leavitt; nothing about her",
+        "search 5 (name + fossil fuels, natural gas, coal mine, statement, Washington): nothing naming her",
+        "search 6 (official site only: housedemocrats.wa.gov Leavitt drilling oil gas energy): returned her member pages and unrelated bills; nothing on drilling or mining",
+        "official member page https://housedemocrats.wa.gov/leavitt/ read: confirms Mari Leavitt as a state House member for District 28; news items cover pet theft, fraud, retail theft, standard time and the budget; nothing on energy, oil, gas or drilling",
+        "blocked: https://ballotpedia.org/Mari_Leavitt (fetch returned an empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:30:13.096Z",
+      "by": "source-collector"
+    }
+  ]
 }

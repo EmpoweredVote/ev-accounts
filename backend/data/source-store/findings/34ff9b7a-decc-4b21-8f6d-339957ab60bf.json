@@ -122,6 +122,27 @@
           "sha256": "3243a76da2b60edc66d013a33ec42ec3a90429c95317177eacd70e4d0463e69a"
         }
       }
+    },
+    {
+      "id": "2b13081217b7d408e5314b2ed4c33e5fb5c9c5403e52604aac92481c9bb7ddd1",
+      "kind": "own-words",
+      "url": "https://www.theurbanist.org/op-ed-state-lawmakers-must-step-up-wildfire-alleviation-efforts/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "That's why this summer, I've begun working with the \"Make Polluters Pay\" campaign to make behemoth fossil fuel companies support Washington's efforts to prevent and put out wildfires.",
+      "note": "In his own op-ed he says he is working with a campaign to have large fossil fuel companies pay toward wildfire prevention and response. It is about who pays for climate costs, not about drilling or mining itself, so it is saved only because nothing closer was found.",
+      "subjects": [
+        "fossil fuel companies paying climate costs",
+        "not about drilling or mining itself"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:28:53.980Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -175,6 +196,41 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:52:48.773Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil gas coal production",
+        "no new drilling permits",
+        "setbacks and fracking limits",
+        "more drilling or leasing",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and spills",
+        "severance taxes",
+        "clean energy transition",
+        "fossil fuel companies paying climate costs"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Shaun Scott\" oil gas drilling: returned only an unrelated Australian energy executive and industry pages, nothing on this person",
+        "search 2 \"Shaun Scott\" offshore drilling OR oil and gas leasing Washington: returned general coverage of offshore leasing plans, nothing naming this person",
+        "search 3 \"Shaun Scott\" fracking OR coal mining: returned UK and Australian fracking pages, nothing on this person",
+        "search 4 \"Shaun Scott\" energy issues (Washington legislator): returned his House member pages, bills lists (renewable energy tax bill, energy assistance bill) and news tags; nothing on drilling or mining",
+        "search 5 \"Shaun Scott\" fossil fuels OR natural gas OR coal mine statement Washington: returned news on a climate superfund bill he is drafting and an op-ed; nothing on drilling or mining itself",
+        "search 6 site search of his House member site for drilling oil gas energy: the search tool did not honour the site filter and returned nothing from his pages on the subject",
+        "his official news page (fetched through a summarising tool): no post on drilling, oil, gas or coal; only a wildfire funding bill post",
+        "blocked: https://housedemocrats.wa.gov/scott/news/ (direct fetch returned Access Denied)",
+        "blocked: https://ballotpedia.org/Shaun_Scott (empty page); search snippets show him in the August 4 2026 primary for House District 43 Position 2, 2026 result and general-election ballot status not confirmed by me",
+        "blocked: https://results.vote.wa.gov/results/20260804/legislative-district-43-state-representative-pos-2.html (empty result)",
+        "https://www.desmog.com/2026/12/14/washington-state-climate-superfund-bills-lawsuits-suncor/ read via summarising tool: his quotes are about climate damages and justice, none on drilling or mining",
+        "https://www.theurbanist.org/op-ed-state-lawmakers-must-step-up-wildfire-alleviation-efforts/ read in full: his own op-ed, one passage on fossil fuel companies paying for wildfire costs",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:28:53.980Z",
       "by": "source-collector"
     }
   ]

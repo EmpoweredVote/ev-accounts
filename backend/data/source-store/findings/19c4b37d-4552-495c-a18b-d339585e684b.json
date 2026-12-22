@@ -348,6 +348,48 @@
           "sha256": "9fda4676ba530b4181464b9c662e60714e76dabc805ff8a9213bc0dfad8fe8a3"
         }
       }
+    },
+    {
+      "id": "5acc0634fd17ba4724e3302d14ee35e2a4592be7ce4f9bfed36ebe4b678dd1c6",
+      "kind": "own-words",
+      "url": "https://www.wmra.org/2026-05-15/dominion-pitches-new-natural-gas-plant-renewables-to-address-increased-demand",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "passage": "Look, I think this is a great thing for Cumberland County and for the Commonwealth as well. Reliable, affordable energy is in short supply in Virginia,",
+      "note": "Quoted by WMRA/Radio IQ supporting a utility's proposed three-gigawatt natural gas power plant in his district. This is about gas-fired power generation, not drilling or mining itself.",
+      "subjects": [
+        "natural gas power plant",
+        "reliable affordable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:11.847Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13eb7b90192ef5f44daebc55353e63c4b2f6ad928a637e78a7442983795411fc",
+      "kind": "own-words",
+      "url": "https://www.wmra.org/2026-05-15/dominion-pitches-new-natural-gas-plant-renewables-to-address-increased-demand",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "passage": "We've created a scheme to collect a lot of money for the government coffers, environmental activists and the green energy market,",
+      "note": "Quoted by WMRA/Radio IQ criticizing the regional carbon-cap program and renewable energy mandates as raising costs for Virginians, in reply to a clean-energy advocate's criticism of the gas plant. Not about drilling or mining directly.",
+      "subjects": [
+        "moving to clean energy",
+        "regional greenhouse gas program costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:11.847Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -404,6 +446,34 @@
       ],
       "found": 0,
       "at": "2026-10-30T15:12:43.890Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "natural gas power plant",
+        "clean energy and regional carbon program costs",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Luther Cifers\" oil gas drilling: returned only unrelated Texas and Oklahoma lease pages, nothing about him",
+        "search 2 \"Luther Cifers\" offshore drilling OR oil and gas leasing Virginia: returned general Virginia offshore history, nothing naming him",
+        "search 3 \"Luther Cifers\" fracking OR coal mining: returned general Appalachian fracking and coal pages, nothing naming him",
+        "search 4 \"Luther Cifers\" energy issues: returned unrelated congressional pages, nothing naming him",
+        "search 5 \"Luther Cifers\" fossil fuels OR natural gas OR coal mine statement Virginia: found one radio news story (WMRA, 2026-05-15) quoting him on a proposed natural gas power plant; saved as a finding",
+        "search 6 official site only: no campaign or personal issue site surfaced; the state Senate member page (https://apps.senate.virginia.gov/Senator/memberpage.php?id=S132) was read and has nothing on the subject",
+        "Ballotpedia: blocked: https://ballotpedia.org/Luther_Cifers (403)",
+        "sponsor list: covered by bulk bill data",
+        "identity confirmed: sitting state senator for District 10, elected in the January 2025 special election, via the Senate member page and search results"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:32:11.847Z",
       "by": "source-collector"
     }
   ]

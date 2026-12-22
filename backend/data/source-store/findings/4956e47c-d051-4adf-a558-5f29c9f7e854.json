@@ -2675,6 +2675,27 @@
           "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
         }
       }
+    },
+    {
+      "id": "e4237b5880e060c19a17db9dd924a48565aed4f546063eeb0cfa69bf64e789e9",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/opinion/2022/7/11/23198892/opinion-supreme-court-epa-utah-must-lead-out-on-climate-action-smog-carbon-emissions-greenhouse-gas/",
+      "date": "2022-07-11",
+      "date_precision": "day",
+      "passage": "Market forces have already done a lot for decarbonization, and that will no doubt keep pushing power plants away from coal toward relatively cleaner and increasingly less expensive energy sources like solar, wind, geothermal and natural gas, along with various energy storage technologies.",
+      "note": "From his guest opinion in a Utah newspaper, signed as a state House member. He says market forces are moving power plants off coal toward cleaner sources. It concerns coal power generation and clean energy, not drilling or mining itself, so it is saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy",
+        "coal power plants"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:24.056Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2727,6 +2748,34 @@
       ],
       "found": 1,
       "at": "2026-11-23T21:52:45.461Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending coal, oil or gas production",
+        "no new drilling permits or leases",
+        "limits on drilling and mining",
+        "more or faster drilling",
+        "opening closed public land",
+        "moving to clean energy",
+        "coal power plants"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 oil gas drilling: returned only unrelated pages about other people and wells; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Utah: returned federal lease-sale pages; nothing naming him",
+        "search 3 fracking or coal mining: returned unrelated foreign pages; nothing on the subject",
+        "search 4 energy issues: confirmed he is a sitting Utah House member; led to his 2022 guest opinion in a Utah newspaper",
+        "search 5 fossil fuels or natural gas or coal mine statement: led to the same opinion piece; no statement on drilling or mining",
+        "search 6 own site (site: query): returned nothing from a personal site; blocked: https://www.andrewstoddard.com/ (no connection)",
+        "https://www.deseret.com/authors/andrew-stoddard/ (his guest opinion author page; read the climate piece, which is about coal power plants and clean energy, not drilling)",
+        "blocked: https://ballotpedia.org/Andrew_Stoddard (403)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:26:24.056Z",
       "by": "source-collector"
     }
   ]

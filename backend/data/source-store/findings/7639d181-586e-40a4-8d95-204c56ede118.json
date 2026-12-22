@@ -867,6 +867,47 @@
           "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
         }
       }
+    },
+    {
+      "id": "e24a9aaea0bd6217f31b0a742f10661128f1724f86d3c4028b1eac9201e5fdba",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/25504/race/18986/election/1312",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I support the use of hydraulic fracking to extract oil and natural gas resources.",
+      "note": "His answer on a voter-guide questionnaire for the 2025 House District 59 race, in the energy and environment section; he marked Agree. Same page quotes him saying environmental protection is cleaner than ever and listing an 'all in' energy policy as his first priority for the 2026 session.",
+      "subjects": [
+        "fracking allowed",
+        "oil and natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:27.797Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5bd2d14fad2a83277e049f65a83c61eefb625127709b82643c8e9a4fb5c4522e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/25504/race/18986/election/1312",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "My 3 top priorities for the upcoming 2026 General Assembly Session are: 1. Establishing an \"all in\" energy policy for Virginia.",
+      "note": "Same voter-guide questionnaire; he names an 'all in' energy policy as his first legislative priority for the 2026 session.",
+      "subjects": [
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:27.797Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -914,6 +955,34 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "hydraulic fracturing",
+        "all-in energy policy",
+        "oil and natural gas extraction",
+        "offshore drilling",
+        "coal mining",
+        "environmental regulation and jobs"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 (name + oil gas drilling): returned only unrelated well and lease listings; nothing on the subject",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): returned general Virginia offshore policy pages, none naming him; nothing on the subject",
+        "search 3 (fracking or coal mining): returned unrelated Australian and UK fracking documents; nothing on the subject",
+        "search 4 (energy issues): returned unrelated federal hearing records; nothing on the subject",
+        "search 5 (fossil fuels, natural gas, coal mine statement, Virginia): returned general Virginia energy and advocacy pages, none naming him; nothing on the subject",
+        "search 6 (official site, by his common name Buddy Fowler): the site-limited search returned no pages from his own site; led to a voter-guide questionnaire page, fetched and used",
+        "sponsor list: covered by bulk bill data",
+        "https://ivoterguide.com/candidate/25504/race/18986/election/1312 (2025 general-election voter guide questionnaire for House District 59; read, one finding saved)",
+        "blocked: https://ballotpedia.org/Hyland_F._Fowler_Jr. (empty page); the Ballotpedia page under Buddy Fowler returned nothing usable by curl",
+        "not reviewed: official House member page (redirected to https://vga.virginia.gov/hm?id=H0146, not followed; the id was a guess)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:33:27.797Z",
+      "by": "source-collector"
     }
   ]
 }

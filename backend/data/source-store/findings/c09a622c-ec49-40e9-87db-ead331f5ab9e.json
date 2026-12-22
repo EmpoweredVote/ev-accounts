@@ -1145,6 +1145,26 @@
         "fetched_at": "2026-11-13T20:48:57.786Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f5dc35ba7b527abfa97ae14c0ed7329d22aa77675b8781e336ff2040339a49f0",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/tmp/sites/10/2026/04/47058_27th-LD-2026-session-wrap-newsletter_2026.pdf",
+      "date": "2026-04-01",
+      "date_precision": "month",
+      "passage": "In addition, we launched WA Builds, Washington’s new “Green Bank” to make low-cost loans to families and small businesses to invest in clean energy infrastructure.",
+      "note": "End-of-session newsletter from the 27th district delegation (Sen. Trudeau and two House members), written as \"we\". Mentions a state green bank for clean energy loans; says nothing about drilling or mining for oil, gas or coal. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:31:14.827Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1173,6 +1193,36 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:48:57.786Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "drilling and mining for oil, gas and coal",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "pipelines and export terminals",
+        "severance taxes"
+      ],
+      "places": [
+        "On the Record (0 meetings; extractor found no appearances)",
+        "search 1 '\"Yasmin Trudeau\" oil gas drilling': returned only Canadian federal government material about a different person with the same surname; nothing about this senator",
+        "search 2 offshore drilling / oil and gas leasing Washington: returned federal offshore leasing news and congressional letters; none name her",
+        "search 3 fracking OR coal mining: returned only Canadian coal-policy pages about a different person; nothing about her",
+        "search 4 energy issues: returned only Canadian federal energy-policy pages; no campaign or issue page for her",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Washington: returned Canadian federal material; nothing about her",
+        "search 6 official site drilling oil gas energy (site: operator): returned no pages from her site; general Washington pipeline and offshore-drilling items, none naming her",
+        "her official Senate member page https://senatedemocrats.wa.gov/trudeau/ (read; no drilling or mining content)",
+        "her official news release list https://senatedemocrats.wa.gov/trudeau/news-releases (read; no oil, gas or coal release; two releases on environmental-crime penalties not on the subject)",
+        "27th district 2026 session wrap newsletter (read; one clean-energy line, joint with two House colleagues)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Yasmin_Trudeau (empty/202 response); a news search shows her as sitting state senator for the 27th district, term to 2029",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:31:14.827Z",
       "by": "source-collector"
     }
   ]

@@ -518,6 +518,38 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "natural gas",
+        "fossil fuels",
+        "energy issues"
+      ],
+      "places": [
+        "identity: Senate of Virginia member page (https://capclass.virginiageneralassembly.gov/images/Senators/Rouse.pdf) names Aaron R. Rouse as the 22nd District state senator, part of Virginia Beach; sitting state official, in scope",
+        "On the Record: 0 appearances, 0 candidate sources",
+        "search 1 (name + oil gas drilling): returned only unrelated people and industry pages; nothing on this person",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): returned general Virginia offshore drilling coverage; none named this person",
+        "search 3 (name + fracking OR coal mining): returned general fracking and coal pages; nothing on this person",
+        "search 4 (name + energy issues): returned other officials' energy pages; nothing on this person",
+        "search 5 (name + fossil fuels OR natural gas OR coal mine statement Virginia): returned state energy agency and advocacy pages; nothing naming this person",
+        "search 6 (their official site only, drilling oil gas energy): no indexed pages from their site; blocked/absent: the domain aaronrouse.com is a parked page with no content, and senatorrouse.com does not resolve",
+        "extra search (name + offshore wind / Senate site): only background coverage of Virginia Beach offshore wind; nothing quoting this person",
+        "extra search (Sen. name + energy OR natural gas OR pipeline OR drilling): returned other officials; nothing on this person",
+        "blocked: https://ballotpedia.org/Aaron_Rouse (empty page returned)",
+        "sponsor list: covered by bulk bill data",
+        "no own campaign or issue page found with drilling or mining content"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:33:06.353Z",
+      "by": "source-collector"
     }
   ]
 }

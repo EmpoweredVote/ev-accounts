@@ -1978,6 +1978,34 @@
       "found": 1,
       "at": "2026-11-23T21:58:40.630Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "oil and gas leasing",
+        "all of the above energy",
+        "natural gas"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were a 2005 resolution with a different Johnson and a reference page confirming he is a Utah state senator",
+        "search 2 (offshore drilling / oil and gas leasing): nothing on the subject; only federal lease-sale notices and other people named Johnson",
+        "search 3 (fracking / coal mining / natural gas): nothing on the subject; only general Senate caucus energy pages that do not name him",
+        "search 4 (energy issues, campaign): nothing on the subject; candidate-guide pages found but no energy statements",
+        "search 5 (fossil fuels / natural gas / coal mine statement): nothing on the subject; other people named Johnson and general Utah coal news",
+        "search 6 (Utah Senate site, drilling oil gas energy): nothing on the subject; no page of his own returned",
+        "the Senate caucus energy page https://senate.utah.gov/?p=3248: read, does not quote him",
+        "blocked: https://ballotpedia.org/John_Johnson_(Utah) (empty page)",
+        "his own Utah Senate member page: not found (guessed address returned 404); no campaign site found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:27:33.914Z",
+      "by": "source-collector"
     }
   ]
 }

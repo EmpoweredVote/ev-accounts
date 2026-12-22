@@ -914,6 +914,33 @@
       "found": 1,
       "at": "2026-11-23T21:52:06.629Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "energy production",
+        "fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidate sources)",
+        "search 1 '\"Rosalba Dominguez\" oil gas drilling': returned only Texas lease listings and federal pages for other people named Dominguez; nothing about this person",
+        "search 2 offshore drilling / oil and gas leasing Utah: returned only federal land-office lease-sale notices; nothing naming her",
+        "search 3 fracking OR coal mining: returned pages about an unrelated advocate and general background; nothing naming her",
+        "search 4 energy issues: returned state energy pages and committee records; no statement of hers on drilling or mining",
+        "search 5 fossil fuels / natural gas / coal mine statement Utah: returned environmental group releases by another person; nothing naming her",
+        "search 6 her official site only: search operator did not restrict to the site; fetched her caucus member page https://utahhousedemocrats.utleg.gov/rosalba-dominguez, which confirms House District 35 and lists a Public Utilities & Energy committee seat but has no drilling or mining text",
+        "House member directory page https://house.utleg.gov/rep/dominguez/ fetched: nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia and news stories quoting her on drilling: none surfaced in searches"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:26:55.212Z",
+      "by": "source-collector"
     }
   ]
 }
