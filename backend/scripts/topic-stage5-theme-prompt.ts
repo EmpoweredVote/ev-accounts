@@ -23,6 +23,7 @@ import pg from 'pg';
 import { CliFlagError, flag as readFlag, loadBackendEnv } from './lib/cliEnv.js';
 import { resolveSeasonTarget, seasonSpecFromArgv, SeasonTargetError } from './lib/seasonTarget.js';
 import { fillTemplate, formatLadderText, TemplateFillError } from './lib/stage5Template.js';
+import { ladderSize } from './lib/ladderSize.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
@@ -69,7 +70,7 @@ async function main(): Promise<number> {
       [t.rows[0].id, season.id],
     );
     if (!rows.length) { console.error(`topic ${topic} serves no rungs in season ${season.number}`); return 1; }
-    const ladder = formatLadderText(rows[0].question_text, rows.map((r: any) => ({ value: r.value, text: r.text })));
+    const ladder = formatLadderText(rows[0].question_text, rows.map((r: any) => ({ value: r.value, text: r.text })), ladderSize(topic));
     const text = fillTemplate(readFileSync(TEMPLATE, 'utf8'), {
       TOPIC_KEY: topic, DATE: date, NOTES_FILE: notes, LADDER_TEXT: ladder,
     });
