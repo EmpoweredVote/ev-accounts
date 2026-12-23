@@ -26,6 +26,7 @@
 - Two neighbouring acts in one record sit on the further one. Acts from both sides of the middle: blank (`adjacent-chairs`).
 - Own words that oppose refusing people because of how they came (a transit ban, a ban on people who crossed between official crossings, or a shutdown of claims between crossings) sit on rung 2, unless other words or acts reach rung 1 or a stricter rung (Chris Andrews, 2026-12-22). Opposing only Remain in Mexico, only Title 42, or only detention: direction only.
 - An entry ban, or a bill that lets officials bar entry, that never says it reaches asylum claims: nobody (Chris Andrews, 2026-12-22). Writing the Title 42 expulsion policy into law for a set time, official crossings included: 5.
+- An expulsion rule that still lets official crossings take a set number of people through the normal process: 4, not 5 (H.R. 3234 and S. 1473, 2023).
 - A resolution that only cancels a named rule places nobody unless the person says why.
 - A No vote on a rung's act shows direction only. Ending one rung 3 rule alone is direction only.
 - "More legal ways to ask" or more appointments, alone: direction only, no rung (provisional, Chris Andrews 2026-12-22; bring real examples to the early check). With "refuse illegal crossers": 4.
