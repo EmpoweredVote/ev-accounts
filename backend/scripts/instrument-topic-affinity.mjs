@@ -58,7 +58,7 @@ const { rows: rungs } = await pool.query(`
   JOIN inform.compass_topic_revisions r ON r.id = sr.topic_revision_id`);
 
 const { rows: ctx } = await pool.query(`
-  SELECT c.politician_id, c.topic_id, c.season_id, s.name AS season, s.status AS season_status, tr.title AS topic,
+  SELECT c.politician_id, c.topic_id, c.season_id, s.name AS season, tr.title AS topic,
          p.full_name, c.reasoning, c.sources, a.value::int AS chair
   FROM inform.politician_context c
   JOIN inform.compass_topic_revisions tr ON tr.id = c.topic_revision_id
@@ -93,11 +93,14 @@ const bump = (tid, title, w, n = 1) => {
   tf.set(w, (tf.get(w) || 0) + n);
 };
 for (const r of rungs) for (const w of toks(`${r.text} ${r.title}`)) bump(r.topic_id, r.title, w, 3);
-// Draft-season rows are SCANNED below but do not TEACH. Whole topics are written into a draft in a day, and on
-// 2026-12-23 that alone moved "proof of citizenship to register to vote" from Voting Rights (0.065) to Immigration
-// (0.045 v 0.043) and turned CI red for every branch, with no code change and no misfiled row.
-const teaches = (row) => row.season_status !== 'draft';
-for (const row of ctx) if (teaches(row)) for (const w of toks(row.reasoning)) bump(row.topic_id, row.topic, w, 1);
+// 🔴 LEARN ONLY FROM ROWS THAT SEAT A CHAIR. A blank (value 0) carries an explanation too, and that
+// text describes evidence that did NOT fit the topic. On 2026-12-23 one write of 2,195 explained
+// blanks for the Season 3 voting-rights draft widened that topic's vocabulary until "requiring proof
+// of citizenship to register to vote" scored higher on Immigration (0.0446 vs 0.0430), and this
+// self-test blocked every PR. Seated rows alone: Voting Rights 0.0745, Immigration 0.0620.
+// Blanks are still JUDGED below; they just do not teach.
+const teaching = ctx.filter((row) => row.chair > 0);
+for (const row of teaching) for (const w of toks(row.reasoning)) bump(row.topic_id, row.topic, w, 1);
 
 const N = topicDoc.size;
 const df = new Map();
