@@ -1987,6 +1987,27 @@
         "fetched_at": "2026-12-22T23:50:45.217Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8c58d05990d89ff949dabe2e8501f2256e34afd48ab3deb2d3ba3fd26ffa0fab",
+      "kind": "own-words",
+      "url": "https://webster.house.gov/2022/10/webster-and-colleagues-introduce-legislation-to-ensure-taxpayers-dollars-cannot-fund-sexually-explicit-material-for-children",
+      "date": "2022-10-18",
+      "date_precision": "day",
+      "passage": "It is the role of parents, not schools or taxpayer funded organizations to decide when their children are ready to be introduced to these topics,",
+      "note": "His quotation in his office's press release on a bill to bar federal funds for sexually explicit material for children under 10; does not mention libraries or books by name.",
+      "subjects": [
+        "sexually explicit material for young children",
+        "federal funds"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.267Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2062,6 +2083,25 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.217Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Daniel Webster Florida congressman school library books parents statement \"Webster said\" book removal",
+        "official site: https://webster.house.gov/?s=library, nothing on school library books",
+        "blocked: https://webster.house.gov/search?q=school+library+books",
+        "opened: https://webster.house.gov/2022/10/webster-and-colleagues-introduce-legislation-to-ensure-taxpayers-dollars-cannot-fund-sexually-explicit-material-for-children",
+        "opened: https://webster.house.gov/2023/6/webster-introduces-resolution-defending-parents-rights, nothing on books",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book"
+      ],
+      "found": 1,
+      "at": "2026-12-23T07:37:20.267Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1866,6 +1866,29 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.224Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Andy Barr \"school libraries\" books explicit statement Kentucky \"Barr said\"",
+        "web search: Barr \"Stop the Sexualization of Children Act\" OR \"Parents Bill of Rights\" Congressman Andy Barr statement books schools parents",
+        "blocked: https://barr.house.gov/search?q=library+books (403)",
+        "campaign site: https://www.andybarrforsenate.com/?s=library , redirected to a link-service page with nothing on the subject",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book",
+        "official site: https://barr.house.gov/, nothing on library books",
+        "official site: https://barr.house.gov/issues/education, nothing on library books",
+        "official site: https://barr.house.gov/media/press-releases, nothing on library books",
+        "official site: https://barr.house.gov/news/, nothing on library books",
+        "official site: https://barr.house.gov/media-center/press-releases, nothing on library books"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:37:20.267Z",
+      "by": "source-collector"
     }
   ]
 }

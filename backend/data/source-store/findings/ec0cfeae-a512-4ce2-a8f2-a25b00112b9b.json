@@ -247,6 +247,22 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.227Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: \"El-Sayed\" \"book bans\" libraries Michigan Senate \"El-Sayed said\"",
+        "web search: Abdul El-Sayed \"banning books\" post OR speech quote",
+        "blocked: https://abdulforsenate.com/robots.txt (403), campaign site not read"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:28:40.517Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1798,6 +1798,46 @@
         "fetched_at": "2026-12-22T23:50:45.261Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "54c9adc1004351260f5c7726df1d17df3216a63719854f941fce32995b2a19da",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Let me be clear. Yes. Some local jurisdictions are removing certain books-- absolutely, and God bless them for it--books about explicit sex acts. Let that hang out over the Chamber. No, I do not want America's children to have to be subjected to that kind of terrible indoctrination in the schools--absolutely not--and parents should be empowered to stop it.",
+      "note": "House floor speech on H.R. 5 (Congressional Record), on local districts taking books out of schools.",
+      "subjects": [
+        "removing sexually explicit books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0be349749a5e8c527d47f16a447043a9e8bb82b8f68a3653320fe249a51bbf26",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "What they are afraid of is they are afraid of a parent being able to come in, armed with the information of what is being taught to their children, armed with what is in the library, and holding school boards accountable, holding their educators accountable.",
+      "note": "Same House floor speech, on parents knowing what is in the school library.",
+      "subjects": [
+        "parents and library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.267Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1820,6 +1860,22 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.261Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book",
+        "official site: https://roy.house.gov/, nothing on library books",
+        "official site: https://roy.house.gov/media/press-releases, nothing on library books"
+      ],
+      "found": 2,
+      "at": "2026-12-23T07:37:20.267Z",
+      "by": "source-collector"
     }
   ]
 }

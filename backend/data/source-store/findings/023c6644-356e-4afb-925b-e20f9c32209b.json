@@ -1446,6 +1446,27 @@
         "fetched_at": "2026-12-22T23:50:45.223Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3c4ae33569d4ba4bc9fe96e014a6647c1486e5bb95ddfb0b31cdde1e1cbd93b7",
+      "kind": "own-words",
+      "url": "https://www.banks.senate.gov/news/press-releases/banks-introduces-stop-the-sexualization-of-children-act/",
+      "date": "2026-07-06",
+      "date_precision": "day",
+      "passage": "The American taxpayer should not be funding sexually explicit content for minors, it’s that simple. I’m proud to lead this bicameral effort in the Senate to ensure children aren’t exposed to explicit, sexual themes in the classroom.",
+      "note": "His quotation in his own office's press release introducing the Stop the Sexualization of Children Act; about classrooms and federal school funds.",
+      "subjects": [
+        "classroom books and materials with sexually explicit content",
+        "federal school funds"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:27:47.953Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1468,6 +1489,22 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.223Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Jim Banks senator school library explicit books statement parents",
+        "official site: https://www.banks.senate.gov/?s=library, nothing on school library books",
+        "opened: https://www.banks.senate.gov/news/press-releases/banks-introduces-stop-the-sexualization-of-children-act/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T07:27:47.953Z",
+      "by": "source-collector"
     }
   ]
 }

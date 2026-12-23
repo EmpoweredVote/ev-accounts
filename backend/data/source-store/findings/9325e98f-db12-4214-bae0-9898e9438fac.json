@@ -2317,6 +2317,69 @@
         "fetched_at": "2026-12-22T23:50:45.218Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f0a85e06f6871658baa39130c6cbea561d3c6ac46c0e8c3631874e51a04e34fa",
+      "kind": "own-words",
+      "url": "https://steube.house.gov/press-releases/u-s-house-approves-steube-amendment-to-keep-radical-gender-ideology-and-pornography-out-of-dod-schools/",
+      "date": "2024-06-14",
+      "date_precision": "day",
+      "passage": "A litany of examples exist of inappropriate and pornographic material that is available in DoD schools.",
+      "note": "His quotation in his office's press release on his amendment to the FY2025 defense authorization act, about Department of Defense schools.",
+      "subjects": [
+        "pornographic material in Department of Defense schools",
+        "barring funds to buy, display or keep such material"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.266Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b5aa483c5b6aed5a1e03dc3b48c6f04c026a729a2ad74985a5ebb52446b392e6",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-06-13/html/CREC-2024-06-13-pt1-PgH3990.htm",
+      "date": "2024-06-13",
+      "date_precision": "day",
+      "passage": "I rise today in support of my amendment that would restrict radical gender ideology and pornographic content from entering the libraries and classrooms of schools operated by the Department of Defense. These morally corrupting materials have no place in an educational setting and could seriously harm the educational and psychological development of school children belonging to our servicemembers.",
+      "note": "House floor speech on his own amendment to the defense bill, on Department of Defense schools.",
+      "subjects": [
+        "remove explicit books",
+        "school library books on gender"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.266Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "81ec32d822cd0d9d2e9656191d4e2ac15074c8ca757b332a26583ee8563b2b50",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-06-13/html/CREC-2024-06-13-pt1-PgH3990.htm",
+      "date": "2024-06-13",
+      "date_precision": "day",
+      "passage": "In elementary school libraries, students can read many books about radical gender ideology, like ``When Aidan Became a Brother,'' which tells the story of a girl who believes she is a transgender boy. This material has no place in our schools, and Congress has the power to put a stop to it in DOD schools.",
+      "note": "Same House floor speech, naming a book in elementary school libraries.",
+      "subjects": [
+        "remove explicit books",
+        "school library books on gender"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.266Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2397,6 +2460,23 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.218Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Greg Steube \"books\" school libraries statement pornographic Congressman Steube said",
+        "official site: https://steube.house.gov/?s=library, nothing on school library books",
+        "opened: https://steube.house.gov/press-releases/u-s-house-approves-steube-amendment-to-keep-radical-gender-ideology-and-pornography-out-of-dod-schools/",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book"
+      ],
+      "found": 3,
+      "at": "2026-12-23T07:37:20.266Z",
+      "by": "source-collector"
     }
   ]
 }

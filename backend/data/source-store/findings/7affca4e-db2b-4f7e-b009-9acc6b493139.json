@@ -731,6 +731,27 @@
         "fetched_at": "2026-12-23T03:26:29.076Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5e4c410359e1252a3d6bb55eb10e516f208479913399296b190a1d4fe1719ad9",
+      "kind": "own-words",
+      "url": "https://www.tuberville.senate.gov/?p=79898",
+      "date": "2026-07-14",
+      "date_precision": "day",
+      "passage": "“Exposing children to sexually explicit material in classrooms is completely inappropriate and a gross abuse of taxpayer dollars. I will continue to work with my colleagues to remove this kind of content from our classrooms to protect the innocence of our young people,” said Sen. Tuberville.",
+      "note": "His own office's press release on the Stop the Sexualization of Children Act. Speaks of classrooms, not libraries by name.",
+      "subjects": [
+        "classrooms",
+        "remove sexually explicit material from classrooms"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:33:41.083Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -766,6 +787,22 @@
       ],
       "found": 5,
       "at": "2026-12-23T03:26:29.076Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Tuberville Lankford 2026 press release \"S. 4925\" school libraries sexually explicit books",
+        "official site: https://www.tuberville.senate.gov/?p=79898",
+        "https://www.banks.senate.gov/?p=11671"
+      ],
+      "found": 1,
+      "at": "2026-12-23T07:33:41.083Z",
       "by": "source-collector"
     }
   ]

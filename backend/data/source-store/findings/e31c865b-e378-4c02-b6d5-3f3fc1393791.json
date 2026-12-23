@@ -814,6 +814,26 @@
           "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
         }
       }
+    },
+    {
+      "id": "e6fb1a17ddc2b2d26064b1d94034263c9af8f03171351845b8c24b1f14a0183c",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2025/05/26/texas-school-library-bill/",
+      "date": "2025-05-26",
+      "date_precision": "day",
+      "passage": "“If your answer to ‘could “Romeo and Juliet” be banned,’ if it is anything other than ‘of course not,’ then that is a serious problem,” Talarico said.",
+      "note": "Texas Tribune: remark on the Texas House floor in the debate on SB 13, a school library books bill. The same story reports he objected to the 'local community values' wording.",
+      "subjects": [
+        "concern that a school library bill could remove classic books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.268Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -901,6 +921,25 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.261Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: \"James Talarico\" book ban school libraries said",
+        "web search: \"Talarico said\" OR \"Talarico:\" \"banning books\" Texas interview quote libraries",
+        "campaign site: https://jamestalarico.com/issues/, nothing on the subject",
+        "https://www.texastribune.org/2023/03/31/texas-school-library-books/ (description only, no quotation)",
+        "refused by robots.txt: https://www.kut.org, https://www.the74million.org",
+        "campaign site: https://jamestalarico.com/issues, nothing on library books"
+      ],
+      "found": 1,
+      "at": "2026-12-23T07:37:20.268Z",
+      "by": "source-collector"
     }
   ]
 }
