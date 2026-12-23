@@ -1081,6 +1081,28 @@
         "fetched_at": "2026-12-23T08:23:22.237Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "49422ac5782948c2f96addaa94f574466b52753918539c10f2917f4330b656ad",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/92/2021/0/HR/1/versions/0/",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "BE IT FURTHER RESOLVED, that the House of Representatives of the State of Minnesota stands behind the will of Minnesota voters and supports the full certification of its electoral college votes by the United States Congress.",
+      "act": "sponsor",
+      "motion": "Sponsor of MN HR1 (2021): A resolution condemning violence and violent rhetoric directed at our United States Capitol and state capitols, and affirming support for democracy, rule of law, and the certified results of Minnesota's election.",
+      "note": "The measure they sponsored, dated 2021-01-19; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "mn-address",
+        "fetched_at": "2026-12-23T16:21:21.057Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1120,6 +1142,19 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.237Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Minnesota Revisor's page of House Resolution 1 (2021), at its new address: https://www.revisor.mn.gov/bills/92/2021/0/HR/1/versions/0/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:21:21.057Z",
+      "by": "mn-address"
     }
   ]
 }
