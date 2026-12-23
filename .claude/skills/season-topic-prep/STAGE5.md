@@ -165,7 +165,9 @@ each writing `stage5/raw/find/<politician_id>.json`. Run them in parallel. Then 
 npm run topic:stage5-find --prefix backend -- import --topic <key> --season draft --dir <abs>/stage5/raw/find --roster <abs>/stage5/roster.tsv
 ```
 
-A refused file names the person and the problem: fix the file or re-brief that person. **To resume after a stop,
+A refused file names the person and the problem: fix the file or re-brief that person. A `LOOK` line names a
+quotation that stands only in a note: open the saved page, and store the whole sentence if it is the person's own.
+Coders place people on passages; two senators had no rung for a day because theirs stood in a note. **To resume after a stop,
 import first, then run `next` again**: it lists only people with no search for this topic and season, so files
 written but not imported would be listed again. Commit the store's
 `findings/` with the stage PR (`npm run source-store --prefix backend -- validate` first).
@@ -1117,7 +1119,8 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    codes. Each gets only:
    - the codebook;
    - the pinned ladder (`topic:ladder-lint --season draft`);
-   - the topic's annex and RULINGS.md;
+   - the topic's annex, and the same rulings sheet and coder notes the official coder got (`coder-rulings.md`,
+     `coder-notes.md`): three runs on 2020-election left the sheet out, and one miss turned on a ruling in it;
    - each sampled person's findings file.
 
    Use the coder prompt, with the person's code removed. Write `stage5/blind-check/<politician_id>.json`.
