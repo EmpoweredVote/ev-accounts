@@ -741,6 +741,34 @@
           "sha256": "94b984934095112c128ea57c3a6b6d0f8c03ee5eefd39970afb718b33e489762"
         }
       }
+    },
+    {
+      "id": "64599546dee57297e0978ae3037537bc8dc7e83f535b2ebbb100f5341aedd154",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=4003&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2023 (Open States sponsor list): HJM4003 (2023-2024 Regular): Requesting that the United States join in developing a Fossil Fuel Nonproliferation Treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2023.introduced.txt",
+          "sha256": "445360e6657dc4a54cb37f9150751f7e621e7b05d2004b3dc6f935bd3b6c1d7d"
+        }
+      }
     }
   ],
   "searches": [

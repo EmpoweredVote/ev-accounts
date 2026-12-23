@@ -8491,13 +8491,13 @@ def sponsor_cover_writes_only_triaged_fill_bills(t):
     json.dump(bills, open(f'{t}/bills.json', 'w')); json.dump([3], open(f'{t}/core.json', 'w'))
     base = [f'{t}/bills.json', '--state', 'XX', '--roster', f'{t}/roster.tsv', '--core', f'{t}/core.json', '--ds', f'{t}/ds']
     run('sponsor_cover.py', *base, '--candidates', f'{t}/cand.json')
-    assert [c['bill_id'] for c in json.load(open(f'{t}/cand.json'))] == [1, 2], 'resolutions and core bills are not candidates'
+    assert [c['bill_id'] for c in json.load(open(f'{t}/cand.json'))] == [1, 2, 4], 'a sponsored resolution or memorial is a candidate; a core bill is not'
     json.dump({'1': 'fill'}, open(f'{t}/tri.json', 'w'))
     p = run('sponsor_cover.py', *base, '--triage', f'{t}/tri.json', '--write', f'{t}/new.json', ok=False)
     assert p.returncode != 0 and 'not triaged' in p.stderr and not os.path.exists(f'{t}/new.json'), 'an untriaged candidate must stop the write'
-    json.dump({'1': 'fill', '2': 'skip'}, open(f'{t}/tri.json', 'w'))
+    json.dump({'1': 'fill', '2': 'skip', '4': 'fill'}, open(f'{t}/tri.json', 'w'))
     run('sponsor_cover.py', *base, '--triage', f'{t}/tri.json', '--write', f'{t}/new.json')
-    assert json.load(open(f'{t}/new.json')) == [1, 3]
+    assert json.load(open(f'{t}/new.json')) == [1, 3, 4]
 
 
 @check

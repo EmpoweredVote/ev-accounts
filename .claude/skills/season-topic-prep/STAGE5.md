@@ -166,7 +166,7 @@ written but not imported would be listed again. Commit the store's
 
 #### 3a. Bill round one: sponsor cover
 
-Before the search, put every topic bill a roster member sponsored into the state's core set, so the search does not
+Before the search, put every topic bill, resolution and memorial a roster member sponsored into the state's core set, so the search does not
 have to find it and no second bill round is needed (Wisconsin, Arizona and Georgia each needed one: 5, 8 and 13 bills).
 
 ```bash

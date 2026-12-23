@@ -1818,6 +1818,34 @@
           "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
         }
       }
+    },
+    {
+      "id": "42c197e7daf4cf68b61815cb6b2b44cdf5d3cff524ac9ca46aaae620db60dfd6",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=8008&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SJM-8008-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-SJM-8008-2021 (Open States sponsor list): SJM8008 (2021-2022 Regular): Asking the United States Government to enter into a fossil fuel nonproliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:11:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-SJM-8008-2021.introduced.txt",
+          "sha256": "a78498c4e150d9a6a30c5910457d955967899bda8c8880f3b35b9dbb64649e6b"
+        }
+      }
     }
   ],
   "searches": []
