@@ -226,6 +226,14 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // A case on the U.S. Supreme Court's original docket (2020-election, 2026-12-22: the brief 126 House members signed),
   // as the Court prints it on the filing: "No. 155, Original". ", Original" is required: a bare "No. 155" is anything.
   /\bNo\.\s?\d{1,3}, Original\b/,
+  // Court and rulemaking papers signed by attorneys general (border-security, 2026-12-23). The Supreme Court heads a brief
+  // "No. 26-239 In the Supreme Court" and a coder writes "No. 26-239, U.S. Supreme Court": the lookahead leaves the number.
+  /\bNo\. \d{2}-\d{1,5}(?=,? (?:In the Supreme Court|U\.S\. Supreme Court)\b)/i,
+  /\b\d:\d{2}-cv-\d{5}\b/i,
+  /\b\d{2,3} Fed\. Reg\. \d{1,3}(?:,\d{3})?\b/,
+  // Michigan heads a House resolution "HOUSE RESOLUTION NO.283" in capitals; a coder writes "HR 283". Capitals and "NO."
+  // are required: a federal "House Resolution 5" is H.Res. 5, never H.R. 5.
+  /\bHOUSE RESOLUTION NO\.\s?\d{1,4}\b/,
   /\bR-\d{1,4}-\d{2}\b/,
   // Philadelphia (2026-10-28). Matched by LOOKBEHIND so only the six digits are extracted: the city
   // prints the same bill as "Bill #250568" (phlcouncil.com) and "Bill No. 250568" (Legistar), and
@@ -284,7 +292,7 @@ export function extractInstrumentIdentifiers(text: string): string[] {
 // "House Joint Resolution B" match a reasoning's "SB 303" and "HJR B" (Michigan, 2026-10-30).
 const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
-  [/^senateresolution/, 'sr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
+  [/^senateresolution/, 'sr'], [/^houseresolutionno/, 'hr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
   [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'],
 ];
 

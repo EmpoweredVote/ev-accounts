@@ -444,6 +444,16 @@ describe('federal bills written without dots (2026-12-02)', () => {
     for (const [a, b] of [['HJRES 44', 'H.J.Res. 44'], ['SJRES 20', 'S.J.Res. 20'], ['HR 8', 'H.R. 8'], ['HJRES 44', 'H. J. RES. 44']])
       expect(canonicalizeInstrumentId(a), a).toBe(canonicalizeInstrumentId(b));
   });
+  it('reads a court or rulemaking paper the same in the reasoning and on the page (border-security)', () => {
+    const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+    expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(ids('No. 26-239 In the Supreme Court of the United States'));
+    expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(['no26239']);
+    expect(ids('No. 26-239')).toEqual([]);
+    expect(ids('Indiana v. Mayorkas, No. 1:23-cv-00106')).toEqual(ids('Case 1:23-cv-00106-CRH Document 1'));
+    expect(ids('88 Fed. Reg. 11,704')).toHaveLength(1);
+    expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));
+    expect(ids('House Resolution 5')).not.toContain('hr5');
+  });
   it('reads a memorial\'s number (Washington)', () => expect(extractInstrumentIdentifiers('co-sponsored HJM 4003 (2025)')).toEqual(['HJM 4003']));
   it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
   it('passes a record row that names its bill either way', () => {

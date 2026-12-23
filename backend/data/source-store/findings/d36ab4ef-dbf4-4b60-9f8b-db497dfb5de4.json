@@ -42,6 +42,26 @@
         "fetched_at": "2026-12-23T13:48:20.041Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9fb970bff075d80bdb228e86a3caf9ed455c978d2a5ba67b20e80b982c4bf24d",
+      "kind": "own-words",
+      "url": "https://gov.texas.gov/news/post/governor-abbott-state-governors-outline-10-point-plan-to-combat-border-crisis",
+      "date": "2021-10-06",
+      "date_precision": "day",
+      "passage": "The governors also outlined a 10-point plan that President Biden can take to end the crisis. The 10-point plan includes: Continue Title 42 public health restrictions Fully reinstate the Migrant Protection Protocols",
+      "note": "Named as one of ten governors who presented the joint plan in person. The full plan is on the Idaho governor's site and says the protocols \"require asylum seekers to return to Mexico to await their court hearing outside of the United States\".",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
