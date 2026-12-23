@@ -405,6 +405,22 @@ export function createPageFetcher(
   };
 }
 
+/**
+ * Load pages into the fetcher's cache a few at a time, before verifyEvidence reads them one by one. Only the wait
+ * changes: every page still goes through the same fetcher once, and verifyEvidence reads the same result. Only the
+ * congress.gov pages are loaded this way: they come from api.congress.gov under our own key, whose limiter still
+ * paces every call. A federal batch cites 200 bill pages, and one page takes several slow calls (fossil-fuels fed-01,
+ * 2026-12-23: over 25 minutes one by one). Returns how many it loaded.
+ */
+export async function warmCongressPages(urls: string[], fetcher: PageFetcher, workers = 6): Promise<number> {
+  const todo = [...new Set(urls.map((u) => u.trim()))].filter((u) => /^https:\/\/(?:www\.)?congress\.gov\/bill\//.test(u));
+  const queue = [...todo];
+  await Promise.all(Array.from({ length: Math.min(workers, queue.length) }, async () => {
+    for (let u = queue.shift(); u !== undefined; u = queue.shift()) await fetcher(u);
+  }));
+  return todo.length;
+}
+
 export interface StanceRow {
   full_name: string;
   politician_id: string;
