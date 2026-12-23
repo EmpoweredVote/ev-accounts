@@ -448,6 +448,14 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   annex, the last on how plainly words must state, or oppose, a refusal of asylum. The seats are nearly the same in
   all three runs, so run 3 confirms repeatability rather than testing new ones. No rung wording changed. Record: the
   local planning folder `s3-prep-border-security/stage5/blind-check/`.
+- **Retired for `education-library-books`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to
+  have blanket permission on everything except when we need to decide on rung wording changes"): blind check run 1
+  agreed on 64 of 65 seats and on 89 of 90 people. The marks (62 of 65, 86 of 90, at most 1 blank given a rung) were
+  set by a rule fixed before the school board members were coded. 25 blanks were mixed in and none was given a rung.
+  Four fresh Opus readers read the bill texts and minutes themselves, with no bill table. The 65 are every school board
+  seat (33, of which 12 rest on a vote alone), the 2 federal seats on spoken words, and 30 drawn from the 142 federal
+  seats that rest on sponsored bills; the other 112 were not read again. The one miss is held. Record: the local
+  planning folder `s3-prep-education-library-books/stage5/blind-check/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
