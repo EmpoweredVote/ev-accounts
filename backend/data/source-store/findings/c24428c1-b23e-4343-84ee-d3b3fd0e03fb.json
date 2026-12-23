@@ -323,6 +323,35 @@
           "sha256": "f0349e4958fc2a7ab3db391a486caa24052710733cd974bb9c2ca5c2461361fb"
         }
       }
+    },
+    {
+      "id": "fe1e85d7cd83a10f84be601e34e1af697018e48e6af0ad97a2a6ab97d1cd22af",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2307.html",
+      "date": "2025-04-14",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2307-2025",
+      "act": "yea",
+      "motion": "Second reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND House, Second reading, 2025-04-14: yea (tally 49–45); census gate: none.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 06); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2307-06.pdf",
+          "sha256": "e2e28811612cce38d5be13fe3bcbdbee46729d452f65d5a2ffe8b54a83bd7784"
+        }
+      }
     }
   ],
   "searches": [

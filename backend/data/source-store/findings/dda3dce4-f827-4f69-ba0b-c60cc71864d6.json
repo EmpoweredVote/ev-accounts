@@ -22,6 +22,32 @@
         "fetched_at": "2026-11-10T23:17:03.825Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2bd3d2e4047853e6fea1fe82ca91f3f683d075813d869601ae61ada5fcabd096",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=919&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-S-919-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2026-02-11, sponsor list on file",
+      "note": "co sponsor of SC-S-919-2026 (introduced 2026-02-11, sponsor list on file): S 919 (2025-2026 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-S-919-2026.txt",
+          "sha256": "47dbf3e7ef10ad10204acfe98fbd1ba2b21d6f58c7bd7c74d0d677fdc082b3f3"
+        }
+      }
     }
   ],
   "searches": [

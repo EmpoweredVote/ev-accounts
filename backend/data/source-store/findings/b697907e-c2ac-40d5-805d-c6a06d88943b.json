@@ -1358,6 +1358,58 @@
         "fetched_at": "2026-12-04T00:00:18.011Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ab73b24f7eb825fea08564d3ce239f0323f4e7da625937de823175bbe4ab70ad",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/797?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-797-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-30, sponsor list on file",
+      "note": "co sponsor of MN-SF-797-2025 (introduced 2025-01-30, sponsor list on file): SF 797 (2025-2026 Minnesota Regular Session): School libraries certain material prohibition provision.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-SF797-2025",
+          "sha256": "d7429976e580d7075ce870ca984efb5b880857833e2b46ce3de249d60d2a21c4"
+        }
+      }
+    },
+    {
+      "id": "638c9d31ebce22a1fd0170b845004276810ad19ecb8d325986807eba0cf10c83",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2434&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2434-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-02, sponsor list on file",
+      "note": "co sponsor of MN-SF-2434-2023 (introduced 2023-03-02, sponsor list on file): SF 2434 (2023-2024 Minnesota Regular Session): Obscenity laws exemption for public schools and postsecondary institutions removal.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-SF-2434-2023.txt",
+          "sha256": "46a65705dce13031b8a02c4e508fb2bc8c5cc049c2bc027c097dd850d1a03f9a"
+        }
+      }
     }
   ],
   "searches": [

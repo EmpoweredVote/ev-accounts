@@ -907,6 +907,58 @@
           "sha256": "623b89b606cfd9f7d718fe1fe40c25440e25ddd2d3bb71c60d7ad3cf0f634fa3"
         }
       }
+    },
+    {
+      "id": "c1299e36cf574cf89b8abcf4968f854a3fe482a766aaed786196bfe410633ce5",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab309",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-309-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-06-09, sponsor list on file",
+      "note": "co sponsor of WI-AB-309-2023 (introduced 2023-06-09, sponsor list on file): AB 309 (2023-2024 Wisconsin Regular Session): Prohibiting the use of common school fund income distributions for the purchase of obscene material.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:16.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/WI-AB309-2023",
+          "sha256": "b261459c5bc53adbfbabc89f3b0b3649eb48d895c5b0dab90d9829be07ed7500"
+        }
+      }
+    },
+    {
+      "id": "d82951319c1bd93ccf87b9d263db76dade3362d35566811a18324dadb4957770",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb304",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-304-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-05-24, sponsor list on file",
+      "note": "co sponsor of WI-SB-304-2023 (introduced 2023-05-24, sponsor list on file): SB 304 (2023-2024 Wisconsin Regular Session): Prohibiting the use of common school fund income distributions for the purchase of obscene material.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:24.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/WI-SB304-2023",
+          "sha256": "6bb09bacb3809c58ccf17511e2a5e06f377acc2a8136c8e47c6666be1f9a5df9"
+        }
+      }
     }
   ],
   "searches": [

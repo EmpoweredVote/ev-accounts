@@ -1577,6 +1577,58 @@
           "sha256": "a3b6106b6f7e0633a322591ab0fee3c6093581def5468e0b7f5ed0dda29fac9b"
         }
       }
+    },
+    {
+      "id": "93b26ef559e6c483a244f524ab6536b01f3ce50c8c4d5e62bc9f0f812af77b6f",
+      "kind": "record",
+      "url": "https://www.capitol.tn.gov/Bills/113/Bill/HB0841.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-841-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-30, sponsor list on file",
+      "note": "co sponsor of TN-HB-841-2023 (introduced 2023-01-30, sponsor list on file): HB 841 (2023-2024 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17, Part 9, relative to obscenity.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-841-2023.txt",
+          "sha256": "c443f8b5254cbd531dd088a2a1949c053ff0b9a7f6298137c4d1f9477d04f3bc"
+        }
+      }
+    },
+    {
+      "id": "509e308c7ab0d008627bf43101706778139be14fcb440332b3856f46bb03cfc4",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=HB1661&GA=113",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1661-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of TN-HB-1661-2024 (introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor): HB 1661 (2023-2024 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 10, Chapter 1 and Title 10, Chapter 3, relative to accessing or viewing obscene library materials by minors.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-1661-2024.txt",
+          "sha256": "5db4b0ceb7ed7fb42bc235a2aaa565619f600a9696d8fcb54ed7162dd489b63b"
+        }
+      }
     }
   ],
   "searches": [

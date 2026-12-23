@@ -513,6 +513,32 @@
           "sha256": "6b9f3111a5211b4508e6864b3bfa198cc86dbf53e428dec2093bdd0a25e70e26"
         }
       }
+    },
+    {
+      "id": "589f4a53ae4e655a8523596067c417cf0236b717076baab977765c513aceb519",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4059&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4059-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-19, sponsor list on file",
+      "note": "co sponsor of SC-H-4059-2025 (introduced 2025-02-19, sponsor list on file): H 4059 (2025-2026 South Carolina Regular Session): Freedom to Read Protections and Respect for School Librarian Autonomy.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:29.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/SC-H4059-2025",
+          "sha256": "277225c416cb6ed2f5c1c5a0bd29735619ab50fd96d849e79d0eb72d561ecc33"
+        }
+      }
     }
   ],
   "searches": [

@@ -560,6 +560,32 @@
         "fetched_at": "2026-12-03T23:59:40.663Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e4ead406b50012e683d83f0524c57ec60cd1a9978a402507136097921a98ac61",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1477&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1477-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2021-02-25, sponsor list on file",
+      "note": "co sponsor of MN-SF-1477-2021 (introduced 2021-02-25, sponsor list on file): SF 1477 (2021-2022 Minnesota Regular Session): School libraries and media centers authorization and requirements establishment.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-SF-1477-2021.txt",
+          "sha256": "626185cc3eaf276a97987febd74c652dee3ae1b982b7c2fc20f9f83a275592c0"
+        }
+      }
     }
   ],
   "searches": [

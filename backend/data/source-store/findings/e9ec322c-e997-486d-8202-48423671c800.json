@@ -370,6 +370,32 @@
           "sha256": "0886156d9c5580053014ac987270dbea8b942189455a5eba768ed1ea29f303e8"
         }
       }
+    },
+    {
+      "id": "d4d5fd9e898587992d1c9e62a056c1af352440480618dea555cf184c059305b0",
+      "kind": "record",
+      "url": "http://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=77282058",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1224-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-03-01, sponsor list on file",
+      "note": "prime sponsor of MO-SB-1224-2022 (introduced 2022-03-01, sponsor list on file): SB 1224 (2022 Missouri Regular Session): Modifies provisions relating to the offense of providing obscene material to a student.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MO-SB-1224-2022.txt",
+          "sha256": "cadd0750ef3284e96ee62d6cb925ac0e88394a8e68f74d9cd2626fdde0e81cc0"
+        }
+      }
     }
   ],
   "searches": [

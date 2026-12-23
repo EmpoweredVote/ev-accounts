@@ -1230,6 +1230,58 @@
           "sha256": "13abbcbdc312c6d16c51aa2f86e1d5d101ab42bf8126fb2aa2f058551c2e03de"
         }
       }
+    },
+    {
+      "id": "cf06b668072f5a0486b4683eff6f4a586ebfb5af2e8038cc7c813b58fd4dcda3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-18, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of SC-H-3728-2023 (introduced 2023-01-18, sponsor list on file, which does not name a lead sponsor): H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/SC-H3728-2023",
+          "sha256": "bc0808604eb667acd63bcfb4f27eba2dcf8d482f3e1629da27577d1e8b250ca6"
+        }
+      }
+    },
+    {
+      "id": "6e10495f29af3d346704c78010286620f8b3f9897d8fc0dd981678f17793c053",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4123&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4123-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-04, sponsor list on file",
+      "note": "co sponsor of SC-H-4123-2025 (introduced 2025-03-04, sponsor list on file): H 4123 (2025-2026 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-H-4123-2025.txt",
+          "sha256": "2faf02d2b722a03ddddc009f5fde601935ff11bce3f186d34edcdbdcbe83c3fe"
+        }
+      }
     }
   ],
   "searches": [

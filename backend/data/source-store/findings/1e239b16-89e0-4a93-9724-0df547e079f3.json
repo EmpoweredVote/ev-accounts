@@ -746,6 +746,58 @@
           "sha256": "c06a46720d1b166dceaa0ef272ed74e5f4a8f5c4f1148b046a8eff645bdb1f21"
         }
       }
+    },
+    {
+      "id": "1f6b62a95115fd7f5d4d07c1de86815b348525f122eb79446ff05805cb04085b",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/senate/17",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-17-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-04, sponsor list on file",
+      "note": "co sponsor of IN-SB-17-2022 (introduced 2022-01-04, sponsor list on file): SB 17 (2022 Indiana Regular Session): Material harmful to minors.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:37:12.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/e6687a6b15260db8a2c5aa07e34429250fe3cdc3.txt",
+          "sha256": "75a26bc4849ab457a7183b26e17f11e0aa75bd0f8605ca21aef0a71ccf9571c3"
+        }
+      }
+    },
+    {
+      "id": "a27c215d5100d4e9e0b430e83a9b8f3c0bc11f8ebe05f31d4ba82ed854b67969",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1221",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1221-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-09, sponsor list on file",
+      "note": "prime sponsor of IN-HB-1221-2024 (introduced 2024-01-09, sponsor list on file): HB 1221 (2024 Indiana Regular Session): Material that is obscene or harmful to minors.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/in/a46f64a78c4149e9553bcc8a3095b2e3cb251eb0.txt",
+          "sha256": "7494f60193282ba0f2a56477cb6f2ffb597c04308de2e60579a5b9aa5913954f"
+        }
+      }
     }
   ],
   "searches": [

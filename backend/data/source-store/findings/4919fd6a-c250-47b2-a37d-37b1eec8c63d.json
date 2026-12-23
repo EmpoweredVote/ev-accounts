@@ -394,6 +394,32 @@
         "fetched_at": "2026-11-21T17:07:56.344Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "305f2e2936f82bf446d4ccf2a1ac3f5d1dc85c996255d3bc8938dbe486c17875",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB3419",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3419-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-28, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of OR-HB-3419-2023 (introduced 2023-02-28, sponsor list on file, which does not name a lead sponsor): HB 3419 (2023 Oregon Regular Session): Relating to school library material.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:13.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/OR-HB3419-2023",
+          "sha256": "ec697e83ec30788c95b471e1089c1ef98a73cd141eec1328e02067ebbbdaa6b8"
+        }
+      }
     }
   ],
   "searches": [

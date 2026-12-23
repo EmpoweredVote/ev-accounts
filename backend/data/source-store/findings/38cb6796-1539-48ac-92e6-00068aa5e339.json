@@ -812,6 +812,61 @@
           "sha256": "9fda4676ba530b4181464b9c662e60714e76dabc805ff8a9213bc0dfad8fe8a3"
         }
       }
+    },
+    {
+      "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "yea",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: yea (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "f8ff3e22eba78441a9bf0e7c47c0fa5b3353c120587839b5021d011c0bff7be9",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+HB1032",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1032-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-12, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of VA-HB-1032-2022 (introduced 2022-01-12, sponsor list on file, which does not name a lead sponsor): HB 1032 (2022 Virginia Regular Session): School boards, local; standards for certain public school library materials, parental review.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/VA-HB1032-2022",
+          "sha256": "9987013f906dd20545d19a550c0fae26169bc9a9af42b323d125a21d2c0bafb9"
+        }
+      }
     }
   ],
   "searches": [

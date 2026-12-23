@@ -1241,6 +1241,32 @@
         "fetched_at": "2026-11-18T16:48:10.893Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "21b1e43d71363350c820c94f2deb12292158c366194bc85577d3974f3aeb2370",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0738?ys=2024RS&search=True",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-738-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-31, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of MD-SB-738-2024 (introduced 2024-01-31, sponsor list on file, which does not name a lead sponsor): SB 738 (2024 Maryland Regular Session): Freedom to Read Act.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-SB738-2024",
+          "sha256": "d8af96a46b186aa07aaf7e42c89d0c6e7e519eaa9c1e1de9e50ece68a99c4c30"
+        }
+      }
     }
   ],
   "searches": [

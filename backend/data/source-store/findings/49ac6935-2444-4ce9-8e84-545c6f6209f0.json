@@ -248,6 +248,35 @@
           "sha256": "288ca09901adeb5f7793ef09e5782eec83416c6d4c7c08479c934079187308d7"
         }
       }
+    },
+    {
+      "id": "6ae48497a7e53c688ffa0e89590f0014168a68bc2608372dfeae920822f834ac",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12595/Overview",
+      "date": "2025-06-02",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-416-2025",
+      "act": "yea",
+      "motion": "(1st Reprint)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "NV Senate, (1st Reprint), 2025-06-02: yea (tally 13–8); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/NV-AB416-2025",
+          "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
+        }
+      }
     }
   ],
   "searches": []

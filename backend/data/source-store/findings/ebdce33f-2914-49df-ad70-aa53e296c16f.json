@@ -1026,6 +1026,122 @@
           "sha256": "fc9ce6012c534de28bdbd56011d3c1a4cce2abdf831e0b1ca3267128711d63a4"
         }
       }
+    },
+    {
+      "id": "229aab835d0cc63eae4ae71b87a14a577c2b6258d911051f25a3e87abe83923e",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2360.html",
+      "date": "2023-04-21",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2360-2023",
+      "act": "nay",
+      "motion": "Motion for Final Passage on SB 2360",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND Senate, Motion for Final Passage on SB 2360, 2023-04-21: nay (tally 33–14); census gate: none.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 08); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:43.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2360-08.pdf",
+          "sha256": "4fc1dce6effd7a022c7fe0c3c81479702b1259b88e0202270accd21f6c5a4770"
+        }
+      }
+    },
+    {
+      "id": "c6592ab60208b7b29e599728214f6b2e86c81c92cd9d9c1f7c3a281ee9015dc5",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2360.html",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2360-2023",
+      "act": "nay",
+      "motion": "Passed over veto, yeas 33 nays 14",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND Senate, Passed over veto, yeas 33 nays 14, 2023-04-26: nay (tally 33–14); census gate: none.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 08); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:43.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2360-08.pdf",
+          "sha256": "4fc1dce6effd7a022c7fe0c3c81479702b1259b88e0202270accd21f6c5a4770"
+        }
+      }
+    },
+    {
+      "id": "52283a1c2e6de79ece39fd15191d91e6187388748a005b99c5a41b2acaeb5888",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2307.html",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2307-2025",
+      "act": "nay",
+      "motion": "Second reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND Senate, Second reading, 2025-02-20: nay (tally 27–20); census gate: none.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 06); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2307-06.pdf",
+          "sha256": "e2e28811612cce38d5be13fe3bcbdbee46729d452f65d5a2ffe8b54a83bd7784"
+        }
+      }
+    },
+    {
+      "id": "5fccb1b77504f4c960edc3943cd9d6145de7c8f18fe7ce18cb58935ce11bb111",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2307.html",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2307-2025",
+      "act": "nay",
+      "motion": "Veto sustained, yeas 25 nays 20",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ND Senate, Veto sustained, yeas 25 nays 20, 2025-04-25: nay (tally 25–20); census gate: none.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version 06); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:46.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/ND-SB2307-06.pdf",
+          "sha256": "e2e28811612cce38d5be13fe3bcbdbee46729d452f65d5a2ffe8b54a83bd7784"
+        }
+      }
     }
   ],
   "searches": []

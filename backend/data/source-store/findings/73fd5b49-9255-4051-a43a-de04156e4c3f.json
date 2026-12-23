@@ -603,6 +603,61 @@
           "sha256": "7495640a9dd9e7f85495755bace59ee26ec18ea50492006f4549bf0798bc6dee"
         }
       }
+    },
+    {
+      "id": "3e42f1baf7a54610261cae8df99773178e9a68899b9673856578b1968ed2b8dd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "yea",
+      "motion": "Third Reading RCS# 275",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KY House, Third Reading RCS# 275, 2023-03-15: yea (tally 80–18); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "b8d5c84bbbf4a67642657c2dc6bea024e113eb159fdf5106bbda0b85fe758957",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb191.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-191-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of KY-HB-191-2024 (introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor): HB 191 (2024 Kentucky Regular Session): AN ACT relating to materials, programs, or events alleged to be harmful to minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:22.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/KY-HB191-2024",
+          "sha256": "88751ce73efca085facddd47cc8e6f732e15506f5ce0b42e965409ab6b6b6d44"
+        }
+      }
     }
   ],
   "searches": [

@@ -729,6 +729,32 @@
         "fetched_at": "2026-12-03T23:44:39.243Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0e4a3427aed1c0389999872ccdff23f51ca693eaa54b88336459bb9d0ddbdf0b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF5150&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5150-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-03-25, sponsor list on file",
+      "note": "prime sponsor of MN-HF-5150-2024 (introduced 2024-03-25, sponsor list on file): HF 5150 (2023-2024 Minnesota Regular Session): School instructional materials with sexually explicit images prohibited.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-HF-5150-2024.txt",
+          "sha256": "183bf5fa4506ce665c3db3e063d4eba5d4a2355f97664c334b3dfaedb5239b73"
+        }
+      }
     }
   ],
   "searches": [

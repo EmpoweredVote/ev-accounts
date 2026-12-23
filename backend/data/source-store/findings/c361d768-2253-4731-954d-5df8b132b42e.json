@@ -1500,6 +1500,61 @@
           "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
         }
       }
+    },
+    {
+      "id": "ba080f8b6a38c00f5e0f932426f60f3dda892a4e267ff6ba4e871fbb7d5c70f4",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "yea",
+      "motion": "passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT Senate, passed 2nd & 3rd readings/suspension, 2022-03-04: yea (tally 23–3); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/UT-HB374-2022",
+          "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
+        }
+      }
+    },
+    {
+      "id": "2a82f89e0f8ff00b7efbc79553b79759670e91a684b60c6dbe51ce36841fcdd6",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0138.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-138-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-12-29, sponsor list on file",
+      "note": "co sponsor of UT-HB-138-2023 (introduced 2022-12-29, sponsor list on file): HB 138 (2023 Utah Regular Session): H.B. 138 Sensitive Material Requirements.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version S05); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:47.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/UT-HB138-S05.pdf",
+          "sha256": "d4763d3c5c7652511df3c1503696d76f4026267e7dd305c8de16b8ca847aae55"
+        }
+      }
     }
   ],
   "searches": [

@@ -690,6 +690,58 @@
           "sha256": "9f9f2ee3107e22b6338b6748d78daaee533e95ea03aee9af0a03e6b0f780dfb0"
         }
       }
+    },
+    {
+      "id": "0b3d380685981e7c490ecd5e79ddeb647b5b43b15fe8f03ee78b9a48f55e8af0",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB275",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-275-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-01-11, sponsor list on file",
+      "note": "prime sponsor of VA-SB-275-2022 (introduced 2022-01-11, sponsor list on file): SB 275 (2022 Virginia Regular Session): Public school libraries; printed and audiovisual materials, selection, evaluation, checkout, etc.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Prefiled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:09.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-SB275-2022",
+          "sha256": "b34dc2f4a9cef643240a76343b2ab17d1a6493d634cc0ab7d73d929d71caffc3"
+        }
+      }
+    },
+    {
+      "id": "6a7de7b2aac04837808ceb609fde8b704f43343a67bc7fec92ecf331d353d554",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+SB787",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-787-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-11-14, sponsor list on file",
+      "note": "prime sponsor of VA-SB-787-2023 (introduced 2022-11-14, sponsor list on file): SB 787 (2023 Virginia Regular Session): Public school libraries; printed or audiovisual materials, selection, evaluation, & checkout proced.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Prefiled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-SB787-2023",
+          "sha256": "15af0432381502fc438f52a3bac9dbc5705f3cb20a5d8f1a6c57d4553a89482d"
+        }
+      }
     }
   ],
   "searches": [

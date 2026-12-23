@@ -396,6 +396,32 @@
         "fetched_at": "2026-12-03T23:55:59.205Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "69d2345f65eda54fc871813af972472d97935530429e8a27abf9e56b65add940",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2174&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2174-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-27, sponsor list on file",
+      "note": "prime sponsor of MN-SF-2174-2023 (introduced 2023-02-27, sponsor list on file): SF 2174 (2023-2024 Minnesota Regular Session): Certain material prohibition in school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:19.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-SF2174-2023",
+          "sha256": "02ae5bc04b2e0954ecbdeb80ff149a319c0dec452f1b133cc075c32510cc7395"
+        }
+      }
     }
   ],
   "searches": [

@@ -217,6 +217,32 @@
           "sha256": "b023de0a3b6de6260d1ce8081ba019c39f597d346d007f2329bb44fe0a3a0d16"
         }
       }
+    },
+    {
+      "id": "6e10495f29af3d346704c78010286620f8b3f9897d8fc0dd981678f17793c053",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4123&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4123-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-03-04, sponsor list on file",
+      "note": "co sponsor of SC-H-4123-2025 (introduced 2025-03-04, sponsor list on file): H 4123 (2025-2026 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-H-4123-2025.txt",
+          "sha256": "2faf02d2b722a03ddddc009f5fde601935ff11bce3f186d34edcdbdcbe83c3fe"
+        }
+      }
     }
   ],
   "searches": [

@@ -955,6 +955,148 @@
         "fetched_at": "2026-10-29T23:15:37.091Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "020d567737681fca9b2dadf76b7b7acd23e96c48a4fb42176fa109d57c8c7ea1",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#201",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#201, 2025-04-24: yea (tally 81–29); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
+    },
+    {
+      "id": "978e4a889085c5552a150e17ca359cebe3d6589bef06a660cc9cbe754b81bfab",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/1119/ByCategory",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1119-2026",
+      "act": "yea",
+      "motion": "Third Reading RCS#473",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#473, 2026-02-11: yea (tally 84–28); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1119-2026",
+          "sha256": "e157741e3f53aef2743d73dad7ce843c59fdfaa296ea7b9e288bc03985ce47ab"
+        }
+      }
+    },
+    {
+      "id": "994047fb67f0e966723b0fe2db5151bb73ed06053e0331000209bd7e498ba613",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-02-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#506",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#506, 2022-02-10: yea (tally 78–40); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "9cae8673f0d9dc64f1e730c33a904813f5cd38b33f7517f748f546b452eb8e1d",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#868",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#868, 2022-03-10: yea (tally 79–41); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "ac213fcd5c9ed51342114009e0840115ffb83d53f013e9d909011a1bcdf25950",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-28, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of FL-H-1539-2025 (introduced 2025-02-28, sponsor list on file, which does not name a lead sponsor): H 1539 (2025 Florida Regular Session): Materials Harmful to Minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
     }
   ],
   "searches": [

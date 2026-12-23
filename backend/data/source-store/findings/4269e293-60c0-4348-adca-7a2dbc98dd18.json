@@ -982,6 +982,32 @@
         "fetched_at": "2026-12-03T23:46:27.307Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "095299e92375d05b6527f105160ede7ab4c32b4203a8af41329c691ca7e99713",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4373&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4373-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-02-28, sponsor list on file",
+      "note": "co sponsor of MN-HF-4373-2024 (introduced 2024-02-28, sponsor list on file): HF 4373 (2023-2024 Minnesota Regular Session): Book banning prohibited, public library bill of rights established, eligibility requirements modified for various library state aids, and private right of action created and attorney general enforcement provided.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:22.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-HF4373-2023",
+          "sha256": "af54ba0d6638ceee7a210128ad4b715b58d43f37c19b356f8f95a01367a9caaf"
+        }
+      }
     }
   ],
   "searches": [

@@ -1452,6 +1452,32 @@
         "fetched_at": "2026-11-21T20:39:52.760Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "281e2b046cc08f72c04f6bddf5cc1d4e8d6b90cb0aa3b2596cf15e562e0620db",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HB&billnumber=2078&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-2078-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-19, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of HI-HB-2078-2024 (introduced 2024-01-19, sponsor list on file, which does not name a lead sponsor): HB 2078 (2024 Hawaii Regular Session): RELATING TO EDUCATION.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/HI-HB2078-2024",
+          "sha256": "02d9fce64b7f6ec44b3e3a1c2059eafa630d958604f5d4aab2972eeca438e110"
+        }
+      }
     }
   ],
   "searches": [

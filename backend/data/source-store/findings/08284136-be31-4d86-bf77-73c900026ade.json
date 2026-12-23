@@ -708,6 +708,32 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "06598af3084bdff96b7643b66d05d2012b02a97fae5a7ed5d1bfd42b21769c52",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB236",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-236-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-01-08, sponsor list on file",
+      "note": "prime sponsor of VA-HB-236-2026 (introduced 2026-01-08, sponsor list on file): HB 236 (2026 Virginia Regular Session): Local, regional, and school library material; establishment of model policies.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/VA-HB-236-2026.txt",
+          "sha256": "8b14a323f6548b720d0e6ccdcc2acd9eea31f3dd99ad7f1062475aa40ddb9947"
+        }
+      }
     }
   ],
   "searches": [

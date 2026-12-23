@@ -1911,6 +1911,61 @@
         "fetched_at": "2026-11-23T21:57:50.982Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ba080f8b6a38c00f5e0f932426f60f3dda892a4e267ff6ba4e871fbb7d5c70f4",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "yea",
+      "motion": "passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT Senate, passed 2nd & 3rd readings/suspension, 2022-03-04: yea (tally 23–3); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/UT-HB374-2022",
+          "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
+        }
+      }
+    },
+    {
+      "id": "1a48763f279e8edabc27a68fcf7100cfcece681f1e79e67f2cdca2f4d55b959a",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0253.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "UT-SB-253-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-02-05, sponsor list on file",
+      "note": "prime sponsor of UT-SB-253-2026 (introduced 2026-02-05, sponsor list on file): SB 253 (2026 Utah Regular Session): Library Materials Amendments.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/UT-SB0253-2026",
+          "sha256": "4ea6776971644787943f45f78ae448c3ab414c6aa13f505cd3264bf9df2c7a2d"
+        }
+      }
     }
   ],
   "searches": [

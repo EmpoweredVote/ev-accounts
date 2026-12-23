@@ -1,0 +1,93 @@
+{
+  "politician_id": "111d12ce-ec56-4fd7-a23e-a5c6e57cfc10",
+  "findings": [
+    {
+      "id": "1f26a1c3ea9ca3fec3ad37a64cae2111eaf5aa902fdf5e760a3d9a357923b0c4",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1289/",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1289-2024",
+      "act": "yea",
+      "motion": "Read third time in full –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID Senate, Read third time in full –, 2024-02-22: yea (tally 17–18); census gate: none.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:04.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-S1289-2024",
+          "sha256": "6fffab409c2f87619c376483433bc6c76a126a1f5b015d95a1e8ddb60e432404"
+        }
+      }
+    },
+    {
+      "id": "eef84bd43831823723e8e3f6900d1873281055a011926b9ee7329031625e872a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0314/",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "ID-H-314-2023",
+      "act": "yea",
+      "motion": "Read third time as amended in the Senate –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID Senate, Read third time as amended in the Senate –, 2023-03-30: yea (tally 26–9); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-H314-2023",
+          "sha256": "8cd31e3a565726572b21bda1fd53bdf34cb154c9147192b8424d3d137b689918"
+        }
+      }
+    },
+    {
+      "id": "84aff055532bbf7769b8f2ac2c93c6ac45b0cc315f0e10c2df75a11357125301",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0710/",
+      "date": "2024-04-03",
+      "date_precision": "day",
+      "instrument_id": "ID-H-710-2024",
+      "act": "yea",
+      "motion": "Read third time as amended in the Senate –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID Senate, Read third time as amended in the Senate –, 2024-04-03: yea (tally 24–11); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-H710-2024",
+          "sha256": "07a6d3fe2acd8bc815687af142ae1d7acdc8fc54534857433cec42a967bfd130"
+        }
+      }
+    }
+  ],
+  "searches": []
+}

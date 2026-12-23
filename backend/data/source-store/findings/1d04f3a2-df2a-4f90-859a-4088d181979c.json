@@ -467,6 +467,32 @@
           "sha256": "97af3715aa7ebbe4132c59728efaa8e015a3558e4f1e0c9c068a93b639720adb"
         }
       }
+    },
+    {
+      "id": "8259ca203b48d0fb717d613a5c9894d131616f3a5ed84abdad9496e933b29c5f",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb556",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-556-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-05-15, sponsor list on file",
+      "note": "prime sponsor of OH-HB-556-2024 (introduced 2024-05-15, sponsor list on file): HB 556 (2023-2024 Ohio Regular Session): Create criminal liability for teachers for pandering obscenity.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (As Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/OH-HB-556-2024.txt",
+          "sha256": "073f45521d2a9332993fad7f61dff45b4317626705d319910c98262ecc5bd92c"
+        }
+      }
     }
   ],
   "searches": [

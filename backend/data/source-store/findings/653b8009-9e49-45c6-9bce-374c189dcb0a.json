@@ -503,6 +503,32 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "6d5cab03fd2a8576d56487521b9e56b005416dc87a6a4ec005edae5bd13105af",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2023/hb1659",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1659-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-09-05, sponsor list on file",
+      "note": "co sponsor of PA-HB-1659-2023 (introduced 2023-09-05, sponsor list on file): HB 1659 (2023-2024 Pennsylvania Regular Session): In terms and courses of study, providing for parental control relating to instructional materials and books containing sexually explicit content.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. PN1958); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-HB-1659-2023.txt",
+          "sha256": "eab4633d8f674ee4be1f13551e6d48afb94c5c0a0c7736169f11bfc88a637012"
+        }
+      }
     }
   ],
   "searches": [

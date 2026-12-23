@@ -2621,6 +2621,87 @@
           "sha256": "9c75391da06e4439c77352f5ea0b742648dd81dbd7f8e39551810ae659f7594a"
         }
       }
+    },
+    {
+      "id": "09f961f2b1af196d28c2c9473b55fda1aa9c00f38653e8b31ac2d5b44ce92fb5",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "yea",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2022-02-24: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "81ab052d62d7cf5a7c659588e237eb87dad9c2a4295effbf67bd96dc813e4926",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-31, sponsor list on file",
+      "note": "co sponsor of TN-SB-2407-2022 (introduced 2022-01-31, sponsor list on file): SB 2407 (2021-2022 Tennessee Regular Session): Local Education Agencies - As enacted, enacts the \"Age-Appropriate Materials Act of 2022\"; requires each public school to maintain, and post on the school's website, a list of the materials in the school's library collection; requires each local board of education and public charter school governing body to adopt a policy to establish procedures for the development and review of school library collections. - Amends TCA Title 49, Chapter 6.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "1ac13a21bcfd46d55f5edf107f03e96fca34024329ebc483127c00531aca4389",
+      "kind": "record",
+      "url": "https://www.capitol.tn.gov/Bills/113/Bill/SB1059.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1059-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-31, sponsor list on file",
+      "note": "co sponsor of TN-SB-1059-2023 (introduced 2023-01-31, sponsor list on file): SB 1059 (2023-2024 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17, Part 9, relative to obscenity.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-1059-2023.txt",
+          "sha256": "b290185645f4787963091edaa2aa486a18d2e5f93d4488c0964d2bd78a6c38b4"
+        }
+      }
     }
   ],
   "searches": [
