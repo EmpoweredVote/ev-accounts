@@ -395,6 +395,48 @@ def legiscan_is_read_from_the_datasets_on_disk_by_default(t):
 
 
 @check
+def member_votes_finds_a_vote_filed_under_a_successor_of_the_same_name(t):
+    """va-01: "Campbell, R.R." was filed under Ellen Campbell, who first sat two years later. Only the member id shows it."""
+    for d in ('f', 'ds/XX-1/XX/s/bill', 'ds/XX-1/XX/s/vote', 'ds/XX-900001/XX/s/bill', 'ds/XX-900001/XX/s/vote'): os.makedirs(f'{t}/{d}')
+    def copy(ds, people):
+        json.dump({'bill': {'votes': [{'roll_call_id': 5, 'date': '2020-03-02', 'yea': 61, 'nay': 39}]}}, open(f'{t}/ds/{ds}/XX/s/bill/SB1.json', 'w'))
+        json.dump({'roll_call': {'votes': [{'people_id': p, 'vote_text': v} for p, v in people]}}, open(f'{t}/ds/{ds}/XX/s/vote/5.json', 'w'))
+    copy('XX-1', [(10, 'Nay'), (30, 'Yea')]); copy('XX-900001', [(20, 'Nay'), (30, 'Yea')])   # the converted copy names the successor, 20
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\n' + ''.join(f'{p}\t{n}\tstate\tXX\n' for p, n in (('new', 'Ellen Campbell'), ('ok', 'Cy Cole'))))
+    open(f'{t}/m.tsv', 'w').write('politician_id\tid_type\tid_value\nnew\tlegiscan\t20\nok\tlegiscan\t30\n')
+    vote = lambda act: {'findings': [{'topic_keys': ['tp'], 'instrument_id': 'XX-SB-1-2020', 'date': '2020-03-02', 'act': act, 'note': f'XX House: {act} (tally 61\u201339)'}]}
+    json.dump(vote('nay'), open(f'{t}/f/new.json', 'w')); json.dump(vote('yea'), open(f'{t}/f/ok.json', 'w'))
+    go = lambda: run('member_votes.py', '--topic', 'tp', '--state', 'XX', '--roster', f'{t}/r.tsv', '--findings', f'{t}/f', '--member-ids', f'{t}/m.tsv', '--datasets', f'{t}/ds', ok=False)
+    p = go(); assert p.returncode == 1 and 'ok 1, bad 1, not checked 0' in p.stdout and "NOT THIS PERSON'S VOTE: Ellen Campbell" in p.stdout, p.stdout + p.stderr
+    os.remove(f'{t}/f/new.json'); p = go(); assert p.returncode == 0 and 'ok 1, bad 0' in p.stdout, p.stdout
+    json.dump(vote('nay'), open(f'{t}/f/ok.json', 'w')); assert go().returncode == 1, 'the wrong side is bad too'
+    shutil.rmtree(f'{t}/ds/XX-1'); p = go(); assert p.returncode == 2 and 'not checked 1' in p.stdout, 'a converted copy alone proves nothing'
+
+
+@check
+def a_bill_carried_into_a_special_session_is_one_bill(t):
+    """Virginia moved its 2021 bills into Special Session I (va-01): a vote filed there maps only when the two files share
+    a floor roll call. A special session that reuses the number for another bill still maps nothing."""
+    B = f'{t}/b'; os.makedirs(f'{B}/legiscan'); os.makedirs(f'{t}/f')
+    vote = lambda i, day, ch, y, n: {'roll_call_id': i, 'date': day, 'chamber': ch, 'yea': y, 'nay': n, 'desc': 'Passage'}
+    first = vote(1, '2021-02-01', 'H', 54, 45)
+    def bill(ds, num, special, votes):
+        d = f'{t}/ds/XX-{ds}/XX/s{ds}/bill'; os.makedirs(d, exist_ok=True)
+        json.dump({'bill': {'bill_number': num, 'url': f'https://legiscan.com/XX/bill/{num}/2021' + ('/X1' if special else ''),
+                            'session': {'year_start': 2021, 'year_end': 2021, 'special': special}, 'votes': votes}}, open(f'{d}/{num}.json', 'w'))
+    bill(1, 'HB1', 0, [first]); bill(2, 'HB1', 1, [first, vote(2, '2021-02-17', 'S', 21, 17)])                       # carried over
+    bill(1, 'HB2', 0, [first]); bill(2, 'HB2', 1, [vote(3, '2021-04-02', 'H', 60, 39), vote(4, '2021-02-17', 'S', 21, 17)])  # the number reused
+    batch(B, [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://off.gov/1', 'https://off.gov/2']}])
+    json.dump({'findings': [{'kind': 'record', 'url': f'https://off.gov/{n}', 'act': 'yea', 'instrument_id': f'XX-HB-{n}-2021', 'chamber': 'S', 'date': '2021-02-17',
+                             'note': 'tally 21-17', 'motion': 'Passage'} for n in (1, 2)]}, open(f'{t}/f/a.json', 'w'))
+    json.dump([{'url': f'XX-HB-{n}-2021|S|2021-02-17|21-17', 'hits': [{**vote(n * 2, '2021-02-17', 'S', 21, 17), 'bill_url': f'https://legiscan.com/XX/bill/HB{n}/2021/X1'}]}
+               for n in (1, 2)], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp', env={'LEGISCAN_DATASETS': f'{t}/ds', 'LEGISCAN_DATASET_STATES': 'XX'})
+    assert [e['url'] for e in json.load(open(f'{B}/legiscan/needs.json'))['Ann Able']] == ['https://legiscan.com/XX/rollcall/HB1/id/2']
+    assert [u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))] == ['XX-HB-2-2021']
+
+
+@check
 def drop_held_keeps_first_full_copy(t):
     """Held and moved people leave both files; the -with-held copy is the FIRST full set and is never overwritten."""
     B = batch(t, [('Ann A', 'a'), ('Bob B', 'b'), ('Cy C', 'c')], [{'full_name': n, 'topic_key': 't', 'evidence_type': 'record'} for n in ('Ann A', 'Bob B', 'Cy C')],
@@ -9629,7 +9671,7 @@ def state_legiscan_cites_the_legislatures_own_page_for_an_open_states_roll_call(
     assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [['Ann Able', 'https://leg.gov/hb1', 'XX-HB-1-2025', 'sponsor']], open(f'{B}/legiscan/sponsor-own-page.json').read()
     assert 'unmapped 1: yea: the roll call is from Open States data' in out and 'sponsorships left on the official page' in out, out
     needs = json.load(open(f'{B}/legiscan/needs.json'))['Ann Able']
-    assert {'url': 'https://leg.gov/votes?id=7', 'official': 'https://leg.gov/hb1', 'act': 'yea', 'instrument': 'XX-HB-1-2025'} in needs, needs
+    assert {'url': 'https://leg.gov/votes?id=7', 'official': 'https://leg.gov/hb1', 'act': 'yea', 'instrument': 'XX-HB-1-2025', 'call': 'XX-HB-1-2025|H|2025-03-01|60-40'} in needs, needs
 
 
 @check

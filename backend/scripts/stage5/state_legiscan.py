@@ -112,6 +112,19 @@ def bill_of(letters, num, year, sp=None):
     return letters + num.zfill(PAD), (year - 1 if ODD and year % 2 == 0 else year)
 
 
+def carried_over(hit, year):
+    """Is this special-session roll call on a bill carried over from that year's regular session? A special session can
+    also reuse a number for another bill, so the two files must share a floor roll call: same day, chamber and tally."""
+    m = re.search(r'/bill/([^/]+)/(\d{4})/X\d+/?$', hit['bill_url'])
+    if not m: return False
+    floor = {0: set(), 1: set()}
+    for f in glob.glob(os.path.join(os.environ.get('LEGISCAN_DATASETS') or '/nonexistent', f'{ST}-*', '*', '*', 'bill', m.group(1) + '.json')):
+        b = json.load(open(f))['bill']; s = b['session']; sp = 1 if int(s.get('special') or 0) else 0
+        if int(s['year_start']) != year or (sp and (b.get('url') or '').rstrip('/') != hit['bill_url'].rstrip('/')): continue
+        floor[sp] |= {(v['date'], v['chamber'], int(v['yea']), int(v['nay'])) for v in b.get('votes') or [] if int(v['nay']) and int(v['yea']) + int(v['nay']) >= 30}
+    return bool(floor[0] & floor[1])
+
+
 def or_sponsor_named(by, full_name):
     """True when an Oregon sponsor line names the person. OLIS prints family names in capitals and adds the given
     names' initials only when two members share the family name ("LEVY B" Bobby Levy, "LEVY E" Emerson Levy,
@@ -395,7 +408,11 @@ else:
             # A special session reuses the regular session's bill numbers: keep only the hits from the matching
             # session (LegiScan's special-session bill URL ends /X<n>; a regular one ends with the year).
             # An Open States hit has no LegiScan URL; it says itself whether its session is a special one.
+            day = hs
             hs = [h for h in hs if (bool(h.get('special')) == bool(k['sp']) if h.get('openstates') or h.get('record') else (re.search(r'/X(\d+)/?$', h['bill_url']) or [None, None])[1] == k['sp'])]
+            # Virginia carried its 2021 bills into Special Session I (va-01: HB 1899 and SB 1252): the store holds one bill,
+            # and its later votes are filed under the special session. Only a bill proven to be the same one counts.
+            if not hs and not k['sp']: hs = [h for h in day if h.get('bill_url') and carried_over(h, k['year'])]
             # convert.py keeps a dump row the legislature's record did not place as "<Chamber> Committee or not placed
             # (...)", so that no step maps it; the record's own copy is the vote (co-01: SB25-003's House third reading
             # and Senate concurrence each had both, and the finding's motion wording matched neither, so 49 were held).
@@ -446,6 +463,8 @@ else:
             if not ls: unmapped.append([n, u, ins, f'{act}: no bill id']); continue
         else: unmapped.append([n, u, ins, f'act {act} (not a vote or authorship)']); continue
         e = {'url': ls, 'official': u, 'act': act, 'instrument': ins}
+        # Washington files every roll call of a bill under one address, so the address does not say which vote it is.
+        if act in VOTE and hs[0].get('openstates'): e['call'] = kid(k)
         if e not in needs.setdefault(n, []): needs[n].append(e)
         pairs.append((n, last(n), TOPIC, ls))
     pairs = list(dict.fromkeys(pairs))

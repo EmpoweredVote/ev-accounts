@@ -444,6 +444,7 @@ describe('federal bills written without dots (2026-12-02)', () => {
     for (const [a, b] of [['HJRES 44', 'H.J.Res. 44'], ['SJRES 20', 'S.J.Res. 20'], ['HR 8', 'H.R. 8'], ['HJRES 44', 'H. J. RES. 44']])
       expect(canonicalizeInstrumentId(a), a).toBe(canonicalizeInstrumentId(b));
   });
+  it('reads a memorial\'s number (Washington)', () => expect(extractInstrumentIdentifiers('co-sponsored HJM 4003 (2025)')).toEqual(['HJM 4003']));
   it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
   it('passes a record row that names its bill either way', () => {
     for (const r of ['Sponsored HR 1674 (2025).', 'Sponsored H.R. 1674 (2025).', 'Sponsored HJRES 44 (2023).', 'Sponsored H.J.Res. 44 (2023).', 'Sponsored SJRES 20 (2023).'])

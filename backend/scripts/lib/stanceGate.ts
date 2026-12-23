@@ -184,6 +184,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // Massachusetts dockets, spelled out only: a bare "HD 815" is also a House district. Folds to "hd815" / "sd391".
   /\b(?:House|Senate) Docket No\.\s?\d{1,5}\b/,
   /\bSJR\s?\d+\b/,
+  // Joint and concurrent memorials: Washington's "HJM 4003" (2026-12-23, fossil-fuels wa-01).
+  /\b[HS][JC]M\s?\d+\b/,
   // Ohio (oh-01, 2026-11-06): the official texts head a bill "Sub. S. J. R. No. 10", "H. C. R. No. 18" and, on enrolled
   // copies, "(Substitute House Bill Number 458)" / "(Substitute Senate Joint Resolution Number 10)"; coders write the
   // dotted "S.J.R. 10" / "H.C.R. 18". canonicalizeInstrumentId folds the "no"/"number" run and the spelled-out

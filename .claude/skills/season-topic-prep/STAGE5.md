@@ -695,6 +695,14 @@ Steps:
    official tally by one (IN SB 10 House vote: official 66-26, LegiScan 66-25); what must agree is each person's
    own vote.
 
+4. **Check who cast each vote**, for blanks as well as seats: `member_votes.py --topic <key> --state XX --roster <roster.tsv>
+   --findings <dir> --member-ids <tsv> --datasets <legiscan-cache/datasets>`. The merge above reads only the votes a row
+   cites. An Open States file for an older session can name a member's successor of the same surname: Virginia's 2020
+   votes of Ronnie Campbell were filed under Ellen Campbell (now McLaughlin), who first sat in 2023 (fossil-fuels va-01).
+   Run it before the state is coded. Exit 1: take the votes off that person, in the finding and in the instrument, and
+   code the person again; with nothing left, the person is "not searched yet", never "nothing found". Sessions with no
+   real LegiScan copy are listed as not checked: compare those with the official member list of that session.
+
 Every LegiScan call counts against the monthly cap (`LEGISCAN_API_KEY`). The lines print no party.
 
 **Indiana: the official roll calls instead** (with `IGA_API_KEY` in `backend/.env`). One command replaces steps 1-3:

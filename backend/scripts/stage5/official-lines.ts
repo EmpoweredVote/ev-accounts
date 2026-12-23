@@ -9,7 +9,8 @@
  * the same roll calls by name, stay open. The journal is saved once by hand and read here from disk, with no fetch.
  *
  * For each pair in legiscan/needs.json with no line, it takes the person's own line on the same bill, chamber, date and
- * tally. The line must pass the verifier's own check. The pair then points at the official page, so the merge cites
+ * tally; a sponsorship takes the person's line on the saved sponsor list whose record names the same store bill id
+ * (`instrument`), such as the bill's introduced text. The line must pass the verifier's own check. The pair then points at the official page, so the merge cites
  * and cross-checks it like any other. A pair with no such line is left as it was, for no-line.json.
  */
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -43,8 +44,10 @@ const csv = readFileSync(join(B, out), 'utf8');
 const topic = read<{ topic: string }>('recipe.json').topic;
 const tallies = new Map([...records.byUrl].flatMap(([u, at]) => at.map(({ record: r }) =>
   [`${u}|${r.bill}|${r.chamber}|${r.date}`, r.tally ? `${r.tally.yea}-${r.tally.nay}` : ''] as const)));
+const sponsored = new Map([...records.byUrl].flatMap(([u, at]) => at.filter(({ record: r }) => r.act === 'sponsor' && r.instrument)
+  .map(({ record: r }) => [`${u}|${r.bill}|${r.chamber}`, r.instrument!] as const)));
 const { needs, added, left } = takeOfficialLines(read<Record<string, Need[]>>('legiscan/needs.json'),
-  read<Record<string, RollCall>>('legiscan/rollcall-map.json'), csv, linesOf, tallies);
+  read<Record<string, RollCall>>('legiscan/rollcall-map.json'), csv, linesOf, tallies, sponsored);
 const q = (s: string) => `"${s.replace(/"/g, '""')}"`;
 writeFileSync(join(B, out), csv.replace(/\s*$/, '\n') + added.map((a) => [a.name, topic, a.url, a.line, '1'].map(q).join(',') + '\n').join(''));
 writeFileSync(join(B, 'legiscan/needs.json'), JSON.stringify(needs, null, 1));
