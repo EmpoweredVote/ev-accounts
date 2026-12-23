@@ -139,7 +139,16 @@ const POSITIVE = [
 ];
 // known rectangular photographs — the gate must NOT flag either
 const NEGATIVE = [
-  ['rect-council-portrait', 'https://citycouncil.atlantaga.gov/home/showpublishedimage/26305/639033835486070000'],
+  // An ordinary council portrait on a plain backdrop, read from OUR storage and pinned by hash.
+  // Until 2026-12-23 this was a hotlink to citycouncil.atlantaga.gov, which began answering 403;
+  // the error page was saved as the image and the whole sweep stopped. This one is also a harder
+  // negative than a busy photograph: four step-outs and 36% surround, cleared by its uneven
+  // corners and its diagonal spread (26). If the hash stops matching, the published photo was
+  // replaced: look at the new one, then re-pin or choose another.
+  ['rect-council-portrait', {
+    url: 'https://kxsdzaojfaibhuzmclfq.storage.supabase.co/storage/v1/object/public/politician_photos/26709210-b7f7-44c9-8f9f-738749725fd3-headshot.jpg',
+    sha256: '4d4a9c090a8fd7443ee340b5343ae6c5bb7e4473ec0761f692927d1d84bd31c9',
+  }],
   // 🔴 THE SAME PHOTOGRAPH AS border-black-wvwd-lee WITH THE FRAME CUT OFF. The strongest
   // negative available: subject, studio, lens and compression all held constant, so the only
   // thing it can be answering is the border. Built by cropping the POSITIVE fixture at the
@@ -153,9 +162,10 @@ const W = 120, H = 150;
 function fetchTo(url, dest) {
   const buf = execFileSync(process.execPath, ['-e', `
     fetch(${JSON.stringify(url)}, { headers: { 'User-Agent': ${JSON.stringify(UA)}, 'Accept': 'image/*,*/*' } })
-      .then(r => r.arrayBuffer())
-      .then(a => process.stdout.write(Buffer.from(a)));
-  `], { maxBuffer: 64 * 1024 * 1024, encoding: 'buffer' });
+      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); })
+      .then(a => process.stdout.write(Buffer.from(a)))
+      .catch(e => { console.error('fetch failed: ' + e.message + ' for ' + ${JSON.stringify(url)}); process.exit(1); });
+  `], { maxBuffer: 64 * 1024 * 1024, encoding: 'buffer', stdio: ['ignore', 'pipe', 'pipe'] });
   fs.writeFileSync(dest, buf);
 }
 
@@ -194,7 +204,12 @@ function renderFixture(name, spec) {
   }
 
   const src = path.join(FIXDIR, name + '.src');
-  if (!fs.existsSync(src)) fetchTo(spec, src);
+  const { url, sha256 } = typeof spec === 'object' ? spec : { url: spec };
+  if (!fs.existsSync(src)) fetchTo(url, src);
+  if (sha256) {
+    const got = crypto.createHash('sha256').update(fs.readFileSync(src)).digest('hex');
+    if (got !== sha256) throw new Error(`${name}: bytes at ${url} are now ${got}, not the pinned ${sha256}`);
+  }
   house(src, jpg);
   return jpg;
 }
