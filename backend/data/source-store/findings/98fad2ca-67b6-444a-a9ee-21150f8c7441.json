@@ -905,6 +905,26 @@
           "sha256": "aaac882863d314b329c46360d0fb6e793a66881b1a34a57f3d4d7c7203980ea6"
         }
       }
+    },
+    {
+      "id": "50813bb45001fc356abd58f1cc09c0df712f5e2eaf446393fe41375c8d6aa651",
+      "kind": "own-words",
+      "url": "https://senatedems.com/irwin/2021/06/23/irwin-on-senate-oversight-committee-election-report/",
+      "date": "2021-06-23",
+      "date_precision": "day",
+      "passage": "“I’m pleased Republicans in Michigan are finally and definitely putting an end to ‘The Big Lie’ perpetuated by the former president. The 2020 election has long been over, and the results were definitive — President Joe Biden received more votes in Michigan and every vote was counted, yielding a clear victory. All attempts since then to overrule the will of the people are un-American.“It is unfortunate that the Michigan Legislature participated in the circus, parading witnesses who were not credible or who pressed obvious falsehoods in order to promote the lie that Michigan’s results were tainted.",
+      "note": "Own press statement on the state Senate report of June 2021; it also calls the claim that the result was tainted a lie.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -946,6 +966,19 @@
       "found": 6,
       "at": "2026-10-28T22:55:46.335Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://senatedems.com/irwin/2021/06/23/irwin-on-senate-oversight-committee-election-report/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.929Z",
+      "by": "source-collector"
     }
   ]
 }

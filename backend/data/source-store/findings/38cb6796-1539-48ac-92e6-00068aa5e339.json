@@ -930,6 +930,46 @@
           "sha256": "9987013f906dd20545d19a550c0fae26169bc9a9af42b323d125a21d2c0bafb9"
         }
       }
+    },
+    {
+      "id": "aa9c030c4c8da1156cd955d3f0fd4550ff02e29ede41f1d9e36b889f283170c9",
+      "kind": "own-words",
+      "url": "https://wset.com/news/local/false-election-claims-pushed-in-va-legislative-campaigns-by-participants-at-trumps-jan-6-rally-june-2023",
+      "date": "2023-06",
+      "date_precision": "month",
+      "passage": "Williams, who worked on Trump's Wisconsin legal team, said in an interview that the 2020 election was “absolutely rigged” but that liberals are the ones keeping the issue front and center.",
+      "note": "Del. Wren Williams, in an interview. direct interview quotes; legal team work mentioned, but no official act",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.928Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "76ff9e369ac38288faf4c8dc036daef5bde92b89e359b3fff096ec779a87a850",
+      "kind": "own-words",
+      "url": "https://wset.com/news/local/false-election-claims-pushed-in-va-legislative-campaigns-by-participants-at-trumps-jan-6-rally-june-2023",
+      "date": "2023-06",
+      "date_precision": "month",
+      "passage": "“I feel like the left is the one more interested in 2020 and the 2020 election and Jan. 6 because they inevitably have very little record to run on with Joe Biden’s administration and the wreckage and the damage that they’ve done to America over the last few years,” Williams said.",
+      "note": "Del. Wren Williams, in an interview. direct interview quotes; legal team work mentioned, but no official act",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.928Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1014,6 +1054,19 @@
       ],
       "found": 3,
       "at": "2026-12-22T22:55:35.403Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://wset.com/news/local/false-election-claims-pushed-in-va-legislative-campaigns-by-participants-at-trumps-jan-6-rally-june-2023"
+      ],
+      "found": 2,
+      "at": "2026-12-23T21:25:15.928Z",
       "by": "source-collector"
     }
   ]

@@ -1,0 +1,60 @@
+{
+  "politician_id": "75f20395-523c-491d-94c5-31a46c516712",
+  "findings": [
+    {
+      "id": "a96b9613b063702a8b3b937ab534400ed82cafb74161281712caa67fd42810f0",
+      "kind": "own-words",
+      "url": "https://boltsmag.org/louisiana-secretary-of-state-election-2023/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "“I voted for Trump. I’m very conservative,” he told Bolts. “I don’t agree that the election was stolen from him, because there’s no proof of that. I’ve been watching the news and all of the conspiracy theorists. Give me the proof that it was stolen.”",
+      "note": "Mike Francis, interviewed by Bolts. Direct quotes on whether the 2020 election was stolen",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.928Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "59c88e32b1f9232fdad7f285534a5cc39c6723efc1bffc753e02a6c89bf56916",
+      "kind": "own-words",
+      "url": "https://boltsmag.org/louisiana-secretary-of-state-election-2023/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "He still plans to give these theories air time, saying that as secretary of state he would organize a “technical conference” to test “all these accusations about the wrongdoing.” But he said he hopes that the conference might help convince them that “we have good solid elections.”",
+      "note": "Mike Francis, interviewed by Bolts. Direct quotes on whether the 2020 election was stolen",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.928Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://boltsmag.org/louisiana-secretary-of-state-election-2023/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T21:25:15.928Z",
+      "by": "source-collector"
+    }
+  ]
+}

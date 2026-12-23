@@ -2637,6 +2637,50 @@
           "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
         }
       }
+    },
+    {
+      "id": "209b6935118c95141debebea09945abc8aed8aee3219aa308169a383b2569527",
+      "kind": "record",
+      "url": "https://wpln.org/tn-senate-gop-letter-supporting-pres-trump",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "We believe that, due to unprecedented mail-in voting and razor-thin margins in multiple states, the ultimate result remains uncertain. There have been reports of irregularities in many critical states such as Michigan, Georgia, Nevada and Pennsylvania. Until these irregularities have been thoroughly investigated and court appeals have been exhausted, no winner should be declared.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state senators to Tennessee voters on the presidential election, November 10, 2020",
+      "note": "Signed letter, a week after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.918Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31f8e18db6d32f8f661dfcea29eaa571ca112c76cabef93fb0646452695f791d",
+      "kind": "record",
+      "url": "https://bw-wgnsce-site.s3.amazonaws.com/media_library/TN_Senate_GOP_letter_supporting_Pres._Trump.pdf",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "We believe that, due to unprecedented mail-in voting and razor-thin margins in multiple states, the ultimate result remains uncertain. There have been reports of irregularities in many critical states such as Michigan, Georgia, Nevada and Pennsylvania. Until these irregularities have been thoroughly investigated and court appeals have been exhausted, no winner should be declared.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state senators to Tennessee voters on the presidential election, November 10, 2020",
+      "note": "Signed letter, a week after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:37:04.612Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2706,6 +2750,32 @@
       ],
       "found": 0,
       "at": "2026-11-14T02:37:41.529Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://wpln.org/tn-senate-gop-letter-supporting-pres-trump"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.918Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://bw-wgnsce-site.s3.amazonaws.com/media_library/TN_Senate_GOP_letter_supporting_Pres._Trump.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:37:04.612Z",
       "by": "source-collector"
     }
   ]

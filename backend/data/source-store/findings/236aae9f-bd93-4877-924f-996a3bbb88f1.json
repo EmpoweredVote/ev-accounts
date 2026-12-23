@@ -717,6 +717,26 @@
           "sha256": "8ba6b2502e43a2d4515499f7fad7eb95154213c6b6546310a68ddb842e69f02d"
         }
       }
+    },
+    {
+      "id": "181b1fe153dafc124bf805ba25d1f665091200e331c4788707bc995e07237198",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/top-mississippi-republicans-fail-to-acknowledge-biden-victory-as-fitch-joins-trump-lawsuit/",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "“I would hope that ALL of us, regardless of party, can acknowledge the historical significance of the daughter of immigrants becoming the VP of the United States. Only in America would that be possible. I’m not sure why that’s controversial,” McCarty wrote.",
+      "note": "Kent McCarty, own written post. Post acknowledges Harris becoming Vice President",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -759,6 +779,19 @@
       "found": 4,
       "at": "2026-11-05T23:52:51.750Z",
       "by": "identity-ms-2026-11-05"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.mississippifreepress.org/top-mississippi-republicans-fail-to-acknowledge-biden-victory-as-fitch-joins-trump-lawsuit/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.929Z",
+      "by": "source-collector"
     }
   ]
 }

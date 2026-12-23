@@ -953,6 +953,26 @@
         "fetched_at": "2026-11-16T03:46:22.195Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3ca734326fe5ec5d3af10e8f5ade5e586afe091e63effbf7843ae8ff434f5228",
+      "kind": "own-words",
+      "url": "https://www.cleveland19.com/2020/12/10/state-lawmaker-urges-ohio-attorney-general-join-texas-lawsuit-challenging-presidential-election-results/?outputType=amp",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "“We, as a state, must do all we can to guarantee that the results of the election were valid and reflective of the will of the people. The Texas lawsuit will allow the United States Supreme Court to do just that,” the Republican representing the Canfield area wrote in a letter to Ohio Attorney General Dave Yost.",
+      "note": "Al Cutrona, in a letter to Ohio Attorney General Dave Yost. Direct quote from own letter about the 2020 results",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.928Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1049,6 +1069,19 @@
       ],
       "found": 4,
       "at": "2026-11-16T03:46:22.195Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.cleveland19.com/2020/12/10/state-lawmaker-urges-ohio-attorney-general-join-texas-lawsuit-challenging-presidential-election-results/?outputType=amp"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.928Z",
       "by": "source-collector"
     }
   ]

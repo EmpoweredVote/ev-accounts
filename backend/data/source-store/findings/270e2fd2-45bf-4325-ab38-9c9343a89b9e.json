@@ -756,6 +756,26 @@
         "fetched_at": "2026-11-17T22:55:51.935Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "707f74cb4e27aff6349a2be4c29fd70eac6f3678646aa4397cae4e143f0c6afd",
+      "kind": "own-words",
+      "url": "https://www.sdpb.org/politics/2022-09-07/conservatives-zero-in-on-south-dakota-election-process",
+      "date": "2022-02",
+      "date_precision": "month",
+      "passage": "“I have confidence in the state of South Dakota to run a good election and you know what? I’m sitting here with 8 people in my caucus,” Smith said in February. “I’m sitting here with eight people in my caucus and I’m not saying it wasn’t a fair election. I’m saying it was a fair election.”",
+      "note": "Jamie Smith, SD House minority leader, quoted by SDPB. direct quote calling the election fair, on a bill for audits of presidential results; 2020 is implied, not named",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.928Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -780,6 +800,19 @@
       ],
       "found": 2,
       "at": "2026-11-17T22:55:51.935Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.sdpb.org/politics/2022-09-07/conservatives-zero-in-on-south-dakota-election-process"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.928Z",
       "by": "source-collector"
     }
   ]

@@ -840,6 +840,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ae8e277ee34b67a8a33bde713d8be69bb6f21d64694d38183a1a5034ba6e324a",
+      "kind": "own-words",
+      "url": "https://www.votebeat.org/michigan/2025/02/04/rachelle-smit-election-integrity-committee-2020-election-trump",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "passage": "“I absolutely think that it was stolen, yeah, and I’m not shy to say that,” Smit said in an interview with Votebeat",
+      "note": "Rachelle Smit, interview with Votebeat and a 2023 statement. Direct quotes on 2020 result and electors; no official act on the result reported",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -904,6 +924,19 @@
       ],
       "found": 2,
       "at": "2026-11-05T22:14:40.062Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.votebeat.org/michigan/2025/02/04/rachelle-smit-election-integrity-committee-2020-election-trump"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.929Z",
       "by": "source-collector"
     }
   ]
