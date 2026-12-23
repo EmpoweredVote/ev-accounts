@@ -791,6 +791,46 @@
         "fetched_at": "2026-12-23T17:21:06.824Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e59a6c2b277947eb6c640fdae5f50bbe3ec13ca3ff81845317aabac48e78ff5a",
+      "kind": "own-words",
+      "url": "https://www.senatorjonbumstead.com/bumstead-issues-statement-on-election-integrity/?print=1",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "“I’ve been receiving numerous phone calls and emails from concerned residents across this state regarding the 2020 election. There is a lot of inaccurate information being spread regarding the authority of the state Legislature to overturn the election. My colleagues and I continue to work with legal counsel to ensure that we are doing all that we can with the real authority that is granted to us through the U.S. and Michigan constitutions.",
+      "note": "Jon Bumstead, own press statement of December 8, 2020. Statement in his own voice on the 2020 result and the Legislature's authority; no official act reported",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58013855d8a3f3a1c4a7f34f57a9bb75e642eb33d34ded4c535100de9876af8d",
+      "kind": "own-words",
+      "url": "https://www.senatorjonbumstead.com/bumstead-issues-statement-on-election-integrity/?print=1",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "“On Nov. 23, the bipartisan State Board of Canvassers voted to certify Michigan’s election results. Our elections process gives candidates several opportunities to challenge results, and any claims of fraud in our election must go through the courts. The Michigan Legislature has no authority to overturn an election, reject certification or appoint different presidential electors because those powers are not granted to the Legislature through the federal or state constitutions. “Voting is the foundation of our system of government, and people need to have confidence in the results and that their elections are being conducted honestly. Election security is not a partisan issue, and the integrity of our elections should be a priority for every Michigander. On Nov. 7, the House and Senate Oversight committees launched hearings to investigate claims of fraud and voted to issue a subpoena to the Michigan Bureau of Elections for records regarding the elections process. On Dec. 1, the Senate Oversight Committee held a meeting to hear testimony regarding absentee voter counting at the TCF Center. On Dec. 2, the House Oversight Committee held a meeting to hear testimony from Rudy Giuliani, former mayor of New York City and current member of President Donald Trump’s legal team.",
+      "note": "Jon Bumstead, own press statement of December 8, 2020. Statement in his own voice on the 2020 result and the Legislature's authority; no official act reported",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -857,6 +897,19 @@
       ],
       "found": 1,
       "at": "2026-12-23T17:21:06.824Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.senatorjonbumstead.com/bumstead-issues-statement-on-election-integrity/?print=1"
+      ],
+      "found": 2,
+      "at": "2026-12-23T21:25:15.929Z",
       "by": "source-collector"
     }
   ]

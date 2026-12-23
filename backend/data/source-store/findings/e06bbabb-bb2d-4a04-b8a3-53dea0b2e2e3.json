@@ -447,6 +447,26 @@
         "fetched_at": "2026-12-23T08:23:22.247Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6628c077cd996a89ce64585aeaed62b39a1784c436806f9dc16b3730f12ee525",
+      "kind": "own-words",
+      "url": "https://www.spotlightpa.org/news/2020/12/pennsylvania-electors-republican-reject-congress-bryan-cutler/",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "Rep. Malcolm Kenyatta (D., Philadelphia), who serves on the House committee that considers election legislation, said Republicans “are playing with fire” and “destroying our democracy to help their political prospects.”",
+      "note": "Rep. Malcolm Kenyatta, quoted by the reporter. direct quotation on the effort to reject electors; named an elector, but no vote reported yet",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.928Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -526,6 +546,19 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.247Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.spotlightpa.org/news/2020/12/pennsylvania-electors-republican-reject-congress-bryan-cutler/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.928Z",
+      "by": "source-collector"
     }
   ]
 }

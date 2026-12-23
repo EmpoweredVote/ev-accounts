@@ -783,6 +783,50 @@
         "fetched_at": "2026-12-23T17:21:06.825Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cc0eb7f3028d9836bd8f0b9715c33d499f4cbb9f2a8b062221d75882b845c03a",
+      "kind": "record",
+      "url": "https://www.watershedvoice.com/2021/01/08/before-riot-11-michigan-republican-lawmakers-asked-vp-to-delay-certifying-the-election/",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“American elections must be transparent, inclusive and produce results in which the American people have faith. The 2020 election, thus far, has failed in this respect. Your actions consistent with this request can repair this failing,”",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators from five states to Vice President Pence asking for a ten-day delay of the electoral vote count, January 5, 2021",
+      "note": "Signed letter; the news page prints these passages of it and names the signers from the state. The same letter asks for time so that the legislatures can vote on certification or decertification. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:34:32.817Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "635636f9315fcd5f608488e0fabe4065ffac6fdfa4d61672d695774c0e882873",
+      "kind": "record",
+      "url": "https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“There are extensive and well-founded accusations of electoral administration mismanagement and deliberate and admitted violations of explicit election laws enacted by state legislatures in Arizona, Georgia, Michigan, Pennsylvania, and Wisconsin,” the state legislators continued, adding: Therefore, we write to ask you to comply with our reasonable request to afford our nation more time to properly review the 2020 election by postponing the January 6th opening and counting of the electoral votes for at least 10 days, affording our respective bodies to meet, investigate, and as a body vote on certification or decertification of the election.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators from five states to Vice President Pence asking for a ten-day delay of the electoral vote count, January 5, 2021",
+      "note": "Signed letter; the page prints this part of its text and its full list of signers by name, state and title. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:34:32.817Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -836,6 +880,33 @@
       ],
       "found": 1,
       "at": "2026-12-23T17:21:06.825Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.watershedvoice.com/2021/01/08/before-riot-11-michigan-republican-lawmakers-asked-vp-to-delay-certifying-the-election/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.926Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.watershedvoice.com/2021/01/08/before-riot-11-michigan-republican-lawmakers-asked-vp-to-delay-certifying-the-election/",
+        "opened by script: https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and"
+      ],
+      "found": 2,
+      "at": "2026-12-23T21:34:32.817Z",
       "by": "source-collector"
     }
   ]

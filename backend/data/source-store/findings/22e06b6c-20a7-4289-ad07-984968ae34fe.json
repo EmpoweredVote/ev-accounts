@@ -933,6 +933,68 @@
         "fetched_at": "2026-12-23T17:21:06.826Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6cb6fe149e5aeb88007a20c36ac085630e38b5cd6d1b91056ec11000bb78ff06",
+      "kind": "record",
+      "url": "https://thelivingstonpost.com/theis-joins-plea-to-delay-certifying-biden-win/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "We are therefore calling upon the imminent joint session of Congress to pursue every available option and procedure to examine the credible allegations of election related concerns surrounding fraud and irregularities. We do not seek to overturn the will of the people.",
+      "act": "signed",
+      "motion": "Signed: letter of eleven Michigan state senators to Congress asking for an investigation of the 2020 election, January 4, 2021",
+      "note": "Signed letter, shown on the page as a picture with every signature; copied from the picture. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.926Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ea52b0734e9ec48344115b3e5aa02f2df089a091456ba656caee67fe5881ef18",
+      "kind": "own-words",
+      "url": "https://www.theblaze.com/news/republican-legislators-request-a-full-audit-of-the-michigan-2020-election",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "\"Every citizen deserves to have faith in the integrity of the election process and its outcome,\" the letters state. \"It is our responsibility, as elected public servants, to assure the people of Michigan of the process's integrity through complete transparency and the faithful investigation of any allegations of wrongdoing, fraud, or abuse.\"",
+      "note": "letters sent by Theis and Tom Barrett. quoted words of Theis's own joint letters",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.926Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6cac6ac90f8d43c32c433ebef6903a0b9a079cb5064f66e6525e0c2df18f7ce8",
+      "kind": "own-words",
+      "url": "https://politifact.com/article/2021/jun/23/michigan-republican-led-investigation-rejects-trum/",
+      "date": "2021-06-23",
+      "date_precision": "day",
+      "passage": "“That we need election reform is clear. That there were vulnerabilities is also clear and also mentioned in this document. I think it’s extremely important that we highlight that,” she said.",
+      "note": "Sen. Lana Theis, on the Senate report about the 2020 election. direct quotation on vulnerabilities in the 2020 election",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.926Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -981,6 +1043,21 @@
       ],
       "found": 1,
       "at": "2026-12-23T17:21:06.826Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://thelivingstonpost.com/theis-joins-plea-to-delay-certifying-biden-win/",
+        "opened by script: https://www.theblaze.com/news/republican-legislators-request-a-full-audit-of-the-michigan-2020-election",
+        "opened by script: https://politifact.com/article/2021/jun/23/michigan-republican-led-investigation-rejects-trum/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T21:25:15.926Z",
       "by": "source-collector"
     }
   ]

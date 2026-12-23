@@ -1072,6 +1072,28 @@
         "fetched_at": "2026-12-23T08:23:22.220Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "635636f9315fcd5f608488e0fabe4065ffac6fdfa4d61672d695774c0e882873",
+      "kind": "record",
+      "url": "https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“There are extensive and well-founded accusations of electoral administration mismanagement and deliberate and admitted violations of explicit election laws enacted by state legislatures in Arizona, Georgia, Michigan, Pennsylvania, and Wisconsin,” the state legislators continued, adding: Therefore, we write to ask you to comply with our reasonable request to afford our nation more time to properly review the 2020 election by postponing the January 6th opening and counting of the electoral votes for at least 10 days, affording our respective bodies to meet, investigate, and as a body vote on certification or decertification of the election.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators from five states to Vice President Pence asking for a ten-day delay of the electoral vote count, January 5, 2021",
+      "note": "Signed letter; the page prints this part of its text and its full list of signers by name, state and title. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:31:12.600Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1166,6 +1188,19 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.220Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://www.breitbart.com/politics/2021/01/05/88-state-legislators-ask-vp-pence-to-postpone-opening-and"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:31:12.600Z",
+      "by": "source-collector"
     }
   ]
 }

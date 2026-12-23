@@ -147,6 +147,46 @@
         "fetched_at": "2026-11-21T17:07:27.176Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "88e01bbeaf48018c743122ff1a5871dacd4b103547503828a6c9af1490efac5d",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/oregon-vote-whether-send-gop-093020306.html",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "He had \"no comment\" in May 2021 when asked who he believed won the election.",
+      "note": "Alek Skarlatos, reply to a question and statement to HuffPost. Direct statement on who won in 2020",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8fe257277a7a6d7d35498c4376496111b6fde6a6fc9ae3dcc31819978a775ced",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/oregon-vote-whether-send-gop-093020306.html",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "\"Let me be clear: Joe Biden won the 2020 election,\" Skarlatos said in a statement. \"And like Barack Obama, if he offered me a meeting in the Oval Office, I would accept that invitation to discuss solutions to help our country.\"\"I also oppose all violent protests,\" he added, \"including Black Lives Matter and January 6th.\"",
+      "note": "Alek Skarlatos, reply to a question and statement to HuffPost. Direct statement on who won in 2020",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.929Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -175,6 +215,19 @@
       ],
       "found": 4,
       "at": "2026-11-21T17:07:27.176Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://news.yahoo.com/oregon-vote-whether-send-gop-093020306.html"
+      ],
+      "found": 2,
+      "at": "2026-12-23T21:25:15.929Z",
       "by": "source-collector"
     }
   ]

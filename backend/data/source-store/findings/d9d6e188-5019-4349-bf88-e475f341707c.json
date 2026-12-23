@@ -2750,6 +2750,28 @@
           "sha256": "c443f8b5254cbd531dd088a2a1949c053ff0b9a7f6298137c4d1f9477d04f3bc"
         }
       }
+    },
+    {
+      "id": "07d86a4341e8c2d99033826e1df7a953b7f8fed4005ee8b4e66bbdddeb962510",
+      "kind": "record",
+      "url": "https://wpln.org/2020-presidential-election-letter-final1",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "When there are alleged software glitches, lost or destroyed ballots, and questionable practices implemented in some areas of the country, litigation must have a day in court to decide the outcome of this election process. We uphold the idea of protecting the rights of all Americans, liberal or conservative, to have their voices heard. After all legal ballots are counted and any illegal ballots are removed, we support confirming the victor. A peaceful transition to the next term, whether it be the incumbent or the challenger, is paramount to our system of government. We stand with all Tennesseans in defending the integrity of elections. We are asking for the election process to have the ability to finish before prematurely declaring a winner.",
+      "act": "signed",
+      "motion": "Signed: letter of Tennessee state representatives to all Tennesseans on the presidential election, November 12, 2020",
+      "note": "Signed letter, nine days after the vote. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T21:25:15.921Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2818,6 +2840,19 @@
       ],
       "found": 0,
       "at": "2026-11-14T02:41:43.724Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a search by state or a lead"
+      ],
+      "places": [
+        "opened by script: https://wpln.org/2020-presidential-election-letter-final1"
+      ],
+      "found": 1,
+      "at": "2026-12-23T21:25:15.921Z",
       "by": "source-collector"
     }
   ]
