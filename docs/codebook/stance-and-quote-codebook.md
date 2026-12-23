@@ -196,8 +196,10 @@ per quote:    V7 tier → V8 quotable
 
 **Rules**
 - Only `own-words` and `own-act` can support a chair.
-- Voice decides, not domain. A campaign site that says "Jane will fight for…" in the third person is a
-  `third-party-characterization` of a promise. Look for the first-person version.
+- Who published it decides, not the grammar (ruled 2026-12-23, `stage5.person-run-sites`). A campaign site, an
+  official office page or a press release from the person's own office that says "Jane will fight for…" is
+  `own-words`: the person put their name to it. Prefer the first-person version when there is one. A voter-guide
+  profile, a party, caucus or group page, a list or an encyclopedia is `third-party-characterization`.
 - A news article's paraphrase is characterization. The article's quotation marks around the person's
   words are `own-words`.
 - The office and jurisdiction in the passage must match the seat. If they do not, or are absent and
