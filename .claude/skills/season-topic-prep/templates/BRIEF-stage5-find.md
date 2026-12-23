@@ -49,8 +49,8 @@ Check **every** place on this list, and name each in `places` (with `nothing on 
    subject (congress.gov for Congress; if it blocks you, say so).
 4. **Ballotpedia** and one news search on their name plus the subject words.
 5. **The URL patterns** in `.claude/agents/politician-stance-researcher.md`, `### URL Patterns — Fetch These in
-   Order` (official page, campaign site, Ballotpedia, then the rest). ontheissues.org and vote411 are leads only:
-   find the original and cite that.
+   Order` (official page, campaign site, Ballotpedia, then the rest). ontheissues.org, Wikipedia and vote411 are leads
+   only: find the original and cite that (the import refuses the first two as a finding's page).
 3. **Records:** votes, sponsorships, vetoes and signatures, lawsuits, official letters, amendments; for a local
    official, ordinances and resolutions they voted for or sponsored.
 4. **Own words:** questionnaires, debate and forum answers, issue pages, pledges, speeches, interviews, posts.
@@ -143,6 +143,7 @@ either way. Return a two-line summary: how many findings, and anything blocked.
 3. **No party name anywhere in `places`, `status` or a `note`.**
 4. **Run the import's own check on your file, and fix the file until it prints `OK`** (from `{{WORKTREE}}/backend`):
    `npx tsx scripts/topic-stage5-find.ts check <your file>`. `REFUSED` gives the reason in one line. A file the
-   import refuses is reworded by someone else at many times your cost.
+   import refuses is reworded by someone else at many times your cost. A `LOOK` line names words you quoted
+   only in a note: if they are this person's own, save the whole sentence as a passage.
 
 Run repo commands from `{{WORKTREE}}`. Write your file to: `{{OUT_PATH}}`

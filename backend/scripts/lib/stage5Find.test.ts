@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { importFindFile, nextBatch, parseUnit } from './stage5Find.js';
+import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit } from './stage5Find.js';
 import { findingId, upsertFindings } from './sourceStore.js';
 import type { RosterRow } from './stage5Roster.js';
 
@@ -146,5 +146,39 @@ describe('importFindFile', () => {
   it('refuses a file that carries a rung or value (the searcher does not code)', () => {
     const bad = file({ findings: [{ ...file().findings[0], value: 4 }] });
     expect(() => importFindFile(bad, 'voting-rights', 3, { by: 'c', at: 'x' })).toThrow(/value/);
+  });
+
+  it('refuses a finding whose page is OnTheIssues or Wikipedia, also as an archived copy (finding aids, never sources)', () => {
+    // 2020-election, 2026-12-23: such pages for three officials reached the store and had to be taken out before a write
+    const on = (url: string) => file({ findings: [{ ...file().findings[0], url }] });
+    for (const url of ['https://www.ontheissues.org/Governor/X.htm', 'https://en.wikipedia.org/wiki/X',
+      'https://web.archive.org/web/2023/https://en.wikipedia.org/wiki/X']) {
+      expect(() => importFindFile(on(url), 'voting-rights', 3, { by: 'c', at: 'x' }), url).toThrow(/finding aid/);
+    }
+    // a page that only mentions the name in its path is a normal page, and `places` may name the site as a lead
+    expect(importFindFile(on('https://x.example/news/wikipedia.org-edits'), 'voting-rights', 3, { by: 'c', at: 'x' }).findings).toHaveLength(1);
+    const lead = file({ searched: { subjects: ['voter ID'], places: ['lead only: https://www.ontheissues.org/X.htm'] } });
+    expect(importFindFile(lead, 'voting-rights', 3, { by: 'c', at: 'x' }).findings).toHaveLength(1);
+  });
+});
+
+describe('noteOnlyQuotes', () => {
+  const f = (passage: string | undefined, note: string, kind: 'own-words' | 'record' = 'own-words') => ({ kind, passage, note });
+
+  it('lists a quotation that stands in a note and in no passage of the person', () => {
+    const deciding = 'the vote was honest and it is over';
+    expect(noteOnlyQuotes([f('We should move on.', `Also said: "${deciding}".`)])).toEqual([deciding]);
+    expect(noteOnlyQuotes([f('We should move on.', `Also said: \u201c${deciding}\u201d.`)])).toEqual([deciding]);
+  });
+
+  it('is silent when any passage holds the words, whatever the marks and spacing', () => {
+    expect(noteOnlyQuotes([f('We should move on.', 'Also said: "the vote was honest, and it is over".'),
+      f('I think the vote was honest and  it is over.', 'n')])).toEqual([]);
+  });
+
+  it('leaves out short phrases, titles on a record, and repeats', () => {
+    expect(noteOnlyQuotes([f('p', 'Called it "a done deal".')])).toEqual([]);
+    expect(noteOnlyQuotes([f(undefined, 'Titled "An act about the counting of ballots".', 'record')])).toEqual([]);
+    expect(noteOnlyQuotes([f('p', '"the vote was honest and over"'), f('q', '"the vote was honest and over"')])).toHaveLength(1);
   });
 });

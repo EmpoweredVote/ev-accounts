@@ -80,6 +80,31 @@ const CollectorFileSchema = z.object({
   status: z.string().min(1).optional(),
 }).strict();
 
+/** Finding aids, never sources (RULINGS.md "OnTheIssues and Wikipedia are never sources"), also as an archived copy. */
+const FINDING_AID = /^https?:\/\/(?:web\.archive\.org\/web\/[^/]+\/(?:https?:\/\/)?)?(?:[\w-]+\.)*(?:ontheissues|wikipedia)\.org(?:[/:?#]|$)/i;
+
+const MIN_QUOTE_WORDS = 4;
+const letters = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+/**
+ * Quotations that stand in the note of an own-words finding and in none of the person's passages. A coder places
+ * people on passages, and a note may hold the sentence that decides (2020-election, 2026-12-23: two senators had no
+ * rung because theirs was never stored). Not a refusal: such a quotation is often someone else's words or a headline.
+ */
+export function noteOnlyQuotes(findings: Pick<Finding, 'kind' | 'passage' | 'note'>[]): string[] {
+  const stored = letters(findings.map((f) => f.passage ?? '').join(' | '));
+  const out = new Set<string>();
+  for (const f of findings) {
+    if (f.kind !== 'own-words') continue;
+    for (const m of f.note.matchAll(/"([^"]+)"|\u201c([^\u201d]+)\u201d/g)) {
+      const q = (m[1] ?? m[2]).trim();
+      const words = letters(q);
+      if (words.split(' ').length >= MIN_QUOTE_WORDS && !stored.includes(words)) out.add(q);
+    }
+  }
+  return [...out];
+}
+
 export function importFindFile(
   json: unknown, topicKey: string, season: number, by: { by: string; at: string },
   expect?: { fileId: string; onRoster: Set<string> },
@@ -104,6 +129,8 @@ export function importFindFile(
   const ours = [...file.searched.places, ...file.searched.subjects, ...file.findings.flatMap((f) => [f.note, ...f.subjects])];
   const hit = ours.find((t) => namesParty(t.replace(/https?:\/\/\S+/g, "")));
   if (hit) throw new Error(`${pid}: a party name in our own text ("${hit.slice(0, 80)}"); write notes, subjects and places without parties`);
+  const aid = file.findings.find((f) => FINDING_AID.test(f.url));
+  if (aid) throw new Error(`${pid}: ${aid.url} is a finding aid, never a source; find the original page and cite that, or leave the finding out and name the lead in places`);
   const findings: Finding[] = file.findings.map((c, i) => {
     const { method, saved_copy, ...rest } = c;
     const base = {

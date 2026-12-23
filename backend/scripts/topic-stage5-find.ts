@@ -9,9 +9,11 @@
  *   npx tsx scripts/topic-stage5-find.ts check <abs path>/<politician_id>.json [...]
  *
  * `check` is for the searcher: it reads its own file the way `import` will, writes nothing and opens no database, and
- * prints OK or the reason the import would refuse it (exit 1). Searchers were told the rules three times in the brief
- * and 10 files in three states were still refused for a party word in a place note, each one reworded by the main
- * session at a full-price step. The one who wrote the file can now find out before it hands it in.
+ * prints OK or the reason the import would refuse it (exit 1). A `LOOK` line (here and in `import`) names a quotation
+ * that stands only in a note, where no coder is placed by it; it refuses nothing.
+ * Searchers were told the rules three times in the brief and 10 files in three states were still refused for a party
+ * word in a place note, each one reworded by the main session at a full-price step. The one who wrote the file can now
+ * find out before it hands it in.
  *
  * `next` writes the next batch of people owed a search (roster.tsv columns) for collectors briefed with
  * templates/BRIEF-stage5-find.md. `import` reads every `<politician_id>.json` in `--dir`, validates it (the id inside
@@ -28,12 +30,17 @@ import { CliFlagError, flag as readFlag, loadBackendEnv } from './lib/cliEnv.js'
 import { resolveSeasonTarget, seasonSpecFromArgv, SeasonTargetError } from './lib/seasonTarget.js';
 import { upsertFindings } from './lib/sourceStore.js';
 import { formatRosterTsv, parseRosterTsv } from './lib/stage5Roster.js';
-import { importFindFile, nextBatch, parseUnit } from './lib/stage5Find.js';
+import { importFindFile, nextBatch, noteOnlyQuotes, parseUnit } from './lib/stage5Find.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 loadBackendEnv(backendDir);
 const argv = process.argv;
 const flag = (name: string) => readFlag(argv, name);
+const lookAt = (who: string, findings: Parameters<typeof noteOnlyQuotes>[0]) => {
+  for (const q of noteOnlyQuotes(findings)) {
+    console.log(`LOOK ${who}: a note quotes words that no passage holds: "${q}". If they are this person's own, save the whole sentence from the page as a passage; if not, say in the note whose they are`);
+  }
+};
 const abs = (name: string, p: string | undefined) => {
   if (!p) throw new Error(`${name} is required`);
   if (!isAbsolute(p)) throw new Error(`${name} must be an absolute path (npm runs this from backend/): ${p}`);
@@ -66,6 +73,7 @@ async function main(): Promise<number> {
         const pf = importFindFile(JSON.parse(readFileSync(abs('check', file), 'utf8')), 'check', 0, { by: 'check', at: new Date(0).toISOString() },
           { fileId: name.replace(/\.json$/, ''), onRoster: new Set([name.replace(/\.json$/, '')]) });
         console.log(`OK ${name}: ${pf.findings.length} finding(s)`);
+        lookAt(name, pf.findings);
       } catch (e) {
         bad++;
         console.log(`REFUSED ${name}: ${(e as Error).message}`);
@@ -106,6 +114,7 @@ async function main(): Promise<number> {
       const pf = importFindFile(JSON.parse(readFileSync(file, 'utf8')), topic, season, { by, at: statSync(file).mtime.toISOString() },
         { fileId: name.replace(/\.json$/, ''), onRoster });
       upsertFindings(store, pf);
+      lookAt(name, pf.findings);
       people++;
       found += pf.findings.length;
     } catch (e) {
