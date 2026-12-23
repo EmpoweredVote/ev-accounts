@@ -179,7 +179,7 @@ Read it before any work that seats, blanks, rewords or reads a chair.**
 - **Draft seasons (`--season open|draft|<uuid>`):** pass the same value to every step. 🔴 **Voters must not see draft rows**: every reader excludes draft or declares `@draft-reads: ADMIN-ONLY`.
 - **A blank is `value = 0`.** Displays and averages exclude it; "did research happen" counts keep it and say so with `-- @zero-scope:` (not gate-enforced). Put the filter outside the newest-season collapse.
 - **Rewording a seated chair:** a clarifying rewording keeps seats; a material rewrite needs a re-audit against the new wording.
-- **Scope (ruling 2026-10-06):** every level is asked every topic unless excluded (judges, school boards, local-only topics). A record needs a lever; own words can seat where none exists. 🔴 **An own-words chair is a separate reliability stratum**: it stays in review until its topic passes its own blind check (passed: `voting-rights`, `gun-policy`, `ranked-choice-voting`, `homelessness-response`, `education-library-books`).
+- **Scope (ruling 2026-10-06):** every level is asked every topic unless excluded (judges, school boards, local-only topics). A record needs a lever; own words can seat where none exists. 🔴 **An own-words chair is a separate reliability stratum**: it stays in review until its topic passes its own blind check (passed: `voting-rights`, `gun-policy`, `ranked-choice-voting`, `homelessness-response`, `border-security`, `education-library-books`).
 
 ## Render settings live in ev-infra
 

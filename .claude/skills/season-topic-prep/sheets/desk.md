@@ -117,6 +117,13 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
   a rung. One fresh Opus reader. The 70 are seats both first readers had already agreed on, so the check shows
   repeatability on clear cases. The two misses are held. Record: the local planning folder
   `s3-prep-homelessness-response/stage5/blind-check/`.
+- **Retired for `border-security`** (2026-12-23, under Chris Andrews' standing yes for this topic: "blanket permission
+  on everything except rung wording changes"): blind check run 3 agreed on 34 of 34 own-words seats; the pass mark (33
+  of 34) was set before the reading. 21 blanks were mixed in and none was given a rung. Three fresh Opus readers, each
+  with part of the list. Runs 1 (30 of 33) and 2 (33 of 35) failed; their misses led to five coder readings in the
+  annex, the last on how plainly words must state, or oppose, a refusal of asylum. The seats are nearly the same in
+  all three runs, so run 3 confirms repeatability rather than testing new ones. No rung wording changed. Record: the
+  local planning folder `s3-prep-border-security/stage5/blind-check/`.
 - **Retired for `education-library-books`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to
   have blanket permission on everything except when we need to decide on rung wording changes"): blind check run 1
   agreed on 64 of 65 seats and on 89 of 90 people. The marks (62 of 65, 86 of 90, at most 1 blank given a rung) were
