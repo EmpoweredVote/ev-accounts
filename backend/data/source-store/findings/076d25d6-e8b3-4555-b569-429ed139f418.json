@@ -699,6 +699,46 @@
         "fetched_at": "2026-12-23T08:23:22.244Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "28a3cc634ec4f2ca216d49f6304843cfc7cca44cd7394702090e3828c3fda014",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/dozens-of-gop-state-lawmakers-wanted-pa-s-electoral-votes-overturned-two-reflect-on-their-decision",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "passage": "“The point I [made] by signing that letter is that something was wrong here in Pennsylvania with what the Pa. Supreme Court did,” Heffley said. “Accepting ballots three days after the established legal deadline of 8 PM? That’s not a fair and honest election.”",
+      "note": "Rep. Doyle Heffley, quoted by WITF/WHYY. direct quotations on the letter and the election's fairness",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.033Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "94701e3239c7ccf5544b2436edbd13178ef55de98d2b211e5435bea98ca4084d",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/dozens-of-gop-state-lawmakers-wanted-pa-s-electoral-votes-overturned-two-reflect-on-their-decision",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "passage": "“We can’t change the outcome of an election. We don’t have any authority to do that. But the U.S. House delegation, they do have the authority to question and challenge the electors,” he said. “That’s within their constitutional authority and I think they should have. I wish we would have seen more of that.”",
+      "note": "Rep. Doyle Heffley, quoted by WITF/WHYY. direct quotations on the letter and the election's fairness",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.033Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -830,6 +870,19 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.244Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://whyy.org/articles/dozens-of-gop-state-lawmakers-wanted-pa-s-electoral-votes-overturned-two-reflect-on-their-decision"
+      ],
+      "found": 2,
+      "at": "2026-12-23T17:23:31.033Z",
+      "by": "source-collector"
     }
   ]
 }

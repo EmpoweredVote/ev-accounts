@@ -630,6 +630,28 @@
           "sha256": "9f6fc199cd8a2780ff8b67a27e39b6668666cc65b9eb787d2f0494593f0f8818"
         }
       }
+    },
+    {
+      "id": "2acab096235e8121b01b93b57af38c49bc5c34e7da483c5c454cf8fa368208fe",
+      "kind": "record",
+      "url": "https://thecurrentga.org/2021/02/12/few-consequences-so-far-for-georgia-senators-who-pushed-election-misinformation/",
+      "date": "2021-01",
+      "date_precision": "month",
+      "passage": "a contingent of senators drafted a letter to Vice President Pence urging him to “delay and stay the count of votes of the Electoral College for twelve (12) days to allow for further investigation of fraud, irregularities, and misconduct in the November 2020 General Election.” The senators cited video of election workers in Fulton County presented to two committees by Rudy Giuliani as evidence of “extensive irregularities and fraud” in the count of absentee ballots",
+      "act": "signed",
+      "motion": "Signed: letter of Georgia senators to Vice President Pence asking for a twelve-day delay of the electoral vote count, January 2021",
+      "note": "The page reports that the senator wrote on their own account of having signed this letter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.033Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -690,6 +712,19 @@
       ],
       "found": 0,
       "at": "2026-11-12T01:42:01.945Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://thecurrentga.org/2021/02/12/few-consequences-so-far-for-georgia-senators-who-pushed-election-misinformation/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.033Z",
       "by": "source-collector"
     }
   ]

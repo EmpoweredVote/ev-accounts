@@ -905,7 +905,41 @@
           "sha256": "30d78c0d7b22c7249c5e523a1453816a64d75ae3f3452a5d22acd4554bddfd16"
         }
       }
+    },
+    {
+      "id": "4a0965eccb2f93cd562a0889478af6b07a6df4ba5131477cbc6ee1d93dfa3a91",
+      "kind": "own-words",
+      "url": "https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "responded to a query about whether Trump won the 2020 election by writing on Facebook that he and the person who asked the question should “have a beer and discuss 2020 voting irregularities.”",
+      "note": "Michael Soboleski, in a Facebook reply quoted by Beacon. Direct quote of his own Facebook reply about 2020 voting",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.032Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.032Z",
+      "by": "source-collector"
+    }
+  ]
 }

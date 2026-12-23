@@ -908,7 +908,41 @@
           "sha256": "206e29b217e1ff21d4562f9e0aa3af02127246a2692b1b254ce1a3c7d89f110e"
         }
       }
+    },
+    {
+      "id": "5258f7c6cb20a390e9a24934cf9f9961c2a22f12306bca7dd5e9a1b2f7efa1b4",
+      "kind": "own-words",
+      "url": "https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "shared on Jan. 6, 2021 an excerpt from a piece that he said was “well worth reading in its entirety.”",
+      "note": "Greenwood, own comment on a piece he shared, quoted by Maine Beacon. his only own words are a brief endorsement of a piece alleging 2020 constitutional violations; the piece's text is not his",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.032Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.032Z",
+      "by": "source-collector"
+    }
+  ]
 }

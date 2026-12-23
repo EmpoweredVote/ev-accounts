@@ -588,6 +588,26 @@
           "sha256": "f9b0faf498c8ac8cd4cbc5e1e3c449113f8bc9779df55145a48c2ab017f83dc6"
         }
       }
+    },
+    {
+      "id": "e48f448025feafd1fa0e0a37a0a1c2b738ee29c71d3a422d82a2b6337ad2d5de",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-24-candidates-on-the-issues-elections-244468/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "Yes, I believe the outcome of the 2020 election was legitimate. I know how important it is for Kansans to have confidence that their vote was counted as it was cast, and that’s why when I was first elected, one of the first bills I drafted and championed with Prof. Beth Clarkson, was an election audit act, that requires a canvas and audit of elections. This audit process was passed in 2018, and 2020 was the first year this auditing process went into effect for federal races.",
+      "note": "Jarrod Ousley, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -654,6 +674,19 @@
       ],
       "found": 0,
       "at": "2026-11-18T21:49:19.624Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-24-candidates-on-the-issues-elections-244468/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
       "by": "source-collector"
     }
   ]

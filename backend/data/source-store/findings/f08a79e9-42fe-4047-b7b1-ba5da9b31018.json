@@ -654,6 +654,66 @@
           "sha256": "6bb09bacb3809c58ccf17511e2a5e06f377acc2a8136c8e47c6666be1f9a5df9"
         }
       }
+    },
+    {
+      "id": "da1b48115ab28efd2ea4bb198fbba370a4a4a936270f600711086304423510b8",
+      "kind": "own-words",
+      "url": "https://legis.wisconsin.gov/assembly/82/allen/media/zfzf0cdm/rogue-election-officials-ignored-laws.pdf",
+      "date": "2020-12-01",
+      "date_precision": "day",
+      "passage": "President Trump has every right to file suit regarding the conduct of the Wisconsin elections. Unfortunately, a handful of rogue election officials have caused rightful skepticism of the legitimacy of the 2020 election. The Wisconsin Elections Commission (WEC) and clerks in Dane and Milwaukee Counties willfully disregarded the law. Wisconsin citizens are being disenfranchised and their lawful votes diluted. The claims in President Trump’s lawsuit are well-founded. Basic protections in the clear letter of the law, written to ensure ballot security and prevent fraud and abuse, were ignored. The allegations are targeted, specific, and readily demonstrable in court. Although this course of action does not fit the media narrative, for the sake of election integrity, the so-called certified results must be challenged.",
+      "note": "Rep. Scott Allen, own press release. Statement in his office's name on the 2020 lawsuit and results; no official act reported",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.034Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6942a21743cfe11302f45a67c9e718b274a3df55ea08df16362388e0eb0d304c",
+      "kind": "own-words",
+      "url": "https://legis.wisconsin.gov/assembly/82/allen/media/zbzb1fsh/questions-remain-unanswered-on-2020-election.pdf",
+      "date": "2021-08-06",
+      "date_precision": "day",
+      "passage": "Questions remain unanswered. Much information has been uncovered during these eight months from an historic and unprecedented presidential election. There are still so many unanswered questions about the administration of our elections in the State of Wisconsin. Rep. Brandtjen has done a very good job in asking the right questions. Two things stand out to me about the pursuit of truth in the November 2020 election: 1) if there was no illegal or unethical activity, then why not analyze all of the evidence that may be available?, and 2) organizations (for profit and non-profit) routinely have outside, third-party audits performed to maintain legitimacy with their stakeholders, why would we not want that same kind of legitimacy for the stakeholders of Wisconsin, the voters? I wholeheartedly support Rep. Brandtjen in her call for evidence to be gathered and an outside, independent audit performed of the voting records of the State of Wisconsin for the November 2020 election.",
+      "note": "Rep. Scott Allen, own press release. Own statement backing an audit of the 2020 election; no official act reported",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.034Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9187e3ff8d998da0eb37eeb008f699d748a0decfc8f0affe4b661653706f5408",
+      "kind": "own-words",
+      "url": "https://legis.wisconsin.gov/assembly/82/allen/media/ny3boliy/election-2020.pdf",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "The result of any election, including the 2020 Presidential Election, needs to be trusted by people on both sides of the political aisle. Election integrity and confidence in the accuracy of results are necessary to continue as the world’s finest example in self-governance. Both Republicans and Democrats should welcome the opportunity to demonstrate that our election systems are secure. To the extent that they were not secure, we all should want to determine what happened and remedy the situation. There are weeks of time between the election and the certification of delegates to the Electoral College precisely for this reason. We want to make sure that the reported election results for the State of Wisconsin are accurate and that every legal vote has been counted. The President has a legal right to ask for a recount or to file litigation if he has a claim of fraud. The Assembly Campaigns and Elections Committee has been tasked with investigating and reporting on the conduct of this recent election. It has an important role to play in ensuring the faith of Wisconsinites and Americans in the Wisconsin election process. I will support its work over the next several weeks, and ask for patience from everyone. We all need to put speculation aside and allow the process to play out.",
+      "note": "Rep. Scott Allen, own press release. Own statement on trust in the 2020 result and its review; no official act reported",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.034Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -670,6 +730,21 @@
       "found": 14,
       "at": "2026-10-28T23:15:12.768Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://legis.wisconsin.gov/assembly/82/allen/media/zfzf0cdm/rogue-election-officials-ignored-laws.pdf",
+        "opened by script: https://legis.wisconsin.gov/assembly/82/allen/media/zbzb1fsh/questions-remain-unanswered-on-2020-election.pdf",
+        "opened by script: https://legis.wisconsin.gov/assembly/82/allen/media/ny3boliy/election-2020.pdf"
+      ],
+      "found": 3,
+      "at": "2026-12-23T17:23:31.034Z",
+      "by": "source-collector"
     }
   ]
 }

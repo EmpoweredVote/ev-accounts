@@ -486,6 +486,46 @@
           "sha256": "0782922c420341fbaaac5ccdf50c9dc5c7e5149fd7a0f2144eeb9b01c4b8f4cf"
         }
       }
+    },
+    {
+      "id": "19bdf61ee9b56a2e48985b269feba562efea2baac637fb9031f618b92789ea72",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "I believe that the election from 2020 was NOT stolen, and the people voted based on their beliefs and doing their research. Several recounts were done in various states that did not disprove the election results. They did not show mass fraud and cost several states millions of dollars. Making false claims and causing fear for individuals in our democratic voting process does a disservice to all Americans and our country. I believe the Secretary of State, Scott Schwab, ran a very honest and professional election with the safeguards necessary to ensure all voter’s votes were secure and counted. No evidence of fraud was found and recounts that were requested were done with integrity with no change in the outcomes.",
+      "note": "Cindy Neighbor, written candidate response. The page prints the question it sent every candidate: \"Do you believe former President Donald Trump's claim that the 2020 election was \"stolen\" from him? Are you confident in the integrity of our election system in Kansas?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.029Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8f0f96c68a5b8a87c1bad100064b01dda884b06a44789345da33992fbc9d1a09",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-18-candidates-on-the-issues-elections-244475/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "I believe the 2020 election was fair and square and President Biden was the winner.",
+      "note": "Cindy Neighbor, written candidate response. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.029Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -551,6 +591,20 @@
       ],
       "found": 0,
       "at": "2026-11-18T21:45:59.434Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-18-candidates-on-the-issues-elections-244475/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T17:23:31.029Z",
       "by": "source-collector"
     }
   ]

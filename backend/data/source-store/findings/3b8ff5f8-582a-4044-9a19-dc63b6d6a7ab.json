@@ -1309,6 +1309,26 @@
           "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
         }
       }
+    },
+    {
+      "id": "1392e49325c7f04a48b7d157d600233d56e94224adf180f7acb888d5535c81b4",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2022/01/fourth-gop-lawmaker-in-co-regrets-vote-expressing-support-for-election-fraud-conspiracies/42618/",
+      "date": "2022-01-26",
+      "date_precision": "day",
+      "passage": "And yeah, I wish we had not had those amendments to that resolution because they did put us all into an awkward position, and it did give the other side what they were hoping for, which was some material to throw at us this election season. In fact, and the way it was all wrapped up by the Speaker of the House [Alec Garnett (D-Denver)], he said as much. And in his loudest voice ever … he said, ‘Hey, just look at the votes. Look at the votes of the amendments, and remember that this November.’ And so, it was exactly what we had planned against. And then we’re not together as a caucus to prevent.",
+      "note": "Mark Baisley, in a KNUS radio interview. Interview transcript on regretting the 2020 election amendments; start of the quote is cut off in the window",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.028Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1340,6 +1360,19 @@
       ],
       "found": 0,
       "at": "2026-11-19T03:12:54.837Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://coloradotimesrecorder.com/2022/01/fourth-gop-lawmaker-in-co-regrets-vote-expressing-support-for-election-fraud-conspiracies/42618/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.028Z",
       "by": "source-collector"
     }
   ]

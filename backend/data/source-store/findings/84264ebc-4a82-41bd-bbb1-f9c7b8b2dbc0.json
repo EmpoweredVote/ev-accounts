@@ -1,0 +1,40 @@
+{
+  "politician_id": "84264ebc-4a82-41bd-bbb1-f9c7b8b2dbc0",
+  "findings": [
+    {
+      "id": "12d93b6f0eb1907511d4bfc6446c2ed16bf250e9c6a1b9ad8270094766109c7b",
+      "kind": "own-words",
+      "url": "https://coloradosun.com/2022/04/05/colorado-republicans-2022-election-deniers/",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "“It’s been devastating and I think it’s going to continue to be devastating,” he said. “I think the effect will be exactly the opposite of what they intend. I think people will not turn out and vote.”",
+      "note": "Chuck Broerman, then El Paso County Clerk. direct quote on effect of the false 2020 election claims",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.034Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://coloradosun.com/2022/04/05/colorado-republicans-2022-election-deniers/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.034Z",
+      "by": "source-collector"
+    }
+  ]
+}

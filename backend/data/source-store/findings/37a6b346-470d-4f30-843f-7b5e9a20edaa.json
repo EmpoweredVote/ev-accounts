@@ -701,6 +701,26 @@
           "sha256": "183bf5fa4506ce665c3db3e063d4eba5d4a2355f97664c334b3dfaedb5239b73"
         }
       }
+    },
+    {
+      "id": "262aacbece5be9a5f93f27aacb1fd9c8971cc4c53cae253fc0be4c7b654a54c4",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2022/11/02/nearly-1-in-4-minnesota-gop-legislative-candidates-questioned-2020-election",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "“It’s time to confront the fact once and for all that our election system is fundamentally broken and deeply corrupt,” Hudson says in a video on his campaign website, despite the lack of evidence of fraud. “We need to transform the way our election system works in order to restore integrity and accountability in the process.”",
+      "note": "Walter Hudson, in a video on the campaign website. direct quote on election system, in context of 2020 absentee voting claims",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.034Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -726,6 +746,19 @@
       ],
       "found": 5,
       "at": "2026-12-03T23:52:34.977Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://www.mprnews.org/story/2022/11/02/nearly-1-in-4-minnesota-gop-legislative-candidates-questioned-2020-election"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.034Z",
       "by": "source-collector"
     }
   ]

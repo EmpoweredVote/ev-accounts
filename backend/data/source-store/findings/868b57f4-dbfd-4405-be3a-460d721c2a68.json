@@ -915,6 +915,48 @@
           "sha256": "aaac882863d314b329c46360d0fb6e793a66881b1a34a57f3d4d7c7203980ea6"
         }
       }
+    },
+    {
+      "id": "f97c16541916ec8c9976d59f48d3e4fefe7e6a0878f282fe2de19a19d4d9f01c",
+      "kind": "record",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.350905/gov.uscourts.mied.350905.112.3.pdf",
+      "date": "2020-11-16",
+      "date_precision": "day",
+      "passage": "The chief priority of this audit, however, should be to verify that our election law and processes were correctly administered and identify any illegality that may have taken place.",
+      "act": "signed",
+      "motion": "Signed: Letter of Michigan legislators to the Secretary of State asking for a full independent audit before certification",
+      "note": "Signed paper, dated 2020-11-16; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:21:06.827Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "59a2f7e48e662993e98c665f92453c631e09c98d046f78673a7cbf8b520e8957",
+      "kind": "own-words",
+      "url": "https://www.senatoraricnesbitt.com/nesbitt-lawmakers-request-secretary-of-state-authorize-independent-election-audit/",
+      "date": "2020-11-16",
+      "date_precision": "day",
+      "passage": "“We have seen a number of allegations that range from outright fraud, if true, to terrible mistakes that need to be corrected,” said Sen. Aric Nesbitt, R-Lawton. “Never in my life have I seen such dismay and a lack of trust in our elections. I call on Secretary of State Benson to help mend these wounds and give people some peace of mind about the recent election.”",
+      "note": "Sen. Aric Nesbitt, in his own press release. Direct quote in own release; headline names him among the requesters",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.033Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -980,6 +1022,32 @@
       "found": 11,
       "at": "2026-10-28T23:05:00.664Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:21:06.827Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://www.senatoraricnesbitt.com/nesbitt-lawmakers-request-secretary-of-state-authorize-independent-election-audit/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.033Z",
+      "by": "source-collector"
     }
   ]
 }

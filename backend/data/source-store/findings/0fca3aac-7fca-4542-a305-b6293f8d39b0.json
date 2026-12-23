@@ -1,6 +1,27 @@
 {
   "politician_id": "0fca3aac-7fca-4542-a305-b6293f8d39b0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "994d53fe43e5bd95e5383e509e725d993a1f50a6787b21f3b7dd9037f3349040",
+      "kind": "own-words",
+      "url": "https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "shared a photo on Facebook last year with the words, “Kamala, Trump won,” referring to Vice President Kamala Harris, who ran with Biden in their successful 2020 campaign against Trump. Perkins, who wrote “Just Saying” above the photo",
+      "note": "Mike Perkins, in a Facebook comment above a shared photo. Shared photo with own comment “Just Saying”; only those two words are their own",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -23,6 +44,19 @@
       ],
       "found": 0,
       "at": "2026-12-01T22:29:54.502Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
       "by": "source-collector"
     }
   ]

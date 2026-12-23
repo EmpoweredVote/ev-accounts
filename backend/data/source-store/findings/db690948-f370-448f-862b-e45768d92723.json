@@ -1299,7 +1299,62 @@
           "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
         }
       }
+    },
+    {
+      "id": "97226a3fee29062923d71c0ee42a546d8b7396c948a642cd4ba38a3d20f5fc2c",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2022/03/gop-pundit-wants-candidates-with-the-guts-to-say-fraud-didnt-happen-but-praises-some-who-dodge-the-question/43681/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "“No, it was not stolen in Weld County,” said Kirkmeyer. “We have a county clerk that’s Republican. Her and her team have been running elections in this county for over 17 years. I think she knows what she’s doing. Second question, was the election stolen. No. … I just want you all to know the secretary of state in this state does not run the elections. It’s county clerks, and the majority of our county clerks are Republicans. So do I trust them? Yes, I do.",
+      "note": "Barbara Kirkmeyer, answering the moderator at a party candidate forum. Direct quotation saying the 2020 election was not stolen",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.027Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2bc0a6c9d7197e53333bee639e6304d4b8d9a710178bac76bd8433926a212a5b",
+      "kind": "own-words",
+      "url": "https://coloradosun.com/2021/11/15/barbara-kirkmeyer-congress-colorado-8th-district/",
+      "date": "2021-11-15",
+      "date_precision": "day",
+      "passage": "“I believe that it was a legitimate election,” she said of last year’s contest. “I was in that election. A lot of people, not just Republicans, lost some faith in the election process and I think we have to figure out a way to build that back.”",
+      "note": "Barbara Kirkmeyer, quoted by The Colorado Sun. Direct quotation on the legitimacy of the 2020 election",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.027Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://coloradotimesrecorder.com/2022/03/gop-pundit-wants-candidates-with-the-guts-to-say-fraud-didnt-happen-but-praises-some-who-dodge-the-question/43681/",
+        "opened by script: https://coloradosun.com/2021/11/15/barbara-kirkmeyer-congress-colorado-8th-district/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T17:23:31.027Z",
+      "by": "source-collector"
+    }
+  ]
 }

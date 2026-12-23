@@ -761,6 +761,28 @@
           "sha256": "dc2c75768c1e147b62e7e7719dc8fbc27c8506b44b891bb4713e958bf686b963"
         }
       }
+    },
+    {
+      "id": "f97c16541916ec8c9976d59f48d3e4fefe7e6a0878f282fe2de19a19d4d9f01c",
+      "kind": "record",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mied.350905/gov.uscourts.mied.350905.112.3.pdf",
+      "date": "2020-11-16",
+      "date_precision": "day",
+      "passage": "The chief priority of this audit, however, should be to verify that our election law and processes were correctly administered and identify any illegality that may have taken place.",
+      "act": "signed",
+      "motion": "Signed: Letter of Michigan legislators to the Secretary of State asking for a full independent audit before certification",
+      "note": "Signed paper, dated 2020-11-16; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:21:06.825Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -802,6 +824,19 @@
       "found": 2,
       "at": "2026-10-28T22:55:46.331Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:21:06.825Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -480,6 +480,26 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "1512c223f11bce556cfbeb4e89a6c050c748a858ab31f92f71323c1fbc060ac8",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-27-candidates-on-the-issues-elections-244464/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "Joe Biden has been our president since January 20, 2021. It’s concerning that “election denying” remains the #1 issue for your readers. Every national election, and even some state governor’s races, there are voters on the losing side that challenge the elections. We always move on. Because of concerns about COVID, several states made changes to their election process outside of the legislature. In some states this led to widespread distrust in elections. This didn’t happen in KS, but Kansans asked for a review of our election processes to ensure they were secure and fair. It’s the job of elected officials to investigate these matters, and that’s what the Sheriff did. Had he ignored the concerns, the questions would have persisted. His investigation demonstrated that Kansas elections are more secure than some states that faced issues in 2020.",
+      "note": "Sean Tarwater, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -546,6 +566,19 @@
       ],
       "found": 0,
       "at": "2026-11-18T21:47:46.905Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-27-candidates-on-the-issues-elections-244464/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
       "by": "source-collector"
     }
   ]
