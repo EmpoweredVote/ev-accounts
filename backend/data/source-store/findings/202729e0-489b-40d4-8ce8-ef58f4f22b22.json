@@ -1158,6 +1158,85 @@
       }
     },
     {
+      "id": "d54b09bd80b3a2418faf626744cb53dd740a1ee2855dbb40d059af95b80c4bfc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-03",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2024-01-03): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "a63bf4bdc0d03ee61e5efefd788e1ea04181be1ab9df35d9d6d17208ce0a244a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6830",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6830-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-04-02",
+      "note": "co sponsor of US-HR-6830-2023 (cosponsor 2024-04-02): HR 6830 (118th Congress): Books Save Lives Act.",
+      "subjects": [
+        "school libraries must hold books by and about underrepresented groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6830-2023.introduced.txt",
+          "sha256": "ea6f891e5069bce45242fda15e25bf965aa524571f7cdb83e21c8f469ab1da93"
+        }
+      }
+    },
+    {
+      "id": "6486c70796e21e2b6fd2c46548720b787bf6f9d6a01bc628141d0d93a20ec93c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-06",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-06): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
       "id": "9a0b0d1c9f444d01b5ae2050fdbbd70ee6e35c864cb98b8859dfe045b2a38868",
       "kind": "own-words",
       "url": "https://balint.house.gov/issues/issue/?IssueID=14914",

@@ -1389,6 +1389,60 @@
       }
     },
     {
+      "id": "56191c841968ef8b1ca71ebe3398d64453e9c3a242b20669b5c2553cdf377144",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/688",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-688-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-27",
+      "note": "co sponsor of US-SRES-688-2026 (cosponsor 2026-04-27): SRES 688 (119th Congress): A resolution expressing support for the staff of public, school, academic, and special libraries in the United States and the essential services those libraries provide to communities, recognizing the need for funding commensurate with the broad scope of social service and community supports provided by libraries, preserving the right of all citizens of the United States to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-688-2025.is.htm",
+          "sha256": "650f4efb92f68586439875196e6fdcee8496c605ef141570c2ceeccfde921a36"
+        }
+      }
+    },
+    {
+      "id": "9d7a5629c6e093f346a1193a195464d0b197d494277b5f83cd5526ed8f9874b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-920-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-29",
+      "note": "co sponsor of US-SRES-920-2026 (cosponsor 2026-09-29): SRES 920 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
+          "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
+        }
+      }
+    },
+    {
       "id": "4a58b94575eab704edc94d9fb37ae0f8b77bf408d127eae615bfe60846f9efec",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4723",

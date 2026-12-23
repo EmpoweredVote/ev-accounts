@@ -1798,6 +1798,33 @@
       }
     },
     {
+      "id": "b7b50335b5be78fffd99b24e209fbab7ee9ddc22b56eae40268910049bb7c2f9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-08",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2024-05-08): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
       "id": "da1abda23b408769bdb8a047b32d4be27202975d05cdfe4de1c1d262114165f8",
       "kind": "record",
       "url": "https://clerk.house.gov/evs/2023/roll209.xml",

@@ -907,6 +907,33 @@
       }
     },
     {
+      "id": "49748383fe3c2117649bca4e0abec9ff7519a2549c04009870e5447beda33ec4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1307",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1307-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-02-06",
+      "note": "co sponsor of US-S-1307-2023 (cosponsor 2024-02-06): S 1307 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-S-1307-2023.introduced.txt",
+          "sha256": "0bfe8c676a16cb58d625308bc68052dec55647620a8782e5cf6103744398e065"
+        }
+      }
+    },
+    {
       "id": "0254f6cda36fd4f28afed63dbf682c158ba51808b2a97e4686fbdc649db9c99a",
       "kind": "record",
       "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3036",

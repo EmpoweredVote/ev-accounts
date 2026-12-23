@@ -1646,6 +1646,114 @@
       }
     },
     {
+      "id": "6c89e043a67b51438f3af26d09833b8330c2f5bc49f6870f4d93255411cd2b87",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2023-04-26): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "9cfd1fb43008aa5f8006b1c85f2c1d74bc35656781d6b6e40a4ab37949f678fc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-12",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2024-01-12): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "3cbfd84ef95060a745691df3bbcf8fc523f97b4123f07f3577c56fdcbab83b08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9056",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9056-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-11-18",
+      "note": "co sponsor of US-HR-9056-2022 (cosponsor 2022-11-18): HR 9056 (117th Congress): Right to Read Act of 2022.",
+      "subjects": [
+        "right to read",
+        "school libraries respect First Amendment rights",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9056-2021.introduced.txt",
+          "sha256": "d94f6c32488747a0182c5e9e3e8cfb2800d7934e96158cfec7b5d41ef5714898"
+        }
+      }
+    },
+    {
+      "id": "ac514529bcf9706e22729445bcf61019de4cc037d5fb88136efdf3f0cb723894",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1392",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1392-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-28",
+      "note": "co sponsor of US-HRES-1392-2022 (cosponsor 2022-10-28): HRES 1392 (117th Congress): Recognizing \"Banned Books Week\" and the sweeping attacks on books in the United States today, acknowledging the central role books play in promoting democratic and civil discourse, and urging recognition of the illegitimate tactics being used to ban books in K-12 classrooms, universities, prisons, and libraries.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1392-2021.ih.htm",
+          "sha256": "aa87c9db0ad4aa60607a066f0399ca2b5d69be4505c00d48b2a9b31d11801fd8"
+        }
+      }
+    },
+    {
       "id": "849b325bbcdf793ebb7353ba2aa43feab1a1a88284f81f4ba43be3f481593ff0",
       "kind": "own-words",
       "url": "https://courtney.house.gov/media-center/press-releases/zero-tolerance-policy-continues-separate-families-border-courtney-joins",

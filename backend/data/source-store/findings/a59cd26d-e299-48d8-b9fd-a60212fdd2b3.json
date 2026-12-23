@@ -1773,6 +1773,33 @@
       }
     },
     {
+      "id": "df2dc23c83df1b136cc40e06023fab8223d6221418244f4d9fbb6b2517956c36",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1392",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1392-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-04",
+      "note": "co sponsor of US-HRES-1392-2022 (cosponsor 2022-10-04): HRES 1392 (117th Congress): Recognizing \"Banned Books Week\" and the sweeping attacks on books in the United States today, acknowledging the central role books play in promoting democratic and civil discourse, and urging recognition of the illegitimate tactics being used to ban books in K-12 classrooms, universities, prisons, and libraries.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1392-2021.ih.htm",
+          "sha256": "aa87c9db0ad4aa60607a066f0399ca2b5d69be4505c00d48b2a9b31d11801fd8"
+        }
+      }
+    },
+    {
       "id": "e48da9058275a29c21dfa192e023292096d211ccbc0e5caf05d5513400a14b4e",
       "kind": "own-words",
       "url": "https://larson.house.gov/issues/immigration",

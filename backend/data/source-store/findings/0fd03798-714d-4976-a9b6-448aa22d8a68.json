@@ -1983,6 +1983,33 @@
       }
     },
     {
+      "id": "ac514529bcf9706e22729445bcf61019de4cc037d5fb88136efdf3f0cb723894",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1392",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1392-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-28",
+      "note": "co sponsor of US-HRES-1392-2022 (cosponsor 2022-10-28): HRES 1392 (117th Congress): Recognizing \"Banned Books Week\" and the sweeping attacks on books in the United States today, acknowledging the central role books play in promoting democratic and civil discourse, and urging recognition of the illegitimate tactics being used to ban books in K-12 classrooms, universities, prisons, and libraries.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1392-2021.ih.htm",
+          "sha256": "aa87c9db0ad4aa60607a066f0399ca2b5d69be4505c00d48b2a9b31d11801fd8"
+        }
+      }
+    },
+    {
       "id": "d3b5a9e80eff01306ec4b2dd35c01df4a279c1ac25bcdb27fc46fe6e8a627a34",
       "kind": "own-words",
       "url": "https://www.gallego.senate.gov/immigration-plan/",

@@ -567,6 +567,59 @@
       }
     },
     {
+      "id": "ef8b2d4b85fd3713d61e7b79945c6c23df064b17b597103dff196a3a769805f6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-09",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2025-12-09): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "4ba2af1a5c28ab6f3148f791670dea4cd809a7c948c95eba869674d2a635514f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8235",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8235-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-09",
+      "note": "co sponsor of US-HR-8235-2026 (cosponsor 2026-04-09): HR 8235 (119th Congress): Books Save Lives Act.",
+      "subjects": [
+        "school libraries must hold books by and about underrepresented groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-8235-2025.introduced.txt",
+          "sha256": "3ce4fe1352a646829a7042e7c9affe92500baf26151b56a93c39880f9ff00c53"
+        }
+      }
+    },
+    {
       "id": "76b6b664f8ad38d48feb3d3553c2b5179978784307e773b06f6efa1d1545f9a5",
       "kind": "own-words",
       "url": "https://randall.house.gov/media/press-releases/randall-speaks-detainees-tacoma-nw-ice-detention-center",

@@ -1433,6 +1433,32 @@
       }
     },
     {
+      "id": "8f889e60be1f70b542cb0ffd9c405b8c3209f6d8f667142fe8071b3ac3768001",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-07",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-12-07): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
       "id": "8bf9bda20b8c904672da6a391249ca9a847ce3df18a7681fd0ed3380aa6543fd",
       "kind": "record",
       "url": "https://clerk.house.gov/Votes/2023209",

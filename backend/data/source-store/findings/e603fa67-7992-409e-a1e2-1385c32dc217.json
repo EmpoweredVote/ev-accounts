@@ -831,6 +831,32 @@
           "sha256": "c7075b6e386282e6c3d20480652aa8b516865e2a23368c36f63b49cbcf4ce96f"
         }
       }
+    },
+    {
+      "id": "e667b8f45a4a19782126732862777dbe1c55c6883624181431847fa3f1670ebc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7661-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-03-16",
+      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-03-16): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
+          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
+        }
+      }
     }
   ],
   "searches": [

@@ -1528,6 +1528,32 @@
       }
     },
     {
+      "id": "4abd00482fe1ee3fb2ce64f938ba6b05e1b32a312861294b8b7299803f74f755",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6830",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6830-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-19",
+      "note": "co sponsor of US-HR-6830-2023 (cosponsor 2024-03-19): HR 6830 (118th Congress): Books Save Lives Act.",
+      "subjects": [
+        "school libraries must hold books by and about underrepresented groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6830-2023.introduced.txt",
+          "sha256": "ea6f891e5069bce45242fda15e25bf965aa524571f7cdb83e21c8f469ab1da93"
+        }
+      }
+    },
+    {
       "id": "e81d1194d0b77655baf5807af9720b2b7852539b505309a45d0d83b5384be74b",
       "kind": "record",
       "url": "https://www.padilla.senate.gov/?p=67105",

@@ -2802,6 +2802,32 @@
       }
     },
     {
+      "id": "71a69fb1d91102af7843bfb1f2b6282100313cf7d0a531b84cdb4ddb5eb00858",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-17",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2024-09-17): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
       "id": "b82de8190a3bb20e84bf8487eef8535a0dc7bd261e718ebb6dd7b0385afb54b9",
       "kind": "own-words",
       "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-17/html/CREC-2024-05-17-pt1-PgH3343-4.htm",

@@ -1,0 +1,52 @@
+{
+  "id": "US-S-4925-2026",
+  "scope": "federal",
+  "title": "S 4925 (119th Congress): Stop the Sexualization of Children Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/4925",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s4925is/html/BILLS-119s4925is.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "A BILL To amend the Elementary and Secondary Education Act of 1965 to prohibit the use of funds provided under such Act to develop, implement, facilitate, host, or promote any program or activity for, or to provide or promote literature or other materials to, children under the age of 18 that includes sexually oriented material, and for other purposes. 1. Short title This Act may be cited as the Stop the Sexualization of Children Act.2. Prohibiting funding for sexually oriented material Section 8526 of the Elementary and Secondary Education Act of 1965 (20 U.S.C. 7906) is amended—(1) by striking No funds under this Act may be used— and inserting the following: (a) General prohibitions No funds under this Act may be used—; and(2) by adding at the end the following:(b) Prohibiting funding for sexually oriented material (1) In general No funds under this Act may be used to develop, implement, facilitate, host, or promote any program or activity for, or to provide or promote literature or other materials to, children under the age of 18 that includes sexually oriented material, including any program, activity, literature, or material that exposes such children to nude adults, individuals who are stripping, or lewd or lascivious dancing.(2) Rule of construction Nothing in this subsection shall be construed to prohibit the use of funds under this Act for, or otherwise limit or interfere with, teaching—(A) standard science coursework, including biology, botany, zoology, microbiology, cytology, genetics, ecology, human health, or human anatomy and physiology;(B) the texts of major world religions;(C) classic works of literature; or(D) classic works of art.(3) Definitions In this subsection:(A) Classic works of art The term classic works of art means the works of art depicted, referenced, or otherwise represented in Smarthistory guide to AP Art History, volumes 1, 2, 3, 4, and 5 (2019–2020), published by Smarthistory. (B) Classic works of literature The term classic works of literature means the works of literature (including translations of such works)—(i) included in the Great Books of the Western World (second edition, 1990), published by Encyclopaedia Britannica;(ii) referenced in the article Classics Every Middle Schooler Should Read by Thomas Purifoy, Jr. and published by Compass Classroom (as such article appeared on the date of enactment of this subsection); and(iii) referenced in the article Classics Every High Schooler Should Read by Mary Pierson Purifoy and published by Compass Classroom (as such article appeared on the date of enactment of this subsection). (C) Sexually oriented material The term sexually oriented material means material that—(i) includes any depiction, description, or simulation of sexually explicit conduct (as defined in subparagraphs (A) and (B) of section 2256(2) of title 18, United States Code); or(ii) involves gender dysphoria or transgenderism..",
+  "sponsors": [
+    {
+      "name": "Jim Banks",
+      "politician_id": "023c6644-356e-4afb-925b-e20f9c32209b",
+      "role": "prime",
+      "version": "introduced 2026-06-24"
+    },
+    {
+      "name": "James Lankford",
+      "politician_id": "2b8d4b89-2d7c-4b67-a5a1-72bd7c766e1e",
+      "role": "co",
+      "version": "cosponsor 2026-06-24"
+    },
+    {
+      "name": "Tommy Tuberville",
+      "politician_id": "7affca4e-db2b-4f7e-b009-9acc6b493139",
+      "role": "co",
+      "version": "cosponsor 2026-06-24"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "education-curriculum"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+    "fetched_at": "2026-12-22T20:15:21.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-S-4925-2025.introduced.txt",
+      "sha256": "c0afea1f0d479b546ee8934d80836438cb6bb8d29013f51af3db1bdb5917fa32"
+    }
+  }
+}
