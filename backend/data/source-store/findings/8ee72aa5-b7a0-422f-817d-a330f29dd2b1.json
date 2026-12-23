@@ -116,6 +116,32 @@
           "sha256": "fc2cf32dbd88bb4b1b9266311c82ce3b8ee11febb2a878a7f7da17f1ab4578fd"
         }
       }
+    },
+    {
+      "id": "fdceeadfdfa895332ad897d69fad80d315205eecafdbb07c8cb7bfb4c35f2608",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4235",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4235-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-07-06, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4235-2023 (filed 2023-07-06, petitioner list printed on the bill): H 4235 (2023-2024 Massachusetts Regular Session): Protecting against attempts to ban, remove, or restrict library access to materials.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4235-2023.introduced.txt",
+          "sha256": "fc9613c35553440b69538a3fc38d07e900b2500211e6bfb76dc8fa67c7d70ac7"
+        }
+      }
     }
   ],
   "searches": [
