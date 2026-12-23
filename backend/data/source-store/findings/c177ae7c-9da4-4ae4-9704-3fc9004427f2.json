@@ -551,6 +551,46 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "7471d8733ee8b75a2d34e40db5866279537f76f48c6f140e9b2409b37e1b61b9",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/democracy-simply-doesnt-work",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "when the commission accepts its clerk's report of the county's election results, they should \"put on public record that [they] are not voting that the report is accurate.\"",
+      "note": "Letter to the county commission for its meeting of November 13, 2020 on the county's results, quoted by a columnist. Words outside the quotation marks are the columnist's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "065d607a9c1d3c4f6efed6bde9527553825ad6c3667894dace29674847b5a513",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/democracy-simply-doesnt-work",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "Instead, she said her \"point is not to criticize our Clerk but to point out that even when an elected official is doing their job, AB 4,\" the bill passed in the last special session to temporarily expand mail-in voting to active registered voters in Nevada, \"opened the door for election fraud.\"",
+      "note": "Same letter. AB 4 is the 2020 state law on mail ballots.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -577,6 +617,19 @@
       ],
       "found": 1,
       "at": "2026-11-21T02:56:49.933Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://thenevadaindependent.com/article/democracy-simply-doesnt-work"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:05:03.392Z",
       "by": "source-collector"
     }
   ]

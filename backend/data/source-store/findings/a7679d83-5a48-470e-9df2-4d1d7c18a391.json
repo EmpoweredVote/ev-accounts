@@ -414,6 +414,46 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "f514cf126973d977e78559a6f0cbee179c45a6a4926de7dc96e3a08c85d19107",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/freshman-orientation-senator-carrie-buck",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "Asked whether she believed that massive amounts of voter fraud caused former President Donald Trump to lose Nevada in the 2020 presidential election — something the president's campaign has claimed but that has been denied by Republican Secretary of State Barbara Cegavske and in courts around the state — Buck demurred. \"I don't know, I don't know that,\" she said. \"I mean, I just don't know. I wasn't presented with any evidence. I didn't see for myself any nefarious happenings. So I haven't been briefed on that.\"",
+      "note": "The paper asked new legislators about the 2020 election. Words outside the quotation marks are the paper's. ",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.391Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54e4cfc77c5529e58878cdb228146b99f75cfa3c616a6715f437a892b4f113b0",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/freshman-orientation-senator-carrie-buck",
+      "date": "2021-02",
+      "date_precision": "month",
+      "passage": "She said she was uneasy about the close vote margin and issues with ballots in the Clark County Commission race between Ross Miller and Stavros Anthony, but didn't outright say that fraud had or had not occurred in any races on the 2020 ballot. \"That's a really tough question because I don't know,\" she said. \"I do think that there were different things that were happening, but I don't have proof of anything, so I'm not going to be one that's going to be shouting that because I'm not an attorney with proof.\"",
+      "note": "The paper asked new legislators about the 2020 election. Words outside the quotation marks are the paper's. ",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.391Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -442,6 +482,19 @@
       ],
       "found": 1,
       "at": "2026-11-21T02:57:49.870Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://thenevadaindependent.com/article/freshman-orientation-senator-carrie-buck"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:05:03.391Z",
       "by": "source-collector"
     }
   ]

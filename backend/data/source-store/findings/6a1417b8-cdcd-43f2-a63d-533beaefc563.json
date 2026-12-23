@@ -797,6 +797,26 @@
           "sha256": "2469e921fb83da49e4252cc979f92b9b3c0437817d6db8c7dd455f8474b10911"
         }
       }
+    },
+    {
+      "id": "e28ce60160eb29478e82c8816818c2926eef15ad74df4638f3cf7dbaa19fb1ad",
+      "kind": "own-words",
+      "url": "https://www.yourvalley.net/stories/republicans-plan-to-award-trump-with-arizona-electors-blocked-in-committee,478595",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "passage": "“A lot of laws were broken with the way that rules were changed in the 11th hour before the election,” she told colleagues on the House Committee on Municipal Oversight and Elections. “So you could say it was illegally administered and there was just maladministration minimally,” Jones said of the 2020 election. “And that was also true of the 2022 election.”",
+      "note": "Spoken in a House committee, on a resolution about presidential electors. The article uses the name Rachel Jones; it is the same person.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -867,6 +887,19 @@
       "found": 1,
       "at": "2026-10-28T23:23:11.510Z",
       "by": "identity-az-2026-10-28b"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://www.yourvalley.net/stories/republicans-plan-to-award-trump-with-arizona-electors-blocked-in-committee,478595"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:05:03.392Z",
+      "by": "source-collector"
     }
   ]
 }

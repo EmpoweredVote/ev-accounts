@@ -437,6 +437,46 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "b7b8f3ed87c3730ff32083b7dbbb83c5818d59413db02b76fbdb53a6bbd1456a",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/big-lie-looms-over-nevadas-legislative-primaries",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "complained of \"potential election fraud.\" \"No one is happy!\" she added.",
+      "note": "Facebook post of December 2020, quoted in parts by a 2022 article.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0171f08734e347f8a6adf48cf3cde9116d6a3e066793a1bc40b6fa5d1713d700",
+      "kind": "own-words",
+      "url": "https://www.kunr.org/politics-and-policy/2022-07-28/big-lie-nevada-primary-candidatesuccess-could-erode-democracy",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "She posted on Facebook in December 2020 that “every Nevadan should be concerned about our election process,” and has posted “evidence” of a “1 month old child” being registered to vote.",
+      "note": "Post of December 2020, quoted in parts by a 2022 article.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -461,6 +501,20 @@
       ],
       "found": 2,
       "at": "2026-11-21T02:56:36.519Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://thenevadaindependent.com/article/big-lie-looms-over-nevadas-legislative-primaries",
+        "opened by script: https://www.kunr.org/politics-and-policy/2022-07-28/big-lie-nevada-primary-candidatesuccess-could-erode-democracy"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:05:03.392Z",
       "by": "source-collector"
     }
   ]
