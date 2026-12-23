@@ -10951,6 +10951,51 @@ ay_tamper('auto_yes_batch_write_fails_an_early_check_that_says_stop', 'batch-wri
 ay_tamper('auto_yes_batch_write_fails_a_desk_check_with_odd_lines', 'batch-write', ay_batch, 'desk-check',
           lambda t, B: json.dump({'roll_calls_compared': 3, 'member_votes_compared': 121, 'differences': 0, 'odd': ['Russo is coded twice']}, open(f'{B}/desk-check.json', 'w')),
           lambda t, B: json.load(open(f'{B}/desk-check.json'))['odd'] == ['Russo is coded twice'])
+def _ay_uncompared(t, B, topic='education-library-books', batch='va-01', **over):
+    """The fixture batch under another topic and folder name, with a desk check that compared one roll call only."""
+    c = json.load(open(f'{B}/recipe.json')); c['topic'] = topic; json.dump(c, open(f'{B}/recipe.json', 'w'))
+    d = {'roll_calls_compared': 1, 'member_votes_compared': 55, 'differences': 0, 'odd': [],
+         'uncompared_ruling': 'process.library-books-uncompared-votes', 'not_compared': 'one Senate roll call', **over}
+    json.dump({k: v for k, v in d.items() if v is not None}, open(f'{B}/desk-check.json', 'w'))
+    new = f'{os.path.dirname(B)}/{batch}'
+    if new != B: os.rename(B, new)
+    return new
+
+
+@check
+def auto_yes_lifts_the_two_roll_calls_only_for_the_batches_the_ruling_names(t):
+    """Chris Andrews, 2026-12-23: 19 library-books batches may be written with fewer than two roll calls compared. The
+    exception must reach no other batch, topic or condition."""
+    n = 0
+    def go(want, word, **k):
+        nonlocal n; n += 1; d = f'{t}/{n}'; os.makedirs(d)
+        B, env = ay_batch(d); B = _ay_uncompared(d, B, **k); p = ay('batch-write', B, env=env)
+        assert p.returncode == want and word in p.stdout, (k, p.returncode, p.stdout, p.stderr[-400:])
+        log = ay_log(B, 'batch-write')
+        if want: assert [c['name'] for c in log['conditions'] if not c['held']] == ['desk-check'], log['conditions']
+        return log
+    log = go(0, 'lifted for this batch by process.library-books-uncompared-votes')
+    assert any(f.endswith('rulings/process.library-books-uncompared-votes.md') and s != 'absent' for f, s in log['files'].items()), 'an edit of the ruling makes the log stale'
+    go(0, 'Not compared: every vote', batch='tn-01', roll_calls_compared=0, member_votes_compared=0, not_compared='every vote')
+    go(1, 'does not list the batch education-library-books/va-02', batch='va-02')
+    go(1, 'does not list the batch education-library-books/ca-01', batch='ca-01')
+    go(1, 'does not list the batch gun-policy/va-01', topic='gun-policy')
+    go(1, 'fewer than 2 roll calls', uncompared_ruling=None)
+    go(1, 'uncompared_ruling is', uncompared_ruling='process.draft-writes-free')
+    go(1, '`not_compared` must say', not_compared=' ')
+    go(1, 'must be the true count', member_votes_compared=None)
+    go(1, 'differences is 1', differences=1)
+    go(1, 'Russo is coded twice', odd=['Russo is coded twice'])
+    # the ruling's own status switches the exception off
+    sys.path.insert(0, TOOLS)
+    import importlib; a = importlib.import_module('auto_yes'); importlib.reload(a); sys.path.remove(TOOLS)
+    os.makedirs(f'{t}/off'); B, _ = ay_batch(f'{t}/off'); B = _ay_uncompared(f'{t}/off', B)
+    assert a.desk_check_ok(B) == [], a.desk_check_ok(B)
+    text = open(a.UNCOMPARED_RULING).read(); assert 'status: active' in text
+    open(f'{t}/off.md', 'w').write(text.replace('status: active', 'status: replaced')); a.UNCOMPARED_RULING = f'{t}/off.md'
+    assert any('is not active' in x for x in a.desk_check_ok(B)), a.desk_check_ok(B)
+
+
 ay_tamper('auto_yes_batch_write_fails_a_gate_high_in_the_recipe', 'batch-write', ay_batch, 'recipe-checks',
           lambda t, B: (ay_w(f'{B}/gate-output-final.txt', 'stance-gate: 3 rows · high=2 medium=0 · evidence rows=9\n'), os.utime(f'{B}/gate-output-final.txt', (1.9e9, 1.9e9))),
           lambda t, B: ay_has(f'{B}/gate-output-final.txt', 'high=2'))

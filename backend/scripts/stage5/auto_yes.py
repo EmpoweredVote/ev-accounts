@@ -34,6 +34,9 @@ batch-write
                       the files as they are, PREVIEW.md newer than gate-output-final.txt. A held person's unreadable
                       vote does not fail it (Mississippi 2026-11-18).
   desk-check          desk-check.json: >= 2 roll calls and > 0 member votes compared by eye, differences 0, odd [].
+                      Only the two minimums are lifted, and only for a batch that the active ruling
+                      process.library-books-uncompared-votes lists by name, whose desk-check.json names that ruling in
+                      `uncompared_ruling`, says in `not_compared` what was not compared, and gives the true counts.
   draft-season        <batch>/season.json says "status": "draft" (build-stance-topic-bundle.ts writes it only for a
                       non-open season; no file = an open-season bundle = fails).
   early-check-passed  <stage5>/topic-profile.json `early_check_passed` is true; else the early-check reports
@@ -104,6 +107,8 @@ USAGE = 'auto_yes.py check batch-write|batch-approve|summary-write|source-batch 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OWN_WORDS_RULING = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(HERE))),
                                 '.claude', 'skills', 'season-topic-prep', 'rulings', 'stage5.own-words-hold.md')
+UNCOMPARED = 'process.library-books-uncompared-votes'
+UNCOMPARED_RULING = os.path.join(os.path.dirname(OWN_WORDS_RULING), f'{UNCOMPARED}.md')
 SWITCH_RULING = os.path.join(_switch._REPO, _switch.RULING)
 
 
@@ -248,14 +253,34 @@ def recipe_ok(b):
     return bad
 
 
+def uncompared_allowed(b, d):
+    """(True, why) when a ruling lets this one batch be written with fewer than two roll calls compared. The ruling file
+    lists the batches as `<topic>/<batch folder>`; no other batch passes, whatever its desk-check.json says."""
+    if d.get('uncompared_ruling') != UNCOMPARED: return False, f'desk-check.json: uncompared_ruling is {d.get("uncompared_ruling")!r}, not {UNCOMPARED!r}'
+    p = watch(UNCOMPARED_RULING)
+    if not os.path.exists(p): return False, f'{UNCOMPARED} is missing'
+    t = open(p, encoding='utf-8').read()
+    fm = re.match(r'---\n(.*?)\n---\n', t, re.S)
+    if not fm or not re.search(r'^status:\s*active\s*$', fm.group(1), re.M): return False, f'{UNCOMPARED} is not active'
+    name = f'{json.loads(read(b, "recipe.json")).get("topic")}/{os.path.basename(os.path.abspath(b))}'
+    if f'`{name}`' not in re.findall(r'`[^`]*`', t[fm.end():]): return False, f'{UNCOMPARED} does not list the batch {name}'
+    if not (isinstance(d.get('not_compared'), str) and d['not_compared'].strip()): return False, 'desk-check.json: `not_compared` must say which votes were not compared'
+    for k in ('roll_calls_compared', 'member_votes_compared'):
+        if type(d.get(k)) is not int or d[k] < 0: return False, f'desk-check.json: {k} must be the true count, 0 or more'
+    return True, f'{UNCOMPARED} lists {name}'
+
+
 def desk_check_ok(b):
     bad = []
     dc = watch(os.path.join(b, 'desk-check.json'))
     if not os.path.exists(dc): bad.append('desk-check.json is missing: compare the roll calls that carry the most seats with the legislature\'s own record by eye first')
     else:
         d = json.load(open(dc))
-        if not (isinstance(d.get('roll_calls_compared'), int) and d['roll_calls_compared'] >= 2): bad.append('desk-check.json: fewer than 2 roll calls compared')
-        if not (isinstance(d.get('member_votes_compared'), int) and d['member_votes_compared'] > 0): bad.append('desk-check.json: no member vote compared')
+        lifted, why = uncompared_allowed(b, d) if 'uncompared_ruling' in d else (False, '')
+        if why and not lifted: bad.append(why)
+        if not lifted:
+            if not (isinstance(d.get('roll_calls_compared'), int) and d['roll_calls_compared'] >= 2): bad.append('desk-check.json: fewer than 2 roll calls compared')
+            if not (isinstance(d.get('member_votes_compared'), int) and d['member_votes_compared'] > 0): bad.append('desk-check.json: no member vote compared')
         if d.get('differences') != 0: bad.append(f'desk-check.json: differences is {d.get("differences")!r}, not 0')
         if not isinstance(d.get('odd'), list): bad.append('desk-check.json: `odd` must be a list (empty when nothing is odd)')
         elif d['odd']: bad.append(f'the desk found {len(d["odd"])} thing(s) to raise: ' + '; '.join(str(x)[:120] for x in d['odd'][:3]))
@@ -323,7 +348,12 @@ def c_recipe(x):
 
 def c_desk(x):
     bad = desk_check_ok(x.b)
-    return not bad, None, '; '.join(bad) or 'desk-check.json: roll calls compared by eye, 0 differences, nothing odd'
+    if bad: return False, None, '; '.join(bad)
+    d = json.load(open(os.path.join(x.b, 'desk-check.json')))
+    if 'uncompared_ruling' in d:
+        return True, None, (f'{d["roll_calls_compared"]} roll call(s) and {d["member_votes_compared"]} member vote(s) compared, 0 differences, nothing odd; '
+                            f'the two-roll-call minimum is lifted for this batch by {UNCOMPARED}. Not compared: {d["not_compared"].strip()}')
+    return True, None, 'desk-check.json: roll calls compared by eye, 0 differences, nothing odd'
 
 
 def c_draft(x):
