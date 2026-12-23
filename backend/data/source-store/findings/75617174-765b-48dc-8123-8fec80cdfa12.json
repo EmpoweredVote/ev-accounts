@@ -1,0 +1,40 @@
+{
+  "politician_id": "75617174-765b-48dc-8123-8fec80cdfa12",
+  "findings": [
+    {
+      "id": "c6c7154b6bc18209e0e57fd70b33c1933cfd7de8e7ee4f4614b35da2e9f8ba8e",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "Running unopposed in Weber County is incumbent Clerk/Auditor Ricky Hatch. He said yes, Biden won the election, and won freely and fairly.Hatch said when you analyze voter fraud claims and get into the data, “you realize that the claims so far have not been substantiated to any extent.”“It’s easy to make claims of wrongdoing and of fraud and things like that,” Hatch told The Tribune. “But the proof is in the pudding, and we haven’t seen lawsuits or evidence that provides clear evidence that there was extensive fraud.”",
+      "note": "From a survey of every county clerk candidate in Utah. The page states what it asked each of them: \"The Salt Lake Tribune reached out to clerk candidates in all of Utah’s 29 counties, and asked two questions: Did President Joe Biden win the 2020 election? And was that election free and fair?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector + script (loc/)",
+        "fetched_at": "2026-12-23T16:47:37.024Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "news survey of Utah county clerk candidates, October 2022"
+      ],
+      "places": [
+        "opened by script: https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:47:37.024Z",
+      "by": "source-collector + script (loc/)"
+    }
+  ]
+}

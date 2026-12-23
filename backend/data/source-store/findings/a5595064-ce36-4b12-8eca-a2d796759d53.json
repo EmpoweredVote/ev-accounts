@@ -69,6 +69,27 @@
       "found": 2,
       "at": "2026-11-13T01:27:26.452Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: mayors council members county officials sheriffs California Georgia Pennsylvania Arizona Biden legitimately won 2020",
+        "search: county commissioners resolution letter lawsuit canvass vote 2020 presidential result Fulton County Pima County Riverside County",
+        "search: voter guide questionnaire local candidates asked about 2020 election Biden legitimate California Arizona Georgia Pennsylvania",
+        "search: Gracey Van Der Mark Huntington Beach \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Gracey Van Der Mark Huntington Beach \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election",
+        "search: Huntington Beach council Van Der Mark election integrity 2020 election Biden fraud voter ID",
+        "opened by script: https://www.ballotready.org/people/gracey-van-der-mark",
+        "opened by script: https://voiceofoc.org/2023/08/huntington-moves-to-ask-voters-if-they-want-ballot-box-monitors-voter-ids/",
+        "opened by script: https://calmatters.org/politics/elections/2024/03/california-election-huntington-beach/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T16:47:37.014Z",
+      "by": "source-collector + script (loc/)"
     }
   ]
 }
