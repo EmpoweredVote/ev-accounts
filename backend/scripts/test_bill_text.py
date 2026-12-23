@@ -47,6 +47,26 @@ class T(unittest.TestCase):
     def plant(self, *c): self.s._t('candidates', save={'TX-SB-13': list(c)})
     def text(self, d): return self.s.read(d['marked_path'] or d['plain_path']).decode()
 
+    def test_moved_state_sites_are_asked_at_the_address_that_answers(self):
+        oh = 'https://search-prod.lis.state.oh.us/solarapi/v1/general_assembly_134/bills/hb507/EN/06/hb507_06_EN?format=pdf'
+        self.assertEqual(bt.live_url(oh), 'https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hb507/06_EN/pdf/')
+        self.assertEqual(bt.live_url('http://www.lrc.ky.gov/recorddocuments/bill/18RS/HB137/bill.pdf'), 'https://apps.legislature.ky.gov/recorddocuments/bill/18RS/HB137/bill.pdf')
+        for same in ('https://content.leg.colorado.gov/x/2024a_159_01.pdf', oh.replace('?format=pdf', ''), 'https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb137/bill.pdf'): self.assertEqual(bt.live_url(same), same)
+        with tempfile.TemporaryDirectory() as d:   # the datasets' own list must come through it
+            os.makedirs(d + '/OH-900049/OH/134th_Legislature_2021-2022/bill')
+            json.dump({'bill': {'title': 'x', 'bill_id': 1, 'session': {'session_name': 's', 'year_start': 2021, 'year_end': 2022}, 'texts': [{'type': 'Enrolled', 'state_link': oh}]}}, open(d + '/OH-900049/OH/134th_Legislature_2021-2022/bill/HB507.json', 'w'))
+            old, bt.DATASETS = bt.DATASETS, [d]
+            try: got = bt.dataset_candidates({'state': 'OH', 'kind': 'HB', 'number': '507', 'year': 2021})
+            finally: bt.DATASETS = old
+        self.assertEqual(got[0]['texts'][0]['state_link'], bt.live_url(oh))
+
+    def test_an_amendment_is_not_taken_for_the_bill(self):
+        ky = ['https://apps.legislature.ky.gov/recorddocuments/bill/18RS/SB249/bill.pdf', 'https://apps.legislature.ky.gov/recorddocuments/bill/18RS/SB249/SCA1.pdf']
+        co = ['https://content.leg.colorado.gov/sites/default/files/documents/2024A/bills/2024a_159_01.pdf', 'https://content.leg.colorado.gov/sites/default/files/2024a_sb159_s_agr_001.pdf']
+        for pair in (ky, co): self.assertEqual(bt.wanted([{'type': 'Draft', 'state_link': u} for u in pair], None)['state_link'], pair[0])
+        eng = 'https://content.leg.colorado.gov/sites/default/files/documents/2023A/bills/2023a_159_h_awn_01.pdf'   # a committee's version of the whole bill stays
+        self.assertEqual(bt.wanted([{'type': 'Draft', 'state_link': u} for u in (co[0], eng)], None)['state_link'], eng)
+
     def test_held_bill_makes_no_request(self):
         self.plant(cand('/lib')); d, how = bt.get(self.s, self.ID); self.assertEqual((how, H.hits), ('fetched', ['/lib']))
         H.hits.clear(); bt.REQUESTS.clear(); d2, how = bt.get(self.s, self.ID)
