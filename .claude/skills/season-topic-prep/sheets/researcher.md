@@ -13,6 +13,18 @@ Generated from `rulings/`. A ruling here is applied, not re-argued.
 - It changed coding results, so the codebook went to 0.5, with a small gold round on E2 cases.
 - **Date and source:** 2026-10-08, Chris Andrews, `docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`, "Evidence rules, seatability test, pilots and the open" (ruled 2026-10-08), ruling §3 of `docs/superpowers/specs/2026-10-07-season3-design.md`; in the codebook from 0.5.
 - **Scope:** every topic and level.
+### A site the person runs is their own words, even in the third person (stage5.person-run-sites)
+- **Ruling:** text on a site the person runs (their campaign site, their official office page, or a press release put
+  out by their own office) counts as their own words, even when it is written in the third person ("Jane will fight
+  for..."). They put their name to it. It must still state a position that fits an answer; praise or a job history does
+  not.
+- **Does not count:** a voter-guide profile, a party or caucus page, a group's page, a list, an encyclopedia, or a
+  reporter's account. The person's own answers to a questionnaire still count.
+- **Date and source:** 2026-12-23, Chris Andrews, answer "yes" to: "Should a campaign or official site written in the
+  third person count as the person's own words? ... I would not count voter-guide profiles." It follows Chris's words of
+  2026-12-22: evidence is a person's "own words or words they have signed their name to (press releases, campaign sites,
+  etc.) or an actual action they took".
+- **Scope:** every topic, for coding done from this date. Nobody already coded changes until they are coded again.
 ### Research inline, one politician per run (research-stances.inline-one-per-run)
 **Research inline, one politician per run** (ruling 2026-08-24, reaffirmed 2026-09-23). Never
 dispatch a sub-agent for research, for the 4a(ii) judgment pass, or for the 4e audit judgment.

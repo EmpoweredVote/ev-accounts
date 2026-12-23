@@ -723,6 +723,18 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Question:** Can a federal simple or concurrent resolution (H.Res., S.Res., H.Con.Res., S.Con.Res.) seat a chair?
 - **Ruling:** B (2026-12-11, in chat: "I'm leaning towards B", then "yes" to recording B as the answer). Yes, when it states an act on the ladder (as a statement resolution can for own words). Add them to billName and the gate (a small follow-up to PR #1724).
 - **Date and source:** 2026-12-11, Chris Andrews, proposal record-kind.federal-resolutions.
+### A site the person runs is their own words, even in the third person
+- **Ruling:** text on a site the person runs (their campaign site, their official office page, or a press release put
+  out by their own office) counts as their own words, even when it is written in the third person ("Jane will fight
+  for..."). They put their name to it. It must still state a position that fits an answer; praise or a job history does
+  not.
+- **Does not count:** a voter-guide profile, a party or caucus page, a group's page, a list, an encyclopedia, or a
+  reporter's account. The person's own answers to a questionnaire still count.
+- **Date and source:** 2026-12-23, Chris Andrews, answer "yes" to: "Should a campaign or official site written in the
+  third person count as the person's own words? ... I would not count voter-guide profiles." It follows Chris's words of
+  2026-12-22: evidence is a person's "own words or words they have signed their name to (press releases, campaign sites,
+  etc.) or an actual action they took".
+- **Scope:** every topic, for coding done from this date. Nobody already coded changes until they are coded again.
 ## Local rulings
 
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
@@ -1156,7 +1168,7 @@ brief does not point here. Rulings that name a person are kept in the local stor
   mail part only sets how a missing ID is cured, so rung 4 branch (b) is not met. Newest-record-wins applies; any
   rung-5 record still governs (F-Q2).
 ### gun-policy — only third-person findings
-- If the only on-topic findings are not the person's own words (third-person text, a summary), the outcome is `doesnt-fit` (not `no-stance`): name the attribution problem in the open_note, blank_class `wording`.
+- If the only on-topic findings are not the person's own words (someone else's account of them, a summary; a site the person runs counts as their own words, see stage5.person-run-sites), the outcome is `doesnt-fit` (not `no-stance`): name the attribution problem in the open_note, blank_class `wording`.
 ### voting-rights — W3-R23: newer own words backing a named bill
 - **Newer own words backing a named bill (W3-R23):** newer own words that back a named bill are read on that bill's
   text and govern over an older vote on another rung (an exception to "a chair-shaped record wins over a conflicting
