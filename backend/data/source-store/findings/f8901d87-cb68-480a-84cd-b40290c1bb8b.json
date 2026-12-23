@@ -959,6 +959,26 @@
           "sha256": "6bb09bacb3809c58ccf17511e2a5e06f377acc2a8136c8e47c6666be1f9a5df9"
         }
       }
+    },
+    {
+      "id": "bd8edd035c45ed2bf8a762e0cd3ab7b7d4e10825018549b0229776c47bd334ad",
+      "kind": "own-words",
+      "url": "https://urbanmilwaukee.com/2020/12/09/trump-won-state-gop-legislators-declare/",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "State Sen. Steve Nass wrote to his constituents on Tuesday, “The disputed 2020 election for President of the United States is still undecided as numerous legal challenges progress in six states including Wisconsin. The legal challenges became necessary as individual citizens came forward with credible information of potential election fraud and complaints of election officials not properly following state election laws.”",
+      "note": "Steve Nass, in a message to constituents. direct quotation of Nass's message to constituents",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.033Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -975,6 +995,19 @@
       "found": 23,
       "at": "2026-10-28T23:15:12.777Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://urbanmilwaukee.com/2020/12/09/trump-won-state-gop-legislators-declare/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.033Z",
+      "by": "source-collector"
     }
   ]
 }

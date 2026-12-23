@@ -365,6 +365,26 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "0c29ca86e3b56789c6ab80db792db8c4ef3abdbfb4f9e1d46f5318c998ed47b3",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-25-candidates-on-the-issues-elections-244466/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "Yes, President Biden won the 2020 election fair and square. Multiple courts, election officials, and even members of President Trump’s administration have confirmed the election’s legitimacy. Claims of widespread fraud have been thoroughly debunked, including the investigation in Johnson County, which only served to sow distrust in our democratic process without any evidence of wrongdoing.",
+      "note": "Rui Xu, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -431,6 +451,19 @@
       "found": 4,
       "at": "2026-11-04T19:13:24.946Z",
       "by": "identity-ks-2026-11-04"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-25-candidates-on-the-issues-elections-244466/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
+      "by": "source-collector"
     }
   ]
 }

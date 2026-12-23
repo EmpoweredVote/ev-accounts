@@ -1089,7 +1089,41 @@
           "sha256": "e71950802acdf38cf4d9beab880c26a68a184e5dec8be88b929c70f0b0b809ad"
         }
       }
+    },
+    {
+      "id": "244a95b44c838a5ff74682425c2aed92827092708d312ee31422890076553532",
+      "kind": "own-words",
+      "url": "https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+      "date": "2020-11-05",
+      "date_precision": "day",
+      "passage": "wrote on Facebook two days after the 2020 election that the country would be better served if “President Trump and the courts can stop this insane attempted coup on our Republic.”",
+      "note": "Chad Perkins, in a Facebook post. Direct quote from own Facebook post; the graphic was only shared",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
+      "by": "source-collector"
+    }
+  ]
 }

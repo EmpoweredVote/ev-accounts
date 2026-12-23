@@ -479,6 +479,66 @@
         "fetched_at": "2026-11-18T21:46:14.423Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cdc2a0e54b3b2b67f66d45e8e99073c3daedd102557a14d4adbc10e74b7f9f2f",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "The 2020 election was fair. It was not stolen. Joe Biden is our President.",
+      "note": "Jo Ella Hoye, candidate questionnaire answer. The page prints the question it sent every candidate: \"Do you believe former President Donald Trump's claim that the 2020 election was \"stolen\" from him? Are you confident in the integrity of our election system in Kansas?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.029Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a1c8c8ca5f019122442879688d326a967659307afff67121c87baf26dd56f2e1",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-17-candidates-on-the-issues-elections-244478/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "The 2020 election was not stolen. President Biden won the 2020 election fair and square.",
+      "note": "Jo Ella Hoye, candidate questionnaire answer. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.029Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "14dd9732886fc876c7931bbd51df88164f81a2e727ac11d91efd473ba6693b46",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-17-candidates-on-the-issues-elections-244478/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "It’s honestly hard for me to believe that we are still talking about this, but MAGA extremists just can’t let go.",
+      "note": "Jo Ella Hoye, candidate questionnaire answer. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.029Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -549,6 +609,20 @@
       ],
       "found": 7,
       "at": "2026-11-18T21:46:14.423Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-17-candidates-on-the-issues-elections-244478/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T17:23:31.029Z",
       "by": "source-collector"
     }
   ]

@@ -367,6 +367,26 @@
         "fetched_at": "2026-11-18T21:51:08.596Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9f7ec6b4b080709c90ba48b23cb1c7abbfbd9bcad5533a6123280a3d85f1d9a6",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-20-candidates-on-the-issues-elections-244471/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "I believe, unequivocally, that President Biden won the 2020 election, fair and square. I am so grateful to those who held the line for our democracy and appalled by those who participated in trying to upset to peaceful transition of power.",
+      "note": "Mari-Lynn Poskin, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -430,6 +450,19 @@
       ],
       "found": 1,
       "at": "2026-11-18T21:51:08.596Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-20-candidates-on-the-issues-elections-244471/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
       "by": "source-collector"
     }
   ]

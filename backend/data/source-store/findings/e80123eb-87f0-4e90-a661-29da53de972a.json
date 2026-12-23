@@ -565,6 +565,26 @@
           "sha256": "cdbac91c7a99c37e5a23df9cfd6d959c465c98dc9d8b4aff7229c800413661c8"
         }
       }
+    },
+    {
+      "id": "63c1a6007dc084b726f8e00ef92e652d9b318ad820ec5e81b7930d1704b5a2e0",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-senate-district-8-candidates-on-the-issues-elections-244405/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "Donald Trump has continued to claim the 2020 election was stolen from him. However, there is no proof to uphold those claims. All evidence shows Joe Biden won the presidential election fair and square.",
+      "note": "Cindy Holscher, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -635,6 +655,19 @@
       "found": 4,
       "at": "2026-11-04T19:13:24.949Z",
       "by": "identity-ks-2026-11-04"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-senate-district-8-candidates-on-the-issues-elections-244405/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
+      "by": "source-collector"
     }
   ]
 }

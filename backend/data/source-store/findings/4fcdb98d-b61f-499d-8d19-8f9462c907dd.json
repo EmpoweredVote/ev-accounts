@@ -487,7 +487,41 @@
           "sha256": "948a3d05a00654f1eb000d8e5d7ebb3487fa448b3b2c1c45b50363f50b5a8daa"
         }
       }
+    },
+    {
+      "id": "e244d476cdeb408de0c7dfd012631d12f83d3a32c47aa409c2bbe60720bf7253",
+      "kind": "own-words",
+      "url": "https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "“I think it’s fair and factual to say that there were inconsistencies in the vote” during the 2020 election.",
+      "note": "Sue Bernard, quoted by Beacon. Direct quotes about inconsistencies in the 2020 vote",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.032Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.032Z",
+      "by": "source-collector"
+    }
+  ]
 }

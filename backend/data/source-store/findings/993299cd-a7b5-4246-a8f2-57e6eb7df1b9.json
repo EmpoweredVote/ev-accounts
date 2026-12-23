@@ -959,7 +959,62 @@
           "sha256": "ee39f22d75ceec33c3b9a929ca576c6ef9f87e532e77b275fe713f252a203902"
         }
       }
+    },
+    {
+      "id": "7a7c4c2778519d160958b74b267fb48e25d67e840499402e72ff9e4f3718e8d0",
+      "kind": "own-words",
+      "url": "https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+      "date": "2021-01",
+      "date_precision": "month",
+      "passage": "he hoped for “a really deep look into election integrity in all the states by all the states,”",
+      "note": "Faulkingham, quoted by Maine Beacon. partial direct quotation on election integrity after the 2020 contest",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.032Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d01e8f79ca6cecf7af9f32e0da24c78ed1a7a66b7930e03ed7b682a32bec7960",
+      "kind": "own-words",
+      "url": "https://www.mdislander.com/maine-news/local-political-leaders-react-to-capitol-attack-2",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "“The thing that I hope that comes out of all this is a really deep look into election integrity in all the states by all the states,” he said.",
+      "note": "Faulkingham, quoted by the newspaper. direct quotation on election integrity; his other quotes concern only the Capitol break-in",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.032Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://patch.com/maine/augusta/meet-legislative-candidates-who-denied-or-questioned-2020-election-results",
+        "opened by script: https://www.mdislander.com/maine-news/local-political-leaders-react-to-capitol-attack-2"
+      ],
+      "found": 2,
+      "at": "2026-12-23T17:23:31.032Z",
+      "by": "source-collector"
+    }
+  ]
 }

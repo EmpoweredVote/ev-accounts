@@ -571,6 +571,26 @@
           "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
         }
       }
+    },
+    {
+      "id": "172d49e2d43dd5b2f73fc54a20ac1820127d72b42e837203ec26e2541e98b238",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/09/freedom-is-maybe-one-election-away-from-extinction-trump-supporters-rally-in-greeley/64548/",
+      "date": "2024-09-23",
+      "date_precision": "day",
+      "passage": "“Joe Biden is the President.”",
+      "note": "Scott Bright, answering a reporter after the rally. Direct quotes on the 2020 result; his \"stolen\" remark concerns the SD13 seat, not 2020",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.028Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -598,6 +618,19 @@
       ],
       "found": 0,
       "at": "2026-11-19T03:12:20.484Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://coloradotimesrecorder.com/2024/09/freedom-is-maybe-one-election-away-from-extinction-trump-supporters-rally-in-greeley/64548/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.028Z",
       "by": "source-collector"
     }
   ]

@@ -336,6 +336,26 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "20df801e3cfcb202f58eaadb2fbecaa33231ac2ed7657935158416365ec56a84",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-78-candidates-on-the-issues-elections-244433/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "Biden is our president and another president is soon to be elected. I can only speak for Kansas but I am confident we have some of the safest elections in the nation.",
+      "note": "Robyn Essex, written answer to candidate questionnaire. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.031Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -378,6 +398,19 @@
       "found": 4,
       "at": "2026-11-04T19:13:24.935Z",
       "by": "identity-ks-2026-11-04"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-78-candidates-on-the-issues-elections-244433/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:23:31.031Z",
+      "by": "source-collector"
     }
   ]
 }

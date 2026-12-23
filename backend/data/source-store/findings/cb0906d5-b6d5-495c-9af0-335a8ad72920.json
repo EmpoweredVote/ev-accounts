@@ -1478,7 +1478,43 @@
           "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
         }
       }
+    },
+    {
+      "id": "33c8489b95cb49632ec054b997369db679dc02ad423114533e4112cc58fbf240",
+      "kind": "record",
+      "url": "https://content.leg.colorado.gov/sites/default/files/2022a_sm001_signed.pdf",
+      "date": "2022-01-14",
+      "date_precision": "day",
+      "passage": "( 1) Reassert the validity of the 2020 presidential election results as legitimate and verified;",
+      "act": "sponsor",
+      "motion": "Sponsor of CO SM22-001 (2022): Urging Congress To Pass Voting Rights Legislation",
+      "note": "The measure they sponsored, dated 2022-01-14; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:21:06.822Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T17:21:06.822Z",
+      "by": "source-collector"
+    }
+  ]
 }

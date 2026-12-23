@@ -272,6 +272,66 @@
           "sha256": "94d79e6e9bf4c48efe5471404fc74d693666d58df10565f1779db42bf7327404"
         }
       }
+    },
+    {
+      "id": "0d23464512446c25bee127c98d98346f47efe6e1fe777b9738586a3e395ec67f",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "President Joe Biden is the president of the United States.",
+      "note": "Laura Williams, written candidate response. The page prints the question it sent every candidate: \"Do you believe former President Donald Trump's claim that the 2020 election was \"stolen\" from him? Are you confident in the integrity of our election system in Kansas?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.030Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2c41e6048c5ba638f87310bf02e2cd4698a1bdfb5eb65f6ac5d6b82da90a3cb2",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-30-candidates-on-the-issues-elections-244455/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "I’ve knocked on thousands of doors, and this question has never come up, but yes, I believe Joe Biden and Kamala Harris are the dually elected President and Vice President.",
+      "note": "Laura Williams, written candidate response. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.030Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3b9cbbe48501c26cace3ae4587ece3219dddf9c59b72d355c777c408f85717b3",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-30-candidates-on-the-issues-elections-244455/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "However, like I mentioned before, this is not a question that is brought up as an issue of concern when I talk to those in my district. It is time to move forward and focus on the issues that are top of mind now such as cost of living and property tax relief.",
+      "note": "Laura Williams, written candidate response. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.030Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -313,6 +373,20 @@
       "found": 4,
       "at": "2026-11-04T19:13:24.942Z",
       "by": "identity-ks-2026-11-04"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-30-candidates-on-the-issues-elections-244455/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T17:23:31.030Z",
+      "by": "source-collector"
     }
   ]
 }

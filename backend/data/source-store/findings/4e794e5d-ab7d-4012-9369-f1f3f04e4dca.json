@@ -595,6 +595,46 @@
         "fetched_at": "2026-11-18T21:49:35.537Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9a4f314400859deb13fe6fe234adba8109336416f756037c06d87cbfed1eff26",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "President Biden was duly elected. I was pleased to see that former president Trump was subpoenaed by the January 6th Committee, and hope that he will be brought to justice. Our nation needs to heal from the terrible events of that day, and the only way we can do so is by prosecuting insurrectionists to the full extent of the law.",
+      "note": "Stephanie Clayton, written candidate response. The page prints the question it sent every candidate: \"Do you believe former President Donald Trump's claim that the 2020 election was \"stolen\" from him? Are you confident in the integrity of our election system in Kansas?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.029Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "505bdbd377984eb05c0f826edf95f428da3bcd1a37f2844a4076f7c6d2ca5a7d",
+      "kind": "own-words",
+      "url": "https://johnsoncountypost.com/2024/10/15/kansas-house-district-19-candidates-on-the-issues-elections-244473/",
+      "date": "2024-10-15",
+      "date_precision": "day",
+      "passage": "Yes, I believe that President Biden won the 2020 Election fair and square.",
+      "note": "Stephanie Sawyer Clayton, written candidate response. The page prints the question it sent every candidate: \"Do you believe President Biden won the 2020 election fair and square? Do you trust and have confidence in county and state election systems?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T17:23:31.029Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -661,6 +701,20 @@
       ],
       "found": 3,
       "at": "2026-11-18T21:49:35.537Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from a lead"
+      ],
+      "places": [
+        "opened by script: https://johnsoncountypost.com/2022/10/17/kansas-house-election-integrity-184366/",
+        "opened by script: https://johnsoncountypost.com/2024/10/15/kansas-house-district-19-candidates-on-the-issues-elections-244473/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T17:23:31.029Z",
       "by": "source-collector"
     }
   ]
