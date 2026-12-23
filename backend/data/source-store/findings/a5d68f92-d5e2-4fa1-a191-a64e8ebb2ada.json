@@ -1510,8 +1510,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -1530,8 +1530,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -1550,8 +1550,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7df114dacf1bec3aee5bc6cdc26146964bbcb6db9e10f25f51eabedc1cf98fe5",
+      "kind": "own-words",
+      "url": "https://fitzpatrick.house.gov/2021/1/fitzpatrick-colleagues-introduce-concurrent-resolution-to-condemn-and-censure-president-trump",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "This concurrent resolution calls on Congress to publicly state that President Donald J. Trump has acted in a manner grossly incompatible with self-governance and the rule of law; censure and condemn President Donald J. Trump for trying to unlawfully overturn the 2020 Presidential election and violating his oath of office; and to affirm that Joseph R. Biden, Jr. was duly elected as the 46th President of the United States on November 3rd, 2020, was certified as the winner of the 2020 Presidential election by a Joint Session of Congress, and he will be lawfully sworn in to office on January 20th, 2021.",
+      "note": "More of the same source: Same House press release, attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5eaa870b7c1c85fa1e19f1eab87611296c0b7291f732d0caa4215fbadca11e11",
+      "kind": "own-words",
+      "url": "https://fitzpatrick.house.gov/2021/1/fitzpatrick-colleagues-introduce-concurrent-resolution-to-condemn-and-censure-president-trump",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "“President Trump’s attempts to undermine the outcome of the 2020 election have been unconscionable. The combination of a false information campaign coupled with inflammatory rhetoric led to the devastation that I was a personal witness to on the House Floor on January 6th.",
+      "note": "More of the same source: Same House press release, attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "30cfab75279a67753cdbcf41e44e756d0a301121ba7b9b8adcc84f9020c49be8",
+      "kind": "own-words",
+      "url": "https://fitzpatrick.house.gov/2021/1/fitzpatrick-colleagues-introduce-concurrent-resolution-to-condemn-and-censure-president-trump",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "For months, President Trump has been lying to the American people with false information, and giving his supporters false expectations. The election is over,” said Rep. Brian Fitzpatrick (PA-01). “Joe Biden will be sworn in as President of the United States on January 20th, 2021.",
+      "note": "More of the same source: Same House press release, attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     }
@@ -1573,6 +1633,23 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.256Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brian Fitzpatrick \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brian Fitzpatrick January 6 2021 electoral votes statement objection",
+        "opened: https://fitzpatrick.house.gov/2021/1/fitzpatrick-colleagues-introduce-concurrent-resolution-to-condemn-and-censure-president-trump",
+        "opened: https://levittownnow.com/2020/12/12/congressman-largely-silent-on-election-outcome/",
+        "opened: https://fitzpatrick.house.gov/2024/11/fitzpatrick-statement-on-upholding-the-rule-of-law-to-protect-election-integrity (nothing on 2020)"
+      ],
+      "found": 6,
+      "at": "2026-12-23T03:26:29.049Z",
+      "by": "source-collector"
     }
   ]
 }

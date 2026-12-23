@@ -549,8 +549,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "28aaf6a6ae1f80103efeb7dd42bfa298951519bdf11fc28888a34e50a2fa8aed",
+      "kind": "own-words",
+      "url": "https://www.rules.senate.gov/news/majority-news/ranking-member-klobuchar-statement-on-some-republicans-refusal-to-accept-election-results",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "“Joe Biden will be inaugurated on January 20th, and no publicity stunt will change that. “Every single state in America has certified its election results and that includes by Republican Secretaries of State and Governors. In Georgia, for example, the state conducted a hand audit and two recounts and the results were certified by the Republican Secretary of State. Joe Biden won. Over 80 judges, including Trump-appointed judges, have rejected lawsuits which seek to overturn the results across the country. “For a group of my Republican colleagues to claim that they want an additional federal “commission” to supersede state certifications when the votes have already been counted, recounted, litigated, and state-certified, amounts to nothing more than an attempt to subvert the will of the voters. “It is undemocratic. It is un-American. And fortunately it will be unsuccessful.",
+      "note": "More of the same source: Her statement as ranking member, published by the Senate Rules Committee. The page also has the sentence 'Joe Biden won.' She called the planned objections undemocratic.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     }
@@ -570,6 +590,21 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.229Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Amy Klobuchar January 6 2021 electoral votes statement objection Senate floor 2020 election",
+        "opened: https://www.rules.senate.gov/news/majority-news/ranking-member-klobuchar-statement-on-some-republicans-refusal-to-accept-election-results",
+        "not run: the other two required searches"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.049Z",
+      "by": "source-collector"
     }
   ]
 }

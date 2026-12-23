@@ -1839,8 +1839,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
         "method": "webfetch"
       }
     },
@@ -1859,8 +1859,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
         "method": "webfetch"
       }
     },
@@ -1881,8 +1881,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e01000beedc42c0c006bd38d92be2d3bcc9ed61de37d7c3ab4f788e64018e35",
+      "kind": "own-words",
+      "url": "https://democrats-cha.house.gov/media/press-releases/ranking-member-morelle-opening-remarks-election-markup",
+      "date": "2023-11-30",
+      "date_precision": "day",
+      "passage": "“I urge my colleagues to heed Mr. Buck’s call to restore their party’s credibility with the American public by ceasing the baseless insinuations and the constant undermining of the results of the 2020 election—knowing full well they lack any evidence of any kind of malfeasance or fraud across the country. “Indeed, the record of this Committee, as I indicated, and the hours and hours that we spent: There is no evidence of significant voter fraud in 2020. “Every witness called before us had the opportunity to present that evidence, did not do it. And all indicated that Joe Biden won the 2020 election. So this is a record that we built together and we should heed it.",
+      "note": "More of the same source: Morelle's opening remarks as ranking member, published by Committee on House Administration party. In the same remarks: 'And all indicated that Joe Biden won the 2020 election.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
         "method": "webfetch"
       }
     }
@@ -1905,6 +1925,24 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.242Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joseph Morelle \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://democrats-cha.house.gov/media/press-releases/ranking-member-morelle-opening-remarks-election-markup",
+        "opened: https://democrats-cha.house.gov/media/press-releases/morelles-statement-speaker-johnsons-inability-say-president-biden-won-2020",
+        "opened: https://democrats-cha.house.gov/media/press-releases/extreme-maga-republicans-deny-election-results-2020-committee-vote",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "not run: searches 2 and 3 (enough found)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.087Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1763,8 +1763,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.238Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
         "method": "webfetch"
       }
     },
@@ -1783,8 +1783,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.238Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "beb845f036577e2c1ffb9ec6254a6f457cd08f10bd5554df1ad9f87ae8f60fa3",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-recognizes-the-anniversary-of-january-6th-attack-gottheimers-bipartisan-electoral-count-reform-legislation-signed-into-law-to-preserve-integrity-of-elections",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "“Two years ago on this day, my colleagues and I — both Democrats and Republicans — sat side by side in the House Chamber to certify the duly elected President when lawless thugs from across the country breached the United States Capitol — the beacon of democracy for the world,” said Congressman Josh Gottheimer (NJ-5).",
+      "note": "More of the same source: Gottheimer's House press release on the January 6 anniversary; also says 'Their attempted obstruction failed, and our democracy persevered.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f6d77edc5f2401b372683d655a8310e8bc17c6a820604a126889edc37efe048",
+      "kind": "own-words",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-recognizes-the-anniversary-of-january-6th-attack-gottheimers-bipartisan-electoral-count-reform-legislation-signed-into-law-to-preserve-integrity-of-elections",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "They sought to pressure Vice President Pence to unilaterally overturn the results of the 2020 election. Their attempted obstruction failed, and our democracy persevered.",
+      "note": "More of the same source: Gottheimer's House press release on the January 6 anniversary; also says 'Their attempted obstruction failed, and our democracy persevered.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
         "method": "webfetch"
       }
     }
@@ -1889,6 +1929,23 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.238Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Gottheimer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Josh Gottheimer January 6 2021 electoral votes statement objection",
+        "opened: https://gottheimer.house.gov/posts/gottheimer-statement-on-capitol-insurgence",
+        "opened: https://gottheimer.house.gov/posts/release-gottheimer-recognizes-the-anniversary-of-january-6th-attack-gottheimers-bipartisan-electoral-count-reform-legislation-signed-into-law-to-preserve-integrity-of-elections",
+        "opened: https://www.nhpr.org/2026-10-08/a-congressman-wants-his-house-colleagues-to-pledge-to-accept-election-results (NPR story; no 2020-result quote from him; not saved)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.064Z",
+      "by": "source-collector"
     }
   ]
 }

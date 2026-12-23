@@ -573,8 +573,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
         "method": "webfetch"
       }
     },
@@ -593,8 +593,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab00a2db106ae5adc53e6782db2e3cfc8e60c70b7b327060791ad628f2b41aa7",
+      "kind": "own-words",
+      "url": "https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859",
+      "date": "2024-04-06",
+      "date_precision": "day",
+      "passage": "Do you think that Trump won the election in 2020? Hurd: I do not. I think- I have not seen evidence of fraud on a scale that would in my view change the results of the election. Event attendee: So you don’t think he won? Hurd: No. I do not.",
+      "note": "An attendee asks; the answers are his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
         "method": "webfetch"
       }
     }
@@ -649,6 +669,26 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.215Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Hurd \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Hurd January 6 2021 electoral votes statement (nothing found; not in Congress then)",
+        "opened: https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859 (twice)",
+        "search: Jeff Hurd 2020 election Biden legitimately won candidate questionnaire debate",
+        "search: Jeff Hurd Colorado 3rd District 2020 election Biden won Hurd says Trump lost",
+        "search: Jeff Hurd congressman January 6 anniversary OR certification OR Trump lost 2020",
+        "opened: https://www.coloradopolitics.com/2021/01/06/colorado-reacts-electoral-college-melee-in-d-c-rattles-rockies-delegation/ (Hurd not in it)",
+        "opened: https://coloradotimesrecorder.com/2024/04/colorado-congressional-candidate-hurd-says-trump-did-not-win-2020-election/61100/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.079Z",
+      "by": "source-collector"
     }
   ]
 }

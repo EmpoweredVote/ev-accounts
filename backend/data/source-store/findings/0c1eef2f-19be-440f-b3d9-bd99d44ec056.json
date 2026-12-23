@@ -2686,8 +2686,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
         "method": "webfetch"
       }
     },
@@ -2706,8 +2706,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "51be086c98c6b546a67dd0d39088c0138ffff285b69f569b2a8e81b1e8270c21",
+      "kind": "own-words",
+      "url": "https://www.fcnp.com/2020/11/07/rep-beyer-issues-statement-hailing-biden-harris-victory/",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "“I extend my warmest congratulations to President-Elect Joe Biden and Vice President-Elect Kamala Harris on their massive victory in the presidential election. Though it is taking time to count, they are on track for major wins in every region of the country, with more votes than any candidate in history. When he is sworn as Commander in Chief in on January 20th, 2021, Joe Biden will have a strong governing mandate. “I recognize that this election has shown we are a divided nation, but we also have grave challenges that require immediate action. The time has come for President Trump to accept his defeat, pass the torch, and ensure an orderly transition of government for the Biden Administration.",
+      "note": "More of the same source: Beyer's statement hailing the Biden-Harris victory, published by Falls Church News-Press; he urged President Trump to accept the result and allow an orderly transition.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
         "method": "webfetch"
       }
     }
@@ -2732,6 +2752,26 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.265Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Don Beyer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Don Beyer January 6 2021 statement electoral votes Biden certified",
+        "opened: https://www.fcnp.com/2020/11/07/rep-beyer-issues-statement-hailing-biden-harris-victory/",
+        "opened: https://www.arlnow.com/press-releases/beyer-statement-on-january-6th-anniversary/",
+        "search: Don Beyer 2020 election Biden won fair secure statement Texas v. Pennsylvania",
+        "search: Rep. Don Beyer statement certification electoral votes January 6 2021",
+        "opened: https://beyer.house.gov/news/documentquery.aspx?Page=109 (no January 2021 items)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/1707/don-beyer-jr/12/elections?s=date (403)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.056Z",
+      "by": "source-collector"
     }
   ]
 }

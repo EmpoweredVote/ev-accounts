@@ -1388,8 +1388,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.095Z",
         "method": "webfetch"
       }
     },
@@ -1408,8 +1408,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.095Z",
         "method": "webfetch"
       }
     },
@@ -1428,8 +1428,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.095Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "abe5e8f149377acc29a44d93d0199305d45e5066ffc18eee59c5f75bc629c417",
+      "kind": "own-words",
+      "url": "https://mace.house.gov/media/press-releases/mace-i-support-president-trump-congress-lacks-authority-overturn-electoral",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I supported Trump’s reelection and believe he should have won.Today, I will solemnly cast my vote to certify the results of the Electoral College.",
+      "note": "More of the same source: Mace's own press release (House office) explaining she would not object/would certify. Names no winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.095Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f771d2648d6f3efd7dcb9a8977d8a5dc04e473fa1ad9baf43237bc844da0d82b",
+      "kind": "own-words",
+      "url": "https://mace.house.gov/media/press-releases/mace-i-support-president-trump-congress-lacks-authority-overturn-electoral",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Is there evidence of voting irregularities and voter fraud in multiple states? Yes. We saw ballot harvesting; we saw states mass mail ballots to every name on their voter rolls, even to those who were dead or moved to another state and were registered to vote elsewhere. It appears many states also ignored their own election laws. So why aren’t these objections being leveled against every state that broke their laws and not just the ones Republicans lost? We have serious election integrity problems, even cases of voter fraud, which must be investigated, not just in the states we lost, but everywhere. However, how and why states contest their elections and select their electors to the Electoral College is not for me or any other member of Congress to decide.",
+      "note": "More of the same source: Mace's own press release (House office) explaining she would not object/would certify. Names no winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.095Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d3075b91919a6aef2e1d85dbbc12a4a99c055f7df3e99275503cfdaa04a68e40",
+      "kind": "own-words",
+      "url": "https://mace.house.gov/media/press-releases/mace-i-support-president-trump-congress-lacks-authority-overturn-electoral",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I am still open to this evidence being presented, but so far not one state has done this.",
+      "note": "More of the same source: Mace's own press release (House office) explaining she would not object/would certify. Names no winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.095Z",
         "method": "webfetch"
       }
     }
@@ -1449,6 +1509,21 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.259Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nancy Mace January 6 2021 electoral votes statement objection",
+        "opened: https://mace.house.gov/media/press-releases/mace-i-support-president-trump-congress-lacks-authority-overturn-electoral",
+        "opened: https://www.live5news.com/2021/01/04/mace-gop-objection-electoral-college-vote-we-must-respect-constitution/?outputType=amp"
+      ],
+      "found": 6,
+      "at": "2026-12-23T03:26:29.095Z",
+      "by": "source-collector"
     }
   ]
 }

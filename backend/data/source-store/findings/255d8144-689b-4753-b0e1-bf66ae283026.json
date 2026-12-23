@@ -1252,8 +1252,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
         "method": "webfetch"
       }
     },
@@ -1274,8 +1274,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
         "method": "webfetch"
       }
     },
@@ -1294,8 +1294,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
         "method": "webfetch"
       }
     },
@@ -1314,8 +1314,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
         "method": "webfetch"
       }
     },
@@ -1334,8 +1334,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7096c94594b0b8bb5839663d35f20e92c732ace0adeeec73d9acf6a008381f21",
+      "kind": "own-words",
+      "url": "https://steil.house.gov/media/columns/gop-congressional-delegation-restore-trust-in-wisconsin-s-elections",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Wisconsinites have lost trust in our election system. Whether you agree or disagree with the many claims of election fraud, the fact is there are glaring problems with our voting processes that need to be fixed. Just as Florida passed election reform in 2001 after the 2000 election controversy, Wisconsin must do the same before any future election is held.",
+      "note": "More of the same source: Joint op-ed by five House members including Steil, posted on his official site. Calls for reforms; the page text retrieved gave no statement of who won. Not a statement by Steil alone.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "19bd6ff4411320e0adea4b46a2974be6ccf7739976aed7e0c6d2ef8de66b8b1e",
+      "kind": "own-words",
+      "url": "https://steil.house.gov/media/columns/gop-congressional-delegation-restore-trust-in-wisconsin-s-elections",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "This was perhaps the Wisconsin Election Commission's (WEC) biggest failure leading up to the 2020 election. Due to WEC decisions, tens of thousands of names of individuals that had moved remained on the voter rolls. Those registrations, at the addresses from which they had moved, should have been deactivated. The state legislature and the courts cannot allow WEC to continue this conduct which creates a substantial opportunity for voter fraud.",
+      "note": "More of the same source: Joint op-ed by five House members including Steil, posted on his official site. Calls for reforms; the page text retrieved gave no statement of who won. Not a statement by Steil alone.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
         "method": "webfetch"
       }
     }
@@ -1366,6 +1406,32 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.267Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bryan Steil \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Bryan Steil January 6 2021 statement electoral votes objection Arizona Pennsylvania vote",
+        "search: Bryan Steil asked whether Biden legitimately won 2020 election interview answer",
+        "opened: https://steil.house.gov/media/columns/gop-congressional-delegation-restore-trust-in-wisconsin-s-elections",
+        "opened: https://www.wpr.org/politics/gop-congressman-reversing-2020-election-results-would-destroy-idea-american-government",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://justthenews.com/index%2Ephp/politics-policy/elections/wisconsin-gop-bryan-steil-was-not-fully-aware-2020-election-fraud-details",
+        "opened: https://townhall.com/news/rebeccadowns/2022/01/20/bryan-steil-on-election-legitimacy-claims-n2602135",
+        "opened: https://steil.house.gov/media/press-releases/steil-republicans-demand-biden-retract-false-election-fraud-claims",
+        "search: Bryan Steil Biden won 2020 election legitimate",
+        "search: Steil Joe Biden won 2020 election debate or interview",
+        "opened: https://www.wpr.org/politics/gop-congressional-reversing - Jan 4 2021, says Steil had not issued a statement",
+        "opened: https://steil.house.gov/media/press-releases/steil-republicans-demand-biden-retract-false-election-fraud-claims - no statement on the 2020 result"
+      ],
+      "found": 7,
+      "at": "2026-12-23T03:26:29.070Z",
+      "by": "source-collector"
     }
   ]
 }

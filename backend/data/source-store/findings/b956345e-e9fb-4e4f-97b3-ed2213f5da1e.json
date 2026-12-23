@@ -1904,8 +1904,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
         "method": "webfetch"
       }
     },
@@ -1924,8 +1924,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
         "method": "webfetch"
       }
     },
@@ -1946,8 +1946,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74ff673991e4acbc938cffd62911eb7858ef927d9ca8777ccdbbac6c51fab6e5",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "\"Today the Electoral College reflected the true will of the American people. It cemented what America voted for in November, positive change and a promise towards progress and healing.",
+      "note": "More of the same source: Her answer (marked Yes) to a Texas survey on accepting the Electoral College result, as printed by ABC13 from the Texas Tribune survey. Reported by a news outlet; words are hers.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
         "method": "webfetch"
       }
     }
@@ -2001,6 +2021,25 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.263Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sylvia Garcia January 6 2021 electoral votes statement Congress certify",
+        "search: Rep. Sylvia Garcia \"2020 election\" Trump lie fraud statement",
+        "opened: https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+        "opened: https://sylviagarcia.house.gov/media/press-releases/congresswoman-sylvia-garcia-issues-statement-president-elect-joe-biden-and-vice",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: separate full-name interview/debate search (budget spent on the two above plus record pages)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.082Z",
+      "by": "source-collector"
     }
   ]
 }

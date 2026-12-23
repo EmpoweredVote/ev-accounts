@@ -973,8 +973,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
         "method": "webfetch"
       }
     },
@@ -993,8 +993,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e15c452d516bec9663e02a99b20dab1a252b03002d09120d2d02a2b9638c1c9a",
+      "kind": "own-words",
+      "url": "https://www.thegatewaypundit.com/2022/02/exclusive-interview-u-s-congressional-candidate-eli-crane-rinos-az-guys-seen-fraud-know",
+      "date": "2022-02-16",
+      "date_precision": "day",
+      "passage": "I would just say do the right thing. You guys have seen the fraud. You know, it’s there. You’ve seen the True The Vote presentation. You’ve seen the results of the audit. How can anybody that is a seeker of truth put their name, their stamp of approval, or their certification on that?",
+      "note": "His answer in an interview, on a resolution to take back Arizona's 2020 result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
         "method": "webfetch"
       }
     }
@@ -1017,6 +1037,24 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.209Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Eli Crane \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Eli Crane decertify 2020 election Arizona Biden op-ed OR interview OR debate 2022",
+        "opened: https://crane.house.gov/?p=278 (nothing on 2020 result)",
+        "opened: https://www.thegatewaypundit.com/2022/02/exclusive-interview-u-s-congressional-candidate-eli-crane-rinos-az-guys-seen-fraud-know",
+        "opened: https://cronkitenews.azpbs.org/2022/10/14/us-house-district-2-eli-crane/ (no Crane statement on 2020)",
+        "not run: the January 6 2021 search and the interview/debate search as worded (Crane was not in office in January 2021; the decertify search covered 2022 campaign interviews)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.072Z",
+      "by": "source-collector"
     }
   ]
 }

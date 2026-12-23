@@ -1450,8 +1450,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.069Z",
         "method": "webfetch"
       }
     },
@@ -1470,8 +1470,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.069Z",
         "method": "webfetch"
       }
     },
@@ -1492,8 +1492,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.069Z",
         "method": "webfetch"
       }
     },
@@ -1512,8 +1512,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c1f66d4205cecb9d419111c0efe389f5eefc4072af9fbc053262a632686c968c",
+      "kind": "own-words",
+      "url": "https://www.adn.com/politics/2022/08/06/candidate-qa-us-senate-lisa-murkowski/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "passage": "Do you believe Joe Biden legitimately won the 2020 presidential election? If you believe there was fraud, where and how do you think it took place?Yes.",
+      "note": "The newspaper asks the two questions; her whole answer is \"Yes.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.069Z",
         "method": "webfetch"
       }
     }
@@ -1649,6 +1669,25 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.269Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lisa Murkowski \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Lisa Murkowski January 6 2021 electoral votes statement objection",
+        "search: Lisa Murkowski \"2020 election\" interview OR debate",
+        "opened: https://www.murkowski.senate.gov/press/release/murkowski-i-will-vote-to-affirm-the-2020-election",
+        "opened: https://www.murkowski.senate.gov/press/release/murkowski-congratulates-president-elect-biden-and-vice-president-elect-harris-on-presidential-campaign-victory",
+        "opened: https://www.adn.com/politics/2022/08/06/candidate-qa-us-senate-lisa-murkowski/",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.069Z",
+      "by": "source-collector"
     }
   ]
 }

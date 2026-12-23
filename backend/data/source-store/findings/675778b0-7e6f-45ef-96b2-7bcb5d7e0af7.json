@@ -767,8 +767,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.065Z",
         "method": "webfetch"
       }
     },
@@ -787,8 +787,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.065Z",
         "method": "webfetch"
       }
     },
@@ -807,8 +807,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.065Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b3f48b9dcdda1c893512c678320483fbc4919b9a48a3a33e0c082364af12820d",
+      "kind": "own-words",
+      "url": "https://www.nbcnews.com/news/amp/rcna154268",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "“I do not believe the election was stolen. I do believe that states created a new system, mail-in ballots, that did not have signature verification,” Scott said at a campaign event in Davenport, Iowa, in June.",
+      "note": "More of the same source: Scott's words as reported by NBC News in a 2024 article about his campaign-trail answers on certifying the 2020 result. The page date shown was inconsistent with the event date, so only the year is given. He did not say whether it was fair or who won in the page's quotes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.065Z",
         "method": "webfetch"
       }
     }
@@ -898,6 +918,25 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.259Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Scott January 6 2021 electoral votes statement objection",
+        "opened: https://www.scott.senate.gov/media-center/press-releases/senator-tim-scott-statement-on-january-6-joint-session-of-congress (twice)",
+        "search: Tim Scott Biden 2020 election legitimately won asked interview",
+        "opened: https://www.nbcnews.com/politics/2024-election/tim-scott-trump-decision-certify-president-biden-2020-election-rcna156982 (no own words on who won)",
+        "opened: https://www.nbcnews.com/news/amp/rcna154268",
+        "blocked: https://www.mediaite.com/politics/trump-vp-hopeful-tim-scott-says-he-certainly-stands-by-vote-to-certify-ex-presidents-election-loss (403)",
+        "blocked: https://businessinsider.in/... (could not connect)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.065Z",
+      "by": "source-collector"
     }
   ]
 }

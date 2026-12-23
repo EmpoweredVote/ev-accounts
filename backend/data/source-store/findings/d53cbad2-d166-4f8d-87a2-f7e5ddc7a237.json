@@ -787,8 +787,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     },
@@ -807,8 +807,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     },
@@ -827,8 +827,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "750aae06e301cd51fe8466d6bf36b6b3df9e98f30a67da80aab6ab29f36eb910",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“Today I will vote to accept the results of the December 14 Electoral College vote, which resulted in the election of Joe Biden as President. I am disappointed in the outcome of the 2020 election.",
+      "note": "More of the same source: Wicker's own press release on his official site, saying he would vote to accept the December 14 Electoral College result that elected Joe Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "908302bb1253764a2fa3181724bd656d038479c999259b267417127bb8e1eca6",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“However, our campaign lost a close election, and it is time to acknowledge that. The President’s own Attorney General, his head of election security, and a number of Trump-appointed, conservative federal judges all have found that, despite widespread allegations of fraud, there simply was not enough evidence to change the outcome of the election in any state. This is also the conclusion of every Republican Secretary of Defense from the past two decades.",
+      "note": "More of the same source: Wicker's own press release on his official site, saying he would vote to accept the December 14 Electoral College result that elected Joe Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     }
@@ -852,6 +892,25 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.230Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Roger Wicker January 6 2021 electoral votes statement objection",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result (second read for wording)",
+        "blocked: https://mississippitoday.org/2020/11/25/wicker-searches-for-voter-fraud-as-mississippi-republicans-wont-acknowledge-trump-loss/",
+        "search: Roger Wicker 2020 election Biden won fair interview January 6 anniversary",
+        "search: Wicker statement Electoral College disappointed in the outcome December 2020",
+        "opened: https://www.mississippifreepress.org/7954/rep-palazzo-backs-plot-to-overturn-election-but-sen-wicker-says-not-a-good-idea/"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.053Z",
+      "by": "source-collector"
     }
   ]
 }

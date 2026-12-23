@@ -1642,8 +1642,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
         "method": "webfetch"
       }
     },
@@ -1662,8 +1662,88 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "19869ccfcb842f20714a67e6e5de6ccf984ae52e56157874a3ff21183ad0ebcc",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/?p=896",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Our sole focus is going to be on the result of the election. We think that stands up under critical analysis.",
+      "note": "More of the same source: Same WAMC interview. Clipped mid-sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9bb83654beb8a4766ba1cd5392e7910ae8952c5ca6e6819682e73100186120bd",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/?p=896",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "In 15 days, Joe Biden is going to take the oath of office as President of the United States. And notwithstanding anything that takes place tomorrow, that position on behalf of the American electorate will prevail.",
+      "note": "More of the same source: Same WAMC interview. Clipped mid-sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ca0a37344c09589e0e9157203662ccacefccbf09ee48f2e3b39bd48f5344bf96",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/?p=896",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "And I think that President Trump lost the election, the election was conducted with the world at watch and witness, and Joe Biden won. Period.",
+      "note": "More of the same source: Same WAMC interview. Clipped mid-sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3cbc830adc2f84e9158c74c0b757b946ab6717c13b34a40f1a73369d7d7b044c",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/?p=896",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "No, I think that there are large swaths of Republican members of the House and the Senate who are going to reject this impulsive decision that was only reached within the last week or so by some members of the Republican Party to contest the election. The election is over.",
+      "note": "More of the same source: Same WAMC interview. Clipped mid-sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
         "method": "webfetch"
       }
     }
@@ -1735,6 +1815,21 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.226Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Richard Neal \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://neal.house.gov/?p=896 (twice)",
+        "not run: searches 2 and 3 (Jan 6 statement; interview/debate) — first search already surfaced the Jan 5 2021 interview"
+      ],
+      "found": 6,
+      "at": "2026-12-23T03:26:29.062Z",
+      "by": "source-collector"
     }
   ]
 }

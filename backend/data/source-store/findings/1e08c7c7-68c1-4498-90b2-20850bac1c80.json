@@ -1456,8 +1456,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
         "method": "webfetch"
       }
     },
@@ -1476,8 +1476,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c109995951a6d3ec64e4bfcbd93e0f62f6e36d92cea3b0ec4aec947407efc053",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2022/08/04/harriet-hageman-calls-2020-presidential-election-rigged-and-travesty/",
+      "date": "2022-08-04",
+      "date_precision": "day",
+      "passage": "“Absolutely the election was rigged. It was rigged to make sure that President (Donald) Trump could not get reelected,” Hageman said during the event hosted by the Natrona County Republican Women. “What happened in 2020 is a travesty. It should never happen again. We need to make sure our elections are free and fair.”",
+      "note": "More of the same source: Cowboy State Daily report of Hageman's remarks at a Casper forum. In the same report she also said the election was 'absolutely' rigged to keep Trump from being re-elected (quote truncated by fetch tool). Article paraphrases that she sees Biden as the sitting president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a9f4d2fb0d5c7acc91863492157c81c7bae54eadc99ccdb91d83876dc0cafc36",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2022/08/04/harriet-hageman-calls-2020-presidential-election-rigged-and-travesty/",
+      "date": "2022-08-04",
+      "date_precision": "day",
+      "passage": "“You need to make sure you don’t have people like (Mark) Zuckerberg, who is buying elections,” Hageman said.",
+      "note": "More of the same source: Cowboy State Daily report of Hageman's remarks at a Casper forum. In the same report she also said the election was 'absolutely' rigged to keep Trump from being re-elected (quote truncated by fetch tool). Article paraphrases that she sees Biden as the sitting president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
         "method": "webfetch"
       }
     }
@@ -1502,6 +1542,26 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.269Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Harriet Hageman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Harriet Hageman January 6 2021 electoral votes statement objection",
+        "search: Harriet Hageman \"2020 election\" interview OR debate",
+        "opened: https://cowboystatedaily.com/2022/08/04/harriet-hageman-calls-2020-presidential-election-rigged-and-travesty/",
+        "opened: https://cowboystatedaily.com/2021/09/16/hageman-wont-acknowledge-bidens-presidency-in-interview/",
+        "opened: https://hageman.house.gov/media/press-releases/congress-certifies-2024-election (no 2020 content)",
+        "blocked: https://www.aol.com/cheney-challenger-hageman-takes-firm-180539270.html (404)",
+        "note: not in Congress in Jan 2021, so no Jan 6 2021 vote found"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.063Z",
+      "by": "source-collector"
     }
   ]
 }

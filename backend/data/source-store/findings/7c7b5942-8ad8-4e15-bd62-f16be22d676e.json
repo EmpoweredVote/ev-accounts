@@ -1711,8 +1711,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
         "method": "webfetch"
       }
     },
@@ -1731,8 +1731,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ea3344274bc132c8a1cf450af6823afb7c541716411a729aeac991103b3b3c53",
+      "kind": "own-words",
+      "url": "https://castro.house.gov/media-center/press-releases/rep-castro-statement-on-one-year-anniversary-of-january-6",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Make no mistake: an attempt to overthrow the US government and decertify a clean election threatens all Americans.",
+      "note": "More of the same source: Castro's official House press release on the first anniversary of January 6; also calls the effort an attempt 'to overthrow the US government and decertify a clean election'. Quote is a partial sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b1ce73cf587e2502cb3b74e189ae9249e14e29480ab151afe3a86ee4ac60b25e",
+      "kind": "own-words",
+      "url": "https://castro.house.gov/media-center/press-releases/rep-castro-statement-on-one-year-anniversary-of-january-6",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "“Unfortunately, a vengeful Donald Trump and many Republicans have perpetuated a Big Lie about election fraud – stirring up anger, fear, and resentment in a lot of Americans. That has led to Republican-led state legislatures like Texas only exacerbating these conspiracy claims and furthering their assault on our sacred right to vote through voter suppression laws and discriminatory practices.",
+      "note": "More of the same source: Castro's official House press release on the first anniversary of January 6; also calls the effort an attempt 'to overthrow the US government and decertify a clean election'. Quote is a partial sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
         "method": "webfetch"
       }
     }
@@ -1755,6 +1795,24 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.262Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joaquin Castro January 6 2021 electoral votes statement objection",
+        "search: Joaquin Castro \"2020 election\" Trump lost Biden won interview stolen",
+        "opened: https://castro.house.gov/media-center/press-releases/rep-castro-statement-on-one-year-anniversary-of-january-6",
+        "opened: https://castro.house.gov/media-center/press-releases/congressman-castro-marks-three-years-since-january-6-2021-attack-on-the-us-capitol",
+        "opened: https://www.texastribune.org/2022/01/06/texas-congress-ted-cruz-2020-election-jan-6",
+        "did not confirm his own roll-call vote on the objections from a page I opened"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.063Z",
+      "by": "source-collector"
     }
   ]
 }

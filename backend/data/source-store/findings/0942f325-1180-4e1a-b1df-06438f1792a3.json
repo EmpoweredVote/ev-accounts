@@ -895,8 +895,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     },
@@ -915,8 +915,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     },
@@ -935,8 +935,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     },
@@ -955,8 +955,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "50447bf6f618366c8f42d65c9487c1fee893e4a909fe9e53ed8fe4378d13afd3",
+      "kind": "own-words",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-statement-on-joint-session-of-congress-",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "Washington, D.C. — Senator Tom Cotton (R-Arkansas) released the following statement on the joint session of Congress later this week: “I share the concerns of many Arkansans about irregularities in the presidential election, especially in states that rushed through election-law changes to relax standards for voting-by-mail. I also share their disappointment with the election results. I therefore support a commission to study the last election and propose reforms to protect the integrity of our elections. And after Republicans win in Georgia, the Senate should also hold more hearings on these matters. All Americans deserve to have confidence in the elections that undergird our free government.",
+      "note": "More of the same source: Same release. He also says he shares Arkansans' concern about irregularities (that sentence was too long to quote exactly).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "303e4938c6c89fc3d46fcfa7e7875d7e2f653b2a64284cc40d12d70710021466",
+      "kind": "own-words",
+      "url": "https://www.cotton.senate.gov/news/press-releases/cotton-statement-on-joint-session-of-congress-",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "If Congress purported to overturn the results of the Electoral College, it would not only exceed that power, but also establish unwise precedents.",
+      "note": "More of the same source: Same release. He also says he shares Arkansans' concern about irregularities (that sentence was too long to quote exactly).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     }
@@ -1015,6 +1055,28 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.208Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Cotton \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tom Cotton January 6 2021 electoral votes statement objection",
+        "search: Tom Cotton 2020 election interview OR debate Biden legitimately won",
+        "search: Tom Cotton Meet the Press transcript Joe Biden was elected president in 2020 unfair election",
+        "opened: https://www.cotton.senate.gov/news/press-releases/cotton-statement-on-joint-session-of-congress- (twice)",
+        "opened: https://www.nbcnews.com/politics/2024-election/gop-sen-tom-cotton-will-accept-2024-election-result-potential-vp-trump-rcna155078",
+        "opened: https://crawford.house.gov/media/in-the-news/3-state-delegates-in-dc-accept-vote-of-electors",
+        "blocked: https://www.mediaite.com/media/tv/nbcs-kristen-welker-grills-gop-senator-for-refusing-to-say-trump-lost-in-2020-do-you-just-not-want-to-say-it/ (403)",
+        "opened but nothing quotable: https://www.cotton.senate.gov/?p=9171 (Jan 6, 2021 release; sentences too long)",
+        "lead only, not opened/saved: Oct 2024 Meet the Press exchange reported by others (Cotton said Biden was elected president in 2020 and called it an unfair election in many ways); needs the NBC transcript"
+      ],
+      "found": 6,
+      "at": "2026-12-23T03:26:29.052Z",
+      "by": "source-collector"
     }
   ]
 }

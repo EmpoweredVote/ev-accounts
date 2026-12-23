@@ -1297,8 +1297,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.090Z",
         "method": "webfetch"
       }
     },
@@ -1317,8 +1317,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.090Z",
         "method": "webfetch"
       }
     },
@@ -1337,8 +1337,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.090Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d8eb0496dbc9b8b29fa96af121b26887cd809554cfe96b0abd0ccb0dddbb24a",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-delivers-floor-speech-on-anniversary-of-january-6th-insurrection",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "We have failed to stop the spread of the Big Lie and its corrosive impact on the confidence in our democracy. We know that Joe Biden beat Donald Trump in a free and fair election, and yet too many of our Republican colleagues put political convenience ahead of country and ahead of our Constitution. Too many are afraid to state the facts and tell the American people the simple truth. And because of that fundamental failure, the Big Lie has metastasized and represents a clear and present danger to the democratic process throughout the country. When the violent mob failed to overturn the election results in this chamber a year ago today, the Big Lie did not end.",
+      "note": "More of the same source: Van Hollen's one-year-anniversary Senate floor speech. In the same speech he says Joe Biden beat Donald Trump in a free and fair election (page tool gave only a truncated sentence). Published by his Senate office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.090Z",
         "method": "webfetch"
       }
     }
@@ -1441,6 +1461,24 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.226Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chris Van Hollen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Van Hollen January 6 2021 electoral votes statement objection",
+        "search: Chris Van Hollen \"2020 election\" interview OR debate",
+        "opened: https://www.vanhollen.senate.gov/news/press-releases/van-hollen-speaks-on-senate-floor-against-dangerous-and-unfounded-republican-attempts-to-block-electoral-college-vote-certification-mob-violence-at-us-capitol",
+        "opened: https://www.vanhollen.senate.gov/news/press-releases/in-senate-floor-speech-van-hollen-slams-republican-refusal-to-accept-election-results",
+        "opened: https://www.vanhollen.senate.gov/news/press-releases/van-hollen-delivers-floor-speech-on-anniversary-of-january-6th-insurrection"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.090Z",
+      "by": "source-collector"
     }
   ]
 }

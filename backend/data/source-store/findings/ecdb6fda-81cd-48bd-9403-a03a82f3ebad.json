@@ -1742,8 +1742,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.092Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c998bd7696d2c30d84ac831f4736bc0d2cb54d88ca3c2920673c1ac90a275dab",
+      "kind": "own-words",
+      "url": "https://schneider.house.gov/media/press-releases/schneider-statement-electoral-college-disruption-and-resolve-continue",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Today, from the House Chamber, I experienced the unthinkable for our democracy, as the Capitol was attacked by a radical mob who would deny a free and fair American election.",
+      "note": "More of the same source: Rep. Schneider's own press release on his office site, Jan 6 2021. Same statement says the Capitol was attacked by a mob that would deny a free and fair American election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.092Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b4a3b3d91ab8248cb6cb52366ea10e72638592a0248cf52a6a9dfe3de59aeba",
+      "kind": "own-words",
+      "url": "https://schneider.house.gov/media/press-releases/schneider-statement-electoral-college-disruption-and-resolve-continue",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Tonight, my colleagues and I are prepared to return to the Capitol and continue the work to count the electoral votes, making Joe Biden our 46th President.",
+      "note": "More of the same source: Rep. Schneider's own press release on his office site, Jan 6 2021. Same statement says the Capitol was attacked by a mob that would deny a free and fair American election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.092Z",
         "method": "webfetch"
       }
     }
@@ -1765,6 +1805,23 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.221Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brad Schneider \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brad Schneider \"2020 election\" interview OR debate",
+        "opened: https://schneider.house.gov/media/press-releases/schneider-statement-electoral-college-disruption-and-resolve-continue",
+        "opened: https://new.patch.com/illinois/across-il/electoral-college-count-how-ils-congressional-delegation-voted",
+        "blocked: https://clerk.house.gov/evs/2021/roll010 (503)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.092Z",
+      "by": "source-collector"
     }
   ]
 }

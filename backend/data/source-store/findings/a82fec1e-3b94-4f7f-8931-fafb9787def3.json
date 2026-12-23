@@ -110,13 +110,13 @@
       }
     },
     {
-      "id": "f8e231c394f96bba24cd4cd693efa5d48c60cfe2219bca53d3ca853b1e7b53fe",
+      "id": "216e9ec7b208c5035a3d49aaeee611b2e0c8d74260d2562c59d79f9599295ede",
       "kind": "own-words",
-      "url": "https://www.pbs.org/newshour/live-update/pro-trump-mob-breaches-u-s-capitol/sen-lindsey-graham-it-is-over",
-      "date": "2021-01-06",
+      "url": "https://wjla.com/news/nation-world/senator-darline-graham-embraces-president-trumps-talking-points-2020-election-save-america-act-fraud-as-primary-runoff-ends",
+      "date": "2026-08-24",
       "date_precision": "day",
-      "passage": "\"Joe Biden and Kamala Harris are lawfully elected and will become the president and vice president of the United States on January the 20th.\"",
-      "note": "Senate floor remarks on the night of Jan 6, 2021, as published by PBS NewsHour; says Biden won and is lawfully elected. Identity caveat: file name field says Darline Graham; remarks are by Sen. Lindsey Graham of SC.",
+      "passage": "Asked during a Monday press conference whether Trump lost the 2020 election—he did but insists he won—Graham answered with one of the president’s classic claims. “I think our election system is broken,” she said. “That’s why it’s so important that we get the SAVE America Act passed.”",
+      "note": "Her quoted answer at a press conference when asked whether Trump lost the 2020 election. The first sentence is the reporter's; only the words in quote marks are hers.",
       "subjects": [
         "the result of the 2020 presidential election"
       ],
@@ -124,48 +124,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.258Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "24ca50a146040186c827e6a417443305fb51f29cb47eaa67f81ce12f7f141c11",
-      "kind": "own-words",
-      "url": "https://ca.finance.yahoo.com/news/lindsey-graham-i-accept-the-results-of-the-election-110606122.html",
-      "date": "2021-05-18",
-      "date_precision": "day",
-      "passage": "I Accept The Results Of The Election' Oops, something went wrong Skip to navigation Skip to main content Skip to right column News Finance Sports More News Today's news Canada Politics World U.S.",
-      "note": "Graham's words as reported by Yahoo Finance (news article, quoting him), May 2021; also said '2020 is over for me,'. Identity caveat as above.",
-      "subjects": [
-        "the result of the 2020 presidential election"
-      ],
-      "topic_keys": [
-        "2020-election"
-      ],
-      "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.258Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "fef1e7bb4cd2f5bf1cb56c648767d8909c16a1e4a1c05daaa7c02f7afed44515",
-      "kind": "own-words",
-      "url": "https://www.rev.com/transcripts/lindsey-graham-speech-transcript-january-6-says-biden-is-lawfully-elected",
-      "date": "2021-01-06",
-      "date_precision": "day",
-      "passage": "He won. He's the legitimate President of the United States.",
-      "note": "Senate floor speech on Jan 6, 2021, transcript published by Rev. The listing says 'Darline Graham, Senator SC' but the pages concern Lindsey Graham, the SC senator; the name on the list may be wrong, please check. In the same speech he gave court rulings as his reason for accepting the result.",
-      "subjects": [
-        "the result of the 2020 presidential election"
-      ],
-      "topic_keys": [
-        "2020-election"
-      ],
-      "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.258Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:29:29.385Z",
         "method": "webfetch"
       }
     }
@@ -206,18 +166,14 @@
         "the result of the 2020 presidential election"
       ],
       "places": [
-        "search: Lindsey Graham \"2020 election\" Biden won OR stolen OR fraud (listing says 'Darline Graham', Senator SC; the sitting SC senator is Lindsey Graham, so I searched under that name. Name mismatch flagged: please confirm identity)",
-        "search: Lindsey Graham January 6 2021 electoral votes statement objection",
-        "opened: https://www.foxnews.com/politics/lindsey-graham-calls-biden-lawfully-elected-enough-is-enough",
-        "opened: https://www.pbs.org/newshour/live-update/pro-trump-mob-breaches-u-s-capitol/sen-lindsey-graham-it-is-over",
-        "opened: https://ca.finance.yahoo.com/news/lindsey-graham-i-accept-the-results-of-the-election-110606122.html",
-        "search: Lindsey Graham \"Biden won\" 2020 election fair statement",
-        "opened: https://www.nbcboston.com/news/national-international/lindsey-graham-biden-harris-are-legitimate-winners-of-election/2274058/?amp=1 (headline only, no body)",
-        "opened: https://www.rev.com/transcripts/lindsey-graham-speech-transcript-january-6-says-biden-is-lawfully-elected"
+        "search: Darline Graham \"2020 election\" won OR stolen OR fraud",
+        "search: Darline Graham interview asked who won 2020 election",
+        "opened: https://wjla.com/news/nation-world/senator-darline-graham-embraces-president-trumps-talking-points-2020-election-save-america-act-fraud-as-primary-runoff-ends",
+        "opened: https://mediaite.com/media/tv/darline-graham-refuses-to-say-whether-she-wouldve-certified-2020-election-like-her-brother (page did not load for us)"
       ],
-      "found": 3,
-      "at": "2026-12-22T23:50:45.258Z",
-      "by": "claude-sonnet-search"
+      "found": 1,
+      "at": "2026-12-23T03:29:29.385Z",
+      "by": "source-collector"
     }
   ]
 }

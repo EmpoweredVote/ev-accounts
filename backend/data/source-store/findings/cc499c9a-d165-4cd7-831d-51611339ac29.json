@@ -1695,8 +1695,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
         "method": "webfetch"
       }
     },
@@ -1715,8 +1715,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8e2d058586499225d7188d2fa513e7623f8cd71b1a670f2866a6512ca28edfe0",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/press-releases/scott-statement-insurrection-united-states-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Last November, the people of our country spoke loudly and clearly and elected Joe Biden and Kamala Harris to serve as our next President and Vice President, respectively. Those results were certified by Democratic and Republican election officials all across the country. Now tonight, the Congress of the United States will count the certified votes of the Electoral College pursuant to the Constitution. We will not be intimidated from doing our constitutional duty and affirming the will of the People.\"",
+      "note": "More of the same source: Scott's own press release (house.gov) on Jan 6, 2021. It names Biden and Harris as winners and says Congress would count the certified electoral votes; also 'We will not be intimidated from doing our constitutional duty and affirming the will of the People.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
         "method": "webfetch"
       }
     }
@@ -1809,6 +1829,21 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.265Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bobby Scott \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://bobbyscott.house.gov/media-center/press-releases/scott-statement-2020-election-results",
+        "opened: https://bobbyscott.house.gov/media-center/press-releases/scott-statement-insurrection-united-states-capitol"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.091Z",
+      "by": "source-collector"
     }
   ]
 }

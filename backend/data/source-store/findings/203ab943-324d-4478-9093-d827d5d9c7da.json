@@ -2020,8 +2020,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.065Z",
         "method": "webfetch"
       }
     },
@@ -2040,8 +2040,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.065Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "25da3a233a37d49bbd7ac69f0575b5de6ee2be77f4c2db9b210872a1063d6a18",
+      "kind": "own-words",
+      "url": "https://waters.house.gov/media-center/press-releases/waters-slams-126-house-republicans-signing-amicus-brief-attempt-overturn",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "\"To see 126 Members of Congress, sign onto an amicus brief backing a lawsuit from Texas to the Supreme Court for the purpose of overturning election results in key states like Pennsylvania, Michigan, Wisconsin, and Georgia, hurts. Their actions are an affront of the greatest degree to our democracy, and quite frankly disgusting. While these Members continue to peddle and promote disinformation about \"wide-spread\" voter fraud, which never happened in the first place, the cuts in our democracy are getting deeper and more painful.\"From the beginning of this election, with lawsuits aiming to stop drive-through voting and mail-in voting, it was clear that Trump and Republicans would do everything in their power to suppress the vote. Now, the numbers have been tallied, the count is in, and the numbers are clear: Trump lost.\"In the state of Georgia, which is led by Republicans, the election results in favor of President-Elect Joe Biden and Vice President-Elect Kamala Harris have been certified not once, not twice, but three times. In the state of Wisconsin, Trump paid for a partial recount of the two largest counties, which by no coincidence also contain the largest percentages of people of color in the state, in an attempt to discount their votes.",
+      "note": "More of the same source: Press release from Waters's House office on the amicus brief signed by 126 House members; she says Trump lost.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.065Z",
         "method": "webfetch"
       }
     }
@@ -2064,6 +2084,24 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.212Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maxine Waters \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Maxine Waters January 6 2021 electoral votes statement objection",
+        "search: Maxine Waters \"2020 election\" interview OR debate",
+        "opened: https://waters.house.gov/media-center/press-releases/rep-waters-slams-republican-attempts-subvert-american-democracy-says-joe",
+        "opened: https://waters.house.gov/media-center/press-releases/waters-slams-126-house-republicans-signing-amicus-brief-attempt-overturn",
+        "note: search results showed a 2017 objection by Waters to the 2016 count; no 2021 objection by her found; not saved"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.065Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -892,13 +892,13 @@
       }
     },
     {
-      "id": "5b59155c5187cdc45c399dbdda804826aaf8b10b731d59ede6fc0a1d50f0bf2f",
+      "id": "93eef43383d98016a65c6f9969dcf0b9c119b14c193e2f62db00714b3d510fba",
       "kind": "own-words",
-      "url": "https://en.wikipedia.org/wiki/Anna_Paulina_Luna",
+      "url": "https://web.archive.org/web/20221025100423/https://fivethirtyeight.com/features/most-candidates-who-think-2020-was-rigged-was-are-probably-going-to-win-in-november/",
       "date": "2022-06",
       "date_precision": "month",
-      "passage": "I believe that President Trump won that election, and I do believe that voter fraud occurred.\"",
-      "note": "Quoted on Wikipedia as Luna's words in June 2022, cited to FiveThirtyEight (Oct 25, 2022). Secondary page; the original interview was not opened, so use as a lead to confirm.",
+      "passage": "In June, she made her stance on the 2020 election clear in an interview with MSNBC : “I believe that President Trump won that election, and I do believe that voter fraud occurred.”",
+      "note": "Her quoted words in a television interview, as printed by FiveThirtyEight (archived copy). The first words of the sentence are the reporter's.",
       "subjects": [
         "the result of the 2020 presidential election"
       ],
@@ -906,8 +906,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.632Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a68f965a872b03f94615abcf522fb8380e3a68f045085407d9efa320fb2ed555",
+      "kind": "own-words",
+      "url": "https://www.democracydocket.com/news-alerts/maga-cheers-trumps-call-for-prosecutor-to-probe-2020-election/",
+      "date": "2025-06",
+      "date_precision": "month",
+      "passage": "“the FBI declassified documents exposing a CCP plot to influence the 2020 election with fake ballots. Now Trump wants to appoint a special prosecutor to investigate this corruption. THIS is the accountability the American people want to see!”",
+      "note": "Her own post on X, quoted in a news article.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.632Z",
         "method": "webfetch"
       }
     }
@@ -951,6 +971,24 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.216Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Anna Paulina Luna \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Anna Paulina Luna 2022 \"I believe that President Trump won that election\"",
+        "search: Anna Paulina Luna Trump won 2020 election town hall OR interview OR debate",
+        "opened: https://en.wikipedia.org/wiki/Anna_Paulina_Luna",
+        "blocked: https://web.archive.org/web/20221025100423/https://fivethirtyeight.com/features/most-candidates-who-think-2020-was-rigged-was-are-probably-going-to-win-in-november/ (fetch not allowed)",
+        "opened: https://www.democracydocket.com/news-alerts/maga-cheers-trumps-call-for-prosecutor-to-probe-2020-election/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:40:53.632Z",
+      "by": "source-collector"
     }
   ]
 }

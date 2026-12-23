@@ -714,8 +714,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.635Z",
         "method": "webfetch"
       }
     },
@@ -734,8 +734,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.635Z",
         "method": "webfetch"
       }
     },
@@ -754,8 +754,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.635Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2574f68f68a8147f47c485369ef1c5c426f2cad72dc617e42fe15ac9d5719bcc",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/sen-rick-scott-objected-pennsylvania-193117957.html",
+      "date": "2021-02-28",
+      "date_precision": "day",
+      "passage": "\"Fox News Sunday\" host Chris Wallace asked Scott directly: \"Did Joe Biden win this election fair and square?\"\"Absolutely,\" Scott replied. \"Joe Biden is the president. We went through the constitutional process. Joe Biden won the election.\"",
+      "note": "The host asks the question; the quoted answer is his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.635Z",
         "method": "webfetch"
       }
     }
@@ -832,6 +852,28 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.218Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rick Scott \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rick Scott January 6 2021 electoral votes statement objection",
+        "search: Rick Scott Newsmax lot of fraud December 2020",
+        "page opened: https://www.rickscott.senate.gov/2021/1/sen-rick-scott-fights-defend-free-and-fair-elections (blocked: 404)",
+        "page opened: https://www.fox35orlando.com/news/sen-rick-scott-it-would-be-prudent-for-congress-to-object-to-pennsylvanias-electors",
+        "page opened: https://www.yahoo.com/news/sen-rick-scott-objected-pennsylvania-193117957.html",
+        "page opened: https://www.motherjones.com/politics/2022/05/rick-scott-admits-biden-won-2020-election/",
+        "page opened: https://www.theepochtimes.com/us/sen-rick-scott-says-well-see-about-objecting-to-electoral-college-votes-on-jan-6-3622638",
+        "blocked: https://www.axios.com/local/tampa-bay/2024/08/23/rick-scott-dials-up-election-denialism (403)",
+        "blocked: https://floridapolitics.com/archives/385855-rick-scott-says-donald-trumps-fate-subject-to-electoral-college-decision (402)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:40:53.635Z",
+      "by": "source-collector"
     }
   ]
 }

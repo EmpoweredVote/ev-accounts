@@ -4168,8 +4168,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.078Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fd9209540d17cbd3ed1156e04ab22e417544d67cb694efa4f5e04c35f8f4a265",
+      "kind": "own-words",
+      "url": "https://huffman.house.gov/media-center/press-releases/huffman-statement-on-anniversary-of-the-january-6-insurrection-at-the-capitol",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "While some might want to rewrite history, the truth is a violent mob of insurrectionists breached the Capitol in an attempt to block the certification of a free and fair election.",
+      "note": "More of the same source: Huffman's own press release on his House site, on the first anniversary of Jan 6. Describes the 2020 election as affirmed by officials and courts. It also calls it a \"free and fair election\" (\"in an attempt to block the certification of a free and fair election\") and says Trump suffered an \"overwhelming defeat in the election\". All three quotes are clipped by the page reader.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.078Z",
         "method": "webfetch"
       }
     }
@@ -4190,6 +4210,22 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.211Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jared Huffman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jared Huffman January 6 2021 electoral votes statement Biden won election Trump lies",
+        "https://huffman.house.gov/media-center/press-releases/huffman-statement-on-anniversary-of-the-january-6-insurrection-at-the-capitol",
+        "https://huffman.house.gov/media-center/in-the-news/cnn-newsroom-interview-with-rep-jared-huffman-d-ca (opened; nothing on the result)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.078Z",
+      "by": "source-collector"
     }
   ]
 }

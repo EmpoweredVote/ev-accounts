@@ -636,8 +636,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     },
@@ -656,8 +656,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     },
@@ -676,8 +676,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d8cdde739d11f11474e0651c7227676f9b4bbb772ae5c91ef8ed56a778a7636a",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/news/tammy-baldwin-cavalier-johnson-milwaukee-votes-elections",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "“Discrepancies have been extremely minor in our state, so our elections are safe. They are secure, and there’s really no evidence to the contrary,” Baldwin said at the press event with Milwaukee Mayor Cavalier Johnson and Milwaukee’s elections chief, Paulina Gutiérrez.",
+      "note": "More of the same source: Baldwin, as reported by Wisconsin Public Radio (Anya van Wagtendonk). Same article: 'There was a nonpartisan audit that confirmed that there was no widespread fraud in the state of Wisconsin.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0ffc98ece6c08dc54e5144d1a53dd1166cd6135ce1f933ae3c1918d855a8fce4",
+      "kind": "own-words",
+      "url": "https://www.wpr.org/news/tammy-baldwin-cavalier-johnson-milwaukee-votes-elections",
+      "date": "2026-07-31",
+      "date_precision": "day",
+      "passage": "“Joe Biden won Wisconsin in 2020, and that is indisputable. Milwaukee County had a recount. There was a nonpartisan audit that confirmed that there was no widespread fraud in the state of Wisconsin. But Trump is now reheating those lies,” she said.",
+      "note": "More of the same source: Baldwin, as reported by Wisconsin Public Radio (Anya van Wagtendonk). Same article: 'There was a nonpartisan audit that confirmed that there was no widespread fraud in the state of Wisconsin.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     }
@@ -753,6 +793,26 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.268Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tammy Baldwin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tammy Baldwin \"Joe Biden won Wisconsin\" statement",
+        "search: Tammy Baldwin statement Congress certifies Biden victory January 7 2021",
+        "opened: https://urbanmilwaukee.com/2021/01/06/sen-baldwin-its-disgraceful/",
+        "opened: https://politifact.com/factchecks/2020/nov/17/tammy-baldwin/yes-department-homeland-security-declared-nov-3-el/",
+        "opened: https://www.baldwin.senate.gov/news/press-releases/senator-baldwin-votes-for-electoral-count-reform-and-presidential-transition-improvement-act-to-safeguard-presidential-elections",
+        "opened: https://www.wpr.org/news/tammy-baldwin-cavalier-johnson-milwaukee-votes-elections",
+        "opened: https://www.wispolitics.com/2021/dc-wrap-tiffany-fitzgerald-oppose-electoral-votes-as-congress-finalizes-bidens-win-in-bipartisan-vote/"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.089Z",
+      "by": "source-collector"
     }
   ]
 }

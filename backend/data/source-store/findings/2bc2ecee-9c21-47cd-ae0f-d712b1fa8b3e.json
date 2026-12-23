@@ -2322,8 +2322,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "639c916abf7264888746037289aafb216a0d236039d43a411a07cfc430c4d7c4",
+      "kind": "own-words",
+      "url": "https://chuygarcia.house.gov/media/press-releases/congressman-garcias-statement-election-president-elect-joe-biden-and-vice",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "President-elect Joseph R. Biden's decisive victory in both the electoral college and the popular vote represents a powerful mandate for unity and honesty in American politics. Today, the overwhelming majority of Americans with the highest turnout in history, voted for positive change and empathy over the politics of hate and division.",
+      "note": "More of the same source: From García's own House press release on the Biden-Harris election. It speaks of the Biden-Harris win as a victory; the page tool could only return short sentences, so the longer sentences about a mandate were not copied. Published by his office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2dbf1a85383766cc703b2796c08a2c35214bafd32c348f810b7d7bdbfcac987",
+      "kind": "own-words",
+      "url": "https://chuygarcia.house.gov/media/press-releases/congressman-garcias-statement-election-president-elect-joe-biden-and-vice",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Vice President Biden and Senator Harris won with an enthusiastic, diverse coalition of voters in which Latinos, especially young Latinos, played a critical role in key races including Pennsylvania, Wisconsin, Michigan, Georgia, Nevada, Arizona, Virginia, and Nebraska's 2nd District.",
+      "note": "More of the same source: From García's own House press release on the Biden-Harris election. It speaks of the Biden-Harris win as a victory; the page tool could only return short sentences, so the longer sentences about a mandate were not copied. Published by his office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e1b588f912e4ff19df713e23332cb79772c658e7204c49688357b345bc3d56d4",
+      "kind": "own-words",
+      "url": "https://chuygarcia.house.gov/media/press-releases/congressman-garcias-statement-election-president-elect-joe-biden-and-vice",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "African American voters, especially Black women, helped deliver this victory. Communities of color continue to be the backbone of the Democratic party and have once again delivered key wins in decisive states across the nation.",
+      "note": "More of the same source: From García's own House press release on the Biden-Harris election. It speaks of the Biden-Harris win as a victory; the page tool could only return short sentences, so the longer sentences about a mandate were not copied. Published by his office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
         "method": "webfetch"
       }
     }
@@ -2348,6 +2408,26 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.221Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chuy García \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcias-statement-election-president-elect-joe-biden-and-vice",
+        "not run: separate January 6 statement search and interview/debate search (search budget used on others; only one search run for this person)",
+        "search: Chuy García statement January 6 anniversary 2020 election Trump lies",
+        "search: Chuy García Biden won election free and fair 2020",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcia-condemns-trump-s-ongoing-election-subversion (2026 matter)",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcia-s-statement-on-the-second-anniversary-of-the-attack-on-the-us-capitol",
+        "opened: https://chuygarcia.house.gov/media/press-releases/congressman-garcia-participates-in-election-certification-process (2025 matter)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.047Z",
+      "by": "source-collector"
     }
   ]
 }
