@@ -76,7 +76,7 @@ python3 -I scripts/stage5/run_state.py --profile $P --state xx --round <name> --
 python3 -I scripts/stage5/bill_table.py affected <table> <late bill ids…> --ids <ids file> --out <file>   # who a late bill moves
 python3 -I scripts/stage5/rule_impact.py check --stage5 <stage5> --changes <tsv> --sides <profile sides> --out <run.json> --log <log.tsv>   # before ANY rung change: reference/rule-impact.md
 python3 -I scripts/stage5/rule_impact.py unsupported --stage5 <stage5> --sides <profile sides>   # after the re-code, and before a topic opens: placements left with no support
-python3 -I scripts/stage5/two_chambers.py --findings data/source-store/findings   # after votes are loaded, and before summaries: a person in both chambers on one day holds a namesake's votes. Remove those votes, add a data-error row, and check the member id map for two LegiScan ids matched by name
+python3 -I scripts/stage5/two_chambers.py --findings data/source-store/findings   # on the staging store before each merge, and again before summaries: a person in both chambers on one day holds a namesake's votes. Remove those votes (move one only when the chamber list has exactly one person of that surname), add a data-error row, and check the member id map for two LegiScan ids matched by name
 ```
 
 ## One-person cases never stop a run
