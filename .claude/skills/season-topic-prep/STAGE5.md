@@ -1019,6 +1019,9 @@ so the words it deletes are there too. Three more rules from library books (2026
   says "co-sponsored" of a bill whose cited findings show only a vote, or "voted" of one with only a sponsorship. It
   refuses only clear cases; a part that makes two separate claims is left to the checker. Over the 163 distinct drafts
   of the first gun-policy batches it refused 2 people's drafts, both real errors, and no sound one.
+- **He, she, his and her are refused at step 3** (`pronounProblems` in `stage5Summary.ts`, 2026-12-23), outside a
+  quotation. Nobody's pronouns are on file, so a summary uses the surname or "they". The writer template's own examples
+  said "he" and "she", and 360 saved gun-policy summaries repeated it. A changed text needs its two checks again.
 - **A bill named only by its subject, and a gated vote called a position, are checked by the lint**
   (`gateAndSubjectProblems` in `stage5Summary.ts`, 2026-12-01). Step 3 refuses a part that cites a vote or sponsorship
   and names the bill only as "a bill relating to firearms", "a gun bill" or the like, where nothing after it says what

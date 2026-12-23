@@ -26,7 +26,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Finding } from '../lib/sourceStore.js';
 import { Stage5CodeSchema } from '../lib/stage5Code.js';
-import { SummaryDraftSchema, buildSummary, lintSummary, type SummaryDraft } from '../lib/stage5Summary.js';
+import { SummaryDraftSchema, buildSummary, lintSummary, pronounProblems, type SummaryDraft } from '../lib/stage5Summary.js';
 import { STORE, instrumentIndex, instrumentTexts, parseArgs, readPersonFindings } from './coder-io.js';
 import { billTextWithReading, checkerPrompt, readBillSubjects } from './summary-inputs.js';
 
@@ -120,7 +120,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
       if (!code.success) { refuse(file, draft, ['code file unreadable: does not match the code schema']); continue; }
       const codeRecord = readCodeRecord(codePath);
       if ('error' in codeRecord) { refuse(file, draft, [`code file unreadable: ${codeRecord.error}`]); continue; }
-      const problems = lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText });
+      const problems = [...lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText }), ...pronounProblems(draft)];
       if (problems.length) { refuse(file, draft, problems); continue; }
       const built = buildSummary(draft, findings);
       if (rewrite && clean.has(draft.politician_id)) replaced.push(draft.politician_id);
