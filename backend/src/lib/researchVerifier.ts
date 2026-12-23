@@ -256,7 +256,8 @@ export const COMMON_LAST_NAMES: ReadonlySet<string> = new Set([
 // spelling. Without the spaced forms the common-surname fallback cannot fire for
 // a city councillor, which is the whole municipal cohort — "Council member Renee
 // Johnson" failed this test while "Councilmember" would have passed.
-const TITLE_PATTERN = /\b(sen|sen\.|senator|rep|rep\.|representative|gov|gov\.|governor|pres|pres\.|president|mayor|councilor|councilman|councilwoman|councilmember|council member|city council member|commissioner|county commissioner|alderman|alderwoman|alderperson|supervisor|trustee|selectman|delegate|asm|asm\.|assemblymember|judge|justice|chief|sheriff|hon|hon\.|honorable)\b/;
+// `rescom` is congress.gov's title for Puerto Rico's Resident Commissioner: "Rescom. Hernández, Pablo Jose [PR-At Large]".
+const TITLE_PATTERN = /\b(rescom|sen|sen\.|senator|rep|rep\.|representative|gov|gov\.|governor|pres|pres\.|president|mayor|councilor|councilman|councilwoman|councilmember|council member|city council member|commissioner|county commissioner|alderman|alderwoman|alderperson|supervisor|trustee|selectman|delegate|asm|asm\.|assemblymember|judge|justice|chief|sheriff|hon|hon\.|honorable)\b/;
 
 /** How many alternate names one politician may contribute. A bound, not a judgement: the list is
  * scanned once per snippet, so a row carrying a hundred names must not slow every check. */

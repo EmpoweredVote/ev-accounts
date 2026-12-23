@@ -660,6 +660,14 @@ describe('the legislature\'s own vote list — North Dakota', () => {
     expect([d.floor.length, d.motion]).toEqual([2, 1]);
   });
 
+  it('reads a vote over the Governor\'s veto as a vote on the bill, passed or sustained', () => {
+    // the words of 2023 SB 2360 and 2025 SB 2307 (ndlegis.gov, read 2026-12-23)
+    for (const words of ['Passed over veto, yeas 33 nays 14', 'Veto sustained, yeas 25 nays 20']) {
+      const d = INDEX.ND.read(tamper(ND_HB1279, '<td>Second reading, passed as amended, yeas 47 nays 0</td>', `<td>${words}</td>`), '65', 'HB 1279');
+      expect(d.floor[1]).toMatchObject({ motion: words, tally: [...words.match(/\d+/g)!.map(Number), -1] });
+    }
+  });
+
   it('stops on another bill\'s page, an action it does not know, or a vote linked to the other chamber\'s journal', () => {
     expect(() => INDEX.ND.read(ND_HB1279, '65', 'HB 1278')).toThrow(/the bill page is not HB 1278/);
     // the title and the page's own address are checked apart: either one naming another bill stops the tool

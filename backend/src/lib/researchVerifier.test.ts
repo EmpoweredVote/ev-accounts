@@ -662,3 +662,14 @@ describe('checkNameProximity — municipal and county titles', () => {
     expect(v.verdict).toBe('name_not_present');
   });
 });
+
+describe('checkNameProximity: congress.gov cosponsor lists', () => {
+  const at = (page: string, fullName: string, lastName: string) =>
+    checkNameProximity({ fullName, lastName, pageText: page, matchOffsetInNormalized: 0 }).verdict;
+  it('"Rescom." is the title of the Resident Commissioner (2026-12-23)', () => {
+    expect(at('Rep. Ivey, Glenn [MD-4], Rescom. Hernández, Pablo Jose [PR-At Large], Rep. Goldman, Daniel S.', 'Pablo José Hernández', 'Hernández')).toBe('verified');
+  });
+  it('the common surname with no title is still refused', () => {
+    expect(at('Ivey, Glenn [MD-4], Hernández, Pablo Jose [PR-At Large]', 'Pablo José Hernández', 'Hernández')).toBe('name_not_present');
+  });
+});

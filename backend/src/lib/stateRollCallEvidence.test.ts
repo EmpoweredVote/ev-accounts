@@ -1601,6 +1601,21 @@ describe('state roll-call pages — reading North Dakota', () => {
     expect(ndWhy(`${ND}69-2025/regular/journals/hr-dailyjnl-34.pdf#Page819-HB1326`, ndDocs(ND_H25_PASS))).toMatch(/^the journal holds 0 roll calls on HB 1326/);
   });
 
+  it('reads a vote over the Governor\'s veto by its own closing line, and that line on no other question', () => {
+    // the words of 2023 SB 2360 (Senate, day 72) and 2025 SB 2307 (Senate, day 70)
+    const [j, m] = ndDocs(ND_H17);
+    const Q = 'on the final passage of the amended bill, which has been read';
+    const END = /Engrossed HB 1279 passed and the emergency[^\n]*/.exec(j)![0];
+    const over = tamper(j, `The question being ${Q}`, 'The question being on the final passage of the enrolled bill, over the Governor\'s veto, which has been read');
+    for (const verb of ['overrode', 'sustained']) {
+      const line = `The House ${verb} the Governor's veto of HB 1279, as enrolled.`;
+      expect(ndRender(ND_H17, [tamper(over, END, line), m]).split('\n').slice(1, 3)).toEqual([
+        "Question: Final passage of the enrolled bill, over the Governor's veto", 'Yea 89; Nay 0; Absent or excused 5.']);
+      expect(ndWhy(ND_H17, [tamper(j, END, line), m])).toMatch(/^the roll call does not end on the bill's result/);
+    }
+    expect(ndWhy(ND_H17, [tamper(over, END, "The House overrode the Governor's veto of HB 1280, as enrolled."), m])).toMatch(/^the roll call does not end on the bill's result/);
+  });
+
   it('refuses a journal whose bill, question, counts, pages, result or members do not hold together', () => {
     const [j, m] = ndDocs(ND_H17);
     expect(ndWhy(ND_H17, [j, m])).toBe('read');

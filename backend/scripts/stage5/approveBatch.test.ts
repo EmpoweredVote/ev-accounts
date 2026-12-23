@@ -6,7 +6,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseApproveArgs } from './approve-batch.js';
+import { ownTopicRows, parseApproveArgs } from './approve-batch.js';
 
 const AE = '99999999-8888-7777-6666-555555555555';
 const ED = '11111111-2222-3333-4444-555555555555';
@@ -38,7 +38,7 @@ describe('approve-batch --auto (stance-skills project 2)', () => {
   });
   it('a good log and the automatic editor id: allowed, and the recorded text is auto: batch-approve <sha>', () => {
     const r = parseApproveArgs([AE, 'xx-01', '--auto', L, '--skip', 'Bo B']);
-    expect(r).toEqual({ ok: true, args: { editor: AE, batches: ['xx-01'], skip: ['Bo B'], unverifiable: [], handChecked: [], auto: { recorded: `auto: batch-approve ${sha(L)}` } } });
+    expect(r).toEqual({ ok: true, args: { editor: AE, batches: ['xx-01'], skip: ['Bo B'], unverifiable: [], handChecked: [], auto: { recorded: `auto: batch-approve ${sha(L)}`, log: L } } });
   });
   it('refuses a person\'s editor id', () => {
     expect(parseApproveArgs([ED, 'xx-01', '--auto', L])).toMatchObject({ ok: false, problems: [expect.stringMatching(/EV_AUTO_EDITOR_ID/)] });
@@ -85,4 +85,25 @@ describe('approve-batch --auto (stance-skills project 2)', () => {
     expect(out).toMatch(/EV_AUTO_EDITOR_ID/);
     expect(out).not.toMatch(/ECONNREFUSED|connect/i);
   }, 60_000);
+});
+
+// 2026-12-23: two topics both had a batch called ut-01. The library-books --auto run also approved the one
+// fossil-fuels row its own desk had left pending on purpose, because rows were picked by batch name alone.
+describe('approve-batch: a batch name is shared by topics', () => {
+  const rows = [{ full_name_raw: 'Bo B', topic_key: 'library-books' }, { full_name_raw: 'Cy O\'Neil', topic_key: 'fossil-fuels' }];
+  const csv = (...topics: string[]) => 'full_name,topic_key,value,reasoning\n' + topics.map((t) => `Bo B,${t},4,"Said ""no"", then\nvoted Yes"\n`).join('');
+  it('--auto approves only the topic of the batch\'s own research.csv and names what it left', () => {
+    expect(ownTopicRows(rows, { researchCsv: csv('library-books', 'library-books') })).toEqual({ ok: true, rows: [rows[0]], left: [rows[1]] });
+  });
+  it('--auto refuses a research.csv with no topic or with two', () => {
+    expect(ownTopicRows(rows, { researchCsv: csv() })).toMatchObject({ ok: false });
+    expect(ownTopicRows(rows, { researchCsv: csv('library-books', 'fossil-fuels') })).toMatchObject({ ok: false });
+  });
+  it('without --auto, pending rows of two topics need --topic; one topic is as before', () => {
+    expect(ownTopicRows(rows, {})).toMatchObject({ ok: false, problem: expect.stringMatching(/fossil-fuels, library-books.*--topic/) });
+    expect(ownTopicRows(rows, { topic: 'fossil-fuels' })).toEqual({ ok: true, rows: [rows[1]], left: [rows[0]] });
+    expect(ownTopicRows([rows[0]], {})).toEqual({ ok: true, rows: [rows[0]], left: [] });
+    expect(parseApproveArgs([ED, 'a', '--topic', 'fossil-fuels'])).toMatchObject({ ok: true, args: { topic: 'fossil-fuels' } });
+    expect(parseApproveArgs([ED, 'a', '--topic'])).toMatchObject({ ok: false });
+  });
 });
