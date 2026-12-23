@@ -12,7 +12,8 @@
  *          that year (https://clerk.house.gov/Votes/2022410 is roll 410 of 2022; `clerkPageRoll`), that roll number
  *          names the Clerk XML, and federal-votes.ts still checks the XML shows the table's bill and that number
  *          (houseRollCallIsFor) and cuts the line by bioguide id. Anthony G. Brown, md-02 (2026-11-18): the table
- *          matched his three 2021-2022 roll calls by bill, date and totals but carried no `RC#`. Otherwise, when its
+ *          matched his three 2021-2022 roll calls by bill, date and totals but carried no `RC#`. The one roll number
+ *          the finding's motion names does the same (H.R. 21, roll 93 of 2023: 172 members). Otherwise, when its
  *          table id is `legiscan-<id>`: the same LegiScan pair as the Senate. Any other unnumbered House roll call is held.
  *
  * A vote with no single roll call, a motion that names another roll number or tally, a person with no bioguide id
@@ -73,6 +74,10 @@ export function findStoreVote(votes: Vote[], f: { date: string; motion: string; 
   return sameDate.length === 1 && sameDate[0].kind === 'roll-call' ? sameDate[0] : null;
 }
 
+/** Every roll-call number a motion names ("roll call 102", "(Roll 93)"), each once. */
+export const motionRolls = (motion: string): number[] =>
+  [...new Set([...motion.matchAll(/\broll(?:\s+call)?(?:\s+vote)?\s*(?:no\.|number|#)?\s*(\d{1,4})\b/gi)].map((m) => Number(m[1])))];
+
 /**
  * A finding's motion may be free text that names its roll call ("House roll call 102; passed 220-208"): the store
  * vote was then found by date alone (findStoreVote). Every roll number ("roll call 102", "roll #102") and tally
@@ -80,8 +85,8 @@ export function findStoreVote(votes: Vote[], f: { date: string; motion: string; 
  * is not read as either. Null when the motion names neither, or both agree.
  */
 export function motionClaimMismatch(motion: string, roll: Pick<TableRollCall, 'rc' | 'yes' | 'no'>): string | null {
-  for (const m of motion.matchAll(/\broll(?:\s+call)?(?:\s+vote)?\s*(?:no\.|number|#)?\s*(\d{1,4})\b/gi)) {
-    if (Number(m[1]) !== roll.rc) return `motion names roll call ${Number(m[1])}; the table roll call is ${roll.rc ?? 'unnumbered'}`;
+  for (const n of motionRolls(motion)) {
+    if (n !== roll.rc) return `motion names roll call ${n}; the table roll call is ${roll.rc ?? 'unnumbered'}`;
   }
   for (const m of motion.matchAll(/(?<![\d.\-–])(\d{1,3})\s*[-–]\s*(\d{1,3})(?![\d\-–])/g)) {
     if (Number(m[1]) !== roll.yes || Number(m[2]) !== roll.no) return `motion names tally ${m[1]}-${m[2]}; the table roll call is ${roll.yes}-${roll.no}`;
@@ -126,7 +131,14 @@ export function planCitations(
     if (match.kind === 'none') { hold('table: no roll call'); continue; }
     if (match.kind === 'many') { hold(`table: ${match.candidates.length} roll calls fit (${match.candidates.join(', ')})`); continue; }
     const roll = match.roll;
-    const claim = motionClaimMismatch(s.motion, roll);
+    const isHouse = roll.yes + roll.no > HOUSE_MIN_TOTAL;
+    // The table has no number for this House roll call: the Clerk page the finding cites, or the one number its motion
+    // names, gives it. The two must agree, and the Clerk XML is still checked for the bill and that number.
+    const page = isHouse && roll.rc === null ? clerkPageRoll(s.cited_url) : null;
+    const pageRc = page && page.year === Number(roll.date.slice(0, 4)) ? page.rc : null;
+    const named = isHouse && roll.rc === null ? motionRolls(s.motion) : [];
+    const foundRc = pageRc ?? (named.length === 1 ? named[0] : null);
+    const claim = motionClaimMismatch(s.motion, { ...roll, rc: roll.rc ?? foundRc });
     if (claim) { hold(claim); continue; }
     const position = roll.positions.get(s.politician_id);
     if (position === undefined) { hold(`table: no table position on ${roll.external_vote_id}`); continue; }
@@ -140,21 +152,15 @@ export function planCitations(
     const id = /^legiscan-(\d+)$/.exec(roll.external_vote_id)?.[1];
     // The table prints 'HJRES 44'; LegiScan names it HJR44 (S → SB, HR → HB, …).
     const lsBill = legiscanBillNumber(roll.bill_number.replace(/\s+/g, ''));
-    if (roll.yes + roll.no > HOUSE_MIN_TOTAL) {
-      const page = roll.rc === null ? clerkPageRoll(s.cited_url) : null;
-      if (page && page.year === Number(roll.date.slice(0, 4))) {
-        // No roll number in the table, but the Clerk page the finding cites names one: the XML check holds it to the table's bill
-        const url = `https://clerk.house.gov/evs/${page.year}/roll${String(page.rc).padStart(3, '0')}.xml`;
-        house.push({ ...s, url, bill_number: roll.bill_number, rc: page.rc });
-        continue;
-      }
-      if (roll.rc === null) {
+    if (isHouse) {
+      const rc = roll.rc ?? foundRc;
+      if (rc === null) {
         // No roll number, so no Clerk XML. A LegiScan table id still names the one roll call: cite it as the Senate is.
         if (!id) { hold(`house roll call with no roll number in the table (${roll.external_vote_id})`); continue; }
         if (!lsBill) { hold(`house roll call with no roll number, on a bill with no LegiScan bill number (${roll.bill_number})`); continue; }
       } else {
-        const url = `https://clerk.house.gov/evs/${roll.date.slice(0, 4)}/roll${String(roll.rc).padStart(3, '0')}.xml`;
-        house.push({ ...s, url, bill_number: roll.bill_number, rc: roll.rc });
+        const url = `https://clerk.house.gov/evs/${roll.date.slice(0, 4)}/roll${String(rc).padStart(3, '0')}.xml`;
+        house.push({ ...s, url, bill_number: roll.bill_number, rc });
         continue;
       }
     } else {
