@@ -47,6 +47,17 @@ function world(draftFiles: Record<string, unknown>) {
 const lines = (p: string) => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
 
 describe('assemble', () => {
+  it('refuses he, she, his or her in the words we write, and leaves a quotation alone (360 saved summaries, 2026-12-23)', () => {
+    for (const text of ['She voted for a bill on risk orders.', 'Voted for a bill on risk orders in his first term.']) {
+      const w = world({ '1.json': [draft(1, [text], [[fid(1)]])] });
+      expect(w.run()).toMatchObject({ lintedOut: 1, toCheck: 0 });
+      expect(lines(join(w.batchDir, 'lint-refused.jsonl'))[0].problems.join(' ')).toMatch(/pronoun/);
+    }
+    const quoted = world({ '1.json': [draft(1, ['Voted for a bill on risk orders, and said "he can wait" and “she can too”.'], [[fid(1)]])] });
+    quoted.run();
+    expect(lines(join(quoted.batchDir, 'lint-refused.jsonl'))).toEqual([]);
+  });
+
   it('refuses a bill described with no stored text, and accepts it once the bill has a reading (Ruling 8)', () => {
     const d = draft(1, ['Voted for a bill to ban bump stocks.'], [[fid(1)]]);
     const w = world({ '1.json': [d] });

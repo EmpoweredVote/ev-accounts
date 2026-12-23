@@ -163,10 +163,11 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // The U.S. House Clerk prints "H. R. 22" (a space after each period) and "H. J. RES. 44" (2026-10-07).
   /\bH\.?\s?R\.?\s?\d+\b/,
   /\bH\.?\s?(?:J\.?\s?|Con\.?\s?)?Res\.?\s?\d+\b/i,
-  /\bS\.?J\.?\s?Res\.?\s?\d+\b/,
+  // The Clerk's vote pages print "S J RES 80" with spaces (fossil-fuels fed-01, 2026-12-23: 357 instrument-not-cited).
+  /\bS\.?\s?J\.?\s?(?:Res|RES)\.?\s?\d+\b/,
   // Congress.gov's own id spelling, undotted: "SJRES 20" (2026-12-02, gun-policy federal-06-finish). "HJRES 44" is
-  // read by the case-insensitive H pattern above. Both fold to "sjres20" / "hjres44", as storeIdToken does.
-  /\bSJRES\s?\d+\b/,
+  // read by the case-insensitive H pattern above, and "SJRES 20" by the S.J.Res. pattern. Both fold to "sjres20" /
+  // "hjres44", as storeIdToken does.
   // Senate simple and concurrent resolutions (2026-12-11, ruling record-kind.federal-resolutions): "S.Res. 682",
   // "S. CON. RES. 3", "SRES 682", "SCONRES 3"; they fold to "sres682" / "sconres3", as storeIdToken does. The House
   // forms ("H.Res. 5", "H.Con.Res. 14", "HRES 5") are read by the case-insensitive H pattern above. Case-sensitive, so
@@ -276,6 +277,13 @@ export function officialBillPageIdentifiers(url: string): string[] {
     const house = us[1].toLowerCase() === 'house';
     const kind = { bill: house ? 'R' : '', resolution: 'RES', 'joint-resolution': 'JRES', 'concurrent-resolution': 'CONRES' }[us[2].toLowerCase()];
     return [`${house ? 'H' : 'S'}${kind} ${us[3]}`];
+  }
+  // LegiScan's US pages name the bill its own way: HB is H.R., SB is S., HR is H.Res., HJR is H.J.Res. A roll-call line
+  // prints only that form when the motion does not name the bill (fossil-fuels fed-01, 2026-12-23).
+  const ls = url.trim().match(/^https?:\/\/(?:www\.)?legiscan\.com\/US\/rollcall\/([HS])(B|R|JR|CR)(\d{1,5})\/id\/\d+\/?$/);
+  if (ls) {
+    const kind = { B: ls[1] === 'H' ? 'R' : '', R: 'RES', JR: 'JRES', CR: 'CONRES' }[ls[2]];
+    return [`${ls[1]}${kind} ${ls[3]}`];
   }
   const m = url.trim().match(/^https?:\/\/(?:www\.)?leg\.colorado\.gov\/bills\/([a-z]{2,3}\d{2}[ab]?-\d{3,4})\/?(?:[?#].*)?$/i);
   return m ? extractInstrumentIdentifiers(m[1].toUpperCase()) : [];

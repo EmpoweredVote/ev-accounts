@@ -128,6 +128,19 @@ describe('planCitations', () => {
     // the table's own roll number wins over the page
     expect(planCitations([{ ...seatedHouse, cited_url: 'https://clerk.house.gov/Votes/2023999' }], [roll252]).house[0].rc).toBe(252);
   });
+  it('takes a House roll number the table lacks from the motion, when the motion names one number only', () => {
+    // H.R. 21 (2023), fossil-fuels fed-01: the table has no RC# for roll 93, and 172 members' motions name it
+    const r = roll({ rc: null, question: 'On Passage', external_vote_id: 'legiscan-680050' });
+    const p = planCitations([{ ...seatedHouse, motion: 'On Passage (Roll 252)' }], [r]);
+    expect(p.unmapped).toHaveLength(0);
+    expect(p.house.map((h) => [h.url, h.rc, h.bill_number])).toEqual([['https://clerk.house.gov/evs/2023/roll252.xml', 252, 'HJRES 44']]);
+    // two numbers name no one roll call; a tally that is not the table's is still held; so is a Clerk page of another number
+    expect(planCitations([{ ...seatedHouse, motion: 'On Passage (Roll 252, after roll 251)' }], [r]).house).toHaveLength(0);
+    expect(planCitations([{ ...seatedHouse, motion: 'On Passage (Roll 252; 220-208)' }], [r]).unmapped[0].reason).toMatch(/names tally/);
+    expect(planCitations([{ ...seatedHouse, motion: 'On Passage (Roll 252)', cited_url: 'https://clerk.house.gov/Votes/2023999' }], [r]).house).toHaveLength(0);
+    // a Senate roll call has no Clerk page: held as before
+    expect(planCitations([{ ...seatedSenate, motion: 'Passage (Roll 99)' }], [senateRoll]).unmapped[0].reason).toMatch(/names roll call 99/);
+  });
   it('reads a Clerk vote page address, and nothing else, as a roll call', () => {
     expect(clerkPageRoll('https://clerk.house.gov/Votes/2022410')).toEqual({ year: 2022, rc: 410 });
     for (const u of ['https://clerk.house.gov/Votes/202241', 'https://clerk.house.gov/Votes/2022', 'http://clerk.house.gov/Votes/2022410',

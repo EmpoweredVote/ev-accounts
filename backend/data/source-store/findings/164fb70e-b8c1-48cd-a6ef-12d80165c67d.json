@@ -1818,6 +1818,46 @@
         "fetched_at": "2026-12-22T23:50:45.224Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "66bdc79b80b406940d3acce7494bff374dbf7cd2a9d98e8fef1358f71ea760a9",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/2021/1/congressman-andy-barr-open-letter-to-constituents-of-the-sixth-congressional-district-of-kentucky-on-voting-to-certify-the-electoral-college-results-in-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Like many of you, I am deeply concerned about the abuses and irregularities that occurred in the 2020 elections which irrefutably have undermined Americans’ confidence in the integrity of our democracy. While most of the national media and social media platforms ignored, censored or falsely reported no evidence of fraud or other irregularities, serious legal and constitutional questions have been raised about the manner in which elections were conducted in many states.",
+      "note": "Barr's own open letter to constituents explaining a vote against the objections, on the official House site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T18:05:39.572Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eced77431f070be2b175c7a447db77e00e1af3d12cbe66d95b45e16589da9211",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/2021/1/congressman-andy-barr-open-letter-to-constituents-of-the-sixth-congressional-district-of-kentucky-on-voting-to-certify-the-electoral-college-results-in-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "It is imperative, therefore, that state legislatures and Congress hold hearings to fully investigate what happened during the 2020 elections to address these legitimate concerns and, if necessary, hold accountable state officials and agencies for failing to faithfully implement or enforce applicable state and federal election laws. To that end, I strongly support an effort in Congress to establish a commission to investigate irregularities in the 2020 elections and make recommendations as to how states and the federal government can strengthen confidence in the integrity of our voting process going forward. The immediate issue before Congress, however, is not whether there was voter fraud, violations of election laws or other irregularities in the 2020 elections.",
+      "note": "Same open letter. The letter goes on to say why Congress must count the electoral votes the states sent.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T18:05:39.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1914,6 +1954,19 @@
       ],
       "found": 0,
       "at": "2026-12-23T07:37:20.267Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "barr.house.gov open letter of 2021-01-06, read again"
+      ],
+      "found": 2,
+      "at": "2026-12-23T18:05:39.572Z",
       "by": "source-collector"
     }
   ]
