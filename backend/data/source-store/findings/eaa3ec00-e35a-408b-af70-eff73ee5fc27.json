@@ -408,6 +408,28 @@
           "sha256": "384e248114865fd154d03f924349d5c1e5cc39f4d0060a40e6a232e2ec060ce9"
         }
       }
+    },
+    {
+      "id": "d6189038e283347f273660fb75a310d514650fe1fc7bc0d5e246dd10eb619cb7",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163372/20201210143813616_PA%20Senate%20Amicus%20Brief%20Main%20Document.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Amici further assert that the Pennsylvania Supreme Court, aided by the Pennsylvania Secretary of State, usurped the authority of the Pennsylvania General Assembly when ignoring or rewriting Pennsylvania's duly enacted election regulations.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief on Behalf of Certain Select Pennsylvania State Senators as Amici Curiae in Support of No Party",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: Constitution, and respectfully move for leave of Court to file the accompanying amicus brief in support of neither plaintiffs nor defendants, and instead asks this Court to affirm the grant of authority to state legislatures, and not courts, under the U.S.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.249Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -464,6 +486,19 @@
       "found": 1,
       "at": "2026-10-28T22:51:16.463Z",
       "by": "identity-pa-2026-10-28b"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.249Z",
+      "by": "signed-papers"
     }
   ]
 }

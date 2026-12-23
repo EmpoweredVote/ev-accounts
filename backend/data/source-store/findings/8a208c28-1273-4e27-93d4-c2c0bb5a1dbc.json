@@ -936,6 +936,28 @@
           "sha256": "f4b9499a1028bffb7d3ddf43a5de79f2b0a0995f8e0efd245e41a12a8091adc1"
         }
       }
+    },
+    {
+      "id": "bc91ba8c887061f0f1dd26d4db373cc506fda35d5a54651282d68455d1d4e0c1",
+      "kind": "record",
+      "url": "https://www.ohiohouse.gov/assets/press-releases/104783/files/6039.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "In each state where legal challenges were brought, courts found that the state's election processes were followed and the vote was proper and legitimate.",
+      "act": "signed",
+      "motion": "Signed: Ohio Representatives Hicks-Hudson and Ingram letter to colleagues who urged joining Texas v. Pennsylvania",
+      "note": "Signed paper, dated 2020-12-14; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.240Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1010,6 +1032,19 @@
       "found": 3,
       "at": "2026-11-06T16:42:06.717Z",
       "by": "research-oh-r2-2026-11-06"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.240Z",
+      "by": "signed-papers"
     }
   ]
 }

@@ -1107,6 +1107,28 @@
           "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
         }
       }
+    },
+    {
+      "id": "503cea938a2e075e070417e42607964363561215788b6c935bb4de089ae051a3",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/2r/bills/hcr2033p.pdf",
+      "date": "2022-06-23",
+      "date_precision": "day",
+      "passage": "That the Members of the Legislature hereby notify the President of the United States Senate, the Speaker of the United States House of Representatives and the Members of Congress from the State of Arizona that it is the justifiable position of the Arizona State Legislature that we set aside the results of the Maricopa, Pima and Yuma County elections as irredeemably compromised and reclaim the 2020 Presidential Electors due to the irredeemably flawed nature of these elections that prevent the declaration of a clear winner of said presidential electors.",
+      "act": "sponsor",
+      "motion": "Sponsor of AZ HCR2033 (2022): decertifying Arizona's 2020 electors",
+      "note": "The measure they sponsored, dated 2022-06-23; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1190,6 +1212,19 @@
       "found": 1,
       "at": "2026-11-11T04:10:20.886Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.216Z",
+      "by": "signed-papers"
     }
   ]
 }

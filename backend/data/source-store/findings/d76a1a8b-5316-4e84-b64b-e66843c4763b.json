@@ -130,6 +130,28 @@
         "fetched_at": "2026-10-28T20:51:14.415Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c3b3fd1bc9823e5c1916fc499e3743273831e1bb9d5c91a4207b2be9fd5cc70e",
+      "kind": "record",
+      "url": "https://gov.georgia.gov/press-releases/2020-12-07/gov-kemp-lt-gov-duncan-issue-statement-request-special-session-general",
+      "date": "2020-12-07",
+      "date_precision": "day",
+      "passage": "\"The judicial system remains the only viable - and quickest - option in disputing the results of the November 3rd election in Georgia.",
+      "act": "signed",
+      "motion": "Signed: Gov. Kemp, Lt. Gov. Duncan Issue Statement on Request for Special Session of General Assembly",
+      "note": "Signed paper, dated 2020-12-07; the same text was read once for every signer. It also says: \"While we understand four members of the Georgia Senate are requesting the convening of a special session of the General Assembly, doing this in order to select a separate slate of presidential electors is not an option that is allowed under state or federal law.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.223Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -167,6 +189,19 @@
       "found": 2,
       "at": "2026-10-28T20:51:14.415Z",
       "by": "identity-ga-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.223Z",
+      "by": "signed-papers"
     }
   ]
 }

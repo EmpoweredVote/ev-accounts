@@ -1081,7 +1081,43 @@
           "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
         }
       }
+    },
+    {
+      "id": "7553819216b47a4cf7478314c51e0bd6fd78c6be28c6b32f161bf45826df7132",
+      "kind": "record",
+      "url": "https://content.leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_sr010_01.pdf",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "passage": "WHEREAS, The months-long, coordinated attempt to interfere with the democratic process following the November 2020 presidential election and prevent the peaceful transfer of power by overturning the legitimate results of the election, which culminated with the insurrection at the United States Capitol on January 6, 2021, is a violent reminder of the fragility of our democracy;",
+      "act": "sponsor",
+      "motion": "Sponsor of CO SR25-010 (2025): Support of Democracy",
+      "note": "The measure they sponsored, dated 2025-04-10; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.217Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.217Z",
+      "by": "signed-papers"
+    }
+  ]
 }

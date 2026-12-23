@@ -869,6 +869,28 @@
           "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
         }
       }
+    },
+    {
+      "id": "f8789df9e5ec6e86642422c694c5b006e690dc8352d930ef0aea457374321cf8",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/recorddocuments/bill/21RS/hr29/orig_bill.pdf",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "The House of Representatives does hereby affirm that Joseph R. Biden and Kamala Harris were legally elected as President and Vice President of the United States on November 3, 2020.",
+      "act": "sponsor",
+      "motion": "Sponsor of KY HR29 (2021): A RESOLUTION affirming the importance of a peaceful transfer of presidential power, acknowledging free and fair elections, and recognizing the legal election of Joseph R. Biden as President of the United States and Kamala Harris as Vice President of the United States.",
+      "note": "The measure they sponsored, dated 2021-01-08; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.228Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -939,6 +961,19 @@
       "found": 2,
       "at": "2026-11-14T14:13:31.628Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.228Z",
+      "by": "signed-papers"
     }
   ]
 }

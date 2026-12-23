@@ -2977,6 +2977,28 @@
           "sha256": "9b758480d31f0f4bf36d1a62fe0d93f2eaa63ad623ae1b13bec20c54e2785ddf"
         }
       }
+    },
+    {
+      "id": "1c98067fb57c2de815fdcd14f6773bcb538ed0adb6f5ef6d8530bb522e08a3c6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220HR18",
+      "date": "2021-02-04",
+      "date_precision": "day",
+      "passage": "WHEREAS, On January 6, 2021, some Members of the United States Congress voted to overturn the open, fair, secure, and legitimate election of Joseph R. Biden and Kamala D. Harris as President and Vice President of the United States of America;",
+      "act": "sponsor",
+      "motion": "Sponsor of CA HR18 (2021): Relative to the 2020 presidential election.",
+      "note": "The measure they sponsored, dated 2021-02-04; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3005,6 +3027,19 @@
       "found": 1,
       "at": "2026-10-28T16:00:17.143Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.216Z",
+      "by": "signed-papers"
     }
   ]
 }

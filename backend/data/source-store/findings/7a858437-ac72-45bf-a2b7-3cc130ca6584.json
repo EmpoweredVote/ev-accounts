@@ -1961,6 +1961,50 @@
         "fetched_at": "2026-12-22T23:50:45.257Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cf7b62ab06e0b85df47b2bc2575d23d005ad9705e367327d19954db2bee90f79",
+      "kind": "record",
+      "url": "https://allen.house.gov/uploadedfiles/12.1.20_election_integrity_letter_to_attorney_general_barr.pdf",
+      "date": "2020-12-01",
+      "date_precision": "day",
+      "passage": "There are a number of anomalies, statistical improbabilities and accusations of fraud that bring the election results in several states into question.",
+      "act": "signed",
+      "motion": "Signed: Letter to Attorney General Barr on election integrity (led by Rep. Rick Allen)",
+      "note": "Signed paper, dated 2020-12-01; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1199d507e7a7132c15cca9a93dc4d368d3f7793b7e10d3bf62844e2c36e210b1",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/pdf/CREC-2021-01-06.pdf",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We, a United States Senator and Members of the House of Representatives, object to the counting of the electoral votes of the State of Pennsylvania on the ground that they were not, under all of the known circumstances, regularly given.",
+      "act": "signed",
+      "motion": "Signed: Objection to counting the electoral votes of the State of Pennsylvania",
+      "note": "Signed paper, dated 2021-01-06; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.214Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2077,6 +2121,19 @@
       "found": 7,
       "at": "2026-12-22T23:50:45.257Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.214Z",
+      "by": "signed-papers"
     }
   ]
 }

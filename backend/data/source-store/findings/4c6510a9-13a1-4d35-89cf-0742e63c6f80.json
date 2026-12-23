@@ -779,6 +779,50 @@
           "sha256": "e108e82c1b124d6e0e7481987cbb8c7f153ceadd0bce80b91754b4bfc00de921"
         }
       }
+    },
+    {
+      "id": "3577084fb6429697fa5898000a137d86a31a2a356cba546a72bc23729d718679",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2025-2026/resolutionintroduced/House/pdf/2025-HIR-0015.pdf",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "The inflammatory speech included false claims of voter fraud in Michigan, with an eye toward unjustifiably challenging the clear and convincing decision of Michigan voters to award the state?s electoral votes to President-elect Joe Biden.",
+      "act": "sponsor",
+      "motion": "Sponsor of MI HR15 (2025): A resolution to condemn the sweeping presidential pardons for those involved in the attempted coup to overturn the 2020 presidential election at the United States Capitol.",
+      "note": "The measure they sponsored, dated 2025-01-29; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.229Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90a1cd022017958d8b3c2dc0e263bcaf3c9a3d5b73d9ee06d5ec7969af1eb439",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/documents/2021-2022/resolutionintroduced/House/pdf/2022-HIR-0334.pdf",
+      "date": "2022-09-21",
+      "date_precision": "day",
+      "passage": "To date, no one has proved that fraud was committed in the 2020 election. The Detroit News reports that President Biden's victory in Michigan has been upheld in over 200 audits, a series of court rulings, and an investigation by the Republican-led state Senate Oversight Committee;",
+      "act": "sponsor",
+      "motion": "Sponsor of MI HR334 (2022): A resolution to censure Representative Daire Rendon of the One Hundred Third House District, State of Michigan.",
+      "note": "The measure they sponsored, dated 2022-09-21; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.229Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -822,6 +866,19 @@
       "found": 2,
       "at": "2026-10-28T22:55:46.332Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.229Z",
+      "by": "signed-papers"
     }
   ]
 }

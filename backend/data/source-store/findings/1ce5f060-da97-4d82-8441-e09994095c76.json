@@ -43,6 +43,50 @@
         "fetched_at": "2026-10-28T22:44:04.447Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6307ee7fb2186a3a6b1e3db0606168d9030f169d4405c7545a14fb60d99dd8ae",
+      "kind": "record",
+      "url": "https://www.michigan.gov/ag/news/press-releases/2020/12/08/ag-nessel-shapiro-kaul-issue-statement-on-texas-attempt-to-block-election-results",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "It's well past time for the President and our fellow states and elected officials to stop misleading the public about this year's election and to acknowledge that the results certified in our states reflect the decisions made by the voters in a free, fair, and secure election.",
+      "act": "signed",
+      "motion": "Signed: AG Nessel, Shapiro, Kaul joint statement on Texas attempt to block election results",
+      "note": "Signed paper, dated 2020-12-08; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9fdcc9720270ea8e928d01c6c5501244aa7fc3c12a82ef29fb09aafafab01625",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163387/20201210145404465_22O155%20Texas%20MI%20BIO%2012-10.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Michigan's election was adminis- tered lawfully; the Electors Clause was not violated.",
+      "act": "signed",
+      "motion": "Signed: Michigan's Brief in Opposition to Motions for Leave to File Bill of Complaint and for Injunctive Relief",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.213Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -70,6 +114,19 @@
       "found": 2,
       "at": "2026-10-28T22:44:04.447Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.213Z",
+      "by": "signed-papers"
     }
   ]
 }

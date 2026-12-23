@@ -940,6 +940,28 @@
           "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
         }
       }
+    },
+    {
+      "id": "efc7e8194d5fdfa03043aca8b8c029948548bf2006615ad786c492c5b5209032",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?211+ful+SR91",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Following the 2020 presidential election, Senator Chase implicated both major political parties in baseless claims of a \"stolen\" election, asserting, \"Make no mistake.",
+      "act": "sponsor",
+      "motion": "Sponsor of VA SR91 (2021): Senator Amanda F. Chase; expresses the censure of the Senate of Virginia.",
+      "note": "The measure they sponsored, dated 2021-01-13; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.272Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -991,6 +1013,19 @@
       "found": 1,
       "at": "2026-10-28T17:58:27.793Z",
       "by": "identity-va-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.272Z",
+      "by": "signed-papers"
     }
   ]
 }

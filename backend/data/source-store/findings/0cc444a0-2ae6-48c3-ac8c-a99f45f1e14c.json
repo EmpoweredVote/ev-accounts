@@ -1801,6 +1801,28 @@
         "fetched_at": "2026-12-22T23:50:45.235Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "efcbc92fce4b42a5cc514a5168355da649e12d8554e18c7230ef6ec3c507aa21",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-concurrent-resolution/5/text",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "(3) affirms that Joseph R. Biden, Jr.— (A) was duly elected as the 46th President of the United States on November 3, 2020;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Con. Res. 5, 117th Congress: Censuring and condemning President Donald J. Trump for trying to unlawfully overturn the 2020 Presidential election and violating his oath of office on January 6, 2021.",
+      "note": "The measure they sponsored, dated 2021-01-12; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.254Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1853,6 +1875,19 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.235Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.254Z",
+      "by": "signed-papers"
     }
   ]
 }

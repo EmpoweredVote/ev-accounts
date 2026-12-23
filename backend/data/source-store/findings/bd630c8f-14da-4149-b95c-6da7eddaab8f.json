@@ -1464,6 +1464,28 @@
         "fetched_at": "2026-12-23T03:26:29.097Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "73ed3930c143c895d9fbc6108a4c14ea47a94f7eddbe7becf8a8ecb61f9da860",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/605/text",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "Whereas repeated claims that the 2020 presidential election was rigged or marked by widespread, systemic fraud have been rejected by Federal law enforcement and intelligence agencies in the first Trump Administration, State election officials, courts, and independent fact-checking, and have no credible evidentiary basis;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of S. Res. 605, 119th Congress: A resolution denouncing statements by President Donald J. Trump that he may \"nationalize,\" commandeer, or otherwise assume direct control over elections.",
+      "note": "The measure they sponsored, dated 2026-02-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.272Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1504,6 +1526,19 @@
       "found": 4,
       "at": "2026-12-23T03:26:29.097Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.272Z",
+      "by": "signed-papers"
     }
   ]
 }

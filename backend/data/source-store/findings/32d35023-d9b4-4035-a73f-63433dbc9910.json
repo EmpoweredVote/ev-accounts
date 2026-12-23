@@ -1192,6 +1192,28 @@
         "fetched_at": "2026-12-22T23:30:19.253Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bc0b29d51453006bcc9334aed64ca96d85e42b971b216155b2feab0c253eaa73",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/documents/2021-2022/resolutionintroduced/House/pdf/2022-HIR-0252.pdf",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "Whereas, The plot to arrange for fake presidential electors is a perversion of our government and values that is part and parcel of the continued falsehoods over the safe, secure, and legitimate 2020 election.",
+      "act": "sponsor",
+      "motion": "Sponsor of MI HR252 (2022): A resolution to condemn the actions of illegitimate presidential electors and to encourage the attorneys general of Michigan, Arizona, Georgia, Pennsylvania, Nevada, New Mexico, and Wisconsin, along with the federal Department of Justice, to prosecute these fake electors for their misdeeds to the fullest extent of the law.",
+      "note": "The measure they sponsored, dated 2022-03-15; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.230Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1269,6 +1291,19 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.228Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.230Z",
+      "by": "signed-papers"
     }
   ]
 }
