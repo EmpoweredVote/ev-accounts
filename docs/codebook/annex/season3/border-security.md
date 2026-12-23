@@ -30,6 +30,7 @@
 - Own words that back raising or tightening the standard, requirements or proof for people who ask for asylum: 3, even with no particular standard named. "Reform", "fix", "streamline" or "strengthen" the asylum system: direction only.
 - An order or deal welcomed without saying what it does to asylum claims (for example the June 2024 order): direction only.
 - Rung 4 from own words needs a refusal of asylum in the words themselves. "No due process" or "breaking the law" alone does not reach it.
+- One test for own words on rungs 2 and 4: the words themselves, or a name that says it ("transit ban"), must show that asylum is refused, limited or closed to people because of how they came. Objecting that such people may still claim asylum, or rejecting the view that they may, counts as backing the refusal: 4. Saying only that they abuse the process, or should be sent home, does not reach 4. Opposing an order, rule or deal without saying which limit is direction only; opposing a limit the words describe: 2.
 - An office release's narration, or its list of a bill's parts, is not the person's own words.
 - A letter with a long list of signers counts as the words of the people named as leading it, not of the other signers.
 - An expulsion rule that still lets official crossings take a set number of people through the normal process: 4, not 5 (H.R. 3234 and S. 1473, 2023).

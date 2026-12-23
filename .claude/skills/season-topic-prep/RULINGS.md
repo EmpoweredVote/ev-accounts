@@ -441,6 +441,13 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   a rung. One fresh Opus reader. The 70 are seats both first readers had already agreed on, so the check shows
   repeatability on clear cases. The two misses are held. Record: the local planning folder
   `s3-prep-homelessness-response/stage5/blind-check/`.
+- **Retired for `border-security`** (2026-12-23, under Chris Andrews' standing yes for this topic: "blanket permission
+  on everything except rung wording changes"): blind check run 3 agreed on 34 of 34 own-words seats; the pass mark (33
+  of 34) was set before the reading. 21 blanks were mixed in and none was given a rung. Three fresh Opus readers, each
+  with part of the list. Runs 1 (30 of 33) and 2 (33 of 35) failed; their misses led to five coder readings in the
+  annex, the last on how plainly words must state, or oppose, a refusal of asylum. The seats are nearly the same in
+  all three runs, so run 3 confirms repeatability rather than testing new ones. No rung wording changed. Record: the
+  local planning folder `s3-prep-border-security/stage5/blind-check/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
