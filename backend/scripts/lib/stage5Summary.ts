@@ -298,6 +298,18 @@ export function billTextProblems(draft: SummaryDraft, findings: Finding[], hasTe
   return problems;
 }
 
+/**
+ * He, she, his or her outside a quotation. Nobody's pronouns are on file, so a draft uses the surname or "they".
+ * Kept out of lintSummary: summary-assemble calls it before any check is paid for (360 saved summaries, 2026-12-23).
+ */
+export function pronounProblems(draft: SummaryDraft): string[] {
+  return draft.sentences.flatMap((s, i) => {
+    const text = partsOf(s).map((p) => p.text.trim()).join(' ').replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, ' ');
+    const m = /\b(?:[Hh]e|[Ss]he|[Hh]is|[Hh]ers?|[Hh]im|[Hh]imself|[Hh]erself)\b/.exec(text);
+    return m ? [`sentence ${i + 1}: uses the pronoun "${m[0]}"; write the surname or "they" (a quotation may keep it)`] : [];
+  });
+}
+
 /** Mechanical problems with a draft, in plain words; empty = clean. */
 export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; code: Stage5Code; sides: string; hasBillText?: (instrumentId: string) => boolean }): string[] {
   const problems: string[] = [];
