@@ -71,7 +71,9 @@ browser.
   server blocks us, we do not try to work around it. Where a public archive
   (such as the Internet Archive's Wayback Machine) holds a copy, we may verify
   against that archived copy instead; otherwise we simply record that the source
-  could not be verified.
+  could not be verified. The one exception: a person, or a session of our
+  software that a person is supervising, may open a single public page by hand
+  in an ordinary web browser, for example to read the text of one bill.
 - **We crawl gently.** We fetch a small number of pages and do not hammer a
   site.
 
