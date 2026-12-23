@@ -1922,6 +1922,46 @@
         "fetched_at": "2026-12-23T03:26:29.058Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e636f6ea5bbc7bec8e5f7b47758c8e4f2810864e1d05b591b26a1c7c147e0e8e",
+      "kind": "own-words",
+      "url": "https://balderson.house.gov/news/documentsingle.aspx?DocumentID=1922",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“There are both legitimate concerns and purported claims of irregular activities surrounding the results of this election. Numerous legal challenges to the outcome of this election have run their course through the proper channels over the last two months. None of these challenges has provided evidence pointing to widespread fraud that would change the outcome of this election. “In the interest of protecting our election system from further abuses, I am committed to seeing that claims of fraud and irregularities continue through appropriate legal review and that Congress plays a proper investigative role to examine these claims and take proper action to avoid future misdeeds and mistrust.",
+      "note": "His own press release on the electoral vote count, on his official House site; the same statement NBC4 reports.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-head",
+        "fetched_at": "2026-12-23T15:56:29.828Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0876210514cbd225deacf5bf48de90fec16c5dd3254468db16d553a75f533a4e",
+      "kind": "own-words",
+      "url": "https://balderson.house.gov/news/documentsingle.aspx?DocumentID=1922",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "For this reason, and my strong belief in the principles of federalism in which states’ rights supersede all others, I will not challenge the certification of the election of Joe Biden as President of the United States.",
+      "note": "His own press release on the electoral vote count, on his official House site; the same statement NBC4 reports.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-head",
+        "fetched_at": "2026-12-23T15:56:29.828Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1984,6 +2024,19 @@
       "found": 5,
       "at": "2026-12-23T03:26:29.058Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "balderson.house.gov press releases"
+      ],
+      "found": 2,
+      "at": "2026-12-23T15:56:29.828Z",
+      "by": "stage5-head"
     }
   ]
 }
