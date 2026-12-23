@@ -454,6 +454,26 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "99e76221d24587fd2e6f05f1e0d51287a5b31bd9ed24b566bdd06c766ac202b4",
+      "kind": "own-words",
+      "url": "https://house-press.com/georgia-legislative-black-caucus-policy-committee-issues-statement-on-voting-legislation/",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "passage": "“The 2020 election had a profound impact on our state. In the midst of COVID-19, more than 5 million citizens voted by absentee ballot, early voting or in-person on Election Day. It was a great display of civic responsibility and an even greater display of county election officials offering unprecedented service to ensure votes were cast safely and securely.",
+      "note": "Statement as chair of the policy committee of the Legislative Black Caucus, on new voting bills.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -589,6 +609,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://house-press.com/georgia-legislative-black-caucus-policy-committee-issues-statement-on-voting-legislation/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.301Z",
+      "by": "source-collector"
     }
   ]
 }

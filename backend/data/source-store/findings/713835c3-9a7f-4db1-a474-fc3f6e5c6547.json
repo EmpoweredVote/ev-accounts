@@ -504,6 +504,48 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "dc2c261982496e2416f747dceaeb95befc428d36403ef437c9108488faeffa80",
+      "kind": "record",
+      "url": "https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "Multiple news outlets reported significant failures in counties across our state before, during, and after Election Day. These counties were rural, suburban, and metro-area and represented all demographics and areas of our state. This is unacceptable.",
+      "act": "signed",
+      "motion": "Signed: letter of the Georgia House majority leader and more than 100 members and members-elect to the Secretary of State on election rules, December 4, 2020",
+      "note": "From the same signed letter. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.298Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dcc1688eb8c55b08a0d4f0cdf9a36b7f3c5474a7e52af4a53c6b61fc2ef01711",
+      "kind": "own-words",
+      "url": "https://house-press.com/house-governmental-affairs-committee-to-hold-hearings-next-week-on-elections/",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "“Our committee will seek any credible evidence of fraud or wrong-doing and determine what, if any, legislative action may be necessary to preserve the sanctity of the ballot box.",
+      "note": "Statement as chair of the committee, on hearings before the January 2021 runoffs.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.298Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -641,6 +683,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+        "opened by script: https://house-press.com/house-governmental-affairs-committee-to-hold-hearings-next-week-on-elections/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T22:39:12.298Z",
+      "by": "source-collector"
     }
   ]
 }

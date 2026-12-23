@@ -670,6 +670,46 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "298dda534c9491d70f8115c511dc2480d103dd4e4b0a28839a444ea1c758cd1f",
+      "kind": "own-words",
+      "url": "https://senatepress.net/the-georgia-legislative-black-caucus-releases-statement-on-president-trumps-demand-to-overturn-the-georgia-election.html",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Over five million Georgians cast their ballot for the general election via absentee and early voting or on Election Day. They entrusted county and state election officials to accurately tabulate their vote, which based on numerous audits, did occur. The people of Georgia have spoken. Their choice is clear. Undermining the will of our voters goes against everything we stand for as a country.",
+      "note": "Statement as chair of the Legislative Black Caucus, on the president's call to the Secretary of State to \"recalculate\" the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dff1940e9d0840ec906d7143350307518b42c2babb5913d15a8bbffafba3e970",
+      "kind": "own-words",
+      "url": "https://senatepress.net/statement-by-the-chairwoman-of-the-georgia-legislative-black-caucus-sen-tonya-anderson-on-u-s-state-capitol-siege.html",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "The people of Georgia spoke clearly and unequivocally on November 3rd and January 5th. We must respect the rule of law as it pertains to the transfer of power. Forcing a change in the election outcome just to pacify bruised egos or entertain unfounded conspiracies is un-American and antithetical to what we stand for.",
+      "note": "Statement as chair of the Legislative Black Caucus, two days after January 6, 2021. January 5 is the date of the Senate runoffs.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -806,6 +846,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://senatepress.net/the-georgia-legislative-black-caucus-releases-statement-on-president-trumps-demand-to-overturn-the-georgia-election.html",
+        "opened by script: https://senatepress.net/statement-by-the-chairwoman-of-the-georgia-legislative-black-caucus-sen-tonya-anderson-on-u-s-state-capitol-siege.html"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:39:12.301Z",
+      "by": "source-collector"
     }
   ]
 }

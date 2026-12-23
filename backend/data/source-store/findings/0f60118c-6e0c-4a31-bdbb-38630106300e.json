@@ -1,6 +1,27 @@
 {
   "politician_id": "0f60118c-6e0c-4a31-bdbb-38630106300e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f9aa66679bbfeb1e7923b89c665ebf7b19aab33efe40ffc7edbf6803322c3200",
+      "kind": "own-words",
+      "url": "https://justthenews.com/politics-policy/elections/watch-fulton-county-commissioner-makes-livid-call-rescind-trumps-2016-win",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "\"I walked out in protest of the big lie. I walked out in protest of the big lie. I do not believe in the big lie, and I’m not going to support it in any way. I’m not gonna give it any oxygen.\"",
+      "note": "Said at a county board meeting on a contract with an election staffing company.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.302Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +37,19 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://justthenews.com/politics-policy/elections/watch-fulton-county-commissioner-makes-livid-call-rescind-trumps-2016-win"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.302Z",
+      "by": "source-collector"
     }
   ]
 }

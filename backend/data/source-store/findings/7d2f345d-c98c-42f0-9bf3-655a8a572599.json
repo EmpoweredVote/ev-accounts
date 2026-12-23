@@ -205,6 +205,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cb21d088e13557f0cafbf0a355925c9fe8efe925d52e25763c4ad060c89375ae",
+      "kind": "own-words",
+      "url": "https://talkingpointsmemo.com/?p=1549874",
+      "date": "2026-05",
+      "date_precision": "month",
+      "passage": "“We are not here to litigate past elections but rather to prepare Georgia for the future,”",
+      "note": "Said earlier, while chairing a state House study committee on elections; the article is of May 2026.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.302Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -314,6 +334,19 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://talkingpointsmemo.com/?p=1549874"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.302Z",
+      "by": "source-collector"
     }
   ]
 }

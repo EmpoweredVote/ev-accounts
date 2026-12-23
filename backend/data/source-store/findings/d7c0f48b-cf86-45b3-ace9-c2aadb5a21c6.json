@@ -590,6 +590,48 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "dc2c261982496e2416f747dceaeb95befc428d36403ef437c9108488faeffa80",
+      "kind": "record",
+      "url": "https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "Multiple news outlets reported significant failures in counties across our state before, during, and after Election Day. These counties were rural, suburban, and metro-area and represented all demographics and areas of our state. This is unacceptable.",
+      "act": "signed",
+      "motion": "Signed: letter of the Georgia House majority leader and more than 100 members and members-elect to the Secretary of State on election rules, December 4, 2020",
+      "note": "From the same signed letter. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.300Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "966a5bda77bf50f80cbd16e75228e9a114217d76512c84b34fff4638016eadf4",
+      "kind": "own-words",
+      "url": "https://www.friendsofjonburns.com/news/ensuring-the-accuracy-of-georgias-election-results",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "Rest assured that Georgia General Assembly members are continuing to request updates from the Georgia Secretary of State and do everything we can to ensure the election results are accurate and free of fraud.",
+      "note": "Own newsletter during the hand recount of the presidential race.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.300Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -652,6 +694,20 @@
       ],
       "found": 4,
       "at": "2026-11-12T01:42:02.049Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+        "opened by script: https://www.friendsofjonburns.com/news/ensuring-the-accuracy-of-georgias-election-results"
+      ],
+      "found": 3,
+      "at": "2026-12-23T22:39:12.300Z",
       "by": "source-collector"
     }
   ]
