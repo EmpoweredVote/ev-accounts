@@ -256,8 +256,16 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
  * sponsorship is cited on the bill's page, leg.colorado.gov/bills/hb25-1164, and its snippet is the sponsor
  * list, which never prints the number (18 instrument-not-cited). The page address names one bill and the page is
  * that bill's own, so the address stands for the number. Only this host and path; never a vote page's #fragment.
+ * congress.gov (border-security, 2026-12-23): the same, /bill/117th-congress/house-bill/1259. The verifier's reader
+ * prints the title, sponsors and summary, not the number (about 200 instrument-not-cited on one federal batch).
  */
 export function officialBillPageIdentifiers(url: string): string[] {
+  const us = url.trim().match(/^https?:\/\/(?:www\.)?congress\.gov\/bill\/\d+(?:st|nd|rd|th)-congress\/(house|senate)-(bill|resolution|joint-resolution|concurrent-resolution)\/(\d{1,5})(?:[/?#].*)?$/i);
+  if (us) {
+    const house = us[1].toLowerCase() === 'house';
+    const kind = { bill: house ? 'R' : '', resolution: 'RES', 'joint-resolution': 'JRES', 'concurrent-resolution': 'CONRES' }[us[2].toLowerCase()];
+    return [`${house ? 'H' : 'S'}${kind} ${us[3]}`];
+  }
   const m = url.trim().match(/^https?:\/\/(?:www\.)?leg\.colorado\.gov\/bills\/([a-z]{2,3}\d{2}[ab]?-\d{3,4})\/?(?:[?#].*)?$/i);
   return m ? extractInstrumentIdentifiers(m[1].toUpperCase()) : [];
 }

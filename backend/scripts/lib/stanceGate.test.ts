@@ -770,4 +770,20 @@ describe('instrument-not-cited: South Carolina bare bill numbers (2026-11-10)', 
     const vote = 'https://leg.colorado.gov/bill_votes/22181#HB25-1164';
     expect(ids({ ...row, source_urls: [vote] }, { evidence: [{ ...ev[0], source_url: vote, snippet: sponsors }] })).toContain('instrument-not-cited');
   });
+  it('congress.gov: a sponsorship cited on the bill page cites the number the page never prints (border-security)', () => {
+    const list = 'Rep. Fitzpatrick, Brian K. [PA-1], Rep. Rose, John W. [TN-6], Rep. Doe, Jane [TX-31], Rep. Reschenthaler, Guy [PA-14], '
+      + 'Rep. Meuser, Daniel [PA-9], Rep. Smith, Jason [MO-8], Rep. Long, Billy [MO-7]';
+    const at = (reasoning: string, url: string) => ids({ ...good, reasoning, source_urls: [url] },
+      { evidence: [{ ...ev[0], source_url: url, snippet: list }] });
+    const B = 'https://www.congress.gov/bill/117th-congress';
+    expect(at('Co-sponsored H.R. 1259 (2021).', `${B}/house-bill/1259`)).toEqual([]);
+    expect(at('Co-sponsored S. 4022 (2022).', `${B}/senate-bill/4022/cosponsors`)).toEqual([]);
+    expect(at('Co-sponsored H.Res. 676 (2021).', `${B}/house-resolution/676`)).toEqual([]);
+    expect(at('Co-sponsored S.J.Res. 41 (2021).', `${B}/senate-joint-resolution/41`)).toEqual([]);
+    // Another number, the other chamber, another kind of measure, and another host are not that bill.
+    expect(at('Co-sponsored H.R. 125 (2021).', `${B}/house-bill/1259`)).toEqual(['instrument-not-cited']);
+    expect(at('Co-sponsored S. 1259 (2021).', `${B}/house-bill/1259`)).toEqual(['instrument-not-cited']);
+    expect(at('Co-sponsored H.R. 676 (2021).', `${B}/house-resolution/676`)).toEqual(['instrument-not-cited']);
+    expect(at('Co-sponsored H.R. 1259 (2021).', 'https://example.org/bill/117th-congress/house-bill/1259')).toEqual(['instrument-not-cited']);
+  });
 });
