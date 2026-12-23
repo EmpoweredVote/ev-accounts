@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { checkStanceRow, checkBatch, toStanceRows, PARTY_NAMES, PARTY_NOUNS_ANY_CASE, GATE_CHECK_IDS,
-  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId,
+  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId, officialBillPageIdentifiers,
   type ResearchRow, type BundleTopic, type BundlePolitician } from './stanceGate.js';
 
 const SNIP = 'Representative Jane Doe voted yes on HB 1001 in 2025 because she believes every '
@@ -459,6 +459,18 @@ describe('federal bills written without dots (2026-12-02)', () => {
   it('passes a record row that names its bill either way', () => {
     for (const r of ['Sponsored HR 1674 (2025).', 'Sponsored H.R. 1674 (2025).', 'Sponsored HJRES 44 (2023).', 'Sponsored H.J.Res. 44 (2023).', 'Sponsored SJRES 20 (2023).'])
       expect(ids({ ...good, reasoning: r }), r).not.toContain('record-no-instrument');
+  });
+  it('matches the Clerk vote line "S J RES 80" and a LegiScan US roll call of HJR38 (fossil-fuels fed-01, 2026-12-23)', () => {
+    const clerk = [{ ...ev[0], source_url: 'https://clerk.house.gov/evs/2025/roll296.xml', snippet: 'House roll call 296 (2025), S J RES 80, On Passage: Craig (MN) voted Nay.' }];
+    expect(ids({ ...good, source_urls: [clerk[0].source_url], reasoning: 'Voted No on S.J.Res. 80 (2025).' }, { evidence: clerk })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, source_urls: [clerk[0].source_url], reasoning: 'Voted No on S.J.Res. 8 (2025).' }, { evidence: clerk })).toContain('instrument-not-cited');
+    const ls = [{ ...ev[0], source_url: 'https://legiscan.com/US/rollcall/HJR38/id/575979', snippet: 'LegiScan US 115th Congress HJR38, roll call 575979 (Senate, 2017-02-02, "Passed Senate without amendment RC# 43"): Ron Johnson voted Yea.' }];
+    expect(ids({ ...good, source_urls: [ls[0].source_url], reasoning: 'Voted Yes on H.J.Res. 38 (2017).' }, { evidence: ls })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, source_urls: [ls[0].source_url], reasoning: 'Voted Yes on S.J.Res. 38 (2017).' }, { evidence: ls })).toContain('instrument-not-cited');
+    // a House bill is HB at LegiScan and H.R. in Congress; LegiScan's HR is a simple resolution
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HB1121/id/1').map(canonicalizeInstrumentId)).toEqual(['hr1121']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HR5/id/1').map(canonicalizeInstrumentId)).toEqual(['hres5']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/MI/rollcall/HJR38/id/1')).toEqual([]);
   });
   it('matches the Clerk\'s "H. J. RES. 44" to a reasoning\'s "HJRES 44", and still flags HJRES 45', () => {
     const j = [{ ...ev[0], snippet: 'Roll Call 102 | Bill Number: H. J. RES. 44 | 118th Congress Vote Question: On Passage' }];

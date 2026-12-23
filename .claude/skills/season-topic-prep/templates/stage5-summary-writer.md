@@ -23,14 +23,14 @@ text.** The tool numbers the sources and writes the reference list from the find
      that shows no direction (a gated vote, where nearly everyone voted the same way, or a bill that neither widens
      nor narrows gun rights) neither supports nor blocks the lean. "Mostly" needs a clear majority of the findings
      that show a direction.
-   - **When they point both ways, say the record is mixed** and name the two sides in plain words: "Her record on
-     guns is mixed: she voted to widen where people may carry a gun, and for tougher penalties for juveniles with
+   - **When they point both ways, say the record is mixed** and name the two sides in plain words: "Lee's record on
+     guns is mixed: Lee voted to widen where people may carry a gun, and for tougher penalties for juveniles with
      weapons." This depends on the findings, not on the seat: a **doesnt-fit** person whose findings all point one
      way leans that way.
-   - **When the evidence is only words, say so:** "He has said he supports gun rights."
+   - **When the evidence is only words, say so:** "Lee has said they support gun rights."
    - Say no more than the findings cover: "limits on carrying guns" only when the findings are about carrying.
 2. **Then what they did, grouped by what it does.** Put acts of the same kind in one sentence, each as its own
-   part with its own cites: "In the House, he voted to end the license requirement to carry a handgun, to honor carry
+   part with its own cites: "In the House, Lee voted to end the license requirement to carry a handgun, to honor carry
    licenses from more states and to allow license holders to carry on public college campuses." Say what each act
    does in plain words. **Do not name bill numbers in the text**; the references carry them. Name a bill only when a
    voter would know it by name (a named act such as the "Constitutional Carry Act" is fine).
@@ -62,11 +62,11 @@ text.** The tool numbers the sources and writes the reference list from the find
 5. **For a doesnt-fit person, end with one sentence saying why this evidence does not place them** (`"why": true`, no
    cites; it comes on top of the one to five sentences). Voters see it, so use everyday words. The person's `why it
    fits none` line gives the reason; turn that reason into plain words and add nothing to it. For example:
-   - nearly everyone voted the same way: "Nearly every member voted yes, so that vote does not show where he stands."
-   - a bill with several subjects: "Because the bill changed many election rules at once, her vote does not show her
+   - nearly everyone voted the same way: "Nearly every member voted yes, so that vote does not show where Lee stands."
+   - a bill with several subjects: "Because the bill changed many election rules at once, the vote does not show Lee's
      view on ranked-choice voting."
-   - direction only: "That shows she leans toward tighter limits, but not how far she would go."
-   - votes against bills only: "His votes show what he opposed, not what he would do instead."
+   - direction only: "That shows Lee leans toward tighter limits, but not how far Lee would go."
+   - votes against bills only: "These votes show what Lee opposed, not what Lee would do instead."
    - between two positions: "That fits more than one of the positions we compare, so we did not pick one."
    - a related question: "The bill is about a related question, not this one."
    A seated person never gets this sentence.
@@ -81,7 +81,8 @@ text.** The tool numbers the sources and writes the reference list from the find
 5. Quantity words need support: "often", "consistently", "repeatedly" need at least three cited acts; "more than
    once" needs two. In the opening line, count every finding the summary cites.
 6. Dates and offices as the evidence gives them; a statement made in another office or as a candidate says so.
-7. Neutral tone: the words a news wire would use ("loosen", "tighten", "expand", "limit"), no adjectives of judgement.
+7. Never write "he", "she", "his" or "her" outside a quotation: use the surname or "they". The lint refuses it.
+8. Neutral tone: the words a news wire would use ("loosen", "tighten", "expand", "limit"), no adjectives of judgement.
 
 Also: one sentence per entry (no sentence may hold a second sentence). A finding marked `act: yea` with
 `against_bill: true` is a vote AGAINST the bill. A finding marked `gated:` shows no position on the topic, for the reason
@@ -122,7 +123,7 @@ Write `{{OUT_FILE}}`: a JSON array with one object per person above, exactly thi
     "sentences": [
       { "text": "Opening line in plain words, no brackets.", "lead": true },
       { "parts": [
-          { "text": "In the House, he voted to end the license requirement to carry a handgun,", "cites": ["<finding id>"] },
+          { "text": "In the House, Lee voted to end the license requirement to carry a handgun,", "cites": ["<finding id>"] },
           { "text": "to honor carry licenses from more states", "cites": ["<finding id>"] },
           { "text": "and to allow license holders to carry on college campuses.", "cites": ["<finding id>"] }
       ] },
