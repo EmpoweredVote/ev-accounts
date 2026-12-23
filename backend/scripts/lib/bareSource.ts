@@ -31,3 +31,6 @@ export function wouldBecomeBare(next: string[], current: string[] | null): boole
   const allBare = (xs: string[]) => xs.length > 0 && xs.every(isBareRoot);
   return allBare(next) && !allBare(current ?? []);
 }
+
+/** Addresses a reader cannot open: a space means a working note, or a second address, is stuck to the link. */
+export const brokenSources = (sources: string[]): string[] => sources.filter((u) => !/^https?:\/\/\S+$/.test(u));
