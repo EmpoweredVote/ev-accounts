@@ -6,6 +6,22 @@ export interface Need { url: string; official: string; act: string; instrument?:
 export interface RollCall { legiscan: string; date: string; yea: number; nay: number }
 export interface PersonLine { url: string; line: string; parsed: OfficialLine }
 
+/**
+ * A sponsorship state_legiscan.py left on the legislature's own bill page (sponsor-own-page.json: name, page, bill id, act)
+ * joins the needs when a saved sponsor list names that bill. South Dakota's bill page is a script shell and the bill text
+ * prints only the lead sponsor (HB 1163 of 2023: 14 people held), so no other step can give such a person a line.
+ */
+export function withOwnPages(needs: Record<string, Need[]>, own: [string, string, string, string][], sponsored: Map<string, string>): Record<string, Need[]> {
+  const listed = new Set(sponsored.values());
+  const out = Object.fromEntries(Object.entries(needs).map(([n, vs]) => [n, [...vs]]));
+  for (const [name, url, instrument, act] of own) {
+    if (!listed.has(instrument)) continue;
+    const mine = out[name] ??= [];
+    if (!mine.some((v) => v.instrument === instrument && v.act === act)) mine.push({ url, official: url, act, instrument });
+  }
+  return out;
+}
+
 const VOTES = ['yea', 'nay', 'abstain'];
 
 /**
