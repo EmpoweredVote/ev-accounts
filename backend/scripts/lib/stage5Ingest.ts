@@ -116,12 +116,23 @@ const flat = (s: string) => normalizeText(s).replace(/\s+/g, ' ').trim();
 const words = (s: string) => s.split(/\s+/).filter(Boolean).length;
 
 /**
+ * A stored bill text that keeps its change marks, as the bill reads once it passes: struck [-words-] dropped, added
+ * {+words+} kept without the marks. The same reading as bill_table.py `as_passed`; keep the two in step.
+ */
+export function asPassed(marked: string): string {
+  return marked
+    .replace(/\[\[-[\s\S]*?-\]\]|\[-[\s\S]*?-\]/g, ' ')
+    .replace(/\{\+|\+\}/g, ' ')
+    .replace(/\s+(?=[,.;:)\]])/g, '');
+}
+
+/**
  * Quoted spans (four words or more, the gate's own floor) found in none of `sources`. A coder's ellipsis or
  * bracketed insertion splits a quote into pieces; each piece of two words or more must be found (the
  * `quote_fix.py` trim later turns such a quote into the act's exact pieces).
  */
 export function unsourcedQuotes(text: string, sources: readonly string[], rungTexts: readonly string[]): string[] {
-  const hay = sources.map(flat);
+  const hay = sources.flatMap((s) => (/\{\+|\[-/.test(s) ? [flat(s), flat(asPassed(s))] : [flat(s)]));
   const rungs = rungTexts.map(flat);
   const out: string[] = [];
   for (const q of extractQuotedPhrases(text)) {
