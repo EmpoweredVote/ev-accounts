@@ -13369,6 +13369,21 @@ def check_tools_side_by_side_runs_every_check_and_keeps_each_verdict(t):
 
 
 @check
+def two_chambers_finds_a_namesakes_vote_and_not_a_real_move(t):
+    """2026-12-22: House votes of a namesake sat under a Kansas senator, and two readers of one summary found it, not a tool."""
+    v = lambda i, d, note, act='yea': {'id': i * 8, 'act': act, 'date': d, 'instrument_id': 'KS-SB-1-2023', 'note': note}
+    def go(xs, *extra):
+        shutil.rmtree(f'{t}/f', ignore_errors=True); os.makedirs(f'{t}/f'); open(f'{t}/f/p.json', 'w').write(json.dumps({'findings': xs}))
+        r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'two_chambers.py'), '--findings', f'{t}/f', *extra], capture_output=True, text=True); return r.returncode, r.stdout
+    S, H = v('a', '2023-04-05', 'KS Senate, report adopted'), v('b', '2023-04-05', 'KS House, report adopted')
+    c, o = go([S, H]); assert c == 1 and 'SAME DAY p' in o and '1 people in both chambers' in o, o
+    moved = v('b', '2023-03-20', 'KS House, passed'); c, o = go([S, moved]); assert c == 0 and '2 votes read' in o, o
+    c, o = go([S, moved], '--days', '30'); assert c == 0 and 'near    p' in o, o
+    c, o = go([S, v('b', '2023-04-05', 'MO House, passed')]); assert c == 0, o
+    c, o = go([S, v('b', '2023-04-05', 'Roll call lists the name')]); assert c == 0 and '1 votes with no chamber' in o, o
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)
