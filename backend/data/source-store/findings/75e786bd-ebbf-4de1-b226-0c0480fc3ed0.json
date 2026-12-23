@@ -548,6 +548,26 @@
         "fetched_at": "2026-12-23T08:23:22.246Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cf2ce6c84ce8b65d69d8b340cb4a9a802bebc4e6ec275b5aa0e0c02afdffa0db",
+      "kind": "own-words",
+      "url": "https://www.pahouse.com/InTheNews/Opinion/?id=121119",
+      "date": "2021-09-16",
+      "date_precision": "day",
+      "passage": "As you know, former President Donald Trump and many of his minions are claiming that the 2020 election was “rigged.” Of course, the 2020 presidential election was a fair contest as only four credible cases of election fraud were confirmed across the entire state. (Side note: all four fraud cases were people trying to illegally vote for Donald Trump). Pennsylvania Senate Republicans know that the election was fair but are hell-bent on continuing this charade for one reason: to keep the most strident Trump supporters on the hook for their next re-election.",
+      "note": "Own column on a state Senate subpoena of voter records.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.425Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -724,6 +744,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.pahouse.com/InTheNews/Opinion/?id=121119"
+      ],
+      "found": 1,
+      "at": "2026-12-23T23:16:58.425Z",
+      "by": "source-collector"
     }
   ]
 }

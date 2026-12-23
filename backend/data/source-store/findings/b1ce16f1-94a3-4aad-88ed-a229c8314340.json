@@ -790,6 +790,68 @@
         "fetched_at": "2026-12-23T08:23:22.242Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5e454655708ba5e83314d0785285c436ac6126abfd30b4f1e188e9fdafe29709",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/News/18696",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "Unfortunately, substantial questions remain that have thus far gone unanswered regarding the 2020 election that require the General Assembly to examine and fulfill its duty to conduct legislative oversight of the agencies empowered by law to conduct elections in this Commonwealth.",
+      "act": "signed",
+      "motion": "Signed: petition of Pennsylvania legislators for a special session on election issues, December 2020",
+      "note": "Petition to the Governor for a special session. The caucus printed the names of all who had signed on December 17, 2020, at https://www.pahousegop.com/News/18728. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.423Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5b5e94185efa2e514512ca439dac3e4cea1c9a6c7921b535d64fe811bcb5c105",
+      "kind": "own-words",
+      "url": "https://www.pahousegop.com/News/18611",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "“Pennsylvanians must be able to have faith in our election process and know their legal votes have been fairly counted,” Causer said. “Given the volume of concerns we have heard locally and across the Commonwealth, I believe the General Assembly has a responsibility to call for this audit to help restore the public’s confidence in our voting system and ensure the integrity of all future elections.",
+      "note": "Statement on voting for an audit of the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.423Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "128a9b0453595cb550a82970d16f0d3edb5a60921b992c1541ac1f32a7aaeacd",
+      "kind": "own-words",
+      "url": "https://www.pahousegop.com/News/18611",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "“This is not a reflection on our poll workers and county election officials who I know worked hard to provide an accurate count of ballots cast in the 67th Legislative District. It is more about the last-minute and often conflicting directives from the Department of State and rulings by the state Supreme Court that caused a lot of confusion and mistrust among voters,”",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.423Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -925,6 +987,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.242Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.pahousegop.com/News/18696",
+        "opened by script: https://www.pahousegop.com/News/18611"
+      ],
+      "found": 3,
+      "at": "2026-12-23T23:16:58.423Z",
+      "by": "source-collector"
     }
   ]
 }

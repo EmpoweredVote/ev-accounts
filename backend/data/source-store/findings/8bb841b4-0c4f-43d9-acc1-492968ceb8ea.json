@@ -722,6 +722,26 @@
         "fetched_at": "2026-10-30T23:33:56.743Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "462257bc29c3b8b7a676617c361d6a431cc8c3d6dcba3f0d3c54c673f4e008f2",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Burns/InTheNews/Newsletter/?id=120788",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "Rep. Burns also defied party labels by voting in favor of a 2020 election audit, in a bipartisan action to restore trust and to improve the system in future elections.",
+      "note": "Own newsletter, written in the third person.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -830,6 +850,19 @@
       ],
       "found": 13,
       "at": "2026-10-30T23:33:56.743Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pahouse.com/Burns/InTheNews/Newsletter/?id=120788"
+      ],
+      "found": 1,
+      "at": "2026-12-23T23:16:58.426Z",
       "by": "source-collector"
     }
   ]

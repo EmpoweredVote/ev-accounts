@@ -21,6 +21,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "051a6ac320ccf5e7443c9a2c97a3693a1fb05b3c67adbbafc378886805d3fbc5",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/news/philadelphia-2020-presidential-election-lookback-biden-trump-20211107.html",
+      "date": "2021-11-07",
+      "date_precision": "day",
+      "passage": "“All of the conspiracy theories, all of the attacks on the integrity of the election, they are all tangentially related to not knowing the results on election night because of the mass of vote by mail ballots that we couldn’t even start reviewing”",
+      "note": "Interview about the 2020 count. \"They\" are the attacks on the integrity of the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -44,6 +64,19 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.inquirer.com/news/philadelphia-2020-presidential-election-lookback-biden-trump-20211107.html"
+      ],
+      "found": 1,
+      "at": "2026-12-23T23:16:58.426Z",
+      "by": "source-collector"
     }
   ]
 }

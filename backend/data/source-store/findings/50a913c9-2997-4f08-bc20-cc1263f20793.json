@@ -530,6 +530,88 @@
         "fetched_at": "2026-12-23T08:23:22.248Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5e454655708ba5e83314d0785285c436ac6126abfd30b4f1e188e9fdafe29709",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/News/18696",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "Unfortunately, substantial questions remain that have thus far gone unanswered regarding the 2020 election that require the General Assembly to examine and fulfill its duty to conduct legislative oversight of the agencies empowered by law to conduct elections in this Commonwealth.",
+      "act": "signed",
+      "motion": "Signed: petition of Pennsylvania legislators for a special session on election issues, December 2020",
+      "note": "Petition to the Governor for a special session. The caucus printed the names of all who had signed on December 17, 2020, at https://www.pahousegop.com/News/18728. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7f665de60f659d86d97b74fcd0f6fd541759987c4681beedceec0b28e602f6e4",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/2021id_/https://www.senatorbartolotta.com/enews/120720-2/",
+      "date": "2020-12-07",
+      "date_precision": "day",
+      "passage": "I understand many of the frustrations and certainly share many of the concerns about the way this election was handled. The Department of State and the Pennsylvania Supreme Court removed the most critical protections that we put in place to ensure the integrity of the vote, and they are solely responsible for the mess we find ourselves in today, in which a significant number of citizens have lost faith in the integrity of our elections.",
+      "note": "Own newsletter; archived copy, the senator's site has since removed it.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "711603d7bec68f651adf67c8f1c7732d5ef4759cf682574a21114f8ddaea0a8b",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/2021id_/https://www.senatorbartolotta.com/enews/120720-2/",
+      "date": "2020-12-07",
+      "date_precision": "day",
+      "passage": "I wholeheartedly support the right of President Trump and any other candidate to present evidence through the courts – up to and including the U.S. Supreme Court – to correct any part of the voting process that could have been tainted by fraud.",
+      "note": "Same newsletter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "813465b61734e63679c1dd6ad6209f4f093a8c352ee31249f281e1d12fc2ce6e",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/2021id_/https://www.senatorbartolotta.com/enews/110620-2/",
+      "date": "2020-11-06",
+      "date_precision": "day",
+      "passage": "I support all of the ongoing efforts to identify and eliminate fraud while ensuring all legally submitted ballots are counted. Counting the votes is only the first step in the process; it is not the final say. Candidates have the right to challenge those counts and request recounts in the results that are in question. One thing is clear – we intend to fight any and all cases of corruption or voter fraud until all avenues have been exhausted.",
+      "note": "Own newsletter during the count; archived copy.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -711,6 +793,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.pahousegop.com/News/18696",
+        "opened by script: https://web.archive.org/web/2021id_/https://www.senatorbartolotta.com/enews/120720-2/",
+        "opened by script: https://web.archive.org/web/2021id_/https://www.senatorbartolotta.com/enews/110620-2/"
+      ],
+      "found": 4,
+      "at": "2026-12-23T23:16:58.424Z",
+      "by": "source-collector"
     }
   ]
 }

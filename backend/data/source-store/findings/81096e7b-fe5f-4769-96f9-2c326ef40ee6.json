@@ -382,6 +382,46 @@
         "fetched_at": "2026-12-23T08:23:22.248Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "456f8603974c9ac463d189eed9c9101a72a9bf984b86866b9c454508bf9aa939",
+      "kind": "own-words",
+      "url": "https://cs.observer-reporter.com/?p=328975",
+      "date": "2021-07-30",
+      "date_precision": "day",
+      "passage": "The current attempt to discredit the 2020 election results runs headlong into an unmistakable truth. While Donald Trump narrowly lost Pennsylvania, the same ballots secured Republican control of the state Senate and House, sent several incumbent Democrats packing, and did so amid record turnout and an expanded voting franchise. For the first time in 60 years, Pennsylvanians elected Republicans to the post of state treasurer and auditor general and came within reach of ousting a Democratic attorney general. That’s not a sign of a stolen election. Donald Trump lost Pennsylvania because Donald Trump received fewer votes. Republicans won the state House and Senate because we had a better message.",
+      "note": "Own column in a newspaper, against an audit of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.425Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d6621ce38666265cef5a694483c14a48a875fc1921ba0b1e154a3233b70d50c",
+      "kind": "own-words",
+      "url": "https://cs.observer-reporter.com/?p=328975",
+      "date": "2021-07-30",
+      "date_precision": "day",
+      "passage": "The emerging spectacle of a state senator trying to audit Pennsylvania’s 2020 election absent credible evidence of fraud isn’t going to change the 2020 outcome and will only further the paranoid atmospherics, poisoning both parties.",
+      "note": "From the same column.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.425Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -553,6 +593,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://cs.observer-reporter.com/?p=328975"
+      ],
+      "found": 2,
+      "at": "2026-12-23T23:16:58.425Z",
+      "by": "source-collector"
     }
   ]
 }

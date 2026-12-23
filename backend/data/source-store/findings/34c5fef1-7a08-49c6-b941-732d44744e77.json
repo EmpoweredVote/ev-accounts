@@ -171,6 +171,26 @@
           "sha256": "96cead2961c739e15a8f1b6213d6cebb08434f6d00d7d5db6ad44267c48a36b1"
         }
       }
+    },
+    {
+      "id": "e292b53f1bcb2747cfdab830134b87e74d3661b4cd5510ea2015a81002e32ff5",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79358/race/1856/election/1228",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We also need to go back to an election day, not an election season. Mail-in ballots should be reserved for absentee voters only. Covid allowed a means of instituting widespread corruption of elections. Nothing else matters without election integrity.",
+      "note": "Answer to a candidate questionnaire. It does not name the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.426Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -395,6 +415,19 @@
       ],
       "found": 0,
       "at": "2026-10-30T20:43:38.770Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://ivoterguide.com/candidate/79358/race/1856/election/1228"
+      ],
+      "found": 1,
+      "at": "2026-12-23T23:16:58.426Z",
       "by": "source-collector"
     }
   ]
