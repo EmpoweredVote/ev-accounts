@@ -345,6 +345,21 @@ describe("a governor's signing line", () => {
   it('keeps only the signing steps of the bill history', async () => {
     expect(JSON.parse(await record()).bills[0].signed).toEqual([{ date: '2025-06-22', action: 'Signed by the Governor' }]);
   });
+  it("reads Utah's and Arizona's wording of the signing step, and no step that only mentions the governor", async () => {
+    // UT HB 209 of 2026 and Arizona's histories, 2026-12-23. "to Governor" is the bill's delivery, a veto is the opposite act.
+    const at = async (action: string) => {
+      const q = fakeApi().query;
+      const f = createLegiscanRecordFetcher(async (op, params) => {
+        const r = structuredClone(await q(op, params));
+        if (r.bill?.history) r.bill.history = [{ date: '2025-06-22', chamber: '', action }];
+        return r;
+      });
+      return JSON.parse(await f(BILL_URL)).bills[0].signed.length;
+    };
+    for (const yes of ["Governor Signed in Lieutenant Governor's office for filing", 'Governor Signed']) expect(await at(yes)).toBe(1);
+    for (const no of ['House/ to Governor in Executive Branch - Governor', "Governor Vetoed in Lieutenant Governor's office for filing",
+      'Governor Did Not Sign', 'Became Law w/o Governor Signature']) expect(await at(no)).toBe(0);
+  });
   it('verifies when a dated term as governor of that state covers the day', async () => {
     expect(verifyLegiscanLine(SIGNED, BILL_URL, await record(), gov('2015-01-20')).verdict).toBe('verified');
     expect(verifyLegiscanLine(SIGNED, BILL_URL, await record(), gov('2025-06-22', '2025-06-22')).verdict).toBe('verified');
