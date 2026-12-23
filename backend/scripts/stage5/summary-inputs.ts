@@ -363,6 +363,18 @@ function flag(flags: Map<string, string[]>, k: string): string | undefined {
   return flags.get(k)?.[flags.get(k)!.length - 1];
 }
 
+/**
+ * The ids after --people. Not given: undefined, so everyone. Given but empty (a missing ids file in `$(cat …)`): refused,
+ * because read as "everyone" it wrote 476 writer prompts and cost 2.2 million tokens (2026-12-23). parseArgs turns a
+ * --people with nothing after it into 'true'.
+ */
+export function peopleOption(v: string | undefined): string[] | undefined {
+  if (v === undefined) return undefined;
+  const ids = v.split(',').map((s) => s.trim()).filter((s) => s && s !== 'true');
+  if (ids.length === 0) throw new Error('--people is empty: give at least one id, or leave --people out to mean everyone');
+  return ids;
+}
+
 export function main(argv: string[]): void {
   const { flags } = parseArgs(argv);
   const profilePath = flag(flags, 'profile');
@@ -373,7 +385,7 @@ export function main(argv: string[]): void {
   const max = Number(flag(flags, 'max-findings') ?? 25);
   const perFile = Number(flag(flags, 'per-file') ?? 10);
   const store = flag(flags, 'store') ?? STORE;
-  const people = flag(flags, 'people')?.split(',').map((s) => s.trim()).filter(Boolean);
+  const people = peopleOption(flag(flags, 'people'));
   const { selected, skipped } = selectPeople({ stage5: profile.stage5, store, topicKey: profile.topic_key, state: flag(flags, 'state'), people });
   if (selected.length === 0) { console.error('no one to write for; skipped:', JSON.stringify(skipped.slice(0, 5))); process.exit(1); }
 

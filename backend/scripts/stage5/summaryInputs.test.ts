@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import type { Finding } from '../lib/sourceStore.js';
 import { buildSummary } from '../lib/stage5Summary.js';
 import { readFileSync } from 'node:fs';
-import { BILL_TEXT_CAP, billTextBlock, billTextWithReading, readBillSubjects, capFindings, checkerFacts, gateLabel, checkerPrompt, seatLine, main, markersOf, selectPeople, writerPersonBlock, writerPrompt } from './summary-inputs.js';
+import { BILL_TEXT_CAP, billTextBlock, billTextWithReading, readBillSubjects, capFindings, checkerFacts, gateLabel, checkerPrompt, seatLine, main, markersOf, peopleOption, selectPeople, writerPersonBlock, writerPrompt } from './summary-inputs.js';
 
 const TOPIC = 'gun-policy';
 const RUNG_TEXT = 'Limit who may have a gun, such as by court orders that take guns from a person found dangerous';
@@ -292,5 +292,15 @@ describe('CLI', () => {
     expect(people).toHaveLength(3);
     expect(people[0]).toMatchObject({ outcome: 'seated', value: 3, left_out: 1, writer_file: 'writer/1.md' });
     expect(people[0].finding_ids).toHaveLength(1);
+  });
+});
+
+describe('peopleOption', () => {
+  it('no --people means everyone; a list means those ids', () => {
+    expect(peopleOption(undefined)).toBeUndefined();
+    expect(peopleOption('a, b')).toEqual(['a', 'b']);
+  });
+  it('an empty --people is refused: read as everyone, it wrote 476 prompts and cost 2.2 million tokens (2026-12-23)', () => {
+    for (const v of ['', ' ', ',', 'true']) expect(() => peopleOption(v)).toThrow(/--people is empty/);
   });
 });

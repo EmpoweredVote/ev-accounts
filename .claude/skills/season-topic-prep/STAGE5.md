@@ -974,6 +974,8 @@ so the words it deletes are there too. Three more rules from library books (2026
   A person whose summary still fails keeps today's display. Files are named by `politician_id`, so a rewrite changes
   only that person's `checker/` file and sha256; run both step 4 checkers for that person alone (they overwrite only
   that person's two `claude-checks/` files).
+- **An empty `--people` is refused.** It used to mean everyone, and a missing ids file started 476 writer prompts
+  (2026-12-23, 2.2 million tokens). Read the "N people, N writer prompts" line before you start writers.
 - **What the checker prompt holds** (`checkerPrompt()` in `summary-inputs.ts`). Each sentence is followed by the findings
   its markers cite and each bill's stored text, so the checker does not match lists by finding id. Above them is a block
   of facts read by code: per marker, whether the findings are votes or sponsorships and whether every one is gated; and
