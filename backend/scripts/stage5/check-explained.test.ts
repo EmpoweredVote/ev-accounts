@@ -11,6 +11,11 @@ describe('check-explained', () => {
     expect(missing(row({ has_explanation: false }))).toMatch(/no explanation/);
     expect(missing(row({ has_answer: false }))).toMatch(/no answer row/);
   });
+  it('a placement explained in our working words is not finished; the same words in a quotation are fine', () => {
+    expect(missing(row({ reasoning: 'Ann Lee voted Yes on HB 2 (2025). That matches "Keep them".' }))).toBeNull();
+    expect(missing(row({ reasoning: 'The bar decides it, so rung 1 holds.' }))).toMatch(/working words/);
+    expect(missing(row({ reasoning: 'Ann Lee said "one more rung on the ladder".' }))).toBeNull();
+  });
   it('a blank with evidence needs an explanation and a source, or their own words', () => {
     const blank = { outcome: 'doesnt-fit', has_answer: false };
     expect(missing(row(blank))).toBeNull();

@@ -885,7 +885,7 @@ write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
-Exit 1 lists who lacks an answer, an explanation or a source. A `doesnt-fit` person with neither a summary nor a quoted
+Exit 1 lists who lacks an answer, an explanation or a source, or whose placement text still uses our working words (a rung number, "counted act"). A `doesnt-fit` person with neither a summary nor a quoted
 passage shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
 extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
 898 such people on gun-policy and 90 of 1,659 on voting-rights had been through it, though each had a reason on file.
