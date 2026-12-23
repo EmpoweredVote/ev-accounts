@@ -124,7 +124,7 @@ function splitJoin(text: string): { body: string; close: string } {
   return m ? { body: t.slice(0, m.index).trimEnd(), close: m[1] } : { body: t, close: '' };
 }
 
-const ABBREVIATIONS = new Set(['u.s.', 'sen.', 'rep.', 'gov.', 'mr.', 'mrs.', 'ms.', 'dr.', 'st.', 'jr.', 'no.', 'e.g.', 'i.e.']);
+const ABBREVIATIONS = new Set(['u.s.', 'sen.', 'rep.', 'gov.', 'mr.', 'mrs.', 'ms.', 'dr.', 'st.', 'jr.', 'sr.', 'wm.', 'chas.', 'geo.', 'no.', 'e.g.', 'i.e.']);
 
 /** True when the text holds a sentence break inside it: [.!?] then whitespace then a capital, not after an abbreviation. */
 function holdsMoreThanOneSentence(text: string): boolean {

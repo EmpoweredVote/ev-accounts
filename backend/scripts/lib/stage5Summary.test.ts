@@ -74,6 +74,8 @@ describe('lintSummary', () => {
     expect(lintSummary(led('Danica A. Roem voted for A.', 'Richard H. Stuart voted for B.'), ctx(fs))).toEqual([]);
     expect(lintSummary(led('J.D. Diggs voted for A.', 'Bob voted for B.'), ctx(fs))).toEqual([]);
     expect(lintSummary(led('He voted for it. She voted for B.'), ctx(fs)).join()).toMatch(/more than one sentence/);
+    // a first name written short is not a sentence end (Wm. Weston J. Newton, South Carolina)
+    expect(lintSummary(led('Wm. Weston J. Newton voted for it.'), ctx(fs)).join()).not.toMatch(/more than one sentence/);
   });
   it('refuses the word rung and a rung number', () => {
     expect(lintSummary(led('Holds rung 3.'), ctx(fs)).join(' ')).toMatch(/rung/i);
