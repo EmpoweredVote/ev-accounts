@@ -1,7 +1,5 @@
--- CA_PENDING_ks_thompson_house_namesake.sql
--- Author: Chris Andrews (CA_ namespace). NOT APPLIED. NO SLOT YET: reserve one (npm run steward -- slot CA --purpose "..."),
--- then rename this file into backend/migrations/ and replace CA_PENDING with the number.
--- Voters see this data. Chris says yes before it is applied.
+-- CA_0788_ks_thompson_house_namesake.sql
+-- Author: Chris Andrews (CA_ namespace). Chris approved the removal on 2026-12-23 (voters see this data).
 --
 -- =============================================================================
 -- Kansas: take a House member's record off Senator Mike Thompson (DE-82)
@@ -46,7 +44,7 @@
 --   listed is left, no House vote or House sponsorship is left on the senator, 21512 is still the senator's, and the
 --   count of the senator's other votes did not change.
 -- Idempotent: a re-run finds nothing to remove and passes.
--- DRY RUN (from backend/): node --env-file=.env scripts/dry-run-migration.mjs data/namesake-votes/CA_PENDING_ks_thompson_house_namesake.sql
+-- DRY RUN (from backend/): node --env-file=.env scripts/dry-run-migration.mjs migrations/CA_0788_ks_thompson_house_namesake.sql
 -- =============================================================================
 
 BEGIN;
