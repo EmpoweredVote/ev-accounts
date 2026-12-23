@@ -63,13 +63,14 @@ unless said)_. Each is for a person with nothing else on file; other or newer wo
 **Signed papers and sponsored measures, read once for every signer** _(proposed, 2026-12-23; four blind readers each, no names; 102 of 107 papers unanimous)_.
 Three of four readers settle a paper; two against two picks no rung. Sponsoring or cosponsoring a measure adopts what its text says; voting for
 it does not. Newer or further words of the person still govern.
+The whole text of each paper and measure here was read, and the stored passage is
+word for word from it (checked by script, 130 of 130), so a measure listed here may seat its sponsor without a separate bill file _(proposed, 2026-12-23)_.
 - Rung 1, Congress: H.Res. 12, 14, 19, 21, 24 (three of four; as a sponsor, not as a voter), 25, 26, 28, 32, 34, 46, 82 and 1527, H.Con.Res. 3, 5 and 93 (117th); H.Res. 40 and 644
   (118th); H.Res. 1062 and 1575, S.Res. 605 (119th); the ten senators' statement of 2021-01-03.
 - Rung 1, states: the District of Columbia and 22 others' brief, Pennsylvania's opposition and the Pennsylvania senators' brief of 2020-12-11 in Texas v. Pennsylvania; the
   Michigan, Pennsylvania and Wisconsin attorneys general of 2020-12-08; the letter of two Ohio House members to colleagues; CA HR 18 (2021); CO SM 22-001, SR 25-010; GA SR 5
   (2021); KY HR 29 (2021); MI SR 3, SCR 3, SR 4, SCR 4 (2021), HR 252, 333, 334 (2022), HR 15 (2025), HR 325 (2026); MN HR 1 (2021); WI SR 3 (2021).
-- Rung 2: H.Res. 1021 (118th): a suppressed story "contributed to Joe Biden's victory".
-- Rung 3, Congress: H.Res. 1252 (116th); H.Res. 1131 (117th), 547 (118th) and 25 (119th), one text; the letters to Attorney General Barr (2020-12-01), to the
+- Rung 3, Congress: H.Res. 1021 (118th), which prints Biden's "victory" in quotation marks and ties it to a suppressed story _(read again 2026-12-23: our copy had lost the marks, and four readers had said 2; with them, four of four say 3)_; H.Res. 1252 (116th); H.Res. 1131 (117th), 547 (118th) and 25 (119th), one text; the letters to Attorney General Barr (2020-12-01), to the
   President (2020-12-09) and to Georgia's Secretary of State (2020-12-15); two Michigan members' statement of 2021-01-04.
 - Rung 3, states: the state legislators' letter of 2021-11-23; the Arizona legislators' joint resolution of 2020-12-14 and AZ HCR 2033 (2022), which find no clear winner; PA HR 1094, SR 410
   (2020), HR 7, HR 8, SR 8, 9, 10 (2021); the Pennsylvania letter of 2020-12-30; the Georgia senators' brief; Texas's complaint; GA HR 872 (2024).
