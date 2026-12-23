@@ -1691,6 +1691,26 @@
         "fetched_at": "2026-12-22T23:50:45.230Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ca2f2b2e28871a0d2bfd0763885b2b092d88ef004175aa9d0c7bc66212f70fe3",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/node/2679",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I have followed the proceedings after the 2020 presidential election and heard from many Mississippians who are troubled by the conduct of the election in various states and the eventual outcome. “I, along with my constituents, are alarmed with the erosion of integrity of the electoral process. The people I represent do not believe the presidential election was constitutional and cannot accept the Electoral College decision; therefore, I cannot in good conscience support certification.",
+      "note": "Hyde-Smith's own statement on opposing certification, published by the Senate office. The page names no winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T18:02:35.499Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1780,6 +1800,19 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.230Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "hydesmith.senate.gov press release of 2021-01-06, read again"
+      ],
+      "found": 1,
+      "at": "2026-12-23T18:02:35.499Z",
+      "by": "source-collector"
     }
   ]
 }
