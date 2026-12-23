@@ -203,6 +203,12 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // (official heading); canonicalizeInstrumentId folds all three to "sr838". Case-sensitive: "Sr." never matches.
   /\bSR\s?\d+\b/,
   /\bSenate Resolution \d{1,4}\b/,
+  // State resolutions as the text heads them (2020-election, 2026-12-23): "HOUSE RESOLUTION NO. 325" (Michigan),
+  // "HOUSE RESOLUTION No. 7" (Pennsylvania), "House Resolution No. 2" (Missouri), "SENATE RESOLUTION 3" (Wisconsin),
+  // "HOUSE CONCURRENT RESOLUTION 2033" (Arizona). A House resolution needs the "No.": without it the words would fold
+  // to the federal bill "H.R. 5", which is another thing.
+  /\b(?:HOUSE|House|SENATE|Senate) (?:(?:CONCURRENT|Concurrent) )?(?:RESOLUTION|Resolution) N[Oo]\.\s?\d{1,4}\b/,
+  /\b(?:SENATE RESOLUTION|(?:HOUSE|SENATE) CONCURRENT RESOLUTION) \d{1,4}\b/,
   // Indianapolis numbers its council legislation by PROPOSAL (2026-12-03, Indianapolis municipal slice).
   // The council's public API keys everything on proposal_number + year, and the filed PDF heads itself
   // "PROPOSAL NO. 30, 2026" in capitals while a coder writes "Proposal No. 30, 2026" — canonicalizeInstrumentId
@@ -284,7 +290,7 @@ export function extractInstrumentIdentifiers(text: string): string[] {
 // "House Joint Resolution B" match a reasoning's "SB 303" and "HJR B" (Michigan, 2026-10-30).
 const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
-  [/^senateresolution/, 'sr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
+  [/^senateresolution/, 'sr'], [/^houseresolutionno/, 'hr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
   [/^legislativedocumentno/, 'ld'], [/^housedocketno/, 'hd'], [/^senatedocketno/, 'sd'],
 ];
 
@@ -302,7 +308,7 @@ export function canonicalizeInstrumentId(text: string): string {
   if (co) return co[1] + co[2].replace(/^0+(?=\d)/, '');
   let c = (normalizeText(text).match(/[a-z]+|\d+/g) ?? []).join('');
   for (const [re, short] of SPELLED_OUT) c = c.replace(re, short);
-  c = c.replace(/^([hsa]b|[hs][jc]r)(?:no|number)(?=\d)/, '$1');
+  c = c.replace(/^([hsa]b|sr|[hs][jc]r)(?:no|number)(?=\d)/, '$1');
   return c.replace(/^([a-z]+)0+(?=\d)/, '$1');
 }
 

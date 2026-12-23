@@ -2066,6 +2066,26 @@
         "fetched_at": "2026-12-23T08:23:22.251Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c0557140aae7f7d78f1edb74815bcd0295bfc1663f531358577b7c8f9de34d97",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2021/12/07/utah-legislators-direct",
+      "date": "2021-12-07",
+      "date_precision": "day",
+      "passage": "“Donald Trump won Utah. This is not about the 2020 election. I want to focus on our processes and systems and make sure there aren’t any problems,” Schultz said.",
+      "note": "Said of his request for a review of Utah's election system, two weeks after he signed the letter from state legislators; the page also reports that he signed that letter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.629Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2134,6 +2154,19 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.251Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "opened by script: https://sltrib.com/news/politics/2021/12/07/utah-legislators-direct"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:16:35.629Z",
+      "by": "leg-trial"
     }
   ]
 }

@@ -787,3 +787,21 @@ describe('instrument-not-cited: South Carolina bare bill numbers (2026-11-10)', 
     expect(at('Co-sponsored H.R. 1259 (2021).', 'https://example.org/bill/117th-congress/house-bill/1259')).toEqual(['instrument-not-cited']);
   });
 });
+
+describe('state resolutions headed in capitals with "NO." (2020-election, 2026-12-23)', () => {
+  const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+  it('reads the Michigan and Pennsylvania headings as the short form a coder writes', () => {
+    expect(ids('HOUSE RESOLUTION NO. 325 Reps. Arbit')).toContain('hr325');
+    expect(ids('HOUSE RESOLUTION No. 7 Session of 2021')).toContain('hr7');
+    expect(ids('SENATE RESOLUTION NO.3 Senators Hollier')).toContain('sr3');
+    expect(ids('SENATE CONCURRENT RESOLUTION NO. 3 Senators')).toContain('scr3');
+    expect(ids('2021 SENATE RESOLUTION 3 January 21, 2021')).toContain('sr3');
+    expect(ids('HOUSE CONCURRENT RESOLUTION 2033')).toContain('hcr2033');
+    expect(ids('House Resolution No. 2 100TH GENERAL ASSEMBLY')).toContain('hr2');
+  });
+  it('never reads a House resolution without "No." as the federal bill H.R.', () => {
+    expect(ids('House Resolution 5')).not.toContain('hr5');
+    expect(ids('HOUSE RESOLUTION 5')).not.toContain('hr5');
+    expect(ids('H. RES. 5')).not.toContain('hr5');
+  });
+});
