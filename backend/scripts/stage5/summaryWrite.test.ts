@@ -57,7 +57,7 @@ function setup(opts: { fails?: Record<string, 'claude' | 'gpt'>; skipClaude?: st
 }
 
 /** A fake database: context rows keyed by politician id; records every statement. */
-function fakeDb(opts: { status?: string; missing?: string[]; outcomes?: Record<string, string>; answersElsewhere?: string[]; pins?: number; failInsertFor?: string; onAnswerInsert?: (pid: string) => void } = {}) {
+function fakeDb(opts: { status?: string; missing?: string[]; outcomes?: Record<string, string>; answersElsewhere?: string[]; olderValue?: number; inDraft?: boolean; pins?: number; failInsertFor?: string; onAnswerInsert?: (pid: string) => void } = {}) {
   const log: { sql: string; params?: unknown[] }[] = [];
   const ctx = new Map<string, { reasoning: string; sources: string[] }>(
     ['p1', 'p2', 'p3'].filter((p) => !opts.missing?.includes(p)).map((p) => [p, { reasoning: `old ${p}`, sources: [`https://old/${p}`] }]));
@@ -69,7 +69,7 @@ function fakeDb(opts: { status?: string; missing?: string[]; outcomes?: Record<s
     if (s.includes('FROM inform.compass_topics')) return { rows: [{ id: 'T1' }], rowCount: 1 };
     if (s.includes('FROM inform.season_questions')) { const n = opts.pins ?? 1; return { rows: Array.from({ length: n }, (_, i) => ({ topic_revision_id: i === 0 ? 'R1' : `R${i + 1}` })), rowCount: n }; }
     if (s.includes('FROM inform.topic_research_outcomes')) { const o = opts.outcomes?.[String(params![0])]; return { rows: o ? [{ outcome: o }] : [], rowCount: o ? 1 : 0 }; }
-    if (s.includes('FROM inform.politician_answers')) { const has = opts.answersElsewhere?.includes(String(params![0])); return { rows: has ? [{ n: 1 }] : [], rowCount: has ? 1 : 0 }; }
+    if (s.includes('FROM inform.politician_answers')) { const has = opts.answersElsewhere?.includes(String(params![0])); return { rows: has ? [{ value: opts.olderValue ?? 2, in_draft: opts.inDraft ?? false }] : [], rowCount: has ? 1 : 0 }; }
     if (s.startsWith('SELECT reasoning')) { const c = ctx.get(String(params![0])); return { rows: c ? [c] : [], rowCount: c ? 1 : 0 }; }
     if (s.startsWith('INSERT INTO inform.politician_answers') || s.startsWith('INSERT INTO inform.politician_context')) {
       const pid = String(params![0]);
@@ -360,6 +360,16 @@ describe('summary-write', () => {
     expect(r.refused.map((x) => x.politician_id)).toEqual(['p2']);
     expect(r.refused[0].reason).toMatch(/review queue/);
     expect(db.log.some((l) => /INSERT/i.test(l.sql))).toBe(false);
+  });
+
+  it('creates the blank when the newest older answer is itself a blank, and not over one in the draft', async () => {
+    for (const inDraft of [false, true]) {
+      const { profile } = blank();
+      const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' }, answersElsewhere: ['p2'], olderValue: 0, inDraft });
+      const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' });
+      expect(r.created).toEqual(inDraft ? [] : ['p2']);
+      expect(r.refused.map((x) => x.politician_id)).toEqual(inDraft ? ['p2'] : []);
+    }
   });
 
   it('refuses creating rows without --editor-id, and still runs the updates', async () => {

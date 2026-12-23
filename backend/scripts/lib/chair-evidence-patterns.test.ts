@@ -57,6 +57,11 @@ describe('NAMES_INSTRUMENT — what each widening admits', () => {
     expect(NAMES_INSTRUMENT.test('original')).toBe(false);
   });
 
+  it('sees a court or rulemaking paper by the number it prints, never a bare docket number (border-security)', () => {
+    for (const x of ['the brief in Mullin v. RAICES, No. 26-239, U.S. Supreme Court', 'Indiana v. Mayorkas, No. 1:23-cv-00106', 'the proposed rule at 88 Fed. Reg. 11,704']) expect(NAMES_INSTRUMENT.test(x), x).toBe(true);
+    for (const x of ['No. 26-239', 'signed a brief to the Supreme Court', 'the Federal Register', 'aged 26-239']) expect(NAMES_INSTRUMENT.test(x), x).toBe(false);
+  });
+
   it('sees a county commissioners court (Travis wave)', () => {
     expect(NAMES_INSTRUMENT.test('Travis County Proposition A carried in Nov 2024')).toBe(true);
     expect(NAMES_INSTRUMENT.test('the Commissioners Court approved the budget')).toBe(true);

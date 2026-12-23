@@ -444,6 +444,16 @@ describe('federal bills written without dots (2026-12-02)', () => {
     for (const [a, b] of [['HJRES 44', 'H.J.Res. 44'], ['SJRES 20', 'S.J.Res. 20'], ['HR 8', 'H.R. 8'], ['HJRES 44', 'H. J. RES. 44']])
       expect(canonicalizeInstrumentId(a), a).toBe(canonicalizeInstrumentId(b));
   });
+  it('reads a court or rulemaking paper the same in the reasoning and on the page (border-security)', () => {
+    const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+    expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(ids('No. 26-239 In the Supreme Court of the United States'));
+    expect(ids('Mullin v. RAICES, No. 26-239, U.S. Supreme Court')).toEqual(['no26239']);
+    expect(ids('No. 26-239')).toEqual([]);
+    expect(ids('Indiana v. Mayorkas, No. 1:23-cv-00106')).toEqual(ids('Case 1:23-cv-00106-CRH Document 1'));
+    expect(ids('88 Fed. Reg. 11,704')).toHaveLength(1);
+    expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));
+    expect(ids('House Resolution 5')).not.toContain('hr5');
+  });
   it('reads a memorial\'s number (Washington)', () => expect(extractInstrumentIdentifiers('co-sponsored HJM 4003 (2025)')).toEqual(['HJM 4003']));
   it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
   it('passes a record row that names its bill either way', () => {
@@ -785,5 +795,23 @@ describe('instrument-not-cited: South Carolina bare bill numbers (2026-11-10)', 
     expect(at('Co-sponsored S. 1259 (2021).', `${B}/house-bill/1259`)).toEqual(['instrument-not-cited']);
     expect(at('Co-sponsored H.R. 676 (2021).', `${B}/house-resolution/676`)).toEqual(['instrument-not-cited']);
     expect(at('Co-sponsored H.R. 1259 (2021).', 'https://example.org/bill/117th-congress/house-bill/1259')).toEqual(['instrument-not-cited']);
+  });
+});
+
+describe('state resolutions headed in capitals with "NO." (2020-election, 2026-12-23)', () => {
+  const ids = (t: string) => extractInstrumentIdentifiers(t).map(canonicalizeInstrumentId);
+  it('reads the Michigan and Pennsylvania headings as the short form a coder writes', () => {
+    expect(ids('HOUSE RESOLUTION NO. 325 Reps. Arbit')).toContain('hr325');
+    expect(ids('HOUSE RESOLUTION No. 7 Session of 2021')).toContain('hr7');
+    expect(ids('SENATE RESOLUTION NO.3 Senators Hollier')).toContain('sr3');
+    expect(ids('SENATE CONCURRENT RESOLUTION NO. 3 Senators')).toContain('scr3');
+    expect(ids('2021 SENATE RESOLUTION 3 January 21, 2021')).toContain('sr3');
+    expect(ids('HOUSE CONCURRENT RESOLUTION 2033')).toContain('hcr2033');
+    expect(ids('House Resolution No. 2 100TH GENERAL ASSEMBLY')).toContain('hr2');
+  });
+  it('never reads a House resolution without "No." as the federal bill H.R.', () => {
+    expect(ids('House Resolution 5')).not.toContain('hr5');
+    expect(ids('HOUSE RESOLUTION 5')).not.toContain('hr5');
+    expect(ids('H. RES. 5')).not.toContain('hr5');
   });
 });
