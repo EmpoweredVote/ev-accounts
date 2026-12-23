@@ -73,7 +73,8 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   (2021); KY HR 29 (2021); MI SR 3, SCR 3, SR 4, SCR 4 (2021), HR 252, 333, 334 (2022), HR 15 (2025), HR 325 (2026); MN HR 1 (2021); WI SR 3 (2021).
 - Rung 3, Congress: H.Res. 1021 (118th), which prints Biden's "victory" in quotation marks and ties it to a suppressed story _(read again 2026-12-23: our copy had lost the marks, and four readers had said 2; with them, four of four say 3)_; H.Res. 1252 (116th); H.Res. 1131 (117th), 547 (118th) and 25 (119th), one text; the letters to Attorney General Barr (2020-12-01), to the
   President (2020-12-09) and to Georgia's Secretary of State (2020-12-15); two Michigan members' statement of 2021-01-04.
-- Rung 3, states: the state legislators' letter of 2021-11-23; the Arizona legislators' joint resolution of 2020-12-14 and AZ HCR 2033 (2022), which find no clear winner; PA HR 1094, SR 410
+- Rung 3, states: the state legislators' letter of 2021-11-23; the Arizona legislators' joint resolution of 2020-12-14 and AZ HCR 2033 (2022), which find no clear winner; MO HR 2 (2020, second extra
+  session), which has "no faith in the validity of the results" _(2026-12-23; four of four)_; PA HR 1094, SR 410
   (2020), HR 7, HR 8, SR 8, 9, 10 (2021); the Pennsylvania letter of 2020-12-30; the Georgia senators' brief; Texas's complaint; GA HR 872 (2024); the Oklahoma House members' letter to
   Congress of 2020-12-22, whose reason is violations "to skew the outcome" and "election tampering" (four of four).
 - Rung 4: the elector certificates of Arizona and Georgia, which carry no condition.

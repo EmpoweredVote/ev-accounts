@@ -737,6 +737,28 @@
           "sha256": "411d465daa8e9205ba969c35ad447fc380cf53c8b4e37ac8780af714f66308d4"
         }
       }
+    },
+    {
+      "id": "3b26a9ff8a4c6360f10630b9726efbb95ba32a4f3b589d9293c2879688249c27",
+      "kind": "record",
+      "url": "https://documents.house.mo.gov/billtracking/bills204/hlrbillspdf/1241H.03I.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "NOW THEREFORE BE IT RESOLVED that the members of the House of Representatives of the one Hundredth General Assembly, Second Extraordinary Session, hereby have no faith in the validity of the results of the 2020 presidential election reported by the states of Pennsylvania, Wisconsin, Michigan, Georgia, Arizona, and Nevada;",
+      "act": "sponsor",
+      "motion": "Sponsor of MO HR2 (2020): Confirms the Missouri House's lack of faith in the 2020 election results",
+      "note": "The measure they co-sponsored, by the Missouri House's own co-sponsor list; the same text was read once for every sponsor. It also says broken election laws were \"of significant magnitude to change the results\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "leg-trial",
+        "fetched_at": "2026-12-23T16:16:35.630Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -792,6 +814,19 @@
       "found": 4,
       "at": "2026-11-04T14:14:55.219Z",
       "by": "identity-mo-2026-11-04b"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Missouri House co-sponsor page of House Resolution 2, 2020 second extraordinary session: https://www.house.mo.gov/CoSponsors.aspx?bill=HR2&year=2020&code=S2"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:16:35.630Z",
+      "by": "leg-trial"
     }
   ]
 }
