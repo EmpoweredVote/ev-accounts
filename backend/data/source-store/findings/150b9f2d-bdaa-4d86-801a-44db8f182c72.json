@@ -1,0 +1,68 @@
+{
+  "politician_id": "150b9f2d-bdaa-4d86-801a-44db8f182c72",
+  "findings": [
+    {
+      "id": "e4ff951040750e8cb75826fc19385bb416b63def9e1f3473d1a8eb656a670bc3",
+      "kind": "own-words",
+      "url": "https://www.kuer.org/politics-government/2022-09-26/want-to-combat-election-misinformation-davis-county-meets-with-voters-face-to-face",
+      "date": "2022-09-26",
+      "date_precision": "day",
+      "passage": "“There was a lot of questions that people had about election security and election integrity,” McKenzie said. “We did have a number of people call us and express their concerns or their doubts.”",
+      "note": "Brian McKenzie, then chief deputy clerk, quoted by KUER. KUER story quoting the Davis County clerk's office on public doubts after 2020 and the town halls it began in response.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector + script (loc/)",
+        "fetched_at": "2026-12-23T16:47:37.024Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2f6beca6da2226fcdd25729dcb48e2be0ac28eeca02c4c0e7a85651a88e08abe",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "McKenzie responded yes to both questions.",
+      "note": "From a survey of every county clerk candidate in Utah. The page states what it asked each of them: \"The Salt Lake Tribune reached out to clerk candidates in all of Utah’s 29 counties, and asked two questions: Did President Joe Biden win the 2020 election? And was that election free and fair?\" The answer is reported without quotation marks.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector + script (loc/)",
+        "fetched_at": "2026-12-23T16:47:37.024Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Utah mayors council members county officials sheriffs Biden legitimately won 2020 election",
+        "search: Utah county commission city council resolution letter lawsuit canvass vote 2020 presidential election result",
+        "search: Utah local candidates voter guide questionnaire 2020 election fraud Biden legitimate",
+        "search: Brian McKenzie Davis County clerk \"2020 election\" Biden OR Trump won OR stolen OR fraud OR certified",
+        "search: Brian McKenzie Davis County clerk \"January 6\" OR \"electoral votes\" OR interview OR questionnaire 2020 election",
+        "opened by script: https://www.kuer.org/politics-government/2022-09-26/want-to-combat-election-misinformation-davis-county-meets-with-voters-face-to-face",
+        "opened by script: https://sltrib.com/news/politics/2022/10/17/what-clerk-candidates-lannie",
+        "opened by script: https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk",
+        "opened by script: https://www.standard.net/news/2026/jun/01/brian-mckenzie-hopes-to-continue-improvements-in-davis-county-clerk-reelection-bid/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T16:47:37.024Z",
+      "by": "source-collector + script (loc/)"
+    }
+  ]
+}

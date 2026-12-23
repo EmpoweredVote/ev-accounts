@@ -1,0 +1,40 @@
+{
+  "politician_id": "1a03e07e-615a-47f9-8377-6afa10fa7dc3",
+  "findings": [
+    {
+      "id": "ff48aa5b3949e8e2c57b6b3f3d9d3955af24b2d9506dbffef34826fcface137c",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk",
+      "date": "2022-10-17",
+      "date_precision": "day",
+      "passage": "Incumbent Clerk Jon Whittaker, the only person running for Iron County clerk, told The Tribune, “There is no evidence of widespread voter fraud in the 2020 election.”When asked if the election was free and fair, he said, “Yes. And in fact, there have been many studies that have shown that it was one of the most free and fair elections we’ve ever held.”",
+      "note": "From a survey of every county clerk candidate in Utah. The page states what it asked each of them: \"The Salt Lake Tribune reached out to clerk candidates in all of Utah’s 29 counties, and asked two questions: Did President Joe Biden win the 2020 election? And was that election free and fair?\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector + script (loc/)",
+        "fetched_at": "2026-12-23T16:47:37.024Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "news survey of Utah county clerk candidates, October 2022"
+      ],
+      "places": [
+        "opened by script: https://sltrib.com/news/politics/2022/10/17/heres-what-county-clerk"
+      ],
+      "found": 1,
+      "at": "2026-12-23T16:47:37.024Z",
+      "by": "source-collector + script (loc/)"
+    }
+  ]
+}

@@ -1234,6 +1234,29 @@
         "fetched_at": "2026-12-23T08:23:22.250Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "207a712542f16ab27b86bf47bd95b31e5dfa49c9fecd78f57e7939d9411627f4",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/sess125_2023-2024/bills/4693.htm",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "passage": "congressional legislation known as the \"Secure the Border Act of 2023,\" H.R. 2, has been introduced which seeks to remedy these and other issues by, among other things, resuming construction on the border wall, tightening asylum standards",
+      "act": "sponsor",
+      "motion": "South Carolina House Resolution 4693 (2023-2024)",
+      "note": "Listed as a sponsor, and matched by member id. The resolution asks Congress to enact H.R. 2 or similar legislation.",
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 signed papers",
+        "fetched_at": "2026-12-23T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
