@@ -40,6 +40,27 @@
         "fetched_at": "2026-12-23T13:48:20.042Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2ca8bcb07ddd9de34084743b5ba918b835ff0ffc0bf2624898a6e429215bcaad",
+      "kind": "own-words",
+      "url": "https://sos.mn.gov/media/zzia53yr/033125-secretaries-of-state-letter-on-the-save-act.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "we write to express our deep concern regarding the Safeguard American Voter Eligibility (SAVE) Act and how the legislation threatens to disenfranchise millions of eligible American citizens",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Joint letter against the SAVE Act and proof of citizenship",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -60,6 +81,25 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.042Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Alexi Giannoulias\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Alexi Giannoulias\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Alexi Giannoulias\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://capitolfax.com/2024/05/29/giannoulias-on-house-floor-while-bill-goes-down",
+        "https://alexiforus.com/giannoulias-supports-state-election-proposal-making-it-easier-to-register-and-vote/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

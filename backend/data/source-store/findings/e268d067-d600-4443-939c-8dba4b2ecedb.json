@@ -2217,6 +2217,26 @@
         "fetched_at": "2026-12-23T08:23:22.269Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d735cb2cc42b034182406188386ba7bc986c362742a453cac3152a963e585c9f",
+      "kind": "own-words",
+      "url": "https://www.baldwin.senate.gov/news/press-releases/review-wisconsin-voter-id-law",
+      "date": "2016-05-02",
+      "date_precision": "day",
+      "passage": "now is the time for a full and thorough review of the constitutionality of the voter ID law",
+      "note": "Signed a May 2016 letter with other Wisconsin members of Congress asking the Justice Department to review the state's photo ID law. The letter says: \"now is the time for a full and thorough review of the constitutionality of the voter ID law\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2287,6 +2307,31 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.269Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Gwen Moore\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Gwen Moore\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Gwen Moore\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://urbanmilwaukee.com/pressrelease/congresswoman-moore-opposes-voter-disenfranchisement-bill/",
+        "https://urbanmilwaukee.com/pressrelease/congresswoman-gwen-moore-statement-on-republican-scheme-to-disenfranchise-voters-allow-insider-trading/",
+        "https://www.thenation.com/article/politics/save-america-act-voter-disenfranchisement/tnamp",
+        "https://www.wispolitics.com/2026/dc-wrap-wisconsin-lawmakers-split-on-gop-bill-to-require-proof-of-citizenship-to-register-to-vote/?pdf=405098",
+        "https://capitolreleases.com/releases/5e7f033f-af6f-40e8-ae23-ffc6fa9ba5ba",
+        "https://www.wpr.org/social-issues/congresswoman-moore-speaks-out-against-voter-id-bill",
+        "https://politifact.com/factchecks/2020/oct/21/gwen-moore/yes-you-can-vote-expired-photo-id-one-caveat/",
+        "https://www.webharvest.gov/congress113th/20141206005746/http://gwenmoore.house.gov/press-releases/gwen-moore-responds-to-7th-circuits-ruling-on-wisconsins-voter-id-law1/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -577,6 +577,28 @@
         "fetched_at": "2026-11-17T23:00:22.061Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5be738550ca09f1e27ab7ca829e61c37fef6f47a2c9821243e4004636ee5573b",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Vote/83932",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-175-2026",
+      "act": "yea",
+      "motion": "final passage in the Senate",
+      "note": "Voted for South Dakota Senate Bill 175 on February 19, 2026. Anyone applying to register to vote would have to give proof of U.S. citizenship, such as a birth certificate, a passport copy or a licence that shows it. A new applicant without proof could vote only for president and Congress. The bill says: \"Any individual applying to register as a voter shall provide documentation, along with the application, to demonstrate that the individual is a United States citizen. The individual shall presen",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -607,6 +629,73 @@
       "found": 1,
       "at": "2026-11-17T23:00:22.061Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: South Dakota legislature voter ID bill 2025 2026 legislators vote proof of citizenship",
+        "search: Vote411 South Dakota 2024 legislative candidates voter ID questionnaire",
+        "search: South Dakota Searchlight candidate questionnaire voter ID legislature",
+        "search: SD Public Broadcasting candidate debate voter ID proof of citizenship legislature",
+        "search: South Dakota SAVE Act legislators statement Dusty Johnson Rounds Thune SAVE America Act",
+        "search: South Dakota absentee ballot ID number bill Mortenson Taffy Howard Liz Larson",
+        "search: South Dakota personal identification affidavit voting bill Jamie Smith Democrats voter ID",
+        "search: South Dakota News Watch candidate voter guide 2024 legislative candidates election integrity",
+        "search: South Dakota legislature proof of citizenship to register to vote bill 2025 hearing testimony",
+        "search: South Dakota Native voters ID Peri Pourier Red Dawn Foster voter ID tribal ID",
+        "search: South Dakota 2026 legislative session election bills citizenship verification voter rolls Searchlight",
+        "search: South Dakota candidate forum 2024 legislative district voter ID Argus Leader Rapid City Journal",
+        "search: South Dakota House vote SB 175 proof of citizenship lawmakers say floor debate Democrats",
+        "search: South Dakota lawmakers voter ID confusion new rules legislator says auditors 2026",
+        "search: South Dakota legislator op-ed voter ID election integrity citizenship column 2025",
+        "search: South Dakota Republican legislative candidate campaign website election integrity voter ID citizens only voting",
+        "search: South Dakota Searchlight 2025 election bills legislature voter ID Carley Mortenson Hansen committee hearing",
+        "search: South Dakota Searchlight 2026 voter ID guidance secretary of state legislators react",
+        "search: South Dakota Freedom Caucus legislators election bills citizenship voter ID statement",
+        "search: South Dakota legislature voter ID bill hearing lawmakers said",
+        "search: South Dakota proof of citizenship to vote bill House committee legislators",
+        "search: South Dakota absentee ballot ID number bill Senate State Affairs testimony",
+        "search: South Dakota Searchlight voter ID personal identification affidavit bill Soye",
+        "search: South Dakota Searchlight citizenship verification voter registration bill 2025 Mortenson OR Hansen OR Howard",
+        "search: South Dakota SAVE Act legislators resolution support proof of citizenship",
+        "search: sdlegislature.gov voter identification bill 2026 session",
+        "search: South Dakota photo ID polls bill Democrats Republicans debate Jamie Smith Liz Larson",
+        "search: South Dakota Public Broadcasting voter ID bill legislators",
+        "search: South Dakota constitutional amendment citizenship voting only citizens ballot measure legislators",
+        "search: South Dakota affidavit instead of ID voting bill repeal legislature",
+        "search: South Dakota Standard OR Dakota News Now legislators election bill voter ID citizenship 2026",
+        "search: SB 175 South Dakota Carley proof of citizenship Senate floor debate Larson Duhamel testimony",
+        "search: South Dakota SJR 503 citizenship amendment House debate Muckey Howard",
+        "search: South Dakota tribal ID voter registration amendment House rejected Pourier Foster",
+        "search: South Dakota SB 75 citizenship driver's license Larson Senate vote lawmakers quoted",
+        "search: South Dakota legislators voter ID proof of citizenship bill press release",
+        "search: South Dakota SAVE Act legislators letter Congress proof of citizenship voting",
+        "search: South Dakota photo ID absentee ballot bill legislator quoted",
+        "search: South Dakota personal affidavit instead of photo ID voting legislator op-ed",
+        "search: South Dakota Searchlight proof of citizenship register to vote bill 2026 lawmakers",
+        "search: South Dakota Searchlight voter ID mail ballot ID number bill Rep. Sen.",
+        "search: Taffy Howard election integrity voter ID citizenship",
+        "search: Liz Larson OR Jamie Smith OR Red Dawn Foster voter ID SAVE Act South Dakota",
+        "search: South Dakota Legislature citizenship verification voter rolls bill Mortenson OR Mehlhaff OR Schoenfish",
+        "search: South Dakota Republican caucus election bill voter ID citizenship newsletter legislative update",
+        "search: South Dakota Democrats legislators oppose proof of citizenship voting SAVE America Act statement",
+        "search: Peri Pourier OR Red Dawn Foster tribal ID voting South Dakota photo ID",
+        "search: Carley SB 175 South Dakota SAVE Act senator said hearing testimony",
+        "search: South Dakota lawmakers House committee proof of citizenship SB 175 vote Rep. said",
+        "search: South Dakota Freedom Caucus election bills voter ID citizenship lawmakers 2026",
+        "search: South Dakota legislator lawsuit SB 175 voter registration League of Women Voters Democratic lawmakers react",
+        "search: South Dakota SB 30 challenge voter citizenship Larson voted against lawmakers said",
+        "search: dakotascout.com voter ID citizenship bill legislators"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

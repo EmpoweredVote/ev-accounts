@@ -120,6 +120,27 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "17b60757c1fb9fa54c778151b59ef83332ec2b0280a82d1b6ed0e84926bad736",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases/a-disaster-for-election-administration",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "passage": "This feels like a solution looking for a problem",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opposes SAVE America Act only.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -144,6 +165,31 @@
       "found": 5,
       "at": "2026-12-23T13:48:20.039Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ned Lamont\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Ned Lamont\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Ned Lamont\" voter ID would support instead sworn statement utility bill interview",
+        "https://portal.ct.gov/sots/press-releases/2026-press-releases/a-disaster-for-election-administration",
+        "https://ctmirror.org/2026/03/26/ct-democrats-save-america-act/",
+        "https://www.newsfromthestates.com/article/ct-governor-secretary-state-speak-out-against-save-america-act",
+        "https://www.wshu.org/connecticut-news/2026-03-26/ct-voter-access-registration-save-act",
+        "https://connecticut.news12.com/2026/03/26/ct-leaders-warn-of-chaos-at-the-polls-under-trumps-save-america-act/2XbuISyb6ATbGIlOFjslXC",
+        "https://www.foxnews.com/politics/connecticut-democrats-demand-ids-recycle-cans-reject-efforts-verify-citizenship-polls.print",
+        "https://www.theblaze.com/news/connecticut-democrats-take-photo-id-really-seriously-just-not-for-voting",
+        "https://portal.ct.gov/governor/news/press-releases/2026/07-2026/governor-lamont-highlights-work-to-protect-elections-and-strengthen-voter-confidence"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

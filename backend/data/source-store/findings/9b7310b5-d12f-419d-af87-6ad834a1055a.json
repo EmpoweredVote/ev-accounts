@@ -480,6 +480,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8bb4dfb6361585241045e6494e868be11d459701eebfa55d62aa97657af2bb58",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/2007/11/15/ellison/",
+      "date": "2007-11-15",
+      "date_precision": "day",
+      "passage": "While photo IDs seem harmless, they are in fact the modern day poll tax",
+      "note": "Spoke in November 2007 against requiring photo ID to vote, when filing a court brief against Indiana's law. Their words: \"While photo IDs seem harmless, they are in fact the modern day poll tax\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -589,6 +609,31 @@
       "found": 4,
       "at": "2026-12-23T13:48:20.046Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Keith Ellison\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Keith Ellison\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Keith Ellison\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.ag.state.mn.us/Office/Communications/2025/03/31_SAVE-Act.asp",
+        "https://www.lrl.mn.gov/archive/minutes/senate/2023/elections/20230117/Elections_20230117_SF26-AG-Ellison-letter.pdf",
+        "https://www.mprnews.org/story/2007/10/31/ellisonvote",
+        "https://www.mprnews.org/story/2011/11/02/ellison-rolls-out-bills-to-take-on-new-state-voter-id-laws",
+        "https://www.startribune.com/ellison-leads-opposition-to-voter-photo-ID-amendment/138824159",
+        "https://www.mprnews.org/2007/11/15/ellison/",
+        "https://theminnesotasun.com/mn-news/keith-ellison-goes-on-rant-against-voter-id-laws-clearly-a-bad-thing/agockowski/2020/01/27/",
+        "https://spokesman-recorder.com/2026/04/21/save-america-act-voter-suppression-black-minnesotans/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

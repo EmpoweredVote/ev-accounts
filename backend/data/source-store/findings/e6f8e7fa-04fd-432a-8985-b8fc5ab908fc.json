@@ -22,6 +22,26 @@
         "fetched_at": "2026-12-23T13:48:20.051Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fc80bd5d6fe8754765cf002e024e7f9a5ca35755d6904d8086ea4c9e19ad11e6",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/46507/race/27987/election/1425",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification. Strongly Disagree",
+      "note": "Answered in a 2022 candidate survey. The survey asks whether people agree or disagree with a statement. The statement and the answer: \"People should be able to vote without photo identification. Strongly Disagree\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -40,6 +60,22 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.051Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Todd Russ Oklahoma Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ivoterguide.com/candidate/46507/race/27987/election/1425"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

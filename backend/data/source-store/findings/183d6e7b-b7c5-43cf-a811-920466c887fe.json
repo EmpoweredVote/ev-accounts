@@ -561,6 +561,28 @@
         "fetched_at": "2026-12-23T08:23:22.247Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5264f64cbd20a7b777e13da8d7cdb411bb7ef4f2936396a592bc28afab5e4e6a",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2023/0/SB0953/PN1163",
+      "date": "2023-10-13",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-953-2023",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Pennsylvania Senate Bill 953 (2023). People could register on election day by proving where they live. A driver's license works, but so does another approved document or a sworn statement from a registered voter in the district, so photo ID is not required. The bill says: \"by any of the following methods: ... By the written statement of an elector registered to\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

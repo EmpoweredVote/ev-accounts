@@ -524,6 +524,26 @@
         "fetched_at": "2026-12-22T20:40:36.184Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "adf9d28dd5a8209ce22453342c28ce387eb31816c7513483d5d105462e47c0ae",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2026/04/03/no-shomari-figures-was-not-embarrassed-at-a-town-hall/",
+      "date": "2026-04-03",
+      "date_precision": "day",
+      "passage": "Everybody has an ID, right? So, my thoughts on it are a little bit different",
+      "note": "ID with no kind named; support for requirement is indirect speech",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -601,6 +621,27 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.208Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Shomari Figures \"voter ID\" OR \"photo ID\"",
+        "search: Shomari Figures \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Shomari Figures voter ID would support instead sworn statement utility bill interview",
+        "https://www.foxnews.com/politics/watch-house-democrat-gets-unexpected-response-when-he-asks-constituents-about-voter-id-requirements",
+        "https://www.alreporter.com/2026/04/03/no-shomari-figures-was-not-embarrassed-at-a-town-hall/",
+        "https://www.bizpacreview.com/2026/04/02/dem-rep-elicits-epic-self-own-when-he-asks-audience-if-they-have-photo-ids-1630665/",
+        "https://www.aol.com/articles/watch-house-democrat-gets-unexpected-140830207.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

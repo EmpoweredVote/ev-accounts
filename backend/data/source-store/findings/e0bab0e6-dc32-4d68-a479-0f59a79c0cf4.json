@@ -95,6 +95,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "81cea94744368fd697b78e44513703f79f0cfb126d4b96c8b173544d01fd783d",
+      "kind": "own-words",
+      "url": "https://www.ag.idaho.gov/newsroom/attorney-general-labrador-calls-on-congress-to-pass-the-safeguard-american-voter-eligibility-save-act/",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "Attorney General Raúl Labrador joined a 22-state coalition of state attorneys general in a letter calling on Congressional Leaders to support and pass the Safeguard American Voter Eligibility",
+      "note": "As Idaho attorney general, joined a letter in July 2024 urging Congress to pass the SAVE Act, which requires proof of citizenship to register to vote. His office's release says: \"Attorney General Raúl Labrador joined a 22-state coalition of state attorneys general in a letter calling on Congressional Leaders to support and pass the Safeguard American Voter Eligibility\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -116,6 +136,28 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.042Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Raul Labrador\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Raul Labrador\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Raul Labrador\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://ag.idaho.gov/newsroom/attorney-general-labrador-successfully-defends-idaho-voter-id-laws-in-federal-court",
+        "https://www.ag.idaho.gov/newsroom/attorney-general-labrador-calls-on-congress-to-pass-the-safeguard-american-voter-eligibility-save-act/",
+        "https://legalnewsline.com/stories/661885351-attorney-general-labrador-calls-on-congress-to-pass-the-safeguard-american-voter-eligibility-save-act",
+        "https://www.democracydocket.com/wp-content/uploads/2023/03/54-2023-11-17-defs-msj.pdf",
+        "https://www.democracydocket.com/wp-content/uploads/2023/03/59-2023-12-22-Defendants-reply-in-support-of-msj.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

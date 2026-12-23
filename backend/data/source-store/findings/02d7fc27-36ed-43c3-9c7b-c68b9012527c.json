@@ -1,6 +1,27 @@
 {
   "politician_id": "02d7fc27-36ed-43c3-9c7b-c68b9012527c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "36ebdf9cb8cee8de21418c15564928778a730c3387705e2f180f0946584be1ae",
+      "kind": "own-words",
+      "url": "https://news.mt.gov/Governors-Office/Governor_Greg_Gianforte_Secretary_Christi_Jacobsen_Implement_Photo_ID_to_Vote",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Photo identification for voting is common sense for the integrity of our Montana elections",
+      "note": "As Montana's top elections official, backed the state's 2025 law requiring photo ID to vote. Their words: \"Photo identification for voting is common sense for the integrity of our Montana elections\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -19,6 +40,31 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.047Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Christi Jacobsen \"voter ID\" OR \"photo ID\"",
+        "search: Christi Jacobsen \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Christi Jacobsen voter ID would support sworn statement utility bill interview questionnaire",
+        "https://sosmt.gov/victory-for-the-integrity-of-elections-secretary-christi-jacobsen-celebrates-court-decision-on-montanas-voter-id-law/",
+        "https://sosmt.gov/secretary-christi-jacobsen-montanas-photo-voter-id-bill-heads-to-governors-desk/",
+        "https://sosmt.gov/secretary-christi-jacobsen-dispels-attacks-on-montanas-commonsense-voting-laws/",
+        "https://sosmt.gov/secretary-christi-jacobsen-dispels-attacks-on-montanas-commonsense-voting-laws-2/",
+        "https://sosmt.gov/pair-of-secretary-jacobsens-priority-bills-signed-to-montana-law/",
+        "https://newstalkkgvo.com/kgvo-speaks-with-secretary-of-state-jacobsen-on-new-voting-laws",
+        "https://apps.montanafreepress.org/election-guide-2024/candidates/christi-jacobsen/",
+        "https://kbulnewstalk.com/montana-secretary-of-state-backs-changes-to-same-day-registration/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

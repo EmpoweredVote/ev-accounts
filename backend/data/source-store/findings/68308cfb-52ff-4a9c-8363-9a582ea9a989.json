@@ -613,6 +613,49 @@
           "sha256": "149d7474ae33f3558091f1e7fe97dba59780ef5e4f731e28d14e5c174b5aaa12"
         }
       }
+    },
+    {
+      "id": "84904a1ac7a60eeac52b456be695bca61821d009f6199a47a83ef7c9725485d9",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCM2015/id/1566556",
+      "date": "2025-05-06",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2015-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (17-11).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e82f041a9907dc08a420da60e50f575fc4ee106a50d7d58cf05e4b3f41e14ef0",
+      "kind": "own-words",
+      "url": "https://www.democracydocket.com/news-alerts/arizona-passes-voter-id-ballot-measure-for-november/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This is a rushed attempt and a very thinly veiled attempt to eliminate mail-in voting",
+      "instrument_id": "AZ-HCR-2001-2026",
+      "note": "Opposes the Arizona ballot measure only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -699,6 +742,77 @@
       "found": 1,
       "at": "2026-11-11T04:12:44.213Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Arizona legislative candidates voter guide Vote411 voter ID questionnaire 2024",
+        "search: Arizona legislature candidates questionnaire voter ID proof of citizenship azcentral voter guide",
+        "search: Alexander Kolodin voter ID proof of citizenship statement",
+        "search: Arizona Democratic legislators SAVE Act statement proof of citizenship oppose",
+        "search: Arizona state senator candidate debate election integrity voter ID early ballot",
+        "search: Arizona legislative district candidates forum voter ID answers KJZZ/Mirror/Capitol Times",
+        "search: Arizona Republican legislators SAVE America Act support letter state lawmakers",
+        "search: Janae Shamp/Justin Olson/Selina Bliss/Matt Gress voter ID early ballot ID bill",
+        "search: Arizona Votebeat legislators proof of citizenship federal-only voters bill quote",
+        "search: Arizona Senate Democrats Sundareshan Ortiz Diaz voter ID bill statement",
+        "search: Arizona candidate campaign website issues election integrity voter ID state representative",
+        "search: Arizona legislators early ballot affidavit ID requirement ballot measure legislators say",
+        "search: Arizona Prop 144 voter ID legislators Gillette/Kolodin/Bliss/Heap/Keshel quoted",
+        "search: Arizona House Democrats De Los Santos Stahl Hamilton voter ID mail ballot SCR 1001 statement",
+        "search: Prop 309 2022 Arizona legislators voter ID Capitol Times Allen Farnsworth Gillette",
+        "search: Arizona Freedom Caucus legislators SAVE America Act Hoffman letter signed",
+        "search: Arizona Capitol Times Republicans bring back Florida-style election measure voter ID Shamp Gillette",
+        "search: Arizona legislator op-ed voter ID mail ballots proof of citizenship 2026",
+        "search: Arizona legislators voter ID mail ballot bill floor debate Kolodin",
+        "search: Arizona proof of citizenship voting bill Senate Democrats said Hobbs veto",
+        "search: Arizona Early Ballot ID SB 1485 HB 2243 legislators quoted voter ID",
+        "search: Arizona legislature SAVE Act resolution Republicans Democrats statement Hildy Angius Janae Shamp",
+        "search: Arizona ballot measure 2026 voter ID Prop referral legislature Republicans mail ballot ID",
+        "search: Arizona House committee hearing voter ID Democrats Analise Ortiz Flavio Bravo Priya Sundareshan",
+        "search: Arizona federal-only voters proof of citizenship legislature bill Gress Olson Heap Carbone",
+        "search: azleg.gov voter identification bill 2025 Senate Elections Committee minutes",
+        "search: Arizona Mirror voter ID bill lawmakers Sylvia Allen Selina Bliss Lisa Fink",
+        "search: Arizona Capitol Times ID early ballot drop off bill Epstein Alston Gabaldon Sundareshan",
+        "search: Arizona Native American voters ID bill tribal ID Peshlakai Tsosie Hatathlie testimony",
+        "search: Arizona SB1011 SB1012 HB2492 proof of citizenship Kolodin Hobbs veto statement",
+        "search: Prop 144 Arizona voter ID legislative council arguments for against legislators",
+        "search: Prop 309 2022 Arizona voter ID legislators Senate vote arguments",
+        "search: Arizona House passes HCR 2001 voter ID amendment floor vote quoted",
+        "search: Arizona married women proof of citizenship birth certificate bill legislators",
+        "search: Arizona Senate SAVE Act committee SAVE checks agencies bill ACLU legislators",
+        "search: Arizona 2026 voter guide candidates legislature voter ID photo ID questionnaire answer",
+        "search: Arizona legislators SAVE Act proof of citizenship statement Kolodin",
+        "search: Arizona Senate Democrats press release voter ID early ballot SB1011 senator quoted",
+        "search: Arizona House Democrats caucus statement SAVE America Act proof of citizenship voters",
+        "search: Arizona Republican legislators letter Congress pass SAVE Act signed",
+        "search: Arizona lawmaker op-ed voter ID early ballot drop-off ID requirement",
+        "search: Arizona legislature federal-only voters proof of citizenship bill Hobbs veto legislator said",
+        "search: Arizona Mirror voter ID bill Senate committee lawmakers testimony 2026",
+        "search: Arizona Capitol Times proof of citizenship ballot measure legislature referral voter ID 2026",
+        "search: Alexander Kolodin voter ID newsletter OR op-ed OR post",
+        "search: Arizona legislators amicus brief lawsuit proof of citizenship Mi Familia Vota RNC",
+        "search: Arizona Democratic legislators Native American voters ID tribal ID polling SAVE Act Peshlakai Hatathlie Tsosie",
+        "search: azleg.gov Arizona voter ID bill 2026 sponsors Shamp Werner Farnsworth Gress Olson",
+        "search: Arizona Navajo Nation voter ID bill legislators Hatathlie Peshlakai Tsosie chaos rural Navajo",
+        "search: Arizona Senate Republicans press release election bill voter ID Shamp OR Werner OR Farnsworth OR Hoffman OR Bolick",
+        "search: Prop 144 HCR 2001 voter ID Arizona legislators arguments for sign names",
+        "search: Arizona House Democrats press release voter suppression ID early ballot Rep. quoted Sandoval OR Contreras OR Gutierrez OR Villegas",
+        "search: Votebeat Arizona voter ID ballot measure Kolodin Democrats lawmakers say",
+        "search: Arizona Republican state lawmakers sign letter Senate SAVE America Act Arizona state legislators",
+        "search: Arizona legislator Facebook OR X post voter ID proof of citizenship Rep. Sen. Arizona 2026 campaign",
+        "search: Arizona legislature HB2806 SAVE program voter registration Hobbs veto House Democrats Senate Democrats statement",
+        "https://coppercourier.com/news/az-dems-defend-voting-rights/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

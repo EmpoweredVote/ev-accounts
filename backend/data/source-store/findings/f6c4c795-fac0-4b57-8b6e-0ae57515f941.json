@@ -704,6 +704,28 @@
           "sha256": "3bf4a348490f2590905835d2240c6275e062ad3f9f1db481488669a2fc1c9c82"
         }
       }
+    },
+    {
+      "id": "ceabcb7855a61cf5837d9064b5573f7c5df74e7cb0b1d835b6a738f0c75fc441",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/bill/LD34/2023",
+      "date": "2023-01-04",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-34-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Maine LD 34 (2023). The bill requires photo ID to vote in person and offers a free photo ID card to people who have none. It does not say that a voter without photo ID is turned away or that the ballot is not counted. The bill says: \"must present proof of identity in ... the form of a photograph identification document and\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

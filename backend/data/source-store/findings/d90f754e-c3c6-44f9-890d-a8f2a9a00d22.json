@@ -129,6 +129,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "65b31fdb5c9dd78e5c9356524a70e5a3ca17e768fa660160a07187ed0060d17a",
+      "kind": "own-words",
+      "url": "https://www.wtoc.com/2026/04/08/georgia-ag-backs-supreme-court-bid-reinstate-arizona-voter-citizenship-requirements/?tbref=hp",
+      "date": "2026-04-08",
+      "date_precision": "day",
+      "passage": "Georgia Attorney General Chris Carr has joined a 25-state coalition urging the U.S. Supreme Court to reinstate parts of an Arizona election law that requires proof of citizenship for full voter registration",
+      "note": "As Georgia attorney general, signed a court brief in April 2026 for Arizona's law requiring proof of citizenship to register to vote. The announcement says: \"Georgia Attorney General Chris Carr has joined a 25-state coalition urging the U.S. Supreme Court to reinstate parts of an Arizona election law that requires proof of citizenship for full voter registration\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -178,6 +198,31 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.040Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Chris Carr Georgia attorney general \"voter ID\" OR \"photo ID\"",
+        "search: Chris Carr Georgia \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: Chris Carr Georgia voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.wtoc.com/2026/04/08/georgia-ag-backs-supreme-court-bid-reinstate-arizona-voter-citizenship-requirements/?tbref=hp",
+        "https://albanyceo.com/news/2025/10/carr-backs-rule-requiring-proof-citizenship-vote-federal-elections",
+        "https://law.georgia.gov/node/21536",
+        "https://law.georgia.gov/node/21991",
+        "https://law.georgia.gov/node/21666",
+        "https://wlos.com/news/nation-world/georgia-voting-law-is-about-security-access-and-transparency-says-carr",
+        "https://gov.georgia.gov/press-releases/2021-07-28/governor-kemp-attorney-general-carr-issue-statement-states-response-doj",
+        "https://thecurrentga.org/2021/05/05/georgia-ag-denies-discrimination-in-states-controversial-new-election-law/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -3164,6 +3164,31 @@
         "fetched_at": "2026-12-23T08:23:22.266Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3291,6 +3316,31 @@
       "found": 9,
       "at": "2026-12-23T08:23:22.266Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Yvette Clarke\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Yvette Clarke\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Yvette Clarke\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://clarke.house.gov/clarke-condemns-passage-of-the-save-act",
+        "https://clarke.house.gov/clarke-issues-statement-on-republicans-passing-voter-suppression-bill",
+        "https://clarke.house.gov/?p=102290",
+        "https://clarke.house.gov/?p=102878",
+        "https://clarke.house.gov/?p=102770",
+        "https://thegrio.com/2026/02/12/trump-backed-save-act-will-make-it-harder-for-black-voters-critics-say/",
+        "https://clarke.house.gov/congresswoman-clarke-s-statement-on-court-decision-to-disenfranchise",
+        "https://clarke.house.gov/clarke-votes-yes-to-critical-anti-gerrymandering-and-voting-rights-protection-package-h-r-1-for-the-people-act-of-2021"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

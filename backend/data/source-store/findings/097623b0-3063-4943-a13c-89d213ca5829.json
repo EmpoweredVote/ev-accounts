@@ -2774,6 +2774,26 @@
         "fetched_at": "2026-12-23T08:23:22.255Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "efaef61f12f06d847271106ec9bbdfa081d37cd7a60666fd764b949e652d88d0",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2014/oct/14/debbie-wasserman-schultz/wasserman-schultz-says-states-id-law-struck-down/",
+      "date": "2014-10-14",
+      "date_precision": "day",
+      "passage": "I am pleased with the judicial decisions yesterday striking down burdensome photo ID laws in those states",
+      "note": "Welcomed court rulings against state photo ID laws in October 2014. Their words: \"I am pleased with the judicial decisions yesterday striking down burdensome photo ID laws in those states\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2851,6 +2871,31 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.255Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Debbie Wasserman Schultz\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Debbie Wasserman Schultz\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Debbie Wasserman Schultz\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://politifact.com/?p=336666",
+        "https://democraticwomenscaucus.house.gov/media/press-releases/democratic-womens-caucus-demands-speaker-johnson-scrap-save-act-legislation",
+        "https://m.washingtontimes.com/news/2011/dec/1/democrats-push-back-against-voter-id-laws/",
+        "https://politifact.com/factchecks/2011/jun/09/debbie-wasserman-schultz/debbie-wasserman-schultz-compares-gop-backed-votin/",
+        "https://politifact.com/factchecks/2014/oct/14/debbie-wasserman-schultz/wasserman-schultz-says-states-id-law-struck-down/",
+        "https://news.grabien.com/story/dem-rep-wasserman-schultz-voter-id-is-about-preventing-people-from-vot",
+        "https://floridadaily.com/gop-targeting-florida-congressional-democrats-seats-over-voter-id/",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

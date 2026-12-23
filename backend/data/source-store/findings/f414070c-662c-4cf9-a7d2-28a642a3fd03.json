@@ -58,7 +58,73 @@
           "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
         }
       }
+    },
+    {
+      "id": "048600fe4dfa0d085d584af0aab4bdd896deaf1d5b5cdd36b65a9ade0b6de018",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0313.html",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-313-2022",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (56-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d617d723ad117668cdc27b5519582a6b34d5445368ec583296861068d1e9a2be",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0036.html",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-36-2020",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (73-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Salt Lake County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council mayor Wilson clerk Chapman"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

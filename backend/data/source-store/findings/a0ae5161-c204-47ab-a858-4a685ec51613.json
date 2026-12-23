@@ -318,6 +318,71 @@
         "fetched_at": "2026-12-23T13:48:20.047Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0b72bbd3756fcb063f25aa1086a648b9f642d1df37437ba9442afd35c18ebc2e",
+      "kind": "record",
+      "url": "https://magnoliatribune.com/2026/04/01/governor-signs-shield-act-into-law-seeking-to-further-safeguard-mississippi-elections/",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-SB-2588-2026",
+      "act": "signed",
+      "motion": "signed by the governor",
+      "note": "Signed the bill as governor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "148b315851124ae945968232c6313379e30ab699c014361574d438e092055fc0",
+      "kind": "record",
+      "url": "https://www.supertalk.fm/reeves-signs-legislation-ensuring-only-american-citizens-can-vote-in-mississippi",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-1510-2022",
+      "act": "signed",
+      "motion": "signed by the governor",
+      "note": "Signed the bill as governor.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "67b5d574d771d261d53718ea83c3915631888320c02c73dd1fbc05e70c5141cc",
+      "kind": "own-words",
+      "url": "https://wtop.com/national/2026/04/florida-and-mississippi-enact-voter-citizenship-checks-sparking-a-lawsuit-in-the-sunshine-state/",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "This is another win for election integrity in Mississippi (and America",
+      "instrument_id": "MS-SB-2588-2026",
+      "note": "Praises new law the page groups with proof-of-citizenship laws",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -392,6 +457,31 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.047Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Tate Reeves \"voter ID\" OR \"photo ID\"",
+        "search: Tate Reeves \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Tate Reeves voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.ntd.com/mississippi-enacts-proof-of-citizenship-voter-law_1136303.html",
+        "https://www.mississippifreepress.org/mississippi-governor-signs-shield-act-into-law-enacting-voter-citizenship-checks/",
+        "https://www.mississippifreepress.org/mississippi-senators-seek-easier-birth-certificate-access-under-new-voter-law/",
+        "https://www.foxnews.com/politics/florida-mississippi-join-wave-states-tightening-voter-citizenship-rules",
+        "https://www.mpbonline.org/blogs/news/shield-act-heads-to-tate-reeves-after-mississippi-lawmakers-approve-voter-verification-bill/",
+        "https://news.ballotpedia.org/2026/04/20/mississippi-legislators-enact-citizenship-checks-for-voter-list-maintenance-seven-other-election-related-bills/",
+        "https://mississippitoday.org/2026/10/12/gop-states-voting-rules-trump-midterm/",
+        "https://www.mississippifreepress.org/22944/gov-reeves-signs-law-requiring-citizenship-checks-for-voting-in-mississippi/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

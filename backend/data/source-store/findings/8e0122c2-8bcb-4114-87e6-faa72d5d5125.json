@@ -217,6 +217,28 @@
         "fetched_at": "2026-11-06T14:01:21.292Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3dba63f3cacd18f7439de38e0c7a1bcc99e3a6df4dddba4d05146ef48588167f",
+      "kind": "record",
+      "url": "https://legiscan.com/NC/rollcall/S824/id/780992",
+      "date": "2018-12-18",
+      "date_precision": "day",
+      "instrument_id": "NC-S-824-2018",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (33-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -264,6 +286,28 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.048Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Jeff Jackson North Carolina attorney general \"voter ID\" OR \"photo ID\"",
+        "search: Jeff Jackson North Carolina \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Jeff Jackson North Carolina voter ID would support instead sworn statement utility bill interview",
+        "https://ncdoj.gov/attorney-general-jeff-jackson-sues-over-new-mail-in-ballot-rule-that-could-prevent-eligible-north-carolinians-from-voting/",
+        "https://www.foxcarolina.com/2026/04/03/attorney-general-sues-trump-administration-protect-voting-rights/",
+        "https://wlos.com/news/local/north-carolina-attorney-general-jeff-jackson-22-states-lawsuit-president-donald-trump-voting-executive-order-list-eligible-voters-service-members-constitution-unitd-states-postal-office-department-homeland-security-usps",
+        "https://www.aol.com/news/nc-ag-jackson-joins-lawsuit-205947204.html",
+        "https://ncdoj.gov/?p=371953"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

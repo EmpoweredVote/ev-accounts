@@ -811,6 +811,72 @@
         "fetched_at": "2026-10-31T20:33:58.919Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "06859c49231366409c6ebcd082d56654a73867eb3c7322c60c3e4c86a5c09f71",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/SB0010/id/1538227",
+      "date": "2025-04-07",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-10-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (39-9).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0da3e17cf42858840b09ca1a8a42190c9705998a558e206726162222f9d714f5",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1291245",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (36-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c943943a6ba715d5f07b884e896f5cc6449d5b3c2ffe03217455abcbd3834b9",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1485/id/1038008",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1485-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (42-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

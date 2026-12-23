@@ -1185,6 +1185,56 @@
           "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
         }
       }
+    },
+    {
+      "id": "00f1adb2c780c5a3ad0ee06527847543490624bfcaf7a7c07741eee87d924f79",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-001",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-1-2025",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "80f144e4457f3f73bb13b43eb90b8f829e0096b48c2c540165c94c41898e25e1",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-276",
+      "date": "2023-04-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-276-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (44-19).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1212,6 +1262,75 @@
       "found": 2,
       "at": "2026-11-19T03:15:32.116Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Colorado legislature voter ID bill 2025 testimony senator representative",
+        "search: Vote411 Colorado 2024 candidate voter ID legislature",
+        "search: Colorado state legislator SAVE Act proof of citizenship statement",
+        "search: Colorado Republican legislators photo ID ballot initiative voter ID 2026",
+        "search: Colorado Sun candidate questionnaire voter ID state house",
+        "search: Colorado Democrats legislators oppose SAVE America Act voter ID Colorado mail ballots",
+        "search: Colorado Newsline voter ID bill Republican Ken DeGraaf Scott Bottoms Matt Soper",
+        "search: Colorado Public Radio candidate voter guide voter ID state senate 2024",
+        "search: Colorado lawmakers Trump executive order elections proof of citizenship Colorado legislators respond",
+        "search: Colorado senator Mark Baisley Lynda Zamora Wilson Rod Pelton voter ID election integrity",
+        "search: Colorado Secretary of State Griswold voter ID legislators hearing ID number mail ballot signature",
+        "search: Colorado candidates debate voter ID legislature candidate says",
+        "search: Colorado General Assembly 2026 bill voter identification mail ballot HB26 SB26 Republican sponsor",
+        "search: Colorado state representative op-ed voter ID Amendment 84 legislator",
+        "search: Colorado lawmakers work to protect voter rights after Trump elections order Colorado Voting Rights Act",
+        "search: Colorado Voting Rights Act SB25-001 floor debate Republicans voter ID amendment",
+        "search: Colorado Republican legislators statement mail ballot voter ID Colorado Voter Trust Initiative",
+        "search: Colorado Politics 2023 2024 voter ID bill House State Affairs DeGraaf HB24-1279",
+        "search: Colorado legislators voter ID bill hearing Republicans Democrats quoted",
+        "search: Colorado House committee kills photo ID voting bill Soper Bottoms Ricks",
+        "search: Colorado proof of citizenship to vote bill legislature SAVE Act Colorado lawmakers",
+        "search: Colorado mail ballot ID number bill Senate State Affairs Baisley Marchman Rodriguez",
+        "search: Colorado voter ID ballot initiative 2026 legislators say",
+        "search: Colorado Newsline voter identification bill Republican lawmaker Democrats reject",
+        "search: Colorado Sun voter ID bill legislature Hanks Weissman Gonzales Bridges",
+        "search: leg.colorado.gov bill voter identification requirement committee hearing",
+        "search: Colorado SB25 HB25 voter identification citizenship verification bill Republicans Marshall Woog Bradley",
+        "search: Colorado Democrats oppose SAVE America Act statement Griswold legislators",
+        "search: Colorado Politics voter ID bill Senate Republicans Kirkmeyer Rich Liston Simpson",
+        "search: Colorado lawmakers noncitizen voting bill proof of citizenship register hearing testimony",
+        "search: Amendment 84 Colorado mail ballot ID Republican lawmakers Democrats legislators quoted",
+        "search: Colorado 2026 legislature bill voter ID HB26 Republicans proof of citizenship mail-in voter registration Democrats vote down",
+        "search: HB25-1193 mail ballot identification Colorado House State Affairs hearing",
+        "search: Colorado lawmakers work protect voter rights after Trump elections order proof of citizenship",
+        "search: Colorado state senator op-ed SAVE Act proof of citizenship voter ID",
+        "search: Colorado Republican legislators press release voter ID photo ID bill House caucus",
+        "search: Colorado legislators letter oppose SAVE America Act",
+        "search: Colorado Senate Republicans voter ID mail ballots ID number Baisley Liston Kirkmeyer",
+        "search: Colorado Democrats statement Trump executive order proof of citizenship Weissman Bridges Gonzales",
+        "search: Colorado voter ID ballot initiative 2026 Bottoms DeGraaf Soper",
+        "search: Colorado lawmakers newsletter voter ID election integrity",
+        "search: Colorado SOS Griswold DOJ voter roll lawsuit legislators react",
+        "search: Colorado Sun legislators voter ID hearing testimony",
+        "search: Colorado Newsline SAVE Act state lawmakers react",
+        "search: Colorado legislator candidate website voter ID photo ID",
+        "search: Dusty Johnson / Ryan Gonzalez / Rick Taggart voter ID proof of citizenship",
+        "search: Colorado lawmakers protect voter rights after Trump elections order",
+        "search: Republicans revive bid proof of citizenship mail-in registration Colorado",
+        "search: Colorado Voter Trust Initiative Initiative 362 legislators endorse",
+        "search: Colorado 2026 bill protect elections federal intrusion Wallace",
+        "search: Colorado state representative voter ID 2026 bill HB26 photo ID",
+        "search: Colorado legislators amicus brief lawsuit election executive order",
+        "https://www.cpr.org/2026/04/14/colorado-elections-bill-moves-through-statehouse/",
+        "https://www.cohousedems.com/news/icymi%3A-signed!-bill-to-safeguard-colorado%E2%80%99s-gold-standard-elections",
+        "https://www.cohousedems.com/news/bill-to-safeguard-colorado%E2%80%99s-gold-standard-elections-moves-forward"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

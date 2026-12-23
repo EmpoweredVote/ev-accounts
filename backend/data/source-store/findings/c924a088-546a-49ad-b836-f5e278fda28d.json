@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-23T13:48:20.054Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "33083d7a40d83a11242dfa6d24c250ca897b78f87ef6b0903bb9d639086b555f",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2015/aug/26/sid-miller/sid-miller-says-voters-mexico-must-have-tamper-pro",
+      "date": "2015-08-26",
+      "date_precision": "day",
+      "passage": "Voter ID laws seem to be working well in Mexico and they worked well in Texas. Our elections should be free from fraud and abuse",
+      "note": "Praised Texas's voter ID law, which requires photo ID, in August 2015. Their words: \"Voter ID laws seem to be working well in Mexico and they worked well in Texas. Our elections should be free from fraud and abuse\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -39,6 +59,24 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.054Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Sid Miller Texas Agriculture Commissioner \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Sid Miller \"voter ID\" OR \"citizenship\" voting election statement Agriculture Commissioner",
+        "https://www.politifact.com/factchecks/2015/aug/26/sid-miller/sid-miller-says-voters-mexico-must-have-tamper-pro",
+        "https://voterguide.dallasnews.com/2022-primary/candidates/2323"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

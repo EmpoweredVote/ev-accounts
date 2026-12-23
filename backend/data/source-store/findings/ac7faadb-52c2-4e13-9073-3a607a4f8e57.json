@@ -1126,6 +1126,26 @@
         "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e7a14d3efb9cf8094cd0fbd6b79f67ea7fe64afbffe9163a88275f686c78840e",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2017/may/24/tammy-baldwin/photo-id-law-caused-200000-drop-wisconsin-voter-tu",
+      "date": "2017-05-24",
+      "date_precision": "day",
+      "passage": "Voter turnout in 2016 was reduced by approx. 200,000 votes because of WI’s photo ID laws",
+      "note": "Criticized Wisconsin's photo ID law in May 2017. Their words: \"Voter turnout in 2016 was reduced by approx. 200,000 votes because of WI’s photo ID laws\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1285,6 +1305,30 @@
       "found": 5,
       "at": "2026-12-23T03:26:29.089Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tammy Baldwin\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Tammy Baldwin\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Tammy Baldwin\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://urbanmilwaukee.com/2026/02/07/wisconsin-us-sen-tammy-baldwin-opposes-gop-bill-to-restrict-voting/",
+        "https://www.wispolitics.com/2026/dc-wrap-wisconsin-lawmakers-split-on-gop-bill-to-require-proof-of-citizenship-to-register-to-vote/?pdf=405098",
+        "https://www.politifact.com/factchecks/2017/may/24/tammy-baldwin/photo-id-law-caused-200000-drop-wisconsin-voter-tu",
+        "https://www.baldwin.senate.gov/news/press-releases/baldwin-calls-to-pass-bill-to-protect-the-freedom-to-vote-and-strengthen-our-democracy",
+        "https://www.dailycardinal.com/article/2016/10/wisconsin-democrats-ask-doj-to-monitor-elections",
+        "https://urbanmilwaukee.com/pressrelease/baldwin-colleagues-introduce-bill-to-counter-trumps-attacks-on-american-elections/",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

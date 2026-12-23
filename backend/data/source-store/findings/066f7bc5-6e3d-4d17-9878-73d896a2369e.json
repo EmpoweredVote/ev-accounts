@@ -263,6 +263,26 @@
         "fetched_at": "2026-12-23T13:48:20.052Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c52b8a91771b6c1dc2d692678a3b51a116843408cd5a17c418f9887e121fd0b2",
+      "kind": "own-words",
+      "url": "https://www.spotlightpa.org/news/2026/08/pennsylvania-governor-race-elections-voting-shapiro-garrity/",
+      "date": "2026-08",
+      "date_precision": "month",
+      "passage": "You have to have an ID to do anything",
+      "note": "Backs voter ID, no kind named",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -338,6 +358,25 @@
       "found": 7,
       "at": "2026-12-23T13:48:20.052Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Stacy Garrity Pennsylvania Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Stacy Garrity Shapiro \"secure elections\" noncitizens registered to vote",
+        "https://triblive.com/opinion/salewa-ogunmefun-save-act-is-a-solution-in-search-of-a-problem/",
+        "https://www.spotlightpa.org/news/2026/08/pennsylvania-governor-race-elections-voting-shapiro-garrity/",
+        "https://www.votebeat.org/pennsylvania/2026/08/20/josh-shapiro-stacy-garrity-governor-2026-midterm-election-policy/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

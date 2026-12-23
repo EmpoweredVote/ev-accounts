@@ -40,6 +40,27 @@
         "fetched_at": "2026-12-23T13:48:20.056Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e3e282c88bd155b488cb0c5c0e73a1326039ed6db4ad5725c97c52277e78d44d",
+      "kind": "own-words",
+      "url": "https://www.vermontpublic.org/show/vermont-edition/2026-10-05/2026-election-interviews-vermont-secretary-of-state",
+      "date": "2026-10-05",
+      "date_precision": "day",
+      "passage": "I don't think that we should be putting unnecessary barriers in front of people's right to vote",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Against a SAVE Act-like law; no other standard given",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -64,6 +85,29 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.056Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sarah Copeland Hanzas\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Sarah Copeland Hanzas\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement",
+        "search: \"Copeland Hanzas\" voter ID sworn statement utility bill interview",
+        "https://www.notus.org/policy/states-save-america-act-eligible-voters",
+        "https://vtdigger.org/2025/04/11/final-reading-vermont-leaders-pan-gop-led-federal-voter-id-bill/",
+        "https://www.welch.senate.gov/vermont-leaders-push-back-against-trump-threat-to-do-away-with-mail-in-voting/",
+        "https://www.wcax.com/2026/02/05/vermont-leaders-rebuke-trumps-nationalizing-elections-comments/?outputType=amp",
+        "https://www.vermontpublic.org/show/vermont-edition/2026-10-05/2026-election-interviews-vermont-secretary-of-state",
+        "https://www.vermontpublic.org/npr-news/2025-04-11/the-house-has-passed-the-trump-backed-save-act-here-are-8-things-to-know"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

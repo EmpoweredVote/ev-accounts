@@ -496,6 +496,50 @@
         "fetched_at": "2026-12-23T08:23:22.224Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "85fceaf7d1c69aa62ee1bc393a30400b8ac7b8f6e750f65dcfbbd39b83161c2d",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Resolution 838 on March 6, 2026. The amendment requires voters to present photo ID before casting a ballot, and does not say what happens to a voter who has none. It limits voting to citizens but asks nobody for proof of citizenship. The proposal says: \"registered electors must present ... photographic identification, the forms of which the General Assembly shall provide by law, prior to casting a ballot in any election\". Joined as a sponsor of Georgia House Bill 400 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5f5398a77c3687665a477684688deec95b12ed5f36d1162965d2ad5b8caf1c59",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/HB400/2019",
+      "date": "2019-02-20",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-400-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Resolution 838 on March 6, 2026. The amendment requires voters to present photo ID before casting a ballot, and does not say what happens to a voter who has none. It limits voting to citizens but asks nobody for proof of citizenship. The proposal says: \"registered electors must present ... photographic identification, the forms of which the General Assembly shall provide by law, prior to casting a ballot in any election\". Joined as a sponsor of Georgia House Bill 400 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

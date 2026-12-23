@@ -84,7 +84,75 @@
           "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
         }
       }
+    },
+    {
+      "id": "1be2c66e1eeba62d86f3baf8c43e8ded3dc59df7856f5ff76ce523fecbbfc604",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7050/id/1314339",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7050-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (76-34).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d96e918fb59f8c3d6252251f5467eb39ca26dbc3a75f3c53618b70af8ad3d7b",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7066/id/858547",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7066-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (67-42).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Miami-Dade County Florida voter ID OR proof of citizenship OR SAVE Act commission OR mayor OR supervisor of elections",
+        "search: Alina Garcia Miami-Dade elections supervisor SAVE America Act Rick Scott voter ID citizenship said",
+        "search: Miami-Dade commissioner OR Mayor Levine Cava OR Sheriff Cordero-Stutz voter ID OR SAVE Act OR proof of citizenship statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

@@ -2155,7 +2155,125 @@
           "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
         }
       }
+    },
+    {
+      "id": "cc43f6c949b981a6636ead7ce5839ebeb5c1a13ebc2083568c529f139d636133",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2019RS/votes/house/0090.pdf#HB174",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-174-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (138-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f4acd741baf60e90e30118ad88025ce461d35f353a636e70c99154f2b6122aea",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2018RS/votes/house/1535.pdf#SB333",
+      "date": "2018-04-09",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-333-2018",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (137-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Maryland candidate questionnaire voter ID Vote411 LWV General Assembly",
+        "search: Maryland legislators SAVE Act proof of citizenship statement",
+        "search: Maryland photo ID voting bill hearing Delegate Mark Fisher",
+        "search: Maryland Matters voter ID Republican legislators Democrats mail ballot ID number",
+        "search: Maryland Matters SAVE America Act Maryland Democrats respond",
+        "search: Maryland 2022 candidate voter guide voter ID Baltimore Sun",
+        "search: Ferguson Adrienne Jones statement SAVE Act voter ID Trump executive order",
+        "search: Maryland Delegate campaign issues page election integrity voter ID",
+        "search: WYPR Maryland voter ID legislators 2026 session",
+        "search: Kagan voter ID mail-in ballot ID number",
+        "search: Maryland Senate Republican voter ID bill Hershey Hough Jennings",
+        "search: Cardin Bartlett voter ID testimony",
+        "search: Democrats oppose voter ID Trump executive order mail ballots Maryland officials",
+        "search: Senate floor vote HB 462 SB 567",
+        "search: Conservatives rally Annapolis SAVE Act Fisher Rogers",
+        "search: Maryland Matters 2026 voter guide House of Delegates voter ID",
+        "search: Maryland lawmakers DOJ voter roll request SAVE database",
+        "search: Maryland state senator op-ed voter ID suppression voting rights act",
+        "search: Mark N. Fisher election integrity voter ID",
+        "search: Maryland Voting Rights Act 2026 signed statements SAVE Act voter ID",
+        "search: Maryland voter ID bill hearing delegates testimony House Bill photo ID polls",
+        "search: Maryland Senate Republicans voter ID constitutional amendment bill Democrats vote down",
+        "search: Maryland General Assembly SAVE Act proof of citizenship resolution delegates",
+        "search: Maryland mail-in ballot ID number bill hearing Ways and Means Committee",
+        "search: Maryland Matters voter ID bill Republicans Del. Senator quoted",
+        "search: Maryland noncitizen voting proof of citizenship bill 2025 Del. Ways and Means hearing",
+        "search: Maryland Senate EEE Committee Ferguson Kagan voter ID bill election law hearing",
+        "search: Maryland SAVE America Act Maryland Democrats delegates statement voter ID 2026",
+        "search: mgaleg voter identification photo ID bill fiscal and policy note",
+        "search: Maryland Trump executive order elections proof of citizenship legislators respond",
+        "search: Maryland voter ID Baltimore Sun Republicans amendment hearing Democrats",
+        "search: Maryland Counties voter ID legislators Wivell Buckel Cox Otto",
+        "search: Maryland Democrats delegates senators SAVE America Act letter",
+        "search: Maryland Mark Fisher voter ID delegate Calvert County bill",
+        "search: Maryland Democrats voter ID Kagan Hettleman Feldman Ferguson quote",
+        "search: Maryland Voting Rights Act 2026 mail ballot identification",
+        "search: Maryland Democratic legislators statement SAVE Act voter ID proof of citizenship",
+        "search: Maryland Republican delegates voter ID bill press release Fisher Rogers Hinebaugh",
+        "search: Maryland Senate Republican Caucus photo ID to vote press release",
+        "search: Maryland legislative black caucus letter SAVE America Act",
+        "search: Maryland lawmakers op-ed voter ID Maryland Matters",
+        "search: Maryland mail-in ballot ID number driver's license last four social security Maryland delegate says",
+        "search: Maryland Senator Cheryl Kagan voter ID SAVE Act election law",
+        "search: Maryland Trump executive order elections proof of citizenship Maryland legislators respond lawsuit",
+        "search: Maryland Matters voter ID hearing House Ways and Means testimony delegate",
+        "search: Maryland House Republican Caucus voter ID constitutional amendment citizenship voting",
+        "search: Maryland Delegate newsletter SAVE Act voter ID constituents",
+        "search: Maryland voter ID 2026 session bill delegates quoted Baltimore Banner",
+        "search: Maryland Democrats SB 567 HB 462 voter ID hearing 2026",
+        "search: GOP bill requiring proof of citizenship for voting passes House Maryland delegates debate",
+        "search: Maryland Freedom Caucus letter Congress SAVE Act delegates signed Hinebaugh",
+        "search: Maryland state senator voter ID disenfranchise Democrat senators statement SAVE America Act",
+        "search: Maryland legislators Annapolis rally SAVE Act citizenship 2025 delegates speak"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

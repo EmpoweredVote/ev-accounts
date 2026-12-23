@@ -183,6 +183,53 @@
         "fetched_at": "2026-12-22T23:30:19.642Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a2a08ba7f8212bbfbc61289bde1f3fa3d482872a838a7728e28b91f987467fd2",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB7008/id/1715944",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7008-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (232-198).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "316d762da9a068ba1c10891ae627b467d44aa37b3914492716ed84c38b1dc59c",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB8800/id/1715942",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8800-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (216-212).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -258,6 +305,23 @@
       "found": 0,
       "at": "2026-12-22T23:51:04.998Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Analilia Mejia\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Analilia Mejia\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Analilia Mejia\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

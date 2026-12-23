@@ -268,6 +268,26 @@
         "fetched_at": "2026-12-23T13:48:20.036Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "636afa6f68b633650ec7f1ba661f6e9045559fb5ddd6fd7c3c005b4a2996dca8",
+      "kind": "own-words",
+      "url": "https://azcapitoltimes.com/news/2026/09/01/fontes-kolodin-clash-over-arizona-election-security/",
+      "date": "2026-09-01",
+      "date_precision": "day",
+      "passage": "It’s unworkable, it’s unreasonable",
+      "note": "Criticises a photocopy proposal; mail identification remark is indirect",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -344,6 +364,31 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.036Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Adrian Fontes\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Adrian Fontes\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Adrian Fontes\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://politiquote.gigafact.org/quotes/adrian-fontes-f9d797/weve-also-got-id-at-the-polls-d73b8e/",
+        "https://www.padilla.senate.gov/?p=84460",
+        "https://www.tpr.org/government-politics/2025-03-12/a-republican-backed-bill-would-upend-voter-registration-here-are-8-things-to-know",
+        "https://ross.house.gov/2025/4/republican-bill-requiring-proof-of-citizenship-for-voting-passes-us-house",
+        "https://azcapitoltimes.com/news/2026/02/28/fontes-talks-gop-election-efforts-federal-data-demands/",
+        "https://journalaz.com/2026/03/05/arizona-secretary-of-state-adrian-fontes-discusses-voting-laws/",
+        "https://ktar.com/arizona-news/adrian-fontes-voter-ineligibility",
+        "https://amac.us/newsline/elections/oath-enough-to-vote-in-federal-contests-arizonas-top-election-official-says"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

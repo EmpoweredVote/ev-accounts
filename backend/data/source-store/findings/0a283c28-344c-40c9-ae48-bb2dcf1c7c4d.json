@@ -64,6 +64,26 @@
         "fetched_at": "2026-12-22T20:42:25.753Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "50509f7e96d36470af30b50336bc804c79f3eff6874a20614797964088706252",
+      "kind": "own-words",
+      "url": "https://justthenews.com/politics-policy/elections/california-congressman-applauds-trump-doj-suing-his-state-over-suspected",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We have voter ID, Prop 39, and that will be the thing that will actually help clean this all up",
+      "note": "Backed California's 2026 voter ID measure (Proposition 39). It requires photo ID at the polls and an ID number on mail ballots. Their words: \"We have voter ID, Prop 39, and that will be the thing that will actually help clean this all up\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -171,6 +191,26 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.211Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"James Gallagher\" California \"voter ID\" OR \"photo ID\"",
+        "search: \"James Gallagher\" California \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"James Gallagher\" California voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://justthenews.com/politics-policy/elections/california-congressman-applauds-trump-doj-suing-his-state-over-suspected",
+        "https://kmph.com/news/local/california-republican-lawmakers-launch-campaign-to-require-voter-id",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

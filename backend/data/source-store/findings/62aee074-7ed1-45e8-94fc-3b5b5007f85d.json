@@ -273,6 +273,28 @@
         "fetched_at": "2026-11-01T01:41:07.101Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "02083a88d70a0f19a644ff0a2919148ed553f5e7b3dbf1a07e806239f88471bf",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H564/2015",
+      "date": "2015-01-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-564-2015",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H564 (2015). Everyone applying to register must prove citizenship, for example with a birth certificate or naturalization papers. That is requiring proof of citizenship to register. The bill says: \"An applicant for registration shall prove, to the satisfaction of the Clerk or Registrar, that he is a citizen of the United States.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

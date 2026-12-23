@@ -879,6 +879,28 @@
           "sha256": "b44e941fa18ed76f9368d19cbbf260c6b49717584a41d41261953d6f6e69b6c9"
         }
       }
+    },
+    {
+      "id": "8962090d676932204dcbf582e7cd19c7e3b59683aaa3532f19878cb0d3088a93",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/bill/LD1365/2023",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1365-2023",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Maine LD 1365 (2023). The bill makes proof of citizenship a general requirement for voting: each person must provide documents that show they are a United States citizen, as well as photo ID. The bill says: \"The person must provide documentation demonstrating proof of United States ... citizenship and provide a photograph identification document, as defined in section 671,\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

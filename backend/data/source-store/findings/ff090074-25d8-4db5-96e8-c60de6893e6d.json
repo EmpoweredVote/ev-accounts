@@ -80,6 +80,31 @@
         "fetched_at": "2026-12-23T08:23:22.271Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -112,6 +137,25 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.050Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Antonio Delgado\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Antonio Delgado\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Antonio Delgado\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://hudsonvalleypress.com/2021/09/01/delgado-votes-to-pass-voting-rights-legislation/",
+        "https://votesmart.org/public-statement/1633875/delgado-silent-as-new-york-city-adds-800000-non-citizens-to-voter-rolls"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

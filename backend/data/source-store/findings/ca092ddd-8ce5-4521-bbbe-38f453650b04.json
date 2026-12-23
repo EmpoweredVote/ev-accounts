@@ -426,6 +426,28 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "2c682f394311f42bd95284c3f2f93b85bbed82bb77220a363e4ffa2bb0794de5",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/bill/SB1337/2018",
+      "date": "2018-01-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1337-2018",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Arizona Senate Bill 1337 (2018). The bill strikes both the ID rule at the polls and the proof-of-citizenship rule for registering. Voters give their name and address, are checked against the voter list, and sign the roster. The bill says: \"repeat the name and the qualified elector shall be allowed within the voting area ... each qualified elector shall sign the elector's name in the signature roster\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

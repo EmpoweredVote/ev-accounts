@@ -2386,6 +2386,28 @@
           "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
         }
       }
+    },
+    {
+      "id": "47cbddf84853a7d7e0bb30271d86a85b44c8be522ff828e94a7c84a3371ac544",
+      "kind": "record",
+      "url": "https://legiscan.com/UT/bill/HB0209/2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Utah House Bill 209 (2026). A voter must give proof of citizenship, such as a passport, birth certificate or a licence number that verifies it, to vote a full ballot. Without that proof, the voter may vote only in federal races. The bill says: \"only a voter who has, at the time of voter registration or before voting, provided documentary proof of United States citizenship may vote a standard ballot\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

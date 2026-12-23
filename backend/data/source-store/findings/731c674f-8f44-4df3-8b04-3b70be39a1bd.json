@@ -3247,6 +3247,31 @@
         "fetched_at": "2026-12-23T08:23:22.255Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3332,6 +3357,31 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.255Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jamie Raskin\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Jamie Raskin\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Jamie Raskin\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.breitbart.com/clips/2026/02/06/raskin-save-act-has-nothing-to-do-with-voter-id",
+        "https://www.breitbart.com/clips/2026/02/05/raskin-save-act-likely-violation-of-19th-amendment-womens-right-to-vote",
+        "https://jonathanturley.org/2026/02/08/raskin-voter-id-law-violates-the-19th-amendment-in-denying-the-vote-to-women/",
+        "https://twitchy.com/print/2424751",
+        "https://oversightdemocrats.house.gov/news/press-releases/ranking-member-raskin-s-opening-statement-at-joint-committee-hearing-on",
+        "https://www.govinfo.gov/content/pkg/CHRG-118jhrg52637/html/CHRG-118jhrg52637.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://wabcradio.com/?p=459207"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

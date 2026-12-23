@@ -67,9 +67,9 @@
       }
     },
     {
-      "id": "8cdf77c4c457877fb297f4ca4a428970349bdd30855f5edac4bb39cf8652fef4",
+      "id": "ef08ca11cc80b37ffe618fa4d1f87aec7e0c165aa4f827f68770fa4ca1c81ab5",
       "kind": "record",
-      "url": "https://www.legis.ga.gov/legislation/ (bill detail and vote API answer 401; token needed; not obtained, not bypassed)",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20252026/243655",
       "date": "2026",
       "date_precision": "year",
       "instrument_id": "GA-SR-838-2026",
@@ -304,6 +304,28 @@
         "fetched_by": "signed-papers",
         "fetched_at": "2026-12-23T08:23:22.221Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "85fceaf7d1c69aa62ee1bc393a30400b8ac7b8f6e750f65dcfbbd39b83161c2d",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SR838/id/1656826",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "GA-SR-838-2026",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Resolution 838 on March 6, 2026. The amendment requires voters to present photo ID before casting a ballot, and does not say what happens to a voter who has none. It limits voting to citizens but asks nobody for proof of citizenship. The proposal says: \"registered electors must present ... photographic identification, the forms of which the General Assembly shall provide by law, prior to casting a ballot in any election\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
       }
     }
   ],

@@ -666,6 +666,28 @@
         "fetched_at": "2026-10-31T20:35:19.232Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "65c42bc6f72029dc4a9678ba8c5912b70f631184546f7dbb0429b955ada8e595",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1291245",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for Indiana House Bill 1334 on April 3, 2023. The bill asks people who apply for a mail ballot for an ID number. If no number can be matched, the application goes back to the voter, with a notice that there is no mail ballot unless it complies. The bill prints no way to swear to who you are instead. The bill says: \"An absentee ballot application must request that the individual include ... The county election board shall implement the procedures prescribed by section 17.6 of this chapter i",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T18:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

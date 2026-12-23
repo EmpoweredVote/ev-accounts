@@ -204,6 +204,28 @@
           "sha256": "ec7445c86a7b2334d4a2a2681243904d4c16903800ff52233357e82fbe8f732a"
         }
       }
+    },
+    {
+      "id": "87571d3a19ef96b9c435cf200914d959d74e74c39865b7271a529a47f50f4224",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H553/2015",
+      "date": "2015-01-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-553-2015",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H553 (2015). A person registering on election day must show proof of where they live, and a paper without a photo, such as a utility bill or bank statement, is enough on its own. The bill says: \"by presenting to the appropriate election official proof of residency ... a copy of a current utility bill, bank statement, government check\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1,6 +1,27 @@
 {
   "politician_id": "ade5ce47-25a7-4332-848f-877404875f0e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "67fd13a3ec85c1db1630415d75f2c1d413c9f4c1f2aebbba98d47e13ad3b329f",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/news/2025-04-15/house-voter-id-bill-follows-footsteps-idaho-amendment",
+      "date": "2025-04-15",
+      "date_precision": "day",
+      "passage": "A really hot topic is just citizenship validation",
+      "note": "Citizenship validation, no required proof stated in own words",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -23,6 +44,31 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.041Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Phil McGrane \"voter ID\" OR \"photo ID\"",
+        "search: Phil McGrane \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Phil McGrane voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://voteidaho.gov/?p=8181",
+        "https://voteidaho.gov/?p=6434",
+        "https://press.voteidaho.gov/?p=8668",
+        "https://blog.idahoreports.idahoptv.org/2023/02/22/podcast-episode-ensuring-opportunities-to-vote/",
+        "https://www.newsfromthestates.com/article/voting-rights-groups-say-idaho-laws-2023-create-hurdles-register-and-vote",
+        "https://cdapress.com/news/2025/apr/10/mcgrane-talks-idaho-election-security",
+        "https://www.spokesman.com/stories/2025/feb/04/idaho-lawmaker-wants-to-remove-option-for-register",
+        "https://idahocapitalsun.com/2026/02/25/under-idaho-bill-poll-workers-would-try-to-verify-more-voter-identities/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

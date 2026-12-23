@@ -1558,6 +1558,28 @@
         "fetched_at": "2026-12-23T08:23:22.253Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "47faa7bc88798e52477bccde806f33f8583976e3188725243cb3c2032cbce09b",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/SB1383/id/1671671",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-S-1383-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes on On the Cloture Motion S.Amdt. 4732 to S.Amdt. 4420 to S. 1383 (No short title on file) RC# (53-47).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1723,6 +1745,31 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.253Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Lisa Murkowski \"voter ID\" OR \"photo ID\"",
+        "search: Lisa Murkowski \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Lisa Murkowski voter ID would support instead sworn statement utility bill interview",
+        "https://www.murkowski.senate.gov/press/release/murkowski-i-support-voter-id_but-oppose-the-save-america-act",
+        "https://www.adn.com/opinions/2026/02/23/opinion-i-support-voter-id-but-oppose-the-save-america-act/",
+        "https://www.murkowski.senate.gov/press/release/murkowski-speaks-out-against-save-america-act-on-senate-floor",
+        "https://www.foxnews.com/politics/murkowski-breaks-gop-voter-id-says-push-is-not-how-we-build-trust",
+        "https://www.nbcnews.com/politics/congress/gop-sen-lisa-murkowski-comes-trumps-election-bill-warning-party-rcna258353",
+        "https://alaskabeacon.com/2026/03/23/federal-save-act-risks-denying-thousands-of-alaskans-the-ability-to-vote-murkowski-says/",
+        "https://www.realclearpolitics.com/legislation/video/sen-murkowski-i-do-not-support-save-act-as-drafted-is-going-to-disenfranchise-an-extraordinary-majority-2026-03-11",
+        "https://alaskapublic.org/news/politics/washington-d-c/2026-03-17/murkowski-is-sole-republican-to-vote-to-block-the-save-act"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

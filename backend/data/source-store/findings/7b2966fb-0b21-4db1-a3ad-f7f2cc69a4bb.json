@@ -3092,6 +3092,26 @@
         "fetched_at": "2026-12-23T08:23:22.264Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6ac0e7cc51d48e4dd0d94f207f0a9164907d9c674c1a9951888e9b299d2edaed",
+      "kind": "own-words",
+      "url": "https://cohen.house.gov/press-release/cohen-introduces-voter-id-accessibility-act",
+      "date": "2012-03-01",
+      "date_precision": "day",
+      "passage": "As long as states continue to pass unfair photo ID laws, the Voter ID Accessibility Act would help ensure that voters in those states will have access to any identification that may be required",
+      "note": "Called state photo ID laws unfair in 2012, and introduced a bill to help voters get the ID those laws ask for. Their words: \"As long as states continue to pass unfair photo ID laws, the Voter ID Accessibility Act would help ensure that voters in those states will have access to any identification that may be required\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3202,6 +3222,29 @@
       "found": 11,
       "at": "2026-12-23T08:23:22.264Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Steve Cohen\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Steve Cohen\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Steve Cohen\" voter ID would support instead sworn statement utility bill interview",
+        "https://cohen.house.gov/press-release/cohen-introduces-voter-id-accessibility-act",
+        "https://cohen.house.gov/media-center/press-releases/congressman-cohen-votes-against-republican-bill-nationalize-elections",
+        "https://thepostmillennial.com/rep-steve-cohen-claims-save-america-act-will-make-it-harder-for-dems-to-get-votes",
+        "https://cohen.house.gov/media-center/press-releases/congressman-cohen-votes-no-national-defense-authorization-act-0",
+        "https://cohen.house.gov/media-center/press-releases/congressman-cohen-condemns-trumps-unconstitutional-voting-list-power",
+        "https://www.pubt.io/view/779B1FE2EC0CD2948A44C4EFDBF00812958D591B"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

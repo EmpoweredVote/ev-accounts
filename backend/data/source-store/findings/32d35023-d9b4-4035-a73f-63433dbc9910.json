@@ -1214,6 +1214,28 @@
         "fetched_at": "2026-12-23T08:23:22.230Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "edaff24decfce54e306b9e04b304137352e047005a82f8ca1449d5ca81546367",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/SB0303/id/1110086",
+      "date": "2021-10-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-303-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (56-51).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1304,6 +1326,25 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.230Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Shri Thanedar\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Shri Thanedar\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Shri Thanedar\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

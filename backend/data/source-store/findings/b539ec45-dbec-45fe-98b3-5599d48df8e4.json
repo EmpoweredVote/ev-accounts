@@ -484,6 +484,31 @@
           "sha256": "afb87ffa66ce8f703c93fe8604fd0e8bdafc0d68f636cfa8761708625d6a85fa"
         }
       }
+    },
+    {
+      "id": "548d3d432342fcff56b4db0c203924b315be7bf6c33ccd00f6ab92cd703db332",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-250",
+      "date": "2021-05-12",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-250-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (21-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -513,6 +538,23 @@
       "found": 0,
       "at": "2026-11-19T03:14:46.939Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Ray Scott University of Colorado Regent voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "search: Ray Scott Colorado state senator Grand Junction voter ID bill election integrity",
+        "https://leg.colorado.gov/bills/HB25-1193"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -1324,6 +1324,31 @@
           "sha256": "4fc1dce6effd7a022c7fe0c3c81479702b1259b88e0202270accd21f6c5a4770"
         }
       }
+    },
+    {
+      "id": "65f380917d00c87a0ad4dd8872a3145aa0492e35e99be1aa124b316a370cc2f3",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-actions/ba1431.html",
+      "date": "2023-04-04",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1431-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (91-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1366,6 +1391,23 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.048Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Michelle Strinden\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Michelle Strinden\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Michelle Strinden\" voter ID would support instead sworn statement utility bill interview OR questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

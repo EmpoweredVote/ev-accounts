@@ -170,6 +170,28 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "49a93a891d6d7cd6173b139b56d835c6b26a24dfafddcb24733e55c3a46a15f7",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-001",
+      "date": "2025-05-12",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-1-2025",
+      "act": "signed",
+      "motion": "act",
+      "note": "Signed the bill as governor on May 12, 2025.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -199,6 +221,26 @@
       "found": 5,
       "at": "2026-12-23T13:48:20.038Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jared Polis\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Jared Polis\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Jared Polis\" voter ID would support instead sworn statement utility bill interview",
+        "https://www.coloradopolitics.com/2025/05/12/colorado-gov-jared-polis-signs-trio-of-election-bills-3f1182c6-3164-4212-874f-a180969dc979/",
+        "https://news.ballotpedia.org/2025/10/17/10-states-have-amended-their-voter-id-laws-so-far-this-year/",
+        "https://ballotpedia.org/Voter_ID_in_Colorado"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

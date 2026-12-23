@@ -193,6 +193,27 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "876eacd12470fe70e05260fd95f10cf0fe784ed5304033f877fad53ed54fb00f",
+      "kind": "own-words",
+      "url": "https://www.michigan.gov/ag/news/press-releases/2026/02/19/ag-nessel-urges-senate-to-reject-save-america-act",
+      "date": "2026-02-19",
+      "date_precision": "day",
+      "passage": "I urge the Senate to reject the SAVE America Act and uphold the fundamental right to vote",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opposes the SAVE America Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -250,6 +271,31 @@
       "found": 4,
       "at": "2026-12-23T13:48:20.046Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Dana Nessel\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Dana Nessel\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Dana Nessel\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.michigan.gov/ag/news/press-releases/2026/02/19/ag-nessel-urges-senate-to-reject-save-america-act",
+        "https://www.michigan.gov/ag/news/press-releases/2025/04/01/attorney-general-nessel-opposes",
+        "https://www.michigan.gov/sos/resources/news/2021/05/26/benson-nessel-denounce-effort-to-restrict-voting-rights-and-burden-election-officials",
+        "https://www.michigan.gov/ag/news/press-releases/2021/02/26/attorney-general-nessel-joins-coalition-in-letter-of-support-to-congress-for-election-reforms",
+        "https://www.michiganadvance.com/2021/05/27/ag-warns-gop-bill-absentee-voting-bill-could-increase-identity-theft/",
+        "https://www.michigan.gov/ag/news/press-releases/2025/05/15/attorney-general-nessel-and-a-coalition-of-attorneys-general-issue-joint-statement",
+        "https://www.michiganpublic.org/post/gop-led-senate-panel-holds-hearing-election-bills-blasted-nessel-benson",
+        "https://www.michigannewssource.com/?p=72004"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -2037,6 +2037,50 @@
         "fetched_at": "2026-12-23T08:23:22.262Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e8b71a87ffff6d177e02bb5881ecccb84a6afe4c5928c621bff5d476a8694381",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB650/2019",
+      "date": "2019-01-17",
+      "date_precision": "day",
+      "instrument_id": "US-HR-650-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. House Bill 650 (2019). In any state that asks voters for ID, a voter could meet the rule with a signed, sworn statement and cast a regular ballot, in person or by mail. Photo ID could not be required, because this other proof must be accepted. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury, attesting to the individual’s identification\". Joined as a sponsor of U.S. House Bill 2854 (2017).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56c8cbab90e7265a5ac5cc7ee5e399d5d322a29029f81be00bfc39b089c5d71a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB2854/2017",
+      "date": "2017-06-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2854-2017",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. House Bill 650 (2019). In any state that asks voters for ID, a voter could meet the rule with a signed, sworn statement and cast a regular ballot, in person or by mail. Photo ID could not be required, because this other proof must be accepted. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury, attesting to the individual’s identification\". Joined as a sponsor of U.S. House Bill 2854 (2017).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

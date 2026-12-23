@@ -247,6 +247,28 @@
           "sha256": "0fad1b08f164e0fea7293d6fc72a9631dd6b308638cdd4bc24c1dc455132cb5f"
         }
       }
+    },
+    {
+      "id": "e641e873b66369065f27cad7412cce3f59c68e1c1dad4c6f6bd4e1d20f93c2b6",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/rollcall/SB1509/id/1078343",
+      "date": "2021-04-28",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-1509-2021",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Texas Senate Bill 1509 on April 28, 2021. Every mail voter must give a driver's license or state ID number, or the last four Social Security digits if they were never issued one. The mail ballot is accepted only if that number matches the voter's registration. The bill says: \"A ballot may be accepted only if: ... the information required under Section 86.002(g) provided by the voter matches the information on the voter's application for voter registration\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

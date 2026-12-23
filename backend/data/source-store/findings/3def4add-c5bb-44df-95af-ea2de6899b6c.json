@@ -577,6 +577,28 @@
         "fetched_at": "2026-10-31T20:34:21.189Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0da3e17cf42858840b09ca1a8a42190c9705998a558e206726162222f9d714f5",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1291245",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (36-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

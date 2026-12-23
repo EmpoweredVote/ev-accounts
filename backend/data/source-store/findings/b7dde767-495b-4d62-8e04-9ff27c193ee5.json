@@ -1052,6 +1052,53 @@
         "fetched_at": "2026-12-23T08:23:22.227Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b1a219d7586e60c2a72e5cfd86a082eae1e4fbc95ce2c1e5b652285b8af733a1",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB8281/id/1462959",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8281-2024",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted for U.S. House Bill 8281, the SAVE Act, on July 10, 2024, as a member of the U.S. House. Anyone registering to vote in federal elections must show proof of citizenship, such as a passport or a birth certificate with photo ID. People without those papers must still give other evidence that they are citizens. The bill says: \"the State shall not accept and process an application to register to vote in an election for Federal office unless the applicant presents documentary proof of United Sta",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T18:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "75989fa7cd7d5190fb810a7fbaa2625c7c0906f2676bfbfa68b5fecf7ea27775",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1213,6 +1260,27 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.227Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Michael Waltz \"voter ID\" OR \"photo ID\"",
+        "search: Michael Waltz \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Michael Waltz voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://floridianpress.com/2024/09/waltz-questions-senate-dems-willingness-to-shut-down-govt-over-save-act/amp",
+        "https://www.govinfo.gov/content/pkg/CREC-2024-07-10/html/CREC-2024-07-10-pt1-PgH4556.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm",
+        "https://app.legiplex.com/profile/michael-waltz-4036/us/legislatures/2023/us118/legislation/page/15"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -620,6 +620,28 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "44aa95e554164a96221c50d5e44f5d1f8db13d329e8875c144f232d7e3f2837c",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/82nd2023/Bills/AB/AB88.pdf",
+      "date": "2023-01-30",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-88-2023",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Sponsored Nevada AB 88 (2023). Voters at the polls must show a driver's license, state ID card or tribal photo ID. A voter without one casts a provisional ballot that is not counted unless the ID is shown by the Friday after election day. Mail voters are asked for ID numbers or a copy of their ID. The bill says: \"means a current and valid: 1. Driver’s license or identification card issued by the Department of Motor Vehicles ... must be provided to the county or city clerk not later than 5 p.m. on the Friday following election day and that failure to do so will result in the provisional ballot ",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

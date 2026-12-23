@@ -1,0 +1,48 @@
+{
+  "politician_id": "f461097b-4987-4d68-9157-55fe71ed6db5",
+  "findings": [
+    {
+      "id": "7bc571c39c784f4e0b1f38dc73fda660c9e01c65a1794e11062ba8a764408ec8",
+      "kind": "own-words",
+      "url": "https://lookout.co/?p=219916",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "disenfranchise certain demographics",
+      "note": "Worries about the federal changes; no standard of their own",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Santa Cruz County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" supervisors OR sheriff Clark OR Rosell OR Tricia Webber",
+        "search: Santa Cruz County supervisors oppose SAVE America Act voter ID Manu Koenig OR Felipe Hernandez OR Justin Cummings OR Kimberly De Serpa",
+        "https://pajaronian.com/supervisors-oppose-federal-election-and-voter-id-laws/",
+        "https://pajaronian.com/?p=1405315",
+        "https://lookout.co/?p=219916",
+        "https://kioncentralcoast.com/?p=1176777",
+        "https://www.santacruzcountyca.gov/Portals/0/County/GrandJury/GJ2026_final/Election Integrity.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

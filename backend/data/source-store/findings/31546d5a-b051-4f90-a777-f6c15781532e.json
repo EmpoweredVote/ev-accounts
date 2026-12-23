@@ -29,7 +29,47 @@
           "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
         }
       }
+    },
+    {
+      "id": "6c943943a6ba715d5f07b884e896f5cc6449d5b3c2ffe03217455abcbd3834b9",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1485/id/1038008",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1485-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (42-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Gary Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council OR mayor Melton",
+        "https://eddiemelton.com/register-to-vote/",
+        "https://indianasenatedemocrats.org/melton-comments-on-us-appeals-court-decision-to-block-voter-purging-legislation/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "053b2bdf-2845-4cee-ac3a-5264059d3eaa",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0142297a5def02e512bcdfc35acc1317e36f879257f040aaed4fb3f114a60591",
+      "kind": "own-words",
+      "url": "https://www.spotlightpa.org/news/2026/02/trump-save-america-act-voting-citizenship-requirements-senate-elections/",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "We are going to have significant challenges training all of our clerks and registrars to uniformly verify citizenship",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Criticises the bill's workability; no standard given",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -54,6 +76,31 @@
       "found": 0,
       "at": "2026-12-23T19:15:00Z",
       "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Shenna Bellows\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Shenna Bellows\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Shenna Bellows\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.maine.gov/sos/news/secretary-bellows-statement-house-passing-save-act",
+        "https://www.maine.gov/sos/news/secretary-bellows-testifies-opposition-legislation-requiring-voters-show-specific-id-receive",
+        "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=166980",
+        "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192826",
+        "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=183694",
+        "https://foxnews.com/politics/maine-democrat-barred-trump-ballot-claimed-voter-id-laws-rooted-white-supremacy.amp",
+        "https://www.newsfromthestates.com/article/bellows-says-unsubstantiated-noncitizen-voting-claims-lay-groundwork-challenge-results",
+        "https://www.themainewire.com/2025/05/shenna-bellows-releases-final-questions-wording-for-voter-id-referendum-question/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

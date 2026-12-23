@@ -29,6 +29,28 @@
           "sha256": "4304d02a805a1d242de73ddfcf222aafa676bbf58aab71a8fda237b3e867d3f3"
         }
       }
+    },
+    {
+      "id": "754f20f3c772a1c486c670d3cdb9c95ede6999f1a948064693841caa505f9b09",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/rollcall/SB5/id/653222",
+      "date": "2017-05-28",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-2017",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Texas Senate Bill 5 on May 28, 2017. Voters must show photo ID at the polls. A voter who could not get one may vote by signing a sworn statement of the reason and showing another document, such as a utility bill. The bill says: \"one form of identification listed in Section 63.0101(b) accompanied by the declaration described by Subsection (i) ... the voter may be accepted for voting if the voter meets the requirement for identification prescribed by Subsection (b)(2) and executes a declaration declaring the voter has a reasonable impediment to meeting the requirement for identificatio",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

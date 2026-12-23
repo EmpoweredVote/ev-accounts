@@ -1099,6 +1099,28 @@
           "sha256": "4b9a74832ee56d4a2d5abb3733ec7fe4cd1e5f2bf0ea84f969aa4f4ed1ab5f84"
         }
       }
+    },
+    {
+      "id": "2fd36d1f5021297aa5edbf72e99d089937bfd35228ebd285b3f43d4fde094a4a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?171+ful+HB1598",
+      "date": "2017-01-03",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1598-2017",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Virginia House Bill 1598 (2017). New applicants must give proof of citizenship, such as a birth certificate or passport, to register for state and local elections. Those who do not can vote in federal elections only. The bill says: \"Any person who does not provide the proof of citizenship required by § 24.2-418 shall be registered to vote in federal elections only. ... whether the applicant is presently a United States citizen, accompanied by proof of citizenship\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

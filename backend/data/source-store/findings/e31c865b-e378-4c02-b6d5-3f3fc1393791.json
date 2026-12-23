@@ -960,6 +960,26 @@
         "fetched_at": "2026-12-23T07:37:20.268Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6f198485b76a6cf93c86fd81cfaf4ec67e6e0739ca3b16ae633c68c2775df8b6",
+      "kind": "own-words",
+      "url": "https://thefederalist.com/2026/08/28/exclusive-james-talarico-dogged-by-voter-fraud-accusations-says-voter-fraud-is-non-existent-in-texas/",
+      "date": "2026-08-28",
+      "date_precision": "day",
+      "passage": "I oppose voter ID",
+      "note": "Said so when asked about voter ID in August 2026. Their words: \"I oppose voter ID\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1102,6 +1122,31 @@
       "found": 1,
       "at": "2026-12-23T07:37:20.268Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"James Talarico\" \"voter ID\" OR \"photo ID\"",
+        "search: \"James Talarico\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"James Talarico\" voter ID would support instead sworn statement utility bill interview",
+        "https://townhall.com/news/amy-curtis/2026/10/15/talarico-save-america-act-n2684716",
+        "https://hotair.com/ed-morrissey/2026/10/15/more-talarico-lying-about-the-save-america-act-and-voter-id-n3819965",
+        "https://www.dailywire.com/news/talarico-fears-election-wont-be-free-and-fair-he-opposes-voter-id-and-poll-watchers",
+        "https://www.dailywire.com/news/flashback-where-james-talarico-stands-on-election-security",
+        "https://www.americanthinker.com/blog/2026/08/in-texas-senate-democrat-candidate-james-talarico-opposes-voter-id/",
+        "https://thefederalist.com/2026/08/28/exclusive-james-talarico-dogged-by-voter-fraud-accusations-says-voter-fraud-is-non-existent-in-texas/",
+        "https://www.foxnews.com/politics/talarico-makes-stunning-claim-about-why-he-thinks-texas-elections-arent-free-fair",
+        "https://jamestalarico.com/vote/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -457,6 +457,50 @@
           "sha256": "f42ed19e7ae533905fae39bca34e47c8c890310bc87c62e73f0bebfaec554533"
         }
       }
+    },
+    {
+      "id": "21bd8f54bb3d3886a1db097ca836aae4d9ff841fd1f3c64fdd6502694d84c915",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H370/2017",
+      "date": "2017-01-23",
+      "date_precision": "day",
+      "instrument_id": "MA-H-370-2017",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H370 (2017). Everyone who applies to register must prove they are a citizen, for example with a birth certificate or naturalization papers. The bill says: \"An applicant for registration shall prove, to the satisfaction of the Clerk or Registrar, that he is a citizen of the United States.\" Joined as a sponsor of Massachusetts bill H564 (2015).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "02083a88d70a0f19a644ff0a2919148ed553f5e7b3dbf1a07e806239f88471bf",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H564/2015",
+      "date": "2015-01-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-564-2015",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H370 (2017). Everyone who applies to register must prove they are a citizen, for example with a birth certificate or naturalization papers. The bill says: \"An applicant for registration shall prove, to the satisfaction of the Clerk or Registrar, that he is a citizen of the United States.\" Joined as a sponsor of Massachusetts bill H564 (2015).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

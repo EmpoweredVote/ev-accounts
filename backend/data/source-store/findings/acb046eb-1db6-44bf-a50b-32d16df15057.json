@@ -2175,6 +2175,28 @@
         "fetched_at": "2026-12-23T08:23:22.261Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0c94f1d716311c0e55c846fb51cffc80e782f09f50b3c96935f66080a326d871",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB499/2019",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-499-2019",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2289,6 +2311,30 @@
       "found": 13,
       "at": "2026-12-23T08:23:22.261Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Nikema Williams\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Nikema Williams\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Nikema Williams\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://nikemawilliams.house.gov/posts/congresswoman-nikema-williams-denounces-attempt-to-undermine-open-fair-and-accessible-elections",
+        "https://nikemawilliams.house.gov/posts/congresswoman-nikema-williams-leads-opposition-to-dhs-use-of-private-data-to-purge-voter-rolls",
+        "https://www.pbs.org/newshour/politics/house-passes-republican-bill-requiring-voters-provide-proof-of-u-s-citizenship",
+        "https://democrats-cha.house.gov/sites/evo-subsites/democrats-cha.house.gov/files/evo-media-document/nikema-williams-witness-statement.pdf",
+        "https://nikemawilliams.house.gov/posts/congresswoman-nikema-williams-delivers-floor-speech-on-the-urgent-need-to-pass-voting-rights-legislation",
+        "https://congressionaldigest.com/issue/voter-eligibility/honorable-nikema-williams/",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -593,6 +593,31 @@
         "fetched_at": "2026-12-22T23:50:45.205Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0f445d281e6681bd8a8dcc0d5e144b0fe95f956439034884393ca294c5c15a80",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/817615",
+      "date": "2019-03-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2019",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (234-193).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -710,6 +735,25 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.205Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Doug Collins Secretary of Veterans Affairs \"voter ID\" OR \"photo ID\"",
+        "search: Doug Collins \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Doug Collins voter ID would support sworn statement utility bill interview",
+        "https://judiciary.house.gov/media/press-releases/collins-opposes-hr-1",
+        "https://judiciary.house.gov/media/press-releases/collins-hr-1-opening-statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

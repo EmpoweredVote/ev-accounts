@@ -44,6 +44,26 @@
         "fetched_at": "2026-11-13T01:27:26.452Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "00bd55a675aa71d44dbbfaf80ae7050c5d3fab41b596db4f1b4bd2f1d3e3561b",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/california-bill-banning-voter-id-laws-passes-legislature-awaits-governors-signature-5716078",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "We put it out there on the ballot, they said we want this and the state is doing everything within their power to stop us from honoring what the voters have been asking us for",
+      "note": "Defends city voter ID measure; no kind of ID named",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -90,6 +110,29 @@
       "found": 0,
       "at": "2026-12-23T16:47:37.014Z",
       "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Huntington Beach California voter ID city council charter amendment Measure A",
+        "search: Huntington Beach council voter ID Gruel OR \"Van Der Mark\" OR \"Pat Burns\" OR \"Casey McKeon\" OR \"Chad Williams\" OR \"Butch Twining\" OR \"Don Kennedy\" statement",
+        "search: Huntington Beach city council voter ID 2025 2026 Supreme Court petition council vote SAVE America Act resolution",
+        "https://www.courthousenews.com/huntington-beach-city-council-votes-to-add-voter-id-charter-amendment-to-march-ballot/",
+        "https://laist.com/news/politics/huntington-beach-is-asking-the-us-supreme-court-to-uphold-its-controversial-voter-id-law",
+        "https://voiceofoc.org/2024/03/leon-huntington-beach-voted-yes-on-voter-id-requirements-at-the-polls-potential-impacts-for-its-people",
+        "https://kfiam640.iheart.com/content/2025-09-04-huntington-beach-plans-voter-id-law-for-2026-elections",
+        "https://abc7.com/post/huntington-beach-measure-a-orange-county-oc/14393353/",
+        "https://npr.org/2024/03/04/1235853283/some-voters-in-huntington-beach-want-to-introduce-voter-id-for-future-elections"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

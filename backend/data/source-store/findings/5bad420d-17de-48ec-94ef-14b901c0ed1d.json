@@ -188,6 +188,27 @@
         "fetched_at": "2026-12-23T13:48:20.038Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "964a5c0a81683a80ee4918f1d0cb053ddeae85a27d2f266bad276f4fead42e23",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/sites/default/files/letters/multistate-letter-to-congress-on-save-america-act-letters-2026.pdf",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "We urge the Senate to reject the SAVE America Act and stand up against the nationalization of elections",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Letter opposes the SAVE America Act and proof of citizenship The letter's signature page lists this person as a state attorney general.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -250,6 +271,27 @@
       "found": 4,
       "at": "2026-12-23T13:48:20.038Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Phil Weiser\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Phil Weiser\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Phil Weiser\" voter ID would support instead sworn statement utility bill interview",
+        "https://law360.com/articles/2326230",
+        "https://coag.gov/2025/attorney-general-phil-weiser-joins-lawsuit-against-trump-administrations-unlawful-executive-order-seeking-to-impose-sweeping-voting-restrictions/",
+        "https://coag.gov/blog-post/phil-weiser-for-the-people-act-voting-rights",
+        "https://coag.gov/press-releases/weiser-2024-election-voter-advisory-10-14-24"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

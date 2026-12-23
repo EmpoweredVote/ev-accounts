@@ -2559,6 +2559,26 @@
         "fetched_at": "2026-12-23T08:23:22.264Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "75ac30736f2a9a7045e5e47dcc5c8ac75fc8fb33d1b65e7131024e3a32fd6538",
+      "kind": "own-words",
+      "url": "https://cleaver.house.gov/media-center/press-releases/cleaver-protects-voting-rights-students-access-polls",
+      "date": "2014-07-17",
+      "date_precision": "day",
+      "passage": "photo identification laws do far more harm than good by disproportionately preventing one of our most vulnerable communities from voting",
+      "note": "Introduced a bill in July 2014 to make student ID count at the polls, and spoke against photo ID laws in general. Their words: \"photo identification laws do far more harm than good by disproportionately preventing one of our most vulnerable communities from voting\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2668,6 +2688,31 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.264Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Emanuel Cleaver\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Emanuel Cleaver\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Emanuel Cleaver\" voter ID would support instead sworn statement utility bill interview",
+        "https://cleaver.house.gov/media-center/press-releases/rep-cleaver-votes-against-gops-save-act-would-disenfranchise-voters",
+        "https://www.thekansascityglobe.com/node/7757",
+        "https://capitolreleases.com/releases/249306db-32d0-41a1-8cf2-00de51ca70ef",
+        "https://votesmart.org/public-statement/208818/congressman-cleaver-applauds-ruling-that-blocks-photo-id-voting-law",
+        "https://www.krcu.org/politics/2012-10-10/congressman-cleaver-opposes-voter-ids",
+        "https://cleaver.house.gov/media-center/press-releases/congressman-cleaver-introduces-easy-voting-act",
+        "https://cleaver.house.gov/media-center/press-releases/cleaver-protects-voting-rights-students-access-polls",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

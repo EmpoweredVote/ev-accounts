@@ -130,6 +130,27 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6ef857e7e18ddd9d12c1be9a15d4238dae70503a33a22154bab8115aeb91b5b8",
+      "kind": "own-words",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-leads-multistate-coalition-urging-senate-reject-extremist",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "The SAVE America Act is an unconstitutional power grab that would dismantle modern voter registration systems and block millions of eligible Americans from the ballot box",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Speaks against the SAVE America Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -160,6 +181,31 @@
       "found": 4,
       "at": "2026-12-23T13:48:20.050Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Letitia James\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Letitia James\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Letitia James\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://ag.ny.gov/press-release/2025/attorney-general-james-calls-congress-reject-voter-suppression-legislation",
+        "https://ag.ny.gov/press-release/2026/attorney-general-james-leads-multistate-coalition-urging-senate-reject-extremist",
+        "https://ag.ny.gov/sites/default/files/letters/multistate-letter-to-congress-on-save-america-act-letters-2026.pdf",
+        "https://ag.ny.gov/press-release/2026/attorney-general-james-issues-voter-guidance-inform-new-yorkers-their-rights",
+        "https://ag.ny.gov/press-release/2024/attorney-general-james-issues-guidance-voters-ahead-november-general-election",
+        "https://ag.ny.gov/press-release/2026/attorney-general-james-reminds-new-yorkers-federal-agents-cannot-police-polls",
+        "https://ag.ny.gov/press-release/2026/attorney-general-james-challenges-unconstitutional-executive-order-threatening",
+        "https://legalnewsline.com/stories/670741308-attorneys-general-urge-congress-to-oppose-voter-id-legislation-citing-voter-suppression-concerns"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

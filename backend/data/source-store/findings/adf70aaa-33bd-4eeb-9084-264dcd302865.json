@@ -1,0 +1,48 @@
+{
+  "politician_id": "adf70aaa-33bd-4eeb-9084-264dcd302865",
+  "findings": [
+    {
+      "id": "15b15be327c2382c367e49f49a3e7678071930f55d7fa5aebc97023f684db024",
+      "kind": "own-words",
+      "url": "https://www.hawaiitribune-herald.com/2026/03/01/opinion/congress-should-reject-save-act-as-unconstitutional-voter-suppression/",
+      "date": "2026-03-01",
+      "date_precision": "day",
+      "passage": "There’s zero funding to do this",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Objects to the cost of the SAVE Act only.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: King County Washington \"SAVE Act\" OR \"proof of citizenship\" OR \"voter ID\" Julie Wise OR council OR executive",
+        "search: Julie Wise King County Elections SAVE America Act proof of citizenship statement",
+        "https://www.hawaiitribune-herald.com/2026/03/01/opinion/congress-should-reject-save-act-as-unconstitutional-voter-suppression/",
+        "https://issueone.org/wp-content/uploads/2025/03/IO-SAVE-Act-Sign-on-Letter.pdf",
+        "https://www.cantwell.senate.gov/imo/media/doc/february_2026_voting_rights_snapshot.pdf",
+        "https://www.cantwell.senate.gov/download/02192026-seattle-presser-on-voting_transcript&download=1"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

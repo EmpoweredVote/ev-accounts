@@ -125,6 +125,28 @@
         "fetched_at": "2026-12-23T16:52:43.214Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "32054ffd1e8e1ea1a2e21472f6cd634cc54794292f09ac46e0f7f4a7911d679e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1500&ssn=0&y=2019",
+      "date": "2019-04-05",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1500-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (74-52).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -153,6 +175,23 @@
       "found": 1,
       "at": "2026-12-23T16:52:43.214Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Saint Paul Minnesota \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Her",
+        "search: Kaohly Her voter ID constitutional amendment vote Minnesota House",
+        "https://www.revisor.mn.gov/bills/94/2025/0/HF/2119/versions/0/pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

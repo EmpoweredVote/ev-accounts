@@ -395,6 +395,27 @@
         "fetched_at": "2026-12-23T13:48:20.055Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "23070c8f35bd7d474ef96278c9162c58e6bb1f498a3817c21324566af34b30b2",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51467895/mike-lee-says-utah-would-adapt-to-vote-by-mail-restrictions-considered-by-senate",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This bill would be effective immediately in the middle of an election year. It would be impossible to implement, on top of all its other problems",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Against the SAVE America Act's timing and problems only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -495,6 +516,28 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.055Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Deidre Henderson\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Deidre Henderson\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Deidre Henderson\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://www.yahoo.com/news/articles/utah-lieutenant-governor-says-save-230036731.html",
+        "https://ltgovernor.utah.gov/wp-content/uploads/CITIZENSHIP-FULL-SUMMARY-2.pdf",
+        "https://www.yahoo.com/news/gov-cox-speaks-support-save-221650588.html",
+        "https://www.ksl.com:443/article/51295260/utahns-concerned-save-act-will-make-it-harder-for-some-to-vote",
+        "https://kutv.com/news/local/lt-gov-deidre-henderson-wont-back-down-in-doj-fight-over-voter-data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

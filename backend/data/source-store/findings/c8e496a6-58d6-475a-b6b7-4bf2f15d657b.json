@@ -1,6 +1,27 @@
 {
   "politician_id": "c8e496a6-58d6-475a-b6b7-4bf2f15d657b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a4065728f8795d3f007b9fc337b9b90b9bce3f8d130f9fb73b1cba2c41d66b83",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/41703/race/6871/election/905",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification. Strongly Disagree",
+      "note": "Answered in a 2022 candidate survey. The survey asks whether people agree or disagree with a statement. The statement and the answer: \"People should be able to vote without photo identification. Strongly Disagree\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -42,6 +63,23 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.056Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: John Leiber Wisconsin Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://ivoterguide.com/candidate/41703/race/6871/election/905",
+        "https://wisconsinexaminer.com/voter-guides/contests/2026-general-treasurer/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

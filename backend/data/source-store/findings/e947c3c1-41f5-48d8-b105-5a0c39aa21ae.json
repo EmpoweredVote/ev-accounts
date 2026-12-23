@@ -360,6 +360,26 @@
         "fetched_at": "2026-12-23T13:48:20.037Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "408b641f267f88d21a83453623a44cd95f21fb883db038b9da9585e011a3620f",
+      "kind": "own-words",
+      "url": "https://www.azag.gov/index.php/press-release/attorney-general-mayes-defends-arizonas-proof-citizenship-voter-registration-law-us",
+      "date": "2026-08-28",
+      "date_precision": "day",
+      "passage": "I am proud to defend Arizona’s laws at the Supreme Court",
+      "note": "Defends state law and state authority in court",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -433,6 +453,29 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.037Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kris Mayes\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Kris Mayes\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Kris Mayes\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://www.azfamily.com/2026/02/13/kristi-noem-touts-gops-voter-id-bill-during-election-security-speech-phoenix/",
+        "https://ktar.com/arizona-politics-news/election/kristi-noem-phoenix-visit",
+        "https://www.azag.gov/index.php/press-release/attorney-general-mayes-defends-arizonas-proof-citizenship-voter-registration-law-us",
+        "https://www.azag.gov/opinions/r25-009",
+        "https://www.azag.gov/opinions/i24-015-r24-015",
+        "https://coppercourier.com/2026/02/17/arizona-republicans-vote-for-save-act/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

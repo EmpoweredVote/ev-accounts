@@ -1933,6 +1933,28 @@
         "fetched_at": "2026-12-23T08:23:22.257Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "21e363a1ed79971c1c9984c681595bffa3bd1840dcbab38f9524b2694d0f4976",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/6419",
+      "date": "2012-09-14",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6419-2011",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of U.S. bill H.R. 6419 (2012). Where a state asks for ID, a voter could sign a sworn statement of who they are instead and get a regular ballot, in person or by mail. Photo ID could no longer be required, because other proof, the signed statement, would be accepted. The bill says: \"the individual may meet the requirement ... by presenting the appropriate State or local election official with an affidavit, signed by the individual under penalty of perjury, attesting to the individual's identification\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

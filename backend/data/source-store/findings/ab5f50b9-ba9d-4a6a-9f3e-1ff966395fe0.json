@@ -208,6 +208,26 @@
         "fetched_at": "2026-12-23T13:48:20.045Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d7046d9de87a7c45a31b78965f1667e9628bcdb889bab9c25a1c7b3208f87cf9",
+      "kind": "own-words",
+      "url": "https://www.themainewire.com/2023/02/mills-frey-condemn-voter-id-bill/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "The stated rationale for these laws is one rooted in a falsehood that there is widespread voter fraud committed by individuals",
+      "note": "As Maine attorney general, testified in 2023 against a photo ID bill and against laws of that kind. Their words: \"The stated rationale for these laws is one rooted in a falsehood that there is widespread voter fraud committed by individuals\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -265,6 +285,28 @@
       "found": 6,
       "at": "2026-12-23T13:48:20.045Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Aaron Frey\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Aaron Frey\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Aaron Frey\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.themainewire.com/2023/02/mills-frey-condemn-voter-id-bill/",
+        "https://legislature.maine.gov/testimony/resources/VLA20210407@OPLA132628887329978300.pdf",
+        "https://legislature.maine.gov/testimony/resources/VLA20210407@OPLA132628888186386178.pdf",
+        "https://legalnewsline.com/stories/670741265-attorney-general-ellison-and-peers-oppose-new-voter-registration-bill",
+        "https://www.ag.state.mn.us/Office/Communications/2025/03/31_SAVE-Act.asp"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }
