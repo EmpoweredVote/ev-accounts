@@ -8731,6 +8731,12 @@ def run_recipe_stops_on_a_high_and_on_stale_bill_text(t):
     assert run('run_recipe.py', t, '--check-only', '9', ok=False).returncode == 10
     open(f'{t}/gate-output-final.txt', 'w').write('stance-gate: 3 rows · high=0 medium=0 · evidence rows=9\n')
     assert run('run_recipe.py', t, '--check-only', '9').returncode == 0
+    # hand rows lost on the way stop step 9 (us-01, 2026-12-23: federal-votes.ts rebuilt from a copy saved before they were added)
+    json.dump({'h1': 'no-evidence'}, open(f'{t}/hand-rows.json', 'w'))
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\th\nh1\tHal Hand\tx\n')
+    open(f'{t}/research.csv', 'w').write('full_name,value,reasoning\nAnn Able,3,x\n')
+    p = run('run_recipe.py', t, '--check-only', '9', ok=False); assert p.returncode == 10 and '1 hand row' in p.stdout and 'Hal Hand' in p.stdout, p.stdout
+    open(f'{t}/research.csv', 'a').write('Hal Hand,0,x\n'); assert run('run_recipe.py', t, '--check-only', '9').returncode == 0
     json.dump({'8_stale': True}, open(f'{t}/recipe-log.json', 'w'))
     p = run('run_recipe.py', t, '--from', '9', '--to', '9', ok=False)
     assert p.returncode == 2 and 'stale' in p.stdout, p.stdout
@@ -11018,6 +11024,10 @@ def auto_yes_holds_a_record_seat_at_an_own_words_level(t):
     p = go(); assert p.returncode == 0, p.stdout
     files = ay_log(B, 'batch-approve')['files']
     assert '../../topic-profile.json' in files and '../../roster.tsv' in files, 'the log goes stale when the levels or the roster change'
+    # a roster line written the CSV way: a nickname in quote marks is stored doubled inside quotes (us-01, 2026-12-23)
+    mod = {}; exec(compile("import re\n" + re.search(r'(?ms)^def roster_name.*?(?=^def )', open(f'{TOOLS}/auto_yes.py').read())[0], 'x', 'exec'), mod)
+    assert mod['roster_name']('"Henry C. ""Hank"" Johnson, Jr."') == 'Henry C. "Hank" Johnson, Jr.'
+    assert mod['roster_name']('Yaquelin "Ms. Yaquie" Amador') == 'Yaquelin "Ms. Yaquie" Amador' and mod['roster_name']('"') == '"'
     prof({'own_words_levels': ['fedral']}); p = go(); assert p.returncode == 2 and 'NO VERDICT' in p.stdout and 'fedral' in p.stdout, p.stdout
     prof({'own_words_levels': 'federal'}); p = go(); assert p.returncode == 2 and 'not a list' in p.stdout, p.stdout
     prof({'own_words_levels': ['federal']}); roster(('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))

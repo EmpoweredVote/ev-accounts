@@ -608,7 +608,8 @@ const ND_BILL = /^([HS](?:B|CR|R|JR|MR|CMR))\s*0*([1-9]\d{3})$/i;
  * A North Dakota bill page's actions (/assembly/65-2017/regular/bill-actions/ba1279.html): one table row per action, its
  * date, chamber and words, and a link into that day's journal ("../journals/hr-dailyjnl-61.pdf#Page1394"). A recorded
  * vote on the bill is "Second reading, passed, yeas 92 nays 0" (also "passed as amended", "failed to pass", "adopted",
- * "failed to adopt", ", Emergency clause carried"); it is cited as the journal page with the bill after a #. The same
+ * "failed to adopt", ", Emergency clause carried"); it is cited as the journal page with the bill after a #. A vote on the
+ * bill over the Governor's veto is "Passed over veto, yeas 33 nays 14" or "Veto sustained, yeas 25 nays 20". The same
  * words with no tally are a voice vote. A committee's report prints its tally bare ("Reported back, do pass, place on
  * calendar 12 0 1") and is counted. A vote on a division of the bill ("Division A passed") is counted as a motion. Any
  * other row with a tally or a vote panel stops the tool.
@@ -636,7 +637,7 @@ export function ndReadBillActions(body: string, session: string, bill: string): 
     const journals = [...row.matchAll(/href="\.\.\/journals\/((?:hr|sr)-dailyjnl-\d{2})\.pdf#Page(\d+)"/g)];
     const panel = /data-bs-target="#vote-modal-/.test(row);
     const tally = /\byeas (\d+) nays (\d+)\b/.exec(desc);
-    if (/^Second reading, (?:passed|passed as amended|failed to pass|adopted|adopted as amended|failed to adopt)\b/.test(desc)) {
+    if (/^(?:Second reading, (?:passed|passed as amended|failed to pass|adopted|adopted as amended|failed to adopt)|Passed over veto|Veto sustained)\b/.test(desc)) {
       if (!tally) { if (panel) throw new Error(`${tag}: a vote with a panel and no tally: ${desc}`); out.voice++; continue; }
       if (journals.length !== 1) throw new Error(`${tag}: a vote with ${journals.length} journal links: ${desc}`);
       const chamber = cells[1];

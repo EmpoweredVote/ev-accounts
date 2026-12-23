@@ -433,6 +433,13 @@ def own_words_levels(x):
     return v
 
 
+def roster_name(raw):
+    """A roster name as the other tools read it. The roster is read raw (a lone quote mark must not swallow lines), so a
+    name written the CSV way, "Henry C. ""Hank"" Johnson, Jr.", is unwrapped here."""
+    n = raw.strip()
+    return n[1:-1].replace('""', '"').strip() if len(n) > 1 and n[0] == n[-1] == '"' else n
+
+
 def names_at_levels(x, levels, names):
     """The names among `names` that the roster has at one of `levels`. A name the roster lacks, or a level no roster row
     has (a typo would hold nobody), gives no verdict."""
@@ -441,7 +448,7 @@ def names_at_levels(x, levels, names):
     if not os.path.exists(p): blind('roster.tsv is missing, and topic-profile.json names own_words_levels.')
     at = {}
     for r in csv.DictReader(open(p, newline='', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
-        at.setdefault((r.get('full_name') or '').strip(), set()).add((r.get('level') or '').strip())
+        at.setdefault(roster_name(r.get('full_name') or ''), set()).add((r.get('level') or '').strip())
     known = set().union(*at.values()) if at else set()
     if set(levels) - known: blind(f'own_words_levels names {sorted(set(levels) - known)}, which no roster.tsv row has (levels there: {sorted(known)}).')
     lost = sorted(n for n in names if n.strip() not in at)

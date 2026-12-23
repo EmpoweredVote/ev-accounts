@@ -891,6 +891,17 @@ the first real state still stopped four times):
 
 - **Rehearse the commands you will run.** Same script and same flags, with `--apply` the only difference. The real
   script had lost `--official-records`.
+- 🔴 **A batch name is not unique.** Every topic has its own `ut-01`. `approve-batch.ts` approves one topic's rows: under
+  `--auto` the topic of the batch's own `research.csv`; by hand, `--topic <key>` when two topics have pending rows. On
+  2026-12-23 it still picked rows by batch name, and a library-books run approved a fossil-fuels row held for its blind
+  check. After an approval, compare "approved N" with the read-back's count: they must be equal.
+- **Read the page behind each group of record seats, not only the names on it.** Six school board seats said the minutes
+  tied the vote to no state duty; the minutes said the removal rested on state law, so all six fit no rung
+  (`coding.higher-law-duty`). A finding's "census gate: none" is not proof. (education-library-books, 2026-12-23)
+- **Read ten texts before a write** for words voters must not see: "(decision trail T58)" from a bill table's note sat in
+  261 federal texts, and "Sponsored" stood for a cosponsor.
+- **After `quote_snippets.py`, check whose words it cut** when several people cite one document (a voter guide): it takes
+  the first match, which once was another candidate's answer.
 - **Rehearse the approval too.** The verifier accepting a line does not mean `approve-batch.ts` will: it has its own
   test, `validStoredSpan` (`src/lib/researchEvidenceService.ts`). A new kind of evidence line is added to the verifier,
   to `validStoredSpan` and to the gates in one PR, with a test in each. This was missed for Utah in 2026-11 and again here.

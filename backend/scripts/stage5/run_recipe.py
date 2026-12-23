@@ -206,6 +206,15 @@ def bundle_cmd(c, b, ids):
     return f"{TSX} scripts/build-stance-topic-bundle.ts --dir {b} --season draft {args} > {b}/bundle-output.txt"
 
 
+def hand_rows_lost(b, c):
+    """Names in hand-rows.json with no row in research.csv, held and moved people left out."""
+    if not os.path.exists(os.path.join(b, 'hand-rows.json')): return []
+    want = set(json.load(open(os.path.join(b, 'hand-rows.json')))) - set(read(b, 'held.txt').split()) - set(read(b, 'moved.txt').split())
+    names = {r['politician_id']: r['full_name'] for r in csv.DictReader(open(c['roster']), delimiter='\t')}
+    have = {r['full_name'] for r in csv.DictReader(open(os.path.join(b, 'research.csv')))}
+    return sorted(names.get(p, p) for p in want if names.get(p, p) not in have)
+
+
 def check(n, c, b):
     """Raise Stop when step n left something a person must handle. Return a one-line summary."""
     if n == 0:
@@ -261,11 +270,14 @@ def check(n, c, b):
         h = gate_high(read(b, 'gate-output-final.txt'))
         if h: raise Stop(HAND, f'HAND: gate high={h} (gate-output-final.txt). Trim (overrides.json + apply_overrides.py, the tools in step 9) '
                                f'or hold; then resume with --from 9.')
+        lost = hand_rows_lost(b, c)
+        if lost: raise Stop(HAND, f'HAND: {len(lost)} hand row(s) are no longer in research.csv ({"; ".join(lost[:4])}): a step rebuilt it from a copy '
+                                  'saved before add_hand_rows.py ran. Move research-pre-federal.csv aside, add the rows, then --from 7.')
         return 'gate high=0'
     if n == 10:
         k = len(lines(b, 'party-sweep-research.jsonl'))
         words = sum(1 for r in csv.DictReader(open(os.path.join(b, 'research.csv')))
-                    for w in re.findall(r'republican|democrat|\bGOP\b', r.get('reasoning', ''), re.I))
+                    for w in re.findall(r'\b(?:non-?|anti-?)?(?:republican|democrat)|\bGOP\b', r.get('reasoning', ''), re.I))
         if k or words: raise Stop(HAND, f'HAND: party words in the research text (sweep {k}, grep {words}): reword, then --from 10.')
         return 'research party check 0'
     if n == 11:
