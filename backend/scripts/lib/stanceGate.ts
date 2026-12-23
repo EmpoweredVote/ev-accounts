@@ -237,9 +237,6 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bNo\. \d{2}-\d{1,5}(?=,? (?:In the Supreme Court|U\.S\. Supreme Court)\b)/i,
   /\b\d:\d{2}-cv-\d{5}\b/i,
   /\b\d{2,3} Fed\. Reg\. \d{1,3}(?:,\d{3})?\b/,
-  // Michigan heads a House resolution "HOUSE RESOLUTION NO.283" in capitals; a coder writes "HR 283". Capitals and "NO."
-  // are required: a federal "House Resolution 5" is H.Res. 5, never H.R. 5.
-  /\bHOUSE RESOLUTION NO\.\s?\d{1,4}\b/,
   /\bR-\d{1,4}-\d{2}\b/,
   // Philadelphia (2026-10-28). Matched by LOOKBEHIND so only the six digits are extracted: the city
   // prints the same bill as "Bill #250568" (phlcouncil.com) and "Bill No. 250568" (Legistar), and
