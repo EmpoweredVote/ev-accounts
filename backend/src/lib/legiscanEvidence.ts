@@ -60,8 +60,8 @@ const CHAMBERS: Record<string, string> = { H: 'House', S: 'Senate', A: 'Assembly
 
 const SPONSOR_LINE = new RegExp(String.raw`^LegiScan ([A-Z]{2}) (.+) (${BILL_NO}): (.+) is listed as an? (primary sponsor|cosponsor|joint sponsor|sponsor)\.$`);
 const SIGNED_LINE = new RegExp(String.raw`^LegiScan ([A-Z]{2}) (.+) (${BILL_NO}): Signed by the Governor on (\d{4}-\d{2}-\d{2})\.$`);
-/** The bill-history action LegiScan prints for a governor's signature. */
-const SIGNED_ACTION = /^signed by (?:the )?governor\.?$/i;
+/** The bill-history action LegiScan prints for a governor's signature. Arizona prints "Governor Signed"; Utah adds where it was filed. */
+const SIGNED_ACTION = /^(?:signed by (?:the )?governor\.?|governor signed(?: in lieutenant governor's office for filing)?)$/i;
 const VOTE_LINE = new RegExp(
   `^LegiScan ([A-Z]{2}) (.+) (${BILL_NO}), roll call (\\d+) \\((\\w+), (\\d{4}-\\d{2}-\\d{2}), "(.*)"\\): (.+) voted (${VOTES.join('|')})\\.$`,
 );
