@@ -1028,6 +1028,26 @@
         "fetched_at": "2026-12-22T23:50:45.223Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e60b07a21161e0f52147f371a19fc49f6cbd122ccdf70c0978ac048c3162aa37",
+      "kind": "own-words",
+      "url": "https://www2.ljworld.com/news/state-region/2020/nov/25/moran-says-review-of-voting-affirms-that-biden-won-presidential-race/",
+      "date": "2020-11-23",
+      "date_precision": "day",
+      "passage": "“That process will soon be completed, and we must all respect the results of a free and fair election,” Moran said. “In the meantime, the normal national security briefings and transition courtesies should be granted.”",
+      "note": "From Moran's newsletter to constituents of Monday 2020-11-23, quoted by Kansas Reflector in the Lawrence Journal-World on 2020-11-25. The sentence before it on the page, in the reporter's words, says the newsletter held that Trump had the right to request recounts and file election lawsuits; \"that process\" refers to those.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T18:02:35.499Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1146,6 +1166,19 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.223Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "ljworld.com article of 2020-11-25, read again"
+      ],
+      "found": 1,
+      "at": "2026-12-23T18:02:35.499Z",
+      "by": "source-collector"
     }
   ]
 }

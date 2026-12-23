@@ -2844,6 +2844,46 @@
         "fetched_at": "2026-12-22T23:50:45.266Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "019d207d442e36f2c756a217291a81481b367203556044fda577e0788f5bf44e",
+      "kind": "own-words",
+      "url": "https://thedailyworld.com/?p=48194",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "As we transition to a new administration, I still have strong concerns that we could be headed down a slippery slope: If the American people can’t have confidence that our elections are safe, fair, and constitutional, we will not keep our republic",
+      "note": "Newhouse's written statement of Tuesday 2020-12-15 on the Texas court case, printed by The Daily World.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T18:05:39.572Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7f0e7aaea4f9621c287084de348ff83353fd6f5e0153906fa4debbbba26167ae",
+      "kind": "own-words",
+      "url": "https://thedailyworld.com/?p=48194",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "I am committed to educating the incoming Biden administration in the coming weeks and throughout the next Congress on the issues and priorities that matter most to the people of Central Washington",
+      "note": "Same written statement. The next sentence in it speaks of 'the president-elect'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T18:05:39.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2898,6 +2938,19 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.266Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "The Daily World article of 2020-12-16, read again"
+      ],
+      "found": 2,
+      "at": "2026-12-23T18:05:39.572Z",
+      "by": "source-collector"
     }
   ]
 }
