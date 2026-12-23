@@ -6,7 +6,7 @@
  *   npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key> [--codes <stage5>/codes] [--list]
  *
  * Reads the draft season only, and writes nothing.
- *   seated      an answer, an explanation and at least one source
+ *   seated      an answer, an explanation in plain words (no rung number or other working word of ours) and a source
  *   doesnt-fit  an explanation with at least one source (section 7b writes it; the profile shows only text that
  *               passed its checks), or a passage of their own words, which
  *               carries its source. With neither, the profile shows nothing at all
@@ -19,9 +19,10 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { officeWords } from '../lib/stage5RecordRule.js';
 
 export interface ExplainedRow {
-  politician_id: string; outcome: string; has_answer: boolean; has_explanation: boolean; sources: number; passages: number;
+  politician_id: string; outcome: string; has_answer: boolean; has_explanation: boolean; sources: number; passages: number; reasoning?: string | null;
 }
 
 /** What is missing for one person, or null. An outcome this check does not know is a problem, never a pass. */
@@ -29,7 +30,8 @@ export function missing(r: ExplainedRow): string | null {
   if (r.outcome === 'seated') {
     if (!r.has_answer) return 'seated: no answer row (written but not approved?)';
     if (!r.has_explanation) return 'seated: no explanation';
-    return r.sources > 0 ? null : 'seated: no source';
+    if (!(r.sources > 0)) return 'seated: no source';
+    return officeWords(r.reasoning ?? '') ? 'seated: the explanation uses our working words (a rung, the ladder, "counted act")' : null;
   }
   if (r.outcome === 'doesnt-fit') {
     if (r.passages > 0) return null;
@@ -52,7 +54,7 @@ export function codeMismatch(r: { outcome: string; value: number | null }, saved
 // @zero-scope: counts-blanks — a blank answer row (value 0) is what this check looks for.
 const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer, a.value::float8 AS value,
     CASE WHEN res.outcome = 'doesnt-fit' THEN coalesce(x.summary_sha256 = encode(sha256(convert_to(x.reasoning, 'UTF8')), 'hex'), false)
-         ELSE coalesce(btrim(x.reasoning), '') <> '' END AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources,
+         ELSE coalesce(btrim(x.reasoning), '') <> '' END AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources, x.reasoning,
     (SELECT count(*)::int FROM inform.own_words_passages w
       WHERE w.politician_id = res.politician_id AND w.topic_id = res.topic_id AND w.season_id = res.season_id) AS passages
   FROM inform.topic_research_outcomes res

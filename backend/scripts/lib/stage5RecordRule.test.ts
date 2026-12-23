@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { NEEDS_STANDING_CHECK, SCRIPT_CODER, checkCode, type Stage5Code } from './stage5Code.js';
 import type { CoderFinding } from './stage5CoderInputs.js';
-import { billName, decideRecord, namedInRulings, rulingsNameText, seededSample, sponsorGate, standingCheckDifferences, unitSections, wordsFor, type RuleBill, type RuleBillRow, type RuleInput } from './stage5RecordRule.js';
+import { billName, decideRecord, namedInRulings, officeWords, rulingsNameText, seededSample, sponsorGate, standingCheckDifferences, unitSections, wordsFor, type RuleBill, type RuleBillRow, type RuleInput } from './stage5RecordRule.js';
 import type { PersonFindings } from './sourceStore.js';
 
 let n = 0;
@@ -208,6 +208,29 @@ describe('wordsFor', () => {
     expect(w.reasoning).not.toMatch(/XX-HB/);
     expect(w.finding_ids).toEqual([fs[0].id]);
     expect(wordsFor(decideRecord(input(fs)).decision!, table, rungText, false)!.reasoning).not.toContain('Bans a type of firearm (rung 2).');
+  });
+  it('writes a placement in plain words, with none of our working words (library books, 2026-12-23)', () => {
+    const gatedBills = { ...bills, 'XX-HB-33-2023': { inStore: true, multi: true, tallies: [{ yes: 60, no: 30 }] } };
+    const fs = [vote('XX-HB-2-2025', 'yea', '2025-04-01'), vote('XX-HB-3-2025', 'yea', '2025-03-01'), vote('XX-HB-4-2025', 'nay', '2025-05-01'), sponsor('XX-HB-33-2023')];
+    const d = decideRecord(input(fs, { bill: (id) => gatedBills[id] })).decision!;
+    expect(d).toMatchObject({ outcome: 'seated', gatedYes: 1 }); expect(d.nays).toHaveLength(1); expect(d.sameSide).toHaveLength(1);
+    const text = wordsFor(d, table, rungText)!.reasoning;
+    expect(officeWords(text)).toBeNull();
+    expect(text).toContain('That matches "Ban a type of firearm or magazine".');
+    expect(text).not.toContain('(rung 2)');
+    expect(wordsFor(decideRecord(input([vote('XX-HB-3-2025', 'yea', '2025-03-01')])).decision!, table, rungText)!.reasoning).toContain('Checks every buyer.');
+  });
+  it('says "Co-sponsored" for a co-sponsor, and "Sponsored" for a lead sponsor or a list that names no lead', () => {
+    const text = (note: string) => wordsFor(decideRecord(input([{ ...sponsor('XX-HB-2-2025'), note }])).decision!, table, rungText)!.reasoning;
+    expect(text('co sponsor of XX-HB-2-2025 (list): t.')).toMatch(/^Co-sponsored HB 2/);
+    expect(text('prime sponsor of XX-HB-2-2025 (list): t.')).toMatch(/^Sponsored HB 2/);
+    expect(text('co sponsor of XX-HB-2-2025 (list; it does not name a lead sponsor): t.')).toMatch(/^Sponsored HB 2/);
+  });
+  it('officeWords reads our words, not a quotation or an ordinary use', () => {
+    expect(officeWords('Rung 1 holds even though a review is required.')).toBe('Rung');
+    expect(officeWords('It is the furthest counted act in the record.')).toBe('counted act');
+    expect(officeWords('The bill says "a ladder with one rung".')).toBeNull();
+    expect(officeWords('The votes were counted by hand.')).toBeNull();
   });
   it('writes the blank from the rung text, with the class and side a coder gives', () => {
     const w = wordsFor(decideRecord(input([vote('XX-HB-4-2025', 'nay', '2025-05-01')])).decision!, table, rungText)!;

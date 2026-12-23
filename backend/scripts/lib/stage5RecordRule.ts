@@ -90,7 +90,7 @@ export const LANE_WORDS: Record<Lane, string> = {
   'no-record': 'no record finding on file',
 };
 
-export interface Act { id: string; bill: string; act: string; date: string; rung: number | null; tally?: string; gate?: string }
+export interface Act { id: string; bill: string; act: string; date: string; rung: number | null; tally?: string; gate?: string; co?: boolean }
 
 export interface Decision {
   outcome: 'seated' | 'doesnt-fit';
@@ -133,6 +133,8 @@ export function sponsorGate(b: RuleBill): 'multi-subject' | 'near-unanimous' | '
   return counted.length && counted.every((t) => t.no <= 0.1 * (t.yes + t.no)) ? 'near-unanimous' : 'none';
 }
 
+/** A co-sponsor by the stored role. A list that does not name its lead sponsor proves neither, so it stays "Sponsored". */
+const isCoSponsor = (f: CoderFinding) => SPONSOR.has(f.act ?? '') && /^co sponsor of /.test(f.note) && !/does not name/.test(`${f.note} ${f.motion ?? ''}`);
 const tallyOf = (f: CoderFinding) => /\(tally ([^)]*)\)/.exec(f.note)?.[1];
 /** "KS House, Final Action, 2018-02-02: yea (tally 76–44)" -> House: the chamber the pre-fill's sentence opens with. */
 const chamberOf = (f: CoderFinding) => /^\S+ (House|Senate),/.exec(f.note)?.[1];
@@ -176,7 +178,7 @@ function core(input: RuleInput, tryRung: ReadonlyMap<string, number | null> = ne
     const isVote = f.act === 'yea' || f.act === 'nay';
     if (isVote && (gate !== 'none' || rung === null)) uncounted.push({ id: f.id, bill: id, act: f.act, date: f.date, rung, gate });
     if (gate !== 'none') { if (YES.has(f.act)) gatedYes++; continue; }
-    const act: Act = { id: f.id, bill: id, act: f.act, date: f.date, rung, tally: tallyOf(f) };
+    const act: Act = { id: f.id, bill: id, act: f.act, date: f.date, rung, tally: tallyOf(f), ...(isCoSponsor(f) ? { co: true } : {}) };
     if (f.act === 'nay') nays.push(act);
     else if (YES.has(f.act) && rung !== null) {
       if (sideOf(rung) === undefined) lanes.add('missing-bill');
@@ -264,7 +266,16 @@ const list = (names: string[], max = 4) => {
   return u.length > max ? `${u.slice(0, max).join(', ')} and ${u.length - max} more` : u.join(', ').replace(/, ([^,]*)$/, ' and $1');
 };
 const sentence = (s: string) => { const t = s.trim(); return /[.!?]$/.test(t) ? t : `${t}.`; };
-const actWords = (a: Act) => (SPONSOR.has(a.act) ? 'Sponsored' : 'Voted Yes on');
+const actWords = (a: Act) => (SPONSOR.has(a.act) ? (a.co ? 'Co-sponsored' : 'Sponsored') : 'Voted Yes on');
+
+const OFFICE_WORDS = /\brungs?\b|\bladder\b|\bbill table\b|\bcounted (?:yes |no )?(?:acts?|votes?|record)\b|\bnear-unanimous\b|\bmulti-subject\b/i;
+/**
+ * The first of our own working words in a text voters read, or null. Quotations are skipped: they are someone else's
+ * words. 1,067 of 1,204 placed people's library-books texts held one (or a wrong "Sponsored") in the draft, 2026-12-23.
+ */
+export function officeWords(text: string): string | null {
+  return OFFICE_WORDS.exec(text.replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, '""'))?.[0] ?? null;
+}
 
 export interface CodeWords { reasoning: string; open_note?: string; finding_ids: string[]; blank_class?: 'nay-only' | 'wording' | 'gate'; tags?: string[]; shows_side?: boolean }
 
@@ -285,15 +296,16 @@ export function wordsFor(d: Decision, table: Readonly<Record<string, RuleBillRow
     const parts = [
       `${actWords(top)} ${billName(top.bill)}${top.act === 'yea' ? ` on ${top.date}${top.tally ? ` (${top.tally})` : ''}` : ''}. The bill says "${row.deciding_words!.trim()}".`,
     ];
-    if (withWhy && row.why?.trim()) parts.push(sentence(row.why));
-    parts.push(`That meets "${text}", and it is the furthest counted act in the record.`);
+    // Voters read this text as it is until section 7b replaces it, so a note in our working words is left out.
+    if (withWhy && row.why?.trim() && !officeWords(row.why)) parts.push(sentence(row.why));
+    parts.push(`That matches "${text}".`);
     const alsoTop = named(d.deciding.filter((a) => a.bill !== top.bill));
-    if (alsoTop.length) parts.push(`Other counted Yes acts at the same position: ${list(alsoTop)}.`);
+    if (alsoTop.length) parts.push(`Yes votes or sponsorships that match the same position: ${list(alsoTop)}.`);
     const below = named(d.sameSide).filter((n) => n !== billName(top.bill));
-    if (below.length) parts.push(`Counted Yes acts on the same side that go less far: ${list(below)}.`);
+    if (below.length) parts.push(`Yes votes or sponsorships on the same side that go less far: ${list(below)}.`);
     const no = named(d.nays);
-    if (no.length) parts.push(`No votes (${list(no)}) show a direction only and do not change this.`);
-    if (d.gatedYes) parts.push(`${d.gatedYes} Yes ${d.gatedYes === 1 ? 'act' : 'acts'} on near-unanimous or multi-subject bills ${d.gatedYes === 1 ? 'is' : 'are'} not counted.`);
+    if (no.length) parts.push(`The record also shows a No on ${list(no)}. A No vote shows what a person opposed, not what that person wants instead, so it does not change this.`);
+    if (d.gatedYes) parts.push(`Yes votes or sponsorships left out, because nearly everyone voted for the bill or it covered several subjects: ${d.gatedYes}.`);
     return { reasoning: parts.join(' '), finding_ids: [...new Set(cited.map((a) => a.id))] };
   }
   // What the sponsorships on file are, and why none of them counts: said in both kinds of blank.
