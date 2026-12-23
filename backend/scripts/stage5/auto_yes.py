@@ -53,6 +53,9 @@ batch-approve
                       the active ruling .claude/skills/season-topic-prep/rulings/stage5.own-words-hold.md
                       (STAGE5_OWN_WORDS_FILE overrides the path, only with STAGE5_TEST=1). Otherwise every such person must be named
                       in <batch>/approve-skip.txt (one full name per line), which the desk passes as `--skip "<name>"`.
+                      Where the topic is no lever for a level, every seat at that level is an own-words seat, also one
+                      the write labels `record` because it cites a sponsored bill: topic-profile.json "own_words_levels"
+                      lists those levels (roster.tsv `level` values), and the level is read from roster.tsv by name.
 summary-write  (<stage5> is --stage5, else two folders up from the batch: <stage5>/summaries/<name>)
   check-db-after-assemble   the newest `check-db-<N>.txt` (summary-write.ts --check-db's printed output, saved by the
                       desk; the convention in s3-prep-gun-policy/stage5/summaries/*) ends with its rolled-back line and
@@ -419,13 +422,43 @@ def own_words_retired(topic):
     return ok, f'the own-words hold is {"retired" if ok else "not retired"} for {topic}'
 
 
+def own_words_levels(x):
+    """topic-profile.json "own_words_levels": the roster levels whose every seat on this topic is an own-words seat."""
+    p = watch(os.path.join(x.stage5, 'topic-profile.json')) if x.stage5 else None
+    if not p or not os.path.exists(p): return []
+    try: v = json.load(open(p, encoding='utf-8')).get('own_words_levels')
+    except (ValueError, AttributeError): blind('topic-profile.json does not read as a JSON object.')
+    if v is None: return []
+    if not isinstance(v, list) or not all(isinstance(l, str) and l for l in v): blind('topic-profile.json own_words_levels is not a list of level names.')
+    return v
+
+
+def names_at_levels(x, levels, names):
+    """The names among `names` that the roster has at one of `levels`. A name the roster lacks, or a level no roster row
+    has (a typo would hold nobody), gives no verdict."""
+    import csv
+    p = watch(os.path.join(x.stage5, 'roster.tsv'))
+    if not os.path.exists(p): blind('roster.tsv is missing, and topic-profile.json names own_words_levels.')
+    at = {}
+    for r in csv.DictReader(open(p, newline='', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+        at.setdefault((r.get('full_name') or '').strip(), set()).add((r.get('level') or '').strip())
+    known = set().union(*at.values()) if at else set()
+    if set(levels) - known: blind(f'own_words_levels names {sorted(set(levels) - known)}, which no roster.tsv row has (levels there: {sorted(known)}).')
+    lost = sorted(n for n in names if n.strip() not in at)
+    if lost: blind(f'{len(lost)} seated name(s) in research.csv are not in roster.tsv, so their level is unknown.')
+    return {n for n in names if at[n.strip()] & set(levels)}
+
+
 def c_own_words(x):
     import csv
     p = os.path.join(x.b, 'research.csv')
     if not os.path.exists(p): blind('research.csv is missing.')
     rows = list(csv.DictReader(open(p, newline='')))
-    seats = sorted({r.get('full_name', '') for r in rows if (r.get('evidence_type') or '').strip() == 'statement'
-                    and (r.get('value') or '').strip() not in ('', '0')})
+    seated = [r for r in rows if (r.get('value') or '').strip() not in ('', '0')]
+    seats = {r.get('full_name', '') for r in seated if (r.get('evidence_type') or '').strip() == 'statement'}
+    levels = own_words_levels(x)
+    if levels: seats |= names_at_levels(x, levels, {r.get('full_name', '') for r in seated})
+    seats = sorted(seats)
     topic = x.recipe.get('topic') or ''
     retired, why = own_words_retired(topic)
     why += own_words_path()[1]

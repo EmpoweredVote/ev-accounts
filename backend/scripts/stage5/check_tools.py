@@ -10891,6 +10891,33 @@ def auto_yes_batch_approve_holds_with_own_words_seats_named_to_skip(t):
 
 
 @check
+def auto_yes_holds_a_record_seat_at_an_own_words_level(t):
+    """A federal sponsor's seat is written as `record` (it cites a bill), but on a topic Congress has no lever on it is
+    an own-words seat: 142 of 144 federal seats on education-library-books would have passed the hold (2026-12-23).
+    The profile's own_words_levels holds them; a level or a name the roster lacks gives no verdict."""
+    B, env = ay_batch(t); S = f'{t}/s3-prep-tp/stage5'
+    open(f'{t}/own-words.md', 'w').write('---\nid: stage5.own-words-hold\nstatus: active\n---\n- **Ruling:** hold.\n')
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    roster = lambda *rows: open(f'{S}/roster.tsv', 'w').write('politician_id\tfull_name\tlevel\n' + ''.join('\t'.join(r) + '\n' for r in rows))
+    prof = lambda v: json.dump({'topic_key': 'tp', **v}, open(f'{S}/topic-profile.json', 'w'))
+    go = lambda: ay('batch-approve', B, env=env)
+    full = (('a', 'Ann A', 'federal'), ('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    roster(*full); prof({})
+    assert ',record' in open(f'{B}/research.csv').read()
+    p = go(); assert p.returncode == 0, 'no own_words_levels: a record seat is not held: ' + p.stdout
+    prof({'own_words_levels': ['federal']})
+    p = go(); assert p.returncode == 1 and 'Ann A' in p.stdout and 'Cy C' not in p.stdout, p.stdout
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\nAnn A\n')
+    p = go(); assert p.returncode == 0, p.stdout
+    files = ay_log(B, 'batch-approve')['files']
+    assert '../../topic-profile.json' in files and '../../roster.tsv' in files, 'the log goes stale when the levels or the roster change'
+    prof({'own_words_levels': ['fedral']}); p = go(); assert p.returncode == 2 and 'NO VERDICT' in p.stdout and 'fedral' in p.stdout, p.stdout
+    prof({'own_words_levels': 'federal'}); p = go(); assert p.returncode == 2 and 'not a list' in p.stdout, p.stdout
+    prof({'own_words_levels': ['federal']}); roster(('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    p = go(); assert p.returncode == 2 and 'level is unknown' in p.stdout, p.stdout
+
+
+@check
 def auto_yes_gives_no_verdict_on_an_empty_batch(t):
     """Review Focus 3: a check that examined nothing must not pass. An empty folder gives no verdict in every set, and no
     log; so does a read-back with zero rows on a write of zero rows (a condition that would hold having read nothing)."""
