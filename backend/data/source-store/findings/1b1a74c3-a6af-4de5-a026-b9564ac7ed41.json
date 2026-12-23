@@ -1,0 +1,46 @@
+{
+  "politician_id": "1b1a74c3-a6af-4de5-a026-b9564ac7ed41",
+  "findings": [
+    {
+      "id": "5e852d448a0aaccdb0817026df05f19ca3dd2a7fec33715cae166bb1aa38350c",
+      "kind": "own-words",
+      "url": "https://www.denver7.com/news/politics/a-new-day-in-america-colorado-officials-react-to-inauguration-of-president-biden-vp-harris",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "“America’s treasured democratic republic thrives when the voice of the people is heard and valued. We congratulate President Biden and Vice President Harris on their historic inauguration today and we look forward to working with the Biden administration to unify our country and build back stronger than ever.",
+      "note": "Joint statement of Gov. Jared Polis and Lt. Gov. Dianne Primavera. Joint statement of Polis and Primavera on 20 Jan 2021, as reproduced by Denver7. Only calls Biden the president and congratulates; no words on the count, fairness or fraud. Plain-title-only evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dianne Primavera \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dianne Primavera Colorado 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Dianne Primavera \"2020 election\" interview OR debate OR statement",
+        "search: Primavera lieutenant governor Colorado Capitol attack OR election statement January 2021",
+        "opened: https://www.denver7.com/news/politics/a-new-day-in-america-colorado-officials-react-to-inauguration-of-president-biden-vp-harris",
+        "opened: https://www.kunc.org/news/2021-01-06/latest-updates-colorado-elected-officials-electors-react-to-violence-at-us-capitol (no Primavera words)",
+        "blocked: https://www.colorado.gov/governor/news/4026-governor-polis-lt-governor-primavera-statement-presidential-inauguration (not opened; found via search only)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.038Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

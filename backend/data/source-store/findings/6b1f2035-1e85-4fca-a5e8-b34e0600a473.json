@@ -22,6 +22,26 @@
         "fetched_at": "2026-12-23T08:23:22.220Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2fcfef3009cc194f00c0fd4899e3d8f0d6f8c2a8263bee5bf5ddbb27184fcc1a",
+      "kind": "own-words",
+      "url": "https://www.sos.nm.gov/2021/01/11/secretary-of-state-maggie-toulouse-oliver-responds-to-trump-campaigns-withdrawal-of-frivolous-election-lawsuit/",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "“The Trump campaign today filed to withdraw their lawsuit against my Office attempting to invalidate New Mexico’s secure and lawful 2020 General Election and withdrew their overly burdensome public records requests motivated by an outlandish conspiracy theory involving Dominion Voting Systems. As no new facts have come to light since they filed this lawsuit and records requests, except the anti-democratic horror show that played out at the U.S. Capitol last Wednesday, this withdrawal suggests that the Trump campaign knew from the very beginning that their lawsuit was baseless and that it was simply a political show. Let me be clear: New Mexican election officials ran one of the safest and most secure elections in our state’s history and yet this lawsuit attempted to throw out the votes of every New Mexico voter who cast a lawful ballot last November. I’m pleased that they have sought to withdraw their frivolous lawsuit, but it’s only the first step President Trump and his enablers should be taking to fix the damage they have wrought on our democratic republic. New Mexico voters deserve strong, pro-active condemnations of the President’s actions. Simply withdrawing this lawsuit does not undo the weeks of lies and disinformation parroted by President Trump and leaders of the New Mexico Republican Party like Steve Pearce and Yvette Herrell.”",
+      "note": "Maggie Toulouse Oliver, in an official statement. Toulouse Oliver's own press release on the Trump campaign's withdrawal of its suit against her office. The release also calls New Mexico's 2020 General Election \"secure and lawful\" and the suit \"baseless\". Published by the NM Secretary of State.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.049Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -37,6 +57,23 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.220Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maggie Toulouse Oliver \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Maggie Toulouse Oliver New Mexico 2020 presidential election results certified statement fraud no evidence",
+        "search: Toulouse Oliver Trump campaign lawsuit New Mexico 2020 statement secretary of state press release election secure",
+        "opened: https://www.abqjournal.com/news/after-a-decade-in-office-maggie-toulouse-oliver-reflects-on-rise-of-contentiousness-around-elections/3173482 (no statement on the 2020 result)",
+        "opened: https://www.sos.nm.gov/2021/01/11/secretary-of-state-maggie-toulouse-oliver-responds-to-trump-campaigns-withdrawal-of-frivolous-election-lawsuit/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.049Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

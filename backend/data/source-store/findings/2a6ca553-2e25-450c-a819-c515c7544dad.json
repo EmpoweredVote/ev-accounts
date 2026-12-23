@@ -191,6 +191,46 @@
         "fetched_at": "2026-11-14T14:04:54.557Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "56f872246f4ebeed4f12a5021a049110e990c7b12514b1d6b86cca2f3dfd333e",
+      "kind": "own-words",
+      "url": "https://www.wuky.org/text/wuky-news/2026-07-17/hes-lying-to-you-gov-beshear-ahead-of-presidents-address-on-election-integrity",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "\"It was a full and fair election. That's a fact. Period,\" Beshear said. \"You can't just continue to disagree with people and lie about it. And the harm it does to our country is significant,\" Beshear said.",
+      "note": "Gov. Andy Beshear at his weekly news conference. WUKY (Karyn Czar) report; Beshear on the 2020 election. Also quoted: \"You can't just continue to disagree with people and lie about it.\" Article says more than 60 lawsuits were rejected.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.044Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "89d45d3b9147fd7eb91f3fd5f7657d7e1493ad38ae319bac77bc46a30edf7f15",
+      "kind": "own-words",
+      "url": "https://spectrumlocalnews.com/louisville/news/2024/10/14/gov--beshear-vice-president-harris-",
+      "date": "2024-10-14",
+      "date_precision": "day",
+      "passage": "Later, Beshear told Raddatz, “Apparently, there is no lie too big for Donald Trump and JD Vance. I mean, when you ask him about the last election, all you’re asking him to do is admit reality.”",
+      "note": "Gov. Andy Beshear to Martha Raddatz on ABC's This Week. Spectrum News (Louisville). Beshear on the ABC This Week exchange where Martha Raddatz asked JD Vance \"Why won't you say that?\" (that Trump lost 2020). Beshear also said \"Apparently, there is no lie too big for Donald Trump and JD Vance.\" Words about another person's refusal, but show he treats the 2020 loss as reality.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.044Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -245,6 +285,27 @@
       "found": 2,
       "at": "2026-11-14T14:04:54.557Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andy Beshear \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Beshear January 6 2021 statement Capitol Trump election",
+        "search: Andy Beshear Kentucky 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Andy Beshear \"2020 election\" interview OR debate",
+        "opened: https://www.wuky.org/text/wuky-news/2026-07-17/hes-lying-to-you-gov-beshear-ahead-of-presidents-address-on-election-integrity",
+        "opened: https://lpm.org/news/2020-11-20/kentucky-certifies-election-results-as-top-republicans-question-other-states (no Beshear quote)",
+        "opened: https://eaglecountryonline.com/news/local-news/in-ky-oh-governors-react-to-events-at-u-s-capitol-building (only an embedded video caption)",
+        "opened: https://lpm.org/news/2023-10-23/vouchers-covid-and-trump-beshear-and-cameron-debate-in-ky-governors-race (nothing on 2020 election)",
+        "opened: https://spectrumlocalnews.com/louisville/news/2024/10/14/gov--beshear-vice-president-harris-"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.044Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

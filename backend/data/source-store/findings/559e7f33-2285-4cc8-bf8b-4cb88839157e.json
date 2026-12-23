@@ -1,6 +1,29 @@
 {
   "politician_id": "559e7f33-2285-4cc8-bf8b-4cb88839157e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "09b1bbdf0eea3feebc42554544c35f4cc2692b00795fbc352bf52d1148e64095",
+      "kind": "record",
+      "url": "https://sos.sc.gov/news/2020-12/secretary-state-mark-hammond-certifies-south-carolinas-nine-electoral-votes-0",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "Secretary of State Mark Hammond convened the 2020 Electoral College Monday, December 14, 2020 at 11:00 AM in Columbia. Unanimously casting their votes for Presidential candidate Donald J. Trump of Florida, and Vice Presidential candidate Michael R. Pence of Indiana, were: Cindy Costa, At-large; Drew McKissick, At-large; Terry Hardesty, 1st Congressional District; James S. Ulmer, Jr., 2nd Congressional District; Cheryl Cuthrell, 3rd Congressional District; Suzette Jordan, 4th Congressional District; Teresa Altman, 5th Congressional District; Sandra H. Bryan, 6th Congressional District; and Gerri McDaniel, 7th Congressional District. “We live in a great republic, and on November 3, 2020, the people of South Carolina made their choice for President and Vice President clear. It is an honor to certify today’s Electoral College vote to re-elect President Trump and Vice President Pence,” said Mark Hammond.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Hammond convened South Carolina's 2020 Electoral College meeting and certified its vote for Donald Trump and Mike Pence, saying the people of South Carolina had made their choice clear.",
+      "note": "What the page reports they did: Hammond convened South Carolina's 2020 Electoral College meeting and certified its vote for Donald Trump and Mike Pence, saying the people of South Carolina had made their choice clear.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.053Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -57,6 +80,21 @@
       "found": 0,
       "at": "2026-11-14T17:52:57.249Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Hammond South Carolina Secretary of State \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Hammond South Carolina Secretary of State interview 2020 election fraud claims",
+        "opened: https://sos.sc.gov/news/2020-12/secretary-state-mark-hammond-certifies-south-carolinas-nine-electoral-votes-0"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.053Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

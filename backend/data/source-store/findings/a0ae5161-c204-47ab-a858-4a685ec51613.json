@@ -258,6 +258,66 @@
         "fetched_at": "2026-11-18T03:07:10.552Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "639a1e688c6601ac0ab8c3e084e56d111e04356dfc666ffea76a2b236c5affeb",
+      "kind": "own-words",
+      "url": "https://www.alternet.org/2021/03/reeves",
+      "date": "2021-03-07",
+      "date_precision": "day",
+      "passage": "Do you accept that Joe Biden is the legitimate and lawfully elected president of the United States?\"Reeves responded, \"President Biden is the president of the United States.\"",
+      "note": "Gov. Tate Reeves answering CNN's Jake Tapper. Question put by Jake Tapper (CNN) to Gov. Reeves, as reproduced by Alternet. Reeves's answer, per the page: \"President Biden is the president of the United States.\" This is a non-answer to the legitimacy question; it only calls Biden the president. / Reeves's words on CNN as quoted by Alternet (a news site). In the same exchange he said \"we think it allows for lots of opportunities for fraud and other things,\" about mail-in voting generally, not a claim about the 2020 count in Mississippi.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "66965754c0b6a4bfc3be05955a05ede35963a6722f26319b4e25b0d62c4ffa76",
+      "kind": "own-words",
+      "url": "https://www.alternet.org/2021/03/reeves",
+      "date": "2021-03-07",
+      "date_precision": "day",
+      "passage": "\"Our state, we do not allow mail-in voting, and the reason we don't allow mail-in voting is…. we think it allows for lots of opportunities for fraud and other things,\" Reeves told Tapper. \"I don't think mail-in voting should be allowed in other states around the nation. President Biden is the duly-elected president, and we will do everything we can to work with him to help the citizens of Mississippi.\"",
+      "note": "Gov. Tate Reeves answering CNN's Jake Tapper. Question put by Jake Tapper (CNN) to Gov. Reeves, as reproduced by Alternet. Reeves's answer, per the page: \"President Biden is the president of the United States.\" This is a non-answer to the legitimacy question; it only calls Biden the president. / Reeves's words on CNN as quoted by Alternet (a news site). In the same exchange he said \"we think it allows for lots of opportunities for fraud and other things,\" about mail-in voting generally, not a claim about the 2020 count in Mississippi.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bbeed34e0610b78160e83e78192eec56ea0e8e84042a30c2090d413e84608ad8",
+      "kind": "own-words",
+      "url": "https://www.alternet.org/2021/03/reeves",
+      "date": "2021-03-07",
+      "date_precision": "day",
+      "passage": "\"Joe Biden is the duly elected president of the United States,\" Reeves told Tapper. \"He was certified by all 50 states, either having won or lost. And he lost my state by 20 points. But he was certified in each of the individual states and certified by the U.S. Congress, and he is the duly-elected president. That doesn't mean we don't have bad laws in the books in other states. It's just a fact.\"",
+      "note": "Gov. Tate Reeves answering CNN's Jake Tapper. Question put by Jake Tapper (CNN) to Gov. Reeves, as reproduced by Alternet. Reeves's answer, per the page: \"President Biden is the president of the United States.\" This is a non-answer to the legitimacy question; it only calls Biden the president. / Reeves's words on CNN as quoted by Alternet (a news site). In the same exchange he said \"we think it allows for lots of opportunities for fraud and other things,\" about mail-in voting generally, not a claim about the 2020 count in Mississippi.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.047Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -315,6 +375,23 @@
       "found": 4,
       "at": "2026-11-18T03:07:10.552Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tate Reeves \"2020 election\" Biden won OR stolen OR fraud Mississippi",
+        "blocked: https://www.mediaite.com/media/tv/yes-or-no-jake-tapper-grills-mississippi-governor-for-a-direct-answer-on-whether-he-accepts-biden-is-the-legitimate-president (403)",
+        "blocked: https://mississippitoday.org/2020/12/14/mississippi-electors-vote-trump-top-officials-cast-doubt-about-election-results-in-other-states/ (403)",
+        "opened: https://www.alternet.org/2021/03/reeves",
+        "opened: https://www.mississippifreepress.org/6813/top-mississippi-republicans-fail-to-acknowledge-biden-victory-as-fitch-joins-trump-lawsuit/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.047Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "politician_id": "6f1ae594-1041-42aa-8378-94fd5fde04c2",
+  "findings": [
+    {
+      "id": "3d376b28ec2eb998deeae122eba1040c3b8634631ae08ca35fdf75768aea09aa",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2021/01/21/alabama-leaders-congratulate-biden-and-harris-on-inauguration/",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "“As we mark the orderly transfer of power that serves as the foundation of our country, I wish Joe Biden the best and pray that he will lead wisely while always putting America’s interests first.",
+      "note": "Lt. Gov. Will Ainsworth, quoted statement. Ainsworth's inauguration-day statement as reported by Alabama Reporter. Acknowledges the transfer of power only; says nothing on fairness or fraud. Only this one statement found; nothing on the count, lawsuits or Jan 6.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.036Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Will Ainsworth \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Will Ainsworth Alabama lieutenant governor Biden election 2020 certified January 6 statement",
+        "search: Ainsworth Alabama lieutenant governor Texas lawsuit OR election integrity 2020 Biden",
+        "search: Ainsworth Alabama lieutenant governor Biden stolen OR rigged OR fraud OR legitimately",
+        "opened: https://www.alreporter.com/2021/01/21/alabama-leaders-congratulate-biden-and-harris-on-inauguration/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.036Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

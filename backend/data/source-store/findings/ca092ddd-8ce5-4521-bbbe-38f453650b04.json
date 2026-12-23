@@ -364,6 +364,48 @@
         "fetched_at": "2026-11-11T04:17:59.805Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a30c2a30fc2d991c910d75d9a3528121eac369174a630eb13cec68d493be8b6e",
+      "kind": "own-words",
+      "url": "https://kjzz.org/content/1639350/arizona-certifies-bidens-narrow-victory-over-trump",
+      "date": "2020-11-30",
+      "date_precision": "day",
+      "passage": "Arizona voters should know that the election “was conducted with transparency, accuracy and fairness in accordance with Arizona's laws and election procedures, despite numerous unfounded claims to the contrary,” Hobbs said.",
+      "note": "Katie Hobbs, then Secretary of State. Hobbs, then Secretary of State, at certification on Nov 30, 2020 (KJZZ). Sentence is cut in the page excerpt (the article quotes her saying the election \"was conducted with...\"). Act: she signed the certification of Arizona's results for Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4136721bfc9329de6d6137027b51b8d60c5477a7e8055e090782ff338421cd7e",
+      "kind": "record",
+      "url": "https://kjzz.org/content/1639350/arizona-certifies-bidens-narrow-victory-over-trump",
+      "date": "2020-11-30",
+      "date_precision": "day",
+      "passage": "Democratic Secretary of State Katie Hobbs certified the election results alongside Gov. Doug Ducey and Attorney General Mark Brnovich, both Republicans, and state Supreme Court Chief Justice Robert Brutinel.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: As Secretary of State, she certified Arizona's 2020 election results, saying the election was conducted with transparency, accuracy and fairness under Arizona law.",
+      "note": "What the page reports they did: As Secretary of State, she certified Arizona's 2020 election results, saying the election was conducted with transparency, accuracy and fairness under Arizona law.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.036Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -441,6 +483,24 @@
       "found": 11,
       "at": "2026-11-11T04:17:59.805Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Katie Hobbs \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Katie Hobbs secretary of state statement January 6 2021 OR Biden certified Arizona election secure",
+        "opened: https://www.kold.com/2021/02/05/hobbs-other-state-officials-discuss-election-conspiracy-circus/",
+        "opened: https://kjzz.org/content/1639350/arizona-certifies-bidens-narrow-victory-over-trump",
+        "opened: https://ktar.com/arizona-news/sec-hobbs-affirms-election-confidence-as-some-continue-to-balk-at-results",
+        "blocked: https://tollbit.wishtv.com/?p=476809 (402)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.036Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

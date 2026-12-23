@@ -355,6 +355,46 @@
         "fetched_at": "2026-12-22T22:50:26.658Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "19e10cff04ac3fa63e3f6d83928ee7a7cc111e73d2c60a54ded92b41a404f9e7",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2020/12/10/utah-politics-podcast",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "“I don’t think there was widespread voter fraud, there’s no evidence of that,” said Henderson on The Tribune’s “Utah Politics” podcast. “If there’s evidence of that, let’s absolutely prosecute them, but there’s no evidence.”",
+      "note": "Henderson, on the Tribune's podcast. Same podcast, published by the Salt Lake Tribune. Her reason: no evidence of fraud. / Henderson, then Lt. Gov.-elect, answering whether Joe Biden won the 2020 election on the Salt Lake Tribune's Utah Politics podcast. The question wording is paraphrased from the page, not verbatim.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b6c4b48b180d0f974f7629fd40e6b4f23bed5f1faaeb0313fbf8574aefca0cf5",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2020/12/10/utah-politics-podcast",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "When asked if Biden won the 2020 election, Henderson quickly replied, “Yes. Of course, he did.”",
+      "note": "Henderson, on the Tribune's podcast. Same podcast, published by the Salt Lake Tribune. Her reason: no evidence of fraud. / Henderson, then Lt. Gov.-elect, answering whether Joe Biden won the 2020 election on the Salt Lake Tribune's Utah Politics podcast. The question wording is paraphrased from the page, not verbatim.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.055Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -439,6 +479,22 @@
       "found": 1,
       "at": "2026-12-22T22:50:26.658Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Deidre Henderson \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.sltrib.com/news/politics/2020/12/10/utah-politics-podcast",
+        "opened: https://www.ksl.com/article/50047937/gov-elect-spencer-cox-rejects-claims-of-voter-fraud-encourages-civility-peaceful-transition (no Henderson quotes)",
+        "not run: searches 2 and 3 for Henderson individually and the 2021 joint Cox-Henderson audit statement page were not opened"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.055Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

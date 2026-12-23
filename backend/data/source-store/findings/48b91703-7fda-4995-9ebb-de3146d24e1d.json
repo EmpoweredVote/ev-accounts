@@ -275,6 +275,46 @@
         "fetched_at": "2026-11-12T21:23:45.935Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2740e2bc719cb9d05f7256a927f9ab5dc0caf1b6ceefd85ddd3f952f65750bf5",
+      "kind": "own-words",
+      "url": "https://www.missouridemocrats.org/kehoe-again-caught-changing-his-tone-for-political-gain",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "“The time now is for people to accept the results and move forward,” Kehoe told The Star minutes after he took the oath of office in Jefferson City on Jan. 11. “And whether you like who the president is or not, he is the leader of our free world and we need to get behind that person and make sure that we as a country continue to survive.”",
+      "note": "Mike Kehoe, then lieutenant governor, to The Kansas City Star. Kehoe's words to the Kansas City Star on Jan. 11, 2021 after taking the oath in Jefferson City, as quoted on a political party's page (not the original article; verify against the Star). No reason given in the quote. The same page and a DGA page say that in 2024 his campaign would not tell the Star whether he believes Biden won; that is others' description, not saved as evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a3ab1069f462c7505c22263eb146673b6b2e947df93d6c718e646c69aeb6e2a6",
+      "kind": "own-words",
+      "url": "https://www.missouridemocrats.org/kehoe-again-caught-changing-his-tone-for-political-gain",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Kehoe’s campaign told CNN this summer that Biden has “no business being president.” In a statement, the campaign said Biden “is illegitimate in the eyes of the voters, of his party, and of the world. He should have never stepped foot in the Oval Office, and in November, we are going to right that wrong by overwhelmingly reelecting Donald Trump'.”",
+      "note": "Mike Kehoe, then lieutenant governor, to The Kansas City Star. Kehoe's words to the Kansas City Star on Jan. 11, 2021 after taking the oath in Jefferson City, as quoted on a political party's page (not the original article; verify against the Star). No reason given in the quote. The same page and a DGA page say that in 2024 his campaign would not tell the Star whether he believes Biden won; that is others' description, not saved as evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -361,6 +401,23 @@
       "found": 5,
       "at": "2026-11-12T21:23:45.935Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Kehoe \"2020 election\" Biden won OR stolen OR fraud Missouri",
+        "search: Mike Kehoe Missouri governor debate Biden won 2020 election asked answer Crystal Quade (nothing)",
+        "search: Kehoe \"accept the results and move forward\" Kansas City Star Missouri Senate 2021 Biden",
+        "opened: https://democraticgovernors.org/updates/mike-kehoe-continues-to-deny-election-results/ (group commentary; no Kehoe words on 2020)",
+        "opened: https://www.missouridemocrats.org/kehoe-again-caught-changing-his-tone-for-political-gain (a party page; used only to find the Kansas City Star quote; original Star article not found/opened)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

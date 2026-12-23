@@ -200,6 +200,68 @@
         "fetched_at": "2026-12-23T08:23:22.217Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "76a29830c35c74e43492ce0c96165295851018602b5b1daaed7526f55aa7cf6e",
+      "kind": "own-words",
+      "url": "https://ag.nv.gov/News/PR/2020/Attorney_General_Ford_Congratulates_Winners_of_Elections,_Thanks_Voters_and_Election_Workers/",
+      "date": "2020-11-24",
+      "date_precision": "day",
+      "passage": "“First and foremost, I want to congratulate our local winners, President-Elect Joe Biden, and Vice President-Elect Kamala Harris on their wins in Nevada,” said AG Ford. “I would also like to congratulate the American people and every voter in this election for making your voice heard this year and participating in our democratic process.”“As our Supreme Court Justices noted, this election was handled ‘properly, reliably and with integrity,’ which is a standard we can always expect from the State of Nevada,” AG Ford continued. “I commend Secretary Cegavske and her office for their dedication to ensuring that every eligible voter in Nevada had the opportunity to participate in this election in a way that did not compromise the safety or efficiency of our election process. I would also like to express my gratitude to all election workers for their commitment to this election.”",
+      "note": "Aaron Ford, in an official statement. Ford's press release from the Nevada Attorney General's office after the Nevada Supreme Court certified the results; it congratulates Biden and Harris. The same release says, quoting the court, that the election was handled \"properly, reliably and with integrity\". / Fragment of Ford's sentence in the same release; he endorses the court's finding that the election was handled properly, reliably and with integrity.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.050Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab29080905d7b16eed7e9a85759c36df40cd4aa06bed8ed7af5e220726ffb4ce",
+      "kind": "own-words",
+      "url": "https://ag.nv.gov/News/PR/2025/Attorney_General_Ford_Issues_Statement_on_Nevada_Supreme_Court_Ruling_in_the_2020_Fake_Electors_Case/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "\"Today the Nevada Supreme Court affirmed what we have maintained all along – that Clark County is the proper and lawful venue to prosecute our case, and I am pleased with the court’s decision to overturn the District Court’s dismissal of our case in Clark County. The 2020 fake electors cannot evade accountability in Nevada for their unlawful actions. As attorney general, it is my duty to hold those who sought to undermine the results of our state’s free and fair election responsible.With this ruling, we will return to the Eighth Judicial District Court in Clark County and continue our work to ensure that justice is served.\"",
+      "note": "Aaron Ford, in an official statement. Ford's later press release on the Nevada Supreme Court ruling in the 2020 fake electors case; calls Nevada's 2020 election free and fair. Published by his office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.050Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "213cc775aa53f2f61d20da369fd53431e230c5e46b655a552bb1573078ab4183",
+      "kind": "record",
+      "url": "https://ag.nv.gov/News/PR/2025/Attorney_General_Ford_Issues_Statement_on_Nevada_Supreme_Court_Ruling_in_the_2020_Fake_Electors_Case/",
+      "date": "2025-11-13",
+      "date_precision": "day",
+      "passage": "\"Today the Nevada Supreme Court affirmed what we have maintained all along – that Clark County is the proper and lawful venue to prosecute our case, and I am pleased with the court’s decision to overturn the District Court’s dismissal of our case in Clark County. The 2020 fake electors cannot evade accountability in Nevada for their unlawful actions. As attorney general, it is my duty to hold those who sought to undermine the results of our state’s free and fair election responsible.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Ford pursued a prosecution of Nevada's 2020 fake electors, saying it is his duty to hold responsible those who sought to undermine the results of the state's free and fair election.",
+      "note": "What the page reports they did: Ford pursued a prosecution of Nevada's 2020 fake electors, saying it is his duty to hold responsible those who sought to undermine the results of the state's free and fair election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.050Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -215,6 +277,22 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.217Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Aaron Ford Nevada Attorney General \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://ag.nv.gov/News/PR/2020/Attorney_General_Ford_Congratulates_Winners_of_Elections,_Thanks_Voters_and_Election_Workers/",
+        "blocked: https://ag.nv.gov/News/PR/2020/Attorney_General_Ford_Issues_Statement_Announcing_Victory_in_Legal_Challenge_to_Nevada%E2%80%99s_Election/ (404)",
+        "opened: https://ag.nv.gov/News/PR/2025/Attorney_General_Ford_Issues_Statement_on_Nevada_Supreme_Court_Ruling_in_the_2020_Fake_Electors_Case/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.050Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

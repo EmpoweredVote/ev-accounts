@@ -1,0 +1,41 @@
+{
+  "politician_id": "aa4040bf-4468-460e-8cb4-5a1e2a53c34f",
+  "findings": [
+    {
+      "id": "f133334e853c6dec0eb31856aaebcf70d3ea8934a96e51af54f0cbba23599d3d",
+      "kind": "own-words",
+      "url": "https://vtdigger.org/candidate/john-s-rodgers/",
+      "date": "2024-07-22",
+      "date_precision": "day",
+      "passage": "Do you believe Joe Biden won the 2020 presidential election? Yes",
+      "note": "Rodgers, answering a VTDigger candidate questionnaire. Rodgers's answer in the candidate profile VTDigger published for his 2024 run for Lieutenant Governor (page published July 22, 2024, updated Sept. 16, 2024). The question is VTDigger's; the answer 'Yes.' is his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.055Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Rodgers Vermont \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://vtdigger.org/candidate/john-s-rodgers/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.055Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

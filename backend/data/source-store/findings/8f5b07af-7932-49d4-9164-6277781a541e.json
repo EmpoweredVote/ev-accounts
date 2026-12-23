@@ -1,0 +1,64 @@
+{
+  "politician_id": "8f5b07af-7932-49d4-9164-6277781a541e",
+  "findings": [
+    {
+      "id": "9ae525ae960b52e8f6596b544a2475c60ff1293cca9c8606a8fb21625ce88b60",
+      "kind": "own-words",
+      "url": "https://www.osc.ny.gov/press/releases/2022/01/dinapoli-statement-anniversary-jan-6-attack-capitol",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "“Those who attacked the Capitol a year ago attacked the heart of our democracy. They were driven by lies to disrupt the orderly transition of power on which America was founded.",
+      "note": "Thomas DiNapoli, official statement. Press release by the NY State Comptroller's office, first anniversary of Jan. 6. He calls the attackers' motive lies, but does not say who won or whether the 2020 election was fair. Indirect: it does not name the election result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.050Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "565aefb280767fdaca96e13fc5ce99de5977d462e54d0967443c872cd1ec785b",
+      "kind": "own-words",
+      "url": "https://www.osc.ny.gov/press/releases/2023/01/state-comptroller-dinapolis-statement-second-anniversary-january-6-attack",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "“We must never minimize or become complacent about what happened on January 6. The attack on our Capitol was a fanatical attempt to prevent the orderly transition of power. It threatened the heart of our democracy, free and fair elections. Let us remember those who put their lives on the line that day defending our Capitol and work to ensure our democracy is protected against threats in the future.”",
+      "note": "DiNapoli, in a statement released by his office. Press release by the NY State Comptroller's office, second anniversary of Jan. 6. He describes the attack; he does not say who won or whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.050Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Thomas DiNapoli \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Thomas DiNapoli comptroller statement January 6 Capitol Biden certification",
+        "search: Thomas DiNapoli \"2020 election\" interview OR debate comptroller Trump election lies",
+        "opened: https://www.osc.ny.gov/press/releases/2022/01/dinapoli-statement-anniversary-jan-6-attack-capitol",
+        "opened: https://www.osc.ny.gov/press/releases/2023/01/state-comptroller-dinapolis-statement-second-anniversary-january-6-attack"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.050Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

@@ -1,6 +1,27 @@
 {
   "politician_id": "a5752370-3b1b-4eaa-aced-91e786379b2f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f95aaf6f0d1530b684c43d5e76e4b4a1b68d57978379dbb67ff24ce251a26e3e",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/candidates-for-state-treasurer-commissioner-of-F7HFWy",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "AND I WILL ADD DO YOU BELIEVE THAT PRESIDENT JOE BIDEN WON THE 2020 ELECTION FAIR AND SQUARE?>> HERE IS WHAT I THINK.PRESIDENT BIDEN'S ELECTION WAS CONFIRMED BY THE U.S. SENATE.I'M NOT GOING TO ARGUE WITH THEIR FINDINGS.ALL THE REPORTS CAME IN FROM THE STATES AND ALL THE TIMES THAT THE -- THAT TRUMP APPOINTED AND BUSH APPOINTED JUDGES LOOKED AT THIS MATTER THEY DETERMINED THERE WAS NO FRAUD.IF THERE WAS WE HAVE NOT FOUND IT.",
+      "note": "Mark Metcalf, answering host Renee. Question put by host Renee Shaw to Mark Metcalf, then party candidate for Kentucky treasurer, on a KET/PBS candidate program in 2023. Transcript on the PBS page, in all capitals and split into segments. His answer follows in the next entry. / Metcalf's answer to the question whether Biden won fair and square. He goes on, as transcribed: 'I'M NOT GOING TO ARGUE WITH THEIR FINDINGS.' 'AND BUSH APPOINTED JUDGES LOOKED AT THIS MATTER THEY DETERMINED THERE WAS NO FRAUD.' 'IF THERE WAS WE HAVE NOT FOU",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.044Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -81,6 +102,23 @@
       "found": 0,
       "at": "2026-11-14T14:09:17.222Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Metcalf Kentucky treasurer 2020 election Biden won OR stolen OR fraud",
+        "search: Mark Metcalf Kentucky 2020 presidential election results certified OR lawsuit OR January 6 statement",
+        "search: Mark Metcalf Kentucky treasurer 2020 election interview OR debate",
+        "opened: https://www.pbs.org/video/candidates-for-state-treasurer-commissioner-of-F7HFWy",
+        "opened: https://www.pbs.org/video/state-treasurer-candidates-sT0CcX (no 2020 election statement on that page)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.044Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

@@ -22,6 +22,68 @@
         "fetched_at": "2026-12-23T08:23:22.218Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f3cf63ecdcf3e7328985d2d8f9f23044b4970da9f6946b994ab2bc0b154de2fd",
+      "kind": "own-words",
+      "url": "https://capitolnewsillinois.com/news/updated-ag-raoul-other-attorneys-general-oppose-texas-lawsuit-to-overturn-election-results/",
+      "date": "2020-12-12",
+      "date_precision": "day",
+      "passage": "“It is concerning and dangerous that the president and his allies have spent the weeks following the election seeking to undermine its results, as elections are at the very core of our democracy. Further, it is unconscionable that a state attorney general would use his authority to file a frivolous, unfounded lawsuit aimed at overturning an election,” Raoul said in a press release.",
+      "note": "Kwame Raoul, in a press release. Capitol News Illinois, quoting Raoul's press release as Illinois attorney general, after he joined a coalition of attorneys general opposing the Texas lawsuit to overturn 2020 results. Quote is part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.042Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3aa3e908773f6c59ee3a6308908e3dfb5075cbedb9e07935d4c87d2d3af2f672",
+      "kind": "record",
+      "url": "https://capitolnewsillinois.com/news/updated-ag-raoul-other-attorneys-general-oppose-texas-lawsuit-to-overturn-election-results/",
+      "date": "2020-12-12",
+      "date_precision": "day",
+      "passage": "In opposition to Texas’ lawsuit, Raoul and the coalition of Democratic attorneys general maintain that this interpretation of the U.S. Constitution is not supported by centuries of legal precedent and it would prevent states from making decisions to regulate and administer their own elections.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: He joined a coalition of attorneys general opposing the Texas lawsuit, arguing that its reading of the Constitution lacks legal precedent and would prevent states from regulating their own elections.",
+      "note": "What the page reports they did: He joined a coalition of attorneys general opposing the Texas lawsuit, arguing that its reading of the Constitution lacks legal precedent and would prevent states from regulating their own elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.042Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "849d7b66d4e021b0fa44e8714acc36c4d77cea153d731a5b322f7141bc1f5799",
+      "kind": "own-words",
+      "url": "https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-issues-statement-on-president-trumps-continued-attempts-to-undermine-free-and-fair-elections",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "“What we saw tonight was another pathetic attempt to rewrite the past and ignore the will of American voters. Donald Trump’s obsession with an election he lost six years ago does not change the fact that the 2020 election was secure. In fact, it was one of the most secure elections in our nation’s history. More than 60 courts – including Trump-appointed judges – have already looked at his false claims about the 2020 election and rejected them.",
+      "note": "Kwame Raoul, official statement. Illinois Attorney General's own press release (date shown on page as July 16, 2026), Raoul says the 2020 election was secure and that more than 60 courts, including judges appointed by Trump, rejected the false claims about it. Quote is a fragment of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.042Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -37,6 +99,24 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.218Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kwame Raoul \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kwame Raoul Illinois 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Kwame Raoul \"2020 election\" interview OR debate",
+        "opened (unreadable PDF, binary): https://illinoisattorneygeneral.gov/dA/383c567b0d/202012-11 SUPREME COURTS REJECTION OF BASELESS EFFORT TO INVALIDATE 2020 ELECTION RESULTS.pdf",
+        "opened: https://capitolnewsillinois.com/news/updated-ag-raoul-other-attorneys-general-oppose-texas-lawsuit-to-overturn-election-results/",
+        "opened: https://illinoisattorneygeneral.gov/news/story/attorney-general-raoul-issues-statement-on-president-trumps-continued-attempts-to-undermine-free-and-fair-elections"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.042Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

@@ -1,0 +1,66 @@
+{
+  "politician_id": "4532233c-277a-41fa-886f-1b71d6a12883",
+  "findings": [
+    {
+      "id": "b31440c503dec1ebbe43ca2e3c572b9666b3ad226242cfde6ff65cf2ce8d2cc4",
+      "kind": "own-words",
+      "url": "https://www.peninsulaclarion.com/news/just-2-alaska-lieutenant-governor-candidates-say-2020-presidential-vote-was-fair",
+      "date": "2022-08-11",
+      "date_precision": "day",
+      "passage": "“I think that the Division of Elections has been run with integrity, yes. They’ve done an incredible job,” she said. “I just think we can always do everything a little bit better.”",
+      "note": "Nancy Dahlstrom for the opening quotation; the rest of the target is the reporter and spokesperson Andrew Jensen. Dahlstrom, then a candidate for lieutenant governor, on Alaska's Division of Elections (Alaska Beacon story carried by Peninsula Clarion). The article says she refused to answer whether she believes Trump's claims; the question is not quoted. Not a statement on who won. / REFUSAL: words of her campaign spokesperson (Andrew Jensen), not hers, declining comment on Alaska's or the national 2020 election. Published by the Peninsula Clarion / Alaska Beacon.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.035Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "26dcf7cbcf224cf65ce1b8f81a346c0661bd635ca6bf4d5ce54af1b967728b70",
+      "kind": "own-words",
+      "url": "https://adn.com/politics/2023/01/18/alaskas-lieutenant-governor-denounces-election-misinformation-in-first-media-interview-since-taking-office",
+      "date": "2023-01-18",
+      "date_precision": "day",
+      "passage": "Asked about the 2020 presidential election, Dahlstrom said she believed that Alaska’s election was “an election of integrity,” but declined to comment on the election as a whole, saying she doesn’t have “any information other than media stuff.”",
+      "note": "Lt. Gov. Nancy Dahlstrom, partly quoted by the reporter. Anchorage Daily News: asked about the 2020 presidential election, Dahlstrom said she believed Alaska's election was \"an election of integrity\" but declined to comment on the election as a whole, saying she has no information \"other than media stuff.\" Only the phrase is a direct quote; the rest is the reporter's paraphrase. Question not printed verbatim. Partial refusal on national result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.035Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nancy Dahlstrom \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nancy Dahlstrom Alaska lieutenant governor 2020 presidential election Biden legitimate interview",
+        "search: Dahlstrom Dunleavy Alaska election Biden win accept OR legitimate OR integrity 2022 campaign",
+        "search: Alaska Lt. Gov. Dahlstrom 2020 election Dahlstrom Alaska Division of Elections audit fraud claims says",
+        "opened: https://adn.com/politics/2023/01/18/alaskas-lieutenant-governor-denounces-election-misinformation-in-first-media-interview-since-taking-office",
+        "opened: https://www.peninsulaclarion.com/news/just-2-alaska-lieutenant-governor-candidates-say-2020-presidential-vote-was-fair",
+        "blocked: https://alaskabeacon.com/?p=2111 (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.035Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "politician_id": "ade5ce47-25a7-4332-848f-877404875f0e",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Phil McGrane \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Phil McGrane Idaho 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Phil McGrane \"2020 election\" interview OR debate",
+        "blocked: https://idahocapitalsun.com/2022/04/26/two-of-three-idaho-gop-secretary-of-state-candidates-deny-biden-won-2020-election/ (HTTP 403)",
+        "blocked: https://cdapress.com/news/2022/apr/30/two-three-idaho-gop-secretary-state-candidates-den/ (HTTP 403)",
+        "redirected, no 2020 content: https://sos.idaho.gov/2021/10/06/... and https://sos.idaho.gov/2021/09/29/election-validation/ -> https://press.sos.idaho.gov/ (opened; archive only covers 2023 onward)",
+        "opened: https://www.yahoo.com/news/idahos-gop-secretary-state-nominee-090031922.html (USA Today, 2022-08-31; paraphrase only, no direct 2020 quote)",
+        "opened: https://www.spokanepublicradio.org/regional-news/2022-04-29/in-idaho-secretary-of-state-debate-two-out-of-three-candidates-say-they-dont-believe-biden-won-2020-election (paraphrase only)",
+        "opened: https://blog.idahoreports.idahoptv.org/2022/11/02/interview-with-phil-mcgrane-secretary-of-state-candidate/ (no 2020 statement)",
+        "opened: https://www.eastidahonews.com/2023/08/why-idahos-secretary-of-state-says-voters-can-be-confident-elections-are-secure/ (no 2020 statement)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.041Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

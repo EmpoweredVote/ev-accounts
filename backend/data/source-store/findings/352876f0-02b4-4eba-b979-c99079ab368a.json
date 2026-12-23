@@ -228,6 +228,46 @@
         "fetched_at": "2026-11-11T04:13:41.559Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bee48f43745977d115b7d20e9c1515cf0f91646d5489d54e941436b94293d4ce",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/raucous-debate-finchem-reveals-jan-005658130.html",
+      "date": "2022-09-22",
+      "date_precision": "day",
+      "passage": "\"What we now have is an entire set of fiction that has somehow managed to make a lot of money for some people outside of the regular norms that we expect,\" he said. \"This is a chaotic way of redressing a political loss.\"",
+      "note": "Adrian Fontes, in a candidate debate. Yahoo News report of the Sept 22 2022 secretary of state debate; moderator opened by asking who won the 2020 presidential race and whether they would have signed off on the results. Fontes pointed to courts and rule of law and called the fraud claims fiction. His exact answer to who won is not in the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13602762878649e2e03921b2a280dabe815071ae8de41812f55c1d2329592738",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/politics/2026-07-17/trump-repeats-election-fraud-claims-arizona-secretary-of-state-calls-it-repackaged-grievance",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "“My message to Arizona voters is pay attention,” Fontes said. “Pay attention to the fact that this is the same grievance repackaged over and over and over again. Pay attention to the fact that there is no credibility because there’s no facts here. There’s no proof here. All these allegations are without any backup.”",
+      "note": "Adrian Fontes, quoted by KJZZ. KJZZ, July 17 2026: Fontes responding to President Trump's fraud claims. The 2020 reference ('lost in 2020') is the reporter's paraphrase, not Fontes's words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.036Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -284,6 +324,26 @@
       "found": 2,
       "at": "2026-11-11T04:13:41.559Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adrian Fontes \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Adrian Fontes \"2020 election\" interview OR debate",
+        "opened: https://azpbs.org/horizon/2020/12/maricopa-county-recorder-dismisses-voter-fraud-discusses-his-bid-loss/",
+        "opened: https://www.yahoo.com/news/raucous-debate-finchem-reveals-jan-005658130.html",
+        "opened: https://www.kjzz.org/politics/2026-07-17/trump-repeats-election-fraud-claims-arizona-secretary-of-state-calls-it-repackaged-grievance",
+        "opened: https://azpbs.org/horizon/2026/03/az-secretary-fontes-on-2020-maricopa-county-election-audit/ (about FBI subpoena; nothing used)",
+        "opened: https://www.azfamily.com/2026/09/01/fontes-kolodin-clash-over-election-security-first-debate/ (no direct quote)",
+        "blocked: https://www.newsfromthestates.com/node/142697 (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.036Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

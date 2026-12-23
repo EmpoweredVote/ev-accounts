@@ -77,6 +77,26 @@
       "found": 0,
       "at": "2026-10-31T20:37:46.296Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Elise Nieshalla\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Elise Nieshalla Indiana comptroller 2020 election interview OR statement OR questionnaire",
+        "blocked: https://indianacapitalchronicle.com/2025/06/26/indiana-comptroller-elise-nieshalla-launches-reelection-bid/ (HTTP 403)",
+        "search: Elise Nieshalla \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Elise Nieshalla Indiana 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Elise Nieshalla \"2020 election\" interview OR debate",
+        "search: Elise Nieshalla Trump 2020 election Biden legitimate Indiana comptroller",
+        "search: Nieshalla Boone County Council Indiana 2020 candidate Trump election questionnaire"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.042Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

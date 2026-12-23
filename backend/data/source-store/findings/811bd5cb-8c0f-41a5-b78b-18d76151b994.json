@@ -22,6 +22,68 @@
         "fetched_at": "2026-12-23T08:23:22.217Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1b651826f21bf135143e1622ae14b23a2c6ee02aa8f8d736362f4315ef58b0cb",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2020/12/12/statement-from-attorney-general-jennings-on-supreme-courts-texas-ruling/",
+      "date": "2020-12-12",
+      "date_precision": "day",
+      "passage": "Last night the Supreme Court — including President Trump’s own judicial appointees — rejected a desperate, 11th hour attempt by Texas’ attorney general to overturn millions of votes. It was only the latest in a virtually unbroken string of rejections that Courts and election officials around the nation have handed the Trump campaign and its allies in their unprecedented effort to undermine majority rule and cast doubt on an election that bipartisan election officials have confirmed over and over again was fair and free. I’m grateful to the Court for its wisdom and for putting its country first. Enough is enough. America has chosen her president. It’s time to stop humoring this baseless, divisive myth and to begin to heal this nation.",
+      "note": "Kathy Jennings, official written statement. Delaware state news release, Jennings statement on Supreme Court rejecting Texas suit. Page reader reports she called it 'a desperate, 11th hour attempt by Texas' attorney general to overturn millions of votes', wrote 'America has chosen her president', and said bipartisan officials confirmed the election 'was fair and free'. These longer quotes were returned as fragments, so only the short whole sentence is saved as exact.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.039Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0da856f2692fd976ebf3104fc8e3c74f50105f9d15ecf1e663d44ca8035e4fc",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/delaware-ag-jennings-says-elections-still-under-threat-ahead-of-insurrection-anniversary",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "Delaware Attorney General Kathy Jennings said former President Trump offered states “no support” in their effort to ensure the integrity of the 2020 election. “Indeed, his fabricated conspiracies, his sabotage of the United States Postal Service, and his overt nods to extremists made our jobs much harder,” she said. “The fact that 18 Republican attorneys general who are sworn to uphold the rule of law tried to subvert it is profoundly disturbing,” Jennings said. “Even in Delaware, our president’s home state, our state Republican Party filed a lawsuit that attempted to throw out 80,000 vote-by-mail ballots in our small state. That’s about 16% of all the ballots our state cast in the general election.”",
+      "note": "Kathy Jennings, quoted by WHYY. WHYY report of Jennings's remarks ahead of the Jan 6 anniversary; fragment of a sentence criticizing the attorneys general who backed the Texas suit. Also mentions Trump's 'fabricated conspiracies'. No interviewer question in the article.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.039Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4fc57437b4c30539fee0f140c1332c7ffabad9d07eb5d507d1e911a5f9170dcc",
+      "kind": "record",
+      "url": "https://whyy.org/articles/delaware-ag-jennings-says-elections-still-under-threat-ahead-of-insurrection-anniversary",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "Jennings successfully argued against that Delaware GOP lawsuit and joined her Democratic counterparts in successfully defeating the Texas suit at the U.S. Supreme Court.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: She argued successfully against a Delaware lawsuit over vote-by-mail ballots and joined other attorneys general in opposing the Texas suit at the U.S. Supreme Court.",
+      "note": "What the page reports they did: She argued successfully against a Delaware lawsuit over vote-by-mail ballots and joined other attorneys general in opposing the Texas suit at the U.S. Supreme Court.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.039Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -37,6 +99,22 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.217Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kathy Jennings \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Delaware Attorney General Kathy Jennings statement 2020 election Biden Texas lawsuit January 6 certification",
+        "opened: https://news.delaware.gov/2020/12/12/statement-from-attorney-general-jennings-on-supreme-courts-texas-ruling/",
+        "opened: https://whyy.org/articles/delaware-ag-jennings-says-elections-still-under-threat-ahead-of-insurrection-anniversary"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.039Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

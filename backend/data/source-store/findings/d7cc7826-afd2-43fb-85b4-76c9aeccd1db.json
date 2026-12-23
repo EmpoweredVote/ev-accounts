@@ -1285,6 +1285,26 @@
           "sha256": "40d815ae7b94d5894a9c24cfc4b886a240f156f24849d51cd380be6977fdf8fd"
         }
       }
+    },
+    {
+      "id": "1b0e3150b5eb6c20d874d767f3a3c85237e27d70c1856bcd67a06dd9c2f463fe",
+      "kind": "own-words",
+      "url": "https://robport.libsyn.com/367-sec-of-state-debate-election-integrity-voting-and-transparency",
+      "date": "2022-09-28",
+      "date_precision": "day",
+      "passage": "\"We haven't seen any problems with the integrity of our elections\" in North Dakota, Howe said during the debate, though he said that whoever wins this election needs to \"gain the public's trust back.\" \"People get caught up in the cable news cycle. They see things that aren't related to North Dakota,\" Howe added.",
+      "note": "Michael Howe, in a candidate debate. Howe, as candidate for Secretary of State, in the 2022 debate with Jeffrey Powell, as reported by Forum Communications (Plain Talk with Rob Port). The page does not attribute any words about the 2020 result to him; the 2020 link is the article's framing, and he answered the 2020-questioning point by saying others have questioned results in the past. He does not say who won 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1313,6 +1333,24 @@
       "found": 0,
       "at": "2026-11-19T16:06:53.707Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Howe North Dakota Secretary of State \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Michael Howe North Dakota 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Michael Howe secretary of state candidate \"2020 election\" interview OR debate North Dakota",
+        "search: North Dakota Secretary of State Howe \"2020\" election \"Howe said\" fraud OR secure OR fair 2022 debate Powell",
+        "blocked: https://www.newsfromthestates.com/article/secretary-state-candidates-say-north-dakota-elections-are-secure-fair-and-free (403)",
+        "opened: https://robport.libsyn.com/367-sec-of-state-debate-election-integrity-voting-and-transparency"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

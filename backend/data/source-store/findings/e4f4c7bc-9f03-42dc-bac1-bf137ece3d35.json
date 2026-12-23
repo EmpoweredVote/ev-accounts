@@ -189,6 +189,66 @@
         "fetched_at": "2026-11-11T18:21:13.540Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "05d6330b534600689b7b730be57a256bbb08b657f29fc43594ff8d5bd6480e0c",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/ky-secretary-of-state-discusses-push-to-nationalize-elections-su0osx",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "Why are we still talking about the 2020 presidential election?>> I'm not.>> I know you're not, but I'm sure you're asked about this when you make lots of appearances.What do you say to voters who are still Kentucky voters, who are concerned about the integrity of the 2020 election?>> I think it's time to move on personally.But I've said for years, I think that the election is over.And the president was sworn in, Joe Biden won the election, and it's time to focus on the current reality.",
+      "note": "Michael Adams, answering a TV interviewer. Adams answering: 'What do you say to voters who are still Kentucky voters, who are concerned about the integrity of the 2020 election?' PBS Kentucky Edition clip.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.044Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "efde3eaa2436ed979fab31b5ec92e10a6bd5c5dbf302b45b7893a9e3e1acc567",
+      "kind": "own-words",
+      "url": "https://lpm.org/news/2023-05-16/ky-secretary-of-state-adams-says-primary-win-a-victory-against-misdirection-and-misinformation",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "passage": "While Knipper and Maricle promoted conspiracy theories about voting machine companies “spying” on voters and outright fraud, Adams told voters that he believes the 2020 election was “one of the cleanest we’ve ever seen” in Kentucky.",
+      "note": "Michael Adams, quoted phrase inside a reporter's sentence. Louisville Public Media reports Adams said Kentucky's 2020 vote was this (partial phrase as reported; reporter's framing of the sentence).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.044Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ebcdf6abb8366467c0b34b949af68632c877833f9517d8646a560725260b6e90",
+      "kind": "own-words",
+      "url": "https://www.nbcnews.com/politics/elections/kentucky-gop-secretary-state-michael-adams-wins-primary-rcna84453",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "passage": "“The other lesson I’ve learned from what happened to my colleagues in other states — Republicans who are incumbents in this office — is if you feed the tiger, it still eats you. If you cave and get into these conspiracy theories, all it does is validate them,” Adams said. \"I’m not going to fall for that.”",
+      "note": "Michael Adams, in an NBC News interview. Adams on why he refuses to adopt fraud claims, NBC News. Does not itself say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.044Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -243,6 +303,26 @@
       "found": 0,
       "at": "2026-11-14T14:10:23.342Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Adams Kentucky \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Michael Adams Kentucky secretary of state Biden won fair election 2020 interview",
+        "opened: https://www.nbcnews.com/politics/elections/kentucky-gop-secretary-state-michael-adams-wins-primary-rcna84453",
+        "opened: https://spectrumnews1.com/ky/lexington/news/2020/11/20/there-are-no-known-cases-of-voter-fraud-in-kentucky-election (office statement, no full Adams sentence)",
+        "opened: https://www.nbcnews.com/politics/elections/election-deniers-seek-oust-kentucky-republican-michael-adams-rcna83838",
+        "opened: https://ket.org/program/kentucky-tonight/republican-candidate-for-secretary-of-state (paraphrase only)",
+        "opened: https://lpm.org/news/2023-05-16/ky-secretary-of-state-adams-says-primary-win-a-victory-against-misdirection-and-misinformation",
+        "opened: https://www.pbs.org/video/ky-secretary-of-state-discusses-push-to-nationalize-elections-su0osx"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.044Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

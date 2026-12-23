@@ -336,6 +336,25 @@
       "found": 13,
       "at": "2026-12-03T23:53:42.906Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steve Simon \"2020 election\" Biden won OR stolen OR fraud Minnesota Secretary of State",
+        "search: Steve Simon Minnesota 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Steve Simon \"2020 election\" interview OR debate",
+        "opened: https://sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-2020-general-election",
+        "opened: https://www.mprnews.org/story/2020/11/24/minnesota-state-board-meets-to-certify-election-results",
+        "blocked: https://www.startribune.com/election-fraud-claims-foolish-and-irresponsible-simon-says/573264411 (429)",
+        "blocked: https://sos.mn.gov/about-the-office/news-room/secretary-simon-on-the-5th-anniversary-of-the-us-capitol-insurrection/ (redirected to a bot check; not followed)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

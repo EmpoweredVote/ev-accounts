@@ -84,6 +84,27 @@
       "found": 0,
       "at": "2026-10-28T23:13:55.080Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Kimberly Yee\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kimberly Yee Arizona 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Kimberly Yee\" \"2020 election\" interview OR debate",
+        "search: Kimberly Yee treasurer Arizona Biden election stolen OR legitimate OR certify governor candidate 2022",
+        "search: Kimberly Yee Arizona treasurer 2020 election results Yee said Maricopa audit",
+        "search: Treasurer Yee statement Maricopa County audit areas of concern",
+        "opened: https://ballotpedia.org/Kimberly_Yee (empty content)",
+        "blocked: https://kyma.com/?p=582782 (403) - lead only: a Sept 24, 2021 statement by Yee on the Maricopa Senate audit; not saved because the page could not be opened",
+        "blocked: https://www.axios.com/local/phoenix/2022/08/15/republican-candidates-arizona-statewide-offices-questioned-2020-election (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.036Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

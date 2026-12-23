@@ -770,6 +770,46 @@
         "fetched_at": "2026-11-18T03:07:32.166Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "eb9b07d617097e493ce43d6fc4dc3994f77d3973290d95243dfc2064af2ec951",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/?p=11168",
+      "date": "2021-03-26",
+      "date_precision": "day",
+      "passage": "“You talk about the things that we have held dear here in Mississippi that really have returned some voter confidence to our elections, and you look back at 2020 and the questions that remain from it. (The For The People Act) is basically the roadmap of 2020 put into elections,” Watson said.",
+      "note": "Michael Watson, in a TV interview. Watson describing the federal For The People Act in the WLOX interview, as reported by Mississippi Free Press. Fragment only; does not say who won or whether 2020 was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d99491a3cadb343897ff2fcf8bb0171559330fb747923e5b4a64f03813741126",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/?p=11168",
+      "date": "2021-03-26",
+      "date_precision": "day",
+      "passage": "“People say (voter fraud) is not widespread. Well, I don’t care if it’s widespread or not. If it affects one election, that’s one too many,” Watson replied.",
+      "note": "Michael Watson, answering a TV anchor. Watson in a WLOX interview, reported by Mississippi Free Press, on voter fraud; the reporter's article says his 2020-election claims are unsupported (not used as evidence). Does not say who won. Question was about early and mail-in voting. Quote as extracted; punctuation may differ slightly from page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.047Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -879,6 +919,26 @@
       "found": 2,
       "at": "2026-11-18T03:07:32.166Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Watson \"2020 election\" Biden won OR stolen OR fraud Mississippi Secretary of State",
+        "search: Michael Watson Mississippi 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "opened: https://www.mississippifreepress.org/?p=11168",
+        "blocked: https://mississippitoday.org/2020/12/14/mississippi-electors-vote-trump-top-officials-cast-doubt-about-election-results-in-other-states/ (403)",
+        "blocked: https://mississippitoday.org/2020/11/23/ep-133-secretary-of-state-michael-watson-discusses-2020-elections/ (403)",
+        "blocked: https://sos.ms.gov/node/897 (403)",
+        "opened: https://www.mississippifreepress.org/top-mississippi-republicans-fail-to-acknowledge-biden-victory-as-fitch-joins-trump-lawsuit/ (no Watson quote on result)",
+        "no statement from Watson found saying who won"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.047Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

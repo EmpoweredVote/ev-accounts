@@ -21,6 +21,48 @@
         "fetched_at": "2026-10-27T16:04:11.519Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "393d155a008ef1fa6a4e32ebc0534ec305dd8238e3e550f4571110c39c780f11",
+      "kind": "own-words",
+      "url": "https://www.wral.com/story/elaine-marshall-from-dust-of-insurrection-constitution-still-stands/19475250/",
+      "date": "2021-01-16",
+      "date_precision": "day",
+      "passage": "What we witnessed last week around constitutionally required Electoral College activities in Washington was not peaceful. There was death, destruction, fighting, and fear. As a public servant charged with hosting North Carolina's Electoral College in Raleigh just three weeks ago, the rhetoric and threats following this election forced us to fear and prepare for just such an insurrection as we witnessed in our nation's Capital. My reactions on seeing our worst fears become reality ran the gamut---grief, anxiety, anger, sadness, and shock.",
+      "note": "Elaine Marshall, in her own opinion piece. Marshall's own op-ed in WRAL.com on January 6, 2021. Per the extraction it does not name Biden or Trump or say who won; it speaks of 'citizens peacefully passing on presidential power.' Closest line: \"No matter our personal views, we have always honored this proud history of citizens peacefully passing on presidential power.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a11d9f5e65ead8900e1e6e8b263a456595b29211c8874f3f523f0a4edab7b5cf",
+      "kind": "record",
+      "url": "https://www.wral.com/story/elaine-marshall-from-dust-of-insurrection-constitution-still-stands/19475250/",
+      "date": "2021-01-16",
+      "date_precision": "day",
+      "passage": "As a public servant charged with hosting North Carolina's Electoral College in Raleigh just three weeks ago, the rhetoric and threats following this election forced us to fear and prepare for just such an insurrection as we witnessed in our nation's Capital.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Marshall was charged with hosting North Carolina's Electoral College meeting in Raleigh after the 2020 election.",
+      "note": "What the page reports they did: Marshall was charged with hosting North Carolina's Electoral College meeting in Raleigh after the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -93,6 +135,23 @@
       "found": 0,
       "at": "2026-11-06T14:00:24.395Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Elaine Marshall \"2020 election\" Biden won OR stolen OR fraud North Carolina Secretary of State",
+        "search: Elaine Marshall North Carolina 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Elaine Marshall secretary of state 2020 election Trump OR Biden statement January 2021",
+        "opened: https://www.wral.com/story/elaine-marshall-from-dust-of-insurrection-constitution-still-stands/19475250/",
+        "no interview/debate search specific to 2020 result beyond above"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }
