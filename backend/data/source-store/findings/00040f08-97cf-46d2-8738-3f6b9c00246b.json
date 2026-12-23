@@ -8,17 +8,19 @@
       "date": "2021-04-15",
       "date_precision": "day",
       "passage": "The Republican majority in Harrisburg intends to push legislation that will suppress voters’ rights by making it harder to vote and intends to continue to force the big lie that the 2020 election was fraudulent while it was not.",
-      "note": "Statement as Philadelphia House delegation chair after a series of State Government Committee hearings on voting. Opposes coming election-law bills as making voting harder; does not name photo ID or citizenship proof.",
+      "note": "Statement as chair of the Philadelphia delegation.",
       "subjects": [
         "election integrity laws in general",
-        "making voting harder"
+        "making voting harder",
+        "the result of the 2020 presidential election"
       ],
       "topic_keys": [
-        "voting-rights"
+        "voting-rights",
+        "2020-election"
       ],
       "provenance": {
-        "fetched_by": "source-collector-wave3",
-        "fetched_at": "2026-10-28T22:02:09.350Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.425Z",
         "method": "webfetch"
       }
     },
@@ -521,6 +523,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7f5ff6047573ba1e9d2a904a08d91f3cea0d2f70f60fc6af464e3aa99453f9f5",
+      "kind": "own-words",
+      "url": "https://pahouse.com/Dawkins/InTheNews/NewsRelease/?id=119289",
+      "date": "2021-04-15",
+      "date_precision": "day",
+      "passage": "“Philadelphia’s management of the 2020 election was validated by the courts, and the 2020 election was confirmed by multiple nonpartisan examinations as free, fair and accurate.",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.425Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -686,6 +708,19 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pahouse.com/Dawkins/InTheNews/NewsRelease/?id=119289"
+      ],
+      "found": 2,
+      "at": "2026-12-23T23:16:58.425Z",
+      "by": "source-collector"
     }
   ]
 }

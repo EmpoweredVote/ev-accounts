@@ -551,6 +551,68 @@
         "fetched_at": "2026-12-23T08:23:22.244Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5e454655708ba5e83314d0785285c436ac6126abfd30b4f1e188e9fdafe29709",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/News/18696",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "Unfortunately, substantial questions remain that have thus far gone unanswered regarding the 2020 election that require the General Assembly to examine and fulfill its duty to conduct legislative oversight of the agencies empowered by law to conduct elections in this Commonwealth.",
+      "act": "signed",
+      "motion": "Signed: petition of Pennsylvania legislators for a special session on election issues, December 2020",
+      "note": "Petition to the Governor for a special session. The caucus printed the names of all who had signed on December 17, 2020, at https://www.pahousegop.com/News/18728. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3b8484a469192e3b312fcffc74696dbe1e409f374aef2f6b0dfd2f1c01b6c62d",
+      "kind": "own-words",
+      "url": "https://www.pahousegop.com/News/18607",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "“Elections are the bedrock of our form of government. I firmly believe that this risk-limiting audit by the LBFC, much like similar audits being conducted in other states, will provide a statistical level of confidence in not only the outcome of this past election, but ensure trust in all future elections here in the Commonwealth.",
+      "note": "Statement as sponsor of House Resolution 1100, which asked a joint committee for a risk-limiting audit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f06bb4fb04dfe978961140af65b1a029652922f62fe2dcf704857a9d8c6ef1db",
+      "kind": "own-words",
+      "url": "https://www.pahousegop.com/News/18658",
+      "date": "2020-11-23",
+      "date_precision": "day",
+      "passage": "“I am deeply disappointed in the party-line vote by the LBFC against conducting an audit of the 2020 election. House Resolution 1100 passed with bi-partisan support and the rejection of this request strikes a blow to transparency in our electoral process. It will also delay and impede the Legislature’s ability to determine what changes should be made to our process moving forward.",
+      "note": "Statement after the joint committee declined the audit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -688,6 +750,21 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.244Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.pahousegop.com/News/18696",
+        "opened by script: https://www.pahousegop.com/News/18607",
+        "opened by script: https://www.pahousegop.com/News/18658"
+      ],
+      "found": 3,
+      "at": "2026-12-23T23:16:58.424Z",
+      "by": "source-collector"
     }
   ]
 }

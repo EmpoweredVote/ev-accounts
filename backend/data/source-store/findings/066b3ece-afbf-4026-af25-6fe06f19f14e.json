@@ -631,6 +631,50 @@
         "fetched_at": "2026-12-23T08:23:22.240Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5e454655708ba5e83314d0785285c436ac6126abfd30b4f1e188e9fdafe29709",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/News/18696",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "Unfortunately, substantial questions remain that have thus far gone unanswered regarding the 2020 election that require the General Assembly to examine and fulfill its duty to conduct legislative oversight of the agencies empowered by law to conduct elections in this Commonwealth.",
+      "act": "signed",
+      "motion": "Signed: petition of Pennsylvania legislators for a special session on election issues, December 2020",
+      "note": "Petition to the Governor for a special session. The caucus printed the names of all who had signed on December 17, 2020, at https://www.pahousegop.com/News/18728. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "458d346fb7eb4e88ae5fba76c25c7412a948b696b6ebd3080cbf163b0cc2a192",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/News/18522",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "“We agree with and applaud Speaker Cutler and Leader Corman for their call for oversight of our election process. No matter the outcome, we must ensure the integrity of the election. We must ensure that every legal vote is counted and recorded correctly. “The 2020 election is undoubtedly the most unique election all of us have seen in our lifetimes. Numerous questions have been raised about the process, which was muddied by the state Supreme Court’s interference in how the election was to be conducted and conflicting guidance from the Department of State.",
+      "act": "signed",
+      "motion": "Signed: joint statement of the York County House delegation asking for an audit of the 2020 election, November 9, 2020",
+      "note": "Joint statement of the five members of one county's delegation. It asks for an audit of all results. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -762,6 +806,20 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.240Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://www.pahousegop.com/News/18696",
+        "opened by script: https://www.pahousegop.com/News/18522"
+      ],
+      "found": 2,
+      "at": "2026-12-23T23:16:58.424Z",
+      "by": "source-collector"
     }
   ]
 }

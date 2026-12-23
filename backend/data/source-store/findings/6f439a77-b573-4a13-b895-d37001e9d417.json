@@ -1,6 +1,29 @@
 {
   "politician_id": "6f439a77-b573-4a13-b895-d37001e9d417",
-  "findings": [],
+  "findings": [
+    {
+      "id": "284f1d7cd9b5b8858d14a48de64a4834222ee1e9f7fcf7c0ae7fe469fed8eb64",
+      "kind": "record",
+      "url": "https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "They were stoked by hate, lies, and misinformation and steeped in white supremacy. They were led by Donald Trump and his enablers across this country, including a sitting Pennsylvania state senator who joined the insurrection and seven Pennsylvania congress members who voted to overturn the presidential election.",
+      "act": "signed",
+      "motion": "Signed: joint statement of seven Philadelphia officials on January 6, 2021",
+      "note": "Joint statement of seven Philadelphia officials, each named in it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:16:58.425Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +41,19 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T23:16:58.425Z",
+      "by": "source-collector"
     }
   ]
 }
