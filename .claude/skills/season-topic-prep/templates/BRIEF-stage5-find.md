@@ -80,7 +80,10 @@ blocked page is a gap, never "nothing": list it in `places` as `blocked: <url>`.
   wording, including mistakes). Only words this person said or wrote, or a statement issued in their name. Words
   about them by a reporter or an opponent are not their own words. A direct quote of them in a news story counts;
   say in the note which outlet quoted them, and prefer the original (their site, the transcript) when you can
-  reach it.
+  reach it. 🔴 Copy only the words inside the quotation marks: leave out the reporter's sentences before, between and
+  after ("The mayor, who opposed the plan, said"). A reporter's sentence splits the quote: save each part as its own passage.
+  Take the longest unbroken stretch (25 words or more when there is one), and one that makes sense read alone, without
+  the question or the article. When there is a choice, start where the speaker gives their name or end at their signature.
 - **A record:** the act (`yea`, `nay`, `abstain`, `sponsor`, `author`, `signed`, `vetoed`, `other`), the bill or
   ordinance number in `instrument_id` form if you know it (`IN-SB-483-2011`), the motion for a vote, and the
   official URL. Set `local_record: true` for a city, county or school-board ordinance or resolution. With no

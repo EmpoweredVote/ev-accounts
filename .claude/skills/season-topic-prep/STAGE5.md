@@ -310,6 +310,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
+- **Own words, before any reader sees them** (homelessness-response, 2026-12-23). Take the reporter's words out first: one
+  person's rung rested partly on a reporter's summary inside a quote, and all 13 places had to be read again. The word-for-word check
+  does not catch this, because the reporter's words are on the page too. The passage must give the rung by itself: 16 seats
+  were held because the quote was too short, vague or joined from pieces. Call a page a reprint only after reading
+  it: three "reprints" were answers given to that site.
 - **Prove an act with the official record.** News only locates an act or names a person. For a council, look for its
   minutes by meeting date before searching member by member, and note for each vote: own item or consent list, own
   motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
