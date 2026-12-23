@@ -20,6 +20,27 @@
         "fetched_at": "2026-11-15T21:11:26.412Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bd486d930262c03031954c1c175576858146cf10b7b216f3ecd31b8f140db2f4",
+      "kind": "own-words",
+      "url": "https://www.derekforutah.com/issues",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Protect Utah's access to our natural resources to restore American energy independence.",
+      "note": "Campaign issues page for the 2024 Attorney General race, under \"Fighting for Utah Lands and Utah Energy\". The line just before it opposes the 8.4 million-acre Red Rock Wilderness Act. Names no drilling, mining or fuel.",
+      "subjects": [
+        "public lands",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "head session (old sources, ut-01)",
+        "fetched_at": "2026-12-23T03:43:36.284Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -107,6 +128,19 @@
       "found": 0,
       "at": "2026-12-22T22:25:44.222Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "sources of the earlier season's answer, read again for this question: https://www.derekforutah.com/issues"
+      ],
+      "found": 1,
+      "at": "2026-12-23T03:43:36.284Z",
+      "by": "head session (old sources, ut-01)"
     }
   ]
 }

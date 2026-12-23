@@ -1,0 +1,51 @@
+/**
+ * official-lines — votes with no LegiScan line, read from saved official pages instead (STAGE5 step 7).
+ *
+ *   npx tsx --env-file=.env scripts/stage5/official-lines.ts <batch dir>
+ *
+ * Runs between legiscan-evidence-lines.ts and legiscan_merge.py, only when the batch has an official-records.json
+ * (src/lib/officialRecordEvidence.ts; the format is there). Why: a legislature can close its roll-call pages to
+ * crawlers (le.utah.gov's robots.txt has barred /DynaBill/svotes.jsp since 2026-11-23) while its journals, which print
+ * the same roll calls by name, stay open. The journal is saved once by hand and read here from disk, with no fetch.
+ *
+ * For each pair in legiscan/needs.json with no line, it takes the person's own line on the same bill, chamber, date and
+ * tally. The line must pass the verifier's own check. The pair then points at the official page, so the merge cites
+ * and cross-checks it like any other. A pair with no such line is left as it was, for no-line.json.
+ */
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { readOfficialRecords } from '../../src/lib/officialRecordPages.js';
+import { officialLinesFor, parseOfficialLine, type OfficialPerson } from '../../src/lib/officialRecordEvidence.js';
+import { takeOfficialLines, type Need, type RollCall } from '../lib/officialLines.js';
+
+const B = resolve(process.argv[2] ?? '');
+const file = join(B, 'official-records.json');
+if (!process.argv[2] || !existsSync(file)) { console.error('usage: official-lines.ts <batch dir>, which holds official-records.json'); process.exit(2); }
+const read = <T>(f: string): T => JSON.parse(readFileSync(join(B, f), 'utf8')) as T;
+
+const records = await readOfficialRecords(file);
+if (records.fileProblem) { console.error(records.fileProblem); process.exit(1); }
+const bad = [...records.byUrl].flatMap(([u, at]) => at.filter((x) => x.problem).map((x) => `${u}: ${x.problem!.reason}`));
+if (bad.length) { console.error(`official-records.json has ${bad.length} record(s) that fail their own check:\n${bad.join('\n')}`); process.exit(1); }
+
+const { pool } = await import('../../src/lib/db.js');
+const ids = readFileSync(join(B, 'pids.txt'), 'utf8').split(/\s+/).filter(Boolean);
+const { rows } = await pool.query<{ id: string; full_name: string; last_name: string }>(
+  'select id, full_name, last_name from essentials.politicians where id = any($1::uuid[])', [ids]);
+await pool.end();
+const linesOf = new Map(rows.map((p) => {
+  const who: OfficialPerson = { fullName: p.full_name, lastName: p.last_name, politicianId: p.id };
+  return [p.full_name, officialLinesFor(records, who).map((l) => ({ ...l, parsed: parseOfficialLine(l.line)! }))];
+}));
+
+const out = 'legiscan/legiscan-evidence.csv';
+const csv = readFileSync(join(B, out), 'utf8');
+const topic = read<{ topic: string }>('recipe.json').topic;
+const tallies = new Map([...records.byUrl].flatMap(([u, at]) => at.map(({ record: r }) =>
+  [`${u}|${r.bill}|${r.chamber}|${r.date}`, r.tally ? `${r.tally.yea}-${r.tally.nay}` : ''] as const)));
+const { needs, added, left } = takeOfficialLines(read<Record<string, Need[]>>('legiscan/needs.json'),
+  read<Record<string, RollCall>>('legiscan/rollcall-map.json'), csv, linesOf, tallies);
+const q = (s: string) => `"${s.replace(/"/g, '""')}"`;
+writeFileSync(join(B, out), csv.replace(/\s*$/, '\n') + added.map((a) => [a.name, topic, a.url, a.line, '1'].map(q).join(',') + '\n').join(''));
+writeFileSync(join(B, 'legiscan/needs.json'), JSON.stringify(needs, null, 1));
+console.log(`official lines ${added.length} from ${records.byUrl.size} saved page(s); pairs still with no line ${left}`);

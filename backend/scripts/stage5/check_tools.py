@@ -170,6 +170,27 @@ def state_legiscan_pairs_only_one_roll_call(t):
 
 
 @check
+def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
+    """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
+    a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly
+    one with the tally, and its motion is the same. Any other vote a day off stays unmapped."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [f'https://off.gov/hb{i}' for i in range(1, 6)]}], ncols=5)
+    os.makedirs(f'{t}/f')
+    v = lambda i, by, mo='Senate Senate/ passed 2nd reading': {'kind': 'record', 'url': f'https://off.gov/hb{i}', 'act': 'yea', 'instrument_id': f'XX-HB-{i}-2025', 'chamber': 'S', 'date': '2025-03-05', 'note': 'tally 28-1', 'motion': mo, 'provenance': {'fetched_by': by}}
+    OS = 'Open States bulk data (sponsors, votes)'
+    json.dump({'findings': [v(1, OS), v(2, 'source-collector'), v(3, OS), v(4, OS, 'Senate Senate/ passed 3rd reading'), v(5, OS)]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, i, d='2025-03-04': {'roll_call_id': rc, 'date': d, 'desc': 'Senate/ passed 2nd reading', 'bill_url': f'https://legiscan.com/XX/bill/HB{i}/2025'}
+    hits = {1: [h(11, 1)], 2: [h(21, 2)], 3: [h(31, 3), h(32, 3)], 4: [h(41, 4)], 5: [h(51, 5, '2025-03-06')]}
+    os.makedirs(f'{B}/legiscan', exist_ok=True)
+    json.dump([{'url': f'XX-HB-{i}-2025|S|2025-03-05|28-1', 'hits': x} for i, x in hits.items()], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    out = run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp').stdout
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == ['https://legiscan.com/XX/rollcall/HB1/id/11'], got
+    assert 'stored one day late' in out, out
+    assert sorted(u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))) == [f'XX-HB-{i}-2025' for i in (2, 3, 4, 5)]
+
+
+@check
 def state_legiscan_places_a_conference_report_and_names_bills_as_the_datasets_do(t):
     """A vote on a conference report is a floor vote however the motion words it; a real committee vote is still left
     out, and says so. With the datasets on disk, a sponsorship's LegiScan page takes LegiScan's own bill number and
