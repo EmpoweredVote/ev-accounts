@@ -298,15 +298,41 @@
       }
     },
     {
-      "id": "1e2f4af8de2d4d57f7fcf9af7e184767f10a0f419c6f20d910b882c4e003bb7d",
+      "id": "421e951bc3d62731a46cb3c04412acb2db555c332fd7f4fcf5633d2187dbfc4f",
       "kind": "record",
-      "url": "https://malegislature.gov/Bills/193/S2839",
-      "date": "2024",
+      "url": "https://malegislature.gov/Bills/193/S2447",
+      "date": "2023",
       "date_precision": "year",
-      "instrument_id": "MA-S-2839-2024",
+      "instrument_id": "MA-S-2447-2023",
       "act": "sponsor",
-      "motion": "co sponsor, introduced 2024-07-02, sponsor list on file, which does not name a lead sponsor",
-      "note": "co sponsor of MA-S-2839-2024 (introduced 2024-07-02, sponsor list on file, which does not name a lead sponsor): S 2839 (2023-2024 Massachusetts Regular Session): To ensure access to library resources and services.",
+      "motion": "co sponsor, filed 2023-06-30, petitioner list printed on the bill",
+      "note": "co sponsor of MA-S-2447-2023 (filed 2023-06-30, petitioner list printed on the bill): S 2447 (2023-2024 Massachusetts Regular Session): Protecting against attempts to ban, remove, or restrict library access to materials.",
+      "subjects": [
+        "public libraries: a bar on removing books because of ideas"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.250Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-S-2447-2023.introduced.txt",
+          "sha256": "391fccda80574ac552d361d08e8fa9081bb7614c5316e5ff6b11abe080147bb5"
+        }
+      }
+    },
+    {
+      "id": "a4e04d7843fb7eca6f7328cfe247b9bcea941c50054528a5e0e6692219c50b96",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S2528",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2528-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-06-30, petitioner list printed on the bill",
+      "note": "co sponsor of MA-S-2528-2023 (filed 2023-06-30, petitioner list printed on the bill): S 2528 (2023-2024 Massachusetts Regular Session): Regarding free expression.",
       "subjects": [
         "bars removing school library books because of their ideas, viewpoint or authors"
       ],
@@ -314,12 +340,12 @@
         "education-library-books"
       ],
       "provenance": {
-        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
-        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.250Z",
         "method": "curl",
         "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-S2839-2023",
-          "sha256": "ae0157c481843c24d1c1473a2f79eb758327a19a205c98608b0f825fe1eaffbb"
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-S-2528-2023.introduced.txt",
+          "sha256": "bc8b1723a7cc80149f709b32d8f48866fb405115f8d68cdc8ee31edb538b6fa4"
         }
       }
     }

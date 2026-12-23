@@ -376,6 +376,32 @@
         "fetched_at": "2026-11-01T01:53:10.685Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7e4b305aff4b7a6e8e3de4af72c7aa01354e5be9f894430dba22e12dab687249",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H4229",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-4229-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, filed 2023-12-04, petitioner list printed on the bill",
+      "note": "co sponsor of MA-H-4229-2023 (filed 2023-12-04, petitioner list printed on the bill): H 4229 (2023-2024 Massachusetts Regular Session): Regarding free expression.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store, from the state's own site (as introduced); petitioners as printed on the bill (education-library-books Stage 5 step 7)",
+        "fetched_at": "2026-12-23T20:59:22.249Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/ma/petitions/MA-H-4229-2023.introduced.txt",
+          "sha256": "2853d3ac64e5c2112e170d5464387a104d3310ac357faaabb38b7300f09bd584"
+        }
+      }
     }
   ],
   "searches": [
