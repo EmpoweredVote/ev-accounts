@@ -956,6 +956,32 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "849f0978dbcbae443e52328226f756660631b9532332e62fe0a9a5db5e419484",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2019&BillID=H315&votesToView=all",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-HB-315-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2019-03-07, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of NC-HB-315-2019 (introduced 2019-03-07, sponsor list on file, which does not name a lead sponsor): HB 315 (2019-2020 North Carolina Regular Session): Instructional Material Selection.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:53.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/NC-HB315-2019",
+          "sha256": "71d2fff414395ab3a509c0782c9b75807dd0ebb9329170b3319f77af6e83239a"
+        }
+      }
     }
   ],
   "searches": [

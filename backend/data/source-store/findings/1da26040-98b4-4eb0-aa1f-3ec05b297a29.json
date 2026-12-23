@@ -726,6 +726,93 @@
           "sha256": "d185d90de0a42af4c3ff8c668ddf003cdc494320695417615dc66dd9464612df"
         }
       }
+    },
+    {
+      "id": "e24583e5de41dc91e8a8ced9a34421c771d86c8466f78741321923b608e652a9",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0738?ys=2024RS&search=True",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-738-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Emerg/Amend)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg/Amend), 2024-04-04: yea (tally 101–38); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-SB738-2024",
+          "sha256": "d8af96a46b186aa07aaf7e42c89d0c6e7e519eaa9c1e1de9e50ece68a99c4c30"
+        }
+      }
+    },
+    {
+      "id": "d9a9705adc737c90ab306bc45650cd9761a09db0236785f23207a5b0d042472a",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Emerg)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading (Emerg), 2024-03-15: yea (tally 98–37); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
+    },
+    {
+      "id": "c217b3b62f7756452b54d9909c3eb7b029f1e19db54dc803a054cea41f5555db",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024-04-02",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "yea",
+      "motion": "On Third Reading and Final Passage (Hse concurred)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "MD House, On Third Reading and Final Passage (Hse concurred), 2024-04-02: yea (tally 100–36); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
     }
   ],
   "searches": []

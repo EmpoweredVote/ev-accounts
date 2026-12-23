@@ -2486,6 +2486,87 @@
           "sha256": "ac533d8d7439c92295795a747aad4a970c82920dec42727f89106d3b540307b9"
         }
       }
+    },
+    {
+      "id": "b1a5ed23422426c753d02df770ab8391cb7baa3c7adfd09a238173a59cf66a96",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2022-03-14: yea (tally 73–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "a4e304b90df642bc4ab0ec5d671a39c7a125f284fa26f1146acbec3e893b4e25",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=HB1944&GA=112",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1944-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-25, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of TN-HB-1944-2022 (introduced 2022-01-25, sponsor list on file, which does not name a lead sponsor): HB 1944 (2021-2022 Tennessee Regular Session): Obscenity and Pornography - As introduced, excludes local education agencies, public schools, and employees and private contractors of LEAs or public schools from the exception to certain obscenity offenses if the LEA, public school, employee, or private contractor possesses obscene material that is harmful to minors on public school premises; prohibits an LEA or public school from making obscene materials or materials harmful to minors available to students in the school libraries controlled by the LEA or public school. - Amends TCA Title 39, Chapter 17, Part 9 and Title 49.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-1944-2022.txt",
+          "sha256": "120e06c624b000db9109bbdcc8fcc8ab04e7f56358df0064c95ba0ca585d9f60"
+        }
+      }
+    },
+    {
+      "id": "314f3bbe7d9bf11fe9242e5c1d13852417a81728b433cb72f18a62b398533821",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=HB2154&GA=112",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-2154-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-31, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of TN-HB-2154-2022 (introduced 2022-01-31, sponsor list on file, which does not name a lead sponsor): HB 2154 (2021-2022 Tennessee Regular Session): Local Education Agencies - As enacted, enacts the \"Age-Appropriate Materials Act of 2022\"; requires each public school to maintain, and post on the school's website, a list of the materials in the school's library collection; requires each local board of education and public charter school governing body to adopt a policy to establish procedures for the development and review of school library collections. - Amends TCA Title 49, Chapter 6.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-2154-2022.txt",
+          "sha256": "7a6b5fb0e357c72d94b569daded57be524837ba252ba5bd6402bfbedfc21d202"
+        }
+      }
     }
   ],
   "searches": [

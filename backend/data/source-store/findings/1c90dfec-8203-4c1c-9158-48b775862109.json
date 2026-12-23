@@ -497,6 +497,64 @@
           "sha256": "aa48b42b1c125656c8e194e81ca5eb7c8ff826e9fdc284d51a21c481481614b2"
         }
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "caae066ea25de43e314f47d75a1b01375edc181dfc4e0e0c9ed34c569b7a83ff",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#351",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#351, 2023-04-20: yea (tally 95–52); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
     }
   ],
   "searches": [

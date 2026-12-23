@@ -709,6 +709,32 @@
         "fetched_at": "2026-12-04T00:00:11.064Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ab73b24f7eb825fea08564d3ce239f0323f4e7da625937de823175bbe4ab70ad",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/797?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-797-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-30, sponsor list on file",
+      "note": "co sponsor of MN-SF-797-2025 (introduced 2025-01-30, sponsor list on file): SF 797 (2025-2026 Minnesota Regular Session): School libraries certain material prohibition provision.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-SF797-2025",
+          "sha256": "d7429976e580d7075ce870ca984efb5b880857833e2b46ce3de249d60d2a21c4"
+        }
+      }
     }
   ],
   "searches": [

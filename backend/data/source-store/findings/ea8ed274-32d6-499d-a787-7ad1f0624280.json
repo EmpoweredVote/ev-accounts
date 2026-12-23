@@ -137,6 +137,32 @@
         "fetched_at": "2026-11-01T01:37:10.852Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1e2f4af8de2d4d57f7fcf9af7e184767f10a0f419c6f20d910b882c4e003bb7d",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/S2839",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MA-S-2839-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-07-02, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of MA-S-2839-2024 (introduced 2024-07-02, sponsor list on file, which does not name a lead sponsor): S 2839 (2023-2024 Massachusetts Regular Session): To ensure access to library resources and services.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MA-S2839-2023",
+          "sha256": "ae0157c481843c24d1c1473a2f79eb758327a19a205c98608b0f825fe1eaffbb"
+        }
+      }
     }
   ],
   "searches": [

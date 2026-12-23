@@ -1412,6 +1412,32 @@
           "sha256": "885840be2c4396353be69d775683adec8a94382eb02c1506888c69ed4060ef0c"
         }
       }
+    },
+    {
+      "id": "93b26ef559e6c483a244f524ab6536b01f3ce50c8c4d5e62bc9f0f812af77b6f",
+      "kind": "record",
+      "url": "https://www.capitol.tn.gov/Bills/113/Bill/HB0841.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-841-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-30, sponsor list on file",
+      "note": "co sponsor of TN-HB-841-2023 (introduced 2023-01-30, sponsor list on file): HB 841 (2023-2024 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 17, Part 9, relative to obscenity.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-841-2023.txt",
+          "sha256": "c443f8b5254cbd531dd088a2a1949c053ff0b9a7f6298137c4d1f9477d04f3bc"
+        }
+      }
     }
   ],
   "searches": [

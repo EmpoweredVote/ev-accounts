@@ -1685,6 +1685,35 @@
           "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
         }
       }
+    },
+    {
+      "id": "e0152bfb0b0d4c9777193d71460342fc8125ff833c4c549930c76d3235b69c0d",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0138.html",
+      "date": "2023-02-13",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-138-2023",
+      "act": "yea",
+      "motion": "passed 3rd reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT House, passed 3rd reading, 2023-02-13: yea (tally 50–18); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version S05); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:47.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/UT-HB138-S05.pdf",
+          "sha256": "d4763d3c5c7652511df3c1503696d76f4026267e7dd305c8de16b8ca847aae55"
+        }
+      }
     }
   ],
   "searches": [

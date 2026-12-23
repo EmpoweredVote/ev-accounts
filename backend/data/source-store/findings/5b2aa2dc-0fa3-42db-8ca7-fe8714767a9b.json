@@ -90,6 +90,35 @@
           "sha256": "31769f9a633fdb6185c40b828b864c34ff6bbfe8c6fdaea85764348f54ce30f6"
         }
       }
+    },
+    {
+      "id": "978e4a889085c5552a150e17ca359cebe3d6589bef06a660cc9cbe754b81bfab",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/1119/ByCategory",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1119-2026",
+      "act": "yea",
+      "motion": "Third Reading RCS#473",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#473, 2026-02-11: yea (tally 84–28); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1119-2026",
+          "sha256": "e157741e3f53aef2743d73dad7ce843c59fdfaa296ea7b9e288bc03985ce47ab"
+        }
+      }
     }
   ],
   "searches": [

@@ -2481,6 +2481,87 @@
           "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
         }
       }
+    },
+    {
+      "id": "ba080f8b6a38c00f5e0f932426f60f3dda892a4e267ff6ba4e871fbb7d5c70f4",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "yea",
+      "motion": "passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "UT Senate, passed 2nd & 3rd readings/suspension, 2022-03-04: yea (tally 23–3); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/UT-HB374-2022",
+          "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
+        }
+      }
+    },
+    {
+      "id": "e50b2e3367a57105c2fd486d993c5d89b29260bf7912c85e8711a837d6174930",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-374-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-02-11, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of UT-HB-374-2022 (introduced 2022-02-11, sponsor list on file, which does not name a lead sponsor): HB 374 (2022 Utah Regular Session): H.B. 374 Sensitive Materials in Schools.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:40.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/UT-HB374-2022",
+          "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
+        }
+      }
+    },
+    {
+      "id": "8ec9e51593bf8e6c83787435d4abaca8e5d4ba83ce8f6cef7694b068d0c2efcc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2024/bills/static/HB0029.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "UT-HB-29-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-12-19, sponsor list on file",
+      "note": "co sponsor of UT-HB-29-2024 (introduced 2023-12-19, sponsor list on file): HB 29 (2024 Utah Regular Session): H.B. 29 Sensitive Material Review Amendments.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/UT-HB-29-2024.txt",
+          "sha256": "8e23862583b512d9400411b716378c8aff3b67642096ffb255499c8349ec5d70"
+        }
+      }
     }
   ],
   "searches": [

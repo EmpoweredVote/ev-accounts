@@ -989,6 +989,32 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "912c83031f286143b91b32c38cc8b673d65096a00ff2abe9915b12b4e1d708f2",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H902",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-902-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-04-10, sponsor list on file",
+      "note": "prime sponsor of NC-H-902-2025 (introduced 2025-04-10, sponsor list on file): H 902 (2025-2026 North Carolina Regular Session): Free to Learn - Library Bill of Rights Act.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/NC-H902-2025",
+          "sha256": "a59a8cbd55e1bcd600d6b3c0136910ee8e93caa144a5a740214b0602bb12d84b"
+        }
+      }
     }
   ],
   "searches": [

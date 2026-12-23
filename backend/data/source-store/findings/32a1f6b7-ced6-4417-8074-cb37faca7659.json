@@ -1001,6 +1001,32 @@
         "fetched_at": "2026-12-03T23:41:04.567Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9729f651dac09b8a5f74c8011d4a649ca4860dbf004e7647e3fd192dc9c23bcb",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/564?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-564-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-13, sponsor list on file",
+      "note": "co sponsor of MN-HF-564-2025 (introduced 2025-02-13, sponsor list on file): HF 564 (2025-2026 Minnesota Regular Session): Certain material prohibited in school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:12.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-HF564-2025",
+          "sha256": "aa856018eeceb4182fe3faec159d5762ac610c542b8f3bf279895e27eef1c601"
+        }
+      }
     }
   ],
   "searches": [

@@ -946,6 +946,32 @@
         "fetched_at": "2026-11-14T02:38:23.565Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3dfcc94c32080ba65a31f6a7491173e324a8b62e6a92e60885b1d3386993c45c",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/HB0715.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-715-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-03, sponsor list on file",
+      "note": "prime sponsor of TN-HB-715-2025 (introduced 2025-02-03, sponsor list on file): HB 715 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 10 and Title 49, relative to libraries.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-HB-715-2025.txt",
+          "sha256": "800386c5447442f5de9ef736ae1ada967d4217d65996c04d8b8160b09dec1754"
+        }
+      }
     }
   ],
   "searches": [

@@ -297,6 +297,58 @@
           "sha256": "b023de0a3b6de6260d1ce8081ba019c39f597d346d007f2329bb44fe0a3a0d16"
         }
       }
+    },
+    {
+      "id": "bd6b408e42e7ac15d7852a874c4bca89a5b6b3c09cffebbb0dae6cdc4c87a21f",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4654&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4654-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-12-14, sponsor list on file",
+      "note": "prime sponsor of SC-H-4654-2023 (introduced 2023-12-14, sponsor list on file): H 4654 (2023-2024 South Carolina Regular Session): Public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/SC-H4654-2023",
+          "sha256": "14f4cca3adafda7910d58da94fb9c2cb0b78d7be87ee2736df093926bcd04f17"
+        }
+      }
+    },
+    {
+      "id": "1f8844c85e49b18b40827e4df550d488662b2796c203b52bbf67accd80c24262",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4123&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4123-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-03-04, sponsor list on file",
+      "note": "prime sponsor of SC-H-4123-2025 (introduced 2025-03-04, sponsor list on file): H 4123 (2025-2026 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-H-4123-2025.txt",
+          "sha256": "2faf02d2b722a03ddddc009f5fde601935ff11bce3f186d34edcdbdcbe83c3fe"
+        }
+      }
     }
   ],
   "searches": [

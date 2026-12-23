@@ -2271,6 +2271,32 @@
           "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
         }
       }
+    },
+    {
+      "id": "47e0021a0178ee4ee211e49b6e9371e4ea2779fadf9a138f3e9c48aef3d995f6",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=2399&year=2023",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-2399-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-16, sponsor list on file",
+      "note": "prime sponsor of WA-HB-2399-2024 (introduced 2024-01-16, sponsor list on file): HB 2399 (2023-2024 Washington Regular Session): Requiring formal complaint systems for public school libraries.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/WA-HB2399-2023",
+          "sha256": "9baa7515f1dafc0de0bbfa60ab21e3e6bd054e3e432c69555a27c3aaa29457b3"
+        }
+      }
     }
   ],
   "searches": [

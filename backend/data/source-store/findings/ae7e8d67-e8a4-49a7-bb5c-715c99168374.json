@@ -405,6 +405,32 @@
           "sha256": "be901061cd834740e7542ceda35bc38783435939b34d88f8d79218fbe3f9406f"
         }
       }
+    },
+    {
+      "id": "5570f3745170cbd2605c0a85056c60912d7ff28dd65ca4858719ef028922bc02",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB212",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-212-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-13, sponsor list on file",
+      "note": "prime sponsor of OR-SB-212-2025 (introduced 2025-01-13, sponsor list on file): SB 212 (2025 Oregon Regular Session): Relating to the rating of library materials.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/OR-SB-212-2025.txt",
+          "sha256": "032d0dd72b1bc155cdaceee8d2dbafa030b9a4c65441a1f78ced92090675fa12"
+        }
+      }
     }
   ],
   "searches": []

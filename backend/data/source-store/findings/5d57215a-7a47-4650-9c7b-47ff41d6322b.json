@@ -777,6 +777,35 @@
           "sha256": "7ce0e15b833fc81efe6340d3720478c872b6da9be595aadc6225fbf316807e58"
         }
       }
+    },
+    {
+      "id": "577320df659019a61ffeb3dd25a29345b752e41e7ab3f38b9803c3a07aefa35a",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/senate/12",
+      "date": "2023-02-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-12-2023",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Third reading, 2023-02-28: yea (tally 37–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (committee version 02.COMS, the one voted on); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:59.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/d8850273909f0ce417a0b583143a358ab96410e4.txt",
+          "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
+        }
+      }
     }
   ],
   "searches": [

@@ -482,6 +482,32 @@
         "fetched_at": "2026-11-14T17:57:02.295Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "59c56ff5aa9d628f481735092813f6a92640af4caafac18438e5deedb9e9b545",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=424&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-S-424-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-19, sponsor list on file",
+      "note": "co sponsor of SC-S-424-2023 (introduced 2023-01-19, sponsor list on file): S 424 (2023-2024 South Carolina Regular Session): SC Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-S-424-2023.txt",
+          "sha256": "e3a6bd9fff7199ac6b661be643c0f8ea074b50b7906ed5e7410e62ce9150a16b"
+        }
+      }
     }
   ],
   "searches": [

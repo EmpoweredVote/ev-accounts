@@ -297,6 +297,58 @@
           "sha256": "83bdd5e2d59647a35fb5fbc8cd91a45c72b290337d4b89c7e714db3ede02ff26"
         }
       }
+    },
+    {
+      "id": "2a78725df68172f9126bfc79786ef3a6322a2eabafe7202fa13c4cbfe47e5035",
+      "kind": "record",
+      "url": "http://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=426",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-159-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-12-01, sponsor list on file",
+      "note": "prime sponsor of MO-SB-159-2025 (introduced 2024-12-01, sponsor list on file): SB 159 (2025 Missouri Regular Session): Establishes provisions relating to the reconsideration of materials in a public library or public school library.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-SB159-2025",
+          "sha256": "e4703398064374cd2104d9d98910e3ea5bf694a95c4bacdfc75965908f2fade2"
+        }
+      }
+    },
+    {
+      "id": "8d0fb40811445d2cc706d7d918074c25e8995d678f63a54aad256cb3038ca4b3",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=403",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-1136-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-12-01, sponsor list on file",
+      "note": "prime sponsor of MO-SB-1136-2026 (introduced 2025-12-01, sponsor list on file): SB 1136 (2026 Missouri Regular Session): Establishes provisions relating to the reconsideration of materials in a public library or public school library.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:18.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-SB1136-2026",
+          "sha256": "e17f8647063232f11caac6f20d9223d0089e98df6c2e80bbe9af3b5b225117aa"
+        }
+      }
     }
   ],
   "searches": [

@@ -753,6 +753,58 @@
         "fetched_at": "2026-11-11T04:20:54.387Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c428e2a97a15648d51d830b05a95a530d651793778124bf365bf4bf537bf8449",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81928?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1099-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-15, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1099-2025 (introduced 2025-01-15, sponsor list on file): SB 1099 (2025 Arizona Regular Session): Sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1099-2025",
+          "sha256": "cff10a0db81af32e50d6d7cb101454686b019ba9442d0720931851086aed613d"
+        }
+      }
+    },
+    {
+      "id": "cae9c0187ef62bca1bab268abb1b3b16d6b5ac78ae7712ef428d526ee55bcb4b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80803?SessionId=128",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1287-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-30, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1287-2024 (introduced 2024-01-30, sponsor list on file): SB 1287 (2024 Arizona Regular Session): sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1287-2024",
+          "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
+        }
+      }
     }
   ],
   "searches": [

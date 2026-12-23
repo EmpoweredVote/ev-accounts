@@ -2111,6 +2111,32 @@
           "sha256": "1258475e9ba5cd8eeb29a6941807ef7c32477e79fc24ad2bbea96b4808a6d276"
         }
       }
+    },
+    {
+      "id": "8e1441aedb986c8a854126230a3dd19763b3dbb2808134b460c02691bc1fbe16",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6208&year=2023",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-6208-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-12, sponsor list on file",
+      "note": "co sponsor of WA-SB-6208-2024 (introduced 2024-01-12, sponsor list on file): SB 6208 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental instructional materials.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Bill); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/WA-SB-6208-2024.txt",
+          "sha256": "2df347ae84f9192db6fd49c024dabccad73a3a0fd89a2dac4bfab14ac87d5f62"
+        }
+      }
     }
   ],
   "searches": [

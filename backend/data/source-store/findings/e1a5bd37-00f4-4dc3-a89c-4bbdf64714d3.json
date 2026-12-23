@@ -2765,6 +2765,84 @@
           "sha256": "b1b41d2ae3ac1a1781a758e322da9e4ffbea1ba99c41d9013aff18dfdad6903c"
         }
       }
+    },
+    {
+      "id": "28460deb61c5ad375d23bd245624e007cb8cc330dc7835d68ad39c2ca80d7807",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SB&billnumber=2883&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2883-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-19, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of HI-SB-2883-2024 (introduced 2024-01-19, sponsor list on file, which does not name a lead sponsor): SB 2883 (2024 Hawaii Regular Session): RELATING TO EDUCATION.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/HI-SB2883-2024",
+          "sha256": "ca72db0451af29c40878d0bccc2291a3d4567fc0ecd320d5f596b7e76b727078"
+        }
+      }
+    },
+    {
+      "id": "24f80f2971c904e086506fad634d3881c4fd7833a01c055e8332f32c9532a81e",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=799&year=2026",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-799-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-17, sponsor list on file",
+      "note": "co sponsor of HI-SB-799-2025 (introduced 2025-01-17, sponsor list on file): SB 799 (2025 Hawaii Regular Session): Relating To The Freedom To Read.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/HI-SB799-2025",
+          "sha256": "3f59fda23799f07acc11527740b460fbfaac4a137788be7cc2d5fad2b5c7d337"
+        }
+      }
+    },
+    {
+      "id": "8ba777ec27ed40901175b90787a74bba5dc9429922f27112117d12dfd3bed071",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=799&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-799-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-17, sponsor list on file",
+      "note": "co sponsor of HI-SB-799-2026 (introduced 2025-01-17, sponsor list on file): SB 799 (2026 Hawaii Regular Session): Relating To The Freedom To Read.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/HI-SB799-2026",
+          "sha256": "434570aa94f7fb4d7e02fb7fccf3c30d50b56ca728f903d59e9c2d7b0fcb4555"
+        }
+      }
     }
   ],
   "searches": []

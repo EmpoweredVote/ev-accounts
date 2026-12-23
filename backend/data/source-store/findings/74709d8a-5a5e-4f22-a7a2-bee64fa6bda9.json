@@ -266,6 +266,35 @@
           "sha256": "5137ccb8d16a5684b3fe1cb4ba74e162e76a1f7b6793a95bc01ca964a2f98a44"
         }
       }
+    },
+    {
+      "id": "8f0db28c57abf6e1098dbd66ea2a1512d38e1b422036cf10363bcdc088e37bbd",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "nay",
+      "motion": "Third Reading RCS#201",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#201, 2025-04-24: nay (tally 81–29); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
     }
   ],
   "searches": [

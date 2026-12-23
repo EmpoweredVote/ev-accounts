@@ -477,6 +477,32 @@
           "sha256": "4c8f103cb76d1212048e8e01b01206452625941ae60643e93c694bb8f15109b8"
         }
       }
+    },
+    {
+      "id": "3a2b71261d2d65ebb237a4d621a2e0b412ff992f49eaa6d58b237bd94cddf3f8",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1206",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1206-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-10, sponsor list on file",
+      "note": "co sponsor of VA-HB-1206-2024 (introduced 2024-01-10, sponsor list on file): HB 1206 (2024 Virginia Regular Session): Obscene materials; modifies restrictions on purchase, distribution, exhibition, or loan.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Prefiled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:27.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1206-2024",
+          "sha256": "d36d8c8d7c0f0dd2b7dab0e26c3783d8ac7ec739920484d944414a3012baca06"
+        }
+      }
     }
   ],
   "searches": [

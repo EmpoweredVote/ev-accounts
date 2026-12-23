@@ -575,6 +575,58 @@
           "sha256": "6196b6ec7a7dd8864cfa277edf071eeaf890de6dd89e72dfa9f22564ea417407"
         }
       }
+    },
+    {
+      "id": "06a4cf82ca99c2133490ef8e1e5a264e7c2125abff486191e0feb0d623760ffe",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HR&billnumber=168&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-168-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of HI-HR-168-2024 (introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor): HR 168 (2024 Hawaii Regular Session): URGING THE DEPARTMENT OF EDUCATION TO ENSURE THAT SCHOOL LIBRARIES AND SCHOOL LIBRARY MEDIA CENTERS ARE STAFFED WITH LICENSED SCHOOL LIBRARIANS AND LICENSED SCHOOL LIBRARY MEDIA SPECIALISTS.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:51.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/HI-HR168-2024",
+          "sha256": "3eba88ed718258d0ab650d08bb79010735982363c14e01ca139961f1df81aa13"
+        }
+      }
+    },
+    {
+      "id": "36a6763b89d53e1747df4fa4aca92e7aab485f7fef05cc0e0fa7e16f741ac56b",
+      "kind": "record",
+      "url": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HCR&billnumber=188&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-188-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of HI-HCR-188-2024 (introduced 2024-03-08, sponsor list on file, which does not name a lead sponsor): HCR 188 (2024 Hawaii Regular Session): URGING THE DEPARTMENT OF EDUCATION TO ENSURE THAT SCHOOL LIBRARIES AND SCHOOL LIBRARY MEDIA CENTERS ARE STAFFED WITH LICENSED SCHOOL LIBRARIANS AND LICENSED SCHOOL LIBRARY MEDIA SPECIALISTS.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/HI-HCR188-2024",
+          "sha256": "6bf2272aaf359b7e196e8e3c16838995a4a861dfc7d58c9ff3edc1223329b1f6"
+        }
+      }
     }
   ],
   "searches": []

@@ -2266,6 +2266,139 @@
         "fetched_at": "2026-11-14T02:42:29.182Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "83874f271332496e4cd452ccfbcb7139895ff2bcceb8fbc087b43dad40a7d36e",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "nay",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2022-02-24: nay (tally 26–5); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "f06bf29271a982ffe3b8b96c4e9a8deb8dd08784237ec3f6ba6bff32df2e0b4d",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB2298.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-2298-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-02-02, sponsor list on file",
+      "note": "prime sponsor of TN-SB-2298-2026 (introduced 2026-02-02, sponsor list on file): SB 2298 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, Chapter 6, relative to library collections.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2298-2026.txt",
+          "sha256": "225d2767b66ffe1738a8110b13187a490bbf8e1162f120883e17ad653b48c1c1"
+        }
+      }
+    },
+    {
+      "id": "a1026500b7160fa6e1c7fd634c2db45450d747e38755a918f3b1c5cf571fce45",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB2400&ga=114",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-2400-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-02-02, sponsor list on file",
+      "note": "prime sponsor of TN-SB-2400-2026 (introduced 2026-02-02, sponsor list on file): SB 2400 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 10, Chapter 1, Part 3 and Title 49, Chapter 6, relative to the Tennessee Electronic Library.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2400-2026.txt",
+          "sha256": "84a25b86a5b51c9136a464c927f25a605cc687bfffc49296774b41dac8ed0ee0"
+        }
+      }
+    },
+    {
+      "id": "56e731a3b9ad56060dd661049a73f74b96a1c95d025d6e2665b42c53df7ff390",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB0313.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-313-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-27, sponsor list on file",
+      "note": "prime sponsor of TN-SB-313-2025 (introduced 2025-01-27, sponsor list on file): SB 313 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, Chapter 6, relative to K-12 education.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-313-2025.txt",
+          "sha256": "a70653700d2866009d463e9949d3e8f9a24640f5b5bcd7d836536599951a2004"
+        }
+      }
+    },
+    {
+      "id": "149d2d66baeb005e982bf97fd1f28641a95edbf1fb9b5fc01f36b6f40d4538e8",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB1130.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1130-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-06, sponsor list on file",
+      "note": "prime sponsor of TN-SB-1130-2025 (introduced 2025-02-06, sponsor list on file): SB 1130 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, Chapter 1 and Title 49, Chapter 6, relative to educational materials.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-1130-2025.txt",
+          "sha256": "5e8364c9ac74b756e4b676e4e48bffe25fd9dbe3a741b592b45d6b442553c063"
+        }
+      }
     }
   ],
   "searches": [

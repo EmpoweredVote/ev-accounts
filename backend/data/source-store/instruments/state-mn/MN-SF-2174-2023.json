@@ -1,0 +1,44 @@
+{
+  "id": "MN-SF-2174-2023",
+  "scope": "state:mn",
+  "title": "SF 2174 (2023-2024 Minnesota Regular Session): Certain material prohibition in school libraries",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2174&ssn=0&y=2023",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF2174&version=0&session=ls93&session_year=2023&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "12/29/22 REVISOR CM/HL 23-01595 as introduced\nSENATE\nSTATE OF MINNESOTA\nNINETY-THIRD SESSION S.F. No. 2174\n(SENATE AUTHORS: DORNINK and Lucero)\nDATE D-PG OFFICIAL STATUS\n02/27/2023 1139 Introduction and first reading\nReferred to Education Policy\n A bill for an act\n relating to education; prohibiting certain material in school libraries; amending\n Minnesota Statutes 2022, section 134.31, by adding a subdivision.\n BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF MINNESOTA:\n Section 1. Minnesota Statutes 2022, section 134.31, is amended by adding a subdivision\n to read:\n {+Subd. 8. Prohibited material. A library in a public school building must not contain+}\n {+any pornographic material. A library in a public elementary school must not contain any+}\n {+sexually explicit content.+}\nSection 1. 1",
+  "sponsors": [
+    {
+      "name": "Gene Dornink",
+      "politician_id": "e62ff25c-2d0a-4fc3-b235-ff33eacf43d4",
+      "role": "prime",
+      "version": "introduced 2023-02-27, sponsor list on file"
+    },
+    {
+      "name": "Eric Lucero",
+      "politician_id": "830820d7-c5a5-4dec-ba83-f8a785a2fb41",
+      "role": "co",
+      "version": "introduced 2023-02-27, sponsor list on file"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+    "fetched_at": "2026-12-22T19:00:19.000Z",
+    "method": "curl",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MN-SF2174-2023",
+      "sha256": "02ae5bc04b2e0954ecbdeb80ff149a319c0dec452f1b133cc075c32510cc7395"
+    }
+  }
+}

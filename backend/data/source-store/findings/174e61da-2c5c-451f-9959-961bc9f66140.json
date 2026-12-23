@@ -164,6 +164,32 @@
         "fetched_at": "2026-11-15T02:06:28.956Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "34915649e53fb09bee2f272234e235e877be4e8b92c5768bcc5f63a41ac91743",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/790/ByCategory",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-S-790-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-12-08, sponsor list on file",
+      "note": "co sponsor of FL-S-790-2026 (introduced 2025-12-08, sponsor list on file): S 790 (2026 Florida Regular Session): Education.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/FL-S-790-2026.txt",
+          "sha256": "4d673309c46a3890ac07be10f4c88ce3aa5c117d15865d90ff8ebac457a5e9c0"
+        }
+      }
     }
   ],
   "searches": [

@@ -88,6 +88,32 @@
         "fetched_at": "2026-11-12T21:23:45.896Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8be6173af4443aa4f64daf6f5b90e7d6c00c4e1abae064b344442631a670c1a5",
+      "kind": "record",
+      "url": "http://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=6348298",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-765-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-25, sponsor list on file",
+      "note": "prime sponsor of MO-SB-765-2025 (introduced 2025-02-25, sponsor list on file): SB 765 (2025 Missouri Regular Session): Prohibits obscene or harmful materials from being accessible to minors in public schools and charter schools.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:13.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-SB765-2025",
+          "sha256": "a732fee827e03723b400ca260f16f2999636a82dabc6dbe24b5b1b0174a5cdfe"
+        }
+      }
     }
   ],
   "searches": [
