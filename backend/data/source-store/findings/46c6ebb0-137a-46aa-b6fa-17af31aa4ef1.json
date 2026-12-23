@@ -532,6 +532,70 @@
         "fetched_at": "2026-10-30T20:57:10.127Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ec5cad22830e463e1e062535f729507c29516dcbc90f1b644089770ab37b1e3b",
+      "kind": "record",
+      "url": "https://augustafreepress.com/news/rep-spanberger-introduces-amendment-to-protect-virginia-from-offshore-drilling/",
+      "date": "2023-01-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Amendment to the Strategic Production Response Act to block new oil and gas leasing off the coast of Virginia",
+      "note": "As a U.S. Representative she introduced an amendment to the Strategic Production Response Act that would block new oil and gas leasing in any tract off Virginia's coast. A news story reports it; the date is the story's publication date.",
+      "subjects": [
+        "offshore drilling",
+        "no new oil and gas leases off Virginia coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:16.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8873d0c3510b8f5b1ffd9257bd382a130bc506e1a051b910d051eeb0ce6f353b",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/va-journalists-forum-spanberger-talks-102434149.html",
+      "date": "2025-12-01",
+      "date_precision": "month",
+      "passage": "We will continue to need a mix of energy generation into the future.",
+      "note": "At a press association forum as governor-elect, quoted in a news story, she said a mix of energy generation will still be needed. Nothing on drilling or mining itself; saved because nothing closer was found. Date is approximate (month).",
+      "subjects": [
+        "energy mix",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:16.651Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "09dd0de5e96af66615ebb2e2a5283917d5b6f5d8089be7d0d1db4d98e02214d7",
+      "kind": "own-words",
+      "url": "https://abigailspanberger.com/wp-content/uploads/2025/06/Spanberger_EnergyAffordabilityPlan_L4.pdf",
+      "date": "2025-06-01",
+      "date_precision": "month",
+      "passage": "Expand and incentivize the development and deployment of solar energy projects in commonsense locations such as abandoned mine sites, former industrial sites, rooftops, and parking lots, and locations where the reduction in energy costs would have an impact on the local community, such as schools and public buildings.",
+      "note": "Campaign energy plan: puts solar on abandoned mine sites. Says nothing about new or existing drilling or mining; saved as the closest campaign-page text.",
+      "subjects": [
+        "solar on abandoned mine sites",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:16.651Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -592,6 +656,40 @@
       ],
       "found": 10,
       "at": "2026-10-30T20:57:10.127Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling off Virginia's coast",
+        "no new oil and gas leasing",
+        "fracking",
+        "coal mining",
+        "natural gas in the energy mix",
+        "solar on abandoned mine sites",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned news on her 2023 offshore-leasing amendment, campaign and governor energy-plan coverage; one vote-tracking transcript page was blocked (bot check): https://justfacts.votesmart.org/public-statement/1642940/strategic-production-response-act",
+        "search 2 offshore drilling or oil and gas leasing Virginia: same 2023 amendment coverage, a 2020 multi-member letter on a drilling moratorium (not opened; signed with others), nothing from her as governor on leasing",
+        "search 3 fracking or coal mining: nothing from her on fracking or coal mining; campaign-donation and critic pieces only",
+        "search 4 energy issues: campaign energy affordability plan, news on the 2026 energy plan, governor's office release; nothing on drilling or mining",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: gas-in-the-mix remarks and the 2026 energy plan coverage; plan wording is from a staff official, not her",
+        "search 6 official site only (abigailspanberger.com): no site page returned; the campaign energy plan PDF was read and has nothing on drilling or mining",
+        "campaign site: read https://abigailspanberger.com/wp-content/uploads/2025/06/Spanberger_EnergyAffordabilityPlan_L4.pdf, no drilling or mining content except solar on abandoned mine sites",
+        "governor's office site: only a July 2026 release surfaced in search, not opened for lack of subject match",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: blocked, empty page: https://ballotpedia.org/Abigail_Spanberger",
+        "blocked: https://insideclimatenews.org/news/03082025/virginia-democratic-gubernatorial-candidate-abigail-spanberger/ (403)",
+        "blocked: https://virginiamercury.com/2025/06/12/kilgore-va-house-gop-members-slam-spanbergers-newly-unveiled-energy-plan/ (bot check; read the Yahoo copy instead)",
+        "blocked: https://www.eenews.net/articles/gas-industry-sees-big-opening-after-virginia-election/ (paywall)",
+        "ontheissues.org: lead only, not cited",
+        "Congress.gov amendment page: not reviewed, used a news story on the amendment"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:33:16.651Z",
       "by": "source-collector"
     }
   ]

@@ -885,6 +885,35 @@
       "found": 2,
       "at": "2026-10-30T20:58:23.368Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "clean energy",
+        "pipelines"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: returned only unrelated well and lease records, nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Virginia: returned general Virginia offshore history, nothing naming this person",
+        "search 3 fracking or coal mining: returned unrelated Appalachian articles, nothing naming this person",
+        "search 4 energy issues: returned other people with similar names, nothing on this person",
+        "search 5 fossil fuels, natural gas, coal mine statement Virginia: returned advocacy and agency pages, none naming this person",
+        "search 6 official site drilling oil gas energy: search returned no pages from the site; fetched the site directly (home, background, experience, services pages, blog feed) and found no mention of drilling, mining, oil, gas, coal or energy policy",
+        "official site https://www.hollyseibold.com (Delegate, District 12): read, nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Holly_Seibold: confirms House of Delegates District 12 seat, won the November 2025 general election; no energy or drilling content",
+        "additional news search on clean energy, pipeline, offshore wind statements: nothing naming this person",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:52:21.337Z",
+      "by": "source-collector"
     }
   ]
 }

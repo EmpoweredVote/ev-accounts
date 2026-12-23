@@ -839,6 +839,273 @@
           "sha256": "f02ab301f9938630dc98c3bdbe436c2aebb80b0a565e436b7f3b2ec3e5cd3b9c"
         }
       }
+    },
+    {
+      "id": "93d9bedad1ed0fde87f7eeb360448809323050540125c214e65dc1e21cfaa4ad",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB1899",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1899-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (54-Y 45-N), 2021-02-01: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for Virginia coal and coalbed methane production, one of them a year earlier than planned"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-1899-2021.comm-sub.txt",
+          "sha256": "573b587106c2cfa9e82e77a4081fb77501842b0eb4f9daf191881e8a9218e0d6"
+        }
+      }
+    },
+    {
+      "id": "6df27aa412b1d12773a1b90d4c8b81e26befe8075868729c751f763567498e0a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "House VOTE: Block Vote Passage (100-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA House, House VOTE: Block Vote Passage (100-Y 0-N), 2021-02-01: yea (tally 100–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "a7e456d4afe3f994ff26cc647afaef6093431a33e57a05292d76ce7e29f86344",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (64-Y 34-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (64-Y 34-N), 2020-02-04: yea (tally 64–34); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "90308548f43d2563e504b208c3cc96b58d794af84b5e76f44bbfcb7df49b19cc",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "yea",
+      "motion": "House VOTE: Adoption (60-Y 37-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (60-Y 37-N), 2020-02-26: yea (tally 60–37); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "43e91b2bccddcccae0f8d827357e6e35a84a79d7c7f29caef7f532a1fd0fee35",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2020-02-11: yea (tally 55–45); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "27c9272fe33214acfd20db067deaa82eee2a0471febe0e302974eb21454b70d5",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "yea",
+      "motion": "House VOTE: Adoption (53-Y 46-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (53-Y 46-N), 2020-03-07: yea (tally 53–46); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "fee2b83688f3530beb6e6e484f301bad5c81870e6224c7a21c297de2f52dcb2d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB106",
+      "date": "2020-03-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-106-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-03-02: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "bans fracking in wells drilled through a groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-106-2020.chaptered.txt",
+          "sha256": "c9c60ff6cf25737df93cee21dc715ad5d665e6e029c82041d081af9ca2c095c1"
+        }
+      }
+    },
+    {
+      "id": "25c8a828fbf0646680d645884035ff6e4f18b4b214fce733a2c98a93559b825f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+SB1252",
+      "date": "2021-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1252-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2021-02-15: yea (tally 55–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for buying and producing Virginia coal, and for producing coalbed methane, as of January 1, 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-SB-1252-2021.comm-sub.txt",
+          "sha256": "130044b32b9e684bd9e10ee2a73a2014c5b63013ac596275d25686e911f54acd"
+        }
+      }
+    },
+    {
+      "id": "4237e5e3e6d64dfab0a4a289e3a04c9bfdcb78174b99b94967ae3727c2e3d723",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB795",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-795-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-02-24: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-795-2020.chaptered.txt",
+          "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
+        }
+      }
     }
   ],
   "searches": [

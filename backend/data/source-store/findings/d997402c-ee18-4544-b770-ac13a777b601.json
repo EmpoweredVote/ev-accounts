@@ -1701,6 +1701,35 @@
         "fetched_at": "2026-11-13T20:37:39.893Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f66d47154beb626a312ab82d3cbfcb25ac5b92b82649e9bf24619575c7b6bc08",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: nay (tally 61–37); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
     }
   ],
   "searches": [
@@ -1727,6 +1756,38 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:37:39.893Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "limits on drilling or mining",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and old-well clean-up",
+        "severance taxes",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + oil gas drilling): returned only general drilling pages, nothing naming him",
+        "search 2 (name + offshore drilling / oil and gas leasing, Washington): returned state and federal leasing pages, nothing naming him on the subject",
+        "search 3 (name + fracking or coal mining): returned only UK and Australia fracking pages, nothing naming him",
+        "search 4 (name + energy issues): returned UK energy pages, nothing naming him",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement, Washington): nothing by him on drilling or mining; a state siting-council contact list only lists him as a recipient",
+        "search 6 (official site, drilling oil gas energy): a site-restricted search returned no page of his on the subject; the site's own search for drilling returned no relevant posts",
+        "official Senate caucus site https://chrisgildon.src.wastateleg.org/: read; its May 2026 gas-price and carbon-cap pages and the letter to the governor are about gas prices and the state carbon cap, with nothing on drilling or mining for oil, gas or coal, so not saved",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Chris_Gildon (403)",
+        "Wikipedia page confirms him as sitting state senator for the 25th district"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:31:31.740Z",
       "by": "source-collector"
     }
   ]

@@ -2314,7 +2314,66 @@
           "sha256": "8d0c1261c2282827b4e5619f76a37fa3ac051cc8b6c6c8506d4d400a5e1f8637"
         }
       }
+    },
+    {
+      "id": "7a4ca609a17ea52bfb01a25760d293c17c98891193cbe0328e82031db8737eca",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: yea (tally 61–37); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + oil gas drilling): returned only oil company and well-lease pages for other people named Robinson; nothing on the subject",
+        "search 2 (name + offshore drilling or oil and gas leasing, Washington): returned general Washington coast drilling pages and letters by others; nothing naming her",
+        "search 3 (name + fracking or coal mining): returned unrelated fracking and coal pages; nothing on the subject",
+        "search 4 (name + energy issues): returned her Senate pages, a CivicWatch profile and budget newsletters; nothing on drilling or mining",
+        "search 5 (name + fossil fuels, natural gas, coal mine statement): returned pages by a different person with a similar surname; nothing on the subject",
+        "search 6 (her official site + drilling oil gas energy): returned no page from her site; only state agency and bill-report pages",
+        "her official Senate site: read the home page, biography, news-release list and the site's own search for 'energy', 'drilling', 'oil gas' and 'fossil fuel'; only budget releases mentioning climate funding, nothing on drilling or mining",
+        "Wikipedia page for her: no mention of oil, gas, drilling or energy",
+        "blocked: https://ballotpedia.org/June_Robinson",
+        "sponsor list: covered by bulk bill data",
+        "no campaign site or interview pages on the subject were found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:30:29.620Z",
+      "by": "source-collector"
+    }
+  ]
 }

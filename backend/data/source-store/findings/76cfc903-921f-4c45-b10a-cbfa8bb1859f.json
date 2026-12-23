@@ -229,6 +229,28 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "ec1d068251d7a163d2452b7c8e263d496fae91360dae1e39b3186ab7faac831e",
+      "kind": "own-words",
+      "url": "https://menefee.house.gov/media/press-releases/rep-menefee-pushes-for-nuclear-energy-investments-in-houston",
+      "date": "2026-09-02",
+      "date_precision": "day",
+      "passage": "Nuclear energy is the next frontier, and there's a lot of opportunity ahead. But as we grow this industry, we have to make sure the communities surrounding these facilities aren't left carrying the burden.",
+      "note": "From his office's press release on a House energy subcommittee hearing on nuclear power. He speaks about growing nuclear energy and Houston jobs; it says nothing about ending, limiting or expanding oil, gas or coal drilling or mining. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy",
+        "nuclear energy",
+        "not about drilling or mining itself"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:52.809Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -259,6 +281,36 @@
       ],
       "found": 4,
       "at": "2026-10-30T22:57:34.508Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (1 meeting, a July 16, 2026 House floor speech on a veterans' benefits bill; nothing on the subject)",
+        "search 1 \"Christian Menefee\" oil gas drilling: returned only people with similar names in the drilling business and a state regulator; nothing about this person",
+        "search 2 offshore drilling OR public lands leasing: returned general leasing-program news and advocacy pages; none named him",
+        "search 3 fracking OR coal mining: returned unrelated fracking and coal stories; none named him",
+        "search 4 energy issues: returned his Sept 2, 2026 press release on nuclear energy investment in Houston (saved) and other members' pages",
+        "search 5 statement drilling permits OR lease sale OR Arctic refuge: returned statements by other lawmakers and groups; none by him",
+        "search 6 official site drilling oil gas energy: returned only the energy issues page of his site, which refused my direct fetch",
+        "blocked: https://menefee.house.gov/issues/energy",
+        "his official site press release page on nuclear energy (read in full, saved)",
+        "blocked: https://www.congress.gov/member/christian-menefee/M001230",
+        "blocked: https://ballotpedia.org/Christian_Menefee (page came back empty)",
+        "one extra news search on him with oil and gas and energy transition: nothing on drilling or mining; the sponsored bill on file is not repeated here"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:47:52.809Z",
       "by": "source-collector"
     },
     {

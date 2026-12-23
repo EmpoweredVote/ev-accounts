@@ -674,6 +674,34 @@
       "by": "source-collector"
     },
     {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking and coal mining",
+        "drilling permits and lease sales",
+        "energy issues"
+      ],
+      "places": [
+        "status: lost the 2026-05-26 primary runoff",
+        "lost the 2026-05-26 primary runoff for Texas' 33rd District, per https://news.ballotpedia.org/2026/05/27/colin-allred-d-defeated-incumbent-julie-johnson-d-in-the-democratic-primary-runoff-for-texas-33rd-congressional-district-on-may-26-2026/ (fetched); she is not on the general-election ballot",
+        "On the Record: 0 appearances on file",
+        "search 1 (name oil gas drilling): returned other people named Johnson, nothing on her",
+        "search 2 (offshore drilling OR public lands leasing): nothing about her, only general leasing policy pages",
+        "search 3 (fracking OR coal mining): nothing about her",
+        "search 4 (energy issues): found her member site vote list and no energy issue page; not on the subject",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): nothing about her",
+        "search 6 (her official site, drilling oil gas energy): no pages from her site returned",
+        "her official site: https://juliejohnson.house.gov/about/votes-and-legislation read, no drilling or oil and gas text; blocked: https://juliejohnson.house.gov/search (403)",
+        "Ballotpedia: profile fetch returned empty; the news page on the runoff result was read",
+        "stopped after confirming she lost the primary runoff, as the brief directs"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:48:36.678Z",
+      "by": "source-collector"
+    },
+    {
       "topic_key": "2020-election",
       "season": 3,
       "subjects": [

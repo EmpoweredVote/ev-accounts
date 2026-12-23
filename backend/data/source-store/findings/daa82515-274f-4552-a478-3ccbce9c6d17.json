@@ -40,6 +40,27 @@
         "fetched_at": "2026-11-13T20:37:26.628Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8c06349a4c8d0919452ed79a4bec8b4dbf307d1fb7752111d82e0cf5af2d6d02",
+      "kind": "own-words",
+      "url": "https://www.chelseaforwa.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will fight to protect our land, water, and air, hold polluters accountable, and make sure every family has access to safe drinking water. I will also support clean-energy investments that create good-paying union jobs and help agricultural workers, firefighters, and rural communities prepare for the growing effects of climate change.",
+      "note": "Campaign site issues page. Says nothing about drilling or mining itself; only general support for clean-energy investment and holding polluters accountable. Saved because nothing closer exists. Page date is not shown, so year is the current campaign cycle.",
+      "subjects": [
+        "moving to clean energy",
+        "holding polluters accountable"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:31:23.619Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -68,6 +89,35 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:37:26.628Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "limits on drilling or mining",
+        "more drilling or mining",
+        "opening closed public land or waters",
+        "moving to clean energy",
+        "polluter accountability"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 oil gas drilling: returned only oil company pages and unrelated results; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned federal leasing news, nothing naming her; nothing on the subject",
+        "search 3 fracking or coal mining: nothing naming her; nothing on the subject",
+        "search 4 energy issues: nothing naming her; a follow-up search surfaced her campaign site and 2024 voter-guide pages",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: nothing naming her; nothing on the subject",
+        "search 6 official site: read the campaign site issues page directly at https://www.chelseaforwa.com (site-restricted search not run separately); it has no drilling or mining text, only a clean-energy and polluter line",
+        "status check: a news live blog of the August 4 2026 primary night shows her as a challenger in the 14th District House Position 1 race with about 40 percent, on track for the general election; no certified result page fetched",
+        "Ballotpedia https://ballotpedia.org/Chelsea_Dimas: fetch returned an empty page, not reviewed",
+        "blocked: https://eccwa.org/wp/wp-content/uploads/2024/09/2024_General_Chelsea_Dimas.pdf (returned a page-not-found page)",
+        "sponsor list: covered by bulk bill data; she holds no legislative office so there is no record of her own"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:31:23.619Z",
       "by": "source-collector"
     }
   ]

@@ -274,6 +274,34 @@
         "fetched_at": "2026-11-13T20:43:48.484Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dec7533c32b9b1a30605d275294ff7eb404c0202ea4c4906123f6553c650d391",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary/?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2025 (Open States sponsor list): HJM4003 (2025-2026 Regular): Concerning the United States government joining the global community in formally developing a fossil fuel non-proliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2025.introduced.txt",
+          "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
+        }
+      }
     }
   ],
   "searches": [
@@ -301,6 +329,34 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:43:48.484Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out fossil fuel production",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record: 0 meetings found",
+        "search 1 (oil gas drilling): nothing on the subject, no results naming her",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing on the subject, no results naming her",
+        "search 3 (fracking or coal mining): nothing on the subject, no results naming her",
+        "search 4 (energy issues): returned her House member page, bill lists and voter-guide pages; only clean-energy, methane and utility bills, no drilling or mining words of her own",
+        "search 5 (fossil fuels, natural gas, coal mine statement): found only her name on a 2025 memorial's sponsor list (covered by bulk bill data); no statement of her own",
+        "search 6 (official site only, drilling oil gas energy): nothing on the subject from her pages",
+        "her official House member page: read, nothing on the subject",
+        "voter guide page https://ivoterguide.com/candidate/81766/race/34974/election/1502: read, energy questions marked as not answered",
+        "Wikipedia: read, nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:28:36.912Z",
       "by": "source-collector"
     }
   ]

@@ -199,6 +199,39 @@
       "found": 0,
       "at": "2026-10-28T16:31:56.695Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "new drilling permits and leases",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "setbacks and drilling limits",
+        "opening closed land or waters",
+        "pipelines and export terminals",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): nothing on the subject; only general Virginia gas and oil pages, none naming her",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): nothing on the subject",
+        "search 3 (name + fracking / coal mining): nothing on the subject",
+        "search 4 (name + energy issues, House of Delegates): returned news on her 2025 win and electric bills, Ballotpedia, House member page; nothing on drilling or mining",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement): nothing on the subject",
+        "search 6 (official site drilling oil gas energy): her own site was not found in search; the site-restricted query on a guessed domain returned no pages from it; guessed campaign domains did not resolve",
+        "official House member page https://house.vga.virginia.gov/members/H0393: loaded (200), only a portrait and contact details, nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Lily_Franklin: fetch returned an empty page (status 202), not read",
+        "Cardinal News forum story 2025-09-16 and 2023-10-04 candidate forum story: read; energy talk was about the Clean Economy Act, data centers, donations and distributed solar; nothing on drilling or mining",
+        "Canary Media story on electric bills: read; mentions gas power plant lead times only, not drilling or mining",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:54:18.043Z",
+      "by": "source-collector"
     }
   ]
 }

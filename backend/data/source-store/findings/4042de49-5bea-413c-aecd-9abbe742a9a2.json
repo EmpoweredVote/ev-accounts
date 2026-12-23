@@ -580,7 +580,56 @@
           "sha256": "da656b648898af17ae7edc650443c93f8a38f7613af74f16685630a98fc0fad8"
         }
       }
+    },
+    {
+      "id": "5a8d61ee6008e28af15f6a330f4cb23896a6b77cc4b41c1ba93d47e18fce63e5",
+      "kind": "own-words",
+      "url": "https://senatedemocrats.wa.gov/kauffman/2024/01/26/full-steam-ahead/",
+      "date": "2024-01-26",
+      "date_precision": "day",
+      "passage": "The CCA affects major emitters like oil companies, potentially adding some costs to gas. However, gas prices fluctuate due to various factors, and despite concerns, they are currently at similar levels to when the CCA was implemented.",
+      "note": "Newsletter fact sheet on the Climate Commitment Act, a carbon emissions credit program. It speaks of oil companies' emissions costs and gas prices, not drilling or mining itself. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy",
+        "gas prices",
+        "carbon emission credits on oil companies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:05.967Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "carbon emission credits on oil companies",
+        "gas prices",
+        "no drilling or mining statement found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject (results about other people and a Colorado company)",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing on the subject (federal officials' letters only)",
+        "search 3 fracking or coal mining: nothing on the subject",
+        "search 4 energy issues: nothing on the subject (other people with similar names)",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: nothing on drilling or mining; one 2025 release about Native communities, off subject",
+        "search 6 official site only: returned one newsletter, Jan 2024, with a Climate Commitment Act fact sheet; nothing on drilling or mining",
+        "her official Senate caucus site (https://senatedemocrats.wa.gov/kauffman/): read; newsletter pages mention no drilling or mining",
+        "scope check: sitting 47th District senator; a May 2026 local news story (https://www.covingtonreporter.com/?p=56797) shows her as an incumbent in the 2026 Senate race for the district; primary result not found",
+        "blocked: https://ballotpedia.org/Claudia_Kauffman (empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:03:05.967Z",
+      "by": "source-collector"
+    }
+  ]
 }

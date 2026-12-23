@@ -298,6 +298,36 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "energy issues",
+        "clean energy",
+        "utility bills"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"May Nivar\" oil gas drilling': returned only unrelated oil company and field pages; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Virginia: returned general offshore drilling coverage and advocacy pages, none naming her; nothing on the subject",
+        "search 3 fracking or coal mining: returned only advocacy-group pages; one group's list names her among Virginia lawmakers, with no stated position; nothing on the subject",
+        "search 4 energy issues (campaign or issue page): no campaign energy page found; a candidate-tracking page gives only a broad line about a healthier, sustainable state; nothing on the subject",
+        "search 5 fossil fuels / natural gas / coal mine statement Virginia: no statement by her found; nothing on the subject",
+        "search 6 official site: blocked: https://www.mayfordelegate.com (redirects to a /lander page, empty on fetch); search returned no pages from that domain",
+        "Ballotpedia: blocked: https://ballotpedia.org/May_Nivar (fetch returned empty); search summary shows she is the sitting 57th District delegate, seated January 2026",
+        "House member page https://house.vga.virginia.gov/members/H0397: confirms the office; not reviewed for content",
+        "extra news search on Nivar and data center and Dominion energy bills: nothing quoting her",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:54:44.045Z",
+      "by": "source-collector"
     }
   ]
 }

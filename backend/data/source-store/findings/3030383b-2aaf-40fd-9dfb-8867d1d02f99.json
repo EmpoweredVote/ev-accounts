@@ -1231,6 +1231,113 @@
       }
     },
     {
+      "id": "80442dc99b88f50c1bea0c1211392b51e7af318bfc9923378976b84ae01012ab",
+      "kind": "own-words",
+      "url": "https://gimenez.house.gov/issues/energy",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I oppose offshore drilling, especially off the coast of Florida. We must continue to work towards innovation and development of next generation energy sources.",
+      "note": "From his House energy issue page: he opposes offshore drilling, with Florida's coast named first.",
+      "subjects": [
+        "offshore drilling off Florida",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.558Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4eaee3d150243fb4a0661abddc8e03d3c7bae6e09b290db3478e90e60c920296",
+      "kind": "own-words",
+      "url": "https://gimenez.house.gov/issues/energy",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I support an all-of-the-above approach to domestic energy production with a focus on research, and deployment of new, clean energy technologies that ensures all Americans have access to affordable and reliable energy sources.",
+      "note": "From his House energy issue page: supports an all-of-the-above approach to domestic energy production.",
+      "subjects": [
+        "all of the above energy",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.558Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5484aca3a708ac1d6b8772593eb9c3c92e8677bfe59b220de73b6c6eb5083c31",
+      "kind": "own-words",
+      "url": "https://gimenez.house.gov/issues/energy",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Now more than ever there is a growing need for American energy independence. On the global stage, energy is leverage. Let's put America back in charge and produce more energy right here in America.",
+      "note": "From his House energy issue page: calls for producing more energy in the United States.",
+      "subjects": [
+        "more domestic oil and gas production",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.558Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31a7f4a24af0bed09662384be40d247b2d27191c9c9868670fd0ffbbeb8c3663",
+      "kind": "own-words",
+      "url": "https://gimenez.house.gov/issues/energy",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I have cosponsored Preserving the Gulf Test Range to Ensure Military Readiness Act to prevent energy exploration and development that would jeopardize the Gulf Test Range.",
+      "note": "From his House energy issue page: says he cosponsored a bill to block energy exploration and development in the Gulf Test Range area.",
+      "subjects": [
+        "limits on where companies may drill",
+        "Eastern Gulf drilling ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.558Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8741aab05e94b512187c76d8047ab2f27b8c54aaaa58ce58c34ad494ee6ceae6",
+      "kind": "record",
+      "url": "https://buchanan.house.gov/2025/12/05/id-cfed1f06-9e8e-4039-935d-afe9ee44311e/",
+      "date": "2025-12-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed Florida delegation letter urging the President to keep the 2020 moratorium on offshore oil and gas leasing off Florida through 2032",
+      "note": "He is named among the Florida delegation members who signed a letter opposing opening the Eastern Gulf to new oil and gas drilling in the Interior Department's draft offshore program. The date is that of the release naming the signers; the letter was sent the day before.",
+      "subjects": [
+        "Eastern Gulf drilling ban",
+        "keep coast closed to drilling",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:01:19.558Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
@@ -1426,6 +1533,33 @@
       ],
       "found": 1,
       "at": "2026-12-03T00:45:48.900Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling off Florida",
+        "all of the above energy",
+        "domestic oil and gas production",
+        "pipelines and export terminals",
+        "moving to clean energy",
+        "Eastern Gulf drilling ban"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Search 1 (name + oil gas drilling): returned only unrelated people with similar names; nothing on the subject",
+        "Search 2 (name + offshore drilling / public lands leasing): no page naming him directly; led to the Florida delegation letter, which was fetched",
+        "Search 3 (name + fracking OR coal mining): nothing on the subject",
+        "Search 4 (name + energy issues): led to his House energy issue page, fetched at https://gimenez.house.gov/issues/energy (the older /energy address is a not-found page)",
+        "Search 5 (name + drilling permits / lease sale / Arctic refuge): nothing from him; results were about other people's statements",
+        "Search 6 (official site only, drilling oil gas energy): returned his energy page; nothing further on drilling or mining",
+        "Official site: read the energy issue page; press release list not searched further",
+        "congress.gov, Ballotpedia: not reviewed, votes and sponsorships already on file",
+        "news search on the Eastern Gulf plan: one search summary mentioned a March 2025 quote ('Not in Florida'); the underlying article was not found or fetched, so not saved"
+      ],
+      "found": 5,
+      "at": "2026-12-22T22:01:19.558Z",
       "by": "source-collector"
     },
     {

@@ -88,6 +88,28 @@
           "sha256": "fbb47c123b27eae84175225b3f36034532cd7be496f4a56cb8ff2c6f3c7bbe41"
         }
       }
+    },
+    {
+      "id": "249ceefacfcbeb738d61e2d0794925264b747fd2f4d027b0f8e684b9fabb8666",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/kilgore-va-house-gop-members-092554793.html",
+      "date": "2025-06-12",
+      "date_precision": "day",
+      "passage": "You don’t solve an energy shortage by asking people to get used to less. You solve it by building more power,",
+      "note": "Line from a letter to the governor's energy plan signed by eleven House members including her; the news story (a Virginia Mercury story syndicated on Yahoo) names her as a signer. The story also says the letter favours speeding up permitting for all energy sources, not just renewable ones. It does not mention drilling or mining for oil, gas or coal; saved as the closest item.",
+      "subjects": [
+        "more energy production",
+        "faster permits for all energy sources",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:17.521Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -139,6 +161,35 @@
       ],
       "found": 0,
       "at": "2026-10-30T22:27:30.062Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "energy production",
+        "all of the above energy",
+        "faster energy permits",
+        "oil and gas drilling",
+        "offshore drilling",
+        "coal mining",
+        "fracking"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject; results were other people and companies named Tata",
+        "search 2 offshore drilling or leasing Virginia: nothing on the subject; general Virginia offshore-drilling coverage that does not name her",
+        "search 3 fracking or coal mining: nothing on the subject; results do not name her",
+        "search 4 energy issues: nothing on the subject; results were about an Indian energy company",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing naming her; general Virginia advocacy pages",
+        "search 6 official site: no own campaign or issue page found by search; the House clerk contact page only lists her as District 99 delegate; not reviewed: https://house.vga.virginia.gov/contact/H0345/new",
+        "extra search on her name, House of Delegates and energy found one news story quoting a joint House letter she signed (fetched with curl)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Anne_Ferrell_Tata (fetch returned an empty page)",
+        "Virginia Mercury story of 2025-06-12 via https://www.yahoo.com/news/kilgore-va-house-gop-members-092554793.html: names her as a signer of a House letter on energy"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:51:17.521Z",
       "by": "source-collector"
     }
   ]

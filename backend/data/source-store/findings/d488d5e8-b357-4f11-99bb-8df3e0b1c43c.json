@@ -1,6 +1,48 @@
 {
   "politician_id": "d488d5e8-b357-4f11-99bb-8df3e0b1c43c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "99f5d63e9bced1c843cdd954320b55f699f32aef6265aa31e51d0993d161a2b9",
+      "kind": "own-words",
+      "url": "https://projects.montanafreepress.org/election-guide-2026/candidates/alani-bankhead/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I would never allow the exploitation or development of our public lands.",
+      "note": "Her answer in a Montana Free Press candidate guide, listing public lands as a top priority. It does not name oil, gas or coal; saved because nothing closer exists.",
+      "subjects": [
+        "public lands kept from development",
+        "public lands (general, no fuel named)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:49.358Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "134b7904a88c2f699c9845f859d3221dac77f73b691af50b7941aa871a0594cc",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "our gas and our diesel is over six bucks a gallon, which is insane.",
+      "note": "Quoted by a TV station on her linking fuel prices to the Iran war. About fuel prices only, not about drilling or mining; saved because nothing closer exists.",
+      "subjects": [
+        "fuel prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:49.358Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -30,6 +72,41 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:53:36.637Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "public lands kept from development",
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "drilling permits and lease sales",
+        "Arctic refuge",
+        "moving to clean energy",
+        "data centers and electric prices",
+        "fuel prices"
+      ],
+      "places": [
+        "scope note: the sources found describe Alani Bankhead as a 2026 candidate for the U.S. Senate in Montana (named among four general-election candidates in a July 2026 news story), not as a sitting member of Congress; she holds no office that touches the subject, so congress.gov sponsorship and vote search was not applicable",
+        "On the Record: 0 meetings found for this person",
+        "search 1 (name + oil gas drilling): returned only Texas lease and operator pages with no link to her; nothing on the subject",
+        "search 2/3 (name + public lands leasing, fracking, coal mining, combined): returned only general federal leasing news that does not name her; nothing on the subject",
+        "search 4 (name + energy issues, Montana Senate): returned her Montana Free Press candidate guide, a public radio Q&A, a TV policy roundup, and a tracker site that lists no energy stance; used the guide and the TV roundup",
+        "search 5 (name + drilling permits, lease sale, Arctic refuge): returned only Arctic refuge lease news that does not name her; nothing on the subject",
+        "search 6 (site: her campaign site + drilling oil gas energy): returned only unrelated drilling-news sites; fetched the campaign home page directly instead: it lists a public lands item and a data centers item but nothing on oil, gas or coal",
+        "campaign site https://alanibankhead.com: home page read; blocked: https://alanibankhead.com/positions (returned not found)",
+        "blocked: https://alanibankhead.com/data-centers (returned not found)",
+        "blocked: https://ballotpedia.org/Alani_Bankhead (page returned no text to me)",
+        "public radio Q&A https://www.mtpr.org/montana-news/2026-05-04/q-a-alani-bankhead-democratic-u-s-senate-candidate: read, nothing on drilling or mining",
+        "Daily Montanan profile of 2026-10-20: read, nothing on the subject",
+        "campaign response PDF to a TV reporter (Oct 2026): read, nothing on the subject",
+        "ontheissues.org: lead only; shows no energy and oil stance recorded",
+        "not reviewed: https://nbcmontana.com/news/beyond-the-podium/alani-bankhead-seeks-to-turn-service-into-us-senate-power (page gave no text)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:45:49.358Z",
       "by": "source-collector"
     },
     {

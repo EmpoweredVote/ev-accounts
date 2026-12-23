@@ -1,6 +1,29 @@
 {
   "politician_id": "e79822a0-d968-4e00-b107-de54732134bf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "92a6b5327a1a85bdb0a1dc5653ae16d307ebec04ba1251d429eb0748464f2fc3",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/2026/06/07/former-teacher-policy-official/",
+      "date": "2026-06-07",
+      "date_precision": "day",
+      "passage": "No. I will continue to work to stop the proposed Box Elder County project and will bring my knowledge from my tech background to have real conversations about how we want to handle data centers as a state. We must create policy that works in the best interest of Utahns, rather than for data center owners. Where we need more energy, I want to pursue the geothermal energy that exists in the West Desert as well as renewable energy such as solar and wind power. I’d like to incentivize consumer and industry behavior that conserves energy.",
+      "note": "Her answer in a Salt Lake Tribune candidate questionnaire to whether Utah should keep pursuing nuclear energy and how to meet growing energy needs. She names geothermal, solar and wind and conservation; she does not mention oil, gas or coal drilling or mining. Saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "geothermal, solar and wind for new energy needs",
+        "energy conservation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:49:32.944Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -57,6 +80,31 @@
       ],
       "found": 0,
       "at": "2026-11-23T21:48:15.109Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "geothermal, solar and wind",
+        "energy conservation",
+        "no fossil-fuel drilling or mining statement found"
+      ],
+      "places": [
+        "status check: candidate for Utah House District 34; a results page and a state canvass list show her winning the June 23, 2026 primary, so she is on the general ballot; the Salt Lake Tribune questionnaire page names her in the race",
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject; only federal land agency pages for a well pad named Julie",
+        "search 2 offshore drilling OR oil and gas leasing Utah: nothing on the subject; only federal lease-sale pages",
+        "search 3 fracking OR coal mining: nothing on the subject; led to the Salt Lake Tribune candidate questionnaire",
+        "search 4 energy issues: found the Salt Lake Tribune candidate questionnaire (read in full, one energy answer saved)",
+        "search 5 fossil fuels OR natural gas OR coal mine statement: nothing on the subject; general Utah coal and gas news",
+        "search 6 official site: no campaign or official site found by search; a campaign-profile page returned no text and blocked: https://bluevoterguide.org/UT/candidate_Julie_Jackson/327017 (bot check)",
+        "Ballotpedia: https://ballotpedia.org/Julie_Jackson_(Utah) returned an empty page, not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:49:32.944Z",
       "by": "source-collector"
     }
   ]

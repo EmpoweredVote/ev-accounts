@@ -579,6 +579,26 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "388f5284ba123dbee5a17d4af770f7aa0cd823e0153a017c3e5341c6642a59ad",
+      "kind": "own-words",
+      "url": "https://atoosareaser.com/",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Climate change and energy are among the most pressing challenges facing Virginians. On the school board, I supported the expansion of electric vehicle charing stations and our electric school bus fleet. As Delegate, I carried legislation providing businesses with a tax incentive for electric lawn equipment.",
+      "note": "Issue section on her own site. Mentions clean-energy steps (electric vehicles, electric school buses, electric lawn equipment incentive). Says nothing about drilling or mining; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:01.663Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -604,6 +624,38 @@
       "found": 1,
       "at": "2026-10-28T16:26:40.181Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil gas coal production",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "setback from homes",
+        "more drilling or faster permits",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "moving to clean energy"
+      ],
+      "places": [
+        "confirmed in office: Delegate for House District 27 (Loudoun), per her own site https://atoosareaser.com/bio/ and the House member page https://house.vga.virginia.gov/members/H0380",
+        "On the Record: 0 appearances found",
+        "search 1 (name + oil gas drilling): nothing on the subject; no result named her",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): nothing on the subject; no result named her",
+        "search 3 (name + fracking OR coal mining): nothing on the subject; no result named her",
+        "search 4 (name + energy issues): nothing on the subject; no result named her",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Virginia): nothing on the subject; no result named her",
+        "search 6 (her own site, searched for drilling and energy): https://atoosareaser.com/?s=drilling returned no posts; https://atoosareaser.com/?s=energy returned only utility-merger and energy-cost items; the home page has a Climate and energy section (saved)",
+        "campaign and official site https://atoosareaser.com/ read: nothing on drilling or mining",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: lead only, not reviewed for subject words"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:51:01.663Z",
+      "by": "source-collector"
     }
   ]
 }

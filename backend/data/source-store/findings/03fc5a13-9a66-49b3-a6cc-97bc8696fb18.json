@@ -2,6 +2,113 @@
   "politician_id": "03fc5a13-9a66-49b3-a6cc-97bc8696fb18",
   "findings": [
     {
+      "id": "ab1e131ca0515196b3e2a6c583f86601b2b3d10f696bf189763cb671c7dc4213",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2025/07/15/energy-secretary-wright-says-wyoming-coal-is-still-americas-energy-future",
+      "date": "2025-07-11",
+      "date_precision": "day",
+      "passage": "And we're going to embrace all energy production in the United States, all mining in the United States.",
+      "note": "Quoted by a Wyoming news outlet at a mine tour in Ranchester, Wyoming. He says the administration will embrace all energy production and all mining.",
+      "subjects": [
+        "more drilling and mining",
+        "all of the above energy",
+        "coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4499d335429ff21a118c69b788e83beb4fd4c86478e8e1bd2453b285631a10ed",
+      "kind": "own-words",
+      "url": "https://cowboystatedaily.com/2025/07/15/energy-secretary-wright-says-wyoming-coal-is-still-americas-energy-future",
+      "date": "2025-07-11",
+      "date_precision": "day",
+      "passage": "Most everything we've done in the name of climate change has not had any meaningful impact on global emissions, but it has had a negative impact on human lives by making energy more expensive,",
+      "note": "Quoted by a Wyoming news outlet, answering a coal-industry group's call to phase out coal. He rejects the call to phase out coal. Closest to a phase-out sentence; the paragraph around it frames this as his answer to that call.",
+      "subjects": [
+        "phase-out of fossil fuels",
+        "coal mining",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bf97d996c5a517dc000780fb51bceb8822d77b4cc365fd166ab035ad9cb0e4e8",
+      "kind": "own-words",
+      "url": "https://www.energy.gov/articles/icymi-energy-secretary-wright-epa-administrator-zeldin-and-interior-secretary-burgum-visit",
+      "date": "2025-06-06",
+      "date_precision": "day",
+      "passage": "Unfortunately, the last administration especially and many before them sought to shut down Alaska in the name of climate nonsense. Those days are over.",
+      "note": "Statement in his name in an Energy Department release on his Alaska trip with the Interior and EPA heads, about resource development in Alaska.",
+      "subjects": [
+        "opening Alaska to development",
+        "more drilling and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "38f768c34762073f4169016e36cf74ab496339a439a99c1c4cde96ca9cb17e89",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/news/nation-world/energy-secretary-fracking-climate-change-chris-wright-20260923.html",
+      "date": "2026-05-01",
+      "date_precision": "month",
+      "passage": "the biggest innovations the rest of my lifetime in energy are almost certainly going to be in oil, gas and coal, because they are what matter.",
+      "note": "Quoted by a newspaper from his May 2026 remarks at a policy-institute event; the quote is about future innovation in oil, gas and coal, not directly about drilling permits. The story is dated 2026-09-23.",
+      "subjects": [
+        "all of the above energy",
+        "more drilling and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2e437783cc2bd97b21900c941ce6a0f06a05ff4df95cd4fc210b1d99e586415d",
+      "kind": "own-words",
+      "url": "https://www.energy.gov/articles/secretary-energy-chris-wright-delivers-keynote-remarks-ceraweek-2025",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "President Trump immediately ended a pause on LNG export permits.",
+      "note": "Energy Department page with the full text of his CERAWeek speech. He describes the end of the pause on LNG export permits. Saved because nothing closer was on the page; it is about export terminals, not drilling itself.",
+      "subjects": [
+        "pipelines and export terminals",
+        "LNG export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:37:58.724Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "0b12bbe8a40b8cd4cbb242fcc795c9f0e95ed42f7c0fb199083f0928cbaff0ac",
       "kind": "own-words",
       "url": "https://www.rawstory.com/chris-wright-2677244687/",
@@ -104,6 +211,34 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:51:32.078Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling and mining",
+        "coal mining",
+        "all of the above energy",
+        "opening Alaska to development",
+        "LNG export terminals",
+        "keeping coal and gas plants running",
+        "phase-out of fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 oil gas drilling: profiles and news on his fracking background, a CERAWeek speech, a 2026 news profile",
+        "search 2 offshore drilling or public lands leasing: mostly Interior leasing-program pages and advocacy pages that name him in passing; no direct quote from him on leasing",
+        "search 3 fracking or coal mining: a Wyoming news story with quotes on coal and mining (saved), nomination-period profiles",
+        "search 4 energy issues: Energy Department pages, speeches and Senate hearing records (2025)",
+        "search 5 statement on drilling permits, lease sale or Arctic refuge: an Energy Department release on his Alaska trip (saved); no standalone statement on permits or lease sales",
+        "search 6 Energy Department site (https://www.energy.gov) drilling oil gas energy: bio page, CERAWeek remarks, Alaska release, LNG approvals",
+        "official site pages read: https://www.energy.gov CERAWeek remarks and Alaska release",
+        "not reviewed: Senate hearing transcripts https://www.govinfo.gov/content/pkg/CHRG-119shrg60065/html/CHRG-119shrg60065.htm and https://www.govinfo.gov/content/pkg/CHRG-119shrg61238/html/CHRG-119shrg61238.htm (allowance used)",
+        "Ballotpedia and the bill-record search: not run; he is an appointed Cabinet official with no legislative votes"
+      ],
+      "found": 5,
+      "at": "2026-12-22T20:37:58.724Z",
       "by": "source-collector"
     },
     {

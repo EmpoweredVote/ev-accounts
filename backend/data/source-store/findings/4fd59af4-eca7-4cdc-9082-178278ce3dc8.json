@@ -83,6 +83,26 @@
         "fetched_at": "2026-12-22T19:21:13.191Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "29d8805536172b8e01c73b4a27aabfbe15d1c2c0301e76d27681ecfd4f617ac6",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/scott-colom-wants-to-make-a-difference-for-mississippi-in-the-u-s-senate/",
+      "date": "2026-10-08",
+      "date_precision": "day",
+      "passage": "Then you got the war in Iran, which is making all of us pay more at the gas station, but it’s hurt farmers even more because they got diesel (costs) through the roof.",
+      "note": "Quoted by the Mississippi Free Press. About fuel prices only; says nothing on drilling or mining. Saved because nothing closer was found.",
+      "subjects": [
+        "gas prices only (off-subject)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:06.364Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -145,6 +165,37 @@
       ],
       "found": 2,
       "at": "2026-12-22T19:21:13.191Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling and lease sales",
+        "fracking",
+        "coal mining",
+        "more drilling",
+        "gas prices only (off-subject)"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 oil gas drilling: nothing about this person (results were other people and Texas leases)",
+        "search 2 offshore drilling or public lands leasing: nothing from this person; results were about the federal leasing program and his opponent's offshore leasing record",
+        "search 3 fracking or coal mining: nothing about this person",
+        "search 4 energy issues: nothing about this person; no campaign issue page on energy found",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing from this person",
+        "search 6 official site: blocked: https://colom.house.gov (no such host); he is a US Senate-elect (won Nov 2026) not a House member, so no member site existed yet",
+        "blocked: https://ballotpedia.org/Scott_Colom (fetch returned no text)",
+        "blocked: https://www.congress.gov (403 to curl); no sponsorships expected as he has not yet taken office",
+        "https://www.wlox.com/2026/11/24/senator-elect-scott-colom-outlines-priorities-after-historic-win/ read: lists bringing down gas and diesel prices as a priority; nothing on drilling or mining",
+        "https://www.mississippifreepress.org/scott-colom-wants-to-make-a-difference-for-mississippi-in-the-u-s-senate/ read: gas-price quotes only",
+        "https://thegrio.com/2026/09/30/mississippi-senate-race-scott-colom/ read: gas-price and war-cost quote only",
+        "not reviewed: https://www.scottcolom.com (returned no readable text)",
+        "WLOX Bay St. Louis town hall story and Mississippi Today town hall story read: nothing on the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:45:06.364Z",
       "by": "source-collector"
     },
     {

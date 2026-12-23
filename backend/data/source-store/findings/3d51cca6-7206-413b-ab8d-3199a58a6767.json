@@ -535,6 +535,95 @@
       }
     },
     {
+      "id": "9ba7fb8628f7149e33ce888d08006995a385001bbf92d24497a561d3d6f40b4f",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=1359649",
+      "date": "2019-09-04",
+      "date_precision": "day",
+      "passage": "I see natural gas as a transition fuel. It is better than oil but not nearly as good as wind and solar. I am being honest on what we need to do. We won’t immediately get rid of it.",
+      "note": "Quoted by a news outlet from the CNN climate town hall during her 2020 presidential run, answering a question on banning fracking. The story also reports she would review every fracking permit in her first 100 days to decide which continue, and would favor a ban if the methane rollback were not reversed; those parts are the reporter's wording.",
+      "subjects": [
+        "fracking",
+        "natural gas as transition fuel",
+        "review of fracking permits",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:17.102Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f2891fdabf280a7c09e70417fc3aec1e44367c95d25cee39c2a8b39b16c2d48",
+      "kind": "own-words",
+      "url": "https://www.minnpost.com/national/2019/09/at-cnn-town-hall-klobuchar-lays-out-her-moderate-approach-to-the-climate-crisis/",
+      "date": "2019-09-04",
+      "date_precision": "day",
+      "passage": "I see natural gas as a transitional fuel. It is better than oil, but it's not nearly as good as wind and solar,",
+      "note": "A news story quoting her at the 2019 CNN town hall on fracking. The story reports, in its own words, that she would approve fracking permits case by case and would not allow new coal plants while making existing ones cleaner.",
+      "subjects": [
+        "fracking",
+        "natural gas as transition fuel",
+        "no new coal plants",
+        "case-by-case fracking permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:17.102Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0844ae22b7cb6be9f3002e4670a52692b02807abea27b040cd89e386577cd78",
+      "kind": "own-words",
+      "url": "https://webarchive.library.unt.edu/web/20120915081242id_/http://klobuchar.senate.gov/energy.cfm",
+      "date": "2012",
+      "date_precision": "year",
+      "passage": "I believe there is no single solution that can move our nation toward energy independence. So while we increase the development of advanced biofuels and other domestic energy resources such as hydro, geothermal, and wind power, we also need to continue to develop existing technologies including increased domestic oil and gas production with appropriate safeguards, cleaner coal technologies, and safe nuclear power.",
+      "note": "From her Senate energy issue page as archived in September 2012 (page's own date not shown). Supports more domestic oil and gas output with safeguards alongside renewables.",
+      "subjects": [
+        "more domestic oil and gas production with safeguards",
+        "all of the above energy",
+        "cleaner coal technologies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:17.102Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f326e845dcc94106855f805175328dd34996e1920b576f105358bc769a436d6c",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/democrat-senator-flees-stage-book-event-climate-activists-disrupt-climate-leader",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "According to the publication, one activist asked the senator if she would pledge to stop oil drilling in Minnesota. Klobuchar said \"we don’t have drilling\" in the state and that she was \"proud\" Congress passed the 2022 Inflation reduction Act, which set goals to reduce carbon emissions and promote clean energy.",
+      "note": "A news story partly paraphrasing and partly quoting her at a book event, when an activist asked her to pledge to stop oil drilling in Minnesota. Only the quoted fragments are her words; the outlet attributes them to another publication's report.",
+      "subjects": [
+        "oil drilling in Minnesota",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:17.102Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "0479a30c9c159527172bb0733426a5a7f23b866166969045a8a88dbdbc664c46",
       "kind": "own-words",
       "url": "https://www.rules.senate.gov/news/majority-news/ranking-member-klobuchar-statement-on-some-republicans-refusal-to-accept-election-results",
@@ -556,6 +645,36 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking permits",
+        "natural gas as transition fuel",
+        "new coal plants",
+        "domestic oil and gas production with safeguards",
+        "oil drilling in Minnesota",
+        "offshore drilling",
+        "oil and gas royalties",
+        "pipelines and exports",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned her official E15 release (2026, prices only), an archived Senate energy page, a news story on a book-event exchange about drilling in Minnesota, and Vote Smart/ontheissues lists",
+        "search 2 offshore drilling or public lands leasing: nothing from her on current leasing; a 2015 letter on offshore drilling is only listed on Vote Smart; a Vote Smart page is blocked: https://justfacts.votesmart.org/candidate/public-statements/65092/amy-klobuchar/104/oil-and-gas",
+        "search 3 fracking or coal mining: returned a 2019 CNN town hall story on fracking and coal (two outlets read), and a mining story at https://www.eenews.net/articles/why-amy-klobuchar-is-bucking-other-democrats-on-mining/ that was blocked",
+        "search 4 energy issues: returned the archived official energy page (read), her 2026 E15 release and rural energy releases (off subject)",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing from her; results were other members' statements",
+        "search 6 official site drilling oil gas energy: only archived copies of her old Senate site; one 2008 news item read",
+        "her current official Senate site: read the March 2026 E15 release; nothing on drilling or mining itself",
+        "Ballotpedia: fetch returned an empty page, not reviewed: https://ballotpedia.org/Amy_Klobuchar",
+        "blocked: https://www.congress.gov/member/amy-klobuchar/K000367"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:45:17.102Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

@@ -77,6 +77,35 @@
       "found": 0,
       "at": "2026-11-24T16:23:48.932Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling or mining",
+        "opening closed public land or waters",
+        "pipelines, methane, severance taxes, clean energy, all-of-the-above energy"
+      ],
+      "places": [
+        "identity: https://en.wikipedia.org/wiki/Grant_Pace shows a Utah House member for District 60, appointed May 2026 after the prior member resigned; search results list him on the 2026 ballot (outcome not confirmed)",
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): returned only Texas and Oklahoma oil company listings, nothing about this person",
+        "search 2 (offshore drilling / oil and gas leasing Utah): returned federal land-agency lease sale pages, nothing naming him",
+        "search 3 (fracking OR coal mining): returned unrelated pages, nothing naming him",
+        "search 4 (energy issues / campaign priorities): returned caucus-level energy pages and state energy office pages, no statement by him; no campaign issue page found",
+        "search 5 (fossil fuels / natural gas / coal mine statement Utah): returned news on federal coal leasing in Utah, nothing naming him",
+        "search 6 (site: House site, drilling oil gas energy): the House energy page and caucus priorities do not name him; no member page on the subject found",
+        "official House site https://house.utleg.gov/: fetched, no member page link found for him; nothing on the subject",
+        "Ballotpedia: blocked (page returned empty to fetch and curl) https://ballotpedia.org/Grant_Pace",
+        "https://www.ballotready.org/people/grant-pace: fetched, nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:28:10.143Z",
+      "by": "source-collector"
     }
   ]
 }

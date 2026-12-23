@@ -83,6 +83,27 @@
         "fetched_at": "2026-11-23T21:47:50.744Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "23e37bbbb337005f752030732b0c50d27f6eb13a879ef8d50d17b37d69d61826",
+      "kind": "own-words",
+      "url": "https://www.votefinch.com/on-the-issues",
+      "date": "2026-10-01",
+      "date_precision": "month",
+      "passage": "As your representative, I will fight for common-sense solutions to protect the Great Salt Lake, demand clean air standards that actually safeguard our families' health, and support smart, responsible growth that creates jobs without sacrificing our environment.",
+      "note": "Campaign issues page, air quality and Great Salt Lake section. Says nothing about drilling or mining itself; only general air and environment goals. Date is approximate (page undated; race page from fall 2026).",
+      "subjects": [
+        "air quality and pollution",
+        "environment protection (nothing closer on drilling or mining)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:49:27.440Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -135,6 +156,33 @@
       ],
       "found": 4,
       "at": "2026-11-23T21:47:50.744Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new leases and permits",
+        "clean energy",
+        "air quality and pollution"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name, oil gas drilling): returned only Utah drilling agency documents; nothing naming this person",
+        "search 2 (name, offshore drilling or oil and gas leasing Utah): returned only federal lease sale notices; nothing naming this person",
+        "search 3/5 (name, fracking, coal mining, fossil fuels, natural gas): returned nothing naming this person on the subject; confirmed the race via a news story",
+        "search 4 (name, energy issues): returned voter guides and a news Q&A; he left the energy-source question blank on https://ivoterguide.com/candidate/95017/race/33758/election/1486",
+        "search 6 (campaign site): read https://www.votefinch.com/ and https://www.votefinch.com/on-the-issues directly; no drilling, oil, gas, coal or mining text, only an air quality and Great Salt Lake section",
+        "https://www.sltrib.com/news/politics/2026/10/12/matt-macpherson-faces-michael/ : news Q&A confirming he is on the Nov 3 2026 ballot for Utah House District 26; nothing on drilling or mining",
+        "https://www.ballotready.org/people/michael-e-finch : candidate profile, nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: appears only in listings of the race; no issue statements"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:49:27.440Z",
       "by": "source-collector"
     }
   ]

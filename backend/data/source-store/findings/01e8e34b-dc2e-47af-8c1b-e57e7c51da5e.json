@@ -1640,6 +1640,231 @@
         "fetched_at": "2026-11-23T21:52:05.688Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ac77c6747b005cd89e617eedf0e9fa342c42ea4129e9509403f03ecef2aaef94",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0144.html",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-144-2023",
+      "act": "nay",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2023-02-22: nay (tally 55–14); census gate: none.",
+      "subjects": [
+        "Makes underground mine infrastructure eligible for a state tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:09:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-HB-144-2023.enrolled.txt",
+          "sha256": "55a788cc55f8b162a137c09a43239b3ff78cdc7df88999bc5a706f0e0043fbad"
+        }
+      }
+    },
+    {
+      "id": "47687d5ac90baabe224c2d4584ea20365f62f139d7006e7fed66b40f1d660b5e",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0144.html",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-144-2023",
+      "act": "yea",
+      "motion": "House concurs with Senate amendment",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT House, House concurs with Senate amendment, 2023-03-03: yea (tally 68–2); census gate: near-unanimous.",
+      "subjects": [
+        "Makes underground mine infrastructure eligible for a state tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:09:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-HB-144-2023.enrolled.txt",
+          "sha256": "55a788cc55f8b162a137c09a43239b3ff78cdc7df88999bc5a706f0e0043fbad"
+        }
+      }
+    },
+    {
+      "id": "936b4477ae2275b47515b3476f10abfcebc167fb109f071eef1ba358e45f02e4",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0437.html",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-437-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-02-20: yea (tally 67–0); census gate: multi-subject.",
+      "subjects": [
+        "Creates a faster permit review track that the oil, gas and mining division may use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:21:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-HB-437-2026.enrolled.txt",
+          "sha256": "9e52bb4eedd6cc7ce69e5524d7688169bcc8d87f857bdb3337612c6e130e2004"
+        }
+      }
+    },
+    {
+      "id": "679c90526818438b32a1c8f0965a17711a294e27db40d3dd14a6032d855147ce",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/SB0207.html",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-207-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-03-06: yea (tally 69–0); census gate: near-unanimous.",
+      "subjects": [
+        "Creates a new state tax on oil and gas production to pay for road impacts",
+        "Bars counties from charging their own oil or gas mitigation fees"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-SB-207-2025.enrolled.txt",
+          "sha256": "1f95e3972561daeaa0fcf61d18ab6a018cea21b8b2d8b211cc1c65e42c301fd7"
+        }
+      }
+    },
+    {
+      "id": "cd265da98ea8c39d505e8b7e6ee35d31d6108a6dba00c72e326cf9b2f4e7c1a3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0254.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-254-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-05: nay (tally 60–12); census gate: multi-subject.",
+      "subjects": [
+        "Faster permitting by the state environmental agency and the oil, gas and mining division"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:18:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SB-254-2026.enrolled.txt",
+          "sha256": "2a41c6b53bc6ab1438f3c573ac332e8adf8c33d7a7cdcfc1b9c0a8962e81098b"
+        }
+      }
+    },
+    {
+      "id": "f47111a0591d1404685c223913a16c2bdfea7b67bfc24407bce3f08bae51cfc7",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0254.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-254-2026",
+      "act": "yea",
+      "motion": "House House Conference Committee - Final Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT House, House House Conference Committee - Final Passage, 2026-03-06: yea (tally 70–2); census gate: multi-subject.",
+      "subjects": [
+        "Faster permitting by the state environmental agency and the oil, gas and mining division"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:18:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SB-254-2026.enrolled.txt",
+          "sha256": "2a41c6b53bc6ab1438f3c573ac332e8adf8c33d7a7cdcfc1b9c0a8962e81098b"
+        }
+      }
+    },
+    {
+      "id": "d25cc5dd8c31df89d43fe9e832c91c10797c1f7c8542154784779ca666e0f668",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SCR004.html",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-4-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-02-18: nay (tally 51–10); census gate: none.",
+      "subjects": [
+        "Urges the state to negotiate a deal with the BLM for faster oil, gas and mining permit reviews"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:21:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-4-2026.enrolled.txt",
+          "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
+        }
+      }
+    },
+    {
+      "id": "99f56af2b4b4a20976b79491e15c69aee3b97dfac966fb36d0997fe102e4bfa4",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/politics/2024/10/17/2024-election-rep-sahara-hayes",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "Absolutely. We need to focus on renewable energy options that will ensure that Utah continues to have power while preserving environmental resources.",
+      "note": "Her written answer in a Salt Lake Tribune candidate Q&A, asked whether Utah should look for more sustainable, less fossil-fuel and carbon-dependent energy sources. Says nothing directly about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "less fossil fuel dependence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:25:39.923Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1692,6 +1917,36 @@
       ],
       "found": 2,
       "at": "2026-11-23T21:52:05.688Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "less fossil fuel dependence",
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "leasing"
+      ],
+      "places": [
+        "On the Record: 0 meetings found",
+        "search 1 (oil gas drilling): nothing on the subject; results were unrelated companies",
+        "search 2 (offshore drilling or oil and gas leasing Utah): nothing on the subject; only federal lease-sale pages with no mention of her",
+        "search 3 (fracking or coal mining): nothing on the subject",
+        "search 4 (energy issues): nothing on the subject; results were other people with similar names",
+        "search 5 (fossil fuels, natural gas, coal mine statement Utah): nothing naming her; general Utah coverage only",
+        "search 6 (her site, drilling oil gas energy): nothing on the subject; a caucus page search turned up no drilling content",
+        "official House member page https://house.utleg.gov/rep/HAYESS: read, only navigation and contact text, nothing on the subject",
+        "caucus member page https://utahhousedemocrats.utleg.gov/sahara-hayes: read, confirms House District 32 member; bio mentions the environment generally, nothing on drilling or mining",
+        "Salt Lake Tribune 2024 candidate Q&A: one answer on less fossil-fuel-dependent energy, saved",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Sahara_Hayes (fetch returned empty page)",
+        "blocked: https://house.utleg.gov/members/sahara-hayes/ (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:25:39.923Z",
       "by": "source-collector"
     }
   ]

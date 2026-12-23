@@ -177,6 +177,34 @@
           "sha256": "94b984934095112c128ea57c3a6b6d0f8c03ee5eefd39970afb718b33e489762"
         }
       }
+    },
+    {
+      "id": "dec7533c32b9b1a30605d275294ff7eb404c0202ea4c4906123f6553c650d391",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary/?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2025 (Open States sponsor list): HJM4003 (2025-2026 Regular): Concerning the United States government joining the global community in formally developing a fossil fuel non-proliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2025.introduced.txt",
+          "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
+        }
+      }
     }
   ],
   "searches": [
@@ -206,6 +234,35 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:45:24.263Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "energy issues"
+      ],
+      "places": [
+        "On the Record: 0 meetings",
+        "search 1 \"Natasha Hill\" oil gas drilling: nothing on her; results were about other people",
+        "search 2 offshore drilling / oil and gas leasing Washington: nothing on her",
+        "search 3 fracking or coal mining: nothing on her",
+        "search 4 energy issues: showed she is a state House member for District 3 (Spokane); no statement on drilling or mining",
+        "search 5 fossil fuels / natural gas / coal mine statement: nothing attributed to her by full name; a 2025 House memorial on a fossil fuel treaty lists a surname Hill among sponsors, not confirmed as her, and bill data is covered elsewhere",
+        "search 6 official site search: nothing on the subject",
+        "official House member page https://housedemocrats.wa.gov/hill/: read via fetch tool; contact and committees only, nothing on the subject (direct curl returned 403)",
+        "blocked: https://ballotpedia.org/Natasha_Hill",
+        "blocked: https://goodparty.org/candidate/natasha-hill/washington-house-of-representatives-district-3-position-1",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:11.975Z",
       "by": "source-collector"
     }
   ]

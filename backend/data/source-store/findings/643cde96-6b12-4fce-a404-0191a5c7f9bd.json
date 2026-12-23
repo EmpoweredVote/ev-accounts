@@ -475,6 +475,48 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "98ad0d04d7fbcb17ea8123cf1069494437dbfeaea10cca527343f2d215caf8d9",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/rep-gillen-pushes-energy-secretary-pursue-energy-policies-lower-costs-long",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "Secretary, I'd like to work together with an all-of-the-above approach to help reduce energy costs and make life more affordable for people on Long Island. And for this reason, like you, I support the NESE natural gas pipeline project to increase energy supply and drive down costs in my district.",
+      "note": "Her remarks to the Energy Secretary at a House Science Committee hearing, published on her official site. She calls for an all-of-the-above approach and states support for the NESE natural gas pipeline. Nothing here on drilling or mining itself.",
+      "subjects": [
+        "all of the above energy",
+        "pipelines and export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:22.789Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2227651398b36b03cbae94aa48480073c647388b441c2876115e95a93d99954c",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/rep-gillen-pushes-energy-secretary-pursue-energy-policies-lower-costs-long",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "Long Islanders pay some of the highest electricity rates in the nation, and power costs have risen 20% since January. We should do everything possible to lower costs, and that includes supporting clean energy tax credits and embracing renewables.",
+      "note": "From the same hearing remarks: she backs clean energy tax credits and renewables as a way to lower power costs. About energy prices and clean energy, not about drilling or mining.",
+      "subjects": [
+        "moving to clean energy",
+        "energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:22.789Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -499,6 +541,35 @@
       ],
       "found": 1,
       "at": "2026-12-03T00:26:30.112Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore and public-land leasing",
+        "fracking and coal mining",
+        "pipelines and export terminals",
+        "all of the above energy",
+        "moving to clean energy",
+        "energy costs"
+      ],
+      "places": [
+        "On the Record (0 appearances on file for this person)",
+        "search 1 \"Laura Gillen\" oil gas drilling: returned only general drilling pages, none naming her",
+        "search 2 \"Laura Gillen\" offshore drilling OR public lands leasing: nothing naming her",
+        "search 3 \"Laura Gillen\" fracking OR coal mining: nothing naming her",
+        "search 4 \"Laura Gillen\" energy issues: returned her June 2026 House press release on a hearing with the Energy Secretary (saved)",
+        "search 5 \"Laura Gillen\" statement drilling permits OR lease sale OR Arctic refuge: nothing naming her",
+        "search 6 site:gillen.house.gov drilling oil gas energy: search tool returned no pages from her site; fetched her press release and issues index directly",
+        "her official House site: read the June 10 2026 press release; the issues index lists no energy or environment page; site search and the energy issues address were blocked: https://gillen.house.gov/search?keys=drilling",
+        "extra search on her and the NESE pipeline: only the same press release from her",
+        "Ballotpedia: fetch returned an empty page, not reviewed: https://ballotpedia.org/Laura_Gillen",
+        "congress.gov sponsorship lists: not reviewed; the cosponsorship and votes already on file were not re-collected"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:46:22.789Z",
       "by": "source-collector"
     },
     {

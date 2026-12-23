@@ -150,6 +150,54 @@
           "sha256": "94b984934095112c128ea57c3a6b6d0f8c03ee5eefd39970afb718b33e489762"
         }
       }
+    },
+    {
+      "id": "94251f1b1a2c289d53e859dd3904dcce737bfb2a721de74343d0675d46260adf",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/zahn/?p=46",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "passage": "We invested in clean energy innovation and expanded college access —especially for students from underserved communities.",
+      "note": "In her end-of-session newsletter she lists state investment in clean energy innovation among the session's results. It says nothing about drilling or mining itself; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:00:01.608Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dec7533c32b9b1a30605d275294ff7eb404c0202ea4c4906123f6553c650d391",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary/?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2025 (Open States sponsor list): HJM4003 (2025-2026 Regular): Concerning the United States government joining the global community in formally developing a fossil fuel non-proliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2025.introduced.txt",
+          "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
+        }
+      }
     }
   ],
   "searches": [
@@ -203,6 +251,34 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:52:48.780Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking and coal mining",
+        "fossil fuel phase-out"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings on file)",
+        "search 1 oil gas drilling: nothing about this person; results were about other people and places",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing about this person; only general Washington offshore-leasing coverage",
+        "search 3 fracking or coal mining: nothing about this person",
+        "search 4 energy issues: nothing about this person; results were other officials' pages",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: only lead was a 2025 House joint memorial on a fossil fuel treaty listing her among sponsors; sponsor list: covered by bulk bill data",
+        "search 6 site search of the House member site for drilling oil gas energy: no page on the subject; member page listed bills on housing, transportation and local government only",
+        "official House member page https://housedemocrats.wa.gov/zahn/ (read via fetch tool; no energy or drilling content); curl of the member page was blocked with Access Denied",
+        "end-of-session newsletter page https://housedemocrats.wa.gov/zahn/?p=46 (read; one clean-energy line only); newsletter PDF https://housedemocrats.wa.gov/tmp/sites/94/2025/05/45489_EOS_Newsletter_2025.pdf (read; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Janice_Zahn (empty page returned)",
+        "legislature bill, sponsor and vote pages: skipped, covered by bulk bill data",
+        "2026 ballot status not confirmed from a page; she won the 2025 special general election for 41st District Position 1 per a search summary"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:01.608Z",
       "by": "source-collector"
     }
   ]

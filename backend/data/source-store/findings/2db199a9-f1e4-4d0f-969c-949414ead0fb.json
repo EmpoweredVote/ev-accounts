@@ -56,6 +56,48 @@
       }
     },
     {
+      "id": "7bb238f16051bd893e1168b3b04e5c435fd7e7628a12ee46850e5d864f2849c7",
+      "kind": "own-words",
+      "url": "https://hernandez.house.gov/media/press-releases/comisionado-residente-solicita-explicaciones-al-departamento-de-energia-sobre",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "passage": "“Indique si se están utilizando fondos, programas u otras formas de apoyo del DOE para adelantar el gasoducto reportado entre San Juan y Palo Seco u otra infraestructura relacionada. Contar con información clara y precisa sobre la participación del DOE es esencial para la fiscalización pública y para garantizar que la intervención federal en la infraestructura energética de Puerto Rico sea transparente y responsable.”",
+      "note": "From his own office's release (in Spanish) on his letter to the Department of Energy about reported talks on a gas pipeline between the San Juan and Palo Seco power plants. He asks whether federal money or programs are backing it and calls for transparency. Nothing here says whether drilling or mining should rise or fall; saved because nothing closer exists.",
+      "subjects": [
+        "pipelines and export terminals",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:01.840Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "35d9c9db6f89fcb5d44d2ff6f27f62fe6f01db66ed647f08c5db5d6698664e39",
+      "kind": "record",
+      "url": "https://hernandez.house.gov/media/press-releases/comisionado-residente-solicita-explicaciones-al-departamento-de-energia-sobre",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to the Department of Energy asking about federal involvement in a San Juan to Palo Seco gas pipeline",
+      "note": "He sent an official letter asking the Department of Energy whether it, or federal agencies such as the Army Corps of Engineers, were evaluating, funding or helping build the pipeline, and how environmental laws would be met.",
+      "subjects": [
+        "pipelines and export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:01.840Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "e32700dc2bd37d99a529c897387176e19dd42861cac0fb277ab54ded4f87c295",
       "kind": "record",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
@@ -108,6 +150,39 @@
       ],
       "found": 0,
       "at": "2026-10-30T20:04:51.065Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "pipelines and export terminals",
+        "moving to clean energy",
+        "no new drilling permits",
+        "more drilling or mining",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "public land leasing"
+      ],
+      "places": [
+        "On the Record (0 meetings; script found no appearances)",
+        "search 1 '\"Pablo José Hernández\" oil gas drilling': returned only Mexican oil-industry pages about other people named Hernández; nothing about this member",
+        "search 2 '\"Pablo José Hernández\" offshore drilling OR \"public lands\" leasing': returned general offshore leasing news and agency pages; nothing naming this member",
+        "search 3 '\"Pablo José Hernández\" fracking OR coal mining': returned Latin American fracking and mining pages about other people; nothing about this member",
+        "search 4 '\"Pablo José Hernández\" energy issues': returned the member's own House site energy pages and press releases, all about Puerto Rico's power grid and generation shortfall; one release read (gas pipeline letter)",
+        "search 5 '\"Pablo José Hernández\" statement drilling permits OR \"lease sale\" OR \"Arctic refuge\"': returned Arctic refuge lease sale statements from others; nothing naming this member",
+        "search 6 'site:pablojose.house.gov drilling oil gas energy': that address is not the member's site (it is hernandez.house.gov) and returned only other members' pages; the real site was then checked through the energy issues page and a follow-up search",
+        "official site https://hernandez.house.gov/issues/energy (page 1 read; items cover grid recovery and temporary generation, nothing on drilling or mining); pages 2 to 6 of the list not opened",
+        "blocked: https://hernandez.house.gov/media/press-releases/resident-commissioner-criticizes-puerto-rico-governments-decision-leave-13 (403 on retry)",
+        "blocked: https://hernandez.house.gov/media/press-releases/hernandez-statement-us-secretary-energys-visit-puerto-rico (no usable text returned)",
+        "news story https://www.elnuevodia.com/english/news/story/renewables-or-natural-gas-to-address-puerto-ricos-generation-shortfall-experts-offer-recommendations-to-congress/ read; it says only that he asked about the issue at a hearing, with no quoted words of his",
+        "Ballotpedia: page returned no text; not reviewed: https://ballotpedia.org/Pablo_Jos%C3%A9_Hern%C3%A1ndez",
+        "congress.gov sponsorships: not searched separately; the one known cosponsorship (HR 7977) is already on file",
+        "No drilling or mining material found; he is Puerto Rico's Resident Commissioner and sits on the House Natural Resources Committee, but his public energy record is about the island's electricity supply"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:48:01.840Z",
       "by": "source-collector"
     },
     {

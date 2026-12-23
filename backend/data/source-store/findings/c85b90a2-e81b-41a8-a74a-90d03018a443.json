@@ -382,6 +382,36 @@
       "found": 0,
       "at": "2026-10-28T17:41:54.274Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "new drilling permits and leases",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "energy production",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only unrelated people and companies named Singh, nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore leasing history, no mention of this person",
+        "search 3 fracking or coal mining: unrelated results (mostly India), nothing on this person",
+        "search 4 energy issues: results about other people named Singh in India, nothing on this person",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: advocacy-group pages on Virginia fossil fuel policy, none naming this person",
+        "search 6 official site: the House clerk contact page (https://apps.house.virginia.gov/contact/H0385/new) confirms Delegate JJ Singh, House District 26, Loudoun; no personal or campaign site found, the guessed campaign domains (https://jjforvirginia.com, https://www.jjsingh.org) only redirect to a parking page; nothing on the subject",
+        "extra search on energy/data centers in Loudoun: results about data center taxes and burying transmission lines, nothing on drilling or mining",
+        "blocked: https://ballotpedia.org/Jas_Singh (empty response)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:52:38.672Z",
+      "by": "source-collector"
     }
   ]
 }

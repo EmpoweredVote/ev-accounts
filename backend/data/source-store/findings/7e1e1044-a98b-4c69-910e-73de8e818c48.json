@@ -710,6 +710,93 @@
       }
     },
     {
+      "id": "1b5b151cfce9d8ebfbccede5a27b0ff7af09a861bee2581fb38676f5edcc5844",
+      "kind": "own-words",
+      "url": "https://www.energy.senate.gov/2022/4/manchin-kelly-urge-biden-administration-to-boost-domestic-energy-production-amid-rising-gas-prices",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "We are writing to urge you to develop and implement a new Five-Year Program for oil and gas production in the Gulf of Mexico without delay.",
+      "note": "Joint letter to the President from Kelly and another senator, posted on the Senate energy committee site. It asks for a new offshore lease schedule for the Gulf, says the plan should protect marine life and ensure safe drilling, and asks that permits for existing leases keep being processed on time.",
+      "subjects": [
+        "required offshore lease sales",
+        "faster drilling permits",
+        "Gulf of Mexico leasing",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "edbbcf0a2835961c619176234022245c4fae23b039d933432a79bb9539490d9d",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=70958",
+      "date": "2022-05-19",
+      "date_precision": "day",
+      "passage": "These five year programs, Madame Secretary, are important because they designate which areas are open to development, and they send a signal to the market, as well, and to investors that the federal government has a framework in place for approving future projects.",
+      "note": "Kelly's hearing remarks to the Interior Secretary about the offshore oil and gas leasing plan; he asked whether the final plan could be sped up. Quoted in his office's release.",
+      "subjects": [
+        "offshore leasing program",
+        "Gulf of Mexico leasing",
+        "faster permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0a1d49053d403a073213e94f3558413125f5ffdd54992de41cb46ea43e318a0c",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=68250",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "passage": "I'm one who believes that we currently need an all-of-the-above strategy that includes increased domestic production of crude oil.",
+      "note": "Kelly's remarks at a Senate energy committee hearing, in a question to an oil company executive about raising Gulf production; posted by his office on March 11, 2022.",
+      "subjects": [
+        "more domestic oil production",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2e9db81887e3bdf2f0799b6dace1c074dc082af46497c4aaa42d531708e42e35",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=81488",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "President Trump is trying to pick winners and losers when it comes to energy. The winners are fossil fuel companies and China.",
+      "note": "Senate floor remarks criticizing the President's block on clean energy approvals and funding. About clean energy and utility bills, not about drilling itself; saved because nothing closer was found for this period.",
+      "subjects": [
+        "moving to clean energy",
+        "utility bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:20.796Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "b25fdc62c283e775f83d79ffee6878afe3c57d4771b5d64f833f21b3d9ce29df",
       "kind": "own-words",
       "url": "https://www.kelly.senate.gov/?p=66870",
@@ -770,6 +857,33 @@
       ],
       "found": 3,
       "at": "2026-12-03T00:46:34.507Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more offshore drilling lease sales",
+        "faster permits",
+        "all-of-the-above energy",
+        "clean energy",
+        "oil and gas production for lower gas prices"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 (oil gas drilling): returned Senate office releases from 2022 on domestic oil and gas production and a Gulf of Mexico letter, plus opponent-framed articles; opened the office pages and the committee release",
+        "search 2 (offshore drilling or public lands leasing): returned general offshore and onshore leasing coverage, nothing naming him",
+        "search 3 (fracking or coal mining): mostly a different Kelly; one news piece on him mentions mining on sacred sites only; nothing on fracking or coal",
+        "search 4 (energy issues): returned his office releases on utility bills, hydropower, nuclear and clean energy funding; opened two",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing from him; other lawmakers' statements only",
+        "search 6 (official site only): two 2022 releases on domestic production and Gulf leasing, both opened",
+        "his official Senate site (https://www.kelly.senate.gov): read four releases; one more (?p=68578) blocked, got the same letter from the Senate energy committee site",
+        "blocked: https://ballotpedia.org/Mark_Kelly",
+        "blocked: https://www.congress.gov/member/mark-kelly/K000377 (record entries taken from the list already on file)",
+        "not reviewed: ontheissues.org, votesmart and e&e news pages (leads only; did not fetch)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:41:20.796Z",
       "by": "source-collector"
     },
     {

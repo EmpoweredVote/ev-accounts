@@ -502,6 +502,34 @@
       "found": 0,
       "at": "2026-10-28T16:31:07.452Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy policy",
+        "fossil fuels and natural gas"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Eric Zehr\" oil gas drilling: nothing on the subject, no pages about this person",
+        "search 2 offshore drilling or oil and gas leasing Virginia: nothing on the subject",
+        "search 3 fracking or coal mining: nothing on the subject",
+        "search 4 energy issues: nothing on the subject",
+        "search 5 fossil fuels, natural gas, coal mine statement Virginia: nothing on the subject",
+        "search 6 official site query: nothing on the subject; no pages from the campaign site were indexed",
+        "campaign site https://www.zehrforvirginia.com (home, about and news pages read; confirms Delegate for District 51 since January 10, 2024; nothing on the subject)",
+        "House member page https://house.vga.virginia.gov/members/H0383 (confirms office; no statements)",
+        "blocked: https://ballotpedia.org/Eric_Zehr (server unavailable, empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:51:51.875Z",
+      "by": "source-collector"
     }
   ]
 }

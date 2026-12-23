@@ -604,7 +604,116 @@
           "sha256": "b0fe474389525ae3084f33495fc6b8a277fb4b5609228de819d8d529873b1ca6"
         }
       }
+    },
+    {
+      "id": "919548069306a85184455ad10cdba0adbbfd0b7ddf989a0d65f525d401825755",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "note": "Listed as a sponsor of House Joint Memorial 4003 (fossil fuel treaty), which asks Congress to back a Fossil Fuel Non-Proliferation Treaty. Its resolved clauses say the state agrees with ending the expansion of new coal, oil and gas production and affirm the need for a plan to phase out existing fossil fuel production with protections for impacted workers. Had a committee hearing 2025-02-17; no floor vote recorded.",
+      "subjects": [
+        "end expansion of new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel treaty",
+        "worker protections in a phase-out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:00:24.846Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "64599546dee57297e0978ae3037537bc8dc7e83f535b2ebbb100f5341aedd154",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=4003&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2023 (Open States sponsor list): HJM4003 (2023-2024 Regular): Requesting that the United States join in developing a Fossil Fuel Nonproliferation Treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2023.introduced.txt",
+          "sha256": "445360e6657dc4a54cb37f9150751f7e621e7b05d2004b3dc6f935bd3b6c1d7d"
+        }
+      }
+    },
+    {
+      "id": "dec7533c32b9b1a30605d275294ff7eb404c0202ea4c4906123f6553c650d391",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary/?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2025 (Open States sponsor list): HJM4003 (2025-2026 Regular): Concerning the United States government joining the global community in formally developing a fossil fuel non-proliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2025.introduced.txt",
+          "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "end expansion of new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel treaty",
+        "worker protections in a phase-out"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings)",
+        "search 1 (name + oil gas drilling): returned only unrelated Latin American oil company pages; nothing on the subject",
+        "search 2 (offshore drilling / oil and gas leasing Washington): only federal and state agency leasing pages, none naming him; nothing on the subject",
+        "search 3 (fracking OR coal mining): unrelated Mexico and other pages; nothing on the subject",
+        "search 4 (energy issues): his legislator profile pages, a video page, and the state legislature page; no energy statement from him",
+        "search 5 (fossil fuels / natural gas / coal mine statement): led to House Joint Memorial 4003 where he is a listed sponsor, and an environmental council questionnaire link",
+        "search 6 (official site only, drilling oil gas energy): no page on his own site on the subject",
+        "his official House caucus page https://housedemocrats.wa.gov/cortes/ (read: welcome message and links, nothing on the subject)",
+        "TVW legislator profile video page https://tvw.org/video/legislator-profile-representative-julio-cortes-2025011725/ (nothing on the subject)",
+        "blocked: https://ballotpedia.org/Julio_Cortes (403)",
+        "blocked: https://eccwa.org/wp/wp-content/uploads/2024/09/2024_General_Julio_Cortes.pdf (page not found; questionnaire not retrievable)",
+        "sponsor list: covered by bulk bill data (HJM 4003 text read only to confirm resolved clauses)",
+        "campaign site: none found; ontheissues.org not used"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:24.846Z",
+      "by": "source-collector"
+    }
+  ]
 }

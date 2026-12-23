@@ -165,6 +165,110 @@
         "fetched_at": "2026-11-15T21:12:15.018Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b2c8279fc2eede89a5cba9afe0c597dd446daa5904bd83647d08967b83e9fc55",
+      "kind": "own-words",
+      "url": "https://www.howells4utah.com/post/environmental-stewardship-intergenerational-responsibility-and-a-livable-future",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "Stewardship requires knowing when not to build, not to drill, and not to extract.",
+      "note": "From his campaign-site post on environmental stewardship; says stewardship sometimes means not drilling or extracting. No specific place or permit named.",
+      "subjects": [
+        "limits on drilling",
+        "no drilling in some places"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:58.100Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6a996400187014e06fd9f80d28520b56505bd81ea1f97fb7c51685358f38c8e2",
+      "kind": "own-words",
+      "url": "https://www.howells4utah.com/post/environmental-stewardship-intergenerational-responsibility-and-a-livable-future",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "Mining, drilling, mineral extraction, data centers, and other major industrial projects must be subject to full-cost accounting.",
+      "note": "Campaign-site post; calls for full-cost accounting of mining and drilling projects, with reclamation bonds covering real cleanup cost (the post says companies should provide bonds sufficient to cover the real cost of cleanup and restoration, including long-term monitoring).",
+      "subjects": [
+        "full-cost accounting for drilling and mining",
+        "reclamation bonds",
+        "old-well and mine clean-up"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:58.100Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "293a1edc30f05c73cd37c41aacf053ca707cd55aa8a015db9e175460f77a802f",
+      "kind": "own-words",
+      "url": "https://www.howells4utah.com/post/environmental-stewardship-intergenerational-responsibility-and-a-livable-future",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "A diversified, resilient, and increasingly clean energy system reduces pollution, protects public health, creates jobs, and prepares Utah for the future rather than locking us into infrastructure that will become more expensive and fragile over time.",
+      "note": "Campaign-site post; favors moving toward cleaner energy (solar, wind, geothermal, storage, efficiency). Nearest statement on energy mix; does not address ending existing production.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:58.100Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dd31794532fc8a4737507c7ce68ddb23b46b56cd4cac7accb0e3066985faebf4",
+      "kind": "own-words",
+      "url": "https://www.howells4utah.com/post/utah-data-center-tax-education-endowment",
+      "date": "2026-10-24",
+      "date_precision": "day",
+      "passage": "Oil and gas pay a severance tax of 3 to 5 percent of their value at the wellhead. Metal mines pay 2.6 percent.",
+      "note": "Campaign-site post proposing a data-center extraction tax modeled on Utah's oil, gas and mining severance taxes; describes the existing severance tax as the standard for what extraction owes and does not propose changing it.",
+      "subjects": [
+        "severance taxes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:58.100Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b4ad8ba098aac65f49e932aa03a61d10fb33f48762519990eef911b4c06e02f9",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/drew-howells",
+      "date": "2026-10-01",
+      "date_precision": "month",
+      "passage": "Energy policy has to deal with reality, not slogans. Nuclear energy, including small modular reactors, is one of the few carbon-free power sources that can provide reliable baseload power day and night, regardless of weather.",
+      "note": "His BallotReady energy answer; backs nuclear power for reliable baseload. Nothing on drilling or mining itself. Date is approximate (page undated).",
+      "subjects": [
+        "moving to clean energy",
+        "nuclear power"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:58.100Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -245,6 +349,37 @@
       ],
       "found": 0,
       "at": "2026-11-24T16:21:12.417Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling",
+        "mining and drilling full-cost accounting",
+        "reclamation bonds",
+        "severance tax",
+        "moving to clean energy",
+        "natural gas generation"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "status check: on the Nov 3 2026 general-election ballot for Utah House District 39 (a news voter guide and BallotReady page name him in the race)",
+        "search 1 (name + oil gas drilling): returned only unrelated well-operator companies, nothing on him",
+        "search 2 (offshore drilling / oil and gas leasing Utah): nothing naming him",
+        "search 3 (fracking OR coal mining): nothing naming him",
+        "search 4 (energy issues): nothing naming him directly; found his BallotReady and campaign-site pages by other searches",
+        "search 5 (fossil fuels / natural gas / coal mine statement Utah): nothing naming him",
+        "search 6 (official site drilling oil gas energy): search engine returned nothing from his site; read the campaign site howells4utah.com directly instead",
+        "campaign site howells4utah.com: read the issues page and two posts (environmental stewardship; data center tax)",
+        "BallotReady profile: read; energy answer covers nuclear only",
+        "iVoterGuide: nothing on drilling or mining (energy answers unanswered)",
+        "Ballotpedia: nothing on the subject",
+        "Salt Lake Tribune voter guide Q&A: nothing on drilling or mining",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 5,
+      "at": "2026-12-22T22:26:58.100Z",
       "by": "source-collector"
     }
   ]

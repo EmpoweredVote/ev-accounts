@@ -488,6 +488,27 @@
       }
     },
     {
+      "id": "aeb650d948bca5546885fad4636a8085f6bd9a6a1499d6acf339333d83705dfc",
+      "kind": "own-words",
+      "url": "https://www.oedigital.com/news/476028-sen-rubio-expects-trump-will-extend-drilling-ban-off-florida",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "passage": "I expect that the Trump Administration will not act to oppose or defeat my efforts to extend the offshore drilling moratorium in the Eastern Gulf of Mexico beyond its current expiration in 2022,",
+      "note": "Statement in his name, quoted by a trade news outlet (OE Digital, a wire story). He says he is working to extend the ban on oil and gas drilling in the Eastern Gulf of Mexico off Florida past 2022. The story adds that he sponsored a bill to extend it through 2027.",
+      "subjects": [
+        "keep coast closed to drilling",
+        "extend Gulf drilling moratorium"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:51:06.840Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "cefd33971cad2df55e7e43eef90439998fb64b62cacfa6df60ba20bedf74404f",
       "kind": "own-words",
       "url": "https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims",
@@ -575,6 +596,38 @@
       ],
       "found": 4,
       "at": "2026-12-03T00:27:20.395Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling ban kept off Florida",
+        "extend Gulf drilling moratorium",
+        "oil and gas drilling",
+        "fracking",
+        "coal mining",
+        "lease sales",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (oil gas drilling): mostly older news on the Florida offshore ban, a 2015 energy plan and the 2025 confirmation hearing; no 2026 drilling statement",
+        "search 2 (offshore drilling or public lands leasing): 2019-2020 news on a hold on an Interior nominee and the Florida ban; nothing from him on the current offshore leasing plan",
+        "search 3 (fracking or coal mining): campaign-era items and a 2025 hearing story; nothing in his own words on fracking or coal mining",
+        "search 4 (energy issues): quote compilations and 2015-2016 campaign coverage; leads only",
+        "search 5 (drilling permits, lease sale, Arctic refuge): Arctic refuge lease sale pages did not mention him; nothing on the subject",
+        "search 6 (official Senate site, drilling oil gas energy): the site filter returned no pages from his own site; only other outlets",
+        "https://www.rubio.senate.gov/ official site: connection failed, no page read (gap, not nothing)",
+        "blocked: https://hartenergy.com/news/marco-rubio-blocks-trump-interior-nominee-over-offshore-drilling-184476",
+        "blocked: https://www.eenews.net/articles/rubio-fossil-fuels-a-centerpiece-of-us-interests-2/",
+        "blocked: https://ballotpedia.org/Marco_Rubio_presidential_campaign,_2016/Natural_resources",
+        "blocked: https://www.rickscott.senate.gov/2019/3/sen-rick-scott-sen-marco-rubio-interior-department-stand-commitment-and-exclude-florida-offshore (page returned not found)",
+        "not reviewed: congress.gov bill pages (votes and sponsorships already on file)",
+        "Fox Business and Mother Jones 2015 stories read: they paraphrase his energy plan, no direct quote on drilling saved"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:51:06.840Z",
       "by": "source-collector"
     },
     {
