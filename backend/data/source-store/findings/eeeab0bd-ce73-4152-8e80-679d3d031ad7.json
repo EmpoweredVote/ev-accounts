@@ -1457,6 +1457,134 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "da1abda23b408769bdb8a047b32d4be27202975d05cdfe4de1c1d262114165f8",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Voted no on passage of H.R. 2, Secure the Border Act, a bill that restricts the asylum process for people crossing the border and resumes border wall construction.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stricter asylum rules",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.979Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "afea4c60b2188230bd773888d643750ab70a2a18c9f108939a86e5493969bcb2",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/freshman-dem-proposes-bill-remove-statue-liberty-protest-gops-bigoted-immigration-law",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "My colleagues from the other side of the aisle, let’s be honest with immigrants who deserve better than what you’re offering them. Don’t welcome immigrants if you plan to reject them. If you keep pushing your bigoted H.R. 2 bill, then also pass this bill.",
+      "note": "Quoted by a news outlet at a House Oversight hearing on H.R. 2, which limits asylum; he opposed the bill and called it bigoted.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.979Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ed2ace7406a35a68bb847170822b0d05bbae58588901b9b783a9076488ea422b",
+      "kind": "own-words",
+      "url": "https://www.alternet.org/must-be-rooted-in-facts",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "You know, it's unfortunate that this hearing started off with a ton of hyperbole and posturing saying that President Biden and his administration have created the worst border crisis in American history. That isn't about oversight. It's about stoking the fears of immigrants and those seeking asylum. And it's something I take personally as a son of a Cuban refugee",
+      "note": "Quoted by a news outlet at a House Oversight border hearing; he criticises how the border is talked about and says he questioned Border Patrol chiefs on whether enforcement had stopped.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.979Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d172e4faf8ded27b3a9a814b54ac07a36beac371f5b200201ebd72ff5e6125c6",
+      "kind": "own-words",
+      "url": "https://frost.house.gov/media/press-releases/congressman-maxwell-frost-criticizes-biden-administration-decision-build",
+      "date": "2023-10-05",
+      "date_precision": "day",
+      "passage": "A wall does not stop these innocent migrants from making the difficult personal decision to flee their home countries, it just makes their treacherous journey in search of freedom even more painful and dangerous.",
+      "note": "His statement opposing the building of more border wall in the Rio Grande Valley; calls for a compassionate, comprehensive immigration system.",
+      "subjects": [
+        "border wall, agents or troops",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.979Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "05ab977f8c7fe8603db6e7bf26e66155020be03c8e18ed4770d7b18e4093f127",
+      "kind": "own-words",
+      "url": "https://frost.house.gov/media/press-releases/congressman-maxwell-frost-statement-reports-us-considering-reinstating-migrant",
+      "date": "2023-03-07",
+      "date_precision": "day",
+      "passage": "We abandoned this family detention program for a reason – it is a failed policy that is incapable of offering humanity and compassion to migrants when they need it most.",
+      "note": "His statement opposing a return of family detention near the border and urging a comprehensive solution.",
+      "subjects": [
+        "family detention",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.979Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cb4f0e05dd81423e9a49621267a36ee7aa8d88222e55ba91625ae7c6ee166687",
+      "kind": "own-words",
+      "url": "https://frost.house.gov/media/press-releases/congressman-maxwell-statement-on-hres-1102",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "passage": "H.Res. 1102 expands ICE’s detention capacity by nearly 25 percent, adds more Border Patrol agents, and crushes any hope migrants could have about receiving understanding and compassion after their dangerous journey in pursuit of freedom.",
+      "note": "His statement explaining a no vote on the March 2024 appropriations package because of added detention capacity and Border Patrol agents.",
+      "subjects": [
+        "border wall, agents or troops",
+        "family detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.979Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1481,6 +1609,37 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "family detention",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "search 1 (\"Maxwell Frost\" asylum): returned mostly pages about psychiatric asylums and a news item on an unrelated assault; nothing on asylum policy",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned only general pages on the policy; none mention him",
+        "search 3 (Title 42 border): returned two of his press releases (border wall 2023, family detention 2023), a news story quoting him at a 2023 border hearing, and hearing records; no Title 42 statement by him",
+        "search 4 (border bill asylum 2024): returned his 2024 mock-bill remarks on H.R. 2, his March 2024 appropriations statement, and general border-bill pages",
+        "search 5 (immigration issues border): returned his press releases, news stories quoting him, and 2025 enforcement coverage; no asylum-terms statement",
+        "search 6 (site:frost.house.gov asylum border): returned no pages from his own site, only hearing records that list him as a member",
+        "On the Record (1 meeting, 2026-12-03 House floor): a one-minute tribute to a staff member; nothing on the subject",
+        "his official House site: read three press releases (2023-03-07, 2023-10-05, 2024-03-22); the issues page for immigration did not load, not reviewed: https://frost.house.gov/issues/immigration",
+        "House clerk roll-call records: read the 2023 roll call on H.R. 2 passage",
+        "blocked: https://ballotpedia.org/Maxwell_Frost (empty response)",
+        "congress.gov sponsorships: the four co-sponsorships already on file were not collected again",
+        "news stories read: a 2023 story and a 2024 story quoting him at House Oversight hearings; not reviewed: hearing videos"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:30:19.979Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

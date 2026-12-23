@@ -1633,6 +1633,278 @@
       }
     },
     {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "ea2ce081ba8fc05486780fd903edcdc6369a380313724547f0f92866c907d6f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7661-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-24",
+      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-02-24): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
+          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
+        }
+      }
+    },
+    {
+      "id": "8886ec2518575c2ff74eb9df2856d0eccbbdce0599e88cd43798af032ff6c276",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6211",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6211-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-06",
+      "note": "co sponsor of US-HR-6211-2023 (cosponsor 2023-11-06): HR 6211 (118th Congress): SAFE Act of 2023.",
+      "subjects": [
+        "Bars asylum for holders of Palestinian Authority passports or travel documents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6211ih.xml",
+          "sha256": "fccc9920300a7df3da03ea33166cb7df85262e373a162416a9901cac94f49dda"
+        }
+      }
+    },
+    {
+      "id": "170b824afc4639affbd06ba480a9eb4bdcfdc0f2b9e40a1f14150fc39a1f1436",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/press-releases/tenney-visits-southern-border-assess-crisis-and-meet-law-enforcement",
+      "date": "2021-03-26",
+      "date_precision": "day",
+      "passage": "I have consistently said that Congress should come together to negotiate a bipartisan and compassionate solution to our immigration crisis that provides dignity, strengthens border security, reforms the broken asylum process, and actually disincentivizes illegal immigration.",
+      "note": "Statement in her name after a southern border visit: calls for reform of the asylum process alongside border security, without saying what the reform would be. The same release asks for finishing the border barrier, technology and more budget flexibility for border agents.",
+      "subjects": [
+        "asylum process reform",
+        "border wall",
+        "agents and technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e44a6313a68db350a0e9207ca6df3cef6494ada4fc97eb00acbc849e3414927",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/in-the-news/tenney-slams-bidens-failed-policies-after-reversal-trumps-remain-mexico-system",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "passage": "This was a proven policy that made America safer, and scrapping it will only exacerbate the problem. Illegal crossings are already at a 20-year high.",
+      "note": "Her social media post, quoted by a local radio outlet on her site, about the end of the Remain in Mexico policy; she calls the policy proven and says ending it will worsen crossings.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ec8f0b87323d631b16f39c5346e61ace25285c1aecfb3f1d7fad7396f82fd1ce",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/press-releases/congresswoman-tenneys-statement-biden-administrations-termination-title-42",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "President Biden’s decision to end Title 42 without a replacement plan is clearly intended to appease far-left special interests. But it is misguided and will only further damage our national and economic security, while making our communities less safe.",
+      "note": "Statement in her name opposing the end of the Title 42 order that let border agents send people back immediately, and asking the President to reverse the decision.",
+      "subjects": [
+        "stopping claims at the border",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71ca509c8ac6d78c9c3e18f8b898e23b3ab3e89dd39c852fd69969ebebcccea6",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/press-releases/congresswoman-tenney-highlights-border-security-plan",
+      "date": "2022-05-23",
+      "date_precision": "day",
+      "passage": "I continue to advocate for maintaining Title 42 authorities until a strategy is put in place to address the anticipated influx of illegal immigrants, which is exactly what this bill does: it prevents President Biden from lifting Title 42 restrictions currently in place without a plan in place to address the anticipated surge of immigrants.",
+      "note": "Her border plan release says she supports H.R. 7458, which would stop the President from lifting Title 42 until a plan exists, and she wants the authorities kept in place meanwhile.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5543422841c159540e23ec369503bfa3506449d1815e1b75839797326b51d054",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/press-releases/representatives-tenney-langworthy-demand-answers-new-yorks-migrant-relocation",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "passage": "While many of these individuals are allowed to stay here as “asylum seekers,” the facts show that the overwhelming majority of asylum claims are found to be illegitimate when adjudicated,",
+      "note": "Joint letter to the New York governor, signed with another House member and issued by her office; says most asylum claims fail when decided, and asks whether the state checks the legitimacy of asylum claims and whether people show up to court dates.",
+      "subjects": [
+        "asylum claims legitimacy",
+        "asylum hearings and court dates"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74a517a7899542933b980d61bf7a1732d440e83b2f30d4675eec22f20f9efac0",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/press-releases/congresswoman-tenney-votes-support-israel-taiwan-ban-tiktok-and-secure-our",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "passage": "Finally, the End the Border Catastrophe Act would finally institute key policies, such as the Remain in Mexico policy and the Migrant Protection Protocols, to secure our Northern and Southern Borders.",
+      "note": "Her statement on voting for H.R. 3602, which she describes as putting Remain in Mexico and the Migrant Protection Protocols into law. The bill failed under a two-thirds suspension vote.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4568e8d6b3d606ed280488b7e8b69857834a896d7843153521998ca6c9fa4871",
+      "kind": "record",
+      "url": "https://tenney.house.gov/media/press-releases/congresswoman-tenney-votes-support-israel-taiwan-ban-tiktok-and-secure-our",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "yea",
+      "motion": "Suspension vote on H.R. 3602, End the Border Catastrophe Act (failed 215-199)",
+      "note": "She voted yes on a bill her release says would carry over many Secure the Border Act policies, including Remain in Mexico. Vote taken from her own release, not the clerk's roll call.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "52a43f69fbe5a077ba4a96398e1b1a90742af449d133d7b9ca2b55bfa0dbbb45",
+      "kind": "own-words",
+      "url": "https://tenney.house.gov/media/press-releases/congresswoman-tenney-supports-secure-america-act-strengthen-border-security",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "The Secure America Act gives our frontline law enforcement officers the resources they need to keep our borders secure, stop the flow of fentanyl into our communities, and enforce our nation's immigration laws.",
+      "note": "Her statement on voting for S. 2, a funding bill for border and immigration enforcement agencies. It does not mention asylum terms.",
+      "subjects": [
+        "agents and funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:59.737Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "132f6640b5bc0bd4e7a7239d779c5086b8c62fc026d7d0fe53314bdb9a36b9c7",
       "kind": "own-words",
       "url": "https://tenney.house.gov/media/press-releases/congresswoman-tenney-introduces-freedom-frack-act",
@@ -1785,84 +2057,6 @@
       }
     },
     {
-      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-01",
-      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T23:19:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
-          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
-        }
-      }
-    },
-    {
-      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6056-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-11-19",
-      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
-          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
-        }
-      }
-    },
-    {
-      "id": "ea2ce081ba8fc05486780fd903edcdc6369a380313724547f0f92866c907d6f1",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HR-7661-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-02-24",
-      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-02-24): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
-      "subjects": [
-        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T23:19:51.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
-          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
-        }
-      }
-    },
-    {
       "id": "ba92d5cc8a218e3cd9af0f3ef8fc8c4abe374140f422304ba953b74f86da5b48",
       "kind": "own-words",
       "url": "https://www.wrvo.org/post/tenney-trump-capitol-attack-certifying-presidential-election-i-would-ve-been-torn",
@@ -1946,6 +2140,35 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum reform",
+        "asylum claims legitimacy",
+        "border wall",
+        "border agents and technology"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Claudia Tenney\" asylum: returned her March 2024 letter with another House member to the New York governor, news coverage of it, and fact-check pages on a watch-list claim",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned her June 2021 reaction to the end of the policy, a March 2021 letter, and her border plan pages",
+        "search 3 Title 42 border: returned her April 2022 statement, a Fox Business interview, a bill she backed, and her border plans",
+        "search 4 border bill asylum 2024: returned her April 2024 vote release, the Laken Riley Act cosponsorship, and her northern border bill",
+        "search 5 immigration issues border: returned her official-site border releases from 2021 to 2026",
+        "search 6 site:tenney.house.gov asylum border: returned her border plan page, 2021 border trip release, and the June 2026 funding bill release",
+        "her official site (https://tenney.house.gov): read the border plan issue page, the 2021 border trip release, the 2021 Remain in Mexico news item, the 2022 Title 42 statement, the 2022 plan release and PDF, the March 2024 letter release, the April 2024 vote release, the June 2026 release",
+        "not reviewed: https://tenney.house.gov/media/press-releases/congresswoman-tenney-releases-2025-border-security-plan and the August 2026 plan release (page body had no asylum wording in my check)",
+        "not reviewed: congress.gov bill pages, Ballotpedia, Fox Business interview (https://foxbusiness.com/politics/joe-biden-title-42-claudia-tenney), campaign site; not opened within this pass",
+        "House member in scope: her official site shows her voting in June 2026 as the NY-24 member"
+      ],
+      "found": 8,
+      "at": "2026-12-23T00:40:59.737Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "fossil-fuels",

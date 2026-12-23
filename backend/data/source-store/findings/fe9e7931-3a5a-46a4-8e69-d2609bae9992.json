@@ -29,6 +29,27 @@
       }
     },
     {
+      "id": "765de9607eb82fd86910bcde11a7f1f5d8ddd825b2facb3eda2b92290c116980",
+      "kind": "own-words",
+      "url": "https://www.islapublic.org/news/2025-05-09/cnmis-visa-waiver-under-scrutiny-amid-chinese-immigration-concerns",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "But I also believe we can address illegal immigration with both firmness and compassion. It is possible to enforce the law while still seeing the humanity in the people behind these cases.",
+      "note": "Quoted in a Public Radio Guam (KPRG) transcript on Chinese nationals who travel from the CNMI to Guam to seek asylum. She speaks about illegal immigration in general and does not name an asylum procedure.",
+      "subjects": [
+        "firmness and compassion on illegal immigration",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.039Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "7c1ff1addddddea2e90f6e3eeca8d84f5f5d4defed4bda6bf5f5880cf2322b72",
       "kind": "own-words",
       "url": "https://king-hinds.house.gov/media/press-releases/king-hinds-seeks-coordinated-federal-approach-lower-fuel-costs-cnmi",
@@ -146,6 +167,36 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:53:23.601Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "general support for the right to asylum",
+        "firmness and compassion on illegal immigration"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person",
+        "search 1 (name + asylum): returned only unrelated asylum pages, nothing about her",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general program pages, nothing about her",
+        "search 3 (name + Title 42 border): returned only general Title 42 pages, nothing about her",
+        "search 4 (name + border bill asylum 2024): returned only pages on the 2024 Senate border bill, nothing naming her",
+        "search 5 (name + immigration issues border): surfaced a news story on her letter to DHS about CNMI tourist entry delays; nothing on asylum",
+        "search 6 (site search of her official site for asylum border): the domain filter returned nothing from her site; a follow-up name search surfaced her site pages",
+        "official site https://king-hinds.house.gov: read the issues page, a newsletter on CNMI immigration, a national-security press release and an in-the-news story; nothing on asylum or the southern border",
+        "congress.gov bill page for H.R. 4393: not reviewed beyond the saved bill text (page returned no usable text); bill text checked via the bill-text command, already on file",
+        "Ballotpedia https://ballotpedia.org/Kimberlyn_King-Hinds: fetched, nothing on the subject found",
+        "https://www.islapublic.org/news/2025-05-09/cnmis-visa-waiver-under-scrutiny-amid-chinese-immigration-concerns: read; contains a quote on enforcement and compassion"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:20.039Z",
       "by": "source-collector"
     },
     {

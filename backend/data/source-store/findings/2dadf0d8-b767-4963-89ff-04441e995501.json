@@ -1049,9 +1049,81 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "be344e6a742527e7cecdbd29383bf3dd47db837dbc56c5d56d61219b9ab03e74",
+      "kind": "own-words",
+      "url": "https://carey.house.gov/2022/12/12/exclusive-republicans-warn-biden-hes-putting-us-flight-safety-risk-holiday/",
+      "date": "2022-12-12",
+      "date_precision": "day",
+      "passage": "‘The Administration’s lenient immigration policies, including the proposed revocation of Title 42, have led to record-setting encounters at the southern border.",
+      "note": "From a letter to the Homeland Security Secretary that he led, quoted in a news story reposted on his site. It opposes ending Title 42 expulsions, which let agents turn asylum seekers away at the border, and links that to more crossings. The letter's main subject is Air Marshals being sent to the border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3059bcc65a2d30546d90e8f93811530ebdb4ffa115ca3c3c184b6eebd93f689d",
+      "kind": "record",
+      "url": "https://carey.house.gov/about/votes-and-legislation/",
+      "date": "2024-07-24",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-1371-2024",
+      "act": "yea",
+      "note": "Voted yes on agreeing to H.Res. 1371, as amended, a resolution strongly condemning the administration and its border czar for failing to secure the border. It does not set out asylum terms.",
+      "subjects": [
+        "general border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.230Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Mike Carey\" asylum: returned only a British comics writer, nothing on this person",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general program pages, nothing naming this person",
+        "search 3 Title 42 border: general pages only; found Title 42 through the official site's own search instead",
+        "search 4 border bill asylum 2024: general bill coverage, nothing naming this person",
+        "search 5 immigration issues border: returned his official site pages and an issue-tracker lead; the tracker is a lead only, and the original issue page was not found (issues paths on his site return 404)",
+        "search 6 official site asylum border: search engine returned no pages from his site; ran the site's own search for asylum instead, which returned one press release",
+        "his official site: read the votes-and-legislation page and the asylum press release; nothing on asylum terms",
+        "campaign site: fetched, nothing on the subject",
+        "congress.gov / bill-text store: US-HR-29-2023 text fetched; already on file, not re-collected",
+        "Ballotpedia: not reviewed"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.230Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

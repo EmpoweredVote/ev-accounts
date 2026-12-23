@@ -306,6 +306,209 @@
       }
     },
     {
+      "id": "5a9f126edfa0f03f59dbb141ca25da849880e7f79d2f23feadaa864ae717a252",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-02-27",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2015-02-27): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
+    },
+    {
+      "id": "2a12acd743ebbd3a5052410947d4134295bf47a52783c9af23752f0f8d5383f5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-07",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-07): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "4ab11707f2f3533789244aecbe861edd6b3ded8da9e2e8bb30af46157be43f3e",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-administrations-third-country-asylum-rule",
+      "date": "2019-07-15",
+      "date_precision": "day",
+      "passage": "The Trump Administration is right to continue its efforts to solve the border crisis with a new rule that helps return integrity to the asylum system by focusing resources on those most at risk of persecution.",
+      "note": "Statement in his name, as ranking member of the House Judiciary Committee, welcoming the joint interim final rule that limits asylum for people who passed through another country.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "third-country asylum rule"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "700160cf1bd3fb87945fb4986701e59a936a03f1a5a00bb801efaa0aa897bf4b",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-immigration-oversight-hearing",
+      "date": "2019-07-25",
+      "date_precision": "day",
+      "passage": "They oppose the Migrant Protection Protocols and the Remain-In-Mexico policy. They oppose regulatory reforms to asylum to require individuals to apply in the first safe country through which they travel.",
+      "note": "Opening statement at a Border Protection oversight hearing, listing the Migrant Protection Protocols, waiting in Mexico and the first-safe-country asylum rule among the administration steps he supports.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c3045e5c7a6fe12554af15087c29ccee28a885701c415830f8c935ef38277b70",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-scotus-decision-to-uphold-trump-administrations-migrant",
+      "date": "2020-03-11",
+      "date_precision": "day",
+      "passage": "The Trump Administration's Migrant Protection Protocols (MPP) is a reasonable, lawful policy that is working to stop the flood of migrants at our southern border and ultimately helping keep Americans safe.",
+      "note": "Statement praising the Supreme Court's decision to let waiting in Mexico continue while asylum cases go through immigration court, and calling on Congress to make the changes permanent.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ae2af180f517cfddc5c7b1037cb89a34b9995fb5720e44d8fec5cbdd44db2907",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-views-border-crisis-firsthand",
+      "date": "2019-05-31",
+      "date_precision": "day",
+      "passage": "Unfortunately, because America's credible fear standard is extremely low, it incentivizes people to abuse the U.S. asylum system.",
+      "note": "Press release after his El Paso border visit says the first asylum screening standard is too low, that baseless claims slow the courts, and that reform would help those truly fleeing persecution. The sentence is in the release's narrative text, not in a quotation marked as his.",
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b41ab873130269b19735f8525b7911593888764b5223d29da24b12d230fdfa8d",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-views-border-crisis-firsthand",
+      "date": "2019-05-31",
+      "date_precision": "day",
+      "passage": "Many seeking asylum in America fear real persecution in their home countries, but the vast majority of people crossing our border and making asylum claims today are economic migrants and many of those are making frivolous asylum claims. This hurts people like some of the Cuban migrants I spoke with who are fleeing the communist Cuban regime. Reforming our asylum system would help those truly fleeing persecution,",
+      "note": "His quoted words after the border visit: says most asylum claimants are economic migrants making frivolous claims, while recognizing that some have real fears of persecution, and calls for reform.",
+      "subjects": [
+        "stricter asylum interview",
+        "frivolous asylum claims",
+        "general support for asylum for those fleeing persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "923263bddf4347eaa7fb71fa4910bdcfdeb18a0f491179fbf377c96705b1bb36",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/icymi-collins-highlights-three-immigration-loopholes-that-must-be-closed",
+      "date": "2019-02-06",
+      "date_precision": "day",
+      "passage": "This January, the Trump administration asked lawmakers to correct Flores and address a similar abuse of the Trafficking Victims Protection Act, and we responded by introducing the Fix the Immigration Loopholes Act to accomplish these goals and fight fraud in the asylum system at the same time.",
+      "note": "Op-ed in his name describing his bill as aimed at family detention limits, a child trafficking law and asylum fraud; the same piece also says some lawmakers, himself included, think a physical barrier would curb drugs and crime.",
+      "subjects": [
+        "asylum fraud",
+        "border wall",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b4b63e5ab4e7fcffb9343aa63ee1c9b4aab9705fbee2e8c2aa11dd730cf5c950",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-border-hearing",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "passage": "Fraud and abuse now characterize our asylum system, which is supposed to protect the vulnerable from persecution.",
+      "note": "Opening statement at a House Judiciary border hearing saying the asylum system is marked by fraud and abuse and that incentives to apply falsely for asylum remain too strong.",
+      "subjects": [
+        "asylum fraud",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:30.986Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "f47c5d02bb2d1361b905a127b32be45c7cfeeeb10f842cbc05078344fac11d9d",
       "kind": "own-words",
       "url": "https://www.webharvest.gov/congress113th/20141205232343/http://dougcollins.house.gov/energy/",
@@ -416,6 +619,39 @@
       ],
       "found": 5,
       "at": "2026-12-03T00:25:48.319Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear standard",
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "asylum fraud and frivolous claims",
+        "asylum for people who crossed illegally",
+        "border wall",
+        "asylum fee",
+        "pausing asylum claims",
+        "legal ways to apply"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person; nothing on the subject)",
+        "search 1 '\"Doug Collins\" asylum': returned his 2019-2020 House Judiciary Committee statements on the third-country asylum rule, a border visit and the Supreme Court Migrant Protection Protocols ruling; all three opened",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned the March 2020 Supreme Court statement (opened) and committee hearing transcripts (not opened)",
+        "search 3 'Title 42 border': nothing by him on Title 42; a Fox News clip on a later DHS Secretary was not opened (blocked page snippet only, no Title 42 text); the border hearing statements it surfaced were opened",
+        "search 4 'border bill asylum 2024': nothing by him; results were about a different member of Congress with the same surname and the 2024 Senate border bill; he was no longer in Congress then",
+        "search 5 'immigration issues border': returned his committee press releases (opened four more), a local news story quoting him (opened), an archived 2014 member issue page (opened, no asylum text) and ontheissues pages (lead only, not cited)",
+        "search 6 official site (va.gov) asylum border: no page on the official department site came up; results were news on his January 2025 confirmation hearing pledge not to give migrants VA health care (off the asylum subject, not saved); a direct fetch of the va.gov search page gave no usable text",
+        "the House Judiciary Committee press release pages (his official committee site as ranking member): read",
+        "Ballotpedia: fetched, no asylum content found",
+        "congress.gov sponsorships: the five bills already on file were not collected again; no bill text downloaded",
+        "not reviewed: https://www.foxnews.com/politics/rep-collins-democrats-migrants-pawns-bash-trump (video-style segment)",
+        "Scope: currently Secretary of Veterans Affairs; the office does not touch asylum policy, so the findings are from his time as a House member (2013-2020)"
+      ],
+      "found": 7,
+      "at": "2026-12-23T00:29:30.986Z",
       "by": "source-collector"
     },
     {

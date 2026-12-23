@@ -389,27 +389,6 @@
       }
     },
     {
-      "id": "199df5906a1d64249d55757db981a0c3353e5838b393419d007d344c74d0adc3",
-      "kind": "own-words",
-      "url": "https://freebeacon.com/?p=1575321",
-      "date": "2020-05-01",
-      "date_precision": "day",
-      "passage": "I think we need to be moving away from an economy that’s based on fossil fuels, that’s the way of the past and we need to be moving toward the future.",
-      "note": "Quoted in a March 2022 news story from a 2020 video interview with Georgia Conservation Voters, answering a question on carbon tax legislation. He says the economy should move away from fossil fuels; it is about the economy as a whole, not about drilling or mining directly.",
-      "subjects": [
-        "moving to clean energy",
-        "moving away from fossil fuels"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T20:42:21.438Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "fbcd50df80b4945cbefcf83594da9e5dbd3e76ece1ab1d533fc796ff1dfb5980",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/372",
@@ -516,6 +495,199 @@
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
       }
+    },
+    {
+      "id": "f6ca53810e03d4ad40849afe54c83c7e56ee5b6783c260695900a29e8fc7262c",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/senator-reverend-warnock-statement-on-yes-vote-to-begin-debate-on-bipartisan-national-security-supplemental",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "passage": "To be clear, this is not the bill I would have drafted. There are immigration provisions contained in this bill that are good and many that give me pause.",
+      "note": "Statement in his name on his vote to start debate on the bipartisan security package that carried border and asylum changes. He says some immigration parts are good and some give him pause, and he backed debate so the bill could be improved.",
+      "subjects": [
+        "2024 bipartisan border bill",
+        "general support for debate on border and asylum changes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c328f512de9a483c2c8ef3a2c4a91889a68a52e77a4260f3a1a28779af251165",
+      "kind": "record",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/senator-reverend-warnock-statement-on-yes-vote-to-begin-debate-on-bipartisan-national-security-supplemental",
+      "date": "2024-02-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-815-2024",
+      "act": "yea",
+      "motion": "motion to proceed to the national security supplemental that included the bipartisan border and asylum package (failed 49-50)",
+      "note": "His office says he voted yes to begin debate; the vote failed 49-50. The vehicle bill number is taken from the Senate procedure and should be checked against the roll call.",
+      "subjects": [
+        "2024 bipartisan border bill",
+        "stricter asylum standards"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9bb8ba9ad67b6a2fce83508397371fc919570b1f3351e36d59ab61188cd993b1",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/today-is-an-example-of-when-politics-becomes-about-the-politicians-rather-than-the-people-senator-reverend-warnock-slams-failed-vote-to-open-debate-on-bipartisan-border-security-bil/",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "passage": "There's a lot that we need to have in this conversation, but today was an opportunity to move forward on securing the American border, which is fundamental to our job, and unfortunately, our colleagues have walked away.",
+      "note": "Remarks at a news conference after the vote to open debate on the bipartisan border bill failed 50-43. He frames the vote as a chance to move forward on securing the border and also calls for comprehensive reform and a path for Dreamers.",
+      "subjects": [
+        "2024 bipartisan border bill",
+        "border security",
+        "legal pathways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4131aae486fcb163a58e70f026a0dd1c89933784650e6d5756f602e6030925db",
+      "kind": "record",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/today-is-an-example-of-when-politics-becomes-about-the-politicians-rather-than-the-people-senator-reverend-warnock-slams-failed-vote-to-open-debate-on-bipartisan-border-security-bil/",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "motion": "cloture on the motion to proceed to the Border Act of 2024 (failed 50-43)",
+      "note": "His office says he voted to open debate on the bipartisan border security bill, which included tighter asylum standards; the vote failed 50-43.",
+      "subjects": [
+        "2024 bipartisan border bill",
+        "stricter asylum standards"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b4c1a177127e4602c41fb2053fd067e08063fdf3f19ce89ba0f7f3df669fcf47",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/senator-reverend-warnock-statement-on-new-executive-order-aimed-at-curbing-humanitarian-crisis-at-southern-border-2",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "Federal action to address the humanitarian crisis on our southern border is much needed and long overdue.",
+      "note": "Statement on the President's June 2024 executive order limiting asylum at the border. He welcomes federal action, says the order stands on uncertain legal footing, and says Congress should pass reform; he does not describe the order's asylum terms.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "executive action at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "acc689e1d138a5febf531d8e6e26a8635463a39086f11cc1c34a1a5fc7992303",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/senator-reverend-warnock-votes-yes-on-laken-riley-act/",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "I hope today's vote is a genuine step toward true bipartisan cooperation to secure and strengthen resources at our southern border, smooth our asylum processes, and find a dignified solution for the scores of law-abiding undocumented Georgians working on our farms and in our communities.",
+      "note": "Statement on his vote for S.5. He names smoothing asylum processes as a goal alongside border resources, without giving details.",
+      "subjects": [
+        "faster asylum decisions",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1e099a33fcb20daab5ed6652e1d46df5550439a61e7af9cb0f3de38d21459f70",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/?p=67522",
+      "date": "2021-10-08",
+      "date_precision": "day",
+      "passage": "Ensuring the integrity of U.S. borders is of utmost importance, and is not incompatible with the fundamental duty to respect the dignity, humanity, and rights of all individuals seeking entry to the United States.",
+      "note": "Line from a letter he co-signed (to the Homeland Security and State secretaries) criticizing the treatment and summary deportations of Haitian migrants at the border; it says border integrity and respect for the rights of people seeking entry go together.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "47a043ae4cd64a79072541a6f16764c5f32a6e75dbd1f5b3b2df306c3c30af2f",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/georgia-sen-warnock-vulnerable-democrats-oppose-ending-title-42-border",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "Senator Warnock believes in protecting the humanity of migrants at the border, but before this policy is rescinded, the Administration should present a plan for how it will ensure our border security has the manpower, infrastructure, humanitarian and legal resources they need to prevent this policy change from making an already dire humanitarian situation worse",
+      "note": "Statement from his spokesperson, quoted by a news outlet, saying he did not support lifting Title 42 (the border expulsion policy) at that time and wanted a plan first.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.376Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "199df5906a1d64249d55757db981a0c3353e5838b393419d007d344c74d0adc3",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/?p=1575321",
+      "date": "2020-05-01",
+      "date_precision": "day",
+      "passage": "I think we need to be moving away from an economy that’s based on fossil fuels, that’s the way of the past and we need to be moving toward the future.",
+      "note": "Quoted in a March 2022 news story from a 2020 video interview with Georgia Conservation Voters, answering a question on carbon tax legislation. He says the economy should move away from fossil fuels; it is about the economy as a whole, not about drilling or mining directly.",
+      "subjects": [
+        "moving to clean energy",
+        "moving away from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:21.438Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -539,6 +711,36 @@
       ],
       "found": 5,
       "at": "2026-12-03T00:29:24.657Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum processing",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "2024 bipartisan border bill",
+        "stopping asylum claims at the border",
+        "legal pathways",
+        "border security funding"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Raphael Warnock\" asylum: returned his Senate site pages and news; led to the asylum-processing line in his January 2025 statement",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: no statement of his own on it; only opposition-party attack pages claiming votes, not verified, not saved",
+        "search 3 Title 42 border: found April 2022 news stories quoting a statement from his office opposing the end of Title 42 at that time",
+        "search 4 border bill asylum 2024: found his Senate press releases on the February and May 2024 votes to open debate on the bipartisan border bill, and the Congressional Record",
+        "search 5 immigration issues border: found his Senate press releases on the June 2024 executive order, the March 2024 letter, and the January 2025 letter",
+        "search 6 official site only, asylum border: returned the same Senate press releases",
+        "his official Senate site (read: press releases of 2021, 2024, 2025, 2026)",
+        "https://www.foxnews.com/politics/georgia-sen-warnock-vulnerable-democrats-oppose-ending-title-42-border (read)",
+        "blocked: https://www.ajc.com/politics/politics-blog/the-jolt-immigrant-groups-unhappy-with-warnock-criticism-of-new-border-policy/A4R3Q3N62VHPZBHWTCYYKNYD3Q/ (page text scrambled, not copied)",
+        "blocked: https://dailycaller.com/2022/04/07/vulnerable-senate-democrat-opposes-ending-title-42/ (bot check)",
+        "not reviewed: congress.gov roll-call pages, Ballotpedia, and the Congressional Record pages (leads only; official-site releases used for the votes)"
+      ],
+      "found": 8,
+      "at": "2026-12-22T23:30:19.376Z",
       "by": "source-collector"
     },
     {

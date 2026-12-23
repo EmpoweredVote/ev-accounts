@@ -985,6 +985,99 @@
       }
     },
     {
+      "id": "896f2dc2a748c517ce2b3c13e992bed3a90e740c3c095f59c01e63b97a42b588",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-05-28",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-05-28): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "842eac658a38fd193c00ee609d3ddb643e55974a9186ad36d5f62e4330fc3d63",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-homeland-republicans-president-biden-stop-ignoring-border-crisis",
+      "date": "2021-10-06",
+      "date_precision": "day",
+      "passage": "Mr. President, it is time to admit that the Trump Administration’s border policies such as deploying the border wall and MPP worked.",
+      "note": "From a letter to the President signed by Garbarino and other members of the House homeland security committee, posted on his official site. It says the earlier border wall and the Migrant Protection Protocols (waiting in Mexico) worked and the border is neither closed nor secure.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:52.757Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9306d783426d51f1a21b2e7712a8222c226f9f61c8cae2e70893a7af7677cc8c",
+      "kind": "own-words",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "We urge you to reverse course and keep Title 42 in place.",
+      "note": "A letter to the President signed by Garbarino among other members. It opposes ending the Title 42 expulsion authority and says the administration dismantled the Migrant Protections Protocols (MPP), leaving Title 42 as the only means left to deter illegal immigration.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:52.757Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a513809c992e6deda01afff35aa1aa969bd7ed3c8ad9b7d94c10a0c04d206c0f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage",
+      "note": "Voted yea on passage of H.R. 2, Secure the Border Act of 2023. Its text adds a safe third country asylum bar (Sec. 101), a harder credible fear standard in the first asylum interview (Sec. 102), and bars funds for processing people who arrive between ports of entry.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum bar for third country",
+        "asylum bar for crossing between crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:52.757Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "3035e54724d622f198b13dc62dcf21badaf2db7edb6fa11207a230a07b209d47",
       "kind": "own-words",
       "url": "https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
@@ -1109,6 +1202,35 @@
       ],
       "found": 3,
       "at": "2026-12-03T00:46:01.385Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for third country",
+        "Title 42 expulsions",
+        "border wall",
+        "unaccompanied minors vetting"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 (name + asylum): returned only his unaccompanied-minors vetting press release and unrelated asylum pages; no asylum statement by him",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned a 2021 House hearing roster listing him as a member; no statement of his own",
+        "search 3 (Title 42 border): returned his border-security issue page and a 2022 letter to the President that he signed",
+        "search 4 (border bill asylum 2024): returned House floor records and Senate border-bill pages; no 2024 asylum bill of his own found",
+        "search 5 (immigration issues border): returned his press releases and the House homeland security committee site, covering migrant relocation, minors vetting and 2026 border funding; nothing on who may ask for asylum",
+        "search 6 (site: his official site, asylum border): returned his border-security issue page and committee hearing transcripts; nothing on asylum",
+        "his official site: read the October 6, 2021 press release at https://garbarino.house.gov/media/press-releases/garbarino-homeland-republicans-president-biden-stop-ignoring-border-crisis; blocked: https://garbarino.house.gov/issues/border-security (403 to every fetch)",
+        "not reviewed: https://garbarino.house.gov/media/press-releases/garbarino-introduces-bill-increase-vetting-requirements-unaccompanied-minors (lead only, allowance used on closer sources)",
+        "House Clerk roll calls for the 2023 border bill (H.R. 2); bill text of H.R. 2 from the repo's bill-text tool",
+        "congress.gov: not reviewed, bill record taken from the clerk roll call and the stored bill text instead",
+        "Ballotpedia: fetch returned an empty page, nothing read"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:33:52.757Z",
       "by": "source-collector"
     },
     {

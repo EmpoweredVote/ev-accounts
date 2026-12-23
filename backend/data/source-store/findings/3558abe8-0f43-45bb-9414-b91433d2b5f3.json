@@ -508,9 +508,171 @@
           "sha256": "031df01f4c203eb728cd52527abbfa2fac049075b1637a088109d66421ccde34"
         }
       }
+    },
+    {
+      "id": "c3ada1109f48b754b5ba62d16c81b9222f77ca37600bf55f42f0772ecf5b618b",
+      "kind": "own-words",
+      "url": "https://krdo.com/2024-voter-guide/2024-congressional-races/2024/09/13/jeff-crank/",
+      "date": "2024-09-13",
+      "date_precision": "day",
+      "passage": "I will work to ensure that we help build Trump’s wall on the southern border, increase technology, hire more border patrol agents, and hold the Biden/Harris administration accountable for their disastrous border policy.",
+      "note": "Candidate questionnaire answer on immigration. He names a wall, technology and more border agents as his approach. He does not mention asylum terms. Nearby text says the prior policy told people that if they came they would be allowed in.",
+      "subjects": [
+        "border wall",
+        "more border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "235d96a6871ca1c8e5d8f99b598093bceb840b55639c45376673a618ba8a5c36",
+      "kind": "own-words",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-harsher-penalties-criminals-entering-and-reentering-us",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "A country without border security cannot have national security,” said Rep. Crank. “Through the Stop Illegal Entry Act, Congress is strengthening President Trump’s hand to protect our communities and reverse the open-border policies of the previous Administration.",
+      "note": "Statement in his name on a House vote for H.R. 3486, which sets harsher penalties for illegal entry and reentry. Nothing on asylum terms.",
+      "subjects": [
+        "penalties for illegal entry",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "14b3cd91a64955ad6b332fd71f761979569b5b6267c547a4bb95361aec66463b",
+      "kind": "own-words",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-fully-fund-ice-and-border-patrol",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "After four years of chaos at the southern border under the Biden-Harris administration, President Trump and Republicans have delivered the most secure border in modern history, with illegal crossings plummeting to record lows,",
+      "note": "Statement in his name on a vote to fund ICE and CBP through 2029. He praises the drop in illegal crossings. Nothing on asylum terms.",
+      "subjects": [
+        "border agents funding",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ea7001109dbb9c065e6bc932826f13046a1c8d6fd11303cb1faef9dca63e918",
+      "kind": "record",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-harsher-penalties-criminals-entering-and-reentering-us",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "yea",
+      "motion": "passage of H.R. 3486, Stop Illegal Entry Act of 2025",
+      "note": "His office says he voted in favor. The bill strengthens law against illegal entry and reentry and gives officials more tools to prosecute people who entered illegally.",
+      "subjects": [
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0fc008c7274ae9ac89dcaa55bd11ba8e7d2a82fdfcd345df1a0b660a1928ceca",
+      "kind": "record",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-fully-fund-ice-and-border-patrol",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "S. 2, Secure America Act, funding ICE and CBP through September 30, 2029",
+      "note": "His office says he voted in favor of $69.5 billion to fund ICE and CBP through 2029.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d21e05216ce3d3e24d65a46ba538373932903751cc22f31041c3c5c082b7c836",
+      "kind": "record",
+      "url": "https://crank.house.gov/media/press-releases/rep-crank-votes-bolster-national-security-and-border-protection",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Homeland Security Appropriations Act, 2026",
+      "note": "His office says he voted in favor. The release's summary says the bill eliminates funding for border management activities that encouraged more aliens to cross illegally, and partners with local police on immigration enforcement.",
+      "subjects": [
+        "border management funding",
+        "immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:23.924Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at the border",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall",
+        "border agents",
+        "funding for immigration enforcement"
+      ],
+      "places": [
+        "On the Record (1 House floor day, 2026-11-17): only a speech on a minerals mapping bill, nothing on the subject",
+        "search 1 \"Jeff Crank\" asylum: returned only pages about psychiatric asylums, nothing about him",
+        "search 2 \"Jeff Crank\" Remain in Mexico / Migrant Protection Protocols: returned general policy pages, none naming him",
+        "search 3 \"Jeff Crank\" Title 42 border: returned other members' pages and news, none naming him",
+        "search 4 \"Jeff Crank\" border bill asylum 2024: returned Congressional Record and Senate bill analyses, none naming him",
+        "search 5 \"Jeff Crank\" immigration issues border: returned his own press releases (read four) and a podcast page",
+        "search 6 site:crank.house.gov asylum border: returned no pages from his site; his issues page lists no immigration or border topic (immigration issue URLs return 404) and the press-release list shows no asylum release",
+        "official site https://crank.house.gov press releases and issues page: read; nothing on who may ask for asylum",
+        "congress.gov sponsorship: only US-HR-273-2025 cosponsorship, already on file; saved bill text for it was not re-collected",
+        "Ballotpedia https://ballotpedia.org/Jeff_Crank: fetch returned no usable content; not reviewed",
+        "not reviewed: https://justthenews.com/podcasts/john-solomon-reports/congressman-jeff-crank-discusses-john-solomon-importance-enforcing (audio; page has only a short summary)",
+        "blocked: https://www.cpr.org/2024/10/14/vg-2024-5th-congressional-district-jeff-crank/ (403)",
+        "blocked: https://www.cpr.org/2024/06/03/vg-2024-colorado-primary-elections-congressional-district-5-candidate-jeff-crank/ (no text returned)",
+        "https://krdo.com 2024 voter guide: read his own questionnaire answer on immigration",
+        "Colorado Politics Q&A and Colorado Newsline profile: read, nothing on border or asylum in the page text"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:32:23.924Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

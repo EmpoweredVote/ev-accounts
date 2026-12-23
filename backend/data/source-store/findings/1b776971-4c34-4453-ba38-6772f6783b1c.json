@@ -1641,6 +1641,59 @@
       }
     },
     {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "54283c4af18069a2ec9a485e530e67e8c551a1927efba42aadd44cffeafef30e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9470",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9470-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-12-08",
+      "note": "co sponsor of US-HR-9470-2022 (cosponsor 2022-12-08): HR 9470 (117th Congress): American SAFER Act of 2022.",
+      "subjects": [
+        "Makes wider fast-track removal mandatory for the covered group",
+        "Applies fast-track removal wherever a person is found"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr9470ih.xml",
+          "sha256": "a0f33a2f042656a4b763d2772b5b91c0dcf1e97db400cb17d9cb65fd0fa8fcff"
+        }
+      }
+    },
+    {
       "id": "e682f3823991c17d1a562562fb800ed3df7d05b658b5b0ac4ad60ebdbfd50ea7",
       "kind": "own-words",
       "url": "https://mast.house.gov/2018/1/mast-statement-on-interior-department-oil-drilling-plan",
@@ -1748,32 +1801,6 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T22:00:19.325Z",
         "method": "webfetch"
-      }
-    },
-    {
-      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6056-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-11-19",
-      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
-          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
-        }
       }
     },
     {

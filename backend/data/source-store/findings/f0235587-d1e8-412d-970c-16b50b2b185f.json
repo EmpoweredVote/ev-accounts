@@ -510,6 +510,41 @@
       "by": "source-collector"
     },
     {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "search 1 '\"Herbert Conaway\" asylum': returned only unrelated pages about psychiatric asylums; nothing on him",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned only general policy pages; nothing on him",
+        "search 3 'Title 42 border': returned only general policy pages and floor records; nothing on him",
+        "search 4 'border bill asylum 2024': returned only 2024 border bill coverage; nothing on him",
+        "search 5 'immigration issues border': returned other members' issue pages and a different person with a similar surname; nothing on him",
+        "search 6 'site:conaway.house.gov asylum border': returned no pages from his site; nothing on him",
+        "the member's official site https://conaway.house.gov/ (home page read via fetch tool summary; no immigration or border issue page, issue pages are economy, education, energy, health, veterans)",
+        "the member's official press release list https://conaway.house.gov/media/press-releases (read raw: December 2026 releases on ICE conduct toward a citizen in Cinnaminson and a Delaney Hall visit statement; none mention asylum, border policy, or who may ask for asylum, so not saved)",
+        "https://conaway.house.gov/media/press-releases/congressman-herb-conaway-jr-md-statement-visiting-delaney-hall-protests (read raw; no asylum wording)",
+        "https://conaway.house.gov/search?q=asylum blocked: 403",
+        "Wikipedia page for Herb Conaway (office confirmed as US House member for NJ-3; nothing on asylum or border; last part of page not read)",
+        "https://ballotpedia.org/Herb_Conaway not reviewed: fetch returned empty",
+        "congress.gov not separately opened; the one sponsorship on file, H.R. 6397 Dignity for Detained Immigrants Act, was checked via the saved bill text (about detention conditions, already on file, not collected again)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.992Z",
+      "by": "source-collector"
+    },
+    {
       "topic_key": "2020-election",
       "season": 3,
       "subjects": [

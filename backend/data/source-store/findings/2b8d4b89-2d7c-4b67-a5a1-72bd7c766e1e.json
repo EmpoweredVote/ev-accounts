@@ -987,6 +987,32 @@
       }
     },
     {
+      "id": "74892188534a248254677a7d0b3d4465a509e3071a1829e91dfaf81b55aea1ca",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1312",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1312-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-S-1312-2023 (cosponsor 2023-04-26): S 1312 (118th Congress): Securing our Border Act.",
+      "subjects": [
+        "Requires people arriving from a neighboring country to be sent back there or to a safe third country while their case is decided, or else detained"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1312is.xml",
+          "sha256": "b7690ba99952e803e7b003f5e7316967279ebfbe9a14853277e8a610ed0fa1cb"
+        }
+      }
+    },
+    {
       "id": "80166973e867d6f7fbc1f0c073b148b603534ef799b2772572d7da93269e356c",
       "kind": "own-words",
       "url": "https://www.lankford.senate.gov/?p=4110",

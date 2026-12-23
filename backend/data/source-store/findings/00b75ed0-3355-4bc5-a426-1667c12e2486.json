@@ -1445,6 +1445,32 @@
   ],
   "searches": [
     {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 border pause",
+        "border bill asylum"
+      ],
+      "places": [
+        "status: lost the 2026-08-11 primary",
+        "lost the 2026-08-11 primary for U.S. Senate in Minnesota (not on the November ballot): https://news.ballotpedia.org/2026/08/13/peggy-flanagan-d-defeated-angie-craig-d-and-four-other-candidates-in-the-democratic-primary-for-u-s-senate-in-minnesota-on-august-11-2026/",
+        "On the Record (0 appearances, no meetings on file)",
+        "search 1 '\"Angie Craig\" asylum': returned 2026 news on a detained constituent's release request and her regret over the Laken Riley Act vote; not opened because the scope check ended the search",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming her",
+        "search 3 Title 42 border: returned her April 2022 cosponsorship release (already on file as US-HR-7458-2022) and 2023-2024 border press releases; not opened",
+        "search 4 border bill asylum 2024: returned 2024 press releases on a bipartisan border bill; not opened",
+        "search 5 immigration issues border: returned her official-site releases and 2026 news; not opened",
+        "search 6 official site only (site: operator): returned no pages from her own site, only unrelated government documents",
+        "her official site press release pages were fetched but returned only page navigation text, not the release text",
+        "stopped after the status check: she lost the primary, so no findings were collected"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:18.989Z",
+      "by": "source-collector"
+    },
+    {
       "topic_key": "2020-election",
       "season": 3,
       "subjects": [

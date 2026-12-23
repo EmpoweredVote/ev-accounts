@@ -449,6 +449,69 @@
       }
     },
     {
+      "id": "33fbe5c4307660d99974abcd2ac9c8beb9b2ca43becc74e44ea8556ecad7a8ea",
+      "kind": "own-words",
+      "url": "https://goodlander.house.gov/media/press-releases/representative-goodlander-statement-on-laken-riley-act/",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "In voting for the Laken Riley Act, I want to be clear: this bill is not the comprehensive border security and immigration reform bill that the American people deserve. I will keep working with anyone who will work with me – Republicans and Democrats alike – to deliver on legislation that will update and properly fund our outdated and underfunded immigration system.",
+      "note": "Statement from her office on her vote for the Laken Riley Act. She says the bill falls short of full border security and immigration reform and calls for updating and funding the immigration system. No mention of asylum terms.",
+      "subjects": [
+        "border security and immigration reform in general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.302Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4586d4132bd1d62f1e84d50d34a7924700d91e9fc40963856c3b8aff8ed847ed",
+      "kind": "own-words",
+      "url": "https://goodlander.house.gov/media/press-releases/representative-goodlander-statement-on-laken-riley-act/",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "America is a nation of immigrants, and I am committed to fighting for legislative reforms that treat immigrants with dignity, secure our borders, provide an earned pathway to citizenship, and stop the flow of fentanyl and other dangerous drugs that are fueling overdose deaths in communities across New Hampshire.",
+      "note": "General statement of her immigration goals: dignified treatment, secure borders, an earned path to citizenship, and stopping drug flow. Nothing specific on who may ask for asylum.",
+      "subjects": [
+        "border security and immigration reform in general",
+        "general support for immigrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.302Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fd355748429ec00882aa7c694805083527fd9c36c34606ed936667ab49656759",
+      "kind": "record",
+      "url": "https://goodlander.house.gov/media/press-releases/representative-goodlander-statement-on-laken-riley-act/",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-29-2025",
+      "act": "yea",
+      "motion": "Passage of the Laken Riley Act",
+      "note": "Her office says she voted in favor of the Laken Riley Act. The bill concerns detention and removal of certain people accused of theft-type crimes who are in the country without status; it is not an asylum bill. Saved as the closest border and immigration vote found.",
+      "subjects": [
+        "border security and immigration reform in general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.302Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "71865fc367b13cd92f98dcb118a2c3c2ae035a9ed39f76e126310e42b58ca9ed",
       "kind": "record",
       "url": "https://clerk.house.gov/evs/2025/roll145.xml",
@@ -558,6 +621,36 @@
       ],
       "found": 1,
       "at": "2026-12-03T00:26:44.787Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "border security and immigration reform in general",
+        "border enforcement funding"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + asylum): returned only pages about psychiatric asylums, nothing about this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): general policy pages, none mention this person",
+        "search 3 (name + Title 42 border): pages about a different New Hampshire senator with a similar first name, none about this person",
+        "search 4 (name + border bill asylum 2024): pages on the 2024 Senate border bill, none mention this person (she took office in January 2025)",
+        "search 5 (name + immigration issues border): returned her official site pages on ICE oversight, the Laken Riley Act vote and related letters; read the Laken Riley statement, the ICE funding vote release and a local news story quoting her",
+        "search 6 (site: her official site, asylum border): the site: operator returned nothing from her site; I searched her site's own search box for asylum and border instead, which gave only the ICE news story and unrelated funding releases",
+        "her official site: read the Laken Riley Act statement, the FY2026 homeland security funding vote release, and the Caledonian Record story posted there; no asylum-specific page found (the issues/immigration page returned 404)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Maggie_Goodlander (fetch returned empty content)",
+        "blocked: https://www.congress.gov/member/maggie-goodlander/G000604 (403)",
+        "Sponsorship on file already: US-HJRES-215-2026, not collected again",
+        "campaign site: not separately found; official site used"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.302Z",
       "by": "source-collector"
     },
     {

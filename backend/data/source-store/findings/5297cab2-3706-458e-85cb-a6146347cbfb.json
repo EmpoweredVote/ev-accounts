@@ -1218,6 +1218,59 @@
       }
     },
     {
+      "id": "7ef711477bdcfd9b569ab3af823f4a453a118629497194bf338ff4af74a0795a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/871",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-871-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-06",
+      "note": "co sponsor of US-HR-871-2025 (cosponsor 2025-02-06): HR 871 (119th Congress): RULES Act.",
+      "subjects": [
+        "Allows asylum applications only at ports of entry",
+        "Shuts out people who entered without inspection or overstayed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr871ih.xml",
+          "sha256": "51527dedfee192640540e20c2720478963ca09a448ef8ca151dc08efdb1e1cc9"
+        }
+      }
+    },
+    {
+      "id": "386f18f9b6588ed21ecef2ad4667022012037a2f708434685652fcc7b42e6a79",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/190",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-190-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-03",
+      "note": "co sponsor of US-HR-190-2025 (cosponsor 2025-01-03): HR 190 (119th Congress): SEND THEM BACK Act of 2025.",
+      "subjects": [
+        "Fast-track removal of people who entered illegally since January 20, 2021, even if they seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr190ih.xml",
+          "sha256": "ac075d5161fb747898a6a58a781d0aec5850251f167846793001a3344ef62226"
+        }
+      }
+    },
+    {
       "id": "69a69e0c10f25bb26c72904eed57fde0b1fb41e8c42cfc64fcabd6a7204951df",
       "kind": "own-words",
       "url": "https://www.kjrh.com/news/local-news/brecheen-gives-views-on-data-centers-smelter-election-denial-in-mcalester",

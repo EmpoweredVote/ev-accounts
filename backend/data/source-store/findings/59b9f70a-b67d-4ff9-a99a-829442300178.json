@@ -611,9 +611,169 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "b3907170f3674882c687f524b711766c47b1652a1f9437f8c21f97c0b29c6d0c",
+      "kind": "own-words",
+      "url": "https://davemin.com/issues/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Those seeking asylum on valid grounds should have protections against deportation.",
+      "note": "From his campaign immigration page, which is undated; it mentions the reassignment of the DHS secretary, so it was written in 2026. He says people seeking asylum on valid grounds should be protected from deportation. He does not say whether a judge or an officer should decide, or on what terms.",
+      "subjects": [
+        "general support for the right to asylum",
+        "protection from deportation for valid asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.350Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d709571e93564ebbaa597ae2420fedc828b3f5e4e0ca48b5c451143d8202631",
+      "kind": "own-words",
+      "url": "https://davemin.com/issues/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We are long overdue for comprehensive immigration reform that is fair and humane but also emphasizes border security and preventing people from illegally entering this country.",
+      "note": "From the same campaign page. He calls for broad immigration reform that is humane and also stresses border security and keeping people from entering illegally. No asylum-specific terms are given.",
+      "subjects": [
+        "border security",
+        "comprehensive immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.350Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f1427a22c3238558bb8a2e1b4060767563d80aedb06589ed19418d5dc818ccf5",
+      "kind": "own-words",
+      "url": "https://min.house.gov/media/press-releases/statement-rep-dave-min-votes-against-bill-hamper-local-law-enforcement-and",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "While I am an ardent advocate for strong border security, H.R. 3486 will make it harder for local law enforcement to keep our communities safe from violent crimes while also greatly expanding the potential ability of ICE to assault and violate the basic rights of millions of Americans, including citizens and permanent residents, based on their perceived race or ethnicity.",
+      "note": "Statement issued in his name on voting no on H.R. 3486, a bill on local police and ICE powers. He says he backs strong border security. The statement does not mention asylum.",
+      "subjects": [
+        "border security",
+        "interior immigration enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.350Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d9b4545e29f576386dbaa6e5b506af0e93b6939264ee4c2f878df6f2c38bae65",
+      "kind": "own-words",
+      "url": "https://min.house.gov/media/press-releases/icymi-orange-county-register-rep-dave-min-trumps-lawless-dhs-tearing-america",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "passage": "I support strong border controls but what ICE is doing in our cities and communities right now is un-American and unconscionable.",
+      "note": "From his op-ed in a regional newspaper, posted on his House site. He supports strong border controls and objects to how interior immigration enforcement is being carried out. In the same piece he lists deporting asylum seekers in violation of a court order as an example of unlawful conduct by DHS.",
+      "subjects": [
+        "border security",
+        "deporting asylum seekers against a court order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.350Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f5e113eb74178433a1cdaf67284523ac281290f1db1631d343795493c9bb8911",
+      "kind": "own-words",
+      "url": "https://min.house.gov/media/press-releases/icymi-orange-county-register-rep-dave-min-trumps-lawless-dhs-tearing-america",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "passage": "Whether it was DHS illegally deporting asylum seekers in direct violation of a court order, deporting citizens (including children), or the memorandum instructing ICE agents to illegally break into people's homes without a warrant, it is clear the Trump administration believes they are above the law.",
+      "note": "He names the deportation of asylum seekers in defiance of a court order as unlawful conduct by DHS.",
+      "subjects": [
+        "deporting asylum seekers against a court order",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.350Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "57ec73216dc5a4594054e66f06a8dd779ea996599b2aadc0d595588545c524b1",
+      "kind": "record",
+      "url": "https://min.house.gov/media/press-releases/statement-rep-dave-min-votes-against-bill-hamper-local-law-enforcement-and",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "nay",
+      "note": "Voted no on H.R. 3486, a bill widening ICE authority and the immigration-related duties of local police. It is not an asylum bill; it is the nearest recorded House vote on immigration enforcement found.",
+      "subjects": [
+        "interior immigration enforcement",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.350Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "general support for the right to asylum",
+        "strong border security"
+      ],
+      "places": [
+        "On the Record: no meetings on file for this person (0 appearances)",
+        "search 1, \"Dave Min\" asylum: returned his House-site press releases on immigration-enforcement oversight and an unrelated person; no asylum policy statement beyond the pages saved here",
+        "search 2, Remain in Mexico / Migrant Protection Protocols: nothing on him; only general policy pages",
+        "search 3, Title 42 border: nothing on him; only other members and general pages",
+        "search 4, border bill asylum 2024: nothing on him (he took office in January 2025, so no 2024 House votes); only general coverage of the 2024 Senate border bill",
+        "search 5, immigration issues border: returned his House-site releases and op-eds on ICE conduct and the H.R. 3486 vote; read two of them and the campaign immigration page",
+        "search 6, site:min.house.gov asylum border: the site operator returned no pages from his site, only other congressional documents; his site search page returned access denied (blocked: https://min.house.gov/search?search_api_fulltext=asylum)",
+        "official House site: read the issues index (no immigration topic page; the immigration URL was not found), the 2025-09-11 H.R. 3486 statement, the 2025-07-21 op-ed release and the 2026-02-02 op-ed release",
+        "campaign site https://davemin.com/issues/immigration: read in full",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Dave_Min (the fetch returned nothing; a search snippet shows its 2026 general-election entry is out of date)",
+        "ontheissues.org: read as a lead only; it lists only a 2023 state bill on probation searches and ICE, nothing on asylum",
+        "congress.gov sponsorship lists: not reviewed: https://www.congress.gov (not opened; no asylum bill of his turned up in any search)",
+        "scope check: a news election-results page shows him winning the 2026 general election in CA-47 and he is a sitting member"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:30:19.350Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

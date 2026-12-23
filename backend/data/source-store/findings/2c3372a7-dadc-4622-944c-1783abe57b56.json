@@ -1231,6 +1231,58 @@
       }
     },
     {
+      "id": "0254f6cda36fd4f28afed63dbf682c158ba51808b2a97e4686fbdc649db9c99a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3036",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3036-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-07",
+      "note": "co sponsor of US-S-3036-2018 (cosponsor 2018-06-07): S 3036 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating children from parents near the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3036is.xml",
+          "sha256": "b14f1e8424c79e059cbd3df1b68428b1f643fcf336114b4ae6d9cec62cdf3416"
+        }
+      }
+    },
+    {
+      "id": "8dcbf5f22a6de981834d19fb513bbc9706dff5e70fcb0f5810d585ae0c595262",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1600",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1600-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-05-15",
+      "note": "prime sponsor of US-S-1600-2023 (introduced 2023-05-15): S 1600 (118th Congress): Border Management, Security, and Assistance Act of 2023.",
+      "subjects": [
+        "Requires work permits for released people with pending asylum claims or proceedings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1600is.xml",
+          "sha256": "4dfd16e51104e68caa6b029f9f8b6342c4077c633de852acb5bbc54d44882c3a"
+        }
+      }
+    },
+    {
       "id": "20dc11b2e55cd023bbb8e084a8bc087afefcaa569d5037ad4dc43be0cb7e5224",
       "kind": "own-words",
       "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-speaks-on-senate-floor-about-violence-at-the-us-capitol-and-2020-election-certification",

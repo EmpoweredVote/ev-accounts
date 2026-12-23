@@ -935,6 +935,48 @@
       }
     },
     {
+      "id": "f305b16793479d3a3ef355c0fbff88f049b864da15f3c46c221dbbe72fbf1934",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2024/01/31/dem-rep-moskowitz-biden-dems-were-late-and-slow-to-act-on-border-but-we-want-to-act-now/",
+      "date": "2024-01-31",
+      "date_precision": "day",
+      "passage": "Look, I’ll give Republicans credit for a second. They have been highlighting the border for a long time, and we were late to start addressing it. But now that we want to address it, now that we want to lower the amount of fentanyl coming in, now that we want to deal with nondocumented folks, now that we want to deal with supposed terrorists potentially coming into the country, now, the Republicans, controlled by one man, are saying, no, no, no, we need this for the next ten months, we need more of it, in fact, for the next ten months, so that we can use it in an election.",
+      "note": "Speaking on a cable news show (quoted by a clip site), he backs acting now on a negotiated border deal. He names drugs, undocumented people and security threats as reasons. He does not mention asylum terms.",
+      "subjects": [
+        "general border enforcement",
+        "support for a border deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.159Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1d89865141d6ad77559ca5e48c6f2c9dad2fdcb5a97b3c4907ceb28548912552",
+      "kind": "own-words",
+      "url": "https://dailycaller.com/2024/02/28/where-democrats-fox-news-host-sandra-smith-cuts-off-democrat-rep-jared-moskowitz-voicing-concern-over-border-crisis/",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "passage": "“We gotta be proactive. We’ve gotta fix the issues at the border —”",
+      "note": "Quoted in a news story about a cable interview. He says action on the border is needed. The same story reports he said a bipartisan solution is needed. No asylum terms.",
+      "subjects": [
+        "general border enforcement",
+        "support for a border deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.159Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "a119b3eb9dae4a5ca3a6e132ba690e73292bd4f940b78d5961ad0b198df3f62c",
       "kind": "own-words",
       "url": "https://www.rawstory.com/joe-budd-florida",
@@ -976,6 +1018,36 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims or closing the border",
+        "border security bill",
+        "general border enforcement"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): nothing on his asylum position; only an unrelated remark using the word 'asylums'",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming him in the results; an extra search found a news report that he was open to parts of Remain in Mexico, but that outlet is blocked: https://floridianpress.com/2024/03/house-democrats-open-to-shutting-down-border-to-fix-immigration-crisis/ (403), so no quote saved",
+        "search 3 (name + Title 42 border): one Floridian Press story, blocked: https://floridianpress.com/2024/02/moskowitz-broder-crisis-why-people-hate-washington/ (403); no Title 42 position found",
+        "search 4 (name + border bill asylum 2024): only a roll-call name list in the Congressional Record, no position; no asylum statement found",
+        "search 5 (name + immigration issues border): led to news interviews (cited) and his House site; most Floridian Press, Mediaite, inkl and The Hill links blocked (403)",
+        "search 6 (official site only, asylum border): no pages from his own site returned; read https://moskowitz.house.gov/posts/moskowitz-responds-to-supreme-court-decision-on-haitian-tps (Haitian TPS only, not asylum, not saved) and https://moskowitz.house.gov/issues (no asylum text)",
+        "congress.gov / House Clerk roll call for H.R. 2 (2023): blocked: https://clerk.house.gov/evs/2023/roll209 (503); Congressional Record pages did not show his vote, so no vote recorded",
+        "bill text: H.R. 3599 (2023) fetched via the bill-text command; already on file, not collected again",
+        "House hearing records (govinfo Nov 2023 border hearing, Apr 2024 Oversight transcript): he appears only on member rosters, nothing he said",
+        "Ballotpedia and other URL-pattern pages: not reviewed (allowance used on the above)",
+        "video not reviewed: https://www.foxnews.com/video/6344585245112"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.159Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

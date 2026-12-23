@@ -1459,6 +1459,105 @@
       }
     },
     {
+      "id": "8bf9bda20b8c904672da6a391249ca9a847ce3df18a7681fd0ed3380aa6543fd",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act (Roll Call 209)",
+      "note": "Voted yea on House passage of H.R. 2, the Secure the Border Act, a bill that among other things narrows who can qualify for or apply for asylum; vote was 219 to 213.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stricter asylum rules",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1913d9649eb5bc15a51e252530d52b77cb014de3c6a812322102e16d6e46531c",
+      "kind": "own-words",
+      "url": "https://hill.house.gov/media-center/press-releases/hill-statement-visit-southwest-border",
+      "date": "2016-05-24",
+      "date_precision": "day",
+      "passage": "As I have said since my visit to Laredo, TX, last spring, a wall is a useful tool in regaining control of what is occurring in populated areas on our border, but we need a more comprehensive approach that utilizes all technologies and manpower at our disposal to provide us with the maximum amount of security along the length of the diverse topography and demography of the entire border.",
+      "note": "Statement from his official site after a border visit: says a wall helps in populated areas but wants a broader mix of technology and personnel. Nothing on asylum terms; saved because nothing closer was found.",
+      "subjects": [
+        "border wall",
+        "border agents and technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31b3142bc2c0dfc08ec39dc7c14fc2c3e814e2939f6ef01bc22dd23d47c70cb3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2016-07-11",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2016-07-11): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
+    },
+    {
+      "id": "7f462097b305b6fb63ff8ba0ce7720e46787c5e9fc1cf13ce2cfd6e096a4861a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-06",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2022-04-06): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "eda70d7a668ce2c8d51d8e503ec3f9a255d2b2e2f51fc92e484115a0c6183983",
       "kind": "own-words",
       "url": "https://crawford.house.gov/media/in-the-news/3-state-delegates-in-dc-accept-vote-of-electors",
@@ -1480,6 +1579,38 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "border wall",
+        "border agents and technology",
+        "Secure the Border Act asylum provisions"
+      ],
+      "places": [
+        "search 1 \"French Hill\" asylum: returned only the French Azilum settlement and a Jerusalem neighborhood, nothing on this person",
+        "search 2 \"French Hill\" Remain in Mexico / Migrant Protection Protocols: general policy pages and hearings, nothing tying him to it",
+        "search 3 \"French Hill\" Title 42 border: general Title 42 coverage, nothing naming him",
+        "search 4 \"French Hill\" border bill asylum 2024: led to his May 2023 statement on H.R. 2 (publicnow page behind a bot check, not readable) and nothing from 2024 naming him",
+        "search 5 \"French Hill\" immigration issues border: found his 2016 border-visit release on his official site (read), a 2018 newspaper piece and a Vote Smart list (404 when fetched)",
+        "search 6 site: his official site asylum border: search engine returned no pages from his site, only other members' pages",
+        "On the Record (1 meeting, House floor 2026-11-17): one-minute tributes only, nothing on the subject",
+        "his official site https://hill.house.gov: read the 2016 border-visit release; press-release list read, latest items off-subject; site search blocked: https://hill.house.gov/search?q=asylum; guessed issue pages returned 404",
+        "blocked: https://ballotpedia.org/French_Hill (returned an empty shell page)",
+        "blocked: https://www.publicnow.com/view/8E5B7FBF183A022B27CF795D44F66A1AFEE8C4A0?1683845130 (bot check) - his May 2023 H.R. 2 statement not readable",
+        "Washington Examiner op-ed by him, 2022-06-01 (https://www.washingtonexaminer.com/?p=2878729): only the opening paragraph was readable, on the southwest border generally, nothing on who may ask for asylum",
+        "House Clerk roll call 209 (https://clerk.house.gov/Votes/2023209): read his vote on H.R. 2",
+        "congress.gov not separately searched beyond the already-on-file H.R. 586 cosponsorship; allowance of 10 searches used"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:20.077Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

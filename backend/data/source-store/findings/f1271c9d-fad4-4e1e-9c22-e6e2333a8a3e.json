@@ -741,6 +741,257 @@
       }
     },
     {
+      "id": "03a661f05e271621838b2a301d8e6ef2827ecc3946756d9bedab1f6ff6cbf7de",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/425",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-425-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-16",
+      "note": "co sponsor of US-S-425-2023 (cosponsor 2023-02-16): S 425 (118th Congress): Secure and Protect Act of 2023.",
+      "subjects": [
+        "Allows asylum applications only from people who entered through a designated port of entry",
+        "Raises the credible fear screening standard to more likely than not",
+        "Makes nationals or residents of Central American countries with a refugee processing center ineligible for asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s425is.xml",
+          "sha256": "5976272192517c56957fb37bc92a1aeda40cb4495b9db276bf382fa0b3b7466a"
+        }
+      }
+    },
+    {
+      "id": "dba6c2037b040d3c820d5462077893c02356513bff38444c399ee650a0074dd1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1473",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1473-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-04",
+      "note": "co sponsor of US-S-1473-2023 (cosponsor 2023-05-04): S 1473 (118th Congress): A bill to authorize the immediate expulsion of inadmissible aliens attempting to enter the United States by fraud or without a necessary entry document, and for other purposes.",
+      "subjects": [
+        "For two years, expels people arriving at the Mexico border by fraud or without entry documents, with no hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s1473is.xml",
+          "sha256": "f01820fc07f3cea91d7c272e54b80c8c7600bb0dcd79c23259414aeba289ca3c"
+        }
+      }
+    },
+    {
+      "id": "e0520b3051af3b1a9c8f6b7d9ab4cda0a2005a352d995752a251d574eba384b7",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2022/5/tillis-introduces-resolution-to-repeal-biden-administration-policy-upending-asylum-process",
+      "date": "2022-05-05",
+      "date_precision": "day",
+      "passage": "“We have to have order at our border and upending the asylum process would only encourage more illegal immigration, making our nation less safe. I am proud to work with my colleagues to repeal this reckless and irresponsible decision by the",
+      "note": "Quoted in his release introducing a Congressional Review Act resolution against a rule letting asylum officers, not immigration judges, decide asylum claims; the release says the rule would also end detention while a claim is pending. Passage is cut off at the page's link text.",
+      "subjects": [
+        "asylum decided by officers instead of judges",
+        "detention during asylum case"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "356a636b26bb602e13ed8f4a6afdf9c5aad120a556a79417e1f711b2cfcbce7b",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2022/7/tillis-colleagues-lead-bill-to-end-asylum-abuse-and-punish-illegal-immigrants-who-fail-to-show-up-for-immigration-court",
+      "date": "2022-07-28",
+      "date_precision": "day",
+      "passage": "The surge of crossings at our southern border is driven by the belief by illegal immigrants that they will be able to apply for asylum, abscond from their court hearings, and live in the United States consequence free.",
+      "note": "Text of a release in his name on his Asylum Accountability Act, which would permanently bar anyone who misses an immigration court hearing from asylum or other benefits.",
+      "subjects": [
+        "asylum abuse",
+        "penalty for missing asylum hearing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8bff5e1efb22d6b4aa3ef87b804fea93060dfd81f8e00db50889aa8befd6a5f6",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2023/3/tillis-colleagues-introduce-bill-to-combat-crisis-at-the-southern-border",
+      "date": "2023-03-10",
+      "date_precision": "day",
+      "passage": "Make the Remain in Mexico program permanent;",
+      "note": "Release on his Solving the Border Crisis Act. It lists making Remain in Mexico permanent, disapproving the rule letting asylum officers hear claims instead of judges, extending Title 42, resuming wall construction and minimum agent staffing.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum decided by officers instead of judges",
+        "Title 42 extension",
+        "border wall",
+        "agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c8fbd84509b49524460d7abe7fe794aa714433369fe6cef6a1380839852b7dfc",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2023/5/tillis-sinema-introduce-bipartisan-bill-extending-title-42-expulsion-authority-for-two-years",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "Tillis and Sinema’s bipartisan bill provides protections to ensure migrants whose return would threaten their life, freedom, or expose them to torture, and allows case-by-case exemptions for as well as migrants with acute medical needs.",
+      "note": "Release on his bill with a bipartisan co-lead for a two-year expulsion authority at the border, not tied to public health, with protection for people whose return threatens their life or freedom.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "expulsion authority",
+        "protection from return"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3931efd2825af76ba7b6ea48a957b6bbc34079797ec1805fa67f9d89c62e5f6a",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2023/9/tillis-co-sponsors-legislation-to-secure-the-border",
+      "date": "2023-09-18",
+      "date_precision": "day",
+      "passage": "Tightening asylum standards by restricting asylum to only aliens who present at ports of entry and by requiring aliens to prove they are “more likely than not” to qualify for their asylum claim.",
+      "note": "Release in his name on cosponsoring the Secure the Border Act of 2023, which limits asylum to people who present at ports of entry and raises the proof standard; also wall construction and more Border Patrol agents.",
+      "subjects": [
+        "asylum bar for crossing between crossings",
+        "stricter asylum interview",
+        "border wall",
+        "agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "633c230ac35cd1cb455ab60cf79582d4b5adb48da7528b57223dc0a701c45345",
+      "kind": "own-words",
+      "url": "https://tillis.senate.gov/2024/1/tillis-calls-on-democrats-to-get-serious-about-border-deal",
+      "date": "2024-01-11",
+      "date_precision": "day",
+      "passage": "Of course, the United States wants to be a haven for people who are suffering, fearing for their lives, suffering from oppression. But the goal of asylum is to get them immediately out of that dangerous situation, not to suddenly decide: ‘I want to go through two or three or four other jurisdictions because what I ultimately want to do is get to the United States.’ They are demeaning and devaluing the concept of asylum.",
+      "note": "Senate floor remarks in a release: he says the US should be a haven for people fleeing persecution, but criticizes people who pass through other countries before seeking asylum here.",
+      "subjects": [
+        "general support for the right to asylum",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a57959544d73454bc9c9d0356516bee69a73a78d31d977c0aefa61d6d3604799",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2024/2/tillis-statement-on-senate-border-deal",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "“I commend Senator Lankford for the hard work he put in during months of negotiations, especially on asylum and parole reform, and he secured the best deal he could with an administration that tried to put up every roadblock imaginable. With that said, I have repeatedly said it would be a mistake to send this bill to the House without the support of a majority of Republican senators, and if it didn’t have a majority, I would not support a futile procedural exercise.",
+      "note": "His statement on the 2024 Senate border and national security package. He praises the asylum and parole work, then says he will vote no, citing problematic provisions and distrust that the administration would carry it out.",
+      "subjects": [
+        "bipartisan border deal",
+        "asylum reform",
+        "vote against package"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "801236562eede5fd7274bba0c6708b37550898542039a080fa8896aa6bc9068b",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2025/1/tillis-on-president-trump-s-executive-orders-to-secure-the-southern-border",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "“President Trump’s immigration policies were effective in securing our borders and protecting American citizens during his first term. By reinstating these policies, we can regain control of our border, prevent illegal crossings, and stop dangerous drug cartels.",
+      "note": "His statement welcoming the January 2025 border executive orders; it does not name asylum specifically.",
+      "subjects": [
+        "border executive orders",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a301f0ff92a12f729f44fce6e2ec7bb5546307027fadd04bc17bdd8b0eda206f",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2021/3/tillis-co-sponsors-legislation-to-stop-asylum-abuse-and-reclaim-control-of-our-southern-border",
+      "date": "2021-03",
+      "date_precision": "month",
+      "passage": "Asylum applications from residents of the Northern Triangle or countries that border it would be filed at refugee processing centers – not in the United States. These centers would be established in Central America and Mexico.",
+      "note": "Release in his name on cosponsoring the Secure and Protect Act of 2021: asylum claims from Northern Triangle residents filed at processing centers abroad, 500 more immigration judges, and it says ending Remain in Mexico worsened asylum abuse.",
+      "subjects": [
+        "applying for asylum from outside the country",
+        "waiting in Mexico",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:12.069Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "9de849ae1fccf74d598a2f0afee036632439f4d387e53e9324f56722ddabe616",
       "kind": "own-words",
       "url": "https://www.tillis.senate.gov/2021/1/tillis-statement-on-electoral-college-certification",
@@ -782,6 +1033,35 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing before judge vs officer",
+        "stricter asylum standard",
+        "waiting in Mexico",
+        "asylum only at ports of entry",
+        "pausing claims / expulsion authority",
+        "asylum abuse",
+        "border wall and agents",
+        "bipartisan border deal"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file for this person",
+        "search 1 asylum: returned his Senate press releases on asylum bills and a rule resolution (2021-2024); opened several",
+        "search 2 Remain in Mexico: returned his releases on the 2021 Graham bill and the 2023 Solving the Border Crisis Act; opened",
+        "search 3 Title 42: returned many of his releases (2022-2023) and news; opened the May 2023 bill release; news stories not opened",
+        "search 4 border bill asylum 2024: returned his Feb 2024 border deal statement, Jan 2024 floor remarks and Sept 2023 bill release; opened",
+        "search 5 immigration issues border: returned his immigration issue page and Jan 2025 statement; opened; not reviewed: https://news.yahoo.com/north-carolina-tillis-proposes-legislation-124703484.html (page returned no text)",
+        "search 6 official site only: returned the same official releases; his own pages read",
+        "his official Senate site: immigration page and releases read",
+        "congress.gov and Ballotpedia: not opened separately; the 15 sponsorships already on file were not collected again",
+        "note: his Senate term ends January 2027, so he is not on the 2026 ballot; he is still a sitting senator"
+      ],
+      "found": 9,
+      "at": "2026-12-23T00:02:12.069Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

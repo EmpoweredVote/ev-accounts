@@ -1611,6 +1611,119 @@
       }
     },
     {
+      "id": "729d3ab6c32c09266aaa8865d12e60f4c9ce72e0628dfd63dd85d88cc2f7d93a",
+      "kind": "own-words",
+      "url": "https://katherineclark.house.gov/2022/05/27/n-light-of-damning-report-assistant-speaker-clark-urges-homeland-security-inspector-general-to-open-investigation-into-low-grant-rate-instances-of-bias-at-boston-asylum-office/",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "passage": "We write to request that the Department of Homeland Security Office of Inspector General immediately open an investigation into the Boston Asylum Office to determine whether, and if so, why its grant rate is so low, and to take appropriate steps to ensure that the rights of those seeking asylum in the United States through the Boston Asylum Office are protected and enforced.",
+      "note": "Joint letter with a senator, issued in her name on her site, asking for a federal inspector general review of the Boston asylum office's low approval rate; the release says the aim is a fair chance for applicants to have their cases heard.",
+      "subjects": [
+        "asylum office grant rate",
+        "general support for the right to asylum",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c75d353bd578089b96212e96682c43d7574bffc64c235db0906210bdbde13117",
+      "kind": "record",
+      "url": "https://katherineclark.house.gov/2022/05/27/n-light-of-damning-report-assistant-speaker-clark-urges-homeland-security-inspector-general-to-open-investigation-into-low-grant-rate-instances-of-bias-at-boston-asylum-office/",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to DHS Inspector General requesting an investigation of the Boston Asylum Office's low grant rate",
+      "note": "She co-signed a letter with Sen. Markey and other members asking for an investigation of why the Boston asylum office approves far fewer cases than the national average.",
+      "subjects": [
+        "asylum office grant rate",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cfcbc0785b7b9922ecf642aa8aac6ee9e35f38e1c2ca789e4d980202b8e6e322",
+      "kind": "own-words",
+      "url": "https://katherineclark.house.gov/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "I’m fighting for policies that will improve our border security while honoring the humanity of those seeking to build their future in the United States.",
+      "note": "Statement on her official immigration issue page (page undated; fetched 2026). She pairs border security with humane treatment of people arriving.",
+      "subjects": [
+        "border security",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2e29d6a3588346bbaef9f43dd7441f26108eeafc956047e5b41efcdffd965dac",
+      "kind": "own-words",
+      "url": "https://katherineclark.house.gov/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Amid a rising tide of right-wing, xenophobic rhetoric, I remain committed to ensuring the United States remains a welcoming beacon of opportunity — especially for those seeking refuge from danger.",
+      "note": "Same issue page; she says the country should stay open to people seeking refuge from danger, and mentions supporting federal investment in the legal immigration system while strengthening the border.",
+      "subjects": [
+        "general support for the right to asylum",
+        "more legal ways",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "33c2c4dceda621ed9f497b1f6e1cf342bc47ec2aca5df3931a336350b3caba93",
       "kind": "own-words",
       "url": "https://wgbh.org/news/politics/2020-11-10/rep-katherine-clark-there-is-not-a-shred-of-evidence-of-anything-but-a-legal-smooth-running-fair-election",
@@ -1652,6 +1765,39 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border security",
+        "general support for the right to asylum",
+        "asylum office grant rate"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract script returned no appearances)",
+        "search 1 \"Katherine Clark\" asylum: returned her official site pages, including a 2022 letter on the Boston asylum office and her immigration issue page",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned only hearings and policy explainers, nothing naming her",
+        "search 3 Title 42 border: returned her immigration release lists and general Title 42 coverage, nothing of hers on Title 42 itself",
+        "search 4 border bill asylum 2024: returned a Mayorkas impeachment floor speech, a roll-call page and coverage of the Senate border bill; no statement of hers on asylum terms",
+        "search 5 immigration issues border: returned her immigration issue page, 2019 border-bill release, 2026 ICE-facility items and an older issue summary",
+        "search 6 site search of her official site for asylum border: returned immigration category pages, the 2022 asylum-office letter and legislation lists",
+        "official site: https://katherineclark.house.gov/immigration (read)",
+        "official site: https://katherineclark.house.gov/category/immigration/ (read; 2026 items are about ICE enforcement, TPS, DACA, DHS funding, nothing on asylum terms)",
+        "official site: 2022 asylum-office letter release and 2019 border-bills release (read)",
+        "https://ontheissues.org/MA/Katherine_Clark_Immigration.htm (read as a lead only; 2013 campaign text, not saved)",
+        "blocked: https://ballotpedia.org/Katherine_Clark (empty response)",
+        "blocked: https://clerk.house.gov/evs/2023/roll209.xml (error; her vote on the 2023 border bill H.R. 2 could not be confirmed)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/all-actions (bot check page)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.525Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

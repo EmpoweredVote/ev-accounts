@@ -719,6 +719,27 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "758c8e144d3496d754915021863bd5523358d81a30fe0afb4a529891495eab14",
+      "kind": "own-words",
+      "url": "https://www.lateefahsimon.com/issues/immigration",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "A fair and humane immigration system only works when there are no backlogs that prolong waiting periods for asylum applicants and employment-based immigration.",
+      "note": "Campaign issue page says a humane system needs no backlogs that lengthen waits for asylum applicants. Page date not shown; year is the date it was read.",
+      "subjects": [
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.266Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -746,6 +767,38 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:26:16.403Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "faster asylum decisions",
+        "more legal pathways",
+        "general support for asylum",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract found no appearances)",
+        "search 1 \"Lateefah Simon\" asylum: returned her House immigration issue page and a joint statement on airport detentions; no asylum-terms statement beyond the campaign page",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing on the subject naming her",
+        "search 3 Title 42 border: nothing on the subject naming her",
+        "search 4 border bill asylum 2024: nothing naming her (she was not yet in the House for the 2024 Senate border bill debate in early 2024 beyond general coverage); nothing on the subject",
+        "search 5 immigration issues border: returned her campaign immigration page and House press releases on enforcement funding votes, none on asylum terms",
+        "search 6 site:simon.house.gov asylum border: returned no pages from her site, only general House documents; nothing on the subject",
+        "https://www.lateefahsimon.com/issues/immigration (campaign site, read)",
+        "https://simon.house.gov/issues/immigration (official site, read: headlines only, nothing on asylum terms)",
+        "https://simon.house.gov/media/press-releases/congresswoman-simon-and-bay-area-congressional-delegation-statement-cbp (read; about airport traveler detentions, nothing on asylum)",
+        "not reviewed: https://ballotpedia.org/Lateefah_Simon (page returned no readable text)",
+        "congress.gov sponsorships: three cosponsorships already on file; not collected again"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.266Z",
       "by": "source-collector"
     },
     {

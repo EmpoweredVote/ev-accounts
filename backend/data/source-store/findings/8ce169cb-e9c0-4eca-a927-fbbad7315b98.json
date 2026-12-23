@@ -1828,6 +1828,95 @@
       }
     },
     {
+      "id": "75ad16a947e2cbac5d1d78861275e4932d851c898abc8c6d4e09e437fe1dc001",
+      "kind": "own-words",
+      "url": "https://himes.house.gov/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Congress must pass legislation that addresses asylum issues, improves the immigration court system, overhauls legal immigration, and establishes a tough but fair pathway to citizenship for the millions of aspiring Americans who are contributing economically to our country.",
+      "note": "Issue page on his official site (undated; date is the page as read). Says Congress should legislate on asylum issues and improve immigration courts, with no specific terms stated.",
+      "subjects": [
+        "asylum issues in comprehensive reform",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.611Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "05306d5a454d67973d44f69c367459098964fe4cadd1c74339a301bf6c5b1f63",
+      "kind": "own-words",
+      "url": "https://himes.house.gov/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Our American immigration policies should reflect our values: to secure our borders, treat immigrants and refugees humanely, and bring people out of the shadow economy.",
+      "note": "Opening line of his official immigration page (undated; date is the page as read). General statement on securing borders and humane treatment of immigrants and refugees.",
+      "subjects": [
+        "border security",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.611Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "213138776115dbe58721eef741b593f8ed1114cd79796690e1971c7b5596e504",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2023/12/29/himes-addressing-uncontrolled-inflow-at-border-shouldnt-be-tied-to-existential-ukraine-money",
+      "date": "2023-12-29",
+      "date_precision": "day",
+      "passage": "We could do an awful lot with respect to immigration reform and border security and stopping the inflow — the uncontrolled inflow of people. So, yes, let's engage, let's have that conversation.",
+      "note": "Quoted in a news outlet's transcript of his CNN Situation Room interview. He says Congress could act on immigration reform and border security to stop the uncontrolled inflow, and that a border deal should be negotiated but not tied to Ukraine aid. No asylum terms given.",
+      "subjects": [
+        "border security",
+        "stopping or limiting border inflow"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.611Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "f72443254833980f57d660cf20d8d092f1f6d17583936d5561a082571186d225",
       "kind": "own-words",
       "url": "https://himes.house.gov/?p=3254",
@@ -1869,6 +1958,39 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "pausing asylum claims",
+        "asylum for illegal crossers",
+        "border security",
+        "asylum issues in comprehensive reform"
+      ],
+      "places": [
+        "On the Record (0 appearances for this politician)",
+        "search 1 '\"James Himes\" asylum': returned only mental-health asylum history pages, nothing on him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general policy pages and other members, nothing naming him",
+        "search 3 Title 42 border: general coverage and other members named James, nothing on him",
+        "search 4 border bill asylum 2024: Congressional Record and explainers on the 2024 border package; a union scorecard listing him on a 2023 border bill vote (blocked: https://aflcio.org/scorecard/votes/2023/house/secure-border-act-2023?page=9)",
+        "search 5 immigration issues border: led to his official immigration page, press releases, a 2023 TV interview quote, a 2026 TV interview",
+        "search 6 site:himes.house.gov asylum border: search engine returned no pages from his site; fetched his official site pages directly instead (immigration page, immigration category list, June 9 2026 press release)",
+        "official site immigration page https://himes.house.gov/immigration (read; one sentence on asylum)",
+        "official site immigration category list (read; ICE, DACA, DAPA items, nothing on asylum terms)",
+        "news story quoting him on the border, Dec 2023 (read)",
+        "NBC Connecticut interview Jan 2026 (read first part; about Greenland and ICE funding, nothing on asylum seen)",
+        "ontheissues.org (lead only; old text on illegal immigration, nothing on asylum)",
+        "blocked: https://clerk.house.gov/evs/2023/roll215.xml (House roll-call pages returned errors, so his vote on H.R. 2 of 2023 was not verified)",
+        "not reviewed: congress.gov bill pages and Ballotpedia (not fetched within this pass)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.611Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

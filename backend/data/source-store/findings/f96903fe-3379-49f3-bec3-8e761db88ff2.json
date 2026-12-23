@@ -2333,6 +2333,117 @@
       }
     },
     {
+      "id": "aa4f5d7e53a7111325d02d8654d3456dd98cc1411f2e2ce772c1d1e33b92f474",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/press-releases/staubers-southern-border-visit-highlights-bidens-failures",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "The border patrol agents I spoke with highlighted the effectiveness of Trump-era immigration policies, like Remain in Mexico, and detailed how Biden’s elimination of Trump’s policies not only caused this spike in illegal immigration, but also put the safety of the communities they swore to protect at risk. Biden withdrew from Remain in Mexico, reinstated catch and release, and halted construction of the border wall; all actions he could reverse today to stop the catastrophe at the border.",
+      "note": "In a release in his name, he praises Remain in Mexico as effective, says it should be reversed back into place by the President, and also names the border wall.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.022Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e327c8f66cac4d9282917fa79608b3ba179353930a347dcfc3056347379a2ebb",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/press-releases/staubers-southern-border-visit-highlights-bidens-failures",
+      "date": "2024-02-13",
+      "date_precision": "day",
+      "passage": "It would continue to incentivize illegal immigration by allowing 5,000 illegal immigrants into the country per day, expanding work authorizations for illegals, failing to include critical asylum reforms, granting far too much authority to failed Department of Homeland Security Secretary Alejandro Mayorkas, and providing taxpayer dollars to fly and house illegals in cities across the nation.",
+      "note": "He explains his objection to the 2024 Senate border bill, including that it lacked what he calls critical asylum reforms. The same release lists reinstating Remain in Mexico and entering asylum cooperative agreements as steps the President could take, and urges passing H.R. 2.",
+      "subjects": [
+        "asylum reform",
+        "asylum cooperative agreements",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.022Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "87529e2a45efa2f1802e56ae5535eb01c79a5ecadd29c707f15d3b564d068e33",
+      "kind": "own-words",
+      "url": "https://stauber.house.gov/media/in-the-news/us-rep-pete-stauber-border-crisis-bidens-fix-now",
+      "date": "2021-05-31",
+      "date_precision": "day",
+      "passage": "He halted construction of the border wall, abolished the successful \"Remain in Mexico\" policy, and issued new rules to constrain Immigration and Customs Enforcement officers and limit deportations.",
+      "note": "In an op-ed under his name he calls Remain in Mexico successful and lists its ending among the changes he blames for the border surge; the piece also calls for a border wall in more populous areas.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.022Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "df7a29233b2b3edf4e243490662d50d730c51af0fba3c2ec0567fc0703ab910b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "He voted yes on House passage of H.R. 2, the Secure the Border Act (219-213). His Feb 2024 release calls it the strongest border security bill and urges the Senate to pass it; searches pointed to asylum, safe third country and credible fear provisions in it, but I did not read its text.",
+      "subjects": [
+        "asylum reform",
+        "stopping claims at the border",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.022Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5c792d0a6d0d7e9a341f8a51ddd81fe852457cb794524b07ddbbf346f87c1ee4",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to the President urging him to keep Title 42 in place (signature block includes Pete Stauber)",
+      "note": "A House letter says ending Title 42 will worsen the border crisis, urges keeping Title 42 expulsions in place and criticizes the end of the Migrant Protection Protocols (Remain in Mexico). His name appears in the signature block; the file is hosted on another member's site.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.022Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "f7af56d9a1c9a85e00afef9e8158363b771fa48434c6a85117cf650c94dccc00",
       "kind": "own-words",
       "url": "https://stauber.house.gov/media/press-releases/stauber-statement-joint-session-congress",
@@ -2376,6 +2487,35 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum reform",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum cooperative agreements",
+        "stricter asylum rules in border bill",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (1 meeting, 2026-11-17 House floor remarks on a minerals mapping bill; nothing on the subject)",
+        "search 1 '\"Pete Stauber\" asylum': mostly unrelated pages; led to his 2021 press release on two immigration bills (not asylum) and his site news list",
+        "search 2 '\"Pete Stauber\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"': no page naming him; led nowhere directly (his own Remain in Mexico words found via his site)",
+        "search 3 '\"Pete Stauber\" \"Title 42\" border': returned his Feb 2024 southern border press release and an April 2022 House letter on Title 42 that carries his signature line",
+        "search 4 '\"Pete Stauber\" border bill asylum 2024': returned the Feb 2024 press release, a northern border bill release and Congressional Record pages; no asylum bill of his own",
+        "search 5 '\"Pete Stauber\" immigration issues border': returned his site releases (2021 votes, 2024 northern border letter, 2025 northern border staffing bill), his May 2021 op-ed and an issue-summary site used only as a lead",
+        "search 6 'site:stauber.house.gov asylum border': one page from his site (Feb 2024 release); the rest were other offices' pages",
+        "his official site: read the Feb 2024 southern border release, the May 2021 op-ed, the March 2021 votes release, the Oct 2024 northern border letter release and the Homeland Security issue page; no page devoted to asylum",
+        "House Clerk roll call 209 of 2023-05-11 (H.R. 2 passage): read",
+        "blocked: https://www.congress.gov/member/pete-stauber/S001212 (403); the five sponsorships already on file were not collected again",
+        "blocked: https://ballotpedia.org/Pete_Stauber (403)",
+        "news: MPR News story of 2026-11-04 and KAXE reports say he won the 2026 general election, so he is in scope"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:20.022Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

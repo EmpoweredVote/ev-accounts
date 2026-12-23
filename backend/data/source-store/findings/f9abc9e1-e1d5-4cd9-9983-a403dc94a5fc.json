@@ -1756,9 +1756,127 @@
           "sha256": "650f4efb92f68586439875196e6fdcee8496c605ef141570c2ceeccfde921a36"
         }
       }
+    },
+    {
+      "id": "b8bbb7e60338d9759fc54283e29024393cd4434108daf53b9565bbeda5dff6b7",
+      "kind": "own-words",
+      "url": "https://technical.ly/civic-news/lisa-blunt-rochester-speaks-out-on-the-border-crisis/",
+      "date": "2018-06-21",
+      "date_precision": "day",
+      "passage": "Let me be clear, the policy of separating innocent children from their families is cruel, inhumane and inconsistent with our values. Let us also be clear that seeking asylum is not illegal, and President Trump and his administration have the power to end this crisis unilaterally without a single vote from Congress.",
+      "note": "Quoted by Technical.ly from a video she released. She says seeking asylum is not illegal.",
+      "subjects": [
+        "general support for the right to asylum",
+        "asylum even if crossed illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.024Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f9d2ed572665b8525d9fb6422e913275825f924f7c0c914ea265a21473de0161",
+      "kind": "own-words",
+      "url": "https://technical.ly/civic-news/lisa-blunt-rochester-speaks-out-on-the-border-crisis/",
+      "date": "2018-06-21",
+      "date_precision": "day",
+      "passage": "This bill will prohibit the Department of Homeland Security from continuing this disturbing practice, end the prosecution of asylum seekers, and create an action plan to reunite the more than 2,000 separated families,",
+      "note": "Quoted by Technical.ly. She describes the Keeping Families Together Act, which she supports, as ending prosecution of asylum seekers.",
+      "subjects": [
+        "ending prosecution of asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.024Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bc4e4c7ca5aedf03bb864bb5eeea998056225b9d05d33f89d09d9f8dfd306047",
+      "kind": "own-words",
+      "url": "https://technical.ly/civic-news/lisa-blunt-rochester-speaks-out-on-the-border-crisis/",
+      "date": "2018-06-21",
+      "date_precision": "day",
+      "passage": "Neither of these bills balances border security with our humanitarian responsibilities, and I will oppose both of them,",
+      "note": "Quoted by Technical.ly. She says she will oppose two House immigration bills because they do not balance border security with humanitarian duties.",
+      "subjects": [
+        "border security and humanitarian balance"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.024Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to seek asylum",
+        "prosecution of asylum seekers",
+        "border security and humanitarian balance",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "more border agents"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): only results about mental asylums, none about her",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): nothing naming her",
+        "search 4 (border bill asylum 2024): no statement of hers; only roll-call and bill-analysis pages, none her own words",
+        "search 5 (immigration issues border): led to a 2018 news story quoting her, her Senate press releases, and her campaign immigration page",
+        "search 6 (official House site, asylum border): no pages from that site returned; third-party grade-card page only (a lead, not cited)",
+        "her Senate press releases of Jan 24, Jan 28 and Feb 24 2026, read: about ICE enforcement and DHS funding, nothing on asylum terms",
+        "blocked: https://lisabluntrochester.com/?p=11205 (campaign immigration page; direct fetch refused with 403, only a summary was available so nothing copied)",
+        "bill pages on congress.gov: sponsorships already on file, not collected again; H.R. 3524 text fetched from the saved store",
+        "extra search on her 2023 comment about the House border bill: original not found",
+        "Ballotpedia and ontheissues.org: not opened, leads only"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:20.024Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

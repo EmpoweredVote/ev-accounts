@@ -1568,6 +1568,32 @@
       }
     },
     {
+      "id": "279085c66d854156112249df928b6b41ac79fd57ca306e7dbd43b1282987c6eb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-20",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-09-20): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "f01db10365ea4be273b63146a9800b55de29981eb4d7afc9067d361d21d7e250",
       "kind": "own-words",
       "url": "https://www.wcpo.com/news/national-politics/ohio-rep-warren-davidson-will-object-to-certification-of-bidens-win",

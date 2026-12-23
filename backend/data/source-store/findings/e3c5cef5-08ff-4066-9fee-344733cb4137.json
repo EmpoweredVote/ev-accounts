@@ -1562,6 +1562,121 @@
       }
     },
     {
+      "id": "6e2b55e9551f181b7293bf6334b49b13f1b4d4ebb7cfaeeb869fefbd6c681f54",
+      "kind": "own-words",
+      "url": "https://thevwindependent.com/news/?p=185063",
+      "date": "2024-10-20",
+      "date_precision": "day",
+      "passage": "If people are being politically persecuted in their own country, they should go the asylum route – go to the embassy and work their way through that, not just have 10 million people show up here,",
+      "note": "Quoted by a Van Wert local newspaper. He says people facing persecution should apply through the asylum process at an embassy rather than arriving at the border in large numbers. In the same story he says border agents asked for a barrier or wall.",
+      "subjects": [
+        "asylum route through an embassy",
+        "applying from abroad",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.935Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "06a7f2056b184734ade906ef3a2419de2eb1104544f9de0f771370b3976b0418",
+      "kind": "own-words",
+      "url": "https://bgindependentmedia.org/latta-at-border-what-is-happening-is-a-humanitarian-disaster/",
+      "date": "2021-04-05",
+      "date_precision": "month",
+      "passage": "They need to reverse course, secure our border, and make clear to those who want to come our country that they must go through the proper legal channels.",
+      "note": "From his office's release, reprinted by a local news site, after a southern border trip. He calls on the administration to reverse course and tell people to use legal channels. Date is approximate (April 2021, after the March figures it cites).",
+      "subjects": [
+        "legal channels",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.935Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "14aa5b1424a4cbc0c230be2b55ebfe53fdc0e3055a5acaf856f401bcbc827b90",
+      "kind": "own-words",
+      "url": "https://www.westbendnews.net/autonews/latta-joins-speaker-johnson-at-southern-border-to-seek-solutions-speak-with-border-patrol",
+      "date": "2024-01-12",
+      "date_precision": "day",
+      "passage": "House Republicans have been consistently working on solutions to address this crisis, which includes advancing the Secure the Border Act, the strongest border security bill in decades, and passing my HALT Fentanyl Act to stem the flow of deadly fentanyl.",
+      "note": "From his office's release carried by a local news outlet after an Eagle Pass, Texas visit. He backs the Secure the Border Act and says the Senate should take it up. The release describes it as adding Border Patrol agents, technology and barrier construction.",
+      "subjects": [
+        "border wall, agents or troops",
+        "Secure the Border Act"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.935Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9eab536fa162307922a127728aa678a9a8d3aa98b3e8d873db27d324b1808410",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 Secure the Border Act of 2023",
+      "note": "Voted yea on passage. The bill's Title I covers asylum: a tougher credible fear standard (more likely than not), asylum fees, new eligibility rules, and notice on frivolous applications.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum eligibility rules",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.935Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a8f749839e051afc264bb08d458fdff0627eeb10632623fcca278d70be7147c4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-26",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-07-26): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "6e151b08f0e9760346c61c5df7f16dece8c9a716379162cc505aa31e5db12a94",
       "kind": "own-words",
       "url": "https://bgindependentmedia.org/?p=47963",
@@ -1665,6 +1780,35 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum route through an embassy",
+        "stricter credible fear interview",
+        "asylum fee",
+        "asylum eligibility rules",
+        "waiting in Mexico",
+        "Title 42",
+        "border wall, agents or troops",
+        "legal channels"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Bob Latta\" asylum: returned a local newspaper story from Oct 2024 quoting him on the asylum route, plus a 2019-era local story about citizens' requests (not his words)",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned a 2021 border-trip release, local coverage, and a vote-tracking site listing a Aug 2021 House letter urging continuing Remain in Mexico (not fetched, 404 on the statement page; his own role in it not confirmed)",
+        "search 3 Title 42 border: nothing on Latta",
+        "search 4 border bill asylum 2024: only roll-call listings for H.R. 3602 in April 2024, no vote position shown; not confirmed",
+        "search 5 immigration issues border: returned his 2021 and Jan 2024 border-trip releases (read) and an advocacy-site rating page (lead only, not cited)",
+        "search 6 official site (latta.house.gov) asylum border: no pages from his site returned; fetched his site's news query page for 'asylum', it showed only a Border Security / Immigration heading, nothing on asylum",
+        "congress.gov / House Clerk: read the Clerk's roll call 209 XML for H.R. 2; bill text read from the saved store",
+        "Ballotpedia: not reviewed",
+        "not reviewed: https://votesmart.org/public-statement/1520987/latta-recap-from-congressional-delegation-trip-to-the-southern-border (404)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.935Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

@@ -1345,6 +1345,51 @@
       }
     },
     {
+      "id": "da1abda23b408769bdb8a047b32d4be27202975d05cdfe4de1c1d262114165f8",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Voted nay on passage of H.R. 2, Secure the Border Act of 2023. Its Title I covers asylum: a safe-third-country bar, a tougher credible fear interview standard, asylum fees, and rules for asylum eligibility. Bill text checked from the saved copy.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for transit through another country",
+        "border security bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.770Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee16b6bc5d9314d58a136cc7437bd6d4aea9df594afbf177744f4d48d9c2ba4c",
+      "kind": "own-words",
+      "url": "https://fletcher.house.gov/news/documentsingle.aspx?documentid=7442",
+      "date": "2026-07-28",
+      "date_precision": "day",
+      "passage": "They don't know what's happening with their asylum case. They don't know how long they'll be there. They don't know what's going to happen to them when they get out, and they're not getting any answers.",
+      "note": "Remarks as delivered at a press conference after an oversight visit to the Dilley detention center, describing women held there who do not know the state of their asylum cases. About detention conditions and information for people with pending cases, not about who may ask for asylum.",
+      "subjects": [
+        "detained asylum seekers",
+        "asylum case information"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.770Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "371767b641da903357705e34056779e958362dd401f5cd8382764334b7ed9928",
       "kind": "record",
       "url": "https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647",
@@ -1368,6 +1413,37 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims at the border",
+        "detained asylum seekers",
+        "border security bill"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file",
+        "web search 1 (name + asylum): returned only an encyclopedia page for her and unrelated results; nothing on the subject",
+        "web search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "web search 3 (name + Title 42 border): nothing naming her",
+        "web search 4 (name + border bill asylum 2024): only House border-bill text pages; led to the House Clerk roll call record for her 2023 vote",
+        "web search 5 (name + immigration issues border): led to three press releases of hers (interior enforcement, naturalization pause, Dilley detention visit) and an opponent group's attack page and a vote-tracking page",
+        "web search 6 (site search of her official site): operator returned no pages from her site; only House committee documents",
+        "official site https://fletcher.house.gov/ (home page read; issue-page and search paths returned 404 or access denied); her press pages read at https://fletcher.house.gov/news/documentsingle.aspx?documentid=7442",
+        "capitol press-release mirror pages for her releases of 2025-12-18 and 2026-01-23: read; about naturalization pause and warrantless raids, nothing on who may ask for asylum",
+        "House Clerk roll call https://clerk.house.gov/evs/2023/roll209.xml",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/177031/lizzie-fletcher/40/immigration",
+        "congress.gov and Ballotpedia: not reviewed (allowance used on the Clerk record and her own pages)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.770Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

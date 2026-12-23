@@ -620,6 +620,48 @@
       }
     },
     {
+      "id": "76b6b664f8ad38d48feb3d3553c2b5179978784307e773b06f6efa1d1545f9a5",
+      "kind": "own-words",
+      "url": "https://randall.house.gov/media/press-releases/randall-speaks-detainees-tacoma-nw-ice-detention-center",
+      "date": "2026-01-05",
+      "date_precision": "day",
+      "passage": "And yes, I believe that it's our responsibility to have an immigration system – a process – but it should be funded and humane. And it shouldn't look like rounding people up on the street, from their homes, from their jobs and housing them in a facility like this for months and months and months on end without adequate health care.",
+      "note": "Said at a press Q&A after visiting the Tacoma detention center, as quoted in her office's release. She says the country should have an immigration process that is funded and humane, and objects to long detention without health care. She does not name asylum rules at the border.",
+      "subjects": [
+        "general support for a humane, funded process",
+        "detention of people seeking protection"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.914Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4b22a81a78384a960a675cc005c0ecff4a448fd44c437829f7aaacf7591d1a73",
+      "kind": "own-words",
+      "url": "https://randall.house.gov/media/press-releases/randall-dexter-send-letter-calling-out-inhumane-conditions-inside-tacoma-nw",
+      "date": "2026-08-31",
+      "date_precision": "day",
+      "passage": "Rep. Randall recently returned to the Tacoma NW ICE Detention Center to follow up on several cases her office is assisting with, including Julián Palacios Obregon, a human and civil rights activist from Colombia who’s been held in detention since presenting himself for asylum at the Sumas, WA port of entry in December 2024.",
+      "note": "Release issued by her office about a joint letter with another House member on detention conditions. It describes an asylum seeker who presented at a port of entry and has been held since, and says his asylum hearing was set the same day as a needed medical procedure. It is about detention and care, not about who may ask for asylum.",
+      "subjects": [
+        "detention of asylum seekers",
+        "asylum hearing scheduling"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.914Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "8e1441aedb986c8a854126230a3dd19763b3dbb2808134b460c02691bc1fbe16",
       "kind": "record",
       "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6208&year=2023",
@@ -673,6 +715,40 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:28:31.417Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways and appointments",
+        "general right to asylum",
+        "detention of asylum seekers"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person",
+        "search 1 (name + asylum): returned only unrelated pages about historic mental institutions; nothing on the person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned general program background and another person with a similar first name; nothing on the person",
+        "search 3 (name + Title 42 border): returned general Title 42 explainers and other members' pages; nothing on the person",
+        "search 4 (name + border bill asylum 2024): returned Senate border bill analyses; nothing naming the person (she took office in 2025)",
+        "search 5 (name + immigration issues border): returned her June 2025 statement on interior enforcement raids (off the asylum subject, not saved) and other members' issue pages",
+        "search 6 (official site only, site: operator): returned no pages from her own site; fetched her press-release pages directly instead",
+        "official site press releases: https://randall.house.gov/media/press-releases/randall-speaks-detainees-tacoma-nw-ice-detention-center and https://randall.house.gov/media/press-releases/randall-dexter-send-letter-calling-out-inhumane-conditions-inside-tacoma-nw read; https://randall.house.gov/issues/immigration is a page-not-found",
+        "extra news-style search on name + asylum seekers + border: surfaced only her own detention-oversight releases",
+        "bill text US-HR-6397-2025 (Dignity for Detained Immigrants Act) read from the saved store; already on file, not re-collected",
+        "not reviewed: congress.gov sponsorship list (not opened); no border-asylum bill sponsorship found elsewhere",
+        "Ballotpedia and campaign site: not opened"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.914Z",
       "by": "source-collector"
     },
     {

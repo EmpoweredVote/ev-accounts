@@ -2064,6 +2064,114 @@
       }
     },
     {
+      "id": "4284ac27c7800d0ed263ec56b66d027f50d44648713c239aee1dda0592bd2259",
+      "kind": "own-words",
+      "url": "https://mikethompson.house.gov/issue/border-security",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The situation at the border is tenuous, but the overwhelming majority of television coverage of the border is people who are legally seeking asylum. This migration stems from problems that are intolerable in the countries from which they are running away.",
+      "note": "Official issue page (undated, current in 2026). Describes people seeking asylum at the border as legally seeking it and as fleeing intolerable conditions.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.294Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3133a0845b2645d7c2ae5064b921ae3a748eafb0643097bf8aad9b38cdac0704",
+      "kind": "own-words",
+      "url": "https://mikethompson.house.gov/issue/border-security",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The men and women of the Border Patrol are working tirelessly to address the situation at the border and are committed to the safety and security of our country. However, from what I have seen, they are doing a lot of jobs that should not fall under their responsibility and distracts from their primary job. These include administrative work, management of migrants, supervision of food and laundry services, and screening those applying for amnesty.",
+      "note": "Official issue page (undated). Says Border Patrol agents are doing work, including screening people applying for asylum, that is outside their main job.",
+      "subjects": [
+        "border wall, agents or troops",
+        "asylum screening by officers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.294Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b24820f7df61dd6511e185e04b99d1ee219109645fd09dcd2b0eb01488b28426",
+      "kind": "own-words",
+      "url": "https://mikethompson.house.gov/issue/border-security",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ports of entry along our southern border are critical to our national economy and the economy of border states, including California. The 44 active ports of entry along our southern border generate hundreds of billions of dollars in economic revenue every year and millions of jobs depend on trade between the United States and Mexico.",
+      "note": "Official issue page (undated). Stresses the economic importance of keeping official crossings working.",
+      "subjects": [
+        "ports of entry stay open"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.294Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f9eece1fef9c4eb6f4830cad0a96a2a31897cd4e4b3b2fc5b7a0e1b6e2415267",
+      "kind": "own-words",
+      "url": "https://mikethompson.house.gov/newsroom/press-releases/thompson-joins-congressional-delegation-el-paso",
+      "date": "2023-02-04",
+      "date_precision": "day",
+      "passage": "It is clear that we need solutions that crack down on illicit activity, facilitate commerce between the United States and Mexico, and find humane and just ways to process those seeking asylum in our country.",
+      "note": "Statement in his name after a border trip to El Paso; calls for humane and just ways to process asylum seekers.",
+      "subjects": [
+        "general support for the right to asylum",
+        "humane asylum processing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.294Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "57c59194922254e825e0f7e23c9c01ad966d928f1a51f9164ed2173d5048c287",
       "kind": "own-words",
       "url": "https://mikethompson.house.gov/newsroom/press-releases/oil-companies-should-use-it-or-lose-it",
@@ -2307,6 +2415,37 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "ports of entry",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only unrelated people and stories, nothing about this member",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned only statements by a different member with the same surname, nothing by this member",
+        "search 3 (Title 42 border): returned only other members; nothing by this member",
+        "search 4 (border bill asylum 2024): mostly a different member with the same surname; surfaced this member's issue pages on immigration",
+        "search 5 (immigration issues border): returned this member's official immigration and border pages, an El Paso trip release, and other items",
+        "search 6 (site-limited official site asylum border): returned no pages from the official site, only other members' pages",
+        "official site: read the immigration reform issue page, the border security issue page and the February 2023 El Paso release",
+        "Ballotpedia: blocked: https://ballotpedia.org/Mike_Thompson_(California) (403)",
+        "congress.gov: not reviewed; sponsorships already on file; bill text for US-HJRES-215-2026 NOT FOUND in the bill-text store (gap)",
+        "campaign site: not reviewed separately; official site pages used"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.294Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "fossil-fuels",
       "season": 3,

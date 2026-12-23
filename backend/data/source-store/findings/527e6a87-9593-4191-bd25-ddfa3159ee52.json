@@ -748,9 +748,198 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "5d5c2ed84f70b52f533b2961276c97925f0f0f7e7c5a157680ccddd19a51ddf0",
+      "kind": "own-words",
+      "url": "https://northeast.newschannelnebraska.com/story/47214504/after-border-trip-flood-wants-to-revive-remain-in-mexico-and-detain-asylum-seekers",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "“Right now they get a court date and they’re in business in the United States,” he said. “You shouldn’t know that there are no consequences. … Consequences shut down the flow of people.”",
+      "note": "A news story (Sept 2, 2022) quoting him after an Arizona border visit. Its own text, not his words, says he wants the Trump-era policy of returning migrants to Mexico revived, or asylum seekers detained until they see a judge, and that he would fund the detention centers and judges needed. His quoted words oppose release into the country while awaiting a court date.",
+      "subjects": [
+        "waiting in Mexico",
+        "detaining asylum seekers until hearing",
+        "release while awaiting court date"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "48cc97a7e5fb9e9ab8ac81afc17b033d45835f7585edc7be7986182e01d7a464",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-secure-border-stem-humanitarian-crisis",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Over the last few years, Title 42 allowed the federal government to expel migrants more easily, but even so there have been over five million illegal border crossings during Biden’s presidency. With Title 42 ending now, the humanitarian crisis that has been unfolding on America’s southern border will only get worse.",
+      "note": "His statement on the day of the H.R. 2 vote, saying Title 42 expulsions made removal easier and that its ending will worsen the border situation.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d02fd615a439cba79ca8fed975885b8af01b15bc3d019cb56089a58a40ecf35d",
+      "kind": "record",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-secure-border-stem-humanitarian-crisis",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "His own release says he voted on H.R. 2 and backs it. Title I of the bill text covers a safe-third-country bar, a tougher credible fear interview standard, and asylum fees.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for passing through another country",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8cb89c1bfd2fcd3cd1e0c4dc756d80e2cc6da72c5f0217b911c1a10dc25cd1fe",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-bidens-disastrous-border-mismanagement-continues",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "Under his own plan, the President continues the practice of catch-and-release, and he is still allowing hundreds of thousands who come to America illegally to claim asylum.",
+      "note": "His statement on a June 2024 presidential border announcement, objecting that people who enter illegally can still claim asylum and are released, and pointing to H.R. 2 as the policy he wants.",
+      "subjects": [
+        "asylum for people who crossed illegally",
+        "catch and release",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3f569596d9441f1eca834cc488818cc0b88070039f75585215d7b4fb076f657a",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-condemn-president-bidens-border-management",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Strong borders help ensure America remains a free and safe country – one that’s strong and stable enough to welcome hardworking people from other countries who follow the law and our legal immigration system.",
+      "note": "His statement after a vote on H. Res. 957, a resolution condemning the administration's border policies; general statement on welcoming people through legal channels.",
+      "subjects": [
+        "legal immigration",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0ee1beefea912ef3dc8e24bdf07992a5435e59be8d0ce8689a267ddf3c5f0ec4",
+      "kind": "record",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-votes-condemn-president-bidens-border-management",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-957-2024",
+      "act": "other",
+      "motion": "vote on H. Res. 957, condemning the southwest border crisis; his release says he voted but does not say yea or nay",
+      "note": "Resolution denouncing the administration's border policies and urging it to end them; his own release announces the vote.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a0f033d429b39c795fedac3055d6cc779157bf7c57a10e1aff647bc3832ace55",
+      "kind": "own-words",
+      "url": "https://flood.house.gov/media/press-releases/congressman-flood-visits-us-mexico-border-briefings-bidens-immigration",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "passage": "Joe Biden’s catch and release immigration policy has dramatically escalated the humanitarian crisis on our southern border,” said Congressman Flood.",
+      "note": "His release on an Arizona border visit; also notes briefings from border agents and a visit to the unfinished border wall.",
+      "subjects": [
+        "catch and release",
+        "border wall",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.335Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or screening first",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "detaining asylum seekers",
+        "asylum bar for illegal crossing or third country",
+        "stopping asylum claims at the border",
+        "catch and release",
+        "border wall",
+        "faster legal immigration"
+      ],
+      "places": [
+        "On the Record: no appearances on file for this person",
+        "search 1 (name + asylum): returned only unrelated pages (psychiatric asylums, other people); nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming him directly; hearing transcripts and policy explainers only",
+        "search 3 (Title 42 border): led to three of his own press releases (May 2023 H.R. 2 statement, Jan 2024 H.Res. 957 statement, Mayorkas release); first two read and saved",
+        "search 4 (border bill asylum 2024): led to his June 2024 statement and others on his site; no vote record of his on the April 2024 asylum bill found (his name is not in the bill text page I read)",
+        "search 5 (immigration issues border): led to his own press releases and a 2022 news story quoting him on waiting in Mexico and detention; read and saved",
+        "search 6 (site: his official site, asylum border): returned no pages from his site, only committee and Congressional Record pages",
+        "his official site: read five press releases (Sept 2022, May 2023, Jan 2024, June 2024 x2) and the issues page (no border text in the page HTML)",
+        "https://flood.house.gov/media/press-releases/congressman-flood-visits-us-mexico-border-briefings-bidens-immigration read: border wall and agents only",
+        "the 2023 bill H.R. 2 text read from the saved bill-text store (title I covers safe third country, credible fear interviews, asylum fees)",
+        "not reviewed: https://ballotpedia.org/Mike_Flood (fetch returned empty)",
+        "congress.gov not opened; sponsorship US-HR-29-2023 already on file",
+        "nothing on the subject: https://rivercountry.newschannelnebraska.com/story/50297969/congressman-offers-reaction-to-border-visit-on-fox-business-live (border staffing and drugs only)"
+      ],
+      "found": 7,
+      "at": "2026-12-22T23:30:19.335Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

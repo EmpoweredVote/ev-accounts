@@ -1581,6 +1581,79 @@
       }
     },
     {
+      "id": "aebe0015306ad9e34b21992b252f30e9e5512ccac75fc828faa3f25d39c3a1f0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-07",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2022-04-07): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "4a4a6c28f38b5c3d27a0082e10e1168fa589e84d61f4d525a37ebe05fe47914d",
+      "kind": "own-words",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "passage": "The recission of Title 42 will exacerbate the ongoing border crisis, while putting the health of Border Patrol agents, migrants, and our communities at risk. We urge you to reverse course and keep Title 42 in place.",
+      "note": "Joint letter to the President signed by Estes and other House members, hosted on a co-signer's site. Asks that Title 42 expulsions continue; the letter also criticises ending the Migrant Protection Protocols and says Title 42 is the only tool left to deter illegal crossings.",
+      "subjects": [
+        "Title 42 expulsions",
+        "keeping the border expulsion policy",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:55.440Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9eab536fa162307922a127728aa678a9a8d3aa98b3e8d873db27d324b1808410",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 Secure the Border Act of 2023",
+      "note": "Voted yes on House passage of a border bill that includes asylum changes, restarting border wall construction and more agents.",
+      "subjects": [
+        "border bill with asylum changes",
+        "border wall",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:55.440Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "526c76944e4de4d6682097676f73461df26c89fd5af454a93814f305b0b81f2c",
       "kind": "own-words",
       "url": "https://www.kmuw.org/politics/2021-01-04/kansas-republicans-in-congress-say-theyll-object-to-certification-of-election-results",
@@ -1708,6 +1781,35 @@
       ],
       "found": 0,
       "at": "2026-10-22T22:15:54.490Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "border security bill with asylum changes",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"Ron Estes\" asylum: only his encyclopedia page and unrelated stories about mental hospitals; nothing on the subject",
+        "search 2 \"Ron Estes\" Remain in Mexico / Migrant Protection Protocols: general hearings and background; a bill-tracking page listing his name on a 2025 Remain in Mexico bill (already on file as US-HR-273-2025); no statement by him",
+        "search 3 \"Ron Estes\" Title 42 border: led to an April 5, 2022 letter to the President urging Title 42 stay in place, which he co-signed (saved)",
+        "search 4 \"Ron Estes\" border bill asylum 2024: Congressional Record and Senate package explainers; no statement or act by him found",
+        "search 5 \"Ron Estes\" immigration issues border: only a secondary aggregator page (ontheissues.org, a lead only) citing a 2017 campaign line and 2018 survey inferences; original campaign page not reached",
+        "search 6 site:estes.house.gov asylum border: no results from his own site; other members' pages and hearings",
+        "his official site: https://estes.house.gov/issues/immigration returned 404; the site's search page was refused (blocked: https://estes.house.gov/search?q=asylum); only the home-page shell loaded, so no own-site press release on asylum was read",
+        "extra search: H.R. 2 Secure the Border Act statements: no statement by him found; the House Clerk roll call XML confirmed his vote",
+        "House Clerk roll call 209 of 2023 (saved)",
+        "blocked: https://www.billtrack50.com/billdetail/1773347 (403)",
+        "congress.gov sponsorship pages not separately opened; the four sponsorships on file were not re-collected",
+        "not reviewed: https://ballotpedia.org/Ron_Estes (not opened)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T00:39:55.440Z",
       "by": "source-collector"
     },
     {

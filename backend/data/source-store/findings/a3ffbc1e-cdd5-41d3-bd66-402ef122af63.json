@@ -110,6 +110,41 @@
       "by": "source-collector"
     },
     {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to enter",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings; extractor found no appearances)",
+        "search 1 '\"Scott Bessent\" asylum': returned only profile pages, his move to a military base, and nomination-hearing coverage; nothing on asylum",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned general policy background and a Senate hearing on the program; I checked that hearing's text and it never mentions him",
+        "search 3 'Title 42 border': returned stories on a possible return of Title 42 that do not mention him, plus his Treasury statements on cartel money laundering and benefits for unauthorized immigrants",
+        "search 4 'border bill asylum 2024': returned the 2024 Senate border bill coverage and analyses; none connect him to it (he held no legislative office)",
+        "search 5 'immigration issues border': returned news on Treasury's bank and money-transfer measures against unauthorized immigrants, deportations and jobs, and rents; nothing on who may ask for asylum or on what terms",
+        "search 6 official site (home.treasury.gov) asylum border: returned press releases on sanctions, FinCEN border money-services actions and smuggling networks; no asylum page",
+        "the Treasury site: opened the May 6, 2025 House appropriations statement (https://home.treasury.gov/news/press-releases/sb0131); it mentions cartel money laundering on the Southern Border only, nothing on asylum",
+        "Senate hearing text on Remain in Mexico (https://www.govinfo.gov/content/pkg/CHRG-119shrg58505/html/CHRG-119shrg58505.htm): he is not named in it",
+        "blocked: https://ballotpedia.org/Scott_Bessent (403 to a direct fetch)",
+        "congress.gov: not applicable, he has never been a legislator; no sponsorships or votes",
+        "fox business story on cutting federal tax benefits for unauthorized immigrants: fetched; no mention of asylum",
+        "not reviewed: Bloomberg, CBS and other bank-and-immigration stories (about banking rules, not asylum terms)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.720Z",
+      "by": "source-collector"
+    },
+    {
       "topic_key": "fossil-fuels",
       "season": 3,
       "subjects": [

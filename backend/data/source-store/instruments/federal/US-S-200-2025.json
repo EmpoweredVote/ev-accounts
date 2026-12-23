@@ -1,0 +1,44 @@
+{
+  "id": "US-S-200-2025",
+  "scope": "federal",
+  "title": "S 200 (119th Congress): RULES Act",
+  "urls": [
+    "https://www.congress.gov/bill/119th-congress/senate-bill/200",
+    "https://www.govinfo.gov/content/pkg/BILLS-119s200is/xml/BILLS-119s200is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Refugees Using Legal Entry Safely Act or RULES Act .\n2.\nModification of asylum eligibility\nSection 208(a) of the Immigration and Nationality Act ( 8 U.S.C. 1158(a) ) is amended—\n(1)\nby amending paragraph (1) to read as follows:\n(1)\nApplication at ports of entry\n(A)\nIn general\nAny alien who arrives at a port of entry of the United States, irrespective of such alien's status, may, only at such a port of entry, apply for asylum in accordance with this section or, as applicable, section 235(b).\n(B)\nProhibition on parole or release into the United States\nNotwithstanding section 236(a)(2), an alien applying for asylum at a port of entry may not be paroled or released into the United States.\n;\n(2)\nin paragraph (2)—\n(A)\nby striking subparagraph (B)\n(B)\nin subparagraph (C), by striking Subject to subparagraph (D), paragraph and inserting Paragraph ;\n(C)\nby striking subparagraph (D);\n(D)\nin subparagraph (E), by striking Subparagraphs (A) and (B) and inserting Subparagraph (A) ;\n(E)\nby redesignating subparagraphs (C) and (E) as subparagraphs (B) and (C), respectively; and\n(F)\nby adding at the end the following:\n(D)\nEffect of apprehension in the United States\nParagraph (1) shall not apply to any alien who is apprehended by or referred to the Secretary of Homeland Security as an alien who has entered the United States without inspection and admission or who has remained in the United States beyond the alien's period of authorized stay.\n; and\n(3)\nby striking Attorney General each place it appears and inserting Attorney General or the Secretary of Homeland Security, as applicable, .",
+  "sponsors": [
+    {
+      "name": "Bernie Moreno",
+      "politician_id": "2249e92f-8064-4c9e-b109-d56c0c5bb1b8",
+      "role": "prime",
+      "version": "introduced 2025-01-23"
+    },
+    {
+      "name": "Mike Lee",
+      "politician_id": "4f62ca82-fda1-4386-9a4a-62dd84318f83",
+      "role": "co",
+      "version": "cosponsor 2025-01-27"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:27:55.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s200is.xml",
+      "sha256": "ff165061cfaa60b0eb1cb12bb6f22d503b9ddb7f42bc13d8b18c366a1bbc72b3"
+    }
+  }
+}

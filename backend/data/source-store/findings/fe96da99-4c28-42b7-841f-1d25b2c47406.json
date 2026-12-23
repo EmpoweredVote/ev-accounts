@@ -1516,6 +1516,95 @@
       }
     },
     {
+      "id": "df134453bab4fad4c432ba21be1583edca2051074e43bdad4fc84a4cb6800713",
+      "kind": "own-words",
+      "url": "https://graves.house.gov/media/e-newsletters/we-must-secure-border-now",
+      "date": "2024-11-22",
+      "date_precision": "day",
+      "passage": "That’s why we’ve got to close the border. This policy of catch-and-release is putting American communities at risk, and it must end now. The Biden administration must reinstate President Trump’s Remain in Mexico policy immediately to keep illegal immigrants out of Missouri and every American community, so we are safe.",
+      "note": "In his weekly newsletter he calls for closing the border, ending catch-and-release and bringing back Remain in Mexico at once.",
+      "subjects": [
+        "waiting in Mexico",
+        "ending catch and release",
+        "closing the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:05.021Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3db6716d5fd7e171325b6fa235c2b9e9bb8053f3a880e824cfd77b5eaddf6d53",
+      "kind": "own-words",
+      "url": "https://graves.house.gov/media/e-newsletters/secure-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "That’s bad enough, but now, with Title 42 set to end at midnight, illegal border crossings are skyrocketing.",
+      "note": "His newsletter ties the end of Title 42 to rising crossings; he does not say whether it should be kept.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:05.021Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e97e309ed36110327f8dbb36d93aafe9e53e873f4005e209998d7725610a09c8",
+      "kind": "own-words",
+      "url": "https://graves.house.gov/media/e-newsletters/secure-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We passed the Secure the Border Act, which resumes construction of the border wall, deploys new technology to the border, increases the number of Border Patrol agents, strengthens laws protecting unaccompanied minors from human traffickers, ends the catch and release of illegal immigrants, and ends the abuse of immigration authorities by the President.",
+      "note": "He describes the House-passed H.R. 2 and its wall, technology, agents and catch-and-release provisions as a solution.",
+      "subjects": [
+        "border wall",
+        "border agents",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:05.021Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c80efde4a3cda604f45f15ad328e1d4f2bfabe322c5502da488d4d4991d2704c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "He voted yes on passage of H.R. 2, which covers wall construction, more agents, and asylum and catch-and-release changes.",
+      "subjects": [
+        "border wall",
+        "border agents",
+        "ending catch and release",
+        "stricter asylum rules"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:05.021Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "fa135363a1231cc3e9efc11d3c9ef077ecfcc9bcbddf51c705fb4ce563e39ab7",
       "kind": "record",
       "url": "https://jasonsmith.house.gov/2020/12/31/we-will-object",
@@ -1601,6 +1690,34 @@
       ],
       "found": 0,
       "at": "2026-10-22T21:49:46.970Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "stricter asylum rules",
+        "border wall and agents",
+        "catch and release"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Sam Graves\" asylum: returned only his own newsletters and releases on refugees, sanctuary cities and border; nothing naming asylum",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: led to his 22 Nov 2024 newsletter urging reinstatement of Remain in Mexico (saved); also a 2021 bill lead not confirmed",
+        "search 3 Title 42 border: led to his 11 May 2023 newsletter mentioning Title 42 ending (saved); no other statement",
+        "search 4 border bill asylum 2024: no page showing his own sponsorship or vote on a 2024 asylum bill; a scorecard result was unclear on which Graves, not used",
+        "search 5 immigration issues border: returned many of his newsletters on wall, enforcement and ending catch-and-release; two read in full",
+        "search 6 site search of his official site for asylum border: returned no pages from his site, only other House and government pages",
+        "his official site graves.house.gov (two newsletters read in full)",
+        "House Clerk roll call 209 of 2023 (vote on H.R. 2)",
+        "blocked: https://ballotpedia.org/Sam_Graves (403)",
+        "not reviewed: congress.gov bill pages and the 2021 Remain in Mexico bill; allowance used on the pages above"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:42:05.021Z",
       "by": "source-collector"
     },
     {

@@ -1781,6 +1781,210 @@
       }
     },
     {
+      "id": "47443e05f3898d9e191e0750d361dee830bd79d38284fe388d7791fa62a351b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-12",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-12): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "7b78d8efa941173a7f0b04358b0fa41ff98d1f5feecdba8729ba1079a6a9f0ad",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2738",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2738-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-04-20",
+      "note": "prime sponsor of US-HR-2738-2023 (introduced 2023-04-20): HR 2738 (118th Congress): Make the Migrant Protection Protocols Mandatory Act of 2023.",
+      "subjects": [
+        "Makes it mandatory, not optional, to return people to a neighboring country while their case is decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2738ih.xml",
+          "sha256": "36291d706745af0f44b9a28709d4e383fe067c1afcee83209be1685236af2f11"
+        }
+      }
+    },
+    {
+      "id": "3dea84081e4e81c642efac7f71429f663c1fa9dab39a854d8c12c6a145352951",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-20",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-04-20): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "e226eeefdcbcc54428d9e25315fcc5a9c41aaea31d87c9a40e0e6abd0b5abc49",
+      "kind": "own-words",
+      "url": "https://williams.house.gov/media-center/press-releases/rep-williams-introduces-bill-make-remain-mexico-policy-permanent",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "passage": "It should be no surprise that Biden, who campaigned on open borders and free healthcare for illegal migrants, would take action to make it easier for illegal immigrants to exploit the asylum process and break our nation's laws.",
+      "note": "In a press release on H.R. 2738, he says ending Remain in Mexico made it easier to exploit the asylum process, and backs making the policy permanent.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:38.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "781f8054b0f4390eee5b888cafe00405fecc6155bb2d5a8b762b9945d3a09da0",
+      "kind": "own-words",
+      "url": "https://williams.house.gov/media-center/press-releases/rep-williams-introduces-bill-make-remain-mexico-policy-permanent-0",
+      "date": "2025-01-16",
+      "date_precision": "day",
+      "passage": "My bill lays the groundwork to restore law and order and secure our nation by federally mandating that those awaiting a court date do so from their country of origin.",
+      "note": "In a press release on H.R. 551, he describes the bill as requiring people with pending immigration court dates to wait in their country of origin.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:38.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a7a93a5bdaf90f5e4d1f290051869f645c6351684594685e4dc629636d43cfee",
+      "kind": "own-words",
+      "url": "https://williams.house.gov/media-center/press-releases/congressman-williams-introduces-bill-protect-our-border-terrorist",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "passage": "My legislation gives the Department of Homeland Security a ‘no excuses’ chance to reset their failed policies by halting immigration functions at our southern border until Sec. Mayorkas can ensure that no terrorists can enter the United States.",
+      "note": "In a press release on the Border Security and Terrorism Prevention Act, he describes a bill that halts immigration functions at the southern border until DHS can ensure no one on the terror watchlist enters.",
+      "subjects": [
+        "stopping immigration functions at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:38.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "81e61cf9958b3c3636d7306ab3260221dd075203e63d79337c8e53e3fc9d5d24",
+      "kind": "own-words",
+      "url": "https://williams.house.gov/issues/immigration-and-border-security",
+      "date": "2025-12-22",
+      "date_precision": "year",
+      "passage": "The Make the Migrant Protection Protocols Mandatory Act (H.R. 551), makes President Trump’s ‘Remain in Mexico’ policy permanent and lays the groundwork to restore law and order by mandating those awaiting a court date do so from their country of origin.",
+      "note": "His official immigration issue page lists the Remain in Mexico bill as work he sponsored. The page is undated; the date given is only the year it was current.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:38.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c356d6ec314d25d45ec81cd85347111afbf727b23c70e250b96dc67d599b6682",
+      "kind": "own-words",
+      "url": "https://williams.house.gov/media-center/newsletters/bidens-border-crisis-is-a-disaster-for-america",
+      "date": "2021-03-20",
+      "date_precision": "day",
+      "passage": "Until we secure the border, halt the number of illegal crossings, and bring back President Trump's effective immigration policies, I will not stop fighting for the safety and security of all Texans.",
+      "note": "In a newsletter that lists rescinding Remain in Mexico and halting wall construction among the causes of the border surge, he calls for bringing back the prior policies.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:38.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f69e69029b58b878c6100fafee36559efbadcabad94f510d46963bac75540a8",
+      "kind": "record",
+      "url": "https://williams.house.gov/media-center/press-releases/rep-williams-issues-statement-house-passage-secure-border-act",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "House passage of H.R. 2, Secure the Border Act",
+      "note": "His press release says he voted for H.R. 2, which he says restarts border wall construction, hires more border patrol agents and ends catch and release. The release does not mention asylum rules.",
+      "subjects": [
+        "border wall, agents or troops",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:38.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "2d286c6a76bd214279474eb1c72fc4bf28894c2aceffdc6c1edc648e39e0d3cc",
       "kind": "record",
       "url": "https://clerk.house.gov/evs/2021/roll010.xml",
@@ -1826,6 +2030,37 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "stopping immigration functions at the border",
+        "asylum process",
+        "border wall and agents",
+        "ending catch and release",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 (\"Roger Williams\" asylum): returned only pages about the 17th-century founder of Rhode Island; nothing on this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages and hearings; led me to his own press releases on the Remain in Mexico bills, read below",
+        "search 3 (Title 42 border): general Title 42 pages; one Vote Smart lead, which now returns a 404; nothing from him on Title 42",
+        "search 4 (border bill asylum 2024): his press releases on the Remain in Mexico bill and the terror-watchlist border bill; no statement from him on the 2024 Senate border bill found",
+        "search 5 (immigration issues border): his issue page, newsletters and columns; a CBS Texas video interview (not reviewed: https://www.cbsnews.com/texas/video/future-legislation-uncertain-as-illegal-immigration-no-longer-just-a-texas-issue-congressman-willia/, video)",
+        "search 6 (his official site, asylum border): his immigration issue page and border press releases; no page of his on asylum itself",
+        "his official site: read https://williams.house.gov/issues/immigration-and-border-security, two Remain in Mexico press releases, the terror-watchlist bill release, the Secure the Border Act statement, and a 2021 newsletter",
+        "extra news search on his 2024 Senate-bill statement: nothing from him found",
+        "blocked: https://ballotpedia.org/Roger_Williams_(Texas) (page returned almost no text)",
+        "blocked: https://votesmart.org/candidate/public-statements/50112/roger-williams/40/immigration (404)",
+        "congress.gov: not fetched; sponsorships are already on file",
+        "status check: a search shows he was unopposed in the March 2026 primary and is on the November 2026 ballot (source: a Ballotpedia result snippet, not fetched)"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:32:38.089Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

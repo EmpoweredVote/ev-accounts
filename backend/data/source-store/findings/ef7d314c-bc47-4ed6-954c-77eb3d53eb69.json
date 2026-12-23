@@ -839,28 +839,6 @@
       }
     },
     {
-      "id": "e6234e2da30f1ffb6e594e0d677699a8c3e6b302cb3809fb552efd5295e1a107",
-      "kind": "own-words",
-      "url": "https://luna.house.gov/issues/issue/?IssueID=10177",
-      "date": "2026-12-22",
-      "date_precision": "year",
-      "passage": "Anna believes the American people have the right to use American oil from American soil. She will continue to lead the charge in Congress for American energy independence by restoring oil and gas leases, reinstating the Keystone XL pipeline, and fighting the Left’s radical Green New Deal regulations.",
-      "note": "Her official energy issues page. It says she will work to restore oil and gas leases and reinstate the Keystone XL pipeline, and to use domestic oil. The page carries no date, so the date is the day it was read.",
-      "subjects": [
-        "restoring oil and gas leases",
-        "more domestic drilling",
-        "Keystone XL pipeline"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:04:29.429Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
@@ -911,6 +889,55 @@
           "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-863-2023.introduced.txt",
           "sha256": "845addb89c11e71409cf7157dc00116485ac0949c1a82a0986923a9bb3e3a1a3"
         }
+      }
+    },
+    {
+      "id": "0fceaaf0e0903f658fc1ebe6128e4903336f0a5ba3b634e6ef51707d10237743",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/871",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-871-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-31",
+      "note": "prime sponsor of US-HR-871-2025 (introduced 2025-01-31): HR 871 (119th Congress): RULES Act.",
+      "subjects": [
+        "Allows asylum applications only at ports of entry",
+        "Shuts out people who entered without inspection or overstayed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr871ih.xml",
+          "sha256": "51527dedfee192640540e20c2720478963ca09a448ef8ca151dc08efdb1e1cc9"
+        }
+      }
+    },
+    {
+      "id": "e6234e2da30f1ffb6e594e0d677699a8c3e6b302cb3809fb552efd5295e1a107",
+      "kind": "own-words",
+      "url": "https://luna.house.gov/issues/issue/?IssueID=10177",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Anna believes the American people have the right to use American oil from American soil. She will continue to lead the charge in Congress for American energy independence by restoring oil and gas leases, reinstating the Keystone XL pipeline, and fighting the Left’s radical Green New Deal regulations.",
+      "note": "Her official energy issues page. It says she will work to restore oil and gas leases and reinstate the Keystone XL pipeline, and to use domestic oil. The page carries no date, so the date is the day it was read.",
+      "subjects": [
+        "restoring oil and gas leases",
+        "more domestic drilling",
+        "Keystone XL pipeline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:29.429Z",
+        "method": "webfetch"
       }
     },
     {

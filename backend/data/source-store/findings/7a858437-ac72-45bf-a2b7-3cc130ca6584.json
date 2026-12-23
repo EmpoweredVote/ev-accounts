@@ -1515,6 +1515,217 @@
       }
     },
     {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "3c5d3d6ed1eb0161acf49c532c44f5676e6bc4cf922718b766587fda72ee6996",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/op-eds/congressman-john-joyce-we-must-stop-de-facto-amnesty-our-southern-border",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "We need to strengthen the asylum system by tightening the \"credible fear\" standard, ensure unaccompanied immigrant children can be quickly and safely returned home to their families in their home countries, and fix the Flores settlement to allow children and parents to be sheltered in custody together.",
+      "note": "Op-ed first run in the Washington Examiner after his Yuma, Arizona border trip; the site page shows a posting date of October 6, 2020, but the text refers to events of early 2019. He calls for a tighter credible fear screening standard and names the Fix the Immigration Loopholes Act as the vehicle.",
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear standard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:57.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1afc6e1242e28caf5a4b1bdce565269df14fc9cedd29ca31fe8d88dfef820e17",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/op-eds/congressman-john-joyce-we-must-stop-de-facto-amnesty-our-southern-border",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "They know that if they come over with a child and claim asylum, they are legally required to be released into the United States within 20 days, and according to the agents we spoke to, many are released within 48 hours. Asylum cases are now so backlogged that these migrants can stay here for up to five years before getting a deportation hearing, and many do not show up to their hearings at all.",
+      "note": "Same op-ed. He describes release of families who claim asylum and the case backlog as the problem, and also says border agents told him a 30-foot wall and more agents are needed.",
+      "subjects": [
+        "asylum backlog",
+        "release after claiming asylum",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:57.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "df4352a89170c098c8568acb57105f25c75a33996a9da0f1dac968f0533ca18d",
+      "kind": "own-words",
+      "url": "https://johnjoyce.house.gov/media/press-releases/dr-joyce-urges-passage-border-security-legislation-title-42-set-expire",
+      "date": "2023-05-09",
+      "date_precision": "day",
+      "passage": "Our Commitment to America means offering an alternative that once again puts Pennsylvania families first,\" said Congressman Joyce. \"It's time to pass the Secure the Border Act.",
+      "note": "Statement in his name on the day he spoke on the House floor, as Title 42 expulsions were about to end. He urges passing H.R. 2; the release describes that bill as restarting wall construction, ending catch and release, and adding agents.",
+      "subjects": [
+        "ending Title 42",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:57.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d13b5ba7b60330057c168189fd782ffe634bf7c492bd92f8c397d098ddbe4fed",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-20/html/CREC-2023-06-20-pt1-PgH2970.htm",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "passage": "It is time to finish the construction of the border wall. It is time to reinstate the remain in Mexico policies that protect American citizens.",
+      "note": "House floor speech in the Congressional Record, a month after Title 42 expulsions ended. He calls for finishing the wall and bringing back Remain in Mexico, and blames the end of Title 42 for added pressure on resources.",
+      "subjects": [
+        "waiting in Mexico",
+        "ending Title 42",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:57.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0f5e05e05da759c8d52920ae84ee1f52a7a2aa47f04b26f535059ec71c3c9323",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-05/pdf/CREC-2024-02-05.pdf",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "By announcing a plan that permits thousands of illegal immigrants to enter the United States and creates new avenues for asylum, this is a bill that will only make our Nation more dangerous.",
+      "note": "House floor speech (titled \"Immigration plan would do irreparable harm\") the day after the Senate released its border and security supplemental bill. He opposes it, objecting to the new asylum avenues, and calls for impeaching the Homeland Security Secretary.",
+      "subjects": [
+        "new asylum avenues opposed",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:57.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c1cb067d863e1d624aab6a6a7ac72c86fec2fe42b4eb92b07d55fe6711eb4546",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2, Secure the Border Act of 2023",
+      "note": "Voted yes on passage. Title I of the bill raises the credible fear screening standard, sets an asylum application fee of at least $50, limits work permits for asylum applicants (none for those who entered other than through a port of entry), and adds new bars and discretionary limits on who can win asylum. It also lets DHS return people arriving by land to the contiguous country while their cases are pending, and resumes wall construction and adds agents. His own release of 2024-01-04 confirms the vote.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "no work permit after crossing between crossings",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:57.482Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "bf66b44b7b1f2a8cff288c3b36de063d3e9955784ba5693a83f0cd69906fe9e5",
       "kind": "own-words",
       "url": "https://johnjoyce.house.gov/media/press-releases/dr-joyce-biden-energy-crisis-hurting-american-families",
@@ -1599,84 +1810,6 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T20:51:59.656Z",
         "method": "webfetch"
-      }
-    },
-    {
-      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-01",
-      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T23:19:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
-          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
-        }
-      }
-    },
-    {
-      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6056-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-11-19",
-      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
-          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
-        }
-      }
-    },
-    {
-      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-9197-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-10-18",
-      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
-      "subjects": [
-        "no federal money for sexual content or gender identity topics for children under 10"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:18.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
-          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
-        }
       }
     },
     {
@@ -1856,6 +1989,38 @@
       ],
       "found": 2,
       "at": "2026-10-22T21:38:06.735Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear standard",
+        "waiting in Mexico",
+        "ending Title 42",
+        "asylum fee",
+        "asylum bar for crossing between crossings",
+        "new avenues for asylum",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (1 House floor day, 2026-11-17; remarks on rail safety and local awards, nothing on the subject)",
+        "search 1 \"John Joyce\" asylum: only historical and mental-hospital pages, nothing on this person",
+        "search 2 \"John Joyce\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\": only a committee roster listing in a hearing record, no statement; found the 2023-06-20 floor speech by other means",
+        "search 3 \"John Joyce\" \"Title 42\" border: his 2023-05-09 floor-speech release and the 2023-06-20 Congressional Record speech; other hits were a different member (Dave Joyce, Ohio), not used",
+        "search 4 \"John Joyce\" border bill asylum 2024: led to his 2024-02-05 floor speech in the Congressional Record and the H.R. 2 vote",
+        "search 5 \"John Joyce\" immigration issues border: his official site press releases, op-ed and Eagle Pass visit release",
+        "search 6 site:johnjoyce.house.gov asylum border: his 2019 op-ed on the credible fear standard and several border releases",
+        "official site https://johnjoyce.house.gov (read the op-ed and press releases)",
+        "Congressional Record 2023-06-20 and 2024-02-05 (read)",
+        "House Clerk roll call 209 of 2023 on H.R. 2 (read)",
+        "H.R. 2 (2023) engrossed text via the bill-text tool (read)",
+        "blocked: https://ballotpedia.org/John_Joyce_(Pennsylvania) (403)",
+        "not reviewed: congress.gov sponsor lists (the five on-file sponsorships already cover them)"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:35:57.482Z",
       "by": "source-collector"
     },
     {

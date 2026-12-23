@@ -354,9 +354,88 @@
           "sha256": "ea6f891e5069bce45242fda15e25bf965aa524571f7cdb83e21c8f469ab1da93"
         }
       }
+    },
+    {
+      "id": "00a7b77d9fca3fa6bc10af6da74d08234c34dd2243cfeb5b0f0c5774fbb0ef74",
+      "kind": "own-words",
+      "url": "https://usvinews.tv/?p=2791116",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "passage": "The Virgin Islands is a place where people come for the American dream,” said Del. Plaskett. “Whether that’s because they were persecuted at home, whether its because there were no opportunities in their home or where they are, whether they are chasing an ideal that we as Americans need to keep forward and we all need to be concerned.",
+      "note": "Quoted by a local TV news outlet about immigration arrests in the Virgin Islands. She names being persecuted at home as one reason people come, and speaks of rights of non-citizens; it says nothing about asylum procedure at the border. The date is the article's publication date.",
+      "subjects": [
+        "general support for the right to asylum",
+        "persecution as a reason to come"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.196Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 and stopping claims",
+        "asylum bar for illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person, nothing on the subject",
+        "search 1 (name + asylum): returned her immigration and TPS press items and local news, no statement on asylum terms at the border",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): no result names her",
+        "search 3 (Title 42 border): no result names her",
+        "search 4 (border bill asylum 2024): no result names her",
+        "search 5 (immigration issues border): returned 2025-2026 local enforcement and TPS coverage; one local news story read and quoted",
+        "search 6 (official site only, asylum border): returned no pages from her own site",
+        "official site: https://plaskett.house.gov/news read, no asylum or border item; the /issues/immigration page returned 404",
+        "blocked: https://stthomassource.com/?p=239045 (page text not retrievable)",
+        "blocked: https://justfacts.votesmart.org/public-statement/1331826 (page text not retrievable; 2019 border wall emergency statement, not reviewed)",
+        "not reviewed: congress.gov bill pages for the three sponsorships already on file",
+        "a caucus framework on border and asylum was read; it does not name her, so nothing saved"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.196Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "fossil-fuels",
       "season": 3,

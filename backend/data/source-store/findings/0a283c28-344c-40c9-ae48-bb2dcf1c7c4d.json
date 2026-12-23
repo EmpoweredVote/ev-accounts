@@ -2,6 +2,26 @@
   "politician_id": "0a283c28-344c-40c9-ae48-bb2dcf1c7c4d",
   "findings": [
     {
+      "id": "48db8be2181c5e93e0c1c385ffb9aa293ad088b1007e27587ef33742913a6939",
+      "kind": "own-words",
+      "url": "https://gallagher.house.gov/issues/national-security-and-foreign-affairs",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Congressman Gallagher believes a strong national defense and secure borders are essential to protecting the American people and our way of life.",
+      "note": "General line on his official issues page saying secure borders are essential. It does not mention asylum, hearings, or any asylum rule. Page is undated; he took office in June 2026.",
+      "subjects": [
+        "secure borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.019Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "0aa4e1b1c22d196419d18b1e516c5f29610f9ccff8e9c6a6b2b0a003150bc54a",
       "kind": "own-words",
       "url": "https://gallagher.house.gov/media/press-releases/gallagher-applauds-house-passage-bipartisan-permitting-reform-lower-costs-american-families",
@@ -70,6 +90,36 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:52:32.816Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims",
+        "border wall, agents or troops",
+        "secure borders"
+      ],
+      "places": [
+        "On the Record (2 House floor days, 2026-07-16 and 2026-11-17): one is a unanimous-consent request on bill sponsorship, the other a land-transfer speech; nothing on the subject",
+        "search 1 \"James Gallagher\" asylum: returned only other people and general asylum pages; nothing on him",
+        "search 2 \"James Gallagher\" Remain in Mexico / Migrant Protection Protocols: returned hearings and policy explainers; nothing on him",
+        "search 3 \"James Gallagher\" Title 42 border: returned a different Gallagher (a Wisconsin member); nothing on this person",
+        "search 4 \"James Gallagher\" border bill asylum 2024: returned Senate and House border bill pages, none naming him; nothing on him",
+        "search 5 \"James Gallagher\" immigration issues border: confirmed he was sworn in 2026-06-10 to finish the term in California's 1st District; no issue page on immigration; a February 2026 TV interview defending immigration agents is secondhand in a radio story",
+        "search 6 site:gallagher.house.gov asylum border: the operator returned no pages from his site; read his official site directly instead (home page, issues list, national security issues page, press releases list): one general line on secure borders, nothing on asylum",
+        "the official House site https://gallagher.house.gov/ (read)",
+        "https://www.mynspr.org/news/2026-02-06/why-trump-endorsed-james-gallagher-in-race-for-lamalfa-seat-california-prop-50 (read; the only immigration quote is the agents' duty to enforce immigration laws, summarised by the fetch tool, not copied)",
+        "congress.gov member page: blocked: https://www.congress.gov/member/james-gallagher/G000607 (403)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/James_Gallagher_(California) (page came back empty)",
+        "blocked: https://ad03.asmrc.org/?p=6261 (state Assembly caucus release on a border tour about trafficking and fentanyl; challenge page, 403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.019Z",
       "by": "source-collector"
     },
     {

@@ -1166,6 +1166,121 @@
       }
     },
     {
+      "id": "b42bef85fb1af8a04cafdab703a0510b902644db04d21f86e9799f5db135c624",
+      "kind": "own-words",
+      "url": "https://bentz.house.gov/media/blog-post/yes-hr2-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The bill reinitiates construction of the border wall, significantly refines and focuses asylum and parole policies, and gives Border Patrol the tools it needs to maintain operational control of the border. This legislation is not perfect, but it is the first and most important step toward much needed comprehensive immigration reform.",
+      "note": "Statement on his official site explaining his yes vote on H.R. 2; he says the bill refines and focuses asylum and parole policies, restarts wall construction and equips Border Patrol. He gives no detail on which asylum rules.",
+      "subjects": [
+        "asylum eligibility rules",
+        "border wall",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.030Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5edc4e5f64ca8a5d9ae0721513dd1f7d4b1a26aff9cb269fb51f503075c728b2",
+      "kind": "own-words",
+      "url": "https://bentz.house.gov/media/blog-post/yes-hr2-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "This legislation, if implemented, would immediately and strongly signal that the U.S. has a real and working border, and that individuals will no longer be allowed to enter without going through the legal immigration process.",
+      "note": "Same statement: says the bill would end entry outside the legal immigration process.",
+      "subjects": [
+        "people crossing between official crossings",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.030Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bd2fde2c16f66ab069c70c234dc0781d1037a16a0c4ec3d928957f3903710c37",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted yes on passage of H.R. 2, Secure the Border Act of 2023, which he says in his own statement changes asylum and parole policy and restarts wall construction.",
+      "subjects": [
+        "asylum eligibility rules",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.030Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a97fac1745f8120380c616e7cd6d5bd50c6a8beab2a2262638ea51d08f5a5391",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll143.xml",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "yea",
+      "note": "Voted yes on the motion to suspend the rules and pass H.R. 3602, End the Border Catastrophe Act, as amended. Its Title I (asylum reform) has a safe third country bar for people who passed through another country, credible fear interview changes, asylum fees, and eligibility rules.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "stricter asylum interview",
+        "asylum fee",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.030Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7f462097b305b6fb63ff8ba0ce7720e46787c5e9fc1cf13ce2cfd6e096a4861a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-04-06",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2022-04-06): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "6561658d3d4d8b97f2f0f39ce10715d766e2066b11d9d56e23910f2f453fc711",
       "kind": "own-words",
       "url": "https://bentz.house.gov/media/press-releases/congressman-cliff-bentz-statement-electoral-college-certification",
@@ -1267,6 +1382,37 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum eligibility rules",
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for passing through another country",
+        "waiting in Mexico",
+        "Title 42 / stopping claims at the border",
+        "border wall",
+        "agents at the border"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Cliff Bentz\" asylum: returned his official site home and media list, general asylum explainers; no asylum statement by him",
+        "search 2 \"Cliff Bentz\" Remain in Mexico / Migrant Protection Protocols: nothing naming him, only background on the policy",
+        "search 3 \"Cliff Bentz\" Title 42 border: nothing naming him, only general Title 42 coverage",
+        "search 4 \"Cliff Bentz\" border bill asylum 2024: led to the Congressional Record for H.R. 3602 (April 2024) and a vote scorecard; used the House Clerk roll call to confirm his votes",
+        "search 5 \"Cliff Bentz\" immigration issues border: led to his own page on the H.R. 2 vote, committee hearing rosters, and an ontheissues.org page (lead only: 2020 survey on border wall, not asylum)",
+        "search 6 site:bentz.house.gov asylum border: returned no pages from his site, only government documents; I then read his media list pages 0-3 directly and found no asylum or border items",
+        "his official site: read https://bentz.house.gov/media/blog-post/yes-hr2-secure-border-act-2023 (own statement on H.R. 2)",
+        "House Clerk roll calls 2023 roll 209 (H.R. 2) and 2024 roll 143 (H.R. 3602)",
+        "Congressional Record 2024-04-19 text of H.R. 3602 (asylum title read)",
+        "blocked: https://ballotpedia.org/Cliff_Bentz (403)",
+        "congress.gov sponsorship pages: not reviewed; no sponsorship on asylum found through other sources"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:20.030Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

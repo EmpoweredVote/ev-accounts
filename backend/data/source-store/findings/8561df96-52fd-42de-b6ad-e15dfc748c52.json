@@ -2387,6 +2387,210 @@
       }
     },
     {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "601c9f7071fe034f4e45e7fe527ec38753b56f2c5f20c4b3bbd94fd43df212f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8382-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-14",
+      "note": "co sponsor of US-HR-8382-2022 (cosponsor 2022-07-14): HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022.",
+      "subjects": [
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+          "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+        }
+      }
+    },
+    {
+      "id": "408935e8f8ebc2b69be7d409528195ac681bc93b411de91221cf212a5ce207d7",
+      "kind": "own-words",
+      "url": "https://rutherford.house.gov/media/press-releases/rutherford-cosponsors-migrant-protection-protocols-act-2022",
+      "date": "2022-07-21",
+      "date_precision": "day",
+      "passage": "The Migrant Protection Protocols Act will reaffirm our commitment to national security and public safety by giving us time to vet migrants before allowing them into our country.",
+      "note": "In his official release on cosponsoring a bill to write the Remain in Mexico policy into law, he says it gives time to vet migrants before entry. The same release says the bill keeps migrants in Mexico for the length of their immigration proceedings.",
+      "subjects": [
+        "waiting in Mexico",
+        "vetting migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:36.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "323387512eea7d4a282b873ef5f2e22914efe7d6ab8815662528859b907a3429",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-12-14/html/CREC-2023-12-14-pt1-PgH6975.htm",
+      "date": "2023-12-14",
+      "date_precision": "day",
+      "passage": "This robust border bill will require the Biden administration to complete the Trump-era border wall, increase the number of Border Patrol agents, reinstate the remain in Mexico policy, and remove all the incentives that are encouraging people to cross our border illegally.",
+      "note": "In House floor remarks he describes H.R. 2, the Secure the Border Act, as requiring a finished border wall, more Border Patrol agents and a return of the Remain in Mexico policy. He says the border problem is a policy issue, not a funding issue.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:36.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "698093f3ad4dabc236837cc60bd31ce5a7e9a90bd4eba358c5325e6df27e9ba1",
+      "kind": "own-words",
+      "url": "https://rutherford.house.gov/media/press-releases/video-release-rutherford-confronts-secretary-mayorkas",
+      "date": "2023-03-31",
+      "date_precision": "day",
+      "passage": "We allow people to invade our country because we do nothing to stop them. All we do is process them more quickly,",
+      "note": "At a House appropriations hearing on the DHS budget, he said the government only processes arrivals faster and does nothing to stop them. This is quoted in his official release.",
+      "subjects": [
+        "faster asylum decisions",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:36.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "222f0a18e6cb415907917e8b73bdf94b252422fa5476d18e01bbb07db31631b9",
+      "kind": "own-words",
+      "url": "https://rutherford.house.gov/media/press-releases/rutherford-seeks-clarity-illegal-immigrants-coming-jacksonville",
+      "date": "2021-10-28",
+      "date_precision": "day",
+      "passage": "As people are relocated from the border to the interior of the country while they await proceedings, the Administration must be transparent with state and local agencies about how many illegal immigrants are being moved into their communities.",
+      "note": "In a letter he led with 51 colleagues to the DHS and HHS Secretaries, he asks for details on flights moving people released at the border to other cities while their immigration proceedings are pending. The letter asks questions and does not say who may seek asylum.",
+      "subjects": [
+        "release of migrants into the country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:36.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0880350f6499adebd929a8a222426bf2eed8b3c4013f15f49cda1b7a635bb6f6",
+      "kind": "own-words",
+      "url": "https://rutherford.house.gov/media/press-releases/case-you-missed-it-congressman-rutherford-led-congressional-delegation-southern",
+      "date": "2017-04-21",
+      "date_precision": "day",
+      "passage": "For far too long, the U.S. has failed to dedicate the resources and effort needed to secure our southern border.",
+      "note": "After leading a delegation to the southern border, he says more resources and effort are needed to secure it and to stop illegal immigration. Nothing on asylum terms; saved because no closer 2017 statement was found.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:36.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5dbbe3ba81742bd394985f10a4f7a387e7c63c098a5e5dd6a49c29af78555d51",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "April 2022 House letter to the President urging that Title 42 be kept in place",
+      "note": "He is one of the signers of a House letter asking the President to reverse the decision to end Title 42 expulsions. The letter also criticises the end of the Migrant Protection Protocols and the release of migrants into the interior.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:36.132Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "09c86bc7d401b897f773212e4cadad77017398b487554917b6923a43953e5cf7",
       "kind": "own-words",
       "url": "https://rutherford.house.gov/media/press-releases/rutherford-introduces-bipartisan-bill-protect-floridas-coastline-0",
@@ -2495,58 +2699,6 @@
       }
     },
     {
-      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-01",
-      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T23:19:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
-          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
-        }
-      }
-    },
-    {
-      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6056-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-11-19",
-      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
-          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
-        }
-      }
-    },
-    {
       "id": "1de69ee5fdb22c613be05bdc94bfd3da9f29f2622370317df75837aafd52cc35",
       "kind": "own-words",
       "url": "https://www.wokv.com/news/local/all-three-ne-fl-gop-representatives-plan-object-during-electoral-college-vote-wednesday/EJU6PKBRK5HQLDUGTCDS3OD53I/",
@@ -2618,6 +2770,34 @@
       ],
       "found": 13,
       "at": "2026-10-30T23:33:41.268Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar and stricter asylum rules in border bill",
+        "border wall, agents or troops",
+        "release of migrants into the country",
+        "vetting migrants"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"John Rutherford\" asylum: returned only unrelated old mental-hospital history pages, nothing about this person",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: found his official press release on cosponsoring the Migrant Protection Protocols Act of 2022 (fetched and saved)",
+        "search 3 Title 42 border: found an April 2022 letter to the President signed by him urging Title 42 stay in place (fetched and saved); a Daily Signal story on the 2023 border bill is blocked: https://www.dailysignal.com/2023/05/12/insecure-border-will-get-more-people-murdered-house-republican-shares-harrowing-story-title-42-expires/",
+        "search 4 border bill asylum 2024: only general bill coverage and Congressional Record pages; no 2024 sponsorship or vote by him found",
+        "search 5 immigration issues border: found his official press releases (2017 border visit, 2021 letter on flights, 2023 hearing questioning the DHS Secretary) and a May 2025 hearing story (blocked: https://floridianpress.com/2025/05/rutherford-questions-noem-on-border-security-287g-and-deporting-illegals); the issue-tracker page ontheissues.org was a lead only",
+        "search 6 site search of the official site: the search tool returned no pages from the domain I used; I read his official site rutherford.house.gov press releases directly instead",
+        "official site rutherford.house.gov: read five immigration press releases; nothing found on a hearing before a judge, asylum interviews or fees",
+        "Congressional Record 14 Dec 2023 House floor remarks (govinfo): read, saved",
+        "Ballotpedia: nothing returned to me (empty page); status confirmed by a news search showing he won the August 2026 primary and the November 2026 general election",
+        "congress.gov bill pages: not separately opened; sponsorships already on file"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:36:36.132Z",
       "by": "source-collector"
     },
     {

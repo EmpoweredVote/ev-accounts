@@ -1866,6 +1866,112 @@
       }
     },
     {
+      "id": "c5a58317eaff7fe69ba810a58e2f8c6db50a392381b5e507e6e98da8de53e018",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-14",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-14): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "d3d8f4bfbb75bf0cd14536fa1fd2604494e6c4271868fa27e864a0ad0719d878",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7739",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7739-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-20",
+      "note": "co sponsor of US-HR-7739-2024 (cosponsor 2024-03-20): HR 7739 (118th Congress): Remain in Canada Act of 2024.",
+      "subjects": [
+        "Applies the Migrant Protection Protocols (waiting outside the country for a hearing) at the Canadian border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7739ih.xml",
+          "sha256": "01657bd25a2d94179bebad1adb73e966ef3b06db8e5eb080b803058844ff40c5"
+        }
+      }
+    },
+    {
+      "id": "54283c4af18069a2ec9a485e530e67e8c551a1927efba42aadd44cffeafef30e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9470",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9470-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-12-08",
+      "note": "co sponsor of US-HR-9470-2022 (cosponsor 2022-12-08): HR 9470 (117th Congress): American SAFER Act of 2022.",
+      "subjects": [
+        "Makes wider fast-track removal mandatory for the covered group",
+        "Applies fast-track removal wherever a person is found"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr9470ih.xml",
+          "sha256": "a0f33a2f042656a4b763d2772b5b91c0dcf1e97db400cb17d9cb65fd0fa8fcff"
+        }
+      }
+    },
+    {
+      "id": "1566a99ef4695cfe3c0c39cd0398bf2ab6b34e446ca058406785df6c0890085d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-15",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-04-15): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "c41aae9c081e26b1bab68bccc6a05f7c0e9b841bbfaea626de05fefe39f55cc3",
       "kind": "record",
       "url": "https://clerk.house.gov/evs/2021/roll010.xml",

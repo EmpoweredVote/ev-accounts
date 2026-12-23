@@ -1216,6 +1216,32 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "d3d8f4bfbb75bf0cd14536fa1fd2604494e6c4271868fa27e864a0ad0719d878",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7739",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7739-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-20",
+      "note": "co sponsor of US-HR-7739-2024 (cosponsor 2024-03-20): HR 7739 (118th Congress): Remain in Canada Act of 2024.",
+      "subjects": [
+        "Applies the Migrant Protection Protocols (waiting outside the country for a hearing) at the Canadian border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7739ih.xml",
+          "sha256": "01657bd25a2d94179bebad1adb73e966ef3b06db8e5eb080b803058844ff40c5"
+        }
+      }
     }
   ],
   "searches": [

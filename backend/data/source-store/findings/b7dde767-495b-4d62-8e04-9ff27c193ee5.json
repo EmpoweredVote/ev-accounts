@@ -740,28 +740,6 @@
       }
     },
     {
-      "id": "9ec90c630c1ed14c803a5db8937ae3f2e80893fccda4b36e97b3d6e5db60cb93",
-      "kind": "own-words",
-      "url": "https://www.foxnews.com/media/waltz-faulkner-focus-biden-starve-putin-war-machine-right-now",
-      "date": "2022-10-05",
-      "date_precision": "day",
-      "passage": "Biden could starve Putin's war machine right now by unleashing oil and gas. And they keep telling this fiction that our domestic oil and gas companies, they keep pointing to these leases that they're supposedly not taking advantage of. It's because the administration isn't giving the permits to actually take advantage of them.",
-      "note": "Quoted in a Fox News transcript of a TV interview while a House member: says domestic oil and gas should be released and that the administration is not issuing permits for leases companies already hold.",
-      "subjects": [
-        "more drilling",
-        "faster drilling permits",
-        "oil and gas leases"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:03:21.768Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
@@ -811,6 +789,142 @@
           "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
+      }
+    },
+    {
+      "id": "87b296e9a99722542a2137326cdf7b5f6a6796218aeadeddd28f4274e64e4ddc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-06-14",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-06-14): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "6668b923d1d3a1a21a767d1c4032ab1aa4dfbc8ddbd5d58c7d7d666c0bd37e21",
+      "kind": "own-words",
+      "url": "https://www.wnd.com/2025/01/incoming-nsa-previews-trumps-more-aggressive-approach-to-illegal-immigration/",
+      "date": "2025-01-19",
+      "date_precision": "day",
+      "passage": "Well, you are certainly going to see a much more aggressive action from Border Patrol to lock down our border, number one. Number two, we are working rapidly back towards a ‘Remain in Mexico’ policy. Number three, you’re going to see some of our key partners step up in terms of deportation and taking some of these people back,",
+      "note": "Quoted in a news reprint of his CNN 'State of the Union' interview as incoming national security advisor. He lists more Border Patrol action to lock down the border, a return to a Remain in Mexico policy, and partner countries taking people back.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:59.463Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "be5958c4d0b84c4bf3c3265903547c18364c0ab6757a0aa92d38950df7fe1202",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/577933-mike-waltz-petitions-joe-biden-on-behalf-of-afghan-commando-arrested-near-the-border",
+      "date": "2022-12-23",
+      "date_precision": "day",
+      "passage": "With these factors and his gallant service with American forces in mind … we ask that you consider paroling Mr. Safi into the United States while he awaits a hearing on his justifiable asylum claim.",
+      "note": "From a letter to President Biden that he co-signed, quoted in a news story. It asks that an Afghan commando who crossed illegally be released on parole while his asylum claim awaits a hearing.",
+      "subjects": [
+        "letting people ask for asylum even if they crossed illegally",
+        "asylum hearing",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:59.463Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7e00213bac20d9e49dd4be2228b0fd3ed398da109a8af6f1139a9fb5835ad7c7",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/577933-mike-waltz-petitions-joe-biden-on-behalf-of-afghan-commando-arrested-near-the-border",
+      "date": "2022-12-23",
+      "date_precision": "day",
+      "passage": "We owe it to those who risked their lives to fight with Americans to ensure their safety and it’s despicable this administration would rather deport Abdul than thousands of other migrants illegally crossing our southern border.",
+      "note": "His statement on the same Afghan commando's case, as quoted by a news outlet. He argues the man should not be deported while other illegal crossers are not.",
+      "subjects": [
+        "letting people ask for asylum even if they crossed illegally",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:59.463Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1227a5415be9ec09a4e9cd948ca68b1849994452978e51a3572bc86591e515c4",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2, Secure the Border Act of 2023",
+      "note": "He voted yea on House passage of H.R. 2. Its text has a safe third country asylum bar (sec. 101), a tougher credible fear interview standard (sec. 102), and other border enforcement changes.",
+      "subjects": [
+        "refusing asylum to people who passed through another country",
+        "stricter asylum interview",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:59.463Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ec90c630c1ed14c803a5db8937ae3f2e80893fccda4b36e97b3d6e5db60cb93",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/waltz-faulkner-focus-biden-starve-putin-war-machine-right-now",
+      "date": "2022-10-05",
+      "date_precision": "day",
+      "passage": "Biden could starve Putin's war machine right now by unleashing oil and gas. And they keep telling this fiction that our domestic oil and gas companies, they keep pointing to these leases that they're supposedly not taking advantage of. It's because the administration isn't giving the permits to actually take advantage of them.",
+      "note": "Quoted in a Fox News transcript of a TV interview while a House member: says domestic oil and gas should be released and that the administration is not issuing permits for leases companies already hold.",
+      "subjects": [
+        "more drilling",
+        "faster drilling permits",
+        "oil and gas leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:03:21.768Z",
+        "method": "webfetch"
       }
     },
     {
@@ -954,6 +1068,44 @@
       ],
       "found": 0,
       "at": "2026-10-31T00:14:00.624Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing",
+        "waiting in Mexico",
+        "stricter credible fear interview",
+        "safe third country asylum bar",
+        "asylum for people who crossed illegally",
+        "Title 42 and border closure",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Michael Waltz\" asylum: returned the 2022 letter on an Afghan commando's asylum case, 2023 remarks on asylum as a draw, and his UN ambassador role; opened the letter story",
+        "search 2 \"Michael Waltz\" Remain in Mexico or Migrant Protection Protocols: no result named him; the Jan 2025 CNN interview where he mentions it turned up in search 5 instead",
+        "search 3 \"Michael Waltz\" Title 42 border: 2022-2023 Fox interviews on ending Title 42 and cartels; the pages were video/radio or blocked, nothing readable saved",
+        "search 4 \"Michael Waltz\" border bill asylum 2024: no sponsorship found; led me to the 2023 H.R. 2 roll call, which I checked on the Clerk's site",
+        "search 5 \"Michael Waltz\" immigration issues border: found the Jan 2025 CNN interview (via a news reprint), Jan 2025 and 2024 border interviews",
+        "search 6 site:waltz.house.gov asylum border: returned no page from his House site, and the site no longer resolves (he left the House)",
+        "extra search: his 2023 Fox remark on asylum as a draw; only a secondhand write-up, not saved",
+        "blocked: https://dailycaller.com/2023/05/15/we-have-lost-track-taliban-handing-out-visas-and-passports-to-terrorists-who-can-end-up-at-border-gop-rep-says",
+        "blocked: https://www.bizpacreview.com/2023/05/15/we-have-lost-track-taliban-handing-out-visas-and-passports-to-terrorists-who-can-end-up-at-border-gop-rep-says-1359278/",
+        "blocked: https://floridianpress.com/2024/06/waltz-crow-agree-border-must-be-secure-after-8-isis-terrorists-caught/amp",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/182261/mike-waltz/40/immigration",
+        "blocked: https://ballotpedia.org/Michael_Waltz (empty response)",
+        "https://waltz.house.gov/: does not resolve, so his own official page could not be read",
+        "https://en.wikipedia.org/wiki/Mike_Waltz: confirms he is the UN ambassador since September 2025; not a candidate, so no ballot check needed",
+        "https://floridapolitics.com/archives/577933-mike-waltz-petitions-joe-biden-on-behalf-of-afghan-commando-arrested-near-the-border: read; a news story quoting his letter",
+        "https://www.yahoo.com/news/waltz-says-southern-border-trump-011313550.html: read; border remarks only, nothing on asylum",
+        "https://clerk.house.gov/evs/2023/roll209.xml: read; House roll call on H.R. 2",
+        "bill text US-HR-2-2023 from the saved store: read",
+        "congress.gov sponsorship pages: not opened; the three co-sponsorships are already on file"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:39:59.463Z",
       "by": "source-collector"
     },
     {

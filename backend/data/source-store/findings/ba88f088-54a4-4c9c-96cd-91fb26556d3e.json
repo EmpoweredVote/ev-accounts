@@ -1267,6 +1267,247 @@
       }
     },
     {
+      "id": "f0dde16fef485037aebd7b03dd204ec69a441006fe8e548a22bcf4f614af0c46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-01-25): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "b85c7f4de7759e2c2597695d3256534806b42fcdcd19313d4f6d6d72b07e5fe0",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/media/press-releases/miller-meeks-slams-administration-plan-revoke-title-42",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "Title 42 is an important tool for DHS to help mitigate the potential spread of COVID-19 coming from Central and South America. Title 42 health restrictions should be in place until we have border security; given the number of crossings we are seeing, we are far from having a secure border.",
+      "note": "House floor remarks, posted on her official site, against ending the Title 42 order at the border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ed6a68d1bd803a6381fa6623c1930cf1fb5c6ac99338b14ff6506cbe5b44802",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/media/press-releases/miller-meeks-leads-62-colleagues-letter-administration-plans-secure-border-if",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "passage": "This is the wrong time to stop enforcing Title 42 and I strongly urge the Administration to reconsider this poorly conceived plan.",
+      "note": "Quote in her official release on a letter she led, signed by 62 colleagues, to the Homeland Security Secretary about the end of Title 42.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "973678fc52d4863f6ecf2c0a5681bd190d6e3bcd38791b6f6b5bc0a165aa3ab4",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/media/press-releases/miller-meeks-lesko-introduce-bill-expand-title-42-tackle-drug-crisis",
+      "date": "2022-04-26",
+      "date_precision": "day",
+      "passage": "The Biden Administration must forward a thoughtful and detailed plan to protect our border, support law enforcement, and keep our communities safe. Until that time, Title 42 should remain in place.",
+      "note": "Quote in her official release on introducing a bill to widen Title 42 powers to cover drug imports; she says the order should stay until there is a plan.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71c04253b61c820c1a8aeabcd56e79fe311af59eaef3adb5ab247d9d4b0d6411",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/media/press-releases/miller-meeks-statement-title-42-being-upheld-court",
+      "date": "2022-05-20",
+      "date_precision": "day",
+      "passage": "Today’s decision is a win for our law enforcement officers as they work to combat a growing crisis at the U.S.-Mexico border. Title 42 is an important tool to help them in this fight. The Biden Administration has failed to provide the necessary support, putting border communities at risk, and that is unacceptable. This is the wrong time to revoke Title 42 and I applaud today’s decision.",
+      "note": "Her statement welcoming a court ruling that kept the Title 42 order in place.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bb95e50023544e1341dacae3958e22fbead81ac38cd576f863db534c9d60ba3b",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/issues/border-security",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "On Day One, President Biden overturned Trump-era immigration policies such as ‘Remain in Mexico’ and replaced them with ‘Catch and Release’ policies, which have facilitated the crossing of over 10 million people across our borders since 2021.",
+      "note": "Text on her official border-security issue page criticizing the end of Remain in Mexico and the release of people into the country. The page is undated; it refers to the Laken Riley Act as signed, so it is from 2025.",
+      "subjects": [
+        "waiting in Mexico",
+        "catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b3ff578309dc9960ecd2f95abc74ad38f2ddb75d59ff26392a7bb224285a4686",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/issues/border-security",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I voted in favor of H.R. 2, the Secure the Border Act of 2023. This is the most comprehensive Border Security bill in American history.",
+      "note": "On her issue page she lists her House vote for H.R. 2 as part of her border record; she also lists co-sponsoring the Securing the Border for Public Health Act, which lets health officials restrict migration. Undated page, 2025.",
+      "subjects": [
+        "asylum bar / H.R. 2 border bill",
+        "Title 42 expulsions",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a8b59ee0ac24b9e257d1211acd5ed0dba5da22ad3c9fe984bfaae35ffe01543c",
+      "kind": "own-words",
+      "url": "https://www.iowapublicradio.org/political-news/2024-10-23/what-iowa-candidates-for-congress-say-about-immigration-border",
+      "date": "2024-10-23",
+      "date_precision": "day",
+      "passage": "The border has been out of control for, now, almost four years.",
+      "note": "Iowa Public Radio quotes her from the October 2024 Iowa PBS debate. The same story says she did not get to vote on the Senate bipartisan border plan, which would have let the president close the border to most asylum seekers under certain conditions; it gives no statement of hers on that plan.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "general border control"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d9dea31614552ea3427e8e4e2a1409e0b93ee9da3376c4ab5343dee2b4980f49",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/media/press-releases/rep-miller-meeks-statement-votes-secure-southern-border-support-us-national",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "passage": "I urge the Senate and President Biden to take immediate action to pass H.R. 2 and secure the southern border to stop the flow of illegal immigration, people on terrorist watch list, and fentanyl.",
+      "note": "Her April 2024 statement urging the Senate to pass H.R. 2; the release describes it as restarting the border wall, ending catch and release and adding Border Patrol agents.",
+      "subjects": [
+        "asylum bar / H.R. 2 border bill",
+        "border wall and agents",
+        "catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5f65b203962ec7663d225fa65a44bb45aa9410592891be200030d88784383e14",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act (Roll Call 209)",
+      "note": "She voted yes on House passage of H.R. 2, the Secure the Border Act of 2023, a border bill that includes changes to asylum rules.",
+      "subjects": [
+        "asylum bar / H.R. 2 border bill",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b611c32035982b6a39ec62a9c456ce182e87f1901ef83eab680d1a3c1d8058bf",
+      "kind": "record",
+      "url": "https://millermeeks.house.gov/media/press-releases/miller-meeks-blumenauer-klobuchar-and-graham-reintroduce-bipartisan",
+      "date": "2023-07-14",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Afghan Adjustment Act, reintroduced with bipartisan lead sponsors",
+      "note": "She joined the reintroduction of a bill letting Afghans admitted on temporary status, who now can reach permanent status only through asylum or special visas, apply for permanent residence after added vetting. The bill number is not shown in the release.",
+      "subjects": [
+        "legal pathways",
+        "faster decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:53.337Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "fa782a565299f984dd649bd6759cebb66670d590b6583aaf25d57d9c94cf7a62",
       "kind": "own-words",
       "url": "https://millermeeks.house.gov/media/press-releases/rep-miller-meeks-statement-certification-electoral-college",
@@ -1328,6 +1569,37 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "Remain in Mexico",
+        "Title 42 expulsions",
+        "asylum bar / H.R. 2 border bill",
+        "stricter asylum screening",
+        "border wall and agents",
+        "legal pathways",
+        "stopping asylum claims at the border"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 '\"Mariannette Miller-Meeks\" asylum': returned her Afghan Adjustment Act release, a Title 42 release, a 2021 radio story, and op-eds; opened the release and the radio story",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': no statement of hers on the policy itself; led to her border-security issue page, which mentions it; opened that page",
+        "search 3 'Title 42 border': returned five of her own releases and a floor speech; opened four",
+        "search 4 'border bill asylum 2024': returned her April 2024 vote statement, the H.R. 2 vote and a news story; opened the statement; the H.R. 3602 hit is another member's bill",
+        "search 5 'immigration issues border': returned her releases and 2021 and 2024 Iowa Public Radio stories; opened both",
+        "search 6 site search of her official site for asylum border: only her border-security issue page, which I read",
+        "her official site https://millermeeks.house.gov (issue page and press releases read)",
+        "House Clerk roll call 209 (H.R. 2) checked for her vote",
+        "bill text US-HR-7458-2022 fetched via bill-text tool; no asylum wording in it",
+        "not reviewed: https://iowatorch.com/2023/06/27/miller-meeks-my-resolution-to-protect-our-schools-from-bidens-failed-border-policies (page not found)",
+        "not reviewed: https://iowatorch.com/2024/04/19/miller-meeks-iowa-has-become-a-border-state-under-the-biden-administration (page not found)",
+        "Ballotpedia and congress.gov not opened separately; allowance used on her own pages"
+      ],
+      "found": 10,
+      "at": "2026-12-23T00:39:53.337Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

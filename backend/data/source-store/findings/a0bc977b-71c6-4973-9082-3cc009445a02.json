@@ -1511,6 +1511,58 @@
       }
     },
     {
+      "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-07): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "808bd48e34097fe063edf6574532aa398a639587690dd317fccf2bcbf3b9b8a9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-09",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-03-09): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "636395b3f473d59000e9471d1b337933e84cce0fef41aca64832e5c469edf840",
       "kind": "own-words",
       "url": "https://justthenews.com/politics-policy/energy/rep-troy-nehls-says-democrats-despise-oil-and-gas-industry",
@@ -1596,32 +1648,6 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T20:51:43.553Z",
         "method": "webfetch"
-      }
-    },
-    {
-      "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-07",
-      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-07): HR 5 (118th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T23:19:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
-          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
-        }
       }
     },
     {

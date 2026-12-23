@@ -2030,6 +2030,100 @@
       }
     },
     {
+      "id": "5158649aa026aa2388ddfa55cdd5ddc2aea44e22fc40ba098d8c74bccec1b035",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/adams-announces-no-votes-republican-immigration-measures",
+      "date": "2018-06-21",
+      "date_precision": "day",
+      "passage": "Both the Goodlatte and Ryan bills place unreasonable burdens on DREAMers, they fail to reunify the thousands of families that have been ripped apart by President Trump's zero-tolerance policy, and they decrease legal immigration and asylum in order to pay for a wall that does not address border security.  That is unconscionable and I cannot support these bills.",
+      "note": "Official press release saying she would not support two House immigration bills, one reason given being that they cut asylum and legal immigration to pay for a border wall.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border wall",
+        "fewer asylum grants opposed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3ff4862a3c522f0f71addc5b476912b9f9ce28a786c31eb21750f48d0babb414",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/adams-statement-trump-administrations-immigration-proposal",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "passage": "The Administration's latest immigration plan ignores the Dreamers, limits access for asylum seekers, continues building the ineffective border wall, and focuses on merit visas that favor immigrants from certain backgrounds. This is unacceptable.",
+      "note": "Official statement objecting to a White House immigration plan, including its limits on access for asylum seekers and its continued wall construction.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border wall",
+        "limits on asylum access opposed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ebabff5d9aba5215c75277ba24d4d1f29d7c4732c4bd6b9cd5e4f095aefaf9c7",
+      "kind": "record",
+      "url": "https://www.padilla.senate.gov/?p=73674",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Co-signed letter to the President opposing the expanded Title 42 and a proposed third-country transit asylum bar",
+      "note": "Her name is in the signer list of a letter from about 80 members of Congress, released by a Senate sponsor on this date. The letter says the administration 'can and must continue to expand legal pathways for migrants and refugees into the United States – without further dismantling the right to seek asylum at our border', and opposes a new bar on people who passed through another country. Her signature is shown only by the release's signer list, not by the letter's own signature page.",
+      "subjects": [
+        "Title 42",
+        "asylum bar for passing through another country",
+        "more legal ways to enter",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "0e3174430bb47de279a95eed76ec16a35f14f6a080d87541ea83b7166da2a1cb",
       "kind": "own-words",
       "url": "https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
@@ -2156,6 +2250,38 @@
       ],
       "found": 8,
       "at": "2026-10-30T15:02:00.113Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum access",
+        "asylum limits to pay for a wall",
+        "third-country transit asylum bar",
+        "Title 42 expansion",
+        "waiting in Mexico",
+        "legal pathways",
+        "border wall",
+        "agents at the border"
+      ],
+      "places": [
+        "On the Record (0 meetings, no appearances found)",
+        "search 1 \"Alma Adams\" asylum: returned only old psychiatric-hospital pages, nothing on her",
+        "search 2 \"Alma Adams\" Remain in Mexico / Migrant Protection Protocols: general policy pages only, nothing naming her",
+        "search 3 \"Alma Adams\" Title 42 border: led to the January 2023 bicameral letter (her name is in the signer list, read at the Senate sponsor's page); the news copy of the story was behind a browser check; a claimed May 2023 floor speech by her did not appear in the Congressional Record page I read, so it is not saved",
+        "search 4 \"Alma Adams\" border bill asylum 2024: Congressional Record and bill explainers, nothing confirmed for her; an April 2024 roll-call lead did not show her name on the page I read",
+        "search 5 \"Alma Adams\" immigration issues border: her official press releases (2018, 2019, 2025, 2026); read four of them",
+        "search 6 site:adams.house.gov asylum border: no pages from her site returned; her site was read through search 5 results instead",
+        "her official site press releases: read https://adams.house.gov/media-center/press-releases/adams-announces-no-votes-republican-immigration-measures, adams-statement-trump-administrations-immigration-proposal, adams-responds-trumps-executive-order, rep-adams-statement-ice-funding-package, rep-adams-demands-answers-cbp-operations-charlotte (the last two are about enforcement operations and funding, not asylum terms, so not saved)",
+        "congress.gov: not opened; three cosponsorships already on file",
+        "blocked: https://ballotpedia.org/Alma_Adams (403)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/5935/alma-adams/40/immigration (403)",
+        "https://ontheissues.org/NC/Alma_Adams_Immigration.htm read as a lead only; nothing on asylum terms",
+        "not reviewed: https://ncnewsline.com/2023/01/26/democrats-in-congress-condemn-biden-administration-expansion-of-title-42/ (browser check page)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.216Z",
       "by": "source-collector"
     },
     {

@@ -1369,6 +1369,32 @@
       }
     },
     {
+      "id": "258c6bc05539fefba4b635dc0c59e775815d8c6c26f3a1a4e27371395cf6dc55",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-07-29",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-07-29): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "c6939db79d0157a2fa242517c07930e9ab8c9d970da60d26113f51692d8ba2fa",
       "kind": "own-words",
       "url": "https://dustyjohnson.house.gov/media/press-releases/johnson-statement-counting-electoral-college-votes",
@@ -1470,6 +1496,32 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "stricter asylum interview"
+      ],
+      "places": [
+        "status: lost the 2026-06-02 primary for governor of South Dakota (did not advance to the July 28 runoff); page: https://www.cbsnews.com/news/south-dakota-governor-gop-primary-doeden-rhoden-johnson-hansen/",
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only pages about psychiatric asylums, nothing on this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned hearings and policy explainers, none naming him",
+        "search 3 (Title 42 border): returned his official-site column and releases on Title 42, the Secure the Border Act, expedited removal, and a 2023 radio interview",
+        "search 4 (border bill asylum 2024): returned his official-site releases and Congressional Record pages on the 2023 and 2024 House border bills",
+        "search 5 (immigration issues border): returned his official-site border issue pages, a border trip column and news items",
+        "search 6 (official site, asylum border): returned his official-site border pages and press releases",
+        "his official site: read four releases and columns at https://dustyjohnson.house.gov, then stopped because he is no longer in scope",
+        "Ballotpedia: no usable text came back, not reviewed: https://ballotpedia.org/Dusty_Johnson"
+      ],
+      "found": 0,
+      "at": "2026-12-23T00:32:51.158Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

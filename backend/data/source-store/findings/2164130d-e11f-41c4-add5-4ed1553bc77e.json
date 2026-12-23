@@ -2,6 +2,28 @@
   "politician_id": "2164130d-e11f-41c4-add5-4ed1553bc77e",
   "findings": [
     {
+      "id": "c8f66eef232a1519a31ea30eeb362d34058906da76a4cdfd6bb6f21a07700391",
+      "kind": "own-words",
+      "url": "https://www.wrestlinginc.com/news/2022/04/linda-mcmahon-comments-on-illegals-entering-the-united-states",
+      "date": "2022-04-15",
+      "date_precision": "day",
+      "passage": "The number of illegals entering the US isn't sustainable! @ChadFWolf & I visited the border & spoke w/ @CBP as they fight against the overwhelming # of ppl entering the US illegally We deserve BETTER than a govt that believes in/allows open borders. It's a danger to our country",
+      "note": "A social media post by her, quoted in a wrestling news site story dated 2022-04-15 (the post date is about then), after a visit to the border with a former homeland security official. It speaks of border crossings and open borders in general terms; it does not mention asylum.",
+      "subjects": [
+        "border agents",
+        "illegal crossings",
+        "open borders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.173Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "78239a5b62f91096bd2cae377b1020201d70608d2bf2973fec6bba253b71d015",
       "kind": "own-words",
       "url": "http://web.archive.org/web/20100728090322/http://www.linda2010.com/issues/energy-and-environment/",
@@ -78,6 +100,33 @@
       ],
       "found": 0,
       "at": "2026-10-30T15:01:10.548Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "border bills 2024",
+        "border wall, agents or troops",
+        "illegal crossings"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + asylum): only general biographical pages and news about her confirmation and a lawsuit; nothing on asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): policy explainers and hearings only, none naming her",
+        "search 3 (Title 42 border): news about the policy only, none naming her",
+        "search 4 (border bill asylum 2024): Congressional Record and bill explainers only, none naming her; she holds no legislative seat so no sponsorships exist",
+        "search 5 (immigration issues border): led to a 2022 news story quoting her post from a border visit (saved), a 2010 campaign-era summary on ontheissues.org (lead only, original not reached), and a 2025 House caucus release about a visit that does not mention the border",
+        "search 6 (official site, asylum border): the search engine ignored the site filter and returned general asylum news; nothing from her",
+        "blocked: https://www.ed.gov/search?query=asylum (403 for the Education Department site search)",
+        "Ballotpedia https://ballotpedia.org/Linda_McMahon: fetched, no asylum, border or immigration text found",
+        "web archive copy of her 2010 campaign immigration page: nothing returned"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.173Z",
       "by": "source-collector"
     },
     {

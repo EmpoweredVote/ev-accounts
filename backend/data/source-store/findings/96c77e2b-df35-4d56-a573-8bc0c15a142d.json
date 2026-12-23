@@ -2030,6 +2030,81 @@
       }
     },
     {
+      "id": "72272dbccfb5e5bba23548e9b313ccb7daab43720a95448078e425bcb2d66e0c",
+      "kind": "record",
+      "url": "https://lieu.house.gov/media-center/press-releases/lieu-torres-lead-54-members-urging-dhs-end-policy-deterring-asylum",
+      "date": "2018-12-20",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to DHS Secretary Nielsen urging an end to the policy of deterring asylum seekers at ports of entry (metering)",
+      "note": "He is on the signer list of a 54-member letter asking DHS to immediately end the practice of limiting how many asylum seekers can present claims at official ports of entry, and asking CBP to explain how it will facilitate access to asylum at ports. The letter also argues that turning people back pushes them to cross between crossings.",
+      "subjects": [
+        "asylum at ports of entry",
+        "metering / turning back asylum seekers",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.653Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "491ee77abf6582d3c3c371a9922a945a76970f28c0e192b891ade82c48bd28bf",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Voted no on passage of H.R. 2, Secure the Border Act of 2023 (roll call 209; passed 219-213). The House-passed text raises the credible-fear screening standard, adds an asylum application fee of at least $50, adds a bar for people who passed through another country, limits who may apply to people arriving at a port of entry, lets DHS return arriving people to Mexico while their case is pending, restricts work permits for applicants, and funds a border wall.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for transit through another country",
+        "asylum bar for crossing between crossings",
+        "waiting in Mexico",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.653Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "449cf70ebfdd762fd442d42c1ff861ef03103173fa901b2e2d9d2169d4d4a903",
       "kind": "own-words",
       "url": "https://sherman.house.gov/media-center/press-releases/congressman-brad-sherman-statement-urging-respect-electoral-process",
@@ -2103,6 +2178,40 @@
       "found": 2,
       "at": "2026-10-27T21:30:54.510Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum at ports of entry",
+        "metering / turning back asylum seekers",
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for transit through another country",
+        "asylum bar for crossing between crossings",
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "border wall and agents"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 \"Brad Sherman\" asylum: returned his official site pages and a Vote Smart immigration statements list; Vote Smart page itself blocked by a challenge page (blocked: https://justfacts.votesmart.org/candidate/public-statements/142/brad-sherman/40/immigration); led to the December 2018 ports-of-entry letter",
+        "search 2 \"Remain in Mexico\" / Migrant Protection Protocols: nothing naming him; only hearings and other members' statements",
+        "search 3 \"Title 42\" border: nothing naming him",
+        "search 4 border bill asylum 2024: nothing naming him beyond roll-call lists; no statement found",
+        "search 5 immigration issues border: his January 2026 press release on ICE reform and impeachment articles (enforcement, not asylum terms, not saved), plus older statements on family separation (not saved)",
+        "search 6 site:sherman.house.gov asylum border: site filter not applied; no pages from his site on asylum",
+        "his official site: read https://sherman.house.gov/immigrantrights (know-your-rights and local legal help page, no position on asylum rules), https://sherman.house.gov/media-center/press-releases/congressman-sherman-statement-following-visit-to-immigrant-child (2018, family separation), https://sherman.house.gov/media-center/press-releases/sherman-friedman-chu-lead-push-ice-reform-noem-impeachment; issues list has no border or asylum page",
+        "House clerk roll call 209 of 2023: read, his vote recorded",
+        "bill text store: US-HR-2-2023 (House-passed version) read for asylum provisions",
+        "co-sponsor letter pages on two other members' official sites: read, his name on the signer list",
+        "Ballotpedia and Wikipedia: fetched, nothing on asylum found",
+        "congress.gov: not opened separately; the three bills on file were not collected again",
+        "blocked: https://clerk.house.gov/evs/2023/roll240.xml (error page; used the clerk's roll call 209 page instead)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.653Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

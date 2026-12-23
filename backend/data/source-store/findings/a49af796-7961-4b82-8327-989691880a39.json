@@ -2435,89 +2435,6 @@
       }
     },
     {
-      "id": "2108bbfcd6c412bd37e7acaf583796fc855eee0712f4a0a5435b209430ca2248",
-      "kind": "own-words",
-      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
-      "date": "2017-01-11",
-      "date_precision": "day",
-      "passage": "I am a proud cosponsor of America’s Red Rock Wilderness Act, H.R. 1630, and the Udall-Eisenhower Arctic Wilderness Act, H.R. 139, which would designate 9.2 million acres of Utah land and the coastal plain of the Arctic National Wildlife Refuge in Alaska as protected wilderness in order to preserve their unique natural ecosystems.",
-      "note": "Her official issue page (archived copy, 114th Congress era) says she cosponsored a bill protecting the Arctic refuge coastal plain as wilderness.",
-      "subjects": [
-        "Arctic refuge kept closed to drilling"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T20:49:32.136Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "4352f4802bdadae2c6fa193804fbad04d1e8d5f08d8f055eabf94110123e3de2",
-      "kind": "own-words",
-      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
-      "date": "2017-01-11",
-      "date_precision": "day",
-      "passage": "I am proud of my record as an advocate for protecting the environment during my time in the New York State Assembly, especially my role in supporting a bill that would have instituted a moratorium on hydraulic fracturing in New York State. As the debate over allowing hydrofracking continues in New York and elsewhere, it is critical that the federal government ensure that natural-gas extraction is done safely and responsibly.",
-      "note": "Says she backed a state fracking moratorium bill and wants federal assurance that gas extraction is done safely.",
-      "subjects": [
-        "moratorium on fracking",
-        "limits on how companies drill"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T20:49:32.136Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "d2450e6c537cfb63b7a6c533c24d20c5859087f53220546c0c144130296166ee",
-      "kind": "own-words",
-      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
-      "date": "2017-01-11",
-      "date_precision": "day",
-      "passage": "I am a proud cosponsor of the Focused Reduction of Effluence and Stormwater runoff through Hydrofracking Environmental Regulation (FRESHER) Act, H.R. 1175, and the Bringing Reductions to Energy's Airborne Toxic Health Effects (BREATHE) Act, H.R. 1154. Together, these bills would bring domestic oil and gas exploration under the permitting systems established by the Clean Air and Clean Water Acts.",
-      "note": "Says she cosponsored two bills putting oil and gas exploration under federal clean air and water permits.",
-      "subjects": [
-        "limits on how companies drill",
-        "oil and gas exploration under clean air and water permits"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T20:49:32.136Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "2f4838fc8abc1808b7669998a478ad0904e5828d14497902b4052f934b0529da",
-      "kind": "own-words",
-      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
-      "date": "2017-01-11",
-      "date_precision": "day",
-      "passage": "I support an energy plan that has a balanced approach, helps consumers now, boosts production of energy from alternative sources, draws from a diverse energy supply, stresses conservation, and protects the environment. Addressing America’s reliance on fossil fuels by investing in renewable-energy sources is essential for protecting our environment and ensuring our nation’s energy security. I will continue to work to ensure expanded domestic energy production does not come at the expense of protecting the environment.",
-      "note": "General energy plan: balanced supply, more alternative energy, less reliance on fossil fuels, domestic production not at the environment's expense.",
-      "subjects": [
-        "moving to clean energy",
-        "balanced energy plan"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T20:49:32.136Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "6c89e043a67b51438f3af26d09833b8330c2f5bc49f6870f4d93255411cd2b87",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
@@ -2650,6 +2567,115 @@
           "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-797-2025.ih.htm",
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
+      "id": "2108bbfcd6c412bd37e7acaf583796fc855eee0712f4a0a5435b209430ca2248",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I am a proud cosponsor of America’s Red Rock Wilderness Act, H.R. 1630, and the Udall-Eisenhower Arctic Wilderness Act, H.R. 139, which would designate 9.2 million acres of Utah land and the coastal plain of the Arctic National Wildlife Refuge in Alaska as protected wilderness in order to preserve their unique natural ecosystems.",
+      "note": "Her official issue page (archived copy, 114th Congress era) says she cosponsored a bill protecting the Arctic refuge coastal plain as wilderness.",
+      "subjects": [
+        "Arctic refuge kept closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4352f4802bdadae2c6fa193804fbad04d1e8d5f08d8f055eabf94110123e3de2",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I am proud of my record as an advocate for protecting the environment during my time in the New York State Assembly, especially my role in supporting a bill that would have instituted a moratorium on hydraulic fracturing in New York State. As the debate over allowing hydrofracking continues in New York and elsewhere, it is critical that the federal government ensure that natural-gas extraction is done safely and responsibly.",
+      "note": "Says she backed a state fracking moratorium bill and wants federal assurance that gas extraction is done safely.",
+      "subjects": [
+        "moratorium on fracking",
+        "limits on how companies drill"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d2450e6c537cfb63b7a6c533c24d20c5859087f53220546c0c144130296166ee",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I am a proud cosponsor of the Focused Reduction of Effluence and Stormwater runoff through Hydrofracking Environmental Regulation (FRESHER) Act, H.R. 1175, and the Bringing Reductions to Energy's Airborne Toxic Health Effects (BREATHE) Act, H.R. 1154. Together, these bills would bring domestic oil and gas exploration under the permitting systems established by the Clean Air and Clean Water Acts.",
+      "note": "Says she cosponsored two bills putting oil and gas exploration under federal clean air and water permits.",
+      "subjects": [
+        "limits on how companies drill",
+        "oil and gas exploration under clean air and water permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2f4838fc8abc1808b7669998a478ad0904e5828d14497902b4052f934b0529da",
+      "kind": "own-words",
+      "url": "https://www.webharvest.gov/congress114th/20170111232930/http://meng.house.gov/issues/energy-and-environment",
+      "date": "2017-01-11",
+      "date_precision": "day",
+      "passage": "I support an energy plan that has a balanced approach, helps consumers now, boosts production of energy from alternative sources, draws from a diverse energy supply, stresses conservation, and protects the environment. Addressing America’s reliance on fossil fuels by investing in renewable-energy sources is essential for protecting our environment and ensuring our nation’s energy security. I will continue to work to ensure expanded domestic energy production does not come at the expense of protecting the environment.",
+      "note": "General energy plan: balanced supply, more alternative energy, less reliance on fossil fuels, domestic production not at the environment's expense.",
+      "subjects": [
+        "moving to clean energy",
+        "balanced energy plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:32.136Z",
+        "method": "webfetch"
       }
     },
     {

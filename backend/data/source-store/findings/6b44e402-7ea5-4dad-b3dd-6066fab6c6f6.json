@@ -2,6 +2,27 @@
   "politician_id": "6b44e402-7ea5-4dad-b3dd-6066fab6c6f6",
   "findings": [
     {
+      "id": "8e22a505cc3f7de66de6a03ca71e2ff591034a77942da2e432824992bb5ba821",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As an American citizen, resident or guest, your humanity is sufficient to guarantee that the government and its actors must treat you humanely.",
+      "note": "From the Human Rights entry on her campaign issues page. It does not mention asylum or the border; it says everyone in the country, including guests, is owed humane treatment and access to legal due process. Saved only because nothing closer exists.",
+      "subjects": [
+        "due process for people in the country",
+        "general human rights"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.458Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "f8a7e8bbb4ceb5e9d98f2a14861a8482fa87e90fa437e751ce5adccad47be86c",
       "kind": "own-words",
       "url": "https://www.fettyandersonforsenate.com/issues",
@@ -91,6 +112,42 @@
       ],
       "found": 0,
       "at": "2026-10-30T22:46:44.449Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "due process for people in the country"
+      ],
+      "places": [
+        "scope note: the brief says sitting member of Congress, but every page found shows a candidate for U.S. Senate in West Virginia (won the May 2026 primary, general election 3 Nov 2026; former Morgantown council member); no congress.gov record exists for this person, so no bills or votes to list. I did not find the November result",
+        "On the Record: 0 meetings",
+        "search 1 (name + asylum): nothing about this person; results were about historical mental asylums",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing about this person",
+        "search 3 (name + Title 42 border): nothing about this person",
+        "search 4 (name + border bill asylum 2024): nothing about this person",
+        "search 5 (name + immigration issues border): nothing about this person",
+        "search 6 (official site only, site: operator): returned no pages from her site; I read her campaign site directly instead: https://www.fettyandersonforsenate.com/issues, /platform and /about have no immigration, asylum or border section",
+        "extra search: name + West Virginia Congress, which confirmed the Senate candidacy",
+        "extra search: name + Senate + immigration, ICE, border: nothing about this person",
+        "https://www.jejunemagazine.com/home/rachel-anderson-us-senate-west-virginia: a magazine profile, not her own words; mentions only her personal history with immigration status",
+        "ontheissues.org page for this person: no immigration text, lead only",
+        "https://wtop.com/news/2026/05/rachel-anderson-wins-democratic-nomination-for-u-s-senate-in-west-virginia/: confirms the primary win",
+        "Ballotpedia: page did not return usable text, not reviewed: https://ballotpedia.org/Fetty_Anderson",
+        "not reviewed: https://www.wvmetronewstv.com/2026-west-virginia-u-s-senate-candidate-interviews-metronews-talkline/videos/rachelfa (video)",
+        "congress.gov: no member page applies; she has not served in Congress"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.458Z",
       "by": "source-collector"
     },
     {

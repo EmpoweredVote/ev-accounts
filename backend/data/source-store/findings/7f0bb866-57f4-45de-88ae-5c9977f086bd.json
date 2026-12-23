@@ -1594,6 +1594,191 @@
       }
     },
     {
+      "id": "3d22b56da3fe01ff1a74d8c7bb9904380b5dc72dda032d0d635605bdb35f8596",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-03-02",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2015-03-02): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
+    },
+    {
+      "id": "e8fad87064f9281d199341e5a1ff59efc448efda0b766152bb6143860889bcd9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-08",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-08): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "4029ca030403a09b7cbfdd4eaba299644d466a6aea0765f8459f46609f197d7a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-10-26",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-10-26): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "01a4553592bde9fef4dfc5810a34aa5992d4ab61443c2c850a030ff690a42dd3",
+      "kind": "own-words",
+      "url": "https://loudermilk.house.gov/rep-loudermilk-joins-fox-to-discuss-the-court-decision-on-asylum-seekers-at-the-border-and-georgias-heartbeat-bill",
+      "date": "2019-05",
+      "date_precision": "month",
+      "passage": "I think its huge. I think it’s not just a win for the president; it’s a win for the American people – especially coming from the ninth circuit.",
+      "note": "Asked on a TV interview (posted on his House site) about the appeals court ruling that the government can send asylum seekers back to Mexico to wait for their cases, he calls the ruling a big win.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:41.998Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9a0989a285b932c7b65f421d770c7d4629021a97734318be03e5c978cd555648",
+      "kind": "own-words",
+      "url": "https://loudermilk.house.gov/rep-loudermilk-joins-fox-to-discuss-the-court-decision-on-asylum-seekers-at-the-border-and-georgias-heartbeat-bill",
+      "date": "2019-05",
+      "date_precision": "month",
+      "passage": "It does not take away from the fact Congress needs to act; Congress needs to fix the loopholes that exists in the law; we need to ensure the security of the border, so it’s unfortunate the president has had to take these routes of executive action simply because Congress will not respond.",
+      "note": "Says Congress should change the law to close loopholes rather than leave the matter to executive action, in the same interview about the ruling on sending asylum seekers to Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "closing legal loopholes in asylum law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:41.998Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e2836e79a012d768e5f0d95bd6c84434eccf2c1656c3b29579469d0682b87b26",
+      "kind": "record",
+      "url": "https://loudermilk.house.gov/2022/04/08/rep-loudermilks-weekly-newsletter-211/",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Cosponsored Congressional Review Act resolution disapproving President Biden's decision to end Title 42 (Rep. McCaul)",
+      "note": "His weekly newsletter lists that he cosponsored a resolution to disapprove ending the Title 42 border expulsion order, and headlines that he disapproves of the end of Title 42.",
+      "subjects": [
+        "ending the Title 42 border expulsion order",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:41.998Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "321ae4633ed4b2b2174ce727f5564681dd13fb946aad190a01659fbb170d0cea",
+      "kind": "own-words",
+      "url": "https://loudermilk.house.gov/?p=4613",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "Securing our nation’s borders and protecting the American people are among the federal government’s most fundamental responsibilities.",
+      "note": "Statement on House passage of S.2, the Secure America Act: backs funding for immigration enforcement agencies and law enforcement tools against illegal immigration. Does not mention asylum.",
+      "subjects": [
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:41.998Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d0e69a925b38ebc953803f7ccb621cf9e8fc184ead076aeae43f6f80b7744bbe",
+      "kind": "own-words",
+      "url": "https://loudermilk.house.gov/2024/03/07/rep-loudermilk-on-passage-of-the-laken-riley-act-in-the-u-s-house/",
+      "date": "2024-03-07",
+      "date_precision": "day",
+      "passage": "That’s why House Republicans will not stand by while President Biden and his administration willingly continue to allow dangerous criminals into our country, and subvert our legal immigration laws.",
+      "note": "Statement on House passage of H.R. 7511, the Laken Riley Act, which requires arrest and detention of people here illegally who commit theft offenses; ties it to border security. Not about asylum terms.",
+      "subjects": [
+        "border security funding",
+        "illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:41.998Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "15cfe4aa4dc66ba1ff8a662ddb709692b585b055c0efc92d90d537367f7ddc59",
       "kind": "record",
       "url": "https://loudermilk.house.gov/2020/12/31/rep-loudermilk-to-object-to-georgia-electors-in-u-s-house-of-representatives/",
@@ -1661,6 +1846,34 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum seekers sent back to Mexico",
+        "ending the Title 42 border expulsion order",
+        "illegal crossing",
+        "border security funding",
+        "closing legal loopholes in asylum law"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Barry Loudermilk\" asylum: returned his House site page on a 2019 TV interview about the appeals court ruling on sending asylum seekers back to Mexico; fetched and saved",
+        "search 2 Remain in Mexico / MPP: returned a House site repost of a news story on people in the program dropping claims (outlet's words, not his, not saved) and the 2025 bill already on file",
+        "search 3 Title 42 border: returned his April 2022 weekly newsletter listing a cosponsored resolution against ending Title 42; fetched and saved; also a Newsmax interview page",
+        "search 4 border bill asylum 2024: returned his statement on House passage of H.R. 7511 (Laken Riley Act), saved; nothing tying him to an asylum bill in 2024",
+        "search 5 immigration issues border: returned his House site border pages, a 2022 Newsmax interview page, and a June 2026 statement on S.2 Secure America Act; fetched and saved the latter",
+        "search 6 site search of his official site for asylum border: no asylum-specific page beyond the 2019 interview; also not reviewed: the video itself in the Newsmax pages (a quoted line only)",
+        "his official site https://loudermilk.house.gov (read several pages)",
+        "Ballotpedia https://ballotpedia.org/Barry_Loudermilk: fetch returned no usable 2026 text; search snippet showed he won the November 2024 general election and his site shows him sitting in December 2026",
+        "Vote Smart immigration statements list: lead only, not fetched",
+        "congress.gov: not fetched; cosponsorships already on file"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:35:41.998Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

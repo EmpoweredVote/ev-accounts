@@ -1524,6 +1524,92 @@
       }
     },
     {
+      "id": "1a7a677238f1b3a5818d3f89f2e93aeded71a160b42eeb2922dd75815a98c404",
+      "kind": "own-words",
+      "url": "https://emmer.house.gov/media-center/press-releases/emmer-statement-on-the-expiration-of-title-42",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "Today is the first day since President Biden let Title 42 expire without a strategy to deal with the border. He has opened the floodgates to allow even more international criminals and illicit drugs into our country.",
+      "note": "His own statement on the end of the Title 42 border order; he criticises letting it lapse without a replacement plan. Does not state terms for asylum.",
+      "subjects": [
+        "Title 42",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3b0e21afbbee8ec34c16b24a5f2664e5b408ecc60a4ba9628f4918ee27be1321",
+      "kind": "own-words",
+      "url": "https://dailycaller.com/2024/02/06/tom-emmer-steve-doocy-border-legislation",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "You have to reform the parole process where the president has been abusing it, allowing people to come across the border. You have to reinstate remain in Mexico. You have to end catch and release. And you have to reform our asylum laws.",
+      "note": "Quoted by the Daily Caller from his TV interview on Fox & Friends about the Senate border bill; he lists reinstating Remain in Mexico and reforming asylum laws as needed steps.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum reform",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "200f1a89fec1a43446f3b3223b6a27ed2bb6c3c4e22211b5447916ffd3678527",
+      "kind": "own-words",
+      "url": "https://stefanik.house.gov/2024/2/house-republican-leadership-statement-on-senate-immigration-bill",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "Among its many flaws, the bill expands work authorizations for illegal aliens while failing to include critical asylum reforms. Even worse, its language allowing illegals to be ‘released from physical custody’ would effectively endorse the Biden ‘catch and release’ policy.",
+      "note": "Joint statement issued in his name and three other House leaders, opposing the Senate border bill partly for lacking asylum reforms and for its release language, and urging the Senate to take up H.R. 2.",
+      "subjects": [
+        "asylum reform",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c892f4021136af351f08a4a07b042a9cba1f887ff995e752f3dd88fe7ce01d27",
+      "kind": "own-words",
+      "url": "https://stefanik.house.gov/2024/5/house-gop-leadership-statement-on-the-senate-taking-up-failed-immigration-legislation-this-week",
+      "date": "2024-05-20",
+      "date_precision": "day",
+      "passage": "The Secure the Border Act (H.R.2), which would end the border catastrophe by resuming construction of the border wall, ending the exploitation of parole, reinstating Remain in Mexico, and ending catch-and-release, has also been collecting dust on Schumer’s desk for over a year.",
+      "note": "Joint statement issued in his name and three other House leaders, describing H.R. 2 as including Remain in Mexico, a border wall and an end to catch-and-release, and calling for the Senate to pass it.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.645Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "bccbb6d44f6fa9c26233209210cac05b252fb2f057e8547940a3003966a438fe",
       "kind": "own-words",
       "url": "https://kstp.com/politics/at-issue/at-issue-republican-tom-emmer-points-to-ldquoprocessrdquo-in-presidential-electionbr/",
@@ -1790,6 +1876,40 @@
       ],
       "found": 6,
       "at": "2026-10-30T23:47:20.850Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "asylum reform",
+        "ending catch and release",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Tom Emmer\" asylum: returned news on the Abrego Garcia case, Somali-community remarks and a third-party scorecard; no own-words asylum-terms page; scorecard page itself did not load its content",
+        "search 2 \"Remain in Mexico\" / MPP: nothing naming him; only hearings and policy pages",
+        "search 3 \"Title 42\" border: found his May 2023 statement on its expiration (fetched, on his official site) and a Fox piece behind a wall (not reviewed: https://www.foxnews.com/politics/biden-only-cares-border-because-become-political-liability-rep-tom-emmer)",
+        "search 4 border bill asylum 2024: found his Feb 2024 TV exchange (fetched via a news story) and joint leadership statements (fetched); Washington Times page blocked",
+        "search 5 immigration issues border: official site releases on Minneapolis enforcement operations and sanctuary policy, off the asylum subject",
+        "search 6 site:emmer.house.gov asylum border: search engine returned no asylum page from his site; the official site's Issues menu has no immigration or border page; the Title 42 release was read",
+        "his official site https://emmer.house.gov (Title 42 release read; press release lists searched via results)",
+        "blocked: https://m.washingtontimes.com/news/2024/mar/1/tom-emmer-calls-border-joe-bidens-crime-scene/",
+        "blocked: https://www.axios.com/2023/05/10/republican-border-security-bill-tom-emmer",
+        "blocked: https://www.startribune.com/rep-tom-emmer-pushes-to-impeach-homeland-security-secretary-while-opposing-border-security-bill/600341478",
+        "blocked: https://ballotpedia.org/Tom_Emmer",
+        "blocked: https://clerk.house.gov/evs/2023/roll209 (his H.R. 2 vote not confirmed from a primary source)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (sponsor/cosponsor list not checked)",
+        "H.R. 2 text read via the saved bill-text copy (US-HR-2-2023)",
+        "Votesmart statements page blocked; ontheissues.org treated as a lead only and not cited"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.645Z",
       "by": "source-collector"
     },
     {

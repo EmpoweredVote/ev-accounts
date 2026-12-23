@@ -1235,6 +1235,27 @@
           "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
         }
       }
+    },
+    {
+      "id": "9a0b0d1c9f444d01b5ae2050fdbbd70ee6e35c864cb98b8859dfe045b2a38868",
+      "kind": "own-words",
+      "url": "https://balint.house.gov/issues/issue/?IssueID=14914",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Becca supports comprehensive immigration reform as well as surging resources and increasing efficiencies to reduce processing wait times and alleviate hardships faced by refugees, asylum seekers and other immigrants arriving in the United States.",
+      "note": "Sentence on her official Immigration issue page (undated page). It backs comprehensive immigration reform and more resources to shorten processing waits for asylum seekers and refugees. It does not address hearings, screening, waiting outside the country or border limits.",
+      "subjects": [
+        "faster asylum decisions",
+        "general support for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.167Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1264,6 +1285,39 @@
       ],
       "found": 8,
       "at": "2026-10-30T15:16:03.817Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or screening first",
+        "asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "faster asylum decisions",
+        "general support for asylum seekers"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Becca Balint\" asylum: returned her office's statements on detained immigrants (Mahdawi, a Vermont pastor) and town-hall labor remarks; nothing on who may ask for asylum or on what terms",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming her",
+        "search 3 Title 42 border: nothing naming her",
+        "search 4 border bill asylum 2024: one Congressional Record lead on a House roll call of 2024-04-19 for H.R. 3602 (asylum and border bill); I could not confirm her vote from the record page text, and the Clerk roll-call page and congress.gov were blocked, so no vote is saved",
+        "search 5 immigration issues border: partisan-outlet coverage of a May 2025 town hall on immigrant labor, and committee rosters; no asylum terms",
+        "search 6 official site only: the site filter returned no pages from her site, only hearing transcripts",
+        "official site: https://balint.house.gov/issues/issue/?IssueID=14914 (Immigration issue page, read, one asylum sentence saved)",
+        "official site news list page 7 (read via summary, nothing on asylum or border in the visible text)",
+        "official site news search for asylum (documentquery keyword): one unrelated northern border regional grant release, nothing on the subject",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/3602/all-actions",
+        "blocked: https://clerk.house.gov/evs/2024/roll142.xml",
+        "Ballotpedia and campaign site: not reviewed, web-search allowance used on the six required searches and the official pages",
+        "bills already on file (US-HR-1325-2023, US-HR-2760-2023, US-HR-6397-2025): not collected again"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.167Z",
       "by": "source-collector"
     },
     {

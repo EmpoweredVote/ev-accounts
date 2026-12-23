@@ -1730,6 +1730,225 @@
       }
     },
     {
+      "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-07): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "9554bf9fb969388117482e5868551ee549c06f11ca6c8fcec7ba7d2dcca17dfa",
+      "kind": "own-words",
+      "url": "https://amodei.house.gov/news-releases/congressman-amodei-votes-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "That’s why I was proud to support the Secure the Border Act, legislation that offers commonsense solutions to restore sanity and security at the border.",
+      "note": "Statement in his name after voting for H.R. 2. The release lists what the bill does, including restarting the border wall, more Border Patrol agents, ending catch and release and strengthening and streamlining the asylum process. It also says Title 42 was ending that day and the crisis would worsen.",
+      "subjects": [
+        "border wall, agents or troops",
+        "streamlined asylum process",
+        "ending Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "43dc39cb3bb770587e873181f7ddd304a1dd36077b9f12bf2d12efd430df3fa6",
+      "kind": "record",
+      "url": "https://amodei.house.gov/news-releases/congressman-amodei-votes-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "Passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "He voted for H.R. 2, which his release says would restart border wall construction, add Border Patrol agents, end catch and release and strengthen and streamline the asylum process.",
+      "subjects": [
+        "border wall, agents or troops",
+        "streamlined asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "63d6c2689341fc783a68ef8880df1a5b36f54ecd425ef87df338d0c388f7d6e6",
+      "kind": "own-words",
+      "url": "https://amodei.house.gov/news-releases/amodei-reacts-disappointing-scotus-title-42-immigration-ruling",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "passage": "I’m disappointed that the U.S. Supreme Court today ruled to uphold President Biden’s decision to end Title 42, the Trump-era order better known as the ‘Remain in Mexico’ policy designed to help secure the border and keep Americans safe.",
+      "note": "His statement on the Supreme Court ruling in Biden v. Texas. He regrets the ruling, treats Title 42 and Remain in Mexico as the same order, and says he voted in committee for an amendment to delay ending Title 42.",
+      "subjects": [
+        "ending Title 42",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b4b51e4bb9b8ee582fe47036e9686c1d73fbf0f3009baca562011e9fb3242ce7",
+      "kind": "own-words",
+      "url": "https://appropriations.house.gov/news/remarks/amodei-remarks-fy25-homeland-security-bill-full-committee-markup-record",
+      "date": "2024-06-12",
+      "date_precision": "day",
+      "passage": "And in the middle of an election year, the Administration just announced a proclamation to quote “shut down” the border if encounters between the ports of entry reach a certain level. We’ve been beyond those levels for a while now.",
+      "note": "Committee markup remarks on the June 2024 proclamation limiting asylum when crossings pass a set level. He calls it an election-year gimmick and says the levels were already exceeded. He also calls for more agents, detention beds, technology and $600 million for border wall.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c4fcbdf212a608311ad38c19b9ce26827d714b8d151c29a4c9218715e622d9bf",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/cortez-masto-and-rosen-vote-for-failed-border-bill-in-test-of-new-immigration-politics",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "\"If the border's the biggest issue, then guess what, you'll have a new administration,\" he said. \"And if it's not, then maybe you won't.\"",
+      "note": "Quoted by the Nevada Independent on why most members of his chamber's majority did not support the failed Senate border bill, which included an asylum expulsion mechanism. He says they do not trust the administration to carry out what is passed; he does not state a view on the asylum provisions.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "Senate border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ddc57f059987a84b6db03394ad856ca21ffa2e8bf1178c8e4b486d2f314e1219",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/d-c-download-mark-amodei-sees-infrastructural-challenges-for-mass-deportation",
+      "date": "2024-12-07",
+      "date_precision": "day",
+      "passage": "\"[If] you're a convicted felon, a gang member, or somebody who's been through your hearing and didn't get granted asylum, then I would expect that [those] folks ought to start making arrangements to transition back,\" he said.",
+      "note": "Quoted by the Nevada Independent. He expects people denied asylum after a hearing to be returned to their home countries. The same story says he estimated about a million people had a crime or a denied asylum claim.",
+      "subjects": [
+        "removal after denied asylum",
+        "hearing before a judge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f053db0aebfb1cc3b056004aa5cc6d8e52a3bd7d0820c97274a5d44f008d085",
+      "kind": "own-words",
+      "url": "https://nevadanewsmakers.com/RayHagar/article.asp?ID=528",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "passage": "\"You told people -- and I'm talking about the (Trump) administration, you said 'worst first' and people who have had their (asylum) hearings (and were denied). That's the general mission. And so if that's what you're doing, I should be able to tell you whether they are or not. And I can't tell you.\"",
+      "note": "Quoted in a Nevada Newsmakers story on his interview. He describes the deportation mission as people whose asylum hearings were denied and says enforcement has strayed from it.",
+      "subjects": [
+        "removal after denied asylum",
+        "hearing before a judge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "80b67a3618ff8850259116848d20b0f2370db0b073943ffad5cb470af4ff08cf",
+      "kind": "own-words",
+      "url": "https://amodei.house.gov/news-releases/amodei-statement-securing-americas-future-act",
+      "date": "2018-06",
+      "date_precision": "month",
+      "passage": "We do not have open borders at any of our coastal facilities, international airports, or ports of entry on the northern border and the southwest border should be no exception.",
+      "note": "Statement on H.R. 4760, which he voted for. It says the bill would authorize border wall construction and add 5,000 Border Patrol and 5,000 Customs and Border Protection officers. It does not mention asylum.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6921ffde578e31ff561aa58bb39a13303cfacb9b44dc0ef41d8f92c919132271",
+      "kind": "record",
+      "url": "https://amodei.house.gov/news-releases/amodei-statement-securing-americas-future-act",
+      "date": "2018-06",
+      "date_precision": "month",
+      "instrument_id": "US-HR-4760-2018",
+      "act": "yea",
+      "motion": "Passage of H.R. 4760, Securing America's Future Act",
+      "note": "He voted for H.R. 4760. His release lists mandatory E-Verify, border wall authorization, more agents and a 3-year renewable status for DACA recipients; it does not describe asylum provisions.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:40.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "2b0c8f2fdefc40a07d4fe5a57683b8a605e01e0629ecb9de052e037ae177df72",
       "kind": "own-words",
       "url": "https://amodei.house.gov/energy",
@@ -1816,32 +2035,6 @@
       }
     },
     {
-      "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-07",
-      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-07): HR 5 (118th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T23:19:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
-          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
-        }
-      }
-    },
-    {
       "id": "66138c204c490fa79494dbe101979cc3418ec0190e9a67e8012e3483b0729a16",
       "kind": "record",
       "url": "https://amodei.house.gov/news-releases/amodei-votes-uphold-arizonas-electoral-votes",
@@ -1905,6 +2098,38 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "official crossings staying open",
+        "removal after denied asylum",
+        "border wall, agents or troops",
+        "Title 42"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Mark Amodei\" asylum: returned his House-site releases, Nevada news stories and an issue-tracker page; opened the H.R. 2 release and two news stories",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: no page tying him to the policy; only general policy documents",
+        "search 3 Title 42 border: returned his June 2022 Supreme Court statement and the H.R. 2 release, opened both",
+        "search 4 border bill asylum 2024: returned his FY25 homeland security appropriations pages and a Nevada news story on the failed Senate border bill, opened the committee remarks and the news story",
+        "search 5 immigration issues border: returned his House-site immigration issue page and releases, opened the issue page",
+        "search 6 site: his official site asylum border: the operator returned no pages from his site; read his site pages directly instead",
+        "his official House site (immigration issue page read, nothing on asylum; 2018, 2022 and 2023 releases)",
+        "House Appropriations Committee site (his FY25 markup remarks)",
+        "Nevada Independent (Dec 2024 and Feb 2024 stories) and Nevada Newsmakers (Jan 2026 interview story)",
+        "blocked: https://ballotpedia.org/Mark_Amodei (403)",
+        "not reviewed: congress.gov bill pages (not fetched); the sponsorship already on file was not collected again",
+        "not reviewed: a PBS video on his retirement announcement (video, not fetched); he is a sitting member through the current term"
+      ],
+      "found": 9,
+      "at": "2026-12-23T00:29:40.414Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "fossil-fuels",
       "season": 3,

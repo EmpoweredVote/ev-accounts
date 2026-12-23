@@ -1698,6 +1698,252 @@
       }
     },
     {
+      "id": "a9760a84c5cf28097874abe13b751f27959b2ffabc6e0975413034a0b63fc1ec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/5137",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5137-2014",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2014-07-22",
+      "note": "co sponsor of US-HR-5137-2014 (cosponsor 2014-07-22): HR 5137 (113th Congress): Asylum Reform and Border Protection Act of 2014.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Extends fast-track removal to unaccompanied children",
+        "Bars asylum for people covered by the gang provisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-113hr5137ih.xml",
+          "sha256": "c905e4c037fac13da3d600dd834fb792bc589696e32be685988bede6a81875a4"
+        }
+      }
+    },
+    {
+      "id": "1d2583c4448bc9c884f2b68a0055d13e895916d0df6a24e7116446099a525fb5",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/ranking-member-fleischmann-s-opening-statement-to-secretary-mayorkas-on-border-security",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "passage": "Many migrants our agents encounter are given a notice to appear and sent on their way into the interior of the United States to await a court date, often years into the future – it only encourages more people to come. A better approach would be to ensure that only those with a legitimate fear of persecution, or those who come to the country legally, are successful.",
+      "note": "Opening statement at a DHS budget hearing. He objects to releasing migrants into the country to wait for a court date, and says only people with a legitimate fear of persecution or who come legally should succeed. The next line in the statement is: 'Everyone else must be swiftly removed and sent home.'",
+      "subjects": [
+        "screening for legitimate fear",
+        "notice to appear and court date",
+        "swift removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7bf538d98e9bf88545b4c0d11c682637c7cd960ad299338a9d9067613b3213ca",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/ranking-member-fleischmann-s-opening-statement-to-secretary-mayorkas-on-border-security",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "passage": "The crisis at the border continues to dominate the headlines, in part because of the Administration’s plans to repeal Title 42 – which have now fortunately been blocked by court order, at least temporarily. Roughly half of all migrants your agents and officers encounter illegally crossing the border are subject to removal under the Title 42 authority. If that tool goes away, it has the potential to profoundly impact border security operations.",
+      "note": "He welcomes a court order that blocked the end of Title 42 and describes Title 42 as a tool whose loss would strain border operations.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ba1b31b60c1afe4593c1b7f8eb3e9312b5ac7cead6053c23f9b2bc5adee8d8d6",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/rep-chuck-fleischmann-on-the-biden-administration-ending-title-42-border-protections",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "Today's announcement from the Administration that it would terminate Title 42 is yet another overtly political action from the CDC, at the behest of the Biden Administration, as President Biden pursues his campaign promise to destroy all forms of border security and create an open southern border.",
+      "note": "Statement in his name opposing the announced end of Title 42, calling its end part of an open-border approach.",
+      "subjects": [
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c2c054a61d774074e6a66ab0c104078d503fecd6cc46f2dcef55f54715c9e0f2",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/ranking-member-fleischmann-on-two-million-illegal-border-crossings-in-2022",
+      "date": "2022-09-20",
+      "date_precision": "day",
+      "passage": "Tomorrow, President Biden could restart construction on the border wall, prioritize additional funding for CBP and Immigration and Customs Enforcement (ICE), bring back the ‘Remain in Mexico’ policy, and end the Administration’s unwillingness to secure the border,",
+      "note": "Quoted in his press release: he lists bringing back Remain in Mexico, restarting wall construction and more CBP and ICE funding as steps the President could take.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall",
+        "agents and detention funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "32742c40ec8d5a7e0f62c0ad3b645423dc450cfae3c276a9feaa1a266fb63ba4",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-border-crisis-congress-must-work-administration-fix-our-broken",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "passage": "The core of our immigration crisis, stemming from our broken asylum laws, has resulted in an overwhelming surge of migrant caravans, unaccompanied minors, and family units.",
+      "note": "Statement after a visit to the southwest border. He says broken asylum laws are at the core of the crisis, and says he pushed for more ICE detention beds. It ends: 'Congress must work with the Administration to fix our broken immigration system and secure our sovereignty.'",
+      "subjects": [
+        "broken asylum laws",
+        "detention beds",
+        "asylum reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "56acd9dd968436870b11181d2b2d26b28da10a61f53fdab6c7bb5cbcd65fa11d",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-votes-to-denounce-president-biden-s-open-border-policies",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Feb. 6, 2021: Secretary of State Antony Blinken suspended and began termination procedures for the Trump Administration’s Asylum Cooperative Agreements with El Salvador, Guatemala, and Honduras.",
+      "note": "In his release on voting for H. Res. 957, he lists as an example of undermining border security the suspension of the asylum cooperation agreements with three Central American countries. The same list names the end of Remain in Mexico (Oct. 29, 2021) and of Title 42 (May 11, 2023).",
+      "subjects": [
+        "asylum cooperation agreements",
+        "waiting in Mexico",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a924eb479704270a8eecc78611094c5eb692867e419538acb92d406e59d6a7ca",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-votes-to-secure-the-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "H.R. 2, the Secure the Border Act, delivers on our Commitment to America to re-secure our border and finally end the catastrophe at the southern border. This bill will resume construction of the Border Wall, end catch and release, increase the number of CBP agents, provide law enforcement with more resources, deploy needed technologies at the border, and mandate transparency from Biden’s Department of Homeland Security (DHS) on illegal border crossings.",
+      "note": "His statement on voting for H.R. 2. He describes it as resuming the wall, ending catch and release and adding agents. He does not describe the bill's asylum provisions.",
+      "subjects": [
+        "border wall",
+        "ending catch and release",
+        "agents and technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f9ff03b2d9f28fb7c146341f673fc3bb229aab508fea6e210252d7db84593fa6",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/issues/immigration",
+      "date": "2025-07-03",
+      "date_precision": "year",
+      "passage": "First and foremost, I believe we must secure our borders. By increasing the number of border patrol agents, utilizing advanced technology and prioritizing the laws already in place we can strengthen our border security. This will reduce the number of illegal immigrants entering our country.",
+      "note": "Issue page on immigration. It focuses on border patrol agents, technology and enforcing existing laws; it does not mention asylum. The date is approximate: the page is undated and its newest listed item is from 2025.",
+      "subjects": [
+        "agents and technology",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9de8abc390b342c1135865c78d82fe2dff63f78fac7014710b086ba92a9cc6fc",
+      "kind": "record",
+      "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-votes-to-secure-the-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted for H.R. 2, the Secure the Border Act of 2023, per his own release. The bill is a broad border package that also contains asylum changes. I did not read the bill text.",
+      "subjects": [
+        "border wall",
+        "ending catch and release",
+        "agents and technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0c8aaf8cb50a1786cba5c977ea7d4e15826c8ac5ce9aed476f514039c15add91",
+      "kind": "record",
+      "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-votes-to-denounce-president-biden-s-open-border-policies",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "instrument_id": "US-HRES-957-2024",
+      "act": "yea",
+      "note": "Voted for H. Res. 957, a resolution urging the President to end his border policies and secure the border. His release lists the end of Remain in Mexico, Title 42 and the asylum cooperation agreements among its examples.",
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum cooperation agreements"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:53.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "1094a092ac85764170d27fddccc3097b282bc1af6fdc5e38441a2df2a5e7df17",
       "kind": "own-words",
       "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-statement-on-vote-during-electoral-certification-process",
@@ -1781,6 +2027,35 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum screening for legitimate fear",
+        "notice to appear and court date",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum cooperation agreements",
+        "border wall, agents and detention beds",
+        "broken asylum laws"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 '\"Chuck Fleischmann\" asylum': returned his House site pages and a vote-record list; no page mainly on asylum; led to the 2019 and 2022 statements saved here",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': nothing naming him in results; his September 2022 release (found through other searches) mentions Remain in Mexico",
+        "search 3 'Title 42 border': returned his April 2022 Title 42 release and his April 2022 hearing statement, both saved",
+        "search 4 'border bill asylum 2024': returned his January 2024 release on H. Res. 957 and Congressional Record roll-call pages; no own-words asylum statement",
+        "search 5 'immigration issues border': returned his issue pages and many border press releases; saved the closest ones",
+        "search 6 site:fleischmann.house.gov asylum border: the site filter did not hold; results were mostly other sites; I read his official site pages directly instead",
+        "his official House site: read the immigration issue page, the border security issue page and six press releases (2019, 2022, 2023, 2024)",
+        "blocked: https://ballotpedia.org/Chuck_Fleischmann (403)",
+        "not reviewed: congress.gov bill pages (not opened; existing sponsorships are already on file)",
+        "not reviewed: https://www.foxnews.com/person/f/chuck-fleischmann and https://justfacts.votesmart.org/candidate/public-statements/123456/chuck-fleischmann/40/immigration (leads only, original release pages used instead)"
+      ],
+      "found": 10,
+      "at": "2026-12-23T00:40:53.657Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

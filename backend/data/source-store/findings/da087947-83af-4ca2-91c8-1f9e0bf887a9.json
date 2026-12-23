@@ -480,6 +480,119 @@
       }
     },
     {
+      "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-01",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-01): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
+      "id": "161e2eafde4803f2d6536e17d9ace371601f5aa7db1663d6a8e4b88c3f86ac19",
+      "kind": "own-words",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-s-5",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "I remain deeply committed to passing bipartisan, comprehensive, and compassionate immigration reform, which is why I supported S. 4361 – the Border Act of 2024. This bipartisan bill would have strengthened border protection and provided critical relief to our overwhelmed asylum system, including delivering increased funding to hire more asylum judges to process claims and ensure migrants have a fair opportunity to seek safe haven and opportunity in America.",
+      "note": "In her statement on S. 5 she says she supported the 2024 Senate border bill, and describes it as adding funding for more asylum judges so claims are processed and migrants get a fair chance to seek safe haven.",
+      "subjects": [
+        "more asylum judges",
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee7cc451792b8eccad7e129d0b4e34f0612115e214ee7d9b277fea65fc7d7234",
+      "kind": "own-words",
+      "url": "https://aprilmcclaindelaneyforcongress.com/on-the-issues/immigration",
+      "date": "2024-07-22",
+      "date_precision": "day",
+      "passage": "April supports the bipartisan border agreement announced in the Senate. This bill secures our border and provides critical support to our immigration system, including supplemental appropriations to border security, and new technology to better detect fentanyl and other dangerous contraband.",
+      "note": "Campaign issue page (last modified date shown in the page data) backing the 2024 Senate border agreement, naming border funding and detection technology; it does not mention asylum rules.",
+      "subjects": [
+        "border security funding",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "48028babbf8fe59192e4d31d55c52c08c727d781dcc74926ac1c9bda0f654588",
+      "kind": "own-words",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/rep-mcclain-delaney-pushes-bipartisan-comprehensive-immigration-solutions",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "I support thoughtful, comprehensive immigration reform, but enforcement must reflect basic humanity. Locking up families and children for years will not fix the system.",
+      "note": "Statement on voting against the Stop Illegal Entry Act, which sets mandatory prison terms for unlawful entry; she objects to the penalties applying to children. Related to crossing between official crossings, but it is about criminal penalties, not asylum.",
+      "subjects": [
+        "penalties for illegal entry",
+        "letting people ask for asylum even if they crossed illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c95e78331162a7baf85d0fb6b7882c6abf40f4158ae87a4840208e10c5dbee2b",
+      "kind": "record",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/rep-mcclain-delaney-pushes-bipartisan-comprehensive-immigration-solutions",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3486-2025",
+      "act": "nay",
+      "note": "Her office's release says she voted against the Stop Illegal Entry Act of 2025, which raises penalties for entering or re-entering the country illegally. The bill text on file has no asylum provisions.",
+      "subjects": [
+        "penalties for illegal entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.899Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "f922d09c8d4bad86aeb52744aae3ab691c9a86993476536c1a163a38c10ffa8b",
       "kind": "own-words",
       "url": "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-no-hr-26",
@@ -541,33 +654,6 @@
         "fetched_at": "2026-12-22T20:43:15.229Z",
         "method": "webfetch"
       }
-    },
-    {
-      "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HRES-1603-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-10-01",
-      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-01): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
-      "subjects": [
-        "speaks against book bans",
-        "students free to read books with many viewpoints"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:15:40.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
-          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
-        }
-      }
     }
   ],
   "searches": [
@@ -592,6 +678,38 @@
       ],
       "found": 0,
       "at": "2026-10-30T14:58:38.733Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "more asylum judges",
+        "asylum bar for illegal crossing",
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "stricter asylum interview",
+        "border security funding",
+        "general support for asylum"
+      ],
+      "places": [
+        "On the Record (1 House floor meeting, 2026-11-17; her remarks there are about the FAA, nothing on the subject)",
+        "search 1 (\"April McClain Delaney\" asylum): returned her House site home page and general asylum explainers; nothing of hers on asylum directly",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (Title 42 border): nothing naming her",
+        "search 4 (border bill asylum 2024): led to her House press releases on a 2025 floor vote and her statement on S. 5 (which cites S. 4361), plus news coverage",
+        "search 5 (immigration issues border): led to her campaign immigration page and several House press releases, mostly about ICE detention",
+        "search 6 (site: her House site, asylum border): the search tool returned no pages from her site; I read her House press releases individually instead",
+        "her official House site: read two press releases and the immigration resources page; one release mentions asylum judges",
+        "campaign site immigration page: read, one paragraph on the Senate border agreement",
+        "Ballotpedia: blocked: https://ballotpedia.org/April_McClain_Delaney (page came back empty)",
+        "news: Yahoo copy of a Frederick News-Post story read, her quotes there are about S. 5 only; The Banner story fetched, nothing on asylum",
+        "congress.gov: not reviewed beyond the two bills already on file; bill text for H.R. 3486 read from the saved store, it has no asylum provisions",
+        "still in scope: sitting member of the House from Maryland, the November 2026 floor meeting is on file"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.899Z",
       "by": "source-collector"
     },
     {

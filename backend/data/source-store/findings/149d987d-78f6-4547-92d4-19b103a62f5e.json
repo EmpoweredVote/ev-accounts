@@ -515,6 +515,27 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "bf7129f8f8c8eef72049c1c0c2bfedf0f3df3718b7c882fef8c35cb2ccce5a26",
+      "kind": "own-words",
+      "url": "https://pou.house.gov/media/press-releases/congresswoman-pou-votes-against-funding-increase-department-homeland-security",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Today I voted no on funding the broken Department of Homeland Security. This bill includes no new guardrails against ICE’s exploding lawlessness.",
+      "note": "Her statement explaining a no vote on the January 2026 Homeland Security funding bill. It concerns limits on immigration agents' enforcement, not who may ask for asylum. Saved as the closest item on file about border and immigration agencies.",
+      "subjects": [
+        "border agents funding",
+        "immigration enforcement guardrails"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.129Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -543,6 +564,42 @@
       ],
       "found": 3,
       "at": "2026-12-03T00:25:43.478Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or passing through another country",
+        "pausing asylum claims at the border",
+        "asylum for illegal crossers",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person",
+        "search 1 '\"Nellie Pou\" asylum': returned only unrelated pages about historic mental asylums; nothing on the subject",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned general background pages; none name her",
+        "search 3 'Title 42 border': returned general background pages; none name her",
+        "search 4 'border bill asylum 2024': returned pages on the 2024 Senate border bill; none name her (she took office in January 2025)",
+        "search 5 'immigration issues border': returned her own pages on ICE detention at Delaney Hall, a human smuggling bill and a World Cup ICE bill; nothing on asylum terms",
+        "search 6 'site:pou.house.gov asylum border': no pages from her site returned; nothing on the subject",
+        "her official site (https://pou.house.gov): read the December 2025 newsletter on her smuggling bill, the January 2026 DHS funding press release and newsletter, and the press release list page 6; no asylum item. Guessed issue pages /issues/immigration and /issues/border-security returned 404",
+        "campaign site: not separately reviewed",
+        "bill text: S. 2 (reconciliation funding act, June 2026) fetched via the bill-text command; it has no asylum provisions, so no finding saved",
+        "blocked: https://www.congress.gov/bill/119th-congress/senate-bill/2 (403)",
+        "Ballotpedia: not reviewed",
+        "news searches: found only partisan-campaign characterizations of her votes and a vote-tracker page (a lead, not cited); no news story quoting her on asylum",
+        "her votes on H.R. 3486 and S. 5 are only on a third-party tracker, not confirmed on an official roll call page, so not saved"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.129Z",
       "by": "source-collector"
     },
     {

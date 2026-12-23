@@ -536,6 +536,106 @@
       }
     },
     {
+      "id": "b4aac0b6a0479327763f0aa3da8f96343991f18383f89170c08912ec1568e274",
+      "kind": "own-words",
+      "url": "https://www.smith.senate.gov/sen-tina-smith-urges-trump-administration-to-take-immediate-steps-to-reunite-children-and-families/",
+      "date": "2018-08-14",
+      "date_precision": "day",
+      "passage": "Such reunited families in turn should be released into the community to pursue claims for asylum or other forms of protection for which they may be eligible.",
+      "note": "From a letter to the Homeland Security Secretary that Smith signed with 16 other senators, about families separated at the southwest border. It asks that reunited families be released into the community while they pursue asylum claims, not held in custody.",
+      "subjects": [
+        "release while asylum claim is decided",
+        "family separation at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.734Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fea18a460748c0f17d0ab9e3665b8b43859501ad18f15c7c85e362468863eaca",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.xml",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "motion": "Motion to invoke cloture on the motion to proceed to S. 4361 (rejected 43-50)",
+      "note": "Smith voted yes on cutting off debate on S. 4361, a border security and fentanyl emergency spending bill. Its text, as I read it, hires more asylum officers and sets a special pay rate for them, adds a new asylum processing track at the border with screening by an asylum officer, changes the credible fear standard and asylum bars at the screening interview, and gives a border emergency authority.",
+      "subjects": [
+        "stricter asylum interview",
+        "pausing asylum claims at the border",
+        "asylum officer screening",
+        "faster asylum decisions",
+        "border emergency authority"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.734Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1d22754bf8d9c4333dffc233c8efd5b25d8bb16153a5c3874e45ef2c41e700b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/3036",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-3036-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-13",
+      "note": "co sponsor of US-S-3036-2018 (cosponsor 2018-06-13): S 3036 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating children from parents near the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115s3036is.xml",
+          "sha256": "b14f1e8424c79e059cbd3df1b68428b1f643fcf336114b4ae6d9cec62cdf3416"
+        }
+      }
+    },
+    {
+      "id": "c81783ad1e8e01c0e9ef93eca10fa9370ab68b50b526a01308ce204bf458db9a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/292",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-S-292-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-01-31",
+      "note": "co sponsor of US-S-292-2019 (cosponsor 2019-01-31): S 292 (116th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating families near the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116s292is.xml",
+          "sha256": "7ff0feb91c41094e3997342aab9a8654cb17f9285a698074580558c7d7e9c3e5"
+        }
+      }
+    },
+    {
       "id": "9e56b6987b0887e3fb179ecf29a45b1c0c7b0b06f86734814561d587225ffa49",
       "kind": "own-words",
       "url": "https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-storming-of-u-s-capitol",
@@ -620,6 +720,39 @@
       ],
       "found": 3,
       "at": "2026-12-03T00:47:11.258Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border emergency authority",
+        "release to pursue asylum claims",
+        "faster asylum decisions",
+        "asylum officers hiring",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings found for this person (extract script returned no appearances)",
+        "search 1 \"Tina Smith\" asylum: one news story (hosted on a House member's site) on a Guatemalan woman who came to seek asylum being released from ICE custody after the senator's calls; a vote-record page listing immigration statements; the rest were other people",
+        "search 2 \"Tina Smith\" Remain in Mexico / Migrant Protection Protocols: nothing on the subject, no result named her",
+        "search 3 \"Tina Smith\" Title 42 border: nothing on the subject, results were other members named Smith",
+        "search 4 \"Tina Smith\" border bill asylum 2024: only general coverage of the 2024 Senate border bill; no result named her, so I pulled her vote from the Senate roll-call record and the bill text from the bill-text store",
+        "search 5 \"Tina Smith\" immigration issues border: her Senate site statements on the 2025-26 Minnesota enforcement surge, a DHS nominee vote and the birthright citizenship ruling, plus interviews; nothing on who may ask for asylum or on what terms",
+        "search 6 site:smith.senate.gov asylum border: returned only other senators' pages; I then read her own site directly (immigration tag page and site search for asylum), which led to the 2018 reunification letter",
+        "her official Senate site: read the immigration tag page, the asylum site search, the 2018 family reunification letter page, and the detention oversight visit statement (nothing on asylum)",
+        "senate.gov roll-call votes 2024: checked the vote menu and the S. 4361 cloture vote",
+        "bill-text store: US-S-4361-2024 text held and read",
+        "congress.gov sponsorship pages and Ballotpedia: not reviewed, left unopened when the allowance went to her own site and the vote record; the two sponsorships on file were not re-collected",
+        "no campaign site: she is retiring at the end of the term, so there is no campaign issue page"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.734Z",
       "by": "source-collector"
     },
     {

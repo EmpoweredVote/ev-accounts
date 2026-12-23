@@ -826,6 +826,32 @@
       }
     },
     {
+      "id": "8d5ce0276faee6b50c6412cb33850da0f1dc37d99d858c3347616398f4ee172c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5838",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5838-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-12",
+      "note": "co sponsor of US-HR-5838-2023 (cosponsor 2023-10-12): HR 5838 (118th Congress): SAFER Act.",
+      "subjects": [
+        "Raises the credible fear standard to more likely than not"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5838ih.xml",
+          "sha256": "f93f3002af66450a42de4891b02178f750099cbbecd7f7a6cae10699ddc0db27"
+        }
+      }
+    },
+    {
       "id": "f1d69cfb4bb3dd65c7d2ae8ea0acc6b3766d6b8a0ab1101b0baa79a0a2fea766",
       "kind": "own-words",
       "url": "https://www.wshu.org/news/2020-11-11/long-islanders-echo-officials-in-every-state-no-evidence-of-voter-fraud",

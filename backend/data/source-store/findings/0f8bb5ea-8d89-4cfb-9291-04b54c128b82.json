@@ -1,6 +1,69 @@
 {
   "politician_id": "0f8bb5ea-8d89-4cfb-9291-04b54c128b82",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7c617feb91ae14103391272b94d6eff93209f518a58c245e95a13da88848fdb0",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate",
+      "date": "2026-10-18",
+      "date_precision": "day",
+      "passage": "Now what we need to do is secure the border, that's common sense that's what President Trump has done, and I helped secure the border as United States attorney, by prosecuting criminal illegal aliens and also by going after drug trafficking gangs all the way up to the cartels and tearing them out by the roots,",
+      "note": "Quoted by NBC Montana in a candidate policy roundup. He speaks of securing the border and of prosecuting criminal illegal aliens and drug gangs; nothing about asylum terms.",
+      "subjects": [
+        "border security",
+        "removal of criminal illegal aliens"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.054Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3f9bd476278db61fe866e7cb2c9a3a755ded64c693fc65ca1df246d170608372",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana",
+      "date": "2026-11-15",
+      "date_precision": "day",
+      "passage": "The president did an fantastic job of securing the border, if the Democrats try to open the border again, I will absolutely work against that.",
+      "note": "Quoted by NBC Montana in a post-election interview. He says he would oppose any effort to open the border again; no mention of asylum.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.054Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4ee26e515d08eb3ee06f8549f784216cc06a4aff2be7e66d08ede887a6a62e91",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana",
+      "date": "2026-11-15",
+      "date_precision": "day",
+      "passage": "We need to be sure that we focus on finding violent and other criminal illegal aliens and get them back out of our country to make our country safe. So that needs to be our top priority,",
+      "note": "Quoted by NBC Montana, answering whether the current immigration policy might have been too tough. He names removal of violent and other criminal illegal aliens as the top priority; no mention of asylum.",
+      "subjects": [
+        "removal of criminal illegal aliens",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.054Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +89,39 @@
       ],
       "found": 0,
       "at": "2026-12-02T21:53:50.147Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security",
+        "removal of criminal illegal aliens"
+      ],
+      "places": [
+        "status: elected to the Montana U.S. Senate seat in Nov 2026 (Senator-elect, not yet seated), confirmed by a Nov 2026 local TV news story",
+        "On the Record (0 appearances for this person)",
+        "search 1 '\"Kurt Alme\" asylum': returned only unrelated Norwegian asylum pages; nothing on the subject",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned general policy pages; none mention him",
+        "search 3 'Title 42 border': returned general Title 42 pages; none mention him",
+        "search 4 'border bill asylum 2024': returned pages on the 2024 Senate border bill; none mention him",
+        "search 5 'immigration issues border': returned an issue-tracker page (lead only, one April 2026 radio quote about immigration charges, not fetched at source) plus other members' pages",
+        "search 6 official site: blocked: https://almeforsenate.com/ (403, JavaScript challenge; /issues and /border-security also 403)",
+        "blocked: https://www.alme.senate.gov (403)",
+        "blocked: https://www.congress.gov (403); no sponsored or co-sponsored bills found since he has not held legislative office",
+        "Ballotpedia https://ballotpedia.org/Kurt_Alme: fetch returned an empty body, not reviewed",
+        "https://nbcmontana.com/news/local/alme-bankhead-bodnar-austin-lay-out-policy-positions-in-race-for-senate: read, one border quote saved",
+        "https://nbcmontana.com/news/local/sen-elect-kurt-alme-outlines-priorities-for-montana: read, two quotes saved",
+        "https://www.ktvh.com/news/montana-politics/primary-2026-three-candidates-in-republican-u-s-senate-primary-to-succeed-daines: read, only a reporter's paraphrase on border security, not saved",
+        "no own-words sentence on asylum, hearings, waiting in Mexico or claim limits found"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.054Z",
       "by": "source-collector"
     },
     {

@@ -1632,6 +1632,50 @@
       }
     },
     {
+      "id": "50ee3f772be21c3a551c78df0d098288928684b845cd4cbf0e0d92661a493ff6",
+      "kind": "own-words",
+      "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=1170",
+      "date": "2019-07",
+      "date_precision": "month",
+      "passage": "I believe that, first and foremost, we must fix this crisis that the Administration created with its family separation policy and then hold those responsible accountable for the inhumane treatment of innocent children and desperate families fleeing violence,",
+      "note": "From her office's release ahead of a July 1, 2019 trip to border detention facilities in Texas. She describes families as fleeing violence and calls for fixing the crisis and holding officials accountable for treatment in custody. It does not mention asylum procedure.",
+      "subjects": [
+        "general support for people fleeing violence",
+        "border detention conditions",
+        "family separation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.829Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "25749c7d4d05acb126e82d1ebd559471e5364cc777f465a6e07a74070b9b71b4",
+      "kind": "record",
+      "url": "https://trahan.house.gov/news/documentsingle.aspx?DocumentID=3785",
+      "date": "2026-06-11",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "House reconciliation package adding $70 billion for ICE and CBP",
+      "note": "Her office's release says she voted against a reconciliation package that gives another $70 billion to ICE and CBP. The package also had oversight terms such as agents removing masks, displaying badges and getting signed judicial warrants. It says nothing on asylum terms.",
+      "subjects": [
+        "border agents funding",
+        "immigration enforcement oversight"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.829Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "ce9bbf24da5a9591d7f65387b71cf8726ba193c16db51844eabada242643e548",
       "kind": "own-words",
       "url": "https://lofgren.house.gov/media/press-releases/lofgren-joins-over-100-lawmakers-demanding-trump-reverse-plan-open-new",
@@ -1755,6 +1799,41 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge vs officer screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "asking for asylum after crossing illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "more legal ways or appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances, 0 sources",
+        "search 1 (name + asylum): nothing on her; only her encyclopedia page and general asylum stories",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming her",
+        "search 3 (name + Title 42 border): nothing on Title 42 from her; led to a Vote Smart immigration statements page",
+        "search 4 (name + border bill asylum 2024): nothing naming her on a 2024 border bill; only general coverage of the Senate border bill and a roll-call listing with no subject shown",
+        "search 5 (name + immigration issues border): led to her official site, a 2026 release on ICE and CBP funding, and a 2018 campaign Q&A repeated on ontheissues.org (lead only)",
+        "search 6 (site:trahan.house.gov asylum border): returned no pages from her site; I read her site directly instead (issues list, immigration issue page IssueID=14897, and the releases linked from it)",
+        "her official site: https://trahan.house.gov/issues/issue/?IssueID=14897 read; releases DocumentID 1143, 1170, 1175, 3785, 77 read; the word asylum does not appear in any of them; /issues/immigration returned 404",
+        "campaign site loritrahan.com: archive copy fetched, only an 'Immigration Reform' heading found, no text on the subject",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/182310/lori-trahan/40/immigration (bot check)",
+        "ontheissues.org immigration page read as a lead only; its original is a 2018 campaign page that I could not reach",
+        "congress.gov and Ballotpedia: not opened; the eight cosponsorships were already on file",
+        "NumbersUSA grade card: search snippet only, not fetched"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.829Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "fossil-fuels",
       "season": 3,

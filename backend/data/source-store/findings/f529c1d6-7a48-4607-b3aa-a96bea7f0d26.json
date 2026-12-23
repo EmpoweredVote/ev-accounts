@@ -1427,6 +1427,166 @@
       }
     },
     {
+      "id": "ed2f727e859908cf9f7410b9c3bdb5e902b99282d1ce3e8115d77884da8318be",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-03",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-03): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "14429346abd38d9be90b3240b90ebc26d1c71a127f26d7c659cd1277585cccb4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-02-22",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2022-02-22): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "f26038c946fb81c12dec180f11c309091eff75527b5452bdc66c53f21b1022b1",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-11/html/CREC-2023-05-11-pt1-PgH2258.htm",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "It is immoral, Mr. Speaker, that the Biden administration refuses to take action to end human trafficking, stop the deadly influx of drugs into the United States, confront the cartels, protect those minors that are being trafficked, and enhance our outdated asylum process. Those, by the way, who have legitimate claims, those folks are also victims of this broken system.",
+      "note": "House floor remarks as sponsor of H.R. 2 on the day Title 42 ended. He calls the asylum process outdated and says people with legitimate claims are harmed by the current system. In the same speech he calls ending Title 42 with no plan to secure the border negligent.",
+      "subjects": [
+        "asylum process reform",
+        "Title 42",
+        "legitimate asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.009Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "33852172d678515331328581ac40be8549a85939112e4174791f56f9e7706b85",
+      "kind": "own-words",
+      "url": "https://mariodiazbalart.house.gov/media-center/press-releases/congressman-mario-diaz-balart-introduces-secure-border-act-2023",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "On the other hand, the unmanageable chaos at our border has overwhelmed our federal agencies and prevented those with legitimate asylum cases, fleeing murderous dictatorships, from having their case heard and considered.",
+      "note": "Statement issued in his name on introducing H.R. 2. He says border disorder keeps people with real asylum cases from having them heard, and he ties that to foreign policy toward Venezuela, Cuba and Nicaragua.",
+      "subjects": [
+        "faster asylum decisions",
+        "legitimate asylum claims",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.009Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "89d74a0a85c284494dc307bb85b8c34caa088aa1883c74e3eda82204114e82d5",
+      "kind": "own-words",
+      "url": "https://mariodiazbalart.house.gov/media-center/press-releases/diaz-balarts-statement-end-border-catastrophe-act",
+      "date": "2024-04-19",
+      "date_precision": "day",
+      "passage": "Passage of \"End the Border Catastrophe Act,\" is crucial to providing real solutions to restore order at the southern border, defend our national security, and protect minors – all while upholding the rule of law.",
+      "note": "Statement issued in his name supporting the End the Border Catastrophe Act, which he says draws on core parts of his H.R. 2. The release does not itself describe asylum provisions.",
+      "subjects": [
+        "border security",
+        "asylum limits bill support"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.009Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7438c7373bea3371b27d92619b3d475b57ccf6c4df1f4c3a3a84f7c2c27e20c2",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/715035-you-cant-deport-them-mario-diaz-balart-says-non-criminals-shouldnt-fear-donald-trumps-expulsion-plan",
+      "date": "2025-01-10",
+      "date_precision": "day",
+      "passage": "When we can control the border, when we start with these deportations, part of the goal is to make sure that the legal process can start moving again for those who have legitimate claims for asylum and are suffering the most,",
+      "note": "Direct quote from a Florida Politics report on a luncheon talk. He links tighter border control and deportations to restarting the legal process for people with legitimate asylum claims.",
+      "subjects": [
+        "faster asylum decisions",
+        "legitimate asylum claims",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.009Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dce9ffc8ce71e1b97045fcd201fbaa317064a19d623fe5f488c410aab927478e",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/715035-you-cant-deport-them-mario-diaz-balart-says-non-criminals-shouldnt-fear-donald-trumps-expulsion-plan",
+      "date": "2025-01-10",
+      "date_precision": "day",
+      "passage": "You can’t deport them back to those countries,” he told Florida Politics. “You can’t deport somebody back to a country where you know they’re going to potentially suffer real persecution.",
+      "note": "Direct quote from a Florida Politics interview about people from Venezuela, Nicaragua, Cuba and similar countries. He says people should not be sent back to a country where they would face real persecution.",
+      "subjects": [
+        "protection from return to persecution",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.009Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "708b8b64222fdd1d119c55fbbd6bab44aa44e9bab24e35bb6959c3431e677818",
       "kind": "own-words",
       "url": "https://mariodiazbalart.house.gov/media-center/press-releases/diaz-balart-commends-president-trump-s-announcement-to-extend-offshore",
@@ -1533,58 +1693,6 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-22T22:04:40.267Z",
         "method": "webfetch"
-      }
-    },
-    {
-      "id": "ed2f727e859908cf9f7410b9c3bdb5e902b99282d1ce3e8115d77884da8318be",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "US-HR-5-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2023-03-03",
-      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-03): HR 5 (118th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T23:19:58.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
-          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
-        }
-      }
-    },
-    {
-      "id": "14429346abd38d9be90b3240b90ebc26d1c71a127f26d7c659cd1277585cccb4",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6056-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-02-22",
-      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2022-02-22): HR 6056 (117th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
-          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
-        }
       }
     },
     {
@@ -1711,6 +1819,43 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing or screening for asylum seekers",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or third country",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (\"Mario Diaz-Balart\" asylum): returned his office's releases, 2025 news stories on his work with the administration on asylum screening and protections for Venezuelans and Cubans, and a Florida Politics interview; opened the news story and the interview",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing connecting him to that policy; results were hearings and other members' bills",
+        "search 3 (Title 42 border): returned his H.R. 2 pages, the House floor debate of 2023-05-11 and his 2024 statement; opened the floor record and the releases",
+        "search 4 (border bill asylum 2024): returned his April 2024 statement on the End the Border Catastrophe Act, the H.R. 2 section-by-section and Congressional Record pages; opened the statement",
+        "search 5 (immigration issues border): returned his official immigration issue page and H.R. 2 releases; opened the issue page and the releases",
+        "search 6 (official site only): the site operator returned no pages from his site, so I read his official site (mariodiazbalart.house.gov) pages directly",
+        "his official House site: read the immigration issue page, the H.R. 2 introduction release, the passage release, the floor-remarks release, the End the Border Catastrophe Act statement and the H.R. 2 one-pager PDF",
+        "Congressional Record 2023-05-11 (govinfo): read his floor remarks in full",
+        "https://www.nbcmiami.com/news/local/3-house-republicans-from-florida-with-cuban-roots-carefully-navigate-trumps-immigration-policies/3600672/: read; his asylum-screening remark appears only as a reporter's paraphrase, so not saved",
+        "https://floridapolitics.com/archives/715035-you-cant-deport-them-mario-diaz-balart-says-non-criminals-shouldnt-fear-donald-trumps-expulsion-plan: read; two direct quotes saved",
+        "blocked: https://www.congress.gov/member/mario-diaz-balart/D000600 (403); sponsorships already on file",
+        "blocked: https://ballotpedia.org/Mario_Diaz-Balart (returned no page content)",
+        "blocked: https://floridianpress.com/?p=70603 (403)",
+        "https://en.cibercuba.com/node/304010: opened; no usable passage from him on asylum terms, nothing saved"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:20.009Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "fossil-fuels",
       "season": 3,

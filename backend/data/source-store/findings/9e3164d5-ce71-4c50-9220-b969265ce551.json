@@ -513,6 +513,54 @@
       }
     },
     {
+      "id": "548e62ac1aff19b390e86fc9bb89a1d036b40936b68e6fcd1b4527159109e301",
+      "kind": "own-words",
+      "url": "https://mikekennedy.house.gov/issues/border-security",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "I support securing the border, ending catch and release, and giving the men and women of law enforcement the tools and backing they need to do their jobs.",
+      "note": "From his official issues page (page undated; date shown is the fetch date, year only is reliable). Says he backs border security and ending catch and release; does not mention asylum, hearings or waiting outside the country.",
+      "subjects": [
+        "ending catch and release",
+        "border security, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.693Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "72883114a5c856ea68aa1089d2214c1312dcba6984e3ddba81335776be91d8b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/871",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-871-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-02-04",
+      "note": "co sponsor of US-HR-871-2025 (cosponsor 2025-02-04): HR 871 (119th Congress): RULES Act.",
+      "subjects": [
+        "Allows asylum applications only at ports of entry",
+        "Shuts out people who entered without inspection or overstayed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr871ih.xml",
+          "sha256": "51527dedfee192640540e20c2720478963ca09a448ef8ca151dc08efdb1e1cc9"
+        }
+      }
+    },
+    {
       "id": "ba080f8b6a38c00f5e0f932426f60f3dda892a4e267ff6ba4e871fbb7d5c70f4",
       "kind": "record",
       "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",
@@ -543,6 +591,40 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways to enter",
+        "ending catch and release"
+      ],
+      "places": [
+        "search 1 (name + asylum): nothing on asylum policy; only a campaign-site repost of a news story about a resolution on communism, with no asylum position",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming him; general policy pages only",
+        "search 3 (Title 42 border): nothing naming him; other members and a radio host",
+        "search 4 (border bill asylum 2024): nothing naming him; he was not yet in Congress in 2024; general bill analyses only",
+        "search 5 (immigration issues border): found his official border-security issue page, read in full; no asylum text on it",
+        "search 6 (official site only): the site operator returned no pages from his site; a plain-words search on his name and votes also found no asylum statement",
+        "On the Record (1 meeting, House floor day of 2026-11-17): no mention of asylum or border in the transcript",
+        "official House site, border-security issue page https://mikekennedy.house.gov/issues/border-security: read; asylum not mentioned",
+        "Deseret News story of 2025-08-18 and KSL story on the 2026 immigration funding law: read; both about deportation, legal status and funding, not asylum terms",
+        "blocked: https://ballotpedia.org/Mike_Kennedy_(Utah) (returned empty page)",
+        "blocked: https://www.congress.gov/member/mike-kennedy/K000403 (403 forbidden)",
+        "campaign site mikekennedyforutah.com: seen only in search results, not separately reviewed"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.693Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

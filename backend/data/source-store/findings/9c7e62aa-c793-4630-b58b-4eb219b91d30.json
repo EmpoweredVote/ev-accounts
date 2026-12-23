@@ -1430,6 +1430,97 @@
       }
     },
     {
+      "id": "47443e05f3898d9e191e0750d361dee830bd79d38284fe388d7791fa62a351b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-12",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-12): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
+    },
+    {
+      "id": "c77c9bc50863c8a260477b95ce1f43c4bbb493c2ad9918a3bcaab75024194b15",
+      "kind": "own-words",
+      "url": "https://palmer.house.gov/media-center/in-the-news/yellowhammer-gary-palmer-visits-border-you-need-understand-human-tragedy",
+      "date": "2022-04-26",
+      "date_precision": "day",
+      "passage": "You need to understand the human tragedy that’s taking place because we have left our borders open",
+      "note": "Quoted by a news outlet (reposted on his site) at a press conference during a House trip to the border, which the story says was about how rescinding Title 42 would worsen the border problem. He speaks of open borders, drugs and national security; he does not speak of asylum terms.",
+      "subjects": [
+        "Title 42 expulsions",
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:11.972Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ef2312a16313dd516ba6b41012f7452cd6232aeed50a43a74aa9daacd0497c0c",
+      "kind": "own-words",
+      "url": "https://palmer.house.gov/media-center/press-releases/palmer-votes-secure-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The Secure the Border Act of 2023 responds to the failed border policies of the Biden Administration. It funds more border patrol agents, resuming construction on the border wall, and demands transparency from the Department of Homeland Security.",
+      "note": "Statement issued in his name after House passage of H.R. 2. He names more agents, the border wall and reporting duties. He does not mention asylum in the statement.",
+      "subjects": [
+        "border wall, agents or troops",
+        "border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:11.972Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bd2fde2c16f66ab069c70c234dc0781d1037a16a0c4ec3d928957f3903710c37",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Recorded Yea on passage of H.R. 2, Secure the Border Act of 2023, a House border bill that also limits who may claim asylum, according to news coverage; the bill text was not read here.",
+      "subjects": [
+        "asylum limits in border bill",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:11.972Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "30391ff241d8701b6ca7ed9d0608a0ebe7f6904a0b06a96486bb67dd3d71e15e",
       "kind": "record",
       "url": "https://palmer.house.gov/media-center/press-releases/palmer-announces-intent-support-constitutional-elections",
@@ -1495,6 +1586,35 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person, nothing on the subject",
+        "search 1 (\"Gary Palmer\" asylum): returned only mental-health asylum pages and other people named Palmer; nothing about this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned general program pages and hearings, none naming this person; nothing on the subject",
+        "search 3 (Title 42 border): returned his own site's story of an April 2022 border trip, a May 2023 press release, and other members' pages; read the trip story and press release",
+        "search 4 (border bill asylum 2024): returned his May 2023 press release on H.R. 2 and Congressional Record pages for 2024 bills; no 2024 statement of his on asylum found",
+        "search 5 (immigration issues border): returned his official issue and news pages, a Vote Smart page and ontheissues (lead only); read his issues page and two news items",
+        "search 6 (site: his official site, asylum border): the site filter did not limit results; no asylum page of his own found; his issues page at https://palmer.house.gov/issues/immigration was read and has no asylum text",
+        "official site: read press release on H.R. 2 and a 2022 border-trip story; no page on asylum, credible fear or ports of entry found",
+        "House clerk roll-call records: read roll 209 of 2023 (H.R. 2 passage)",
+        "not reviewed: congress.gov bill pages, Ballotpedia, Vote Smart statements page, the 2018 state news story on his immigration views, and the 2019 public radio interview; allowance not used on them",
+        "bill text: not downloaded; the five bills already on file were not collected again"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:38:11.972Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

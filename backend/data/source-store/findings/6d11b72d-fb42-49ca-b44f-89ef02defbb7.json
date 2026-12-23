@@ -1907,6 +1907,95 @@
       }
     },
     {
+      "id": "e73bbf6dbd4e85b90f4fa08de3c131b5e36b897292123013dcdf0b538d6fda10",
+      "kind": "own-words",
+      "url": "https://democrats-budget.house.gov/news/press-releases/boyle-opening-statement-hearing-cost-border-crisis",
+      "date": "2024-05-08",
+      "date_precision": "day",
+      "passage": "It would have been the toughest and fairest set of reforms to secure the border in two generations. It would have provided $20 billion for border security, hired 1500 new CBP officers and funded more than 100 additional immigration judges. That way, those claiming asylum could have had their cases heard right there, and the overwhelming majority of asylum cases tend to be rejected and in those cases those folks would have been returned to their country of origin.",
+      "note": "Opening remarks as delivered, issued as a committee press release in his name. He describes the 2024 bipartisan Senate border agreement, which was not enacted. He links more immigration judges to asylum claims being heard at the border, and says most are rejected and those people returned.",
+      "subjects": [
+        "more immigration judges",
+        "faster asylum decisions",
+        "border security funding",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.471Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b6facb487c0f1a222f7d7a883fb651767d300a06ef46a27d44dc69969601c65b",
+      "kind": "own-words",
+      "url": "https://democrats-budget.house.gov/news/press-releases/boyle-opening-statement-hearing-cost-border-crisis",
+      "date": "2024-05-08",
+      "date_precision": "day",
+      "passage": "And it would have expanded legal pathways for migrants to work and support their families, those who are following the rules.",
+      "note": "Same remarks. He lists expanded legal pathways as part of the 2024 Senate border agreement he describes.",
+      "subjects": [
+        "more legal ways to come"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.471Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5cb51df68b4a1e7480827adda3d4e8fb5af7b0e0bd793c320492e16e8edbe699",
+      "kind": "own-words",
+      "url": "https://democrats-budget.house.gov/news/press-releases/boyle-opening-statement-hearing-cost-border-crisis",
+      "date": "2024-05-08",
+      "date_precision": "day",
+      "passage": "America does not have an immigration problem. We do, however, let me be clear, currently have a real challenge on our southern border.",
+      "note": "Same remarks. General framing of the border situation as a challenge, with a statement of pride in the country as a nation of immigrants.",
+      "subjects": [
+        "general border statement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.471Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "81d45888da4d91e849cea9b37aafb0b8224f334929d3c3bfcb5896f01bec2d84",
       "kind": "own-words",
       "url": "https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
@@ -2008,6 +2097,42 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "more immigration judges",
+        "faster asylum decisions",
+        "asylum screening",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "legal pathways",
+        "border security funding",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person",
+        "search 1 (\"Brendan Boyle\" asylum): returned only pages about a different person with a similar name; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages only, none naming him; nothing on the subject",
+        "search 3 (Title 42 border): general Title 42 pages and other members' statements, none naming him; nothing on the subject",
+        "search 4 (border bill asylum 2024): general pages on the 2024 Senate border bill and UK bills; none naming him",
+        "search 5 (immigration issues border): returned his May 2024 opening statement at a Budget Committee hearing on the border; saved",
+        "search 6 (site: his official site, asylum border): the search tool returned no pages from his site; nothing on the subject",
+        "https://boyle.house.gov/ home page and national security issues page read; nothing on asylum. His site's own search page: blocked: https://boyle.house.gov/search?search_api_fulltext=asylum (403)",
+        "one more search (Senate border deal, Boyle statement): found only the same May 2024 statement and a January 2026 letter about ICE accountability in DHS funding, which is not about asylum",
+        "https://democrats-budget.house.gov/news/press-releases/boyle-opening-statement-hearing-cost-border-crisis read in full",
+        "blocked: https://www.congress.gov/member/brendan-boyle/B001296 (403)",
+        "blocked: https://clerk.house.gov/evs/2023/roll219.xml (error page); House vote on the 2023 border bill not confirmed",
+        "Ballotpedia: https://ballotpedia.org/Brendan_Boyle returned no readable text; not reviewed",
+        "Four co-sponsorships already on file were not collected again"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.471Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

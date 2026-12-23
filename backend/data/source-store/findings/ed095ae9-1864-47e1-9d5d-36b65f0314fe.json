@@ -1447,6 +1447,32 @@
       }
     },
     {
+      "id": "70f2c008bcdabed62d15ba5c9f7032da0baa9da977034f51820d82819cd58e19",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-23",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-02-23): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "39986d7ddee75c49bfa057e3791a606d90f30421558b4ce4ab6fbb5ee3de40f8",
       "kind": "own-words",
       "url": "https://johnrose.house.gov/media/in-the-news/opinion-election-integrity-matters",
@@ -1554,6 +1580,30 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "border bill asylum 2024"
+      ],
+      "places": [
+        "status: lost the 2026-08-06 primary (for Tennessee governor, and he gave up his House seat to run; page: https://www.newschannel5.com/news/rep-john-rose-concedes-tennessee-governors-race-urges-republicans-to-back-blackburn, a news story on his concession)",
+        "search 1 \"John Rose\" asylum: returned only unrelated mental-asylum history pages, nothing about this person",
+        "search 2 \"John Rose\" Remain in Mexico / Migrant Protection Protocols: returned general program pages and hearings, nothing tied to this person",
+        "search 3 \"John Rose\" Title 42 border: returned several of his House press releases on ending Title 42 (not opened, scope ended at the primary loss)",
+        "search 4 \"John Rose\" border bill asylum 2024: returned his House press releases on the Secure the Border Act and a Senate border proposal (not opened)",
+        "search 5 \"John Rose\" immigration issues border: returned his House press releases on border visits and policy (not opened)",
+        "search 6 site search of his official House site on asylum and border: the search tool returned no pages from that site",
+        "On the Record (7 meeting files extracted, not read because the person is out of scope)",
+        "web search of 2026 Tennessee primary results: shows he lost the governor primary"
+      ],
+      "found": 0,
+      "at": "2026-12-23T00:41:26.970Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

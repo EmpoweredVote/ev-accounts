@@ -110,6 +110,47 @@
       }
     },
     {
+      "id": "baca853b6044f960768ead72c09d4ca18abe469dbf234b0fbfac40e284c7b9d5",
+      "kind": "own-words",
+      "url": "https://www.dgraham.senate.gov/?p=6374",
+      "date": "2026-07-23",
+      "date_precision": "day",
+      "passage": "President Trump was elected with a mandate to clean up the immigration catastrophe created under Joe Biden. I applaud the work the President has done to secure the southern border, but there’s more to be done,",
+      "note": "Statement in her name on her Senate site backing a package of immigration enforcement bills and praising border-securing steps. It does not mention asylum, hearings, or waiting outside the country.",
+      "subjects": [
+        "border security general support"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.741Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f47bd33d739e2e2da824a3b844db344128413957914f304b7b6172e5b0455e03",
+      "kind": "record",
+      "url": "https://www.dgraham.senate.gov/?p=6374",
+      "date": "2026-07-23",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Cosponsor, Detention Authority Clarification Act",
+      "note": "Her Senate site lists her as backing this bill, described as clarifying the legal mandate that people held for immigration violations stay in custody, not be released on bail, while their immigration claims are processed. Described as a cosponsor of the bills listed; bill number not given on the page.",
+      "subjects": [
+        "detention while claims are processed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.741Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "216e9ec7b208c5035a3d49aaeee611b2e0c8d74260d2562c59d79f9599295ede",
       "kind": "own-words",
       "url": "https://wjla.com/news/nation-world/senator-darline-graham-embraces-president-trumps-talking-points-2020-election-save-america-act-fraud-as-primary-runoff-ends",
@@ -157,6 +198,36 @@
       ],
       "found": 4,
       "at": "2026-10-30T23:51:32.563Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "detention while claims are processed",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "status: appointed to the Senate in July 2026, won the 2026 nomination in the August 25 runoff, then lost the November 3, 2026 general election; still in office until the term ends (her own farewell address page, https://www.dgraham.senate.gov/press-releases/icymi-senator-darline-graham-delivers-farewell-address, and news results)",
+        "On the Record (0 meetings; extract script found no appearances)",
+        "search 1 '\"Darline Graham\" asylum': returned news profiles of her appointment and unrelated asylum-history pages; nothing on immigration asylum",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming her",
+        "search 3 Title 42 border: nothing naming her",
+        "search 4 border bill asylum 2024: nothing naming her (she was not in Congress in 2024)",
+        "search 5 immigration issues border: only her own Senate site press release plus pages about her late brother; no campaign issue page found",
+        "search 6 site:dgraham.senate.gov asylum border: engine ignored the site filter; her site's own search for 'asylum' returned no results",
+        "her official Senate site: read the immigration press release (https://www.dgraham.senate.gov/?p=6374), the first-bill release (https://www.dgraham.senate.gov/?p=1381) and the press-release list page 1; the farewell address page mentions nothing on asylum",
+        "blocked: https://ballotpedia.org/Darline_Graham (HTTP 403)",
+        "congress.gov: not reviewed, bill numbers for the cosponsored bills not found on her release",
+        "campaign site: not found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.741Z",
       "by": "source-collector"
     },
     {

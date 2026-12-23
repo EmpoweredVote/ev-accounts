@@ -706,6 +706,112 @@
       }
     },
     {
+      "id": "8bf0130e3864c99f49ce4e26ffcc6367203b035c8935064b910d64b847b1f2b1",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-applauds-passage-secure-border-act-2023-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Today the House passed the single strongest border security bill in our history. This legislation takes on the drug traffickers, human smugglers, those on the terror watch list, and any criminals who wish to do our communities harm.",
+      "note": "Statement in his name praising House passage of H.R. 2. The release text describes the bill as fixing the asylum system, reinstating Remain in Mexico, adding Border Patrol agents and resuming the border wall; his quoted words stress border security and drugs, and support legal immigration.",
+      "subjects": [
+        "Secure the Border Act H.R. 2",
+        "waiting in Mexico",
+        "asylum system overhaul",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4c5b03fcc101ce38db9c24a5394798c2d1d2b49a4432b41b96a5b864dade316",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-applauds-passage-secure-border-act-2023-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "With this legislation, America will continue to shine bright for those across the world who seek the American Dream, while still supporting a robust system of legal immigration that upholds and respects the rule of law.",
+      "note": "Same statement: says the bill keeps America open to those seeking to come through a legal immigration system.",
+      "subjects": [
+        "legal immigration",
+        "Secure the Border Act H.R. 2"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee7f067906f0aeb3aa523ca9736d7cd0a5de44e6dccabde27bcbeb2c444e6157",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Border security is national security, and our approach to combating illegal immigration must be comprehensive and include permanently securing our border, enforcing the rule of law, and ensuring law enforcement has the resources they need to carry out their duties.",
+      "note": "Issue page on his official site. It does not mention asylum; it calls for securing the border and enforcing the law. Page is undated, so the year is the date fetched.",
+      "subjects": [
+        "border security general",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d19362e8dc1a588372410cf52a208e6f7f2bfa24e083e6e10ee429cf6ff263d4",
+      "kind": "own-words",
+      "url": "https://kean.house.gov/media/press-releases/kean-statement-plan-place-illegal-migrants-hunterdon-county-facility",
+      "date": "2024-01-19",
+      "date_precision": "day",
+      "passage": "We cannot ignore the consequences of allowing millions of unvetted illegal migrants to enter our country.",
+      "note": "Statement opposing a state plan to house migrants at a Hunterdon County facility; blames federal border policy. Not about asylum terms.",
+      "subjects": [
+        "border security general",
+        "illegal migrants"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90a09cdf1b48e872e0f8f7c4f6b7e5f6c64be8a384af65eddba957803f0cc199",
+      "kind": "own-words",
+      "url": "https://www.insidernj.com/kean-border/",
+      "date": "2022-01-19",
+      "date_precision": "day",
+      "passage": "From day one of his presidency, Presiden Biden has made it clear that protecting our borders is not a  priority for him or his administration and congressional Democrats are encouraging this approach",
+      "note": "News story (Insider NJ) quoting his campaign release after a visit to the southern border; he was then a House candidate. About border security generally, not asylum.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:06.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "f74c0151ab02cbecde46bf0417ddde27b1788a0c7654cba5cb219a28471cea13",
       "kind": "own-words",
       "url": "https://kean.house.gov/media/press-releases/kean-applauds-passage-strategic-production-response-act",
@@ -795,6 +901,35 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:25:44.453Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum system overhaul",
+        "waiting in Mexico",
+        "Title 42 ending",
+        "border wall and agents",
+        "illegal migrants and border security",
+        "legal immigration"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file, nothing on the subject",
+        "search 1 (\"Thomas Kean Jr.\" asylum): returned his Jan 2024 press release on a migrant housing plan, plus unrelated pages about a hospital stay; nothing on asylum terms",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned general policy pages, none naming him; his only link found is the H.R. 2 press release",
+        "search 3 (Title 42 border): returned his May 2023 H.R. 2 press release and a Jan 2024 floor special order; read both",
+        "search 4 (border bill asylum 2024): returned the H.R. 2 release, news on the Senate border deal saying NJ's House members gave no stated stance, and floor records; no own-words on the deal found",
+        "search 5 (immigration issues border): returned his issue page, the Roxbury facility letters and coverage, a 2022 border-visit story; read the issue page and the 2022 story",
+        "search 6 (site kean.house.gov asylum border): returned the H.R. 2 release as the only page of his own on the subject",
+        "his official site: read https://kean.house.gov/issues/immigration, the H.R. 2 release and the Jan 2024 statement",
+        "congress.gov: not searched directly; the two sponsorships already on file were not re-collected",
+        "blocked: https://ballotpedia.org/Thomas_Kean_Jr. (fetch returned no usable text)",
+        "https://ontheissues.org/NJ/Thomas_Kean_Jr__Immigration.htm: a lead only, text appears to be an older campaign statement, not used",
+        "not reviewed: https://newjerseymonitor.com/2026/02/25/roxbury-ice-jail-tom-kean-jr/ (fetch returned nothing on asylum; story is about a detention site)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:30:06.096Z",
       "by": "source-collector"
     },
     {

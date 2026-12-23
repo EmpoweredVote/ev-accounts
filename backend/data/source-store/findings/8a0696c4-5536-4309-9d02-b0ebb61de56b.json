@@ -509,6 +509,26 @@
       }
     },
     {
+      "id": "b63f97bc0e8156f15dd85e04255006145a52a8b66cecabff898498686a8e3e17",
+      "kind": "own-words",
+      "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-stands-minnesotans-ahead-vote-dhs-funding",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "We cannot give one more penny to ICE as long as this lawless agency is violating Americans’ Constitutional rights, blatantly racially profiling, brutalizing people, terrorizing our communities, traumatizing our children, and killing people in our streets and in their custody,",
+      "note": "Quote in her press release, issued as she urged Congress to block more funding for ICE and Customs and Border Patrol. It concerns enforcement agencies, not who may ask for asylum; saved because nothing closer was found.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.586Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "5de4dc49c57aa3b5f436feb07e69dbff60588ce6fb7812e4cdfac6ec77f81c0a",
       "kind": "own-words",
       "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-joins-health-experts-condemning-trump-administrations",
@@ -531,6 +551,37 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims",
+        "border agents funding",
+        "border wall"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only unrelated pages about psychiatric asylums; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general pages about the program, none naming her; nothing on the subject",
+        "search 3 (Title 42 border): pages about a different senator with a similar name; nothing on her",
+        "search 4 (border bill asylum 2024): general pages on the 2024 border bill, none naming her; nothing on the subject",
+        "search 5 (immigration issues border): returned her House site press releases on ICE conduct, detention oversight and DHS funding; no asylum policy statement",
+        "search 6 (official site only, asylum border): returned no pages from her site; nothing on the subject",
+        "her official site: read the DHS funding press release (Feb 2026) and the issues page (lists economy, environment, health care, reproductive rights, small business, veterans; no immigration page); homepage mentions no asylum",
+        "blocked: https://morrison.house.gov/search?search_api_fulltext=asylum (access denied)",
+        "blocked: https://morrison.house.gov/issues/immigration (page gone, 410)",
+        "blocked: https://www.congress.gov/member/kelly-morrison/M001231 (403)",
+        "blocked: https://clerk.house.gov/Votes/2023209 (503, so her vote on H.R. 2 in 2023 not confirmed)",
+        "blocked: https://ballotpedia.org/Kelly_Morrison (page came back empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.586Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "fossil-fuels",
       "season": 3,

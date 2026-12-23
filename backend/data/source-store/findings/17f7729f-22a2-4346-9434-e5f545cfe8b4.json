@@ -300,6 +300,101 @@
       }
     },
     {
+      "id": "747d867dd02c18971ed9164849fc97eea45dad4cad5fc30a72794a71fff1e1a9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/443",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-443-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-08",
+      "note": "co sponsor of US-SRES-443-2025 (cosponsor 2025-10-08): SRES 443 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-443-2025.is.htm",
+          "sha256": "8813c54efe4d54d0cb7879abf18b7c2c3cc094e27bcab21f097bea7f942d190e"
+        }
+      }
+    },
+    {
+      "id": "9d7a5629c6e093f346a1193a195464d0b197d494277b5f83cd5526ed8f9874b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-920-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-29",
+      "note": "co sponsor of US-SRES-920-2026 (cosponsor 2026-09-29): SRES 920 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
+          "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
+        }
+      }
+    },
+    {
+      "id": "c98c9c0db48fe12f9f707be3453203ca147b96d4156c816c5903ee0b2d38407a",
+      "kind": "own-words",
+      "url": "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-votes-no-on-an-additional-70-billion-to-ice/",
+      "date": "2026-06-05",
+      "date_precision": "day",
+      "passage": "Republicans have just handed over an additional $70 billion to ICE without serious reforms.",
+      "note": "Statement in her name after she voted against an additional $70 billion for ICE and Border Patrol. It concerns enforcement funding, not who may ask for asylum; saved because nothing closer exists.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aea76c8b732ee779c3e249816b00f72ba904870e9cd1d55fe483b140690125ba",
+      "kind": "record",
+      "url": "https://jayapal.house.gov/2026/12/01/jayapal-van-hollen-lead-lawmakers-to-oppose-dhs-rule-stripping-refugees-of-status/",
+      "date": "2026-12-01",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed comment letter opposing DHS interim final rule cutting refugees' time to contest termination of status from 30 to 10 days",
+      "note": "She is listed as a signer of a lawmakers' letter opposing a DHS rule that shortens the time a refugee has to contest losing refugee status. It concerns refugees rather than asylum claims at the border; the page is a House member's release, so her signature is the only part that is hers.",
+      "subjects": [
+        "general support for protection of persecuted people"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "c9936e6f326ec60c754cf5a24f3f441e23fd70fd6caa51ea41a452d2c7f4347f",
       "kind": "own-words",
       "url": "https://www.angelaalsobrooks.com/priority/climate-change",
@@ -383,60 +478,6 @@
         "fetched_at": "2026-12-22T20:44:09.908Z",
         "method": "webfetch"
       }
-    },
-    {
-      "id": "747d867dd02c18971ed9164849fc97eea45dad4cad5fc30a72794a71fff1e1a9",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/443",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-SRES-443-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2025-10-08",
-      "note": "co sponsor of US-SRES-443-2025 (cosponsor 2025-10-08): SRES 443 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
-      "subjects": [
-        "speaks against book bans",
-        "students free to read books with many viewpoints"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:15:41.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-443-2025.is.htm",
-          "sha256": "8813c54efe4d54d0cb7879abf18b7c2c3cc094e27bcab21f097bea7f942d190e"
-        }
-      }
-    },
-    {
-      "id": "9d7a5629c6e093f346a1193a195464d0b197d494277b5f83cd5526ed8f9874b0",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/920",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-SRES-920-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-09-29",
-      "note": "co sponsor of US-SRES-920-2026 (cosponsor 2026-09-29): SRES 920 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
-      "subjects": [
-        "speaks against book bans",
-        "students free to read books with many viewpoints"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:15:41.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
-          "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
-        }
-      }
     }
   ],
   "searches": [
@@ -463,6 +504,41 @@
       ],
       "found": 6,
       "at": "2026-12-03T00:26:04.606Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or via another country",
+        "pausing asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border agents and funding",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Angela Alsobrooks\" asylum: returned her Senate and campaign pages, county-era ICE coverage and Ballotpedia; nothing about asylum itself",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing connecting her to the policy",
+        "search 3 Title 42 border: nothing connecting her to Title 42",
+        "search 4 border bill asylum 2024: only the 2024 Senate border bill and a news story about her January 2025 vote on a different immigration bill; she was not yet in the Senate in 2024",
+        "search 5 immigration issues border: returned the campaign immigration page, Senate releases on ICE funding and the Baltimore ICE facility; nothing on asylum terms",
+        "search 6 site: her Senate site asylum border: the search tool returned no pages from her site (other senators' pages and the Congressional Record only)",
+        "campaign site immigration page (https://www.angelaalsobrooks.com/priority/immigration): read; covers immigration reform, pathway to citizenship, county ICE policy; nothing on asylum or the border",
+        "Senate press release of 2026-06-05 on ICE and Border Patrol funding: read",
+        "Senate press release 'Not another penny for ICE' (January 2026): read; no asylum or border mention",
+        "ontheissues.org: two 2024 statements, neither on asylum or border (lead only)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Angela_Alsobrooks (fetch returned empty)",
+        "congress.gov sponsorship list: not reviewed: https://www.congress.gov (no asylum-related sponsorship surfaced in searches; not checked directly)",
+        "news search on name plus asylum seekers: found a December 2026 refugee-status comment letter she signed"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.140Z",
       "by": "source-collector"
     },
     {

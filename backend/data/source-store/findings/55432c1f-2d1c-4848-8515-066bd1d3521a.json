@@ -1743,6 +1743,188 @@
       }
     },
     {
+      "id": "39d24b6be167cbd44b16a5aa48d04bee6d8cf1ad9b68daa234f15a78d6d783d5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8382-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-15",
+      "note": "co sponsor of US-HR-8382-2022 (cosponsor 2022-07-15): HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022.",
+      "subjects": [
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+          "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+        }
+      }
+    },
+    {
+      "id": "d44c1604a3bc8b7432bbd8c732c209ef2227e8406f48f575a1ae49d351d28360",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/john-moolenaar-fights-border-security",
+      "date": "2023-01-01",
+      "date_precision": "year",
+      "passage": "I believe we must secure the border, build barriers to make it harder to enter, and enforce the Remain in Mexico policy that requires migrants to wait for processing in Mexico instead of being released into the United States.",
+      "note": "His issue page says he supports barriers and enforcing Remain in Mexico so migrants wait in Mexico rather than being released. Page is undated; year is approximate (118th Congress period).",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall",
+        "ending release into the US"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:05.631Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "458eb763809f994c9e1ae8cce1deba2fb40adc55bcb469e1f9dfae2baddb040b",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-biden-border-action-wont-stop-crisis",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "President Biden should reverse his failed executive actions, reinstate Remain in Mexico, build the border wall, and enforce the law,” said Congressman John Moolenaar.",
+      "note": "Statement in his name on the June 2024 executive order limiting crossings: calls for reversing it and reinstating Remain in Mexico, plus a wall.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall",
+        "stopping or pausing asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:05.631Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3f7d85342faed22b360e1086127b51a9322a922eeb0b47b51992126d1e260c1f",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/biden-plans-end-covid-rules-border-while-still-imposing-restrictions",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "President Biden should vigorously enforce the Remain in Mexico policy, secure the border and uphold the rule of law,” added Moolenaar.",
+      "note": "Statement on the announced end of the Title 42 border restrictions; he criticizes ending them and urges enforcing Remain in Mexico.",
+      "subjects": [
+        "ending Title 42 expulsions",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:05.631Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0887df684531887237d9fc3b69a6281dea13d80b7ec4c80e4e301554188f1a0b",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/editorials/seeing-border-crisis-firsthand",
+      "date": "2021-08-03",
+      "date_precision": "day",
+      "passage": "His decision to end the \"Remain in Mexico\" policy has created an endless flow of people illegally crossing the border. Many people who cross the border now are hoping they will be caught because they know they will be released in the United States.",
+      "note": "His own editorial after a border visit: blames ending Remain in Mexico and release into the US for more crossings, while saying legal immigrants benefit the country.",
+      "subjects": [
+        "waiting in Mexico",
+        "ending release into the US",
+        "agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:05.631Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "96bd78e4edfaeb4679888201d71c780ba1945ce2284dc1fa396c178e09739f46",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-votes-secure-southern-border-and-protect-michiganders",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "I voted for H.R. 2 because it will help secure the southern border and keep our country safe.",
+      "note": "His statement on voting for H.R. 2, Secure the Border Act, which the release says restarts wall construction and adds Border Patrol agents.",
+      "subjects": [
+        "border wall",
+        "agents",
+        "Secure the Border Act"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:05.631Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8ac687ed8c90551b25d01deb7aaceccf07701b931a50ea241552c1cba92884f1",
+      "kind": "record",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-votes-secure-southern-border-and-protect-michiganders",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "House passage of H.R. 2, Secure the Border Act",
+      "note": "He voted yes on House passage of H.R. 2, per his own release; the release describes wall construction, more agents and ending open border policies. Asylum provisions not read from bill text.",
+      "subjects": [
+        "Secure the Border Act",
+        "border wall",
+        "agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:05.631Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a36bd9bed0fb2594b9f41a184aa8a91430cbc68367247ee70a611e495176a8a4",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to President urging that Title 42 stay in place",
+      "note": "He signed a House members' letter asking the President to keep Title 42 immediate expulsions, citing the dismantling of Migrant Protection Protocols; the signature block lists John R. Moolenaar.",
+      "subjects": [
+        "ending Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping or pausing asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:05.631Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "b94fd975b027a240c24563ac4873fc208cf1262d304f7706ebbc05c1347244d3",
       "kind": "own-words",
       "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-statement-amicus-brief-regarding-2020-election",
@@ -1868,6 +2050,34 @@
       "found": 6,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "ending Title 42 expulsions",
+        "release of border crossers into the US",
+        "border wall",
+        "Secure the Border Act",
+        "asylum"
+      ],
+      "places": [
+        "On the Record: no meetings on file for this person",
+        "search 1 (name + asylum): returned only pages on psychiatric asylums, nothing about this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): no page tying the name to the policy; his own pages found through other searches",
+        "search 3 (name + Title 42 border): found a 2022 signed letter to the President urging Title 42 stay in place, his border issue page, and a 2022 release",
+        "search 4 (name + border bill asylum 2024): found his June 2024 release on the executive order and a northern-border bill release; no asylum-specific statement",
+        "search 5 (name + immigration issues border): found his border issue page, a 2021 editorial, and several border press releases; nothing on a hearing, interview or asylum terms",
+        "search 6 (official site, asylum border): the search engine did not limit to the site; only his border issue page was relevant; no asylum-specific page",
+        "official site: read the border issue page, 2021 editorial, 2022 and 2024 releases, 2023 H.R. 2 release, 2022 ICE letter release, 2025 Laken Riley release (off subject)",
+        "House caucus-free bill pages on congress.gov: not separately opened; the four sponsorships already on file were not re-collected",
+        "Ballotpedia: not reviewed (allowance spent on his own pages)",
+        "votesmart statements page: lead only, not opened"
+      ],
+      "found": 7,
+      "at": "2026-12-23T00:33:05.631Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

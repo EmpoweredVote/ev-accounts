@@ -985,9 +985,149 @@
           "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
         }
       }
+    },
+    {
+      "id": "fd388dc82705517e11dfac939a8f061abdc169a9a0b1ef16cc62f70fc031463e",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-12/html/CREC-2024-03-12-pt1-PgH1127.htm",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "President Biden refuses to implement the migrant protection protocols, to stop abusing discretionary case-by-case and other parole authority, and to re-implement President Trump's asylum cooperative agreements so we can remove illegal aliens seeking asylum to third countries.",
+      "note": "House floor speech while managing H. Res. 1065. He calls for restoring waiting in Mexico and agreements to send asylum seekers to third countries, and criticises parole use.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum cooperative agreements (third-country removal)",
+        "parole limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.092Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "812444c9987355ffc13d11b0a8b781f4adad31f28858a8f85776757715a8ed42",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-12/html/CREC-2024-03-12-pt1-PgH1127.htm",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "President Biden refuses to expand the use of expedited removal, refuses to use 212(f) authority to suspend the entry of aliens to secure the border, and refuses to end catch and release.",
+      "note": "Same floor speech. He urges wider use of expedited removal, use of the presidential power to suspend entry of aliens at the border, and an end to release while cases proceed.",
+      "subjects": [
+        "expedited removal",
+        "suspending entry at the border",
+        "ending release while cases proceed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.092Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78b2dbbbb6651eb4c63c3a877d8b88a68b77f1814b15244d2485a112ff3ebe93",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-12/html/CREC-2024-03-12-pt1-PgH1127.htm",
+      "date": "2024-03-12",
+      "date_precision": "day",
+      "passage": "They warned the Biden transition team not to rescind policies like the migrant protection protocols in title 42, but politics trumped common sense, and the American people are left with a national security, public safety, and financial disaster that is the Biden administration's immigration agenda.",
+      "note": "Same floor speech. He says ending waiting in Mexico and the Title 42 border expulsions was a mistake.",
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 border expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.092Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b1bd476cef50ceaa70572af968d3cd9e8b480ce3810c827882727e16b2ed0d51",
+      "kind": "own-words",
+      "url": "https://fry.house.gov/Issues/Issue/?IssueID=14996",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "H.R. 6939 — the REMAIN in Mexico Act of 2024 — This legislation would require the Department of Homeland Security to re-implement the Migrant Protection Protocols, also known as the “Remain in Mexico” program established under the Trump administration to ensure that migrants awaiting U.S. asylum be returned to Mexico until their claim can be decided.",
+      "note": "From his official issues page (undated; the year is inferred from the bill year and the page text). It lists the bill among his border work and describes it as sending asylum applicants back to Mexico to wait.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.092Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5e3b9e02eb941889f5036d4c926e5d856d5ed87f8830784b76f35d47f9a87665",
+      "kind": "own-words",
+      "url": "https://fry.house.gov/Issues/Issue/?IssueID=14996",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "It would require the Department of Homeland Security to resume all planned border wall construction projects, restore President Trump’s Remain in Mexico policy, tighten asylum standards, criminalize visa overstays, and increase the number of Border Patrol agents along the southern border.",
+      "note": "His official issues page describes a House-passed bill (the bill's name is cut off in the page text we could read). It would resume the wall, restore waiting in Mexico, tighten asylum standards and add Border Patrol agents. Year inferred; the page is undated.",
+      "subjects": [
+        "stricter asylum standards",
+        "waiting in Mexico",
+        "border wall",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.092Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing or screening for asylum seekers",
+        "stricter asylum standards",
+        "waiting in Mexico",
+        "asylum cooperative agreements (third-country removal)",
+        "suspending entry at the border",
+        "expedited removal",
+        "border wall",
+        "Border Patrol agents"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person, nothing on the subject",
+        "search 1 (name + asylum): returned only unrelated UK asylum and psychiatric-asylum material, nothing about this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned general policy pages and hearings, nothing naming this person; his own words found through other pages",
+        "search 3 (name + Title 42 border): returned committee rosters and other members' pages, no statement by him; his floor speech naming Title 42 was found through search 6",
+        "search 4 (name + border bill asylum 2024): returned a House roll call listing him and general bill analyses; roll call not opened or saved because the measure was not named in the excerpt",
+        "search 5 (name + immigration issues border): returned radio interview pages and other members' pages; one radio page opened (https://radio.foxnews.com/?p=231522), only a fetch summary was available and it did not mention asylum, so not saved",
+        "search 6 (official site asylum border): the site filter returned no pages from his site but returned the Congressional Record for 2024-03-12 with his floor speech",
+        "his official site https://fry.house.gov: opened the issues page 'Securing Our Borders' (IssueID=14996), used; the older issue page IssueID=10177 had no relevant text",
+        "congress.gov bill pages: not opened; three sponsorships were already on file",
+        "Ballotpedia: not reviewed (allowance spent on the primary sources above)",
+        "https://votesmart.org/public-statement/1649699/secure-the-border-act-of-2023: opened, no usable text returned",
+        "campaign site: not reviewed",
+        "no bill text fetched; bills already on file"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:20.092Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

@@ -642,6 +642,70 @@
       }
     },
     {
+      "id": "49bcf887906518bd78665df675fa308ee51f014a9a77c5e011ad3cdfe3a0c1ca",
+      "kind": "own-words",
+      "url": "https://juliejohnson.house.gov/media/press-releases/johnson-introduces-bill-strengthen-border-enforcement",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "passage": "Our immigration system is broken, and one of the reasons is because of staffing shortages at USCIS and other border enforcement agencies,",
+      "note": "Quote in her own release introducing a staffing-assessment bill. She links staffing gaps to cases piling up and people waiting years, and says border work should process cases efficiently and fairly, aiming for a system that is fast and final.",
+      "subjects": [
+        "faster asylum decisions",
+        "border agency staffing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.904Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a34cece8d41764b02515e6da21cd82f9bb271b5b9655ba87d452768f4d8af521",
+      "kind": "own-words",
+      "url": "https://juliejohnson.house.gov/media/press-releases/johnson-introduces-bill-strengthen-border-enforcement",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "passage": "Border security isn’t just about resources—it’s about having enough officers to process cases efficiently and fairly.",
+      "note": "Same release. She ties border staffing to processing cases efficiently and fairly; it does not say who may ask for asylum or on what terms.",
+      "subjects": [
+        "faster asylum decisions",
+        "border agency staffing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.904Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71c4dbbba0afdf06458a9f8f17347ae0a41a44dd7283755540ac41a1e0b8e60c",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/bulkdata/BILLS/119/1/hr/BILLS-119hr1930ih.xml",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1930-2025",
+      "act": "sponsor",
+      "note": "Border Workforce Improvement Act. Requires DHS, with CBP, ICE and USCIS, to assess staffing needs at the southern border and report findings. It has no asylum eligibility, interview or waiting rules.",
+      "subjects": [
+        "border agency staffing",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.904Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "605f41b28f22898a0a1cb44b0c9c0e74b2cabacfa588d5129c5c21b159e3a519",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
@@ -700,6 +764,38 @@
       ],
       "found": 5,
       "at": "2026-12-03T00:29:12.659Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "faster asylum decisions",
+        "border agency staffing",
+        "ports of entry"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract found no appearances for this person)",
+        "search 1 \"Julie Johnson\" asylum: only other people with the same name, nothing about this member",
+        "search 2 \"Julie Johnson\" Remain in Mexico / Migrant Protection Protocols: general policy pages and hearings, none naming her",
+        "search 3 \"Julie Johnson\" Title 42 border: other people named Johnson, nothing about her",
+        "search 4 \"Julie Johnson\" border bill asylum 2024: led to her March 2025 staffing bill press release; no 2024 asylum bill of hers confirmed",
+        "search 5 \"Julie Johnson\" immigration issues border: her official-site press releases and issue pages; the staffing bill release and homeland security issue page were read; ICE-conduct items are off the asylum subject",
+        "search 6 site search of her official site for asylum border: returned only the staffing bill release on her site",
+        "official site https://juliejohnson.house.gov/media/press-releases/johnson-introduces-bill-strengthen-border-enforcement (read)",
+        "official site https://juliejohnson.house.gov/issues/homeland-security (read; one item on funding diversion from border programs, nothing on asylum terms)",
+        "congress.gov-style record: H.R. 1930 text read through the saved bill-text store; H.R. 6397 already on file",
+        "Ballotpedia: not reviewed (allowance used on her own pages and the bill record)",
+        "campaign site: not reviewed"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.904Z",
       "by": "source-collector"
     },
     {

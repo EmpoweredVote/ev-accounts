@@ -822,6 +822,180 @@
           "sha256": "afb017402ef6eaea42df6914754eb99afd1d8577d9d008601611b41605cd5ed7"
         }
       }
+    },
+    {
+      "id": "edbc541d0f401ebacf39f69593b54d11df5a30fde418de1f120ae9b02a1974a1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5838",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5838-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-29",
+      "note": "co sponsor of US-HR-5838-2023 (cosponsor 2023-09-29): HR 5838 (118th Congress): SAFER Act.",
+      "subjects": [
+        "Raises the credible fear standard to more likely than not"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5838ih.xml",
+          "sha256": "f93f3002af66450a42de4891b02178f750099cbbecd7f7a6cae10699ddc0db27"
+        }
+      }
+    },
+    {
+      "id": "55f0a783c55cba93390bb0635d618d2abe39ac264debe251f31dd9dcc25bfa53",
+      "kind": "own-words",
+      "url": "https://ciscomani.house.gov/issues/border-security",
+      "date": "2025-01-01",
+      "date_precision": "year",
+      "passage": "I will work to reinstate commonsense policies that prioritize security, like Remain in Mexico, dismantle cartels and other criminal organizations, empower our Customs and Border Protection agents and officers to do their job, and enforce our immigration laws strongly and consistently.",
+      "note": "From his official issue page (undated; refers to the 119th Congress). He says he will work to bring back Remain in Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:53.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d4bf096afe58f34786e0d2aa43349738e1f4adc58883108adc7b9cb48de30f43",
+      "kind": "own-words",
+      "url": "https://ciscomani.house.gov/media/press-releases/ciscomani-golden-lead-bipartisan-group-effort-give-biden-administration",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "The expiration of Title 42 has brought greater chaos and uncertainty to our southern border,” said Congressman Ciscomani. “Border communities in my district and other states cannot shoulder the burden of this crisis any longer. While the White House still refuses to act, Congress has stepped up and offered a bipartisan, bicameral solution, which I am proud to support. CBP is underwater, reporting the worst numbers they have ever seen, and this bill will give them the tools they need to do the job we need them to do.",
+      "note": "His statement in a press release from his office backing a two-year extension of Title 42 expulsion authority. The release says the bill exempts people who face persecution or torture because of membership in a social, political, or religious group.",
+      "subjects": [
+        "expulsion authority at the border",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:53.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4fff3b1ac7df1372412f03bb145f94455d149cbefe1abdd052ebef171502e637",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-06-18/arizona-gop-rep-ciscomani-criticizes-bidens-efforts-at-the-southern-border",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "If they don't have the proper qualifications under which they're claiming to be here for - in this case would be asylum - then they have to find a good reason to be here.",
+      "note": "Quoted in an NPR interview (KJZZ page). Asked about sending people back across the border, he said they should be returned, and that people without proper qualifications for asylum need another good reason to stay.",
+      "subjects": [
+        "returning people who do not qualify for asylum",
+        "stricter asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:53.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eb688ac985eec55230b9c6e066287788290f9af3e142d56ba4ab8456f4440c2a",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-06-18/arizona-gop-rep-ciscomani-criticizes-bidens-efforts-at-the-southern-border",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "That not only deals with the actual entry into the country, but it deals with the international responsibility on other countries to also be a player in stopping and mitigating the flow of people into our southern border.",
+      "note": "Quoted in an NPR interview (KJZZ page), explaining why he wants Remain in Mexico back; the reporter says he wants the earlier policy back, including Remain in Mexico.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:53.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1bac4b0d864be4c54e3368cf18ff091e11274ffbf0eb37e15f0d10988021f949",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/2024-06-18/arizona-gop-rep-ciscomani-criticizes-bidens-efforts-at-the-southern-border",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "I'm always going to take any kind of win that we can, especially in this area. I'm not going to let perfect be the enemy of good, but this isn't even good by any standard.",
+      "note": "Quoted in an NPR interview (KJZZ page) about the June 2024 executive action that sends border arrivals to expedited removal when crossings are high; he says it does not go far enough and has too many exceptions.",
+      "subjects": [
+        "pausing asylum claims at the border",
+        "asylum restrictions at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:53.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5b2e315bfad9c2a90dd44ef3c23ffe7e54bc45b8b861253ad47d6a021110664c",
+      "kind": "record",
+      "url": "https://docs.house.gov/billsthisweek/20240415/RCP_3602_j_xml.pdf",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "sponsor",
+      "note": "He introduced H.R. 3602 on May 23, 2023 (introduced text is the Illicit Spotter Prevention and Elimination Act: penalties for lookouts and for firearms in smuggling). His office's April 2024 release calls the version the House took up the End the Border Catastrophe Act; that Rules Committee print has a Title I, Asylum Reform and Border Protection, with sections on asylum fees, asylum eligibility rules and procedures for certain asylum applications.",
+      "subjects": [
+        "asylum fee",
+        "asylum eligibility rules",
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:53.525Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e5987bb2c4c666f9d354f2a0c42ae701a8d87ad61e9eb3b7a9fa2c2e6f90352",
+      "kind": "own-words",
+      "url": "https://ciscomani.house.gov/media/press-releases/house-passes-critical-foreign-aid-ciscomani-pushes-effort-secure-border",
+      "date": "2024-04-20",
+      "date_precision": "day",
+      "passage": "While I was disappointed that my effort to increase resources at our southern border was blocked, I will continue to prioritize this type of legislation as long as I am in Congress.",
+      "note": "His statement in a press release from his office after the House considered H.R. 3602, the End the Border Catastrophe Act, and it was blocked.",
+      "subjects": [
+        "asylum reform bill",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:53.525Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -847,6 +1021,40 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "expulsion authority at the border",
+        "asylum restrictions at the border",
+        "returning people who do not qualify for asylum",
+        "asylum protections for persecution",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "status: lost the Nov 3 2026 general election per news reports; still the sitting member until the term ends, so searched in full",
+        "On the Record (0 meetings)",
+        "search 1 (name + asylum): nothing from him; only an encyclopedia page and unrelated asylum stories",
+        "search 2 (name + Remain in Mexico / MPP): no result naming him; his own site and a radio interview found by other searches say it",
+        "search 3 (name + Title 42 border): his May 2023 press release on the two-year Title 42 extension bill, a Casa Alitas visit story, a 2024 radio interview",
+        "search 4 (name + border bill asylum 2024): H.R. 3602 End the Border Catastrophe Act release and Rules Committee print, the 2024 radio interview, a June 2024 executive-order story (not opened)",
+        "search 5 (name + immigration issues border): his press releases and op-eds on border visits, DHS hearings, National Guard; none opened beyond the border issue page",
+        "search 6 (site: his official site, asylum border): the official border security issue page",
+        "his official site: border security issue page read; Title 42 press release read; April 2024 press release read",
+        "congress.gov / bill text: H.R. 3602 introduced text read via the bill-text tool; Rules Committee print of H.R. 3602 (April 2024) read",
+        "news: NPR interview of June 18 2024 read through KJZZ page",
+        "Ballotpedia: only its election-result news story surfaced in search, used for status",
+        "not reviewed: https://ktar.com/arizona-news/congressman-juan-ciscomani-disapproves-of-joe-biden-executive-order-on-immigration (fetch returned nothing)",
+        "not reviewed: https://www.kgun9.com/border-watch/rep-juan-ciscomani-visits-casa-alitas-migrant-shelter-after-end-of-title-42",
+        "not reviewed: floor speech video on H.R. 3602"
+      ],
+      "found": 7,
+      "at": "2026-12-23T00:01:53.525Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

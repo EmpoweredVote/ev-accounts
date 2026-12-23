@@ -1420,6 +1420,166 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "2e7479face83fbf09c6178813ca104e19fa76262e58e1fd9c848bed5df9d33cb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/871",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-871-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-31",
+      "note": "co sponsor of US-HR-871-2025 (cosponsor 2025-01-31): HR 871 (119th Congress): RULES Act.",
+      "subjects": [
+        "Allows asylum applications only at ports of entry",
+        "Shuts out people who entered without inspection or overstayed"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr871ih.xml",
+          "sha256": "51527dedfee192640540e20c2720478963ca09a448ef8ca151dc08efdb1e1cc9"
+        }
+      }
+    },
+    {
+      "id": "d3d8f4bfbb75bf0cd14536fa1fd2604494e6c4271868fa27e864a0ad0719d878",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7739",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7739-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-20",
+      "note": "co sponsor of US-HR-7739-2024 (cosponsor 2024-03-20): HR 7739 (118th Congress): Remain in Canada Act of 2024.",
+      "subjects": [
+        "Applies the Migrant Protection Protocols (waiting outside the country for a hearing) at the Canadian border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7739ih.xml",
+          "sha256": "01657bd25a2d94179bebad1adb73e966ef3b06db8e5eb080b803058844ff40c5"
+        }
+      }
+    },
+    {
+      "id": "eae589a4ce5324a7b0e88d21e3a44d29dd3cf642fadc343bdae83a10dbf5a6d0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7259",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7259-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-02-06",
+      "note": "prime sponsor of US-HR-7259-2024 (introduced 2024-02-06): HR 7259 (118th Congress): SEND THEM BACK Act of 2024.",
+      "subjects": [
+        "Fast-track removal of people who entered illegally since January 20, 2021, even if they seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7259ih.xml",
+          "sha256": "faa1560107f052c406f622761b298fdc432f7c39030b10ed16f862677f811bfe"
+        }
+      }
+    },
+    {
+      "id": "835985e7f432917dd7585ec3ee633d3c3f64679123f50b00d6b430d1037096bb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/190",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-190-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-03",
+      "note": "prime sponsor of US-HR-190-2025 (introduced 2025-01-03): HR 190 (119th Congress): SEND THEM BACK Act of 2025.",
+      "subjects": [
+        "Fast-track removal of people who entered illegally since January 20, 2021, even if they seek asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119hr190ih.xml",
+          "sha256": "ac075d5161fb747898a6a58a781d0aec5850251f167846793001a3344ef62226"
+        }
+      }
+    },
+    {
+      "id": "32df82d4f8bb1287f5f2ed1c662490be6d82ece26763278b416feb47474069d4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2737",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2737-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-04-20",
+      "note": "prime sponsor of US-HR-2737-2023 (introduced 2023-04-20): HR 2737 (118th Congress): Stop the Invasion Act.",
+      "subjects": [
+        "Requires suspending entry of people without valid papers or lawful admission when monthly encounters average above 30,000"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2737ih.xml",
+          "sha256": "a444f03d1e7a9f2cd152dd6a2a73acbe37cf4d0228bf85eac534b1855492df7a"
+        }
+      }
+    },
+    {
+      "id": "f807c539e5b8cf94c1b579cd83c67975caf3d83858405f42582c47c3b1ca6e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7594",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7594-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-08",
+      "note": "co sponsor of US-HR-7594-2024 (cosponsor 2024-03-08): HR 7594 (118th Congress): Build the Wall and Deport Them All Act.",
+      "subjects": [
+        "Writes into law the proclamation suspending entry across the southern border outside ports of entry",
+        "Writes Remain in Mexico into law",
+        "Writes into law the memorandum calling for tighter asylum processing, including a fee",
+        "Writes wider fast-track removal into law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7594ih.xml",
+          "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
+        }
+      }
     }
   ],
   "searches": [

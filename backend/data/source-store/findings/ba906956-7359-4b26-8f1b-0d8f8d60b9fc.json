@@ -1936,6 +1936,32 @@
       }
     },
     {
+      "id": "6b0ac2a11dea9dfe434ffe783c64af6cf89fd44f1d333a760c4369d8d52488d1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-12-10",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-12-10): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "30b2a3be712a6726f7687634bf23dac0c06bde5d4ecb48c8ca056a9e1e6f683c",
       "kind": "own-words",
       "url": "https://www.audacy.com/kywnewsradio/news/local/mary-gay-scanlon-capitol-riot-insurrection-one-year-anniversary",

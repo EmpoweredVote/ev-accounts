@@ -601,6 +601,26 @@
       }
     },
     {
+      "id": "b9e835a455e982dc47f58aab81600d276202b65b9cab48fa4ea08407f8c7328d",
+      "kind": "own-words",
+      "url": "https://www.sanjoseinside.com/news/mayor-sam-liccardo-to-trump-san-jose-welcomes-migrants/",
+      "date": "2019-04-12",
+      "date_precision": "day",
+      "passage": "We welcome any families willing to endure such extraordinary hardships and to take such tremendous risks to be a part of our great country.",
+      "note": "His own tweet as San Jose mayor, quoted in a San Jose Inside news story, answering a presidential post about releasing detained immigrants into sanctuary cities. It speaks of welcoming migrant families generally, not of asylum procedure.",
+      "subjects": [
+        "general welcome for migrant families"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.537Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "21dad75b15e384059375acea2824397583315ce68753a9af71b0550965e37ee9",
       "kind": "own-words",
       "url": "https://www.sanjoseinside.com/news/silicon-valley-leaders-celebrate-biden-harris-victory/",
@@ -644,6 +664,37 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:27:06.801Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "general support for welcoming migrant families"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person, including a name search)",
+        "search 1 \"Sam Liccardo\" asylum: returned his House issue and press pages on enforcement and birthright citizenship plus a 2019 mayor-era news story; no asylum-policy statement",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned only general policy explainers and hearings; nothing naming him",
+        "search 3 Title 42 border: returned only general explainers and hearings; nothing naming him",
+        "search 4 border bill asylum 2024: returned Congressional Record excerpts and advocacy analyses of the 2024 Senate border bill; nothing naming him",
+        "search 5 immigration issues border: returned his House pages on detention facilities, ICE funding, impeachment of the DHS Secretary, plus the 2019 mayor story; nothing on who may ask for asylum",
+        "search 6 official site only (site: operator): returned no pages from his own site, only other members' pages; a follow-up search and a direct read of https://liccardo.house.gov/issues/upholding-rule-law found nothing on asylum",
+        "https://liccardo.house.gov/issues/upholding-rule-law (read, nothing on asylum)",
+        "https://liccardo.house.gov/media/press-releases/icymi-liccardo-cnn-trumps-epidemic-lawlessness-and-militarized-enforcement-0 (read, about birthright citizenship and enforcement, not asylum)",
+        "https://www.sanjoseinside.com/news/mayor-sam-liccardo-to-trump-san-jose-welcomes-migrants/ (read, one saved finding)",
+        "blocked: https://www.congress.gov/member/sam-liccardo/L000604 (403)",
+        "not reviewed: https://ballotpedia.org/Sam_Liccardo (fetch returned an empty page)",
+        "site search page on his official site returned no readable results"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.537Z",
       "by": "source-collector"
     },
     {

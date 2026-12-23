@@ -501,6 +501,40 @@
       "by": "source-collector"
     },
     {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "asylum after illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file for this person",
+        "search 1 (name + asylum): returned only pages about psychiatric hospitals, nothing on this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned general policy explainers and hearings, none mention him",
+        "search 3 (name + Title 42 border): returned general explainers and other members' pages, none mention him",
+        "search 4 (name + border bill asylum 2024): returned 2024 Senate border bill analyses and Congressional Record pages, none mention him",
+        "search 5 (name + immigration issues border): returned his House press release on the Stop Illegal Entry Act and a campaign issues link; the campaign link now shows a page-not-found message",
+        "search 6 (official site asylum border): returned no pages from his own site, only other members' pages and hearings",
+        "official House site: read the Stop Illegal Entry Act statement (https://mannion.house.gov/media/press-releases/statement-representative-john-w-mannion-ny-22) and the DHS funding statement (https://mannion.house.gov/media/press-releases/statement-representative-john-w-mannion-department-homeland-security-funding); both are about enforcement and detention, nothing on asylum; the issues page fetch returned no usable text",
+        "campaign site: https://mannionforny.com/on-the-issues/immigration returned a page-not-found message when fetched",
+        "Ballotpedia: fetched, no text on the subject words came back",
+        "local news story (https://centralcurrent.org/to-fix-broken-immigration-system-mannion-helped-expand-ices-powers-now-he-wants-reform/): read in full; quotes him on ICE funding, masks and enforcement reform, nothing on asylum",
+        "bill text: US-HJRES-215-2026 not found in the saved store (wrong-document refusal); already on file so not collected again",
+        "congress.gov sponsorship pages: not reviewed, not fetched"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.017Z",
+      "by": "source-collector"
+    },
+    {
       "topic_key": "fossil-fuels",
       "season": 3,
       "subjects": [

@@ -1377,9 +1377,165 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "b769eb89653e73bb2a10e5f485d18883de635c7ae55a7407357d9144639056ce",
+      "kind": "own-words",
+      "url": "https://clyburn.house.gov/clyburn-op-ed-border-security-that-is-smart-just-and-merciful",
+      "date": "2019-01-29",
+      "date_precision": "day",
+      "passage": "There are those who are forced, by life-threatening circumstances, to leave their homes and everything they know to seek asylum in this great country. If they reach our shores, their right to seek asylum is nonnegotiable.",
+      "note": "Op-ed posted on his official site, published in The Hill. He says the right to seek asylum for people who reach the country is not up for negotiation.",
+      "subjects": [
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.969Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "07b96ca913cf510c556a76b8ab4c95817d107e0815b65b73f92db7e92c171155",
+      "kind": "own-words",
+      "url": "https://clyburn.house.gov/clyburn-op-ed-border-security-that-is-smart-just-and-merciful",
+      "date": "2019-01-29",
+      "date_precision": "day",
+      "passage": "We must make the beginning of this process—their entry into our country—as secure and humane as possible by adequately staffing, appropriately equipping, and properly managing our ports of entry.",
+      "note": "Same op-ed. He calls for staffing, equipping and managing official crossings so that the start of the asylum process is secure and humane.",
+      "subjects": [
+        "official crossings staffed and managed",
+        "more legal ways or appointments"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.969Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "970ec6428160a772eb6582e1da0ac099a652844dfbf3c6c4852edb84b64ad0d9",
+      "kind": "own-words",
+      "url": "https://clyburn.house.gov/clyburn-op-ed-border-security-that-is-smart-just-and-merciful",
+      "date": "2019-01-29",
+      "date_precision": "day",
+      "passage": "And it must support hiring more immigration judges and attorneys to stem the court case backlogs.",
+      "note": "Same op-ed. He says a border solution should pay for more immigration judges and attorneys to cut court backlogs.",
+      "subjects": [
+        "faster asylum decisions",
+        "more immigration judges"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.969Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "86a39800dcfdd206fc11e170ab515336b4933201455ad08ec14a3d587492beda",
+      "kind": "own-words",
+      "url": "https://clyburn.house.gov/clyburn-op-ed-border-security-that-is-smart-just-and-merciful",
+      "date": "2019-01-29",
+      "date_precision": "day",
+      "passage": "Only a smart wall and smart policies can result in immigration and border security practices that advance justice and mercy everywhere.",
+      "note": "Same op-ed. He favors a technology-based barrier over a concrete wall.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.969Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "59950e1781b07dcc14cbe430be051749edf9ed58d131f572c7ecdb9008e471fd",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2024/02/23/clyburn-biden-can-take-unilateral-action-on-border-like-senate-bill",
+      "date": "2024-02-22",
+      "date_precision": "day",
+      "passage": "I would hope that President Biden will go forward with his executive order and I would hope that executive order will stay within the four corners of this agreement that was reached on the Senate side.",
+      "note": "Quoted by Breitbart from a CNN interview. He says a presidential border executive order should stay within the terms of the February 2024 Senate border agreement.",
+      "subjects": [
+        "Senate border deal 2024 and executive action"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.969Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "right to seek asylum",
+        "asylum at ports of entry",
+        "immigration judges and faster decisions",
+        "waiting in Mexico",
+        "Title 42",
+        "Senate border deal 2024 and executive action",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (1 House floor meeting, 2026-11-17, about a civil rights network bill; nothing on the subject)",
+        "search 1 asylum: returned his bio, vote-tracker and encyclopedia pages; no asylum statement of his beyond a lead to his own op-ed",
+        "search 2 Remain in Mexico / MPP: nothing naming him; results were hearings and other members' letters",
+        "search 3 Title 42 border: nothing naming him on Title 42",
+        "search 4 border bill asylum 2024: only roll-call and Senate bill analyses; no statement of his; a news clip lead led to a 2024 interview",
+        "search 5 immigration issues border: found his official site op-ed, wall statement, a news clip and a 2024 TV interview quoted by a news site",
+        "search 6 official site only: the site: operator returned no pages from his site; read his official site op-ed directly (https://clyburn.house.gov/clyburn-op-ed-border-security-that-is-smart-just-and-merciful)",
+        "his official site (op-ed read in full text); not reviewed: https://clyburn.house.gov/?p=1198 and the CNN smart wall interview page",
+        "congress.gov: not opened, the one sponsorship on file was already given (US-HRES-1221-2020)",
+        "Ballotpedia and a vote-tracker site: leads only, not cited"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.969Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

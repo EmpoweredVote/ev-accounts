@@ -994,6 +994,140 @@
       }
     },
     {
+      "id": "357030d05b7a6261b51b8862b4308b38f02ac517810c2946c29fd138dad79231",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6211",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6211-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-02",
+      "note": "co sponsor of US-HR-6211-2023 (cosponsor 2023-11-02): HR 6211 (118th Congress): SAFE Act of 2023.",
+      "subjects": [
+        "Bars asylum for holders of Palestinian Authority passports or travel documents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6211ih.xml",
+          "sha256": "fccc9920300a7df3da03ea33166cb7df85262e373a162416a9901cac94f49dda"
+        }
+      }
+    },
+    {
+      "id": "20f76431e22642ba2b189ad5e0fbc3132cfd1c4841172827efc19b067cad2a37",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/bean-slams-president-biden-house-floor-over-border-crisis",
+      "date": "2024-01-11",
+      "date_precision": "day",
+      "passage": "But here’s the truth: It was President Biden who ended the Remain in Mexico policy. It was President Biden who ended Title 42. It was President Biden who instructed CBP agents to cut the razor wire at the border.",
+      "note": "In a House floor speech (released 2024-01-12), he lists the end of Remain in Mexico and of Title 42 among the causes of the border situation, and says the border stays open because the president and Senate will not shut it down.",
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "69c69dc43e7fdf76958b2ced1e8ebdf76f93bbf09d663011ef3656e38f408ff2",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/bean-slams-president-biden-house-floor-over-border-crisis",
+      "date": "2024-01-11",
+      "date_precision": "day",
+      "passage": "Our southern border remains open for one reason and one reason only…because President Biden and Senate Democrats are purposefully refusing to shut it down.",
+      "note": "Same floor speech: he calls for the border to be shut down and says more funding for processing is not the answer.",
+      "subjects": [
+        "stopping claims at the border",
+        "border shutdown"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d146b2363b9ff840fb0da8718ddeb98fef8ad2767931bc6731d06d18a4ad5053",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/southern-border-turnstile-crime-cartels-drugs",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "Our southern border remains open for one reason and one reason only: because President Biden and Senate Democrats will not shut it down. House Republicans have a plan—H.R. 2, the Secure the Border Act. To end the chaos at the border, we must enforce the law and protect the American citizens we serve",
+      "note": "Statement after his second Eagle Pass trip, backing H.R. 2 as the plan to close the border.",
+      "subjects": [
+        "stopping claims at the border",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b68331402af9f835a0fe457d2fe2271434fdd2a27f90a60ee252357f177b135a",
+      "kind": "own-words",
+      "url": "https://bean.house.gov/media/press-releases/bean-votes-secure-border-and-fix-our-broken-asylum-system",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Here Are the Top Solutions in H.R. 2, Secure the Border Act: Force the Biden Administration to restart construction of the border wall. Deploy technology to the southern and northern border. Increase the number of Border Patrol agents and provide bonus pay. Require transparency regarding illegal crossings from the Department of Homeland Security. Strengthen current law to protect unaccompanied children from human trafficking. End catch and release. End abuse of executive immigration authority. Strengthen and streamline the asylum process.",
+      "note": "His office's list of what H.R. 2 does, including a streamlined and stronger asylum process, a wall, more agents and an end to catch and release.",
+      "subjects": [
+        "streamlined asylum process",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aaf9010d20e5c358bd4b8662bc6b4b9e7d0ad5b8b94f93ab60d5c2abb98d1611",
+      "kind": "record",
+      "url": "https://bean.house.gov/media/press-releases/bean-votes-secure-border-and-fix-our-broken-asylum-system",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "passage of H.R. 2, Secure the Border Act",
+      "note": "His own release says he voted to pass H.R. 2, which covers asylum changes, a wall and more Border Patrol agents.",
+      "subjects": [
+        "streamlined asylum process",
+        "border wall, agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:19.433Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "be1ed71f612e47c1c4404e82e8687e46bd3f795cdae8a5717a74714880f90097",
       "kind": "record",
       "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
@@ -1046,6 +1180,36 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents",
+        "streamlined asylum process"
+      ],
+      "places": [
+        "On the Record (1 meeting, a 2026-11-17 House floor day): only a tribute to a state House speaker, nothing on the subject",
+        "search 1 \"Aaron Bean\" asylum: returned only pages about psychiatric asylums, nothing about this person",
+        "search 2 \"Aaron Bean\" Remain in Mexico / Migrant Protection Protocols: returned general pages on the program, none naming him; his own January 2024 floor speech (found elsewhere) mentions it",
+        "search 3 \"Aaron Bean\" Title 42 border: returned three of his own press releases on border trips and general Title 42 pages; his January 2024 floor speech mentions Title 42",
+        "search 4 \"Aaron Bean\" border bill asylum 2024: returned his May 2023 press release on H.R. 2, an April 2024 floor record page for H.R. 3602 (his vote there not confirmed on the page, so not saved), and Senate bill analyses",
+        "search 5 \"Aaron Bean\" immigration issues border: returned his press releases and several Floridian news stories; read his releases",
+        "search 6 site:bean.house.gov asylum border: the site filter returned no pages from his site; read his own press-release pages found via other searches instead",
+        "his official House site (press releases of 2023-03-07, 2023-05-11, 2024-01-04, 2024-01-12): read",
+        "blocked: https://floridianpress.com/2024/05/bean-rips-biden-for-allowing-chinese-fentanyl-over-border/ (page returned only a bot challenge)",
+        "blocked: https://ballotpedia.org/Aaron_Bean (403)",
+        "blocked: https://www.congress.gov/member/aaron-bean/B001314 (403)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:31:19.433Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

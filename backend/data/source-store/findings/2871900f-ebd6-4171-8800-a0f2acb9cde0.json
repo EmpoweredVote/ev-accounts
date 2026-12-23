@@ -254,6 +254,32 @@
       }
     },
     {
+      "id": "2259eb5ab6d8290c19a1fe6075ca06b8954b69eee56534e4ec9c6bc55f576b11",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5838",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5838-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-10-03",
+      "note": "co sponsor of US-HR-5838-2023 (cosponsor 2023-10-03): HR 5838 (118th Congress): SAFER Act.",
+      "subjects": [
+        "Raises the credible fear standard to more likely than not"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr5838ih.xml",
+          "sha256": "f93f3002af66450a42de4891b02178f750099cbbecd7f7a6cae10699ddc0db27"
+        }
+      }
+    },
+    {
       "id": "1cc61bb070baa1a18216d0212fd1877303648ac10a9e427443e7e93d8faab935",
       "kind": "own-words",
       "url": "https://moylan.house.gov/media/press-releases/statement-temporary-jones-act-waiver-for-oil-and-fuel-transport",

@@ -1649,6 +1649,96 @@
       }
     },
     {
+      "id": "058f55f088e611d64bdc0a11aa5d0cb22b0f64a843d507e1a57828a3eb83a09f",
+      "kind": "own-words",
+      "url": "https://algreen.house.gov/media/press-releases/congressman-al-greens-statement-president-trumps-threat-close-southern-border",
+      "date": "2019-04-02",
+      "date_precision": "day",
+      "passage": "The President has, at best, questionable credibility when it comes to dealing with the humanitarian crisis at the southern border. Mr. Trump began his 2016 presidential campaign with shameful, derogatory comments about ‘Mexicans’ and he has been persistent in his effort to thwart lawful asylum seekers at the U.S.-Mexico border. The president’s current threat to close the southern border is merely a continuation of the strategy that got him initially elected in efforts to get him re-elected in 2020. Shame on you, Mr. President.",
+      "note": "Statement in his name criticizing the then-president's threat to close the southern border and his efforts to block lawful asylum seekers at the border.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "closing the southern border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.296Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b72b2ad85914a379d273b4aaa779be28fc067dc66fc4471eb61ac17387281e27",
+      "kind": "own-words",
+      "url": "https://algreen.house.gov/media/press-releases/congressman-al-green-wall-will-not-solve-our-immigration-dilemma",
+      "date": "2017-01-25",
+      "date_precision": "day",
+      "passage": "To be clear, every sovereign country has the right and duty to control its border. However, we should not create a false sense of security with a pseudo-panacean wall when the problem is much more complex.",
+      "note": "Statement in his name on the then-president's immigration orders: says a country may control its border but calls a wall an inadequate answer and says he would back a comprehensive plan.",
+      "subjects": [
+        "border wall",
+        "comprehensive immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.296Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7262d42fec76653e1cff11209cd809c18e85808630f5cbb0e417832184a5a8d2",
+      "kind": "own-words",
+      "url": "https://algreen.house.gov/media/press-releases/congressman-al-greens-statement-maintaining-border-security-and-abolition",
+      "date": "2018-07-04",
+      "date_precision": "day",
+      "passage": "I support just and balanced enforcement through comprehensive immigration reform, not open borders.",
+      "note": "Statement in his name calling for replacing ICE with an agency balancing enforcement and immigration; says he supports balanced enforcement through comprehensive reform. No asylum-specific terms.",
+      "subjects": [
+        "border enforcement",
+        "comprehensive immigration reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.296Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "30802379c74393650afc91a3b6104ef82dc17ec9b2cc155af2fe2bbef9e8e641",
       "kind": "own-words",
       "url": "https://algreen.house.gov/media/press-releases/congressman-al-greens-statement-findings-january-6th-committee",
@@ -1670,6 +1760,35 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum seekers at the border",
+        "waiting in Mexico",
+        "Title 42",
+        "stopping or closing the southern border",
+        "border wall",
+        "comprehensive immigration reform"
+      ],
+      "places": [
+        "On the Record (2 House floor meetings, 2026-07-16 and 2026-12-03): nothing on the subject; transcripts hold no asylum or border words",
+        "search 1 (name + asylum): returned his official site news and press lists, a vote-tracking page, and an unrelated namesake in Massachusetts; nothing on asylum terms beyond what is saved",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned hearing rosters listing him and general policy background; no statement of his own",
+        "search 3 (Title 42 border): mostly material about a different Green (Tennessee); one hearing roster lists him; no statement of his own",
+        "search 4 (border bill asylum 2024): mostly the other Green; no sponsorship or vote of his found; a scorecard page listing a 2023 House border bill vote was blocked by a security wall: blocked: https://aflcio.org/scorecard/votes/2023/house/secure-border-act-2023",
+        "search 5 (immigration issues border): returned his official press releases and an issue-rating page; opened the releases saved below",
+        "search 6 (site: his official site, asylum border): returned no pages from his own site (only other House sites); covered instead by opening his press releases from search 5",
+        "his official site press releases: read four (2017 wall, 2018 ICE, 2019 border closure threat, 2025 shadow hearing); the 2025 one only points to a video and quotes no words",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/49680/al-green/40/immigration",
+        "blocked: https://clerk.house.gov/evs/2023/roll210.xml",
+        "ontheissues.org page read as a lead only: lists co-sponsorships on visas and a travel-ban bill, nothing on asylum terms",
+        "congress.gov and Ballotpedia not opened (allowance spent on his own pages); not reviewed: https://www.congress.gov"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.296Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

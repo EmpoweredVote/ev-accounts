@@ -640,6 +640,68 @@
       }
     },
     {
+      "id": "7bfdea2df6b75379bc2b8daa7000a7b20f53012129bd59cfb3693ceec12a6a35",
+      "kind": "own-words",
+      "url": "https://dailycaller.com/2024/04/04/exclusive-trump-endorsed-abe-hamadeh-lays-out-seven-point-border-plan-for-congress",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "passage": "The Department of Homeland Security implemented a policy known as Migrant Protection Protocols (MPP). This policy forced asylum seekers to wait in Mexico for their US immigration hearings. This policy ended in June 2022. I strongly support reinstating MPP and the Remain in Mexico policy as an effective protocol to process legitimate asylum seekers.",
+      "note": "Quoted by the Daily Caller in an interview while he was a congressional candidate. He says he supports bringing back Remain in Mexico so asylum seekers wait outside the country for their hearings.",
+      "subjects": [
+        "waiting in Mexico",
+        "Remain in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:44.613Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e03d260a09f511f3fc7de5a7d7e0168f955c6df92ebe81c1e82356721a1c754",
+      "kind": "own-words",
+      "url": "https://dailycaller.com/2024/04/04/exclusive-trump-endorsed-abe-hamadeh-lays-out-seven-point-border-plan-for-congress",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "passage": "We must build additional facilities to house legitimate asylum seekers until their case can be heard.",
+      "note": "Quoted by the Daily Caller in the same interview. He calls for more facilities to house asylum seekers while their cases are pending, and refers to \"legitimate\" asylum seekers.",
+      "subjects": [
+        "housing asylum seekers during case",
+        "border agents and facilities"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:44.613Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a93bcf1f79bae587f6947d6d7bae5618d1ed359086f7042205f7456fd024a8ec",
+      "kind": "own-words",
+      "url": "https://dailycaller.com/2024/04/04/exclusive-trump-endorsed-abe-hamadeh-lays-out-seven-point-border-plan-for-congress",
+      "date": "2024-04-04",
+      "date_precision": "day",
+      "passage": "I strongly support continuing construction of a border wall and will support President Trump's efforts to secure our southern border and build the wall.",
+      "note": "Quoted by the Daily Caller in the same interview. He supports finishing the border wall.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:44.613Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "d1a760af5999e77d0352c0ebec9ed8f2a215bc785ab9cf858f58c81020c1f96e",
       "kind": "own-words",
       "url": "https://www.azfamily.com/2022/09/29/arizona-attorney-general-candidates-argue-over-2020-election-abortion-during-debate/?outputType=amp",
@@ -745,6 +807,37 @@
       ],
       "found": 5,
       "at": "2026-10-31T00:50:36.456Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum seekers waiting for hearing",
+        "facilities to house asylum seekers",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "Title 42"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Abraham Hamadeh\" asylum: nothing about this person; results were other people's asylum cases",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: no direct hit on this person; general background pages only (the Daily Caller story was found through search 5)",
+        "search 3 Title 42 border: nothing on Title 42 from this person; surfaced his House site page about a March 28, 2025 border press conference (https://hamadeh.house.gov/media/in-the-news/hamadeh-commends-trump-and-blasts-biden-democrats-border-crisis), which has no asylum content",
+        "search 4 border bill asylum 2024: nothing naming this person; only Congressional Record and explainers on the 2024 Senate border bill",
+        "search 5 immigration issues border: found his 2024 seven-point border plan in a news interview, a Fox News interview about deportations (no asylum content), and House site news items",
+        "search 6 site: official House site asylum border: search tool returned no pages from the site; read the official site's America First issue page (https://hamadeh.house.gov/issues/america-first) and a border news item directly, nothing on asylum",
+        "official House site: read; no asylum or Remain in Mexico statement found there",
+        "blocked: https://abeforaz.com/ (Cloudflare block, also the issues page)",
+        "Ballotpedia: blocked/empty on fetch (https://ballotpedia.org/Abe_Hamadeh); not reviewed",
+        "status check: news reports from 2026-11-06 say he won re-election to the U.S. House (https://www.kold.com/2026/11/06/republican-incumbent-abe-hamadeh-wins-reelection-bid-us-house-seat/); the official House site still lists him as a sitting member, December 2026",
+        "congress.gov: not fetched; the two co-sponsorships US-HR-273-2025 and US-HR-551-2025 are already on file"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:41:44.613Z",
       "by": "source-collector"
     },
     {

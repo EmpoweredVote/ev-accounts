@@ -859,6 +859,67 @@
       }
     },
     {
+      "id": "3ed61df2006b7890682653c5f6c995489e9da140d6c2857055e8394a1684f15f",
+      "kind": "own-words",
+      "url": "https://mcguire.house.gov/media/press-releases/rep-john-mcguire-introduces-border-wall-status-act",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "passage": "Illegal crossings at our southern border are at a record low thanks to President Trump and his Administration’s decisive action. I was proud to join my Republican colleagues in passing the Working Families Tax Cut, which provided the resources necessary to finish the border wall and make the southern border the most secure border in history.",
+      "note": "Statement in his name on introducing a bill for a public webpage on border wall construction; credits the administration for low crossings and supports funding to finish the wall. Says nothing on asylum terms.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:25.815Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7b372a42255c4ac2f84ffd903f91a2731515f868b2cb5afff013f9846f48a18f",
+      "kind": "record",
+      "url": "https://mcguire.house.gov/media/press-releases/rep-john-mcguire-introduces-border-wall-status-act",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Border Wall Status Act (introduced): DHS to run a public webpage showing border wall construction progress",
+      "note": "He introduced a bill directing the Homeland Security Secretary to post active border wall construction and progress online.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:25.815Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dbcc4e5227f1d80806192bae07d1b45bd43e17298582945445ae82bb03315412",
+      "kind": "own-words",
+      "url": "https://mcguire.house.gov/media/press-releases/rep-mcguire-celebrates-passage-secure-america-act",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "Funding Border Security and ICE is crucial to keeping our people safe, stopping the illicit flow of dangerous drugs into our country, and ensuring all Americans can live, work, and raise a family in peace.",
+      "note": "Statement on passage of S. 2, which funds ICE and Border Patrol through fiscal year 2029; supports funding for agents. Does not mention asylum.",
+      "subjects": [
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:25.815Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "5363370fa02bc3bf13c9fbdfa80c7f9136be4d4a4547f2e1c77efaa175f00136",
       "kind": "own-words",
       "url": "https://transcripts.cnn.com/show/ctmo/date/2024-06-18/segment/04",
@@ -997,6 +1058,35 @@
       ],
       "found": 8,
       "at": "2026-10-22T21:53:03.562Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "border agents funding"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"John McGuire\" asylum: returned only mental-hospital history pages and an unrelated veteran; nothing about this person",
+        "search 2 \"John McGuire\" Remain in Mexico or Migrant Protection Protocols: general pages on the policy, none naming this person",
+        "search 3 \"John McGuire\" Title 42 border: general Title 42 pages, none naming this person",
+        "search 4 \"John McGuire\" border bill asylum 2024: Congressional Record and 2024 bill analyses, none naming this person (he took office in January 2025)",
+        "search 5 \"John McGuire\" immigration issues border: led to his own House press releases on the Laken Riley Act, an officer safety bill, a border wall status bill and a border funding bill; none on asylum terms",
+        "search 6 site:mcguire.house.gov asylum border: no pages from his site returned; his own site pages /issues/immigration and /issues/border-security return page not found",
+        "his official House site: read four press releases (https://mcguire.house.gov/media/press-releases/rep-john-mcguire-introduces-border-wall-status-act and three others); none on asylum",
+        "congress.gov: not fetched; bill text of H.R. 273 (Remain-in-Mexico bill, cosponsor, already on file) read from the saved copy",
+        "not reviewed: https://ballotpedia.org/John_McGuire_(Virginia) (fetch returned an empty page)",
+        "campaign site: not separately found"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:41:25.815Z",
       "by": "source-collector"
     },
     {

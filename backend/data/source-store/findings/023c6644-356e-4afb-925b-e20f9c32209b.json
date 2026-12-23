@@ -1366,6 +1366,35 @@
       }
     },
     {
+      "id": "f807c539e5b8cf94c1b579cd83c67975caf3d83858405f42582c47c3b1ca6e2f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/7594",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7594-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-03-08",
+      "note": "co sponsor of US-HR-7594-2024 (cosponsor 2024-03-08): HR 7594 (118th Congress): Build the Wall and Deport Them All Act.",
+      "subjects": [
+        "Writes into law the proclamation suspending entry across the southern border outside ports of entry",
+        "Writes Remain in Mexico into law",
+        "Writes into law the memorandum calling for tighter asylum processing, including a fee",
+        "Writes wider fast-track removal into law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7594ih.xml",
+          "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
+        }
+      }
+    },
+    {
       "id": "e5419afb6d5c7d2fb17f49f91c1faec4abbaffd4e50e475cd7956649212752bf",
       "kind": "own-words",
       "url": "https://www.alternet.org/2021/05/chris-wallace-2652929348/",

@@ -1098,6 +1098,28 @@
           "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
         }
       }
+    },
+    {
+      "id": "01ffcff82f1eb28cd4ba98a2510bd5c57f57e1b0651bbdad1ff88061980a8abb",
+      "kind": "own-words",
+      "url": "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=1178",
+      "date": "2025-06-13",
+      "date_precision": "day",
+      "passage": "Our country desperately needs comprehensive immigration reform to keep our border secure and create an orderly and safe immigration process that treats people who come to this country with dignity.",
+      "note": "Statement in her name on her own site, issued with a release about her vote against a bill requiring D.C. local police to cooperate with federal immigration agents. She calls for comprehensive immigration reform that keeps the border secure and sets up an orderly, safe process that treats arrivals with dignity. It does not mention asylum by name.",
+      "subjects": [
+        "comprehensive immigration reform",
+        "secure border",
+        "orderly immigration process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.238Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1149,6 +1171,44 @@
       "found": 3,
       "at": "2026-10-27T18:45:09.629Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview or fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or passing through another country",
+        "pausing asylum claims at the border",
+        "asylum after illegal crossing",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways and appointments",
+        "general support for the right to asylum",
+        "comprehensive immigration reform and border security"
+      ],
+      "places": [
+        "On the Record (0 meetings; the extract found no appearances)",
+        "search 1 (name + asylum): returned only general asylum pages; nothing naming this member",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general program pages; nothing naming this member",
+        "search 3 (name + Title 42 border): returned only general Title 42 pages; nothing naming this member",
+        "search 4 (name + border bill asylum 2024): returned general border-bill analyses and roll-call listings; no statement by this member on asylum",
+        "search 5 (name + immigration issues border): led to her June 2025 release on an ICE cooperation vote, saved below, and to a letter to ICE about Chaffee County detainees",
+        "search 6 (site:pettersen.house.gov asylum border): returned no pages from her site; the site's own keyword search returned a 403 and its press-release list (20 most recent items) had no asylum or border titles",
+        "her official site https://pettersen.house.gov/ (home page and press-release list read; no immigration issue page exists, /issues/immigration returned 404)",
+        "https://pettersen.house.gov/news/documentsingle.aspx?DocumentID=1178 (read, saved)",
+        "https://pettersen.house.gov/UploadedFiles/Letter_to_ICE_re._Chaffee_County_Detainees.pdf (read; the letter is about local ICE detentions and families, with no asylum or border passage found)",
+        "bill text for US-HJRES-215-2026 (already on file): NOT FOUND from the bill-text command, a gap",
+        "blocked: https://ballotpedia.org/Brittany_Pettersen (returned a challenge page with no text)",
+        "blocked: https://clerk.house.gov/Votes/2023209 (503), so her vote on H.R. 2 (Secure the Border Act of 2023, roll call 209) could not be confirmed from the primary source",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (403)",
+        "blocked: https://www.govtrack.us/congress/votes/118-2023/h209 (403)",
+        "blocked: https://aflcio.org/scorecard/votes/2023/house/secure-border-act-2023 (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.238Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

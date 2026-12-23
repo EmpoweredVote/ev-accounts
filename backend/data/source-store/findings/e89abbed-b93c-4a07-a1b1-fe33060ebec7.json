@@ -330,111 +330,6 @@
       }
     },
     {
-      "id": "19536f1c6107ca8ff08efb70841020d1d7827697f05b94b89c0afe1d69a47f56",
-      "kind": "own-words",
-      "url": "https://www.fetterman.senate.gov/?p=4082",
-      "date": "2026-05-14",
-      "date_precision": "day",
-      "passage": "LNG has played a critical role in promoting America’s energy independence and global leadership. That kind of energy dominance starts in Pennsylvania.",
-      "note": "Statement in a senator's release on a bill with another senator to protect liquefied natural gas production and exports. Release closes by saying he keeps pushing all-of-the-above energy policies.",
-      "subjects": [
-        "LNG export terminals",
-        "all-of-the-above energy",
-        "more natural gas production"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:04:22.529Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "e440b0c05a8595ecbf739430e3a247846fe4837e4598f0d2c5b54ac6a9db2ea0",
-      "kind": "own-words",
-      "url": "https://www.fetterman.senate.gov/?p=4082",
-      "date": "2026-05-14",
-      "date_precision": "day",
-      "passage": "Senator Fetterman continues to push for all-of-the-above energy policies that put Pennsylvania at the forefront, protects the jobs of those who keep our country running, and secures the U.S. energy supply.",
-      "note": "Closing line of his office's release, issued in his name, describing his energy approach as all-of-the-above.",
-      "subjects": [
-        "all-of-the-above energy"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:04:22.529Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "aad3f897244f35b79612254971501ccc211fc582d1f2d9d5557936f55b5cb8be",
-      "kind": "own-words",
-      "url": "https://www.fetterman.senate.gov/fetterman-presses-witnesses-on-decarbonizing-steel-in-epw-hearing",
-      "date": "2023-11-16",
-      "date_precision": "day",
-      "passage": "I would very much like to decarbonize steel, but these are the kind of industries that have a truth that you can’t really make it without having carbon, unless there is some kind of super kind of paradigm shift.",
-      "note": "Said at a Senate committee hearing on industrial decarbonization; about steel and union jobs, not drilling directly.",
-      "subjects": [
-        "moving to clean energy",
-        "fossil fuel jobs"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:04:22.529Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "d8fe66063a3f217dbeb16a6ac13ac3d60f936a280a9b837c0c691ec7dcf19293",
-      "kind": "own-words",
-      "url": "https://www.fetterman.senate.gov/fetterman-demands-answers-for-victims-of-sunoco-pipeline-leak-in-bucks-county",
-      "date": "2025-07-17",
-      "date_precision": "day",
-      "passage": "It honestly smells like straight-up fuel, I wouldn’t want to put a flame around it. I want to work together to find a solution,",
-      "note": "Said at a Senate committee hearing about a jet fuel pipeline leak that contaminated well water in Bucks County; about pipeline safety and spills, not drilling.",
-      "subjects": [
-        "pipelines and spills"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:04:22.529Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "b420f14cca203d5d6145f8b0c0152916b4fa23d6bceb6983acca5136225ca034",
-      "kind": "record",
-      "url": "https://www.fetterman.senate.gov/?p=4082",
-      "date": "2026-05-14",
-      "date_precision": "day",
-      "act": "sponsor",
-      "motion": "LNG Export Security Act, introduced with another senator",
-      "note": "Bill amends the Natural Gas Act so that the public-interest test for LNG exports weighs domestic gas supply, domestic economic interests and national security, to stop vague language being used to limit LNG production and exports.",
-      "subjects": [
-        "LNG export terminals",
-        "more natural gas production"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:04:22.529Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "fbcd50df80b4945cbefcf83594da9e5dbd3e76ece1ab1d533fc796ff1dfb5980",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/372",
@@ -540,6 +435,138 @@
           "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
+      }
+    },
+    {
+      "id": "4a58b94575eab704edc94d9fb37ae0f8b77bf408d127eae615bfe60846f9efec",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4723",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-S-4723-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-07-11",
+      "note": "co sponsor of US-S-4723-2024 (cosponsor 2024-07-11): S 4723 (118th Congress): Keep Families Together Act.",
+      "subjects": [
+        "limits on separating children from parents near the border",
+        "related training and reports"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118s4723is.xml",
+          "sha256": "053213c01e6827d9c5374000f35c0092a6abc4654903c5e1bcf132245b6f5893"
+        }
+      }
+    },
+    {
+      "id": "19536f1c6107ca8ff08efb70841020d1d7827697f05b94b89c0afe1d69a47f56",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/?p=4082",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "passage": "LNG has played a critical role in promoting America’s energy independence and global leadership. That kind of energy dominance starts in Pennsylvania.",
+      "note": "Statement in a senator's release on a bill with another senator to protect liquefied natural gas production and exports. Release closes by saying he keeps pushing all-of-the-above energy policies.",
+      "subjects": [
+        "LNG export terminals",
+        "all-of-the-above energy",
+        "more natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e440b0c05a8595ecbf739430e3a247846fe4837e4598f0d2c5b54ac6a9db2ea0",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/?p=4082",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "passage": "Senator Fetterman continues to push for all-of-the-above energy policies that put Pennsylvania at the forefront, protects the jobs of those who keep our country running, and secures the U.S. energy supply.",
+      "note": "Closing line of his office's release, issued in his name, describing his energy approach as all-of-the-above.",
+      "subjects": [
+        "all-of-the-above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aad3f897244f35b79612254971501ccc211fc582d1f2d9d5557936f55b5cb8be",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-presses-witnesses-on-decarbonizing-steel-in-epw-hearing",
+      "date": "2023-11-16",
+      "date_precision": "day",
+      "passage": "I would very much like to decarbonize steel, but these are the kind of industries that have a truth that you can’t really make it without having carbon, unless there is some kind of super kind of paradigm shift.",
+      "note": "Said at a Senate committee hearing on industrial decarbonization; about steel and union jobs, not drilling directly.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d8fe66063a3f217dbeb16a6ac13ac3d60f936a280a9b837c0c691ec7dcf19293",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-demands-answers-for-victims-of-sunoco-pipeline-leak-in-bucks-county",
+      "date": "2025-07-17",
+      "date_precision": "day",
+      "passage": "It honestly smells like straight-up fuel, I wouldn’t want to put a flame around it. I want to work together to find a solution,",
+      "note": "Said at a Senate committee hearing about a jet fuel pipeline leak that contaminated well water in Bucks County; about pipeline safety and spills, not drilling.",
+      "subjects": [
+        "pipelines and spills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b420f14cca203d5d6145f8b0c0152916b4fa23d6bceb6983acca5136225ca034",
+      "kind": "record",
+      "url": "https://www.fetterman.senate.gov/?p=4082",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "LNG Export Security Act, introduced with another senator",
+      "note": "Bill amends the Natural Gas Act so that the public-interest test for LNG exports weighs domestic gas supply, domestic economic interests and national security, to stop vague language being used to limit LNG production and exports.",
+      "subjects": [
+        "LNG export terminals",
+        "more natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:04:22.529Z",
+        "method": "webfetch"
       }
     },
     {

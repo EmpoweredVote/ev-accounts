@@ -87,6 +87,46 @@
       }
     },
     {
+      "id": "70893459ec600b977db596a057180dbcc960e51ae3dd0cf06d04a5173f42a04d",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/hegseth-declares-new-era-southern-border-during-visit-texas",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "passage": "They're motivated to be here because they're defending their friends, their family, their communities, their church, their schools, their loved ones from an invasion of people whose intentions we don't know,",
+      "note": "Quoted by a news outlet at a press conference in El Paso, Texas during his first border visit as Defense Secretary. About troops at the border; it says nothing on who may ask for asylum or on what terms.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.623Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "97d081f221080057e804e2c760ff65f58135f576e760d2d263e230ff4cfe4961",
+      "kind": "own-words",
+      "url": "https://www.armed-services.senate.gov/download/01-14-25_nom-transcript?download=1",
+      "date": "2025-01-14",
+      "date_precision": "day",
+      "passage": "Certainly I have been involved in conversations relating to doing things this Administration has not, which is secure the southern border, and not allow floods of illegals into our country --",
+      "note": "Answer at his Senate confirmation hearing, in reply to a senator's question. A general statement on securing the southern border; asylum is not mentioned.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.623Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "9088188412750d653d527d2b7fc479a75fa5d9e6c574a0723c528842c4a607de",
       "kind": "own-words",
       "url": "https://www.pbs.org/newshour/science/trumps-endangered-species-committee-exempts-oil-and-gas-drilling-in-the-gulf-from-rules",
@@ -240,6 +280,38 @@
       ],
       "found": 4,
       "at": "2026-12-02T21:52:08.414Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + asylum): returned news and advocacy pages about the Defense Secretary and an asylum-decision pause by the administration; no statement by him on asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned pages on the policy and on his February 2025 border trip; none quotes him on the policy",
+        "search 3 (Title 42): returned his border-visit coverage; nothing from him on Title 42",
+        "search 4 (border bill asylum 2024): returned 2024 border bills and Congressional Record pages; nothing ties him to any bill (he held no legislative seat)",
+        "search 5 (immigration issues border): returned coverage of his February 2025 border visit and a House member's press release; no issue page of his own",
+        "search 6 (official defense department sites, asylum border): returned army.mil and air force reposts of border-visit stories; nothing from him on asylum",
+        "blocked: https://www.army.mil/article/282840/defense_secretary_says_full_control_of_southern_border_equals_mission_accomplishment (403)",
+        "blocked: https://www.war.gov/Search/?q=asylum+border (403, so the department's own site search could not be read)",
+        "blocked: https://ballotpedia.org/Pete_Hegseth (empty response)",
+        "https://www.foxnews.com/politics/hegseth-declares-new-era-southern-border-during-visit-texas read in full: border-visit remarks, nothing on asylum",
+        "Senate Armed Services confirmation hearing transcript, 2025-01-14, read and searched for asylum, Remain in Mexico and border: no asylum remarks by him; two border remarks saved",
+        "congress.gov: not applicable, he has held no seat in Congress",
+        "https://www.govinfo.gov/content/pkg/CHRG-119shrg58505/html/CHRG-119shrg58505.htm opened: a different hearing in which he does not speak, not used",
+        "not reviewed: video coverage of the border visit (cbsnews.com, nbcnews.com)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.623Z",
       "by": "source-collector"
     },
     {

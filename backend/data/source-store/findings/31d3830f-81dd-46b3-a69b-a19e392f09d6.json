@@ -1657,6 +1657,95 @@
       }
     },
     {
+      "id": "8f4d879bb3de6af2e01faa5667de7e027df21f1e74a39c960c5adfebd6c96c71",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2737",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2737-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-08",
+      "note": "co sponsor of US-HR-2737-2023 (cosponsor 2023-09-08): HR 2737 (118th Congress): Stop the Invasion Act.",
+      "subjects": [
+        "Requires suspending entry of people without valid papers or lawful admission when monthly encounters average above 30,000"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2737ih.xml",
+          "sha256": "a444f03d1e7a9f2cd152dd6a2a73acbe37cf4d0228bf85eac534b1855492df7a"
+        }
+      }
+    },
+    {
+      "id": "565876185e83d63ff5585c522963154bdb1006ba2d86ed258b0778429a3466f2",
+      "kind": "own-words",
+      "url": "https://timmons.house.gov/media/in-the-news/why-crisis-southern-border-demands-attention",
+      "date": "2019-06-23",
+      "date_precision": "day",
+      "passage": "In an effort to combat this, the Trump administration correctly addressed this issue with Mexico to ensure that this law is enforced so that asylum-seekers entering Mexico first apply for asylum in Mexico rather than waiting until they reach the United States.",
+      "note": "In a newspaper op-ed posted on his site, he says people should apply for asylum in the first country they reach, and approves of the administration's push for Mexico to enforce that. The sentence before it says international law requires asylum seekers to request asylum in the first country in which they set foot.",
+      "subjects": [
+        "asylum first-country rule",
+        "refusing asylum after passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:37.669Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "968c744cd8206bf93aa5406ac059cc4e7df386e5d6cd20664afbd15bd46fd273",
+      "kind": "own-words",
+      "url": "https://timmons.house.gov/media/in-the-news/why-crisis-southern-border-demands-attention",
+      "date": "2019-06-23",
+      "date_precision": "day",
+      "passage": "There are also insufficient numbers of ICE judges and attorneys to properly adjudicate the illegal immigrants as the law requires. ICE agents say that the adjudication process takes nearly five years when it was designed to take a few months.",
+      "note": "He points to too few immigration judges and attorneys and a roughly five-year wait for cases that were meant to take months.",
+      "subjects": [
+        "faster asylum decisions",
+        "hearing before a judge"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:37.669Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ad6fad2438d21c60add1cad1f408b1ecaf9d7bddcfecd1ab01e0b8c604cca29d",
+      "kind": "own-words",
+      "url": "https://timmons.house.gov/media/in-the-news/why-crisis-southern-border-demands-attention",
+      "date": "2019-06-23",
+      "date_precision": "day",
+      "passage": "In 20 minutes, I watched 19 people walk in-between ports of entry from Mexico into the United States without incident and willingly turn themselves over to U.S. Customs and Border Patrol (CBP) officials, knowing that our laws prevent them from being sent home. These same laws require them to be released into our country within a few days.",
+      "note": "He describes seeing people cross between official crossings and give themselves up to agents, and objects that current law releases them into the country within days.",
+      "subjects": [
+        "asylum for people who crossed illegally",
+        "release while cases are pending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:37.669Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "10ac295c9d3d38e02fefa13137becbd3a00eca10c18751a5f3b300534c7db8f2",
       "kind": "own-words",
       "url": "https://timmons.house.gov/media/press-releases/timmons-object-electoral-college-certification-january-6",
@@ -1722,6 +1811,66 @@
       "found": 6,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum first-country rule",
+        "refusing asylum after passing through another country",
+        "waiting in Mexico",
+        "Title 42",
+        "stricter asylum interview",
+        "hearing before a judge",
+        "asylum for people who crossed illegally",
+        "faster asylum decisions",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned only genealogy pages and mental-asylum history, nothing about this member",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned general program pages and hearings, nothing from this member",
+        "search 3 (Title 42 border): returned general Title 42 pages, nothing naming this member",
+        "search 4 (border bill asylum 2024): returned Senate border package material and bill trackers; no asylum-bill record for this member beyond those already on file",
+        "search 5 (immigration issues border): found his June 2019 op-ed on his own site (saved), plus ontheissues.org and quiz-site pages, treated as leads only and not cited",
+        "search 6 (official site only, asylum border): returned the same 2019 op-ed on https://timmons.house.gov and other members' pages",
+        "On the Record (1 meeting, 2026-12-03 House floor tribute to a governor): nothing on the subject",
+        "official site https://timmons.house.gov: read the 2019 op-ed page in full (own page)",
+        "blocked: https://ballotpedia.org/William_Timmons (HTTP 403)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/7083/cosponsors (HTTP 403); bill text checked via the repo tool for H.R. 7083 and H.R. 1028, neither is an asylum bill naming this member usefully",
+        "not reviewed: https://ontheissues.org/House/William_Timmons_Immigration.htm (lead only, not opened)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:31:37.669Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "Confirmed in office: US Representative for South Carolina's 4th district (timmons.house.gov, wikipedia); sitting member, in scope",
+        "Search 1 \"William R. Timmons IV\" asylum: returned only biographical pages and a state attorney general release that does not involve him; nothing on the subject",
+        "Search 2 Remain in Mexico / Migrant Protection Protocols: returned general program documents and hearings; no statement by him",
+        "Search 3 Title 42 border: returned general Title 42 coverage; nothing naming him",
+        "Search 4 border bill asylum 2024: returned a 2024 non-border bill he co-sponsored (H.R. 7083, which I checked on congress.gov and is unrelated to asylum) and Senate border bill papers that do not list him; nothing on the subject",
+        "Search 5 immigration issues border: returned his 2019 op-ed (already on file, predates the cutoff), ontheissues.org (a lead only, older material) and other members' pages; nothing newer",
+        "Search 6 site:timmons.house.gov asylum border: only the 2019 op-ed (already on file, predates the cutoff)",
+        "On the Record (1 meeting, 2026-12-03 floor speech): a tribute to a governor, nothing on the subject",
+        "Official site news page https://timmons.house.gov/news/ and its RSS feed: no border, asylum or immigration releases; the Border Security issue filter lists nothing",
+        "congress.gov API for sponsored/cosponsored lists: blocked: https://api.congress.gov (403 / rate limit), so a full bill sweep was not possible; H.R. 116 Stopping Border Surges Act cosponsor list could not be confirmed, so not saved",
+        "Ballotpedia and the URL-pattern pages were not fetched separately; my allowance went to the searches above. not reviewed: https://ballotpedia.org/William_Timmons",
+        "Nothing dated on or after 2023-07-05 found in his own words on who may ask for asylum and on what terms"
+      ],
+      "found": 0,
+      "at": "2026-12-23T00:52:09.336Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

@@ -562,6 +562,27 @@
           "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
         }
       }
+    },
+    {
+      "id": "7071e2f14efcf0241f6fe8a44e54bc6cfa6a354079b3abbcda013ce26a96428c",
+      "kind": "own-words",
+      "url": "https://grijalva.house.gov/media/press-releases/rep-grijalva-reacts-to-scotus-decisions-on-asylum-tps",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Their right-wing majority sided with Trump’s extreme immigration agenda to block asylum seekers at the southern border and strip protections from people fleeing authoritarian regimes, war, and persecution. The right to seek asylum from life-threatening violence and persecution is not just enshrined in U.S. law – it is protected under international law.",
+      "note": "Statement issued in her name after a Supreme Court ruling that sided with the administration's policy of turning away asylum seekers at the southern border. She objects to blocking asylum seekers at the border and says the right to seek asylum is protected by U.S. and international law.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.778Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -587,6 +608,36 @@
       ],
       "found": 3,
       "at": "2026-12-03T00:27:57.692Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum right",
+        "turning away asylum seekers at the border",
+        "waiting in Mexico",
+        "pause on asylum claims",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "border wall",
+        "detention of asylum seekers"
+      ],
+      "places": [
+        "On the Record (2 House floor days, 2026-11-17 and 2026-12-03): both are tribute speeches, nothing on the subject",
+        "search 1 \"Adelita Grijalva\" asylum: returned her official House site releases (Supreme Court reaction, detention visits, release of an elderly asylum seeker) and local news; read the Supreme Court release, the Dilley visit and the elderly asylum seeker release",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing by this person; results were about a different member with the same surname (her predecessor)",
+        "search 3 Title 42 border: nothing by this person; results were about her predecessor",
+        "search 4 border bill asylum 2024: nothing by this person; she was not in Congress in 2024",
+        "search 5 immigration issues border: returned her official site press releases on border raid, wall construction and ICE funding; read her immigration issues page (border wall and raid items, off the asylum terms)",
+        "search 6 site:grijalva.house.gov asylum border: returned the Supreme Court asylum release plus her predecessor's 2023-2024 letters, which are not hers",
+        "her official House site (https://grijalva.house.gov): read, one on-subject statement saved",
+        "blocked: https://ballotpedia.org/Adelita_Grijalva (empty response)",
+        "congress.gov bill pages: not fetched; the two sponsorships are already on file",
+        "not reviewed: video of the Dilley press conference linked from https://grijalva.house.gov/media/press-releases/rep-grijalva-visits-dilley-detention-center-calls-for-release-of-detained-children-and-families"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.778Z",
       "by": "source-collector"
     },
     {

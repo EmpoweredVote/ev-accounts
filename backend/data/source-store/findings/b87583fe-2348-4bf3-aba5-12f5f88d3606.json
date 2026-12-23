@@ -1329,6 +1329,133 @@
       }
     },
     {
+      "id": "bd2fde2c16f66ab069c70c234dc0781d1037a16a0c4ec3d928957f3903710c37",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted yes on passage of H.R. 2, the Secure the Border Act. Its text raises the credible fear interview standard, adds asylum fees, bars work permits for 180 days after filing, and lets DHS return people arriving by land (at or between crossings) to Mexico while their cases are pending.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:35.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "64cad039cd128a07a03e28cc99ecc098d35d169193c7d3214b07073f83d82674",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll127.xml",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1333-2021",
+      "act": "nay",
+      "note": "Voted no on passage of the NO BAN Act, which limits the President's power to suspend or restrict entry of noncitizens.",
+      "subjects": [
+        "limits on presidential entry bans"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:35.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "813d1b1ca8a90610749d3b0d883ce4651fbd252677e8d5832c33cb11c0c1ede4",
+      "kind": "own-words",
+      "url": "https://www.curtis.senate.gov/in_the_news/pioneer-values-at-the-border-compassion-meets-the-rule-of-law/",
+      "date": "2025-01-21",
+      "date_precision": "day",
+      "passage": "It is not compassionate to entice individuals seeking a better life to pay thousands of dollars to smugglers who exploit them. Weak enforcement of the rule of law enables cartels to profit off human suffering, trapping vulnerable individuals in cycles of fear and exploitation.",
+      "note": "From his op-ed on his Senate site. Says weak enforcement lets cartels exploit migrants. In the same piece he says mass deportation may not uphold compassion or the rule of law, and calls for technology, personnel and international cooperation against cartels. No asylum procedure is named.",
+      "subjects": [
+        "border wall, agents or troops",
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:35.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "92e191ba581253158eb7a197d9226deb8260f72f73ffdc0709a147e7b8e949fc",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/politics/2026/03/27/curtis-urges-compassion-immigration-policy",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "passage": "Compassion includes rule of law, and where there’s a lack of rule of law, it’s never compassionate.",
+      "note": "Quote in a Deseret News interview. He says compassion and rule of law must go together, and describes the earlier administration's \"open-border policies\" as not compassionate (per the reporter). Nothing on asylum terms.",
+      "subjects": [
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:35.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "180e1bc58fe5491ee1fe3133ae513723fb967c87e4244b9ad24d69e3075d1954",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50848328/rep-john-curtis-says-biden-border-policies-are-hurting-utahns-and-hurting-americans",
+      "date": "2024-02-07",
+      "date_precision": "month",
+      "passage": "I live in a state far away from the border, and it's a big issue. It may be the No. 1 issue in my district. I understand that we have policy disagreements, but we're hurting Utahns, and we're hurting Americans,",
+      "note": "KSL quoted him at a House oversight subcommittee hearing; he also called the administration's border policies an \"unmitigated, embarrassing, unforgivable disaster.\" Based on his trips to the border. No asylum terms.",
+      "subjects": [
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:35.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8690bc695339ef69cd9f28798b6fde5a2706aee4fdc3e2246fcb6b3521c0b857",
+      "kind": "own-words",
+      "url": "https://kutv.com/news/connect-to-congress/rep-john-curtis-favors-broad-national-security-with-immigration-reform",
+      "date": "2018-06",
+      "date_precision": "month",
+      "passage": "there is just no way we should be separating families - no way under any circumstances.",
+      "note": "KUTV quoted him on family separation at the border. The story also says he voted for an immigration bill that failed and prefers broad national security over a wall focus.",
+      "subjects": [
+        "border wall, agents or troops",
+        "family separation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:35.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "072ad8adeae58227cc491621d3a458f13bbc1df33616f196df5a4860152d67f6",
       "kind": "record",
       "url": "https://www.ksl.com/article/50078126/curtis-says-he-has-faith-in-americas-election-system-will-vote-to-certify-bidens-win",
@@ -1392,6 +1519,40 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "more legal ways",
+        "right to asylum",
+        "limits on presidential entry bans"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"John Curtis\" asylum: only old-asylum (mental hospital) history pages, nothing on him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming him",
+        "search 3 Title 42 border: nothing naming him",
+        "search 4 border bill asylum 2024: surfaced his H.R. 7243 state-reimbursement bill and Senate border package pages; no asylum statement by him",
+        "search 5 immigration issues border: led to his Senate-site op-ed, Deseret and KSL stories, KUTV story, and an issues-aggregator page (lead only)",
+        "search 6 site:curtis.senate.gov asylum border: returned no pages from his site; his site's own search for asylum returned nothing on the subject",
+        "his official Senate site (https://www.curtis.senate.gov/in_the_news/pioneer-values-at-the-border-compassion-meets-the-rule-of-law/): read; no asylum sentence",
+        "House Clerk roll calls for H.R. 2 (2023) and H.R. 1333 (2021): read",
+        "bill text H.R. 2 (2023) from saved copy: read",
+        "blocked: https://www.congress.gov/member/john-curtis/C001114 (403)",
+        "Ballotpedia not fetched separately; aggregator page read as a lead only",
+        "Deseret News interview 2026-03-27, KSL 2024 story, KUTV 2018 story: read"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:39:35.087Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

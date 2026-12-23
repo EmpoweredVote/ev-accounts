@@ -252,6 +252,33 @@
       }
     },
     {
+      "id": "037686bbd5a76b3b46df0343b18c87e88dd63d6093c13f1a6716ccc7b43fe4b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/200",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-200-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-23",
+      "note": "prime sponsor of US-S-200-2025 (introduced 2025-01-23): S 200 (119th Congress): RULES Act.",
+      "subjects": [
+        "Allows asylum applications only at a port of entry",
+        "Shuts out people caught after entering without inspection or overstaying"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-119s200is.xml",
+          "sha256": "ff165061cfaa60b0eb1cb12bb6f22d503b9ddb7f42bc13d8b18c366a1bbc72b3"
+        }
+      }
+    },
+    {
       "id": "322e328fedd95fd07990706f9c186d443c27885d86e8fa0972c6589adf8b70b7",
       "kind": "own-words",
       "url": "https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims",

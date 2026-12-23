@@ -1433,73 +1433,6 @@
       }
     },
     {
-      "id": "688d7e5cfd5cd46b1c4ce4001324b19ef26fdc6f46058cb822a43cc95f64efc4",
-      "kind": "own-words",
-      "url": "https://franklin.house.gov/issues/issue/?IssueID=10177",
-      "date": "2023",
-      "date_precision": "year",
-      "passage": "Sadly, he chose to cancel the Keystone XL pipeline, release millions of barrels from the Strategic Petroleum Reserve (SPR) and block federal oil and gas leasing, which has contributed to record-high prices at the pump.",
-      "note": "On his official energy issue page he criticizes the previous president for blocking federal oil and gas leasing and cancelling a pipeline, and says the House passed H.R. 1, which he says would fast-track domestic energy production. Page is undated; written after the March 2023 vote.",
-      "subjects": [
-        "federal oil and gas leasing",
-        "faster permits",
-        "pipelines",
-        "all of the above energy"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:00:52.873Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "dfef50e64190cc603f16be84e6e06ae46d7c8ea1fbee15c25589fa753e14e888",
-      "kind": "own-words",
-      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=434",
-      "date": "2022-03-07",
-      "date_precision": "day",
-      "passage": "Before the U.S. can provide for Europe, the Biden Administration must end its war on American energy.",
-      "note": "In an op-ed he calls for ramping up U.S. oil and gas production, criticizes the suspension of oil and gas drilling leases, and asks for less red tape for American energy producers.",
-      "subjects": [
-        "more drilling",
-        "federal oil and gas leasing",
-        "faster permits",
-        "domestic oil production"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:00:52.873Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "1cf0d933ee15a82bfec040bc78f6529f0ef8bfb15d4150036ed3005cad007114",
-      "kind": "own-words",
-      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=296",
-      "date": "2022-03-11",
-      "date_precision": "day",
-      "passage": "The solution to America’s energy needs is to unleash our domestic oil market and buy American, not filling the coffers of brutal foreign dictators.",
-      "note": "In a release on his bill to block Venezuelan oil imports, he says the answer to energy needs is more domestic oil production. Mostly about imports.",
-      "subjects": [
-        "domestic oil production",
-        "oil imports"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T22:00:52.873Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
@@ -1575,6 +1508,193 @@
           "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
           "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
         }
+      }
+    },
+    {
+      "id": "f0dde16fef485037aebd7b03dd204ec69a441006fe8e548a22bcf4f614af0c46",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-01-25",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-01-25): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "1975b720166d8be788b87f78bf1d05f923037b083aa51933558e2c7d727d0c06",
+      "kind": "own-words",
+      "url": "https://floridadaily.com/florida-congressman-tours-southern-border-calls-for-end-to-catch-and-release-policies/",
+      "date": "2021-04-21",
+      "date_precision": "day",
+      "passage": "We must end ‘Catch and Release’ and reinstate the Migrant Protection Protocols that successfully reduced the numbers of border incursions,” Franklin continued. “Officials confirmed that only 10-12 percent of people who come here seeking asylum are deemed to have legitimate cases; the rest are sent back. By requiring them to remain in Mexico instead of being released into the U.S. while their asylum requests are adjudicated, the roughly 90 percent whose cases are false won’t risk the journey, and those with legitimate cause to seek asylum can obtain it expeditiously.",
+      "note": "Quoted in Florida Daily after a border tour. He calls for bringing back the Migrant Protection Protocols so asylum seekers wait in Mexico while their cases are decided, and says this would speed decisions for people with valid claims.",
+      "subjects": [
+        "waiting in Mexico",
+        "faster asylum decisions",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:55.705Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "17d3eec2547c31fda17fa93d6c78460feb27290e382a408860c84372466c84c0",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/2024/2/rep-scott-franklin-house-republicans-will-keep-fighting-to-secure-the-border",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "Millions of illegal immigrants have been released into American communities with court dates scheduled far into the next decade. The system is broken and leaves Americans vulnerable to preventable crimes.",
+      "note": "From his op-ed on his official site. He describes release into the country with distant court dates as a broken system. The same piece describes H.R. 2 as a bill to finish the wall, end catch-and-release, reinstate the Remain in Mexico program and add Border Patrol agents.",
+      "subjects": [
+        "waiting in Mexico",
+        "ending catch and release",
+        "border wall and agents",
+        "long wait for court dates"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:55.705Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a76af0f0ecfb7dbbc3216875d87823c0d8c305dcd9a5a9cd0dc41aa95dab07fd",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/2023/5/franklin-votes-for-border-security-package-acts-to-restore-the-rule-of-law",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Rep. Scott Franklin (FL-18) and House Republicans today passed H.R. 2",
+      "note": "His release on the passage of H.R. 2, Secure the Border Act. It lists provisions he backs, including asylum process changes, Remain-in-Mexico negotiations with Mexico, asylum cooperative agreements with Honduras, El Salvador and Guatemala, 900 miles of wall and 22,000 Border Patrol agents.",
+      "subjects": [
+        "waiting in Mexico",
+        "faster asylum decisions",
+        "asylum cooperative agreements with other countries",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:55.705Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "669bf100348e7c0232907223c930a67bee0026f409d975c458bb0729fc834a93",
+      "kind": "record",
+      "url": "https://franklin.house.gov/2023/5/franklin-votes-for-border-security-package-acts-to-restore-the-rule-of-law",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "His release says he voted for passage. The bill text raises the credible fear interview standard to more likely than not, sets an asylum application fee of at least $50, bars discretion for people who entered between ports of entry, and authorizes negotiating Remain-in-Mexico policies and asylum cooperative agreements.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "waiting in Mexico",
+        "border wall and agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:55.705Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "688d7e5cfd5cd46b1c4ce4001324b19ef26fdc6f46058cb822a43cc95f64efc4",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/issues/issue/?IssueID=10177",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Sadly, he chose to cancel the Keystone XL pipeline, release millions of barrels from the Strategic Petroleum Reserve (SPR) and block federal oil and gas leasing, which has contributed to record-high prices at the pump.",
+      "note": "On his official energy issue page he criticizes the previous president for blocking federal oil and gas leasing and cancelling a pipeline, and says the House passed H.R. 1, which he says would fast-track domestic energy production. Page is undated; written after the March 2023 vote.",
+      "subjects": [
+        "federal oil and gas leasing",
+        "faster permits",
+        "pipelines",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dfef50e64190cc603f16be84e6e06ae46d7c8ea1fbee15c25589fa753e14e888",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=434",
+      "date": "2022-03-07",
+      "date_precision": "day",
+      "passage": "Before the U.S. can provide for Europe, the Biden Administration must end its war on American energy.",
+      "note": "In an op-ed he calls for ramping up U.S. oil and gas production, criticizes the suspension of oil and gas drilling leases, and asks for less red tape for American energy producers.",
+      "subjects": [
+        "more drilling",
+        "federal oil and gas leasing",
+        "faster permits",
+        "domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1cf0d933ee15a82bfec040bc78f6529f0ef8bfb15d4150036ed3005cad007114",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=296",
+      "date": "2022-03-11",
+      "date_precision": "day",
+      "passage": "The solution to America’s energy needs is to unleash our domestic oil market and buy American, not filling the coffers of brutal foreign dictators.",
+      "note": "In a release on his bill to block Venezuelan oil imports, he says the answer to energy needs is more domestic oil production. Mostly about imports.",
+      "subjects": [
+        "domestic oil production",
+        "oil imports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
       }
     },
     {
@@ -1684,6 +1804,37 @@
       ],
       "found": 4,
       "at": "2026-10-22T22:19:15.613Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for crossing between crossings or passing through another country",
+        "faster asylum decisions",
+        "border wall and agents",
+        "catch and release"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Scott Franklin\" asylum: returned only pages about mental asylums, nothing about this person",
+        "search 2 \"Scott Franklin\" Remain in Mexico / Migrant Protection Protocols: returned hearing records and policy explainers, none quoting him; the policy hits named an unrelated migrant",
+        "search 3 \"Scott Franklin\" Title 42 border: returned items about a different senator, nothing on him",
+        "search 4 \"Scott Franklin\" border bill asylum 2024: returned his May 2023 release on H.R. 2 and Senate package material; no 2024 asylum bill of his own",
+        "search 5 \"Scott Franklin\" immigration issues border: returned his official-site releases and 2021 news stories, which I fetched",
+        "search 6 site:scottfranklin.house.gov asylum border: that domain returned nothing (his site is https://franklin.house.gov); results were 2021 news stories already covered by search 5",
+        "his official site https://franklin.house.gov: read the May 2023 H.R. 2 release, the 2024 border release and the March 2021 release on H.R. 6; the /issues/border-security and /issues/immigration pages returned 404",
+        "H.R. 2 (2023) bill text read from the saved copy via bill-text tool",
+        "news story in Florida Daily (April 2021) quoting him on the border tour: read",
+        "blocked: https://floridianpress.com/2021/04/franklin-says-border-crisis-is-bidens-self-inflicted-disaster/ (page returned no text)",
+        "blocked: https://ballotpedia.org/Scott_Franklin (returned a holding response, no page text)",
+        "status check: a news search shows he won the November 2026 general election in FL-18, so he remains in scope; congress.gov not fetched, the H.R. 2 vote is taken from his own release"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:30:55.705Z",
       "by": "source-collector"
     },
     {

@@ -2415,6 +2415,74 @@
       }
     },
     {
+      "id": "bdf9537ae6ee2c08cf6efcb26ea5d41ada00a5ed507e0952bb0debd9b100836e",
+      "kind": "own-words",
+      "url": "https://www.wamc.org/new-york-news/2018-08-01/albany-refugees-and-immigrants-speak-with-congressman",
+      "date": "2018-08-01",
+      "date_precision": "day",
+      "passage": "Any country needs border control, but I think we need to institute those controls, we need to uphold the law all while respecting our values to a nation,",
+      "note": "Quoted by WAMC at a visit to a refugee and immigrant services group in Albany. He says a country needs border control, with the law upheld and the nation's values respected. It does not mention asylum terms directly.",
+      "subjects": [
+        "border control",
+        "general support for law and values at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.339Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "524d16087d11eaf6b34dd3b45d3d340e8527dcb1fa71271954c153b4b264bdb8",
+      "kind": "own-words",
+      "url": "https://www.wamc.org/new-york-news/2018-08-01/albany-refugees-and-immigrants-speak-with-congressman",
+      "date": "2018-08-01",
+      "date_precision": "day",
+      "passage": "The president has chosen to call it ‘chain migration,’ which I find objectionable. I think it’s an insult. So, family reunification, where you can enable family members, again by going through the process, should be honored,",
+      "note": "Quoted by WAMC. He says family reunification through the legal process should be honored. This is about legal ways to immigrate, not asylum itself.",
+      "subjects": [
+        "family reunification",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.339Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
       "id": "989f4516523108b46e73d5e3425a8ee5b026d8bd57c7bc6aa964b054fdc15a1a",
       "kind": "record",
       "url": "https://clerk.house.gov/Votes/202110",
@@ -2460,6 +2528,41 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border control",
+        "family reunification",
+        "detention"
+      ],
+      "places": [
+        "In scope: a news story (https://www.wamc.org/news/2026-11-04/election-2026-new-york-paul-tonko-wins-reelection-20th-congressional-district) shows he won the November 2026 general election for NY-20",
+        "On the Record: 0 meetings for this person",
+        "search 1 \"Paul Tonko\" asylum: returned his immigration pages, a detention-center story and a 2026 ICE story; no sentence from him on who may ask for asylum",
+        "search 2 \"Paul Tonko\" Remain in Mexico / Migrant Protection Protocols: nothing connecting him to the policy; results were hearings and other members",
+        "search 3 \"Paul Tonko\" Title 42 border: nothing on him; results were about other members and the policy",
+        "search 4 \"Paul Tonko\" border bill asylum 2024: only floor and bill documents that do not show his words or position",
+        "search 5 \"Paul Tonko\" immigration issues border: found a 2026 call to abolish ICE, a 2026 detention-center visit, and old compiled pages; no current issue page on the border",
+        "search 6 site:tonko.house.gov asylum border: the site operator returned no pages from his site; I then read his news list filtered on asylum and his issues page, which had nothing on asylum",
+        "his official site https://tonko.house.gov: news search for asylum returned unrelated releases; the issues page covers only a family support immigration plan; nothing on the subject",
+        "https://www.wamc.org/news/2026-01-29/congressman-paul-tonko-calls-for-the-abolition-of-ice: read, about ICE, nothing on asylum",
+        "https://spectrumlocalnews.com/nys/capital-region/news/2026/01/29/speaking-in-albany--tonko-calls-for-abolishing-ice-: read, about ICE and funding, nothing on asylum",
+        "https://www.wamc.org/news/2026-08-04/congressman-paul-tonko-tours-buffalo-ice-facility: read, about detention capacity, nothing on asylum",
+        "https://ontheissues.org/NY/Paul_Tonko_Immigration.htm: lead only; no asylum items",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/4403/paul-tonko/40/immigration (403); its list shows 2018 family-separation statements whose texts I could not read",
+        "blocked: https://ballotpedia.org/Paul_Tonko (challenge page, no content)",
+        "congress.gov bill pages not opened; the five co-sponsorships are already on file"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.339Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

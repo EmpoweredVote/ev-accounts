@@ -1,0 +1,105 @@
+{
+  "id": "US-HR-7594-2024",
+  "scope": "federal",
+  "title": "HR 7594 (118th Congress): Build the Wall and Deport Them All Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/7594",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr7594ih/xml/BILLS-118hr7594ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "1.\nShort title\nThis Act may be cited as the Build the Wall and Deport Them All Act .\n2.\nEnding catch and release\nThe provisions of the Presidential Memorandum, entitled Ending Catch and Release at the Border of the United States and Directing Other Enhancements to Immigration Enforcement (83 Fed. Reg. 16179, April 13, 2018) are enacted into law.\n3.\nBuilding the wall and other border security improvements\nThe provisions of Executive Order 13767, entitled Border Security and Immigration Enforcement Improvements (82 Fed. Reg. 8793, January 30, 2017) are enacted into law.\n4.\nEnding sanctuary cities and enforcing immigration laws in the interior\nThe provisions of Executive Order 13768, entitled Enhancing Public Safety in the Interior of the United States (82 Fed. Reg. 8799, January 30, 2017) are enacted into law.\n5.\nRemain in mexico policy\nThe provisions of the policy guidance entitled Policy Guidance for Implementation of the Migrant Protection Protocols (84 Fed. Reg. 6811, February 28, 2019) are enacted into law.\n6.\nSuspension and limitation on entry\nThe provisions of Proclamation 9880, entitled Addressing Mass Migration Through the Southern Border of the United States (84 Fed. Reg. 21229, May 13, 2019) are enacted into law.\n7.\nAdditonal measures to enhance border security\nThe provisions of the Presidential Memorandum, entitled Additional Measures to Enhance Border Security and Restore Integrity to Our Immigration System (April 29, 2019) are enacted into law.\n8.\nSecuring the southern border\nThe provisions of the Presidential Memorandum, entitled Securing the Southern Border of the United States (April 4, 2018) are enacted into law.\n9.\nExpedited removal\nThe provisions of the Notice, entitled Designating Aliens for Expedited Removal (84 Fed. Reg. 35409, July 23, 2019) are enacted into law.\n10.\nPublication\nIn publishing this Act in slip form and in the United States Statutes at Large pursuant to section 112 of title 1, United States Code, the Archivist of the United States shall include after the date of approval at the end an appendix setting forth the text of the Executive orders, Memorandums, Policy Guidance and Notices referred to in this Act (as in effect on January 19, 2021).\n11.\nNo removal of border barriers\nNo Federal department or agency may remove or alter a barrier, fence, barbed wire, or obstacle constructed by a State along the border of the United States that was constructed to prevent unlawful crossings.\n12.\nLimitation on citizenship by birth\nSection 301(a) of the Immigration and Nationality Act ( 8 U.S.C. 1401(a) ) is amended by inserting before the period at the end the following: , of parents one of whom is a citizen of the United States, a national of the United States, or an alien lawfully admitted for permanent residence and resides in the United States .",
+  "sponsors": [
+    {
+      "name": "Lauren Boebert",
+      "politician_id": "58c25b43-0ed1-4636-8213-b89a90f7f6a2",
+      "role": "prime",
+      "version": "introduced 2024-03-08"
+    },
+    {
+      "name": "Andy Biggs",
+      "politician_id": "8118811a-aadd-4eb9-9208-de0f5d3b29ad",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Andy Harris",
+      "politician_id": "ff596d3f-3056-43e2-a80a-8c4b8fd9abde",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Andrew Ogles",
+      "politician_id": "1bc25880-660c-4254-b13d-729263e0d9e2",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Barry Moore",
+      "politician_id": "ea4cb6d8-76aa-47f4-a064-babaac0bc436",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Byron Donalds",
+      "politician_id": "13972902-fa8a-4ebc-91f6-b451db77c7d1",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Jeff Duncan",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Mary E. Miller",
+      "politician_id": "73816ba4-4235-400c-a0a1-00c67b762687",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Paul A. Gosar",
+      "politician_id": "efd863c6-df64-4b40-9b49-73ddd003dc5d",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Jim Banks",
+      "politician_id": "023c6644-356e-4afb-925b-e20f9c32209b",
+      "role": "co",
+      "version": "cosponsor 2024-03-08"
+    },
+    {
+      "name": "Bob Good",
+      "role": "co",
+      "version": "cosponsor 2024-03-12"
+    },
+    {
+      "name": "Greg Lopez",
+      "role": "co",
+      "version": "cosponsor 2024-09-24"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "border wall",
+        "sanctuary cities and interior enforcement",
+        "birthright citizenship"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+    "fetched_at": "2026-12-04T21:27:18.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr7594ih.xml",
+      "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
+    }
+  }
+}

@@ -1105,9 +1105,175 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "bd36691bda5d9cedf6d800c62b7657e7895571667b11194c91c9dbd36676263c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "final passage (On Passage, Roll 209)",
+      "note": "Voted for the Secure the Border Act of 2023 on final passage (219 to 213). The bill's Title I covers safe third country limits, a higher standard in the credible fear interview, asylum only for people who arrive at a port of entry, a fee of at least $50 per asylum application, and limits on work permits for applicants; other titles cover the border wall and parole limits. Vote taken from the repo's saved vote store; the Clerk's page would not load for me.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for crossing between crossings or passing through another country",
+        "border wall",
+        "ending parole programs"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.510Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1a6a406bfefbf9cd6c6a9957b21d0df6d757c2fdf4e4a82568a2200aa87e27fb",
+      "kind": "own-words",
+      "url": "https://turner.house.gov/media-center/press-releases/turner-mccaul-introduce-legislation-to-address-southern-border-crisis",
+      "date": "2024-05-07",
+      "date_precision": "day",
+      "passage": "Since President Biden took office, roughly seven million migrants have unlawfully crossed our southern border, highlighting the need for a defensive barrier,",
+      "note": "From his May 2024 release introducing, with another member, the Border Security and Enforcement Block Grant Act of 2024, which funds state-built border barriers. He goes on to say the bill would inhibit the flow of illegal migration; it has no asylum rules.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.510Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "09770282dac9092267505c17e247d9e35c12e8089c92339921a4705f9b7f598f",
+      "kind": "own-words",
+      "url": "https://turner.house.gov/media-center/press-releases/turner-cancel-don-t-just-pause-biden-administration-disastrous-haitian-importation-immigration-policy",
+      "date": "2024-08-03",
+      "date_precision": "day",
+      "passage": "This illegal DHS program has brought more than 15,000 Haitian migrants to Springfield, Ohio, a city of less than 60,000, in recent years.",
+      "note": "His statement after the administration paused the parole program for people from Cuba, Haiti, Nicaragua and Venezuela. The release headline says to cancel the program, not just pause it. It is about parole, not asylum claims.",
+      "subjects": [
+        "ending parole programs"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.510Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f9518d2bc6bd296dd8234991bd19a016ebf8be029baca98b8332987a03133f4b",
+      "kind": "own-words",
+      "url": "https://turner.house.gov/issues/immigration",
+      "date": "2024-09-25",
+      "date_precision": "year",
+      "passage": "We need immigration reform that provides no amnesty for those who have entered our country illegally. The president must work with Congress to promote immigration reform that fully secures the border, keeps our citizens safe, and protects the rights of legal immigrants while not unfairly rewarding those who came here unlawfully.",
+      "note": "His own immigration issue page (the most recent item listed on it is from Sept 2024, so the page text is dated by year only). Says nothing specific about asylum.",
+      "subjects": [
+        "general border enforcement position"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.510Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "db9ed4ba44bd15b89ad36c5c0dca2e7b3b592fb2e0833c2cd05728299b2cc005",
+      "kind": "own-words",
+      "url": "https://www.goodmorningamerica.com/news/story/rep-turner-disagrees-trumps-anti-migrant-rhetoric-argues-108185893",
+      "date": "2024-03-17",
+      "date_precision": "day",
+      "passage": "when you talk about what's happening at the border, this is absolutely a crisis that's created by this administration",
+      "note": "Quoted by ABC News from his appearance on This Week; he blamed the administration for the border situation and cited FBI warnings. No asylum terms stated.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.510Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "47ad38b5540240308db4755d063f9cade10acf1259351b398ec99897f1777187",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-30",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2022-03-30): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing or screening for asylum seekers",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or passing through another country",
+        "pausing asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall",
+        "ending parole programs",
+        "faster asylum decisions",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1, name + asylum: returned only unrelated people and psychiatric-hospital history; nothing about this member",
+        "search 2, name + Remain in Mexico / Migrant Protection Protocols: returned general policy pages and hearings; nothing tying him to the topic",
+        "search 3, name + Title 42 border: returned general Title 42 coverage; nothing naming him",
+        "search 4, name + border bill asylum 2024: led to his own page on the May 2024 border-barrier grant bill (read) and Congressional Record items",
+        "search 5, name + immigration issues border: led to his official immigration issue page, the ABC This Week interview story (both read), and his statements on the Haitian parole program (one read, one listed only)",
+        "search 6, official site only, asylum border: only his immigration pages came up from the site; no asylum-specific page",
+        "official site: https://turner.house.gov/issues/immigration read, May 2024 border-barrier press release read, August 2024 parole-pause statement read; the Sept 2024 Springfield aid letters release listed but not opened (about local funding, not asylum rules)",
+        "congress.gov-style record: H.R. 2 (2023) final-passage vote taken from the repo's saved vote store; the House Clerk page and LegiScan refused my fetch (blocked: https://clerk.house.gov/evs/2023/roll209.xml), (blocked: https://legiscan.com/US/votes/HB2/2023), so the vote is not independently re-read",
+        "bill text: H.R. 2 (2023) engrossed text read through the bill-text command",
+        "Ballotpedia: not reviewed, allowance spent on his own pages and the bill record",
+        "ontheissues.org: lead only, not opened; Fox News interview on border security: not reviewed (https://www.foxnews.com/media/turner-mayorkas-lying-border-significant-national-security-threat)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:30:19.510Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

@@ -1507,6 +1507,86 @@
       }
     },
     {
+      "id": "de1ee260a672bdb6f08391a4542e2b22f97f0e6c4586df3bdf09b463ae87d9b3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6134",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6134-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-20",
+      "note": "co sponsor of US-HR-6134-2018 (cosponsor 2018-06-20): HR 6134 (115th Congress): Equal Protection of Unaccompanied Minors Act.",
+      "subjects": [
+        "Raises the credible fear screening standard",
+        "Allows removal to a safe third country without an agreement",
+        "Bars asylum for people covered by the gang provisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors); operative_text holds only the sections the two readers quoted, the whole bill is the saved copy",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6134ih.xml",
+          "sha256": "166ccff443c93ea7df3e8143ef1665def80bc98e1f2b685cae95c25a93d823aa"
+        }
+      }
+    },
+    {
+      "id": "601c9f7071fe034f4e45e7fe527ec38753b56f2c5f20c4b3bbd94fd43df212f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8382",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8382-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-07-14",
+      "note": "co sponsor of US-HR-8382-2022 (cosponsor 2022-07-14): HR 8382 (117th Congress): Migrant Protection Protocols Act of 2022.",
+      "subjects": [
+        "Makes return to the neighboring country during proceedings mandatory instead of optional"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr8382ih.xml",
+          "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
+        }
+      }
+    },
+    {
+      "id": "3dea84081e4e81c642efac7f71429f663c1fa9dab39a854d8c12c6a145352951",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-20",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-04-20): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
       "id": "b42174b53b747fe9c3e77e62f7e2045cb6ea9825953e136492ece7cb41db5990",
       "kind": "own-words",
       "url": "https://www.wfae.org/politics/2022-05-16/the-nc-primary-and-the-big-lie-what-gop-candidates-are-saying-about-the-2020-election",

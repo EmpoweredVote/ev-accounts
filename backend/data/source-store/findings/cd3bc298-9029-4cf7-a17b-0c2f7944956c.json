@@ -536,6 +536,27 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "5b2a416a4d7385f52ad741b821137b47db13323d97178f5b4139bd2ac0ea44d5",
+      "kind": "own-words",
+      "url": "https://www.christianpost.com/news/27-congresspersons-ask-ag-holder-to-stop-deportation-of-german-homeschoolers-96890/",
+      "date": "2013-05-28",
+      "date_precision": "day",
+      "passage": "A decision to deny the Romeikes the opportunity to educate their children freely is a decision to abandon our commitment to freedom.",
+      "note": "Sentence from a letter he led, signed by 27 House members, to the Attorney General asking that a German family who fled over homeschooling be granted asylum. Quoted by the Christian Post (story dated 2013-05-29); the letter date is taken from the Blaze story of 2013-05-28. This concerns one family's asylum case, not asylum at the border.",
+      "subjects": [
+        "asylum grant for a persecuted family",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.889Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -566,6 +587,37 @@
       ],
       "found": 0,
       "at": "2026-10-22T21:44:48.230Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 / stopping claims at the border",
+        "asylum bar for illegal crossing",
+        "border bill 2024",
+        "asylum grant for a persecuted family"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned the 2013 letter he led to the Attorney General asking asylum for a German homeschooling family; everything else was unrelated",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming him",
+        "search 3 (name + Title 42 border): nothing naming him",
+        "search 4 (name + border bill asylum 2024): nothing naming him",
+        "search 5 (name + immigration issues border): only third-party rating pages, a vote-record site and a 2026 news story on a bill he cosponsors; no asylum-terms passage from him",
+        "search 6 (official site only, asylum border): the search tool returned no pages from his site; I fetched https://stutzman.house.gov/ , /issues, /media/press-releases and /media/in-the-news directly and found nothing on asylum or the border (the issues list has no immigration or border page)",
+        "On the Record (2 House floor days, 2026-07-16 and 2026-12-03): one-minute speeches on a soccer stadium and a football championship; nothing on the subject",
+        "congress.gov member page: blocked: https://www.congress.gov/member/marlin-stutzman/S000937",
+        "bill text US-HR-4393-2025 read from the saved copy (already on file, not collected again)",
+        "Ballotpedia https://ballotpedia.org/Marlin_Stutzman: fetched, nothing on asylum or the border",
+        "blocked: https://www.dailysignal.com/2026/05/22/dignidad-act/ (403); the search summary says he was quoted there on the cosponsored bill, not reviewed",
+        "https://votesmart.org/public-statement/790355/letter-to-honorable-eric-holder-attorney-general-asylum-for-the-romeike-family: page text does not load without scripts; used a news story that quotes the letter instead",
+        "news stories on the 2013 letter: https://www.christianpost.com/news/27-congresspersons-ask-ag-holder-to-stop-deportation-of-german-homeschoolers-96890/ and https://www.theblaze.com/news/2013/05/28/27-members-of-congress-petition-eric-holder-to-grant-asylum-to-homeschooling-german-family"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.889Z",
       "by": "source-collector"
     },
     {

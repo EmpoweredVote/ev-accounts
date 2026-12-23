@@ -449,6 +449,33 @@
       }
     },
     {
+      "id": "d38776e42f16709ec3ad01b0ce44f1f1239fc90f54fd1e9c2873b3d1910b7f9b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-05",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-05): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
       "id": "d5e2e020d1eda2940fd67947220bec1a4564478129511a040b2ce0a8947c211f",
       "kind": "own-words",
       "url": "https://bynum.house.gov/media/press-releases/bynum-merkley-wyden-bonamici-salinas-and-dexter-demand-trump-reverse-plan-open",
@@ -491,33 +518,6 @@
         "fetched_at": "2026-12-22T20:47:19.061Z",
         "method": "webfetch"
       }
-    },
-    {
-      "id": "d38776e42f16709ec3ad01b0ce44f1f1239fc90f54fd1e9c2873b3d1910b7f9b",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
-      "date": "2026",
-      "date_precision": "year",
-      "instrument_id": "US-HRES-1603-2026",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-10-05",
-      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-05): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
-      "subjects": [
-        "speaks against book bans",
-        "students free to read books with many viewpoints"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:15:40.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
-          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
-        }
-      }
     }
   ],
   "searches": [
@@ -547,6 +547,37 @@
       ],
       "found": 1,
       "at": "2026-10-30T15:02:46.342Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for asylum"
+      ],
+      "places": [
+        "On the Record (1 meeting, House floor 2026-07-16, about student loans; nothing on the subject)",
+        "search 1 \"Janelle Bynum\" asylum: returned only unrelated psychiatric and asylum-law pages, none naming her",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general policy pages, none naming her",
+        "search 3 Title 42 border: general policy pages and other members' pages, none naming her",
+        "search 4 border bill asylum 2024: coverage of the 2024 Senate border bill, none naming her",
+        "search 5 immigration issues border: other members' issue pages, none naming her",
+        "search 6 site:bynum.house.gov asylum border: no pages from her site returned; a direct fetch of her issues page lists K-30, costs and jobs, healthcare, education, environment and veterans, with no immigration or asylum page; her site search and an immigration issue URL gave nothing",
+        "her official House site press releases (found via an extra search): statements on interior ICE raids in Oregon and a vote against the 2026 DHS funding bill; read one, nothing on asylum or the border",
+        "Ballotpedia https://ballotpedia.org/Janelle_Bynum: not reviewed, page did not load (HTTP 202, no content)",
+        "blocked: https://www.congress.gov/member/janelle-bynum/B001318 (HTTP 403)",
+        "news search on her name with immigration vote terms: showed a yea on S. 5 (Laken Riley Act, ICE detention of people charged with theft-type offenses), which is not about asylum, so not saved"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.517Z",
       "by": "source-collector"
     },
     {

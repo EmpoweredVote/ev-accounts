@@ -1435,6 +1435,336 @@
       }
     },
     {
+      "id": "c2fc591e5a55a10de0c8410e6b1f57aa58734436329e05c713249c8e02e5a981",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2946",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2946-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-04-27",
+      "note": "prime sponsor of US-HR-2946-2023 (introduced 2023-04-27): HR 2946 (118th Congress): Safe Zones Act of 2023.",
+      "subjects": [
+        "Applies asylum bars at the first screening",
+        "Removes the full removal hearing for people referred for screening",
+        "Charges fees for applications at safe zones",
+        "Opens application sites outside the United States"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr2946ih.xml",
+          "sha256": "86dd6ab1f63fd7f80eb81a3ee7db761545e43ec879526dfbf628bb5641b163ce"
+        }
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
+    },
+    {
+      "id": "6cd3c8f12c8221b09f1df2abf5b653d526d816ee6b98fc649cb3eea5214be990",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "We need to raise the credible fear standard at the border, and we need to have expedited hearings, and we need to have expedited removals, and we need to enforce American immigration laws in a humane way.",
+      "note": "In an NPR Morning Edition interview he calls for a higher credible fear bar at the border, faster hearings and faster removals, enforced humanely.",
+      "subjects": [
+        "stricter asylum interview",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8093aba03ba0f040b7ed553dacc5346e0cdb92f648ec2bae53cf26f61c58c867",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "And we process asylum claims 1,500 miles, 2,000, 3,000 miles away from our border. It eliminates the cartels out of the equation.",
+      "note": "Describes his Safe Zones proposal, done by executive order, to process asylum claims in countries such as Guatemala, Panama and Colombia, far from the border (NPR interview).",
+      "subjects": [
+        "asylum processing outside the border",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b9d632a063fb55bf5373d9c61c3560c1f6956b4e45932de9afe39ba17782975c",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "you really got to put your foot down and say, OK, anybody who doesn't go through this process is going to be returned home.",
+      "note": "Says anyone who skips the Safe Zones process should be returned home (NPR interview).",
+      "subjects": [
+        "asylum bar for skipping process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4cd1d81dc1a3e28aa52604fa88630344867405831872a8a13ce515bb78e3d628",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2023/12/28/1221942450/u-s-must-enforce-immigration-laws-along-the-southern-border-rep-gonzalez-says",
+      "date": "2023-12-28",
+      "date_precision": "day",
+      "passage": "we need to scrutinize asylum-seekers further.",
+      "note": "Says asylum seekers need more scrutiny (NPR interview; the transcript reads 'we need to scrutinize asylum-seekers further').",
+      "subjects": [
+        "stricter asylum interview"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "46bedd7daff2aa28fc22337582f85ee32354deef6ae6caeda1000252e50c28d6",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-statement-president-bidens-executive-order-secure-border",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "“The President’s actions are welcome but long overdue,” said Congressman Gonzalez. “I have frequently stated that we must reconsider how and where asylum claims are processed — especially as only about 30% of migrants coming to our Southern Border are granted asylum.”",
+      "note": "Statement on the June 2024 executive order that bars asylum for people crossing between ports of entry when the border is overwhelmed; he calls it welcome but overdue and says asylum processing should be rethought.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ba6384d966e5cc0ee2ea588359ca57d5aad9113b182657f6ab1291d00852730",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-statement-president-bidens-executive-order-secure-border",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "While this is a move in the right direction, the President's executive action alone cannot be not a substitute for changing our immigration laws or addressing current funding or staffing shortages.",
+      "note": "Calls the executive order a step in the right direction but says law changes, funding and staffing are still needed; urges a vote on the Senate border package.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a10ef8aa2c8d0606ceb1d546a7ad129979f2673e93d114926654dbbfad51ecf",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-reintroduces-safe-zones-act-2023-providing-safe-and-legal",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "passage": "After an individual passes the initial credible fear screening within a designated Safe Zone, they will have their asylum claim reviewed by an immigration judge within 90 days.",
+      "note": "Release describing his Safe Zones Act of 2023 (H.R. 2946): credible fear screening in a safe zone by trained staff, then an immigration judge review within 90 days; keeps the credible fear standard in current law; adds 20 immigration judges.",
+      "subjects": [
+        "screening before a judge",
+        "faster asylum decisions",
+        "more legal ways",
+        "credible fear screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d509b75afb3c22e385dbbd66df18d6c980e29df6e3f9a57353cd65b615432bb",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-reacts-title-42-staying-place-calls-congress-and-president",
+      "date": "2022-12-20",
+      "date_precision": "day",
+      "passage": "Real solutions to this crisis are adequately funding Border Patrol, hiring more immigration judges, funding our immigration courts, and effectively processing asylum claims. My bill, the Safe Zones Act, will allow migrants to apply for asylum closer to their country of origin.",
+      "note": "After the Supreme Court stay of Title 42 he says he is relieved it stays in place and lists more judges, courts funding, and asylum applications closer to home as solutions.",
+      "subjects": [
+        "Title 42 kept",
+        "faster asylum decisions",
+        "border agents funding",
+        "asylum processing outside the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6434ce3a5fb91a2fa8f0c7fd456cac4359e2a3dd6bad029bf448e0368e3f2c4d",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-releases-statement-expiration-title-42",
+      "date": "2023-05-08",
+      "date_precision": "day",
+      "passage": "Until we have the proper infrastructure in place to handle the inevitable influx of asylum seekers in a humane and orderly way, I urge President Biden to extend Title 42.",
+      "note": "Asks the President to extend Title 42 until the system can handle asylum seekers.",
+      "subjects": [
+        "Title 42 kept",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "86d7124859bd41c0023821e1e9a0882877704cf496ce37a550dbba09a3d693e1",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-s-responds-rescission-title-42",
+      "date": "2022-04-01",
+      "date_precision": "day",
+      "passage": "I urge the Centers for Disease Control and Prevention and the Biden Administration to re-think today's decision to end Title 42 on May 23, 2022.",
+      "note": "Urges the administration to reverse the decision to end Title 42 until border communities have resources and a plan.",
+      "subjects": [
+        "Title 42 kept"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2eb0d1e735d467721788c8abe020e13dd9d8ed7d42db3ddc178f8e3f548cdc6b",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-releases-statement-house-republicans-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We need legislation that secures our borders, modernizes our immigration system, supports border communities and treats migrants with the dignity and respect they deserve.",
+      "note": "Statement on his vote against H.R. 2, the Secure the Border Act, which he says resumes wall construction and restricts funding to groups serving border communities; he points to his Safe Zones bill instead.",
+      "subjects": [
+        "border wall",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b6ef3045a77809d28da023ceecd8c16f9752cfed76f55a3734165deceda64a65",
+      "kind": "record",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-releases-statement-house-republicans-hr-2",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "nay",
+      "note": "Voted against H.R. 2, the Secure the Border Act of 2023, per his own statement.",
+      "subjects": [
+        "border wall",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e0a7eb4ca568e6c2713fd9f8e8552b998874b6e2128040ac0a625437f0a00a37",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-statement-efforts-provide-relief-southern-border",
+      "date": "2021-08-05",
+      "date_precision": "day",
+      "passage": "my proposal to establish in-country asylum processing.",
+      "note": "Says he discussed with the Speaker and the Homeland Security Secretary his proposal for in-country asylum processing.",
+      "subjects": [
+        "asylum processing outside the border",
+        "more legal ways"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:34.354Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "2c5df4b4c19ddef4216690f7c7d427543ce11c23a64c33894d88673444618b54",
       "kind": "own-words",
       "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-urges-department-interior-resolve-longstanding-delays",
@@ -1704,6 +2034,34 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "processing outside the border",
+        "faster asylum decisions",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 asylum: returned his Safe Zones Act releases, a vote-tracker page and unrelated people of the same surname",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming him, only general background pages",
+        "search 3 Title 42: returned his releases on Title 42 (2022, 2023) and NPR, PBS and NBC interviews; releases read, PBS/NBC video not reviewed: https://www.pbs.org/newshour/show/texas-congressman-vicente-gonzalez-discusses-pressure-on-border-towns-as-title-42-ends",
+        "search 4 border bill asylum 2024: returned his June 2024 executive order statement, H.R. 2 statement, Texas SB4 statement; read the first two",
+        "search 5 immigration issues border: returned his press releases and a 2023 NPR interview (read), plus a 2026 campaign news story (not opened)",
+        "search 6 official site asylum border: returned his releases (already read) and pages of a different member with a similar surname (not him, ignored)",
+        "his official House site press releases (own page read)",
+        "not reviewed: congress.gov, Ballotpedia (not fetched within this pass)",
+        "bill text of US-HR-2946-2023 already on file, not collected again"
+      ],
+      "found": 13,
+      "at": "2026-12-23T00:01:34.354Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "fossil-fuels",

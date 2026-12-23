@@ -1039,9 +1039,131 @@
           "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
         }
       }
+    },
+    {
+      "id": "c2ee6cb4c5d1f0bf38d0da922f5eca4060a20db0f369ba69070788b7dcf0008a",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-22/html/CREC-2024-05-22-pt1-PgH3409.htm",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "During my time in Congress, I have written, cosponsored, and helped pass legislation in the House to secure the southern border and end this administration's radical and dangerous border policies. I was proud to cosponsor and vote for H.R. 2, the Secure the Border Act over a year ago, last May.",
+      "note": "House floor speech (Congressional Record) on the southern border. He says he cosponsored and voted for H.R. 2 and calls for enforcement of immigration laws. He does not describe asylum terms in this passage.",
+      "subjects": [
+        "Secure the Border Act support",
+        "border security legislation"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.017Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4eef4dbe376b8363605fabf72ad6287218a097a4f8f1228220aff444c7188d1",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-22/html/CREC-2024-05-22-pt1-PgH3409.htm",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "I went to the Tucson sector of the southern border last year to witness the crisis for myself. I saw millions of taxpayer dollars in the form of unused border wall materials rusting away in the hot Arizona sun.",
+      "note": "Same floor speech. He describes a visit to the Tucson sector and unused border wall materials; saved because it is his own words on border wall.",
+      "subjects": [
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.017Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "593e94f0da27a4081c9451813e7e1254dbf6f56aaa966f1694e5ba432ee1761f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On passage of H.R. 2, Secure the Border Act of 2023 (Roll Call 209)",
+      "note": "Voted yes on passage. The bill text includes: a higher bar in the first asylum screening interview, an asylum application fee of at least $50, asylum limited to people who arrive at a port of entry, and a power to return people arriving by land to Mexico or Canada while their case is pending.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.017Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a7d41ad52496f6f9e44dbc904bb0645d18f6b298be4d44c44f147d6097d1dfee",
+      "kind": "record",
+      "url": "https://www.congress.gov/119/bills/hr1312/BILLS-119hr1312ih.htm",
+      "date": "2025-02-13",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1312-2025",
+      "act": "sponsor",
+      "note": "Named as a cosponsor in the introduced text of H.R. 1312, the No Asylum for Criminals Act of 2025. It would make anyone finally convicted of a felony or misdemeanor ineligible for asylum.",
+      "subjects": [
+        "asylum bar for people convicted of crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:20.017Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "asylum bar for people convicted of crimes",
+        "border wall",
+        "border agents"
+      ],
+      "places": [
+        "scope: sitting member for NC-11; won the March 3 2026 primary per news reports and is on the November 2026 ballot (WLOS candidate story: https://wlos.com/news/election/republican-candidate-questions-adam-smith-chuck-edwards-immigration-policy-trump-helene-election-primary)",
+        "On the Record (0 appearances for this person)",
+        "search 1 '\"Chuck Edwards\" asylum': returned mostly unrelated pages (psychiatric asylum, a hotel incident story, a chaplain of the same name); nothing on the subject",
+        "search 2 '\"Chuck Edwards\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\"': returned hearings and policy explainers; none named him; nothing on the subject",
+        "search 3 '\"Chuck Edwards\" \"Title 42\" border': returned other members' columns and Title 42 news; none named him; nothing on the subject",
+        "search 4 '\"Chuck Edwards\" border bill asylum 2024': led to his 2024-05-22 House floor speech (saved) and a story on a bill barring asylum for people convicted of crimes that lists him among its cosponsors (saved as a record)",
+        "search 5 '\"Chuck Edwards\" immigration issues border': returned a local TV candidate Q&A (read: only a paraphrase and a one-line quote about people being here illegally, not about asylum), his census-count bill coverage, and his press release list",
+        "search 6 'site:edwards.house.gov asylum border': the site operator returned no pages from his site; read one of his own press releases (https://edwards.house.gov/media/press-releases/edwards-questions-witnesses-fentanyl-border-crisis), a 2023 hearing item on fentanyl with nothing on asylum; his issues page (https://edwards.house.gov/issues) had no asylum or border text",
+        "House Clerk roll call 209 (H.R. 2 passage) read: https://clerk.house.gov/evs/2023/roll209",
+        "H.R. 2 engrossed text and H.R. 1312 introduced text read from the saved bill-text store",
+        "Congressional Record 2024-05-22 floor speech read: https://www.govinfo.gov/content/pkg/CREC-2024-05-22/html/CREC-2024-05-22-pt1-PgH3409.htm",
+        "blocked: https://ballotpedia.org/Chuck_Edwards (empty response to fetch)",
+        "congress.gov member pages not opened; sponsorship checked through the bill's own introduced text instead",
+        "campaign site and a Yahoo census-bill story: not reviewed, as that story concerns the census count, not asylum"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:20.017Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

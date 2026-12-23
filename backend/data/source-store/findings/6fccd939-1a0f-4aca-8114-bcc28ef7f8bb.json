@@ -1060,6 +1060,190 @@
       }
     },
     {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "c3e5fc67f45f5ebe9425c57fa96c4659367bee52f1e66bbc6a7c7ff95bb2e31f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/471",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-471-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-18",
+      "note": "co sponsor of US-HR-471-2021 (cosponsor 2021-02-18): HR 471 (117th Congress): PAUSE Act of 2021.",
+      "subjects": [
+        "Keeps the existing COVID-19 border expulsion order in place until set health conditions are met"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-117hr471ih.xml",
+          "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
+        }
+      }
+    },
+    {
+      "id": "27c0a6b47898ab260ea13f5872d50005c13f4969ceae6d100bea707e95ad37b6",
+      "kind": "own-words",
+      "url": "https://radio.foxnews.com/2022/04/11/rep-markwayne-mullin-democrats-are-aware-that-lifting-title-42-will-cause-a-significant-national-security-risk",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "passage": "For instance, underneath Title 42, the 11 terrorists that we have caught that were on the terrorist watch list was apprehended because of Title 42. And what I mean by that is because they were they were males traveling by themselves, we were able to hold them rather than doing this 24 hour turnaround where we put them on a bus and a plane and ship them to other parts around the country.",
+      "note": "In a radio interview as a House member, he argued the Title 42 order, which let agents turn people away at the border, should not be lifted, citing held single men flagged as security risks and a possible spike in fentanyl.",
+      "subjects": [
+        "keeping Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:11.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bbb3b70c98308a25b6d3efc788312e31ff71e7d2198c4449eea335714deca817",
+      "kind": "own-words",
+      "url": "https://newson6.com/story/6279614e42b43107290681f2/republican-border-concerns-grow-over-title-42-deadline",
+      "date": "2022-05-09",
+      "date_precision": "day",
+      "passage": "This is a national security risk, a national security risk,\" said Rep. Mullin in a zoom interview last week, \"this isn't just an immigration issue.",
+      "note": "A local TV story quoted him opposing the end of Title 42, which let border officers turn away most people seeking asylum; the outlet quoted him on the national security framing.",
+      "subjects": [
+        "keeping Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:11.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0731a440ef777827d4f0e03b6ed7d86b79daf336d9d4011994de86881d710694",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2026/04/15/mullin-i-have-issue-with-tps-as-a-whole-we-have-pretty-generous-asylum-laws/",
+      "date": "2026-04-15",
+      "date_precision": "day",
+      "passage": "I have a hard issue with TPS to begin with, because we don't ever end it. We always extend it. We have asylum laws here, and if you need asylum and you can prove that you have asylum, we're pretty generous [with] that.",
+      "note": "As Homeland Security Secretary on a cable interview, he said existing asylum law is already generous to people who can prove their claim; the outlet quoted his words from the broadcast.",
+      "subjects": [
+        "general view of asylum law",
+        "asylum must be proven"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:11.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8bc7cec182fee86edf00072397c0689d94e9905782445995ca43a0dbd34fbc9c",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg63380/html/CHRG-119shrg63380.htm",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "Sir, we do know that our enemies want to infiltrate us and use our rules and our generosity against us. I do not know the specifics of these. I do not know their background. I do not know what the reasons was, but I will be happy to look into it.",
+      "note": "At his Senate nomination hearing, asked whether Iranian asylum seekers and dissidents should be deported to Iran, he did not answer directly; he said enemies use US rules and generosity against it and offered to look into the cases.",
+      "subjects": [
+        "deporting asylum seekers",
+        "asylum claims screened for security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:11.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f0a8a0c56dd9d65507a70e3baf120e0eb4738364bd5fa365a4e0e6efd92c5bcf",
+      "kind": "own-words",
+      "url": "https://www.zerohedge.com/political/migrant-caravan-headed-us-border-has-zero-chance-entering-dhs-chief-warns",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "passage": "The caravan has zero chance of coming into our country,",
+      "note": "A news site quoted him from a Newsmax interview saying a migrant caravan from Honduras would not enter the US, and that he was working with the Mexican government to watch it. Lines about asylum claims in other reports were not on any page I could read.",
+      "subjects": [
+        "stopping people before the border",
+        "working with Mexico",
+        "border agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:11.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "a2da7404c2b9382b2cd2fe4d75338ab458337f0796e58174e220a11df1867b79",
       "kind": "own-words",
       "url": "https://www.okenergytoday.com/2023/01/mullins-first-senate-bill-targets-federal-control-of-energy-on-federal-lands",
@@ -1172,58 +1356,6 @@
       }
     },
     {
-      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
-      "date": "2021",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6056-2021",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2021-11-19",
-      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
-      "subjects": [
-        "schools give parents a list of library books"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:24.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
-          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
-        }
-      }
-    },
-    {
-      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
-      "date": "2022",
-      "date_precision": "year",
-      "instrument_id": "US-HR-9197-2022",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2022-10-18",
-      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
-      "subjects": [
-        "no federal money for sexual content or gender identity topics for children under 10"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:13:18.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
-          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
-        }
-      }
-    },
-    {
       "id": "4a78a80fd3b1b441b039fa7ddc95aa8d3633bb00ad34aa68a0ee2328be8e779d",
       "kind": "own-words",
       "url": "https://www.kgou.org/politics-and-government/2026-04-23/the-new-homeland-security-secretary-has-a-history-of-pushing-election-misinformation",
@@ -1310,6 +1442,38 @@
       ],
       "found": 4,
       "at": "2026-12-03T00:26:58.418Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum rules in general",
+        "stopping claims at the border (Title 42)",
+        "waiting in Mexico",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "legal ways to seek asylum",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person, also searched by name)",
+        "search 1 '\"Markwayne Mullin\" asylum': returned news and profile pages confirming he is Secretary of Homeland Security (confirmed March 2026); led to a 2026 interview on asylum laws and the confirmation hearing; one advocacy page not readable as text",
+        "search 2 '\"Remain in Mexico\" OR \"Migrant Protection Protocols\"': returned a 2022 letter he led to the President asking whether the waiting-in-Mexico policy would end; the reprint page was not readable as text (not reviewed: https://www.pressreader.com/usa/the-antlers-american/20220414/281578064203038); nothing in his own words on the policy was reachable",
+        "search 3 '\"Markwayne Mullin\" \"Title 42\" border': returned 2022 radio and local TV items with his own words, saved below",
+        "search 4 '\"Markwayne Mullin\" border bill asylum 2024': returned coverage of the 2024 bipartisan border bill; a local news story says he wanted asylum and parole changes for his support, but it paraphrases a video and has no direct quote, so not saved; blocked: https://gaylordnews.net/8186/news/politics/mullin-brecheen-refuse-to-support-border-bill/",
+        "search 5 '\"Markwayne Mullin\" immigration issues border': returned Senate office releases on the 2025 funding law, news on his DHS tenure; blocked: https://www.mullin.senate.gov/?p=9650 and other Senate pages (access denied)",
+        "search 6 'site:mullin.senate.gov asylum border': returned one Senate-site letter page (blocked: https://www.mullin.senate.gov/?p=8936, access denied) and other senators' pages naming him as a cosponsor",
+        "official Senate site: blocked, access denied on every page tried; no own-pages readable, so own words come from news and the Senate hearing record",
+        "Ballotpedia: blocked: https://ballotpedia.org/Markwayne_Mullin (empty reply)",
+        "congress.gov / bill records: five cosponsorships already on file, not collected again",
+        "ontheissues.org: opened as a lead only, nothing on asylum on the page text",
+        "votesmart: not reviewed: https://justfacts.votesmart.org/candidate/public-statements/135898/markwayne-mullin/40/immigration (page returned no text)",
+        "blocked: https://flvoicenews.com/dhs-sec-mullin-migrant-caravan-has-zero-chance-of-entering-us/ (bot check); a 'zero possibility ... claim asylum with those magic words' quote seen only in a search summary, not saved",
+        "Senate nomination hearing record (govinfo), read for asylum, Remain in Mexico, Title 42, ports of entry: one asylum exchange saved"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:35:11.262Z",
       "by": "source-collector"
     },
     {

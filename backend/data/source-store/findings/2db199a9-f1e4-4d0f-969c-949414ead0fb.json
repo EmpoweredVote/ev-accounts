@@ -56,6 +56,33 @@
       }
     },
     {
+      "id": "e32700dc2bd37d99a529c897387176e19dd42861cac0fb277ab54ded4f87c295",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-20",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-02-20): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
       "id": "7bb238f16051bd893e1168b3b04e5c435fd7e7628a12ee46850e5d864f2849c7",
       "kind": "own-words",
       "url": "https://hernandez.house.gov/media/press-releases/comisionado-residente-solicita-explicaciones-al-departamento-de-energia-sobre",
@@ -96,33 +123,6 @@
         "fetched_at": "2026-12-22T20:48:01.840Z",
         "method": "webfetch"
       }
-    },
-    {
-      "id": "e32700dc2bd37d99a529c897387176e19dd42861cac0fb277ab54ded4f87c295",
-      "kind": "record",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "US-HR-6440-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, cosponsor 2026-02-20",
-      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-02-20): HR 6440 (119th Congress): Right to Read Act of 2025.",
-      "subjects": [
-        "school library holdings not decided to push one set of opinions",
-        "grants for school librarians"
-      ],
-      "topic_keys": [
-        "education-library-books"
-      ],
-      "provenance": {
-        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
-        "fetched_at": "2026-12-22T20:15:13.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
-          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
-        }
-      }
     }
   ],
   "searches": [
@@ -150,6 +150,41 @@
       ],
       "found": 0,
       "at": "2026-10-30T20:04:51.065Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings or transit",
+        "stopping asylum claims at the border",
+        "asylum for illegal crossers",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + asylum): returned only other people named Hernández in asylum cases and general asylum pages; nothing about this person",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): general background on the program only; nothing about this person",
+        "search 3 (name + Title 42 border): general Title 42 explainers only; nothing about this person",
+        "search 4 (name + border bill asylum 2024): returned 2024 Senate border bill coverage; nothing naming this person",
+        "search 5 (name + immigration issues border, Resident Commissioner): returned his official-site press releases on ICE detentions in Puerto Rico and New Jersey and a letter about a detained woman, plus a news story on Puerto Rico immigrant policy; none state a view on asylum terms",
+        "search 6 (site:hernandez.house.gov asylum border): returned no pages from his site; the engine seems to ignore the operator",
+        "official site https://hernandez.house.gov: read the national security issues page and a January 2025 Spanish press release on ICE detentions of documented people; neither speaks to asylum at the border; site search for asylum returned nothing",
+        "blocked: https://hernandez.house.gov/media/press-releases/resident-commissioner-demands-answers-ice-regarding-detention-domestic",
+        "blocked: https://hernandez.house.gov/media/press-releases/resident-commissioner-pablo-jose-hernandez-denounces-puerto-rico-governments",
+        "El Nuevo Día story on his floor speech about immigrants: read, no asylum or border-claim passage",
+        "Ballotpedia: fetch returned an empty page, not reviewed: https://ballotpedia.org/Pablo_Jos%C3%A9_Hern%C3%A1ndez",
+        "congress.gov not fetched; bill text of US-HR-6397-2025 read from the saved copy (already on file, a detention-standards bill, not collected again)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:30:19.233Z",
       "by": "source-collector"
     },
     {

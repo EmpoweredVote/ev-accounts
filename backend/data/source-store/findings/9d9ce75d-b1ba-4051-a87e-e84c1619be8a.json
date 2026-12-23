@@ -1808,9 +1808,107 @@
           "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
         }
       }
+    },
+    {
+      "id": "e1e296f07da1cece53c455f1472ecf21e76e5de874eaffaf2e619ab5b70d5820",
+      "kind": "record",
+      "url": "https://chc.house.gov/media-center/press-releases/over-110-house-democrats-call-for-immediate-end-of-remain-in-mexico",
+      "date": "2020-02-12",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to Acting DHS Secretary urging immediate end of Remain in Mexico (Migrant Protection Protocols)",
+      "note": "She is listed among 112 House members who signed a letter asking DHS to end the Remain in Mexico policy at once and to give all asylum seekers meaningful access to a fair asylum process in the U.S. The letter says: \"The Trump Administration must immediately terminate this cruel and illegal policy, provide all asylum seekers with meaningful access to a fair asylum process in the U.S., and restore the U.S. commitment to be a safe haven for refugees.\"",
+      "subjects": [
+        "waiting in Mexico",
+        "fair asylum process in the U.S.",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.688Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a6b75f58045db7a90df8995b5e878b63989c8312f91ee57aa35ac9cb7ed05add",
+      "kind": "own-words",
+      "url": "https://robinkelly.house.gov/media-center/press-releases/rep-kelly-releases-statement-reports-mistreatment-haitian-migrants",
+      "date": "2021-09-21",
+      "date_precision": "day",
+      "passage": "As Haitians increasingly flee these crises and other tumultuous situations in South and Central America, we must treat refugees with dignity while upholding the laws of the United States.",
+      "note": "Statement from her office after reports of Border Patrol agents using whips on Haitian migrants at the southern border; she calls for humane treatment of refugees and asks the DHS Secretary to update Congress.",
+      "subjects": [
+        "treatment of migrants at the border",
+        "general support for refugees"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.688Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f94400d70763e31612b3d9f065e2a16e45cecb61feef46f9162d335f6022e948",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6135",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6135-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-19",
+      "note": "co sponsor of US-HR-6135-2018 (cosponsor 2018-06-19): HR 6135 (115th Congress): Keep Families Together Act.",
+      "subjects": [
+        "Bars prosecuting asylum seekers for illegal entry or reentry until their claim is finally decided"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:24:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-115hr6135ih.xml",
+          "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
+        }
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum seekers' access to a fair process",
+        "treatment of migrants at the border",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border enforcement funding"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file for this person",
+        "search 1 (name + asylum): only her own press-release lists and other people named Kelly; nothing from her on asylum terms",
+        "search 2 (Remain in Mexico): found a 2020 caucus letter she signed calling for an end to the policy",
+        "search 3 (Title 42): results were about other people named Kelly; nothing on her",
+        "search 4 (border bill asylum 2024): nothing about her; results were other members and bill analyses",
+        "search 5 (immigration issues border): her own press releases on ICE/DHS funding, a 2021 statement on Haitian migrants; an issues aggregator treated as a lead only",
+        "search 6 (official site only, asylum border): the site: operator returned no pages from her site; read her immigration issue page directly instead (https://robinkelly.house.gov/issue/immigration): enforcement, impeachment and funding items, nothing on asylum terms",
+        "her official site: read the 2021 Haitian migrants release and the immigration issue page",
+        "blocked: https://ballotpedia.org/Robin_Kelly (returned empty page; ballot status for 2026 not confirmed by me)",
+        "congress.gov: not fetched; the seven bills already on file were not re-collected"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.688Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

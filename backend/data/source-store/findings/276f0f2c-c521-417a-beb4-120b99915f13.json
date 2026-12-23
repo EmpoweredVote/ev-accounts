@@ -1851,6 +1851,33 @@
       }
     },
     {
+      "id": "b89f250f7c30eacf31ab1364d394aa2d90774de4d3e2eca34eaadf62ed5e91e7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7569",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7569-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-07-09",
+      "note": "co sponsor of US-HR-7569-2020 (cosponsor 2020-07-09): HR 7569 (116th Congress): Immigration Enforcement Moratorium Act.",
+      "subjects": [
+        "Sends border claimants paroled into the country to full proceedings before a judge if removal is sought",
+        "Blocks funds for public health expulsions, both at and between ports of entry"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:25:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr7569ih.xml",
+          "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
+        }
+      }
+    },
+    {
       "id": "9d4325c3708ba79fb6e0e9b0b2f685d3d0b8980a8fb95a507585edc389a250d4",
       "kind": "own-words",
       "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",

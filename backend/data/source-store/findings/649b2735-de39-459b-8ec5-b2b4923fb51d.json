@@ -2367,6 +2367,27 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "8514e4154110315c3121ce6f6e606fed15d10a3634d87b4c3d3f660e3bba62f5",
+      "kind": "own-words",
+      "url": "https://wjla.com/news/connect-to-congress/those-who-see-border-crisis-up-close-hoping-for-good-policy-with-no-politics",
+      "date": "2021-04-15",
+      "date_precision": "day",
+      "passage": "“This immigration system is broken,” said Rep. Ed Case, D-Hawaii, during a recent bipartisan trip to the border.",
+      "note": "A TV news story (Sinclair) quotes him after a bipartisan caucus trip to the Texas border, calling the immigration system broken. It gives no position on who may seek asylum or on what terms.",
+      "subjects": [
+        "general immigration system reform",
+        "border visit"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.406Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2394,6 +2415,36 @@
       ],
       "found": 7,
       "at": "2026-10-30T22:40:53.829Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "Title 42",
+        "border bill",
+        "general immigration system reform"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person, none by name)",
+        "search 1 \"Ed Case\" asylum: only unrelated asylum pages and his encyclopedia entry; nothing on the subject",
+        "search 2 \"Ed Case\" Remain in Mexico / Migrant Protection Protocols: general policy pages only; nothing linking him",
+        "search 3 \"Ed Case\" Title 42 border: general Title 42 pages only; nothing linking him",
+        "search 4 \"Ed Case\" border bill asylum 2024: led to a 2024 policy-group bulletin naming him among backers of H.R. 7372 (already on file); no words of his own",
+        "search 5 \"Ed Case\" immigration issues border: led to a 2021 news story quoting him after a border trip (saved) and an old votes page for his earlier House term (lead only, not cited)",
+        "search 6 site:case.house.gov asylum border: returned no pages on his site",
+        "his official site https://case.house.gov: issues list has no immigration or border page; National Security and Trump Opposition issue pages have nothing on asylum or border; nothing on the subject",
+        "blocked: https://ballotpedia.org/Ed_Case (returned an empty holding response)",
+        "blocked: https://www.congress.gov/member/ed-case/C001055 (403); sponsorships taken from the list already on file",
+        "campaign site not found separate from the official site"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:30:19.406Z",
       "by": "source-collector"
     },
     {

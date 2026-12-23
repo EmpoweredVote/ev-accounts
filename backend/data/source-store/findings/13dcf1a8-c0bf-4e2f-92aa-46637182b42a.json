@@ -639,6 +639,69 @@
       }
     },
     {
+      "id": "8a25751c79090f41816031eb9d3bcc9836847350cb6edc5a66fc6534ee0ad300",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2026/02/13/maxine-dexter-immigration-policy-detention-climate-policy/",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "passage": "We do have to know who’s coming in our country, what their history is, what they’re planning on doing, how long they’re going to be staying, and then enforce that. I don’t think border protection necessarily is a debated issue. We don’t want cartels bringing people and drugs and ammunition and arms into our country. Full stop. I don’t think that that is anything any of us want. So those sorts of enforcement actions absolutely need to be maintained.",
+      "note": "In an OPB interview she says border protection should be maintained, including knowing who enters and enforcing against cartel smuggling. She does not address asylum terms in this passage.",
+      "subjects": [
+        "border enforcement",
+        "screening who enters"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.114Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b6bac3274edf1cf4f7e0fb25538a9449d3af133ed59f9faf8d12262a334a5988",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2026/02/13/maxine-dexter-immigration-policy-detention-climate-policy/",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "passage": "What is clear to me is that there’s no solid grounds for them to be holding these people. You know, all the people we have advocated for have all had active asylum cases, work permits, no criminal history. These are not the worst of the worst. They are people who are caught up in an inhumane and cruel system.",
+      "note": "Speaking in an OPB interview about detained people she has advocated for, she notes they had active asylum cases and says they should not be held.",
+      "subjects": [
+        "people with pending asylum cases",
+        "detention of asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.114Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "426e6d9954e1c9d1ddfd5cd8664cab45696b970bdca0b3632adc460f15bfd6a0",
+      "kind": "own-words",
+      "url": "https://dexter.house.gov/issues/immigration",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "She believes our immigration system must be centered on humanity, due process, and dignity—not chaos and cruelty.",
+      "note": "Her official issue page states a general principle of due process in the immigration system; the page is undated, so it describes events through 2026, so only the year is given.",
+      "subjects": [
+        "due process",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.114Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "6ff7f29350eb54975f1fafb5448dc157948cbd9be98fbf94f1dfca80c4f2d27b",
       "kind": "own-words",
       "url": "https://dexter.house.gov/media/press-releases/dexter-democracy-not-guaranteed-it-requires-hard-work-and-vigilant-care",
@@ -660,6 +723,36 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge for asylum seekers",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "border enforcement",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only unrelated pages about historic mental asylums; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): general policy pages, none naming her; nothing on the subject",
+        "search 3 (Title 42 border): general policy pages, none naming her; nothing on the subject",
+        "search 4 (border bill asylum 2024): general 2024 bill analyses, none naming her; she was not yet in office in 2024 (took office Jan 2025)",
+        "search 5 (immigration issues border): returned her official immigration page, press releases on detention oversight, and news coverage; read the issue page and an OPB interview",
+        "search 6 (official site only): the site operator was not honoured and returned general House documents; her own site's press-release search for 'asylum' returned no listed results; the official immigration issue page was read directly",
+        "official site https://dexter.house.gov/issues/immigration (read)",
+        "https://dexter.house.gov/media/press-releases (read, nothing on who may ask asylum)",
+        "https://www.opb.org/article/2026/02/13/maxine-dexter-immigration-policy-detention-climate-policy/ (read)",
+        "congress.gov bill pages and Ballotpedia: not opened; the two sponsorships on file were not collected again",
+        "not reviewed: https://www.dailymotion.com/video/x9gemks (video)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.114Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

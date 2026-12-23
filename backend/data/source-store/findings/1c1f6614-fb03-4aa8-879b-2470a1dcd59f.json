@@ -472,6 +472,94 @@
       }
     },
     {
+      "id": "a43d8d129dbc109855644d2905c2b8e4cafad6e6b770cbe41e241ba672109887",
+      "kind": "own-words",
+      "url": "https://james.house.gov/media/press-releases/rep-john-james-visits-southern-border",
+      "date": "2024-01-04",
+      "date_precision": "month",
+      "passage": "The Biden Administration’s broken border policies force us to take migrants at their word about who they are and where they’re from. The reality is we have no idea who’s in our country.",
+      "note": "From his own press release after a visit to the Texas border. He criticises how migrants are identified at the border; no mention of asylum hearings, interviews or waiting outside the country.",
+      "subjects": [
+        "border security",
+        "identity checks at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.152Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "275639f58dc1ee7c9f649ae512fa5c19d21363c6e550cc655cfa1822c50a1578",
+      "kind": "own-words",
+      "url": "https://james.house.gov/media/press-releases/rep-john-james-visits-southern-border",
+      "date": "2024-01-04",
+      "date_precision": "month",
+      "passage": "He joined the House Republican majority in voting to pass H.R.2, the Secure the Border Act, seven months ago.",
+      "note": "His own office's release states he voted for H.R. 2. That bill has an asylum title (fees, asylum eligibility rules, safe third country rule).",
+      "subjects": [
+        "border security bill",
+        "asylum fee",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.152Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "92bd11e945bcf48c6cf55ef7b1f12f7b9954adab0bf4acbb83d5480ff9d43486",
+      "kind": "record",
+      "url": "https://james.house.gov/media/press-releases/rep-john-james-visits-southern-border",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "House passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "Vote on the House bill whose Title I covers asylum reform: asylum fees, rules for deciding asylum eligibility, a safe third country rule, and notice on frivolous applications. Vote known from his own office's release; the roll call page was unreachable.",
+      "subjects": [
+        "asylum fee",
+        "asylum bar for passing through another country",
+        "stricter asylum rules"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.152Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c5c3fa30fec2af7b69b4453d2a2cf007f16a54930c250fbe9ac6c1da6245fba7",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/32040b96-3882-4fe3-a4d9-d307d1450d27",
+      "date": "2026-07-10",
+      "date_precision": "day",
+      "passage": "And as President Trump in his endorsement stated that I'm strong on border security and I will stay strong on border security as your governor.",
+      "note": "Debate answer about a vote he cast to fund Customs and Border Protection; general border-security claim only, nothing on asylum terms.",
+      "subjects": [
+        "border agents funding",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.152Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "044571408901226e91995344b9cbf8b101e2c8ef7a9fb74f02ec7a16b6232303",
       "kind": "own-words",
       "url": "https://americanjournalnews.com/gop-michigan-candidates-still-claim-trump-won-2020-election/",
@@ -513,6 +601,38 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "border security bill",
+        "border visit"
+      ],
+      "places": [
+        "On the Record (3 meetings: two primary debates and one news clip; the border is mentioned once in a debate, in a funding-vote exchange, asylum never)",
+        "search 1 \"John James\" asylum: only history-of-asylums pages, nothing about this person",
+        "search 2 \"John James\" Remain in Mexico / Migrant Protection Protocols: only general program pages, nothing naming him",
+        "search 3 \"John James\" Title 42 border: other members' releases, nothing naming him",
+        "search 4 \"John James\" border bill asylum 2024: Senate border package coverage, nothing naming him",
+        "search 5 \"John James\" immigration issues border: found his congressional press release on a southern border visit (read), plus ontheissues.org and a vote-tracker page (leads only, not used), and partisan commentary (not used)",
+        "search 6 site:james.house.gov asylum border: no pages from his site returned, nothing on the subject",
+        "his official House site: read the southern border visit press release; nothing on asylum on it",
+        "congress.gov: blocked: https://www.congress.gov/bill/118th-congress/house-bill/2/actions (403)",
+        "blocked: https://clerk.house.gov/Votes/2023210 (503), so the roll call itself was not read; vote is taken from his own release",
+        "bill text of H.R. 2 (118th) read from the saved copy via the bill-text command; it has asylum title with fees, eligibility rules and a safe-third-country rule",
+        "Ballotpedia: the page returned empty, so not reviewed: https://ballotpedia.org/John_James_(Michigan)",
+        "campaign site: no campaign page turned up in the searches; not reviewed"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:30:19.152Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

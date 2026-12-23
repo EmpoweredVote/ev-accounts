@@ -1402,6 +1402,71 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "b6cbcff164853981b43d8a9fc0e71118ca3c5836ddb070f3166835a6263ead9a",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/opinion/commentary/laken-riley-act-immigration-chrissy-houlahan-pennsylvania-vote-20250125.html",
+      "date": "2025-01-25",
+      "date_precision": "day",
+      "passage": "I agree that our immigration system and borders are broken; they have been for decades, and people are right to be angry and frustrated. I am, too. They are right to blame politicians for inaction. I do, too. We need permanent laws and policies, not executive orders that get reversed with each new administration.",
+      "note": "Op-ed by her in The Philadelphia Inquirer. She says the border and immigration system are broken and calls for permanent laws instead of executive orders. Nothing here on asylum terms specifically.",
+      "subjects": [
+        "border security reform",
+        "permanent law rather than executive orders"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.750Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5f5c304428318b1aae05efd89e68713e45203b1f245d8e82528478c74478f763",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/opinion/commentary/laken-riley-act-immigration-chrissy-houlahan-pennsylvania-vote-20250125.html",
+      "date": "2025-01-25",
+      "date_precision": "day",
+      "passage": "We can make real and lasting fixes to secure our border and fix our immigration system without sacrificing our values and needlessly trading away Constitutional protections. Bills such as the bipartisan H.R. 3599, the Dignity Act, or the Senate’s bipartisan efforts led by Senators James Lankford, Chris Murphy, and Kyrsten Sinema, S. 4361, the Border Act of 2024, were such efforts.",
+      "note": "In the same op-ed she names the Dignity Act (H.R. 3599) and the Senate's 2024 bipartisan border bill (S. 4361) as examples of the kind of fix she wants. The Border Act of 2024 included a halt on asylum processing at high crossing numbers; she does not discuss that provision here.",
+      "subjects": [
+        "bipartisan border bill",
+        "support for Border Act of 2024",
+        "pausing asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.750Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "33593a0c7be9ce778e90f6cfb6c740500462375e02046c34bd41a99efded0fb4",
+      "kind": "record",
+      "url": "https://www.inquirer.com/opinion/commentary/laken-riley-act-immigration-chrissy-houlahan-pennsylvania-vote-20250125.html",
+      "date": "2025-01-22",
+      "date_precision": "month",
+      "instrument_id": "US-HR-29-2025",
+      "act": "nay",
+      "note": "She voted no on the Laken Riley Act (deportation of people here illegally who are accused of crimes; lets states sue over federal immigration policy), including when it came back from the Senate, and says she voted yes on five other House bills on deporting people who committed crimes. Her stated reason was a constitutional objection, not asylum. Date is approximate (the op-ed is dated 2025-01-25).",
+      "subjects": [
+        "border enforcement bill",
+        "deportation of people accused of crimes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.750Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1429,6 +1494,38 @@
       ],
       "found": 8,
       "at": "2026-10-30T15:06:55.235Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "Title 42",
+        "border wall, agents or troops",
+        "more legal ways",
+        "general support for asylum",
+        "bipartisan border bill"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + asylum): nothing on the subject; only bios, issue-survey sites and her House news list",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing on the subject; none of the results named her",
+        "search 3 (Title 42 border): led to a campaign-site page about a 2022 TV interview on border policy; that page is now a 404 on the campaign site, so not reviewed: https://chrissyhoulahanforcongress.com/news/2022/7/12/mychesco-4262022-rep-houlahan-joins-fox-news-to-discuss-border-policies-and-immigration",
+        "search 4 (border bill asylum 2024): leads to her Inquirer op-ed (read, saved) and to two local news stories on her 2024 floor remarks after an El Paso visit; blocked: https://www.mychesco.com/?p=560821 and https://www.mychesco.com/?p=545930 (HTTP 503)",
+        "search 5 (immigration issues border): the same op-ed, the same local stories, a 2026 annual address story (not fetched, about ICE funding), and survey sites that are leads only",
+        "search 6 (official site only): the site-restricted search returned no pages from her House site; I then read her House news list directly and a House-site copy of her op-ed was found through a release mirror; her House search page and issue pages were blocked or missing: https://houlahan.house.gov/search?q=asylum (access denied), https://houlahan.house.gov/issues/immigration (404)",
+        "campaign site: https://chrissyhoulahanforcongress.com issues page lists an Immigration topic, but the immigration page paths I tried were 404; no text on the subject read",
+        "official House site: news list read; the keyword filter did not work, so no asylum-specific release was found",
+        "congress.gov / Congressional Record: roll-call mentions only for 2023-2024 border bills; no remarks by her read; not reviewed: https://votesmart.org/public-statement/1669597/bipartisan-immigration-reform (404)",
+        "Ballotpedia: not fetched (search allowance used on the required searches)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.750Z",
       "by": "source-collector"
     },
     {

@@ -711,6 +711,52 @@
       }
     },
     {
+      "id": "7dc094ad1a71caeff7eea31e44bb63540814b105321708d18b9432e458b98e08",
+      "kind": "own-words",
+      "url": "https://armchairlehighvalley.substack.com/p/in-7th-wild-and-mackenzie-both-want",
+      "date": "2024-09-24",
+      "date_precision": "day",
+      "passage": "immediate priority, before anything else, needs to be border security that staunches the flow of illegal immigrants into our nation. That means finishing the wall, reinstating the Remain in Mexico policy, ending catch and release, adding additional infrastructure to the border, and hiring more border officers.",
+      "note": "Statement from his 2024 congressional campaign, quoted by a local news outlet (Armchair Lehigh Valley). It lists reinstating Remain in Mexico among his border priorities. The same story, in the reporter's words, says his campaign site wants asylum seekers who pass a credible fear screening to return to Mexico to await their hearings.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall",
+        "more border agents",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "22d0f37543b5731965c111f63e291ea393c60289efb055c2f2f277b81405fa09",
+      "kind": "own-words",
+      "url": "https://mackenzie.house.gov/issues/breaking-down-budget",
+      "date": "2025-07-18",
+      "date_precision": "day",
+      "passage": "Hires over 8,000 new personnel — including border agents, customs officers, and immigration judges — to strengthen enforcement, speed up processing, and increase security at the border.",
+      "note": "Line from the issue page on his official site describing the 2025 budget reconciliation package he says he helped pass. It also lists $46 billion to complete the border wall and barrier system. The date is the page's last-modified date. It names more immigration judges and faster processing but says nothing on the terms for asking for asylum.",
+      "subjects": [
+        "border wall",
+        "agents or troops",
+        "faster asylum decisions",
+        "more immigration judges"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "baf6d3fecd183e57b28328ad92e13ecf8be77ee554c1440f8518926dd456e61d",
       "kind": "record",
       "url": "https://sauconsource.com/2021/01/15/which-state-representatives-wanted-pa-s-electoral-votes-rejected/",
@@ -827,6 +873,37 @@
       ],
       "found": 12,
       "at": "2026-12-03T00:26:07.710Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "stricter asylum interview",
+        "credible fear screening",
+        "border wall",
+        "more border agents and immigration judges",
+        "faster asylum decisions"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file for this person",
+        "search 1 (name + asylum): returned only unrelated people with similar names; nothing on this member",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned general program pages only; nothing naming this member",
+        "search 3 (Title 42 border): returned general Title 42 pages only; nothing naming this member",
+        "search 4 (border bill asylum 2024): returned general coverage of the 2024 Senate border bill; nothing naming this member",
+        "search 5 (immigration issues border): useful; led to a 2024 local news story, a 2026 public-TV interview write-up and a PBS NewsHour interview",
+        "search 6 (official site only): no pages from his official site came back; I read his official site directly instead",
+        "official site https://mackenzie.house.gov/: home page and the budget-bill issue page read; no page on asylum, https://mackenzie.house.gov/issues/immigration is 404",
+        "campaign site https://www.ryanmackenzie.com/issues: blocked (HTTP 530); the home page did not load",
+        "Ballotpedia https://ballotpedia.org/Ryan_Mackenzie: blocked (challenge page, no content)",
+        "congress.gov https://www.congress.gov/bill/119th-congress/house-bill/1/actions: blocked (HTTP 403)",
+        "House clerk roll-call page for the July 2025 budget bill vote: blocked (HTTP 503), so no verified roll-call entry",
+        "https://www.pbs.org/newshour/show/gop-rep-mackenzie-on-trumps-economic-and-immigration-policies: read; talks about ICE and interior enforcement, nothing on who may ask for asylum",
+        "https://www.wvia.org/news/pennsylvania-news/2026-01-30/mackenzie-reflects-on-1st-year-in-congress-immigration-enforcement: read; interior enforcement and border wall, nothing on asylum terms"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.264Z",
       "by": "source-collector"
     },
     {

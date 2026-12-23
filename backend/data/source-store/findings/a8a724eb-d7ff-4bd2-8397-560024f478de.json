@@ -2436,6 +2436,201 @@
       }
     },
     {
+      "id": "357030d05b7a6261b51b8862b4308b38f02ac517810c2946c29fd138dad79231",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6211",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6211-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-02",
+      "note": "co sponsor of US-HR-6211-2023 (cosponsor 2023-11-02): HR 6211 (118th Congress): SAFE Act of 2023.",
+      "subjects": [
+        "Bars asylum for holders of Palestinian Authority passports or travel documents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:26:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-118hr6211ih.xml",
+          "sha256": "fccc9920300a7df3da03ea33166cb7df85262e373a162416a9901cac94f49dda"
+        }
+      }
+    },
+    {
+      "id": "af963cf444c56f87e856c31e47dea669c7dc692f94fc41df15bb496d6b98feb8",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2021/08/25/higgins-issues-statement-reinstatement-trumps-remain-mexico-policy",
+      "date": "2021-08-25",
+      "date_precision": "day",
+      "passage": "MPP ends the incentive of making fraudulent asylum claims and prevents migrants from disappearing into the U.S. without showing up for their court hearings.",
+      "note": "Statement in his name after the Supreme Court refused to let the Biden administration end Remain in Mexico; he calls the policy a critical tool at the southwest border.",
+      "subjects": [
+        "waiting in Mexico",
+        "fraudulent asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f7cdc3f5eacd1b9f131c05b58dbc4e5246bf8eddb6155ea8086cd792113f686",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2021/02/02/higgins-bidens-executive-order-encourages-illegal-immigration/",
+      "date": "2021-02-02",
+      "date_precision": "day",
+      "passage": "The 'Remain in Mexico' policy has been a critical tool in securing our southwest border. MPP ended the incentive of making fraudulent asylum claims and prevented migrants from disappearing into the United States.",
+      "note": "Statement in his name opposing the executive order to undo Remain in Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "fraudulent asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "becfe4c7974f3bcb2be65c028c99bc05131b935986180000c6364d8196e087f5",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/media/press-releases/higgins-ending-title-42-grave-mistake",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "passage": "Ending Title 42 is a grave mistake. This is the worst border crisis in our nation's history, and the Biden administration is about to make it even worse by doubling down on their failed policies.",
+      "note": "Statement in his name against ending Title 42 immediate expulsions; says he supports legislation to preserve it.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aaed02cd74fe1774249b053172aa507ed1b732b191e1ca6ae59a6da0dc6d1746",
+      "kind": "own-words",
+      "url": "https://homeland.house.gov/2022/03/02/higgins-opening-statement-in-remain-in-mexico-policy-hearing/",
+      "date": "2022-03-02",
+      "date_precision": "day",
+      "passage": "The crisis this Administration has created could have been averted or stopped at any time, and still can be, if the Biden Administration fully reimplements common-sense policies like MPP.",
+      "note": "Opening statement as subcommittee ranking member at a hearing on court-ordered restart of Remain in Mexico; urges full reimplementation and says the issue is not only people seeking asylum.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f321d57446c1436b36a5ecf6e1b8ead4c4bf226e5a6218ee1540edf3c185cbff",
+      "kind": "own-words",
+      "url": "https://homeland.house.gov/2023/06/06/subcommittee-chairman-higgins-slams-biden-admins-use-of-the-cbp-one-app-misleading-by-design/",
+      "date": "2023-06-06",
+      "date_precision": "day",
+      "passage": "The CBP One app is being used as a type of asylum application, very broadly allowing those who register with it to move to the front of the line at ports of entry and be processed quickly into the United States as an asylum seeker without a normal asylum process and vetting.",
+      "note": "Opening remarks as subcommittee chair at a hearing on the end of Title 42; criticizes CBP One appointments at ports of entry as a way around normal asylum vetting.",
+      "subjects": [
+        "CBP One appointments",
+        "asylum vetting",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8497b6ea2110ffdf5af668d5b0ee0231e3c806bbc3c23019a469929d4458141c",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2022/09/23/higgins-co-authors-legislation-suspend-migrant-entry-during-surges",
+      "date": "2022-09-23",
+      "date_precision": "day",
+      "passage": "Providing DHS with expanded authority to halt migrant crossings during times of crisis is critical to reestablishing operational control at the border.",
+      "note": "Quoted in a release on H.R. 8952 (JASON Act), which lets the DHS Secretary prevent entry of aliens during a surge in apprehensions or other emergencies.",
+      "subjects": [
+        "suspending entry at the border",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4208fde18a3a101ca8164b33ce2b00b260ddb1b82d5a569b2ea8179d808a413a",
+      "kind": "own-words",
+      "url": "https://clayhiggins.house.gov/2023/05/11/higgins-helps-pass-secure-border-act-2023/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "This legislation ensures our sovereignty by upholding our commitment to secure our southern border.",
+      "note": "Release says he voted to pass H.R. 2, which gives the DHS Secretary discretion to suspend entry of people to gain operational control of the border.",
+      "subjects": [
+        "suspending entry at the border",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "70a11ce83ce5eca84da16f1ed2cfa01cf7ea302e7435393b35803a18cf785096",
+      "kind": "record",
+      "url": "https://clayhiggins.house.gov/2023/05/11/higgins-helps-pass-secure-border-act-2023/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "His office's release says he voted to pass the Secure the Border Act of 2023, which includes authority to suspend entry and asylum changes.",
+      "subjects": [
+        "suspending entry at the border",
+        "asylum limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:57.625Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "05e94f37407b2f8b219849f4bf19c125d296510c76de904ee431ee16d3fef5c5",
       "kind": "own-words",
       "url": "https://clayhiggins.house.gov/2020/12/31/higgins-will-object-certification-electoral-college-votes",
@@ -2499,6 +2694,37 @@
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge or officer screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum bar for illegal crossing",
+        "suspending entry at the border",
+        "CBP One appointments",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 \"Clay Higgins\" asylum: returned his official immigration press-release archive and a Remain in Mexico statement",
+        "search 2 Remain in Mexico/MPP: returned his 2021 statements, 2022 hearing opening statement, and a 2021 letter to DHS",
+        "search 3 Title 42 border: returned his 2022 statement, and the June 2023 hearing opening remarks",
+        "search 4 border bill asylum 2024: returned releases on the JASON Act, H.R. 2 and a 2024 resolution; no 2024 asylum bill tied to him",
+        "search 5 immigration issues border: returned his official immigration issue archive pages",
+        "search 6 official site asylum border: returned archive pages and hearing transcripts; no asylum-specific page beyond those saved",
+        "his official House site (read, press releases)",
+        "the House Homeland Security committee site (read, opening statements)",
+        "not reviewed: https://clayhiggins.house.gov/issues/immigration/page/2 and later archive pages (allowance)",
+        "not reviewed: congress.gov, Ballotpedia (not opened)",
+        "bill text of H.R. 2 and H.R. 8952 not downloaded; sponsorships already on file"
+      ],
+      "found": 8,
+      "at": "2026-12-23T00:38:57.625Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,

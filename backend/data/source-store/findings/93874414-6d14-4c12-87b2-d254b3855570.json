@@ -140,6 +140,49 @@
           "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
         }
       }
+    },
+    {
+      "id": "dde572ee4fcfbfc11901db5a6719ce03d9ec1ce44989284d7e02f36142ed57c0",
+      "kind": "own-words",
+      "url": "https://mejia.house.gov/media/press-releases/rep-mejia-slams-supreme-court-s-decision-to-restrict-access-to-asylum-and-allow-the-termination-of-temporary-protected-status",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Asylum seekers deserve the opportunity to have their claims heard before the government decides their fate.",
+      "note": "From a statement issued in her name on her official House site, reacting to a Supreme Court decision that restricted access to asylum. She says asylum seekers should have their claims heard before a decision is made, and calls the ruling cruel.",
+      "subjects": [
+        "hearing for asylum seekers",
+        "general support for the right to asylum",
+        "stopping asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.642Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9544f6759d217b6051728a959e1bfac415eff492a5f397b5d72e3ce2c2b235ab",
+      "kind": "own-words",
+      "url": "https://mejia.house.gov/media/press-releases/rep-mejia-slams-supreme-court-s-decision-to-restrict-access-to-asylum-and-allow-the-termination-of-temporary-protected-status",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Whether denying asylum seekers the chance to be heard or ripping Temporary Protected Status away from families who have spent years building their lives in this country, this corrupt Court, beholden to an authoritarian-like President, once again chose politics over the Constitution.",
+      "note": "Same statement. She describes the Court's asylum ruling as denying asylum seekers the chance to be heard, and says it conflicts with the Constitution.",
+      "subjects": [
+        "hearing for asylum seekers",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.642Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -168,6 +211,37 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge for asylum seekers",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "asylum for people who crossed illegally",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor speech of 2026-12-03 about conditions at the Delaney Hall detention center; nothing on the subject)",
+        "search 1 '\"Analilia Mejia\" asylum': returned pages about other people named Mejia; nothing on her",
+        "search 2 '\"Analilia Mejia\" Remain in Mexico or Migrant Protection Protocols': general background on the program only; nothing on her",
+        "search 3 '\"Analilia Mejia\" Title 42 border': general background on Title 42 only; nothing on her",
+        "search 4 '\"Analilia Mejia\" border bill asylum 2024': general coverage of the 2024 border bills only; nothing on her (she was not yet in Congress)",
+        "search 5 '\"Analilia Mejia\" immigration issues border': returned her House site pages on Delaney Hall detention (off-subject) and led to the asylum press release",
+        "search 6 'site:mejia.house.gov asylum border': returned her 2026-06-25 statement on the Supreme Court asylum decision (saved) and showed she sits on the Border Security and Enforcement Subcommittee",
+        "her official House site: read the 2026-06-25 asylum statement; the issues/immigration page and press-release list showed nothing further on the subject; Delaney Hall roundtable release has nothing on asylum",
+        "blocked: https://ballotpedia.org/Analilia_Mejia",
+        "blocked: https://www.congress.gov/member/analilia-mejia/M001236"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:30:19.642Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

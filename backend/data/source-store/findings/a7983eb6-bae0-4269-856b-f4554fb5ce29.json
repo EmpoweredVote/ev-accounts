@@ -643,6 +643,68 @@
       }
     },
     {
+      "id": "ccb1d3a5a51f4528ac1e2a5f6d3663aa68f342657bef576cbb7cb5b1f14f799e",
+      "kind": "own-words",
+      "url": "https://maloy.house.gov/Issues/Issue/?IssueID=15136",
+      "date": "2024-01-01",
+      "date_precision": "year",
+      "passage": "I believe we need to reinstate the Remain in Mexico policy and continue constructing our border wall to protect our national security.",
+      "note": "Statement on her official issue page for border security and immigration. She supports bringing back the policy of making people wait in Mexico and continuing the border wall. The page carries no date; the year is an estimate from the wording about the prior administration.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.731Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "70ad63d7b6f854ca08059c3346d802e597f5ad8cb6b8aecfe28f43cf4a089dfb",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50834017/rep-maloy-visits-us-mexico-border-touts-gop-measure-points-finger-at-biden-policy",
+      "date": "2024-01-03",
+      "date_precision": "day",
+      "passage": "The House already passed HR2. ... The Senate needs to take it up, and the administration needs to step up and address this crisis. We don't even need new laws to handle the border better — that's a policy decision,",
+      "note": "Quoted by KSL after a visit to Eagle Pass, Texas. She backs H.R. 2, which the news story says limits asylum eligibility and resumes wall building, and says the administration could act without new laws.",
+      "subjects": [
+        "asylum limits in H.R. 2",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.731Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "75eb468319cda6b7e6b1cbf52f1ceb8f2f42ed138d3403bbba91360b11504c2d",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51045219/celeste-maloy-calls-for-better-coordination-between-states-feds-on-border-enforcement",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "One of the things that I found really disturbing there in Arizona is that the federal government has left so much of this to the states and the counties when it's not their job,",
+      "note": "Quoted by KSL from her briefing to a Utah legislative subcommittee. She says border enforcement is a federal job and wants federal-state coordination. Nothing on asylum terms.",
+      "subjects": [
+        "border agents or enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:30:19.731Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "5a65b610c4b139d239cfa803c9823ab19a6811aa3bbf7b19987c55e259729325",
       "kind": "own-words",
       "url": "https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/",
@@ -707,6 +769,39 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum limits in H.R. 2",
+        "border wall",
+        "border enforcement by states and feds",
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "search 1 '\"Celeste Maloy\" asylum': returned only unrelated pages about psychiatric hospitals and other people; nothing on her",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': returned only general explainers and hearings; none named her (her own issue page, found another way, does)",
+        "search 3 '\"Title 42\" border': returned only general Title 42 coverage; nothing on her",
+        "search 4 'border bill asylum 2024': returned Congressional Record pages and bill analyses; she appears only as a presiding officer and in roll-call lists, no statement of hers",
+        "search 5 'immigration issues border': returned a KSL story from Jan. 2024 on her border trip (read and used) and hearing listings",
+        "search 6 'site:maloy.house.gov asylum border': the site operator returned no pages from her site; nothing on her",
+        "her official House site: home page and issues list read; the Border Security and Immigration issue page read and used; no press-release list found (the press-release URL returned 404); issues/immigration URL returned 404",
+        "KSL, June 18, 2024: story on her briefing to the Utah Legislature, read; about border enforcement coordination, not asylum terms",
+        "congress.gov: not opened; her H.R. 2 position is a floor measure passed before she took office (she was sworn in late 2023), so no vote of hers on it was found",
+        "H.R. 2 (2023) text pulled with the bill-text command; marks not known",
+        "Ballotpedia: not reviewed (allowance spent on her own pages)",
+        "campaign site: not reviewed",
+        "the clerk's roll-call page for one January 2025 vote was opened; it was not an asylum bill, and no asylum vote of hers was located"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:30:19.731Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

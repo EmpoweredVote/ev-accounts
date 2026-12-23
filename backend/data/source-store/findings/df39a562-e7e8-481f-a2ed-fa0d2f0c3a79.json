@@ -989,9 +989,125 @@
           "sha256": "5fb20fea352f20b693b24288dde73f7c7113e16e9362ef124c19a20b7cc147fe"
         }
       }
+    },
+    {
+      "id": "bd2fde2c16f66ab069c70c234dc0781d1037a16a0c4ec3d928957f3903710c37",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted yea on passage of H.R. 2, the Secure the Border Act of 2023, a border bill whose contents include asylum changes such as a safe third country rule and credible fear interview rules.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum bar for passing through another country",
+        "border bill with asylum changes"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:43.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "73eeeeba7662eb5f1ce1cec0a412f0b5ae566cd409bc70a104d381b2b2ac75ea",
+      "kind": "record",
+      "url": "https://burlison.house.gov/media/press-releases/rep-burlison-introduces-state-border-defense-act",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6074-2023",
+      "act": "sponsor",
+      "note": "Introduced the State Border Defense Act (H.R. 6074), letting states enforce federal immigration law and build barriers on federal land or in waters along the southern border. It does not address asylum terms directly.",
+      "subjects": [
+        "border wall and barriers",
+        "state enforcement of immigration law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:43.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bf568826dbb7daf12fb86ab6ef1e34f574eeb185db63a7ca3ecb284c51125023",
+      "kind": "own-words",
+      "url": "https://burlison.house.gov/media/press-releases/rep-burlison-introduces-state-border-defense-act",
+      "date": "2023-10-27",
+      "date_precision": "day",
+      "passage": "Instead of enforcing the law and securing our border, they have implemented catch and release policies that are encouraging illegal immigration and putting our national security at risk.",
+      "note": "From his press release on the State Border Defense Act; criticizes releasing people from custody at the border. It does not mention asylum by name.",
+      "subjects": [
+        "catch and release",
+        "border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:43.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0d4707657ff8c03860831bb2317f8be861092138ed0a68fbbb569e28f8a74d04",
+      "kind": "own-words",
+      "url": "https://burlison.house.gov/media/press-releases/rep-burlison-files-amendments-department-homeland-security-and-state-and",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "My amendments for DHS aim to combat these disastrous policies by restricting funds for programs that undermine our immigration laws.",
+      "note": "From his release on amendments to the FY2025 homeland security spending bill; the amendments would bar funds for work permits for people in the country illegally and for the parole program for Cubans, Haitians, Nicaraguans and Venezuelans. It does not address asylum applications.",
+      "subjects": [
+        "parole programs",
+        "work permits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:43.990Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims at the border",
+        "border barriers and state enforcement",
+        "parole programs"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor tribute to a colleague; mentions securing the border in passing only, nothing on asylum)",
+        "search 1 '\"Eric Burlison\" asylum': returned only unrelated pages on psychiatric asylums and general asylum news; nothing on him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: general program pages only, none naming him",
+        "search 3 Title 42 border: congressional record and other members' pages, none naming him",
+        "search 4 border bill asylum 2024: led to his State Border Defense Act release, his June 2024 appropriations amendments release and a roll call page",
+        "search 5 immigration issues border: led to his State Border Defense Act release and a January 2026 caucus letter release on immigration enforcement",
+        "search 6 site:burlison.house.gov asylum border: the site filter returned no pages from his site; read his own press release pages directly instead",
+        "his official site: read three press releases (Oct 2023, June 2024, Jan 2026); none address who may ask for asylum",
+        "House Clerk roll call 209 of 2023 (H.R. 2 passage), read for his vote",
+        "congress.gov: not opened; sponsorship taken from his own release and the on-file list",
+        "Ballotpedia: not reviewed (allowance used on his own pages and the Clerk record)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:40:43.990Z",
+      "by": "source-collector"
+    },
     {
       "topic_key": "2020-election",
       "season": 3,
