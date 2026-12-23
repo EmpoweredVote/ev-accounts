@@ -2200,6 +2200,46 @@
         "fetched_at": "2026-12-22T23:50:45.259Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "69a68006163908d71f3cebe3470d1816c7b3847d00fe3aaf84b6f3aa9f15a3db",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Nowhere in this bill is it banning any books. Nowhere.",
+      "note": "Same floor speech: says H.R. 5 does not ban books.",
+      "subjects": [
+        "says the parents' rights bill bans no books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7ec17050e07b99b7ec732377e1e7be518670224f24b524b19321c632cfc0f0c0",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "Mr. Speaker, I ask parents if this is something they want their children to read? Is this something that encourages academics and allows that child to compete in the 21st century? Is this a book that promotes what their child needs to know? It is sad that this bill is even needed, but it is estimated that between kindergarten and the 12th grade, a student will spend over 15,000 hours at school. That is 15,000 hours when parents are trusting other people to do what is in the best interest of their child. It is good that America's parents are taking a stand now. They are pushing back on these kinds of books that I don't think they are going to mention.",
+      "note": "House floor speech on H.R. 5, after naming several books he called sexually explicit.",
+      "subjects": [
+        "parents and explicit books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.267Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2222,6 +2262,23 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.259Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Ralph Norman governor campaign 2026 school library books explicit \"Norman said\"",
+        "blocked: https://norman.house.gov/search/?q=school+library",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1337.htm",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book"
+      ],
+      "found": 2,
+      "at": "2026-12-23T07:37:20.267Z",
+      "by": "source-collector"
     }
   ]
 }

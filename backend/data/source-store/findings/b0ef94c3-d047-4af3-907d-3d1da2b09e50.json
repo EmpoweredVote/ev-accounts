@@ -1381,6 +1381,27 @@
         "fetched_at": "2026-12-23T03:26:29.062Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1cb6e87c911471dbc69fc874402c6e16c2d4cb7427e430347a9bc3f332f1aa83",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "passage": "It is not an attempt to have Congress dictate the curriculum or determine the books in the library. Instead, this bill aims to bring more transparency and accountability to education, allowing parents to be informed and, when they have questions and concerns, to lawfully bring them to their local school boards.",
+      "note": "Her floor speech on H.R. 5, the Parents Bill of Rights Act (Congressional Record).",
+      "subjects": [
+        "who decides which books are in school libraries",
+        "parents taking concerns to local school boards"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.266Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1476,6 +1497,30 @@
       ],
       "found": 2,
       "at": "2026-12-23T03:26:29.062Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Julia Letlow \"school library\" books statement explicit",
+        "web search: \"Letlow\" library books children parents Louisiana congresswoman said \"books\" school library Senate campaign 2026",
+        "web search: Letlow Parents Bill of Rights \"Letlow said\" library books parents right to know school library",
+        "official site: https://letlow.house.gov/media/press-releases/congresswoman-letlow-announces-parents-bill-rights-act, nothing on library books",
+        "description only, no quotation: https://letlow.house.gov/media/in-the-news/julia-letlows-parents-bill-rights-clears-us-house",
+        "blocked: https://letlow.house.gov/search?search_api_fulltext=library",
+        "campaign site https://juliaforlouisiana.com/ returned no readable text",
+        "blocked: https://www.dailysignal.com/2023/11/08/parents-bill-of-rights-is-common-sense-rep-julia-letlow-says/",
+        "blocked: https://lailluminator.com/2023/03/24/gop-bill-establishing-a-federal-parental-bill-of-rights-passed-in-u-s-house/ (robots.txt)",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2023-03-23/html/CREC-2023-03-23-pt1-PgH1348.htm",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book"
+      ],
+      "found": 1,
+      "at": "2026-12-23T07:37:20.266Z",
       "by": "source-collector"
     }
   ]

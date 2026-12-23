@@ -1525,6 +1525,27 @@
         "fetched_at": "2026-12-23T03:26:29.068Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ccbf682c408567a6229b1fda8e102849cb07f32f371d5ac63d87be013eb6e11f",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg55904/html/CHRG-118hhrg55904.htm",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "I am very proud of the engagement of parents who now recognize that rot and filth is being pushed on innocence of vulnerable children. There is a reason why the two words, too young, are never spoken by those who have no respect for parents, their children, or the family unit defined by God to raise and protect them. Last year, Utah passed H.B. 374, a bill that prohibits child access to pornography in our school systems, because in Utah we get it right. We care more about our kids than our ideology. Bills have been passed to protect children from internet pornography at schools, but students need the same protection from books. Our Republican majority this year passed H.R. 5, the Parents Bill of Rights, that protects students, and ensures parents of their rights to know what books are in school libraries.",
+      "note": "His own remarks at the House Education and the Workforce subcommittee hearing on explicit content in school libraries (official transcript).",
+      "subjects": [
+        "pornographic or explicit books in school libraries",
+        "parents' right to know what books are in school libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T07:37:20.266Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1572,6 +1593,24 @@
       ],
       "found": 9,
       "at": "2026-12-23T03:26:29.068Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Burgess Owens book ban school libraries \"Owens said\" explicit books",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-118hhrg55904/html/CHRG-118hhrg55904.htm",
+        "official site: https://owens.house.gov/?s=library, nothing on school library books",
+        "blocked: https://owens.house.gov/search?q=school+library",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book"
+      ],
+      "found": 1,
+      "at": "2026-12-23T07:37:20.266Z",
       "by": "source-collector"
     }
   ]

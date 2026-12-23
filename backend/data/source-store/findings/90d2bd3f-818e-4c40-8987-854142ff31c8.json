@@ -289,6 +289,24 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.206Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Hegseth testimony DoDEA school library books removed \"I\" said hearing",
+        "web search: \"Hegseth said\" OR \"Hegseth wrote\" books school libraries military academies Houlahan hearing book removal quote",
+        "web search: Pete Hegseth \"books\" \"libraries\" DoD schools Hegseth interview OR speech \"our schools\" remove books quote 2025 2026",
+        "blocked: https://www.war.gov/robots.txt (403), official site not read",
+        "description only, no quotation: https://www.cbsnews.com/baltimore/news/naval-academy-books-hegseths-dei (search result, not opened)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:28:40.517Z",
+      "by": "source-collector"
     }
   ]
 }

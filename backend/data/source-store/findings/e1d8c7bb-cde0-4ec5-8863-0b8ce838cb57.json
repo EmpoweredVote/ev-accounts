@@ -1993,6 +1993,24 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.241Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "books in school libraries",
+        "book bans"
+      ],
+      "places": [
+        "web search: Rep. Mike Bost OR Claudia Tenney statement school library books explicit \"Bost said\"",
+        "web search: Claudia Tenney school library books statement book ban parents",
+        "official site: https://tenney.house.gov/media/press-releases/congresswoman-tenney-leads-charge-defend-and-strengthen-parents-rights-schools, nothing on the subject",
+        "blocked: https://tenney.house.gov/search?search_api_fulltext=library+books",
+        "Congressional Record debates of 23 and 24 March 2023 (H.R. 5) and the defense bills of July 2023, June 2024 and September 2025, scanned for the words library and book"
+      ],
+      "found": 0,
+      "at": "2026-12-23T07:37:20.266Z",
+      "by": "source-collector"
     }
   ]
 }
