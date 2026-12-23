@@ -668,6 +668,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
 | MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below) |
 | TX | robots-blocked bill pages | LegiScan lane (PR #1218) |
+| UT | roll-call pages barred by robots.txt since 2026-11-23 | LegiScan copies on disk for 2025 and 2026; the official journals for earlier years, through `official-records.json` (`official-lines.ts`, tools README) |
 | OH | the vote pages print a party letter by each name; the legislature's API lists member ids only | LegiScan lines (`state_legiscan.py … --session-start odd` for sponsor pages); HB 458's 2022-12-14 House vote is not in LegiScan |
 | US | House: the Clerk XML prints a party by each name; Senate: senate.gov blocks a fresh fetch | House: Clerk XML lines; Senate: LegiScan lines (`federal-votes.ts`, below) |
 
@@ -845,6 +846,9 @@ holds (each condition is in its docstring; exit 4 = a `batch-held` item, nothing
 **15. Approve the review rows.** After `auto_yes.py check batch-approve` holds, `approve-batch.ts <editor id> <batch>
 --auto <log> [--skip "Name"]…` resolves the pending rows, then a read-back. `approve-skip.txt` names every own-words
 seat (one full name per line) while the topic's blind check (section 8) has not passed; the check fails without it.
+🔴 At a level where the topic has no lever, a seat that rests on a sponsored bill is an own-words seat too, but the write
+labels it `record`. List those levels in topic-profile.json `own_words_levels` (e.g. `["federal"]`) before the first
+write, or the check does not see them.
 A row it leaves pending (skipped, sent back, refused, no verified source) is a `row-held` item.
 
 **16. Check that everyone is explained.** `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`.
@@ -1062,7 +1066,7 @@ A seat placed on own words alone keeps the `statement-evidence` hold until a bli
 the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a blind check").
 
 1. **Draw the sample.** List the topic's own-words-only seats: codes with outcome `seated` and
-   `evidence_basis: own-words`. Hash a seed and record it in `stage5/blind-check/seed.txt` before you draw, as in
+   `evidence_basis: own-words`, and every seat at a level in the profile's `own_words_levels`. Hash a seed and record it in `stage5/blind-check/seed.txt` before you draw, as in
    Stage 1. Then draw at least 30, or every one if there are fewer. Record the drawn ids in the same file.
 2. **Code blind.** Run separate blind validators: fresh subagents on the most capable model that never saw the
    codes. Each gets only:

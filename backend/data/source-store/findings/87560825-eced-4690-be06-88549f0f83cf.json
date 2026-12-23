@@ -810,6 +810,28 @@
           "sha256": "d8af96a46b186aa07aaf7e42c89d0c6e7e519eaa9c1e1de9e50ece68a99c4c30"
         }
       }
+    },
+    {
+      "id": "16c52e675ef014877ef4a2a6dc69549d2dbbbabe1bffb8957e354f2516bcbfdf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1062/text",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "Whereas repeated claims that the 2020 presidential election was rigged or marked by widespread, systemic fraud have been rejected by Federal law enforcement and intelligence agencies in the first Trump Administration, State election officials, courts, and independent fact-checking, and have no credible evidentiary basis;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 1062, 119th Congress: Denouncing statements by President Donald J. Trump that he may \"nationalize,\" commandeer, or otherwise assume direct control over elections.",
+      "note": "The measure they sponsored, dated 2026-02-12; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.272Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -932,6 +954,19 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.227Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.272Z",
+      "by": "signed-papers"
     }
   ]
 }

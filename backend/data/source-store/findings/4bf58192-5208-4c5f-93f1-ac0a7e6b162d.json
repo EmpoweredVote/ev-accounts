@@ -2247,6 +2247,28 @@
         "fetched_at": "2026-12-23T03:26:29.095Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f38b968a1778236f54ad1d7850f4aeb5f9d446a5a9008d7e499fe7326f9a5752",
+      "kind": "record",
+      "url": "https://loudermilk.house.gov/2020/11/10/georgias-gop-congressional-reps-demand-answers-about-alleged-voter-irregularities-u-s-representative-barry-loudermilk/",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "As Members and Members-Elect of the Georgia Congressional Delegation, we are deeply concerned by continued, serious allegations of voting irregularities in our state.",
+      "act": "signed",
+      "motion": "Signed: Georgia Congressional Delegation letter to Secretary of State Raffensperger (excerpt only)",
+      "note": "Signed paper, dated 2020-11-10; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.221Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2337,6 +2359,19 @@
       "found": 8,
       "at": "2026-12-23T03:26:29.095Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.221Z",
+      "by": "signed-papers"
     }
   ]
 }

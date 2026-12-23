@@ -890,6 +890,28 @@
         "fetched_at": "2026-11-05T22:14:40.050Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cbb2331862593ccd4b61db07edaf1a914a84a2b9adcf9f0ab296250c12c5ffcd",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2025-2026/resolutionintroduced/House/pdf/2026-HIR-0325.pdf",
+      "date": "2026-05-21",
+      "date_precision": "day",
+      "passage": "Whereas, Among the potential recipients of such support are individuals affiliated with extremist organizations including the Oath Keepers and Proud Boys, whose members participated in efforts to disrupt the peaceful transfer of power following the free and fair presidential election in 2020;",
+      "act": "sponsor",
+      "motion": "Sponsor of MI HR325 (2026): A resolution urging President Trump, the Internal Revenue Service, and all parties to the settlement agreement creating the “Anti-Weaponization Fund” to rescind the agreement.",
+      "note": "The measure they sponsored, dated 2026-05-21; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.232Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -957,6 +979,19 @@
       "found": 6,
       "at": "2026-11-05T22:14:40.050Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.232Z",
+      "by": "signed-papers"
     }
   ]
 }

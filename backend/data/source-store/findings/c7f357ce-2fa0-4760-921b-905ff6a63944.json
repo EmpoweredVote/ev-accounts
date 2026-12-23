@@ -1320,6 +1320,50 @@
         "fetched_at": "2026-12-22T23:50:45.242Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9ebeef29020d54cbaf701c807d76ffdbcad061245bce2d072f5f7ffc8a51550e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1244/text",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "passage": "Whereas the upside-down flag is a widely understood symbol of the so-called Stop the Steal effort which falsely and without evidence espoused that the 2020 Presidential election was stolen and that former President Donald J. Trump, not President Joe Biden, was actually elected as President of the United States;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 1244, 118th Congress: Censuring Associate Justice Samuel Alito, Jr., for knowingly violating the Federal recusal statute and binding ethics standards.",
+      "note": "The measure they sponsored, dated 2024-05-21; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.271Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "16c52e675ef014877ef4a2a6dc69549d2dbbbabe1bffb8957e354f2516bcbfdf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1062/text",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "Whereas repeated claims that the 2020 presidential election was rigged or marked by widespread, systemic fraud have been rejected by Federal law enforcement and intelligence agencies in the first Trump Administration, State election officials, courts, and independent fact-checking, and have no credible evidentiary basis;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 1062, 119th Congress: Denouncing statements by President Donald J. Trump that he may \"nationalize,\" commandeer, or otherwise assume direct control over elections.",
+      "note": "The measure they sponsored, dated 2026-02-12; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.271Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1373,6 +1417,19 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.242Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.271Z",
+      "by": "signed-papers"
     }
   ]
 }

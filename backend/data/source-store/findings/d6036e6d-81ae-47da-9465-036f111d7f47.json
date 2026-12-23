@@ -762,6 +762,28 @@
           "sha256": "33402b8273846f9ac8459fbfca2e415b2a73429235b3a3de9447b30d8cc21d90"
         }
       }
+    },
+    {
+      "id": "f39c612e8b81097f228a1d8523e7e1bcac63995826ed55cd48adb4dbf3f0d8dc",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163469/20201210202722129_22O155%20Amici%20Brief%20GA%20State%20Sem%20%20Willian%20Ligon%20et%20al.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "These unapproved modifications of the Election Code likely resulted in irregularities sufficient to change the outcome of Georgia's recent Presidential Election.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Amici Curiae Brief of William Ligon, Greg Dolezal, Brandon Beach, Burt Jones, et al. (Georgia legislators)",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: The unauthorized modifications of Georgia law, coupled with the lax enforcement of the Georgia Election Code, likely resulted in tens of thousands of illegal votes, which probably altered the Presidential Election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.225Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -834,6 +856,19 @@
       "found": 2,
       "at": "2026-11-12T01:42:02.108Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.225Z",
+      "by": "signed-papers"
     }
   ]
 }

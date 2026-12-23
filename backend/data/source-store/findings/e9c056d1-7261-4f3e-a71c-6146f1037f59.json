@@ -449,6 +449,28 @@
           "sha256": "b9563cc51597bf555bcb6aea6573de14b8249e53053cded99bbf068b3a7e2a5c"
         }
       }
+    },
+    {
+      "id": "1accd3b21957868b829a765444efab608b99aa5f72b6367e727f11f52ac15550",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163603/20201211152108731_Senate%20D%20Caucus%20Amicus%2012.11.20%20final_Texas%20v.%20Pennsylvania%20et%20al.pdf",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "Now, at the last possible moment, comes the State of Texas with a claim that outstrips the usual and customary false bravado of that state—to wit—undoing the lawful election and certification of the vote of four states of this Union— Pennsylvania, Georgia, Michigan and Wisconsin.",
+      "act": "signed",
+      "motion": "Signed: Motion and Amicus Brief of Members of the Caucus of the Senate of Pennsylvania in Support of Defendants",
+      "note": "Signed paper, dated 2020-12-11; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.248Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -504,6 +526,19 @@
       "found": 1,
       "at": "2026-10-28T22:51:16.464Z",
       "by": "identity-pa-2026-10-28b"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.248Z",
+      "by": "signed-papers"
     }
   ]
 }

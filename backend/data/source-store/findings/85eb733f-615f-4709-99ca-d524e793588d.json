@@ -863,6 +863,26 @@
           "sha256": "39b5be38400e63c01a75cb5cba7637b88dd7be0846babadee816d28cbeb18654"
         }
       }
+    },
+    {
+      "id": "2967f96f72481a23adec3d29ffc36f397ef343e046ebc643f9b2a77bf6a2881f",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2024/10/17/utah-house-district-35-rosalba/",
+      "date": "2024-10-17",
+      "date_precision": "day",
+      "passage": "Utah should absolutely pursue and invest in renewables like solar and wind to reduce our carbon footprint and ensure sustainability in the future.",
+      "note": "Newspaper candidate questionnaire, 2024. The question was whether Utah should look for sources that depend less on fossil fuels. Says nothing on drilling or mining.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "head session (old sources, ut-01)",
+        "fetched_at": "2026-12-23T03:43:36.284Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -941,6 +961,19 @@
       "found": 0,
       "at": "2026-12-22T22:26:55.212Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "sources of the earlier season's answer, read again for this question: https://www.sltrib.com/news/politics/2024/10/17/utah-house-district-35-rosalba/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T03:43:36.284Z",
+      "by": "head session (old sources, ut-01)"
     }
   ]
 }

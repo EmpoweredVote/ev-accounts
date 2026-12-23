@@ -44,6 +44,7 @@
     "label_strips": []
   },
   "quirks": [
+    "From 2026-11-23 le.utah.gov's robots.txt bars /DynaBill/svotes.jsp (the roll-call pages) to every crawler, and floor and committee archives: never fetch them, by any tool. The bill pages, bill texts and the daily House and Senate journals (/~<year>/journal/h0045.pdf; index /asp/schedule/journal.asp?Session=<year>GS) stay open, and the journals print each roll call by name. Cite a journal through the batch's official-records.json (stage5/official-lines.ts); 2025 and 2026 votes are in the LegiScan copies UT-2137 and UT-2214 on disk.",
     "le.utah.gov asks every crawler to wait 10 seconds between requests (robots.txt Crawl-delay), and answers 429 Too Many Requests when asked faster. The roll-call reader waits by itself. Two hundred roll-call pages take about 35 minutes, in the line step and again in the verifier.",
     "Open States files a Utah vote under the bill's chamber, not the chamber that voted. The converter takes the chamber from the roll-call address. Do not trust the chamber on an Open States row.",
     "A conference report's vote is worded \"House Conference Committee - Final Passage\": it is the chamber's floor vote, and step 7 maps it.",

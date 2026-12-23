@@ -170,6 +170,27 @@ def state_legiscan_pairs_only_one_roll_call(t):
 
 
 @check
+def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
+    """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
+    a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly
+    one with the tally, and its motion is the same. Any other vote a day off stays unmapped."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [f'https://off.gov/hb{i}' for i in range(1, 6)]}], ncols=5)
+    os.makedirs(f'{t}/f')
+    v = lambda i, by, mo='Senate Senate/ passed 2nd reading': {'kind': 'record', 'url': f'https://off.gov/hb{i}', 'act': 'yea', 'instrument_id': f'XX-HB-{i}-2025', 'chamber': 'S', 'date': '2025-03-05', 'note': 'tally 28-1', 'motion': mo, 'provenance': {'fetched_by': by}}
+    OS = 'Open States bulk data (sponsors, votes)'
+    json.dump({'findings': [v(1, OS), v(2, 'source-collector'), v(3, OS), v(4, OS, 'Senate Senate/ passed 3rd reading'), v(5, OS)]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, i, d='2025-03-04': {'roll_call_id': rc, 'date': d, 'desc': 'Senate/ passed 2nd reading', 'bill_url': f'https://legiscan.com/XX/bill/HB{i}/2025'}
+    hits = {1: [h(11, 1)], 2: [h(21, 2)], 3: [h(31, 3), h(32, 3)], 4: [h(41, 4)], 5: [h(51, 5, '2025-03-06')]}
+    os.makedirs(f'{B}/legiscan', exist_ok=True)
+    json.dump([{'url': f'XX-HB-{i}-2025|S|2025-03-05|28-1', 'hits': x} for i, x in hits.items()], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    out = run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp').stdout
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == ['https://legiscan.com/XX/rollcall/HB1/id/11'], got
+    assert 'stored one day late' in out, out
+    assert sorted(u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))) == [f'XX-HB-{i}-2025' for i in (2, 3, 4, 5)]
+
+
+@check
 def state_legiscan_places_a_conference_report_and_names_bills_as_the_datasets_do(t):
     """A vote on a conference report is a floor vote however the motion words it; a real committee vote is still left
     out, and says so. With the datasets on disk, a sponsorship's LegiScan page takes LegiScan's own bill number and
@@ -496,6 +517,29 @@ def archive_fallback_when_live_page_is_refused(t):
     assert m.live_failed(b'200', 'too short'), 'a body under 500 characters must fall back'
     assert not m.live_failed(b'200', real), 'a real 200 page must be kept'
     assert not m.live_failed(b'200', real + ' access denied ' + real), 'a marker in a long page is not a challenge'
+
+
+@check
+def evidence_cites_only_this_topics_roll_calls(t):
+    """build_evidence.py cited every stored House roll call of a seated person, whatever its topic: 173 rows of the
+    2020-election federal batch got voting-rights votes as sources (2026-12-22). Only this topic's votes are cited."""
+    import hashlib as _h
+    B = f'{t}/b'; os.makedirs(f'{B}/pages'); os.makedirs(f'{t}/store/findings'); os.makedirs(f'{t}/store/instruments/us')
+    json.dump([{'politician_id': 'p1', 'full_name': 'Ann Poe'}], open(f'{B}/politicians.json', 'w'))
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\np1\tAnn Poe\tfederal\tIL\n')
+    fs = []
+    for n, topic in ((1, 'tp'), (2, 'other')):
+        u = f'https://clerk.house.gov/evs/2025/roll{n}.xml'
+        json.dump({'urls': [u], 'votes': [{'members': [{'politician_id': 'p1', 'name': 'Poe'}]}]}, open(f'{t}/store/instruments/us/US-HB{n}-2025.json', 'w'))
+        fs.append({'id': f'f{n}', 'kind': 'record', 'act': 'yea', 'instrument_id': f'US-HB{n}-2025', 'url': u, 'topic_keys': [topic]})
+        open(f'{B}/pages/{_h.sha1(u.encode()).hexdigest()}.xml', 'w').write(f'<rollcall-num>{n}</rollcall-num><legis-num>H R {n}</legis-num><vote-question>On Passage</vote-question>'
+            '<recorded-vote><legislator name-id="P1" state="IL">Poe</legislator><vote>Yea</vote></recorded-vote>')
+    json.dump({'politician_id': 'p1', 'findings': fs}, open(f'{t}/store/findings/p1.json', 'w'))
+    write_csv(f'{B}/research.csv', [{'full_name': 'Ann Poe', 'topic_key': 'tp', 'value': '1', 'reasoning': 'Voted for it.', 'evidence_type': 'record', 'blank_reason': '', 'source_url_1': ''}])
+    run('build_evidence.py', B, f'{t}/r.tsv', f'{t}/store/findings')
+    out = open(f'{B}/research.csv').read()
+    assert 'roll1.xml' in out, 'this topic\'s own roll call must be cited: ' + out
+    assert 'roll2.xml' not in out, 'another topic\'s roll call must not be cited: ' + out
 
 
 @check
@@ -10867,6 +10911,33 @@ def auto_yes_batch_approve_holds_with_own_words_seats_named_to_skip(t):
     assert ay_log(B, 'batch-approve')['files']['approve-skip.txt'] != 'absent'
     open(f'{B}/approve-skip.txt', 'w').write('Ann A\n')
     p = ay('batch-approve', B, env=env); assert p.returncode == 1 and 'Bo B' in p.stdout, p.stdout
+
+
+@check
+def auto_yes_holds_a_record_seat_at_an_own_words_level(t):
+    """A federal sponsor's seat is written as `record` (it cites a bill), but on a topic Congress has no lever on it is
+    an own-words seat: 142 of 144 federal seats on education-library-books would have passed the hold (2026-12-23).
+    The profile's own_words_levels holds them; a level or a name the roster lacks gives no verdict."""
+    B, env = ay_batch(t); S = f'{t}/s3-prep-tp/stage5'
+    open(f'{t}/own-words.md', 'w').write('---\nid: stage5.own-words-hold\nstatus: active\n---\n- **Ruling:** hold.\n')
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    roster = lambda *rows: open(f'{S}/roster.tsv', 'w').write('politician_id\tfull_name\tlevel\n' + ''.join('\t'.join(r) + '\n' for r in rows))
+    prof = lambda v: json.dump({'topic_key': 'tp', **v}, open(f'{S}/topic-profile.json', 'w'))
+    go = lambda: ay('batch-approve', B, env=env)
+    full = (('a', 'Ann A', 'federal'), ('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    roster(*full); prof({})
+    assert ',record' in open(f'{B}/research.csv').read()
+    p = go(); assert p.returncode == 0, 'no own_words_levels: a record seat is not held: ' + p.stdout
+    prof({'own_words_levels': ['federal']})
+    p = go(); assert p.returncode == 1 and 'Ann A' in p.stdout and 'Cy C' not in p.stdout, p.stdout
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\nAnn A\n')
+    p = go(); assert p.returncode == 0, p.stdout
+    files = ay_log(B, 'batch-approve')['files']
+    assert '../../topic-profile.json' in files and '../../roster.tsv' in files, 'the log goes stale when the levels or the roster change'
+    prof({'own_words_levels': ['fedral']}); p = go(); assert p.returncode == 2 and 'NO VERDICT' in p.stdout and 'fedral' in p.stdout, p.stdout
+    prof({'own_words_levels': 'federal'}); p = go(); assert p.returncode == 2 and 'not a list' in p.stdout, p.stdout
+    prof({'own_words_levels': ['federal']}); roster(('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    p = go(); assert p.returncode == 2 and 'level is unknown' in p.stdout, p.stdout
 
 
 @check

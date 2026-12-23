@@ -28,7 +28,7 @@ legiscan-rollcalls.ts matches a vote to every session whose span covers its year
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir; _args.py sits beside this file
 from _args import opt, positional
 from _onfile import newest_roll_call
-import csv, glob, json, re
+import csv, datetime, glob, json, re
 USAGE = 'state_legiscan.py plan|pairs <batch dir> <findings dir> --state XX --host <host>[,<host>] [--topic <key>] [--bill-pad N] [--year-shift N] [--session-start odd]'
 mode, B, F = positional(3, USAGE)
 if mode not in ('plan', 'pairs'): raise SystemExit('usage: ' + USAGE)
@@ -376,6 +376,7 @@ if mode == 'plan':
 else:
     hits = {h['url']: h for h in json.load(open(f'{B}/legiscan/rollcall-hits.json'))}
     rmap, needs, unmapped, pairs, own_page, text_lines, text_why = {}, {}, [], [], [], [], []
+    late = set()
     for r, f, u in acts():
         n, act, ins = r['full_name'], (f.get('act') or '').lower(), f.get('instrument_id') or ''
         if act in VOTE:
@@ -383,6 +384,14 @@ else:
             if committee(f.get('motion')): unmapped.append([n, u, ins, f"{act}: a committee vote ({(f.get('motion') or '')[:60]})"]); continue
             if not k: unmapped.append([n, u, ins, f'{act}: the finding lacks a bill id, chamber, tally or date']); continue
             hs = [h for h in hits.get(kid(k), {}).get('hits', []) if h['date'] == k['date']]
+            if not hs and 'open states' in ((f.get('provenance') or {}).get('fetched_by') or '').lower():
+                # Open States stores UTC: an evening vote is filed a day late (ut-01: HB 437 and SB 254, 2026). The day
+                # before counts only with one roll call of this tally whose motion is the same; never a guess.
+                eve = (datetime.date.fromisoformat(k['date']) - datetime.timedelta(days=1)).isoformat()
+                words = lambda s: re.sub(r'^((house|senate|assembly) )+', '', ' '.join(re.sub(r'[^a-z0-9]+', ' ', (s or '').lower()).split()))
+                early = [h for h in hits.get(kid(k), {}).get('hits', []) if h['date'] == eve]
+                if len(early) == 1 and words(early[0].get('desc')) and words(early[0].get('desc')) == words(f.get('motion')):
+                    hs = early; late.add(f"{kid(k)}: stored one day late; the roll call is {eve}")
             # A special session reuses the regular session's bill numbers: keep only the hits from the matching
             # session (LegiScan's special-session bill URL ends /X<n>; a regular one ends with the year).
             # An Open States hit has no LegiScan URL; it says itself whether its session is a special one.
@@ -449,6 +458,7 @@ else:
     json.dump(text_why, open(f'{B}/legiscan/sponsor-text-no-line.json', 'w'), indent=1)
     if text_lines or text_why: print('sponsorships cited on the introduced text', len({(x['full_name'], x['source_url']) for x in text_lines}), 'with no line', len(text_why))
     w = csv.writer(open(f'{B}/legiscan/pairs.csv', 'w', newline='')); w.writerow(['full_name', 'last_name', 'topic_key', 'source_url']); w.writerows(pairs)
+    for x in sorted(late): print('  late date:', x)
     print('people', len(needs), 'pairs', len(pairs), 'unmapped', len(unmapped), 'roll calls', len(rmap),
           *(['· sponsorships left on the official page (Open States bills, no LegiScan page)', len(own_page)] if own_page else []))
     by_why = {}

@@ -264,7 +264,9 @@ export function filterRulings(md: string, unit: string): FilteredRulings {
 // ---------- collapsed record (round three, adjustment 2) ----------
 
 /** One row of the state's bill table (`bill_table.py`): what a Yes on the bill supports. */
-export interface BillTableRow { rung: number | null; deciding_words?: string; why?: string; flag?: string; opus?: string }
+export interface BillTableRow { rung: number | null; deciding_words?: string; why?: string; flag?: string; opus?: string; per_vote?: PerVoteNote }
+/** Set when some act on the bill was on another text than the row's (stage5RecordRule.ts `RuleBillRow.per_vote`). */
+export interface PerVoteNote { rungs: (number | null)[]; note?: string; votes?: { date: string; chamber: string; tally?: string; rung: number | null }[] }
 
 /** A roll call the pre-fill wrote in its fixed sentence: `[finding id, date, body, tally, gate]`. */
 export type VoteRef = [id: string, date: string, body: string, tally: string, gate: string];
@@ -281,6 +283,7 @@ export interface CollapsedBill {
   rung?: number | null;
   deciding_words?: string;
   why?: string;
+  per_vote?: PerVoteNote;
   /** The URL the bill's record findings share. */
   url?: string;
   /** `date|body` → the roll call's motion text. */
@@ -307,7 +310,8 @@ export interface CollapsedBatch extends Omit<CompactBatch, 'bills' | 'people'> {
 const COLLAPSED_ABOUT = 'One file per coder batch. "record" holds each person\'s plain roll calls and sponsorships, one line '
   + 'per bill and act: a vote is [finding id, date, chamber, tally yes–no, census gate (none = no gate)]; a sponsorship is '
   + '[finding id, date, role]. Nothing else was said about those acts. "rung" on a line, and "rung", "deciding_words" and '
-  + '"why" in "bills", are the state bill table\'s reading of a Yes on that bill (null = no rung); "motions" gives each roll '
+  + '"why" in "bills", are the state bill table\'s reading of a Yes on that bill (null = no rung); "per_vote" on a bill '
+  + 'says which acts were on another text, and at which rung: it wins over "rung" for those acts; "motions" gives each roll '
   + 'call\'s motion by date and chamber. "findings" holds everything else word for word: the person\'s own words, and any '
   + 'record whose note says more than the plain facts (read those notes: doubts are flagged there). Cite any act by its '
   + 'finding id.';
@@ -388,7 +392,7 @@ export function collapseBatch(
     const row = table[id];
     const o: CollapsedBill = { subjects: b.subjects };
     if (b.file) o.file = b.file;
-    if (row) { o.rung = row.rung; if (row.deciding_words) o.deciding_words = row.deciding_words; if (row.why) o.why = row.why; }
+    if (row) { o.rung = row.rung; if (row.deciding_words) o.deciding_words = row.deciding_words; if (row.why) o.why = row.why; if (row.per_vote) o.per_vote = row.per_vote; }
     const url = mostCommonText(mine.map((f) => f.url));
     if (url !== undefined) o.url = url;
     const motions = new Map<string, string[]>();

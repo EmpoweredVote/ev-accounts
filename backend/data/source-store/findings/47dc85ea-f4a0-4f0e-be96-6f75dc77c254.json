@@ -522,6 +522,28 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "1fbf6771d6a6e2b751fae5a61e06eb4956aba3650a7b897095280b5dd8086776",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/Display/SiteFiles/1/2020/120420CongressElection2020B.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "§15, empowers Congress to reject electoral votes that are not 'regularly given' or 'lawfully certified.' The aforementioned conduct has undermined the lawful certification of Pennsylvania's delegation to the Electoral College.",
+      "act": "signed",
+      "motion": "Signed: Letter from members of the Pennsylvania General Assembly to Pennsylvania's Congressional Delegation, Re: 2020 Election Review",
+      "note": "Signed paper, dated 2020-12-04; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.244Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -639,6 +661,19 @@
       "found": 2,
       "at": "2026-10-30T20:56:35.739Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.244Z",
+      "by": "signed-papers"
     }
   ]
 }

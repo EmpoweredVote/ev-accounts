@@ -1720,6 +1720,28 @@
         "fetched_at": "2026-12-23T03:26:29.042Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c03129cde04e2ef2cf9f413a5b2c6180b70a8a758c49e5e6489a30eed622910c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-resolution/1256/text",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "(1) supports President Trump's efforts to ensure that every legal vote is counted in the November 2020 Presidential election;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 1256, 116th Congress: Supporting President Trump's efforts to ensure that every legal vote is counted in the November 2020 Presidential election and to investigate and bring to justice those who perpetrate election fraud.",
+      "note": "The measure they sponsored, dated 2020-12-10; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.254Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1758,6 +1780,19 @@
       "found": 5,
       "at": "2026-12-23T03:26:29.042Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.254Z",
+      "by": "signed-papers"
     }
   ]
 }

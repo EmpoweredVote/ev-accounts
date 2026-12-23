@@ -664,6 +664,50 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "ed1149585ff8e86770a684c9bb5a67fde4eeeffc40b0d4715a8e691eeb221135",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163378/20201210144150193_22O155%20Amicus%20Brief.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Both the decision of the Supreme Court of Pennsylvania and the directive of the Secretary of the Commonwealth violated the prerogative of the state legislature to make election policy as prescribed under the United States Constitution.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief for Members of the Pennsylvania General Assembly as Amicus Curiae",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: A resolution of this case will resolve concerns regarding the results of the most recent elections and avoid future claims that may continue to plague elections in Pennsylvania.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.241Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2a7bcd294341e8f2bc31c79b2c8a99b0532e5f80539e9b75d67186fa08322708",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2021/0/HR0007/PN0015",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "(3) Declare the November 3, 2020, election process for appointing electors of President and Vice President for the Commonwealth of Pennsylvania as neither equal nor uniform, but instead as unlawful, void ab initio and the results thereof invalid.",
+      "act": "sponsor",
+      "motion": "Sponsor of PA HR7 (2021): A Resolution declaring, in response to significant activities contravening the Pennsylvania Election Code, that the November 3, 2020, Pennsylvania General Election to appoint electors of President and Vice President is unlawful, void ab initio and invalid, and that the Commonwealth of Pennsylvania has failed to appoint electors of President and Vice President on the day prescribed by law; and exercising the plenary power of the General Assembly, under the Constitution of the United States, to appoint electors of President and Vice President.",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. It also says: WHEREAS, There are significant outstanding issues regarding the public's ability to confirm the returns as certified regarding electors of President and Vice President; The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.241Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -785,6 +829,19 @@
       "found": 5,
       "at": "2026-10-30T22:28:26.850Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.241Z",
+      "by": "signed-papers"
     }
   ]
 }

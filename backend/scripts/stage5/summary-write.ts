@@ -28,6 +28,8 @@
  * doesnt-fit person whose outcome the database records for this season and who has no answer for the topic in any
  * season: for them it INSERTs the blank answer (value 0) and the context row with the checked summary, needs
  * `--editor-id`, and records each pair first in `created-rows.jsonl` (ruling 2026-12-01). A summary never creates a seat.
+ * A bare site root never replaces the row's own precise link to that site, and a write that would leave a row with
+ * only bare roots is refused (lib/bareSource.ts; CI's PRIMARY_SITE_NO_PATH went red twice for one row).
  * Check-db (`--check-db`, no `--yes`): the same transaction and checks, then ROLLBACK; it writes no write-log file, but
  * like every run it writes the reports and appends any withheld summary to `one-person-cases.tsv`.
  * Withheld (spec 2026-12-11 section 6.4): when one Claude check passes a summary and the other fails it, and no other
@@ -50,6 +52,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { assertDraftSeason } from '../lib/stage5Write.js';
 import { checkAuto } from '../lib/autoYes.js';
+import { isBareRoot, keepPreciseSources, wouldBecomeBare } from '../lib/bareSource.js';
 import { shownSha256 } from '../lib/stage5QuoteCheck.js';
 import { resolveSeasonTarget } from '../lib/seasonTarget.js';
 import { SummaryCheckSchema, agreementRate, missingChecks, summaryVerdict, type SummaryCheck } from '../lib/stage5Summary.js';
@@ -360,15 +363,21 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
     if (pr.length !== 1) throw new Error(`season ${o.seasonId} pins topic "${o.topicKey}" ${pr.length} times, not once; nothing written`);
     const revisionId = pr[0].topic_revision_id as string;
 
-    const todo: { e: Evaluated; old: { reasoning: string | null; sources: string[] | null } }[] = [];
+    const todo: { e: Evaluated; sources: string[]; old: { reasoning: string | null; sources: string[] | null } }[] = [];
     const toCreate: Evaluated[] = [];
     for (const e of o.rows) {
       const pid = e.summary.politician_id;
       const { rows } = await q(
         'SELECT reasoning, sources FROM inform.politician_context WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3',
         [pid, topicId, o.seasonId]);
-      if (rows.length > 0) { todo.push({ e, old: rows[0] }); continue; }
       const refuse = (reason: string) => refused.push({ politician_id: pid, reason });
+      // A stored finding can carry a bare site root; never let it overwrite the precise link the row already has.
+      const sources = keepPreciseSources(e.summary.sources, rows[0]?.sources ?? null);
+      if (wouldBecomeBare(sources, rows[0]?.sources ?? null)) {
+        refuse(`every source is a bare site address (${sources.filter(isBareRoot).join(', ')}); cite the page or section that carries the words`);
+        continue;
+      }
+      if (rows.length > 0) { todo.push({ e, sources, old: rows[0] }); continue; }
       if (e.summary.code_outcome !== 'doesnt-fit') { refuse('no context row in the draft season (a summary never creates a seat)'); continue; }
       const { rows: or } = await q(
         'SELECT outcome FROM inform.topic_research_outcomes WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3',
@@ -392,12 +401,12 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
         topic_revision_id: revisionId, created: ['politician_answers', 'politician_context'],
       }) + '\n').join(''));
     }
-    for (const { e } of todo) {
+    for (const { e, sources } of todo) {
       const r = await q(
         `UPDATE inform.politician_context
             SET reasoning = $4, sources = $5::text[], summary_sha256 = $6, updated_at = now()
           WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3`,
-        [e.summary.politician_id, topicId, o.seasonId, e.summary.text, e.summary.sources, e.summary.sha256]);
+        [e.summary.politician_id, topicId, o.seasonId, e.summary.text, sources, e.summary.sha256]);
       if (r.rowCount !== 1) throw new Error(`UPDATE for ${e.summary.politician_id} changed ${r.rowCount ?? 0} rows; nothing written`);
       written.push(e.summary.politician_id);
     }

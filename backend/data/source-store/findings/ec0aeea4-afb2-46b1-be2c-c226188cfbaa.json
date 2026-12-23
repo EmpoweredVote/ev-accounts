@@ -1036,6 +1036,28 @@
         "fetched_at": "2026-12-22T23:50:45.236Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "aef4b127f0b24fe3e59e3a350ca252c88c6b8bfd9d9d02ba39692d442f2c4228",
+      "kind": "record",
+      "url": "https://www.collins.senate.gov/newsroom/bipartisan-group-senators-voters-have-spoken-congress-must-fulfill-responsibility",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "At this point, further attempts to cast doubt on the legitimacy of the 2020 Presidential election are contrary to the clearly expressed will of the American people and only serve to undermine Americans' confidence in the already determined election results.",
+      "act": "signed",
+      "motion": "Signed: Bipartisan group of senators: voters have spoken, Congress must fulfill responsibility",
+      "note": "Signed paper, dated 2021-01-03; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.253Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1112,6 +1134,19 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.236Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.253Z",
+      "by": "signed-papers"
     }
   ]
 }
