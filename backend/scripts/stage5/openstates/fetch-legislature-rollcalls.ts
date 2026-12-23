@@ -569,7 +569,8 @@ export function coReadBillVotes(body: string, session: string, bill: string): Bi
   for (let k = 1; k < parts.length; k += 3) {
     const chamber = parts[k];
     const n = Number(parts[k + 1]);
-    const rows = [...parts[k + 2].matchAll(/<tr class='mb-0' role="row">([\s\S]*?)<\/tr>/g)];
+    // the site dropped role="row" from its vote rows by 2026-12-23
+    const rows = [...parts[k + 2].matchAll(/<tr class='mb-0'(?: role="row")?>([\s\S]*?)<\/tr>/g)];
     if (rows.length !== n) throw new Error(`${tag}: ${chamber} prints ${n} votes and lists ${rows.length}`);
     for (const row of rows) {
       const cal = coTag(/data-label="Calendar">\s*<span>([^<]*)<\/span>/.exec(row[1])?.[1] ?? '');

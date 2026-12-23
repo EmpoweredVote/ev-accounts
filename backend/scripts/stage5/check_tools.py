@@ -170,6 +170,24 @@ def state_legiscan_pairs_only_one_roll_call(t):
 
 
 @check
+def state_legiscan_breaks_a_tie_when_the_chamber_stands_before_the_motion(t):
+    """LegiScan prints the chamber before the motion ("Senate adopts conference committee report", Texas SB 13 of 2025,
+    three 23-8 roll calls on one day) and the stored motion does not: the tie is still broken on the motion. A tie whose
+    motion fits none of them stays unmapped."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://off.gov/s1', 'https://off.gov/s2']}])
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    v = lambda i, mo: {'kind': 'record', 'url': f'https://off.gov/s{i}', 'act': 'yea', 'instrument_id': f'XX-SB-{i}-2025', 'chamber': 'S', 'date': '2025-05-31', 'note': 'tally 23-8', 'motion': mo}
+    json.dump({'findings': [v(1, 'adopts conference committee report'), v(2, 'Read 3rd time')]}, open(f'{t}/f/a.json', 'w'))
+    h = lambda rc, i, d: {'roll_call_id': rc, 'date': '2025-05-31', 'desc': d, 'bill_url': f'https://legiscan.com/XX/bill/SB{i}/2025'}
+    json.dump([{'url': f'XX-SB-{i}-2025|S|2025-05-31|23-8', 'hits': [h(10 * i + 1, i, 'Rules suspended'), h(10 * i + 2, i, 'Rules suspended again'), h(10 * i + 3, i, 'Senate adopts conference committee report')]} for i in (1, 2)],
+              open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == ['https://legiscan.com/XX/rollcall/SB1/id/13'], got
+    assert [u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json'))] == ['XX-SB-2-2025']
+
+
+@check
 def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
     a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly

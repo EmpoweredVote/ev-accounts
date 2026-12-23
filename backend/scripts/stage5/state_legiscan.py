@@ -419,7 +419,8 @@ else:
             hs = [h for h in hs if not ((h.get('openstates') or h.get('record')) and re.match(r'\w+ Committee or not placed\b', h.get('desc') or ''))]
             if len(hs) > 1:  # same day, same tally: break the tie on the motion text, then on identical duplicates
                 mo = re.sub(r'[^a-z0-9 ]', '', (f.get('motion') or '').lower()).strip()
-                by = [h for h in hs if mo and re.sub(r'[^a-z0-9 ]', '', (h.get('desc') or '').lower()).startswith(mo)]
+                # Texas: LegiScan prints the chamber before the motion ("Senate adopts conference committee report", 2025 SB 13)
+                by = [h for h in hs if mo and re.sub(r'^(?:house|senate) ', '', re.sub(r'[^a-z0-9 ]', '', (h.get('desc') or '').lower())).startswith(re.sub(r'^(?:house|senate) ', '', mo))]
                 if by: hs = by
                 rc = re.search(r'(?:Roll Call|RSN|RCS) ?#?\s*(\d+)', f.get('motion') or '', re.I)  # KY numbers roll calls RSN#/RCS# (ky-01)
                 if len(hs) > 1 and rc: hs = [h for h in hs if re.search(r'#\s*' + rc.group(1) + r'\b', h.get('desc') or '')] or hs

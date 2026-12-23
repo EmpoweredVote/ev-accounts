@@ -607,6 +607,13 @@ describe('the legislature\'s own vote list — Colorado', () => {
     expect(INDEX.CO.read(ksFixture('co-2019-hb19-1049-bill'), '2019A', 'HB 19-1049')).toMatchObject({ floor: [], motion: 0, committee: 2 });
   });
 
+  it('reads the vote rows as the site prints them since December 2026, with no role on the row', () => {
+    // 2026-12-23: SB25-063 "prints 3 votes and lists 0"
+    const now = CO_HB1177.replaceAll(`<tr class='mb-0' role="row">`, `<tr class='mb-0'>`);
+    expect(now).not.toBe(CO_HB1177);
+    expect(INDEX.CO.read(now, '2019A', 'HB 19-1177')).toEqual(INDEX.CO.read(CO_HB1177, '2019A', 'HB 19-1177'));
+  });
+
   it('knows a vote on the bill from a vote on a motion, and stops on an action it does not know', () => {
     for (const a of ['Third Reading|BILL', 'Senate Amendments|REPASS', 'House Amendments|CONCUR', 'Conference Committee Report|ADOPT CCR']) {
       expect(CO_FLOOR_ACTION.test(a)).toBe(true);
