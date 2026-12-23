@@ -1418,8 +1418,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     },
@@ -1438,8 +1438,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     },
@@ -1458,8 +1458,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     },
@@ -1480,8 +1480,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "39c22a6878b77c0f30b77c1c452e7171cf5e092c41dd9e5412e3f6b4158194cc",
+      "kind": "own-words",
+      "url": "https://shawlocal.com/news/election/2022/10/31/election-2022-lahood-haderlein-agree-2020-election-was-legitimate-but-disagree-on-extent-of-voter-fraud",
+      "date": "2022-10-31",
+      "date_precision": "day",
+      "passage": "“I’m a prosecutor. I believe in facts and evidence,” he said. “I have not seen facts and evidence to lead me to believe the election … did not turn out the way that it did.”",
+      "note": "More of the same source: LaHood quoted in Shaw Local (James T. Norman), 2022 campaign. He goes on to say he has not seen facts and evidence to lead him to believe the election did not turn out the way it did. The article's own paraphrase (not evidence) says he thinks illegal voting occurred but not enough to swing the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     }
@@ -1508,6 +1528,28 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.221Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Darin LaHood \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Darin LaHood January 6 2021 electoral votes statement objection",
+        "search: Darin LaHood \"2020 election\" interview OR debate",
+        "opened: https://lahood.house.gov/media-center/press-releases/rep-lahood-statement-electoral-college-vote-certification",
+        "opened: https://shawlocal.com/news/election/2022/10/31/election-2022-lahood-haderlein-agree-2020-election-was-legitimate-but-disagree-on-extent-of-voter-fraud",
+        "opened: https://www.wcbu.org/peoria-public-radio-news/2021-01-06/darin-lahood-votes-to-certify-bidens-electoral-college-win",
+        "opened: https://www.wcbu.org/peoria-public-radio-news/2020-12-09/lahood-trumps-legal-paths-narrowing-but-remaining-election-fraud-lawsuits-need-to-be-resolved",
+        "opened: https://new.patch.com/illinois/across-il/electoral-college-count-how-ils-congressional-delegation-voted",
+        "blocked: https://clerk.house.gov/evs/2021/roll010 (503)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.053Z",
+      "by": "source-collector"
     }
   ]
 }

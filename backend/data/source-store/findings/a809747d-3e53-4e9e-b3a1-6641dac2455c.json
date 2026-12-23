@@ -247,8 +247,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.043Z",
         "method": "webfetch"
       }
     },
@@ -267,8 +267,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.043Z",
         "method": "webfetch"
       }
     },
@@ -287,8 +287,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.043Z",
         "method": "webfetch"
       }
     },
@@ -307,8 +307,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.043Z",
         "method": "webfetch"
       }
     },
@@ -327,8 +327,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.043Z",
         "method": "webfetch"
       }
     },
@@ -347,8 +347,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c625c39e35b78bf8c0cbf81f2eacb4476ef309026076797f43f56f2edc6bea5b",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2024/oct/17/jd-vance/fact-check-here-is-how-we-know-vances-statement-th/",
+      "date": "2024-10-16",
+      "date_precision": "day",
+      "passage": "The question drew boos from the crowd before Vance responded: “On the election of 2020, I have answered this question directly a million times: No. I think there were serious problems in 2020. So, did Donald Trump lose the election? Not by the words that I would use, OK? I really couldn’t care less if you agree or disagree with me on this issue.”",
+      "note": "More of the same source: Vance at a Williamsport, Pa. event Oct 16 2024, answering whether Trump lost the election, after saying he thought there were serious problems in 2020. Quoted by PolitiFact.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.043Z",
         "method": "webfetch"
       }
     }
@@ -434,6 +454,27 @@
       "found": 6,
       "at": "2026-12-22T23:50:45.205Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"J.D. Vance\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: JD Vance 2022 Senate debate stolen 2020 election",
+        "(Jan 6 2021 search not separately run: Vance held no office on Jan 6 2021)",
+        "opened: https://www.nbcnews.com/politics/2024-election/jd-vance-stands-certifying-2020-election-voter-fraud-rcna161984",
+        "opened: https://abcnews.com/Politics/vance-trump-lose-2020-election/story?id=114872599",
+        "opened: https://www.nbcnews.com/politics/2024-election/damning-non-answer-vance-refuses-acknowledge-trump-lost-2020-election-rcna173569",
+        "opened: https://politifact.com/factchecks/2024/oct/17/jd-vance/fact-check-here-is-how-we-know-vances-statement-th/",
+        "blocked: https://www.npr.org/2024/10/02/nx-s1-5135984/vp-debate-vance-walz-trump-2020-election (timeout)",
+        "not opened: 2022 Ohio primary debate 'stolen' line and Cincinnati Enquirer interview (only seen in search snippets, so not saved)"
+      ],
+      "found": 7,
+      "at": "2026-12-23T03:26:29.043Z",
+      "by": "source-collector"
     }
   ]
 }

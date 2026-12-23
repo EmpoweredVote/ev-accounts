@@ -583,8 +583,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d4a557d1f075910be109e420ed36de750a82b6ae0b89c1391e12fd9723b982b2",
+      "kind": "own-words",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/schumer-floor-remarks-the-congress-will-dispense-with-objections-to-the-certified-results-of-the-election-and-joe-biden-will-be-sworn-in-as-president-on-january-20",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "The process has been followed fully, fairly. The results have been duly certified by the governors of the states, and they have been reviewed and confirmed by the courts, many times over.The result is that Joe Biden and Kamala Harris won the election by overwhelming margins in both the popular vote and electoral vote. The Biden-Harris ticket received more than 81 million votes – more than any ticket in American history. That was over 7 million votes more than Trump-Pence. The Biden-Harris ticket won the Electoral College 306 to 232, the very same total that President Trump called a “landslide” for himself then just four years ago.Since the election process, President Trump and his acolytes have lost more than 50 lawsuits falsely claiming fraud or other irregularities in the conduct of the 2020 election – including the unanimous decision by the Supreme Court to dismiss a lawsuit brought by the Attorney General of Texas and more than half of Republican Members of the House.",
+      "note": "More of the same source: Schumer's floor remarks, published by Senate party Dec 30, 2020. Also states the Biden-Harris ticket won the Electoral College 306 to 232 and that Congress will ratify the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     }
@@ -636,6 +656,22 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.269Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chuck Schumer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chuck Schumer January 6 2021 electoral votes statement objection",
+        "search: Chuck Schumer \"2020 election\" interview OR debate",
+        "opened: https://www.democrats.senate.gov/newsroom/press-releases/schumer-floor-remarks-the-congress-will-dispense-with-objections-to-the-certified-results-of-the-election-and-joe-biden-will-be-sworn-in-as-president-on-january-20"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.089Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1494,8 +1494,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.239Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
         "method": "webfetch"
       }
     },
@@ -1514,8 +1514,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.239Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
         "method": "webfetch"
       }
     },
@@ -1534,8 +1534,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.239Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7a131523f8364adbeaeb324f7978515f072484a3f8b15c33a91bbf7d4eff98fc",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-statement-gop-efforts-overturn-presidential-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“President Trump lost at the ballot box, he and his loyalists enablers lost more than 60 baseless lawsuits challenging the election, and today they will lose again.",
+      "note": "More of the same source: Her own House press release, Jan 6, 2021, saying she will vote to certify. Same release says 'President Trump lost at the ballot box' and that he 'lost more than 60 baseless lawsuits challenging the election'. Quotes are exact excerpts, not full sentences.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "439d941ed9ebe6237586d1367a1ccdbff91eab8b6d95ee1ec04953ac4810ff3a",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-statement-gop-efforts-overturn-presidential-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Today, I will walk into the chamber to uphold the will of the people and vote to certify President-elect Joe Biden and Vice President-elect Kamala Harris’ historic win. Some Republicans will shamelessly seek to use their office to erase an election involving nearly 160 million American voters – trampling our Constitution on the way.",
+      "note": "More of the same source: Her own House press release, Jan 6, 2021, saying she will vote to certify. Same release says 'President Trump lost at the ballot box' and that he 'lost more than 60 baseless lawsuits challenging the election'. Quotes are exact excerpts, not full sentences.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f055f7592c471aeebe788e8c20fb87a7be6298c697f4ceac045f2f8404507413",
+      "kind": "own-words",
+      "url": "https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-statement-gop-efforts-overturn-presidential-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“We will certify this election.",
+      "note": "More of the same source: Her own House press release, Jan 6, 2021, saying she will vote to certify. Same release says 'President Trump lost at the ballot box' and that he 'lost more than 60 baseless lawsuits challenging the election'. Quotes are exact excerpts, not full sentences.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
         "method": "webfetch"
       }
     }
@@ -1606,6 +1666,26 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.239Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Teresa Leger Fernandez \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Teresa Leger Fernandez January 6 2021 electoral votes statement objection",
+        "search: Teresa Leger Fernandez \"2020 election\" interview OR debate",
+        "opened: https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-statement-gop-efforts-overturn-presidential-election",
+        "opened: https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-statement-election-certification-vote",
+        "search: Teresa Leger Fernandez 2020 election Biden won fair statement January 6 anniversary",
+        "opened: https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-statement-january-6th-anniversary",
+        "opened: https://fernandez.house.gov/media/press-releases/rep-leger-fernandez-statement-biden-harris-inauguration"
+      ],
+      "found": 6,
+      "at": "2026-12-23T03:26:29.064Z",
+      "by": "source-collector"
     }
   ]
 }

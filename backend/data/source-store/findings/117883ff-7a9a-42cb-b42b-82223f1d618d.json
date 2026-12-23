@@ -1446,8 +1446,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.258Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2f23556408232a0670ab22d06af873595f629e593c9df248f035d74495965849",
+      "kind": "own-words",
+      "url": "https://summerlee.house.gov/newsroom/press-releases/rep-lee-statement-on-certifying-the-election-and-marking-4-years-since-january-6th-insurrection",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "Today marks four years since the violent attack on our Capitol, an insurrection spurred by Donald Trump and fueled by election denial. That day, a mob sought to overturn the will of the people, subvert our democracy, and terrorize anyone standing in their way. While my colleagues and I remained steadfast in voting to uphold the results of free and fair elections, Donald Trump—now running to regain power—has pledged to pardon those responsible for the insurrection.",
+      "note": "More of the same source: Lee's House press release, Jan 6 2025, marking four years since January 6. Fragment only; it describes the attack and does not itself say who won in 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.063Z",
         "method": "webfetch"
       }
     }
@@ -1499,6 +1519,22 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.258Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Summer Lee 2020 election Biden won OR stolen OR fraud",
+        "search: Summer Lee Congress January 6 2021 electoral votes statement Trump election lies",
+        "opened: https://summerlee.house.gov/newsroom/press-releases/rep-lee-statement-on-certifying-the-election-and-marking-4-years-since-january-6th-insurrection",
+        "note: she was a state legislator, not in Congress, on Jan 6 2021; nothing found about the 2020 result itself"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.063Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -2834,8 +2834,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -2854,8 +2854,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "205a818776388316d8eaf1bc694858d5570b664c2322201cc023dee3cfa16deb",
+      "kind": "own-words",
+      "url": "https://panetta.house.gov/media/press-releases/congressman-panetta-statement-capitol-ground-riot-0",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "They represent the ugliness of division and the dangers of allowing a President to propagate baseless claims in a repugnant attempt to undermine our democratic processes.\"",
+      "note": "More of the same source: Same release. Also says he would certify the results of a 'free, fair, and decisive election'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b938e2c2074d7b931e7087531358d17db8389b5aec464a46b9d382b00607f401",
+      "kind": "own-words",
+      "url": "https://panetta.house.gov/media/press-releases/congressman-panetta-statement-capitol-ground-riot-0",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The American people came to the polls in record numbers in November to remove him from office, a reality he is too cowardly to accept. Rather than accept his defeat, the President has chosen to deepen our nation's wounds of division and endanger every individual at the Capitol yesterday in a desperate attempt to sow the seeds of doubt and ignore the will of the American people.\"",
+      "note": "More of the same source: Same release. Also says he would certify the results of a 'free, fair, and decisive election'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1c64a8ed41ef9154588abe98e0b3a59460703fc911bde088fb0e45aa27ddb93e",
+      "kind": "own-words",
+      "url": "https://panetta.house.gov/media/press-releases/congressman-panetta-statement-capitol-ground-riot-0",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "We will certify the results of our free, fair, and decisive election. Our nation definitively chose Joe Biden and Kamala Harris to serve as our next President and Vice President. There is no valid dispute who won, and who lost, the 2020 election. We will not let these agitators or the President derail our certification of the Presidential Election.",
+      "note": "More of the same source: Same release. Also says he would certify the results of a 'free, fair, and decisive election'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     }
@@ -2925,6 +2985,22 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.211Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jimmy Panetta January 6 2021 electoral votes statement objection",
+        "search: Jimmy Panetta \"2020 election\" Biden won OR stolen OR fraud",
+        "(not run: the 'interview OR debate' search, for lack of time)",
+        "opened: https://panetta.house.gov/media/press-releases/congressman-panetta-statement-capitol-ground-riot-0"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.057Z",
+      "by": "source-collector"
     }
   ]
 }

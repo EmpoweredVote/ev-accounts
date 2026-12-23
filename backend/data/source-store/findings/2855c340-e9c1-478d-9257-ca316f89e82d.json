@@ -1692,8 +1692,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -1714,8 +1714,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -1734,8 +1734,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "31858e36d6373c8f0fbe904f5e50b3eabbacee08725171013138da3a7c644cbd",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/kansas-rep-tracey-mann-hold-china-others-trade-deals-farmers.print",
+      "date": "2020-12-02",
+      "date_precision": "day",
+      "passage": "In an interview on Dec. 2, Mann said that he was concerned about voter fraud in the presidential election, saying \"the investigation is ongoing to make sure that things are vetted and looked into and we're still in that phase.\" He said at the time that, \"I do not think [Trump] should concede.\"",
+      "note": "More of the same source: Mann's words from a 2 Dec 2020 interview, reported by Fox News on 18 Dec 2020, on the election result. He does not say who won. No later statement on who won was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     }
@@ -1792,6 +1812,31 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.224Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tracey Mann January 6 2021 electoral votes statement objection Arizona Pennsylvania",
+        "search: Tracey Mann \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tracey Mann Biden \"2020 election\" interview OR debate legitimately elected",
+        "search: Tracey Mann statement objecting electoral votes January 2021 Estes LaTurner joint statement",
+        "opened: https://www2.ljworld.com/news/state-region/2021/jan/04/4-kansans-in-congress-plan-to-challenge-election-results/",
+        "opened: https://www.kmuw.org/politics/2021-01-04/kansas-republicans-in-congress-say-theyll-object-to-certification-of-election-results",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+        "opened: https://www2.ljworld.com/news/state-region/2021/jan/07/members-of-lawrences-congressional-delegation-who-voted-not-to-certify-election-results-offer-little-explanation/ (no Mann quote)",
+        "blocked: https://clerk.house.gov/evs/2021/roll010.xml and roll012.xml (HTTP 503)",
+        "search: Tracey Mann Texas v. Pennsylvania amicus brief 2020 election statement",
+        "search: Rep. Tracey Mann statement objection electoral votes Pennsylvania January 6 2021",
+        "search: Tracey Mann Kansas congressman 2020 election Biden won interview OR debate OR statement 2022 2024",
+        "opened: https://www.foxnews.com/politics/kansas-rep-tracey-mann-hold-china-others-trade-deals-farmers.print"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.057Z",
+      "by": "source-collector"
     }
   ]
 }

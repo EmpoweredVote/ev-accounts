@@ -3151,8 +3151,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
         "method": "webfetch"
       }
     },
@@ -3171,8 +3171,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
         "method": "webfetch"
       }
     },
@@ -3193,8 +3193,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fb5a5940e1ce5b88341304b33e430e550d230547449a3f0e4cef1a2ee59002a5",
+      "kind": "own-words",
+      "url": "https://stanforddaily.com/?p=1176872",
+      "date": "2021-01-18",
+      "date_precision": "day",
+      "passage": "We are in a very challenging time where the lies of Donald Trump have caused a number of his supporters to believe the election was stolen. That big lie is completely false; thousands of dead people did not vote, voting machines did not magically switch votes and it’s completely untrue that more people voted than there were registered voters. But because Trump for over two months kept making these false statements, his supporters are still enraged, because they believe that Trump won in a landslide and that he’s the legitimate president.",
+      "note": "More of the same source: Lieu in a Stanford Daily Q&A, Jan 2021. He calls the stolen-election belief the result of Trump's lies. Clipped part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
         "method": "webfetch"
       }
     }
@@ -3243,6 +3263,26 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.214Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ted Lieu 2020 election Biden won OR stolen OR fraud",
+        "search: Ted Lieu January 6 2021 electoral votes statement objection",
+        "note: required search (3) interview OR debate not run for this person",
+        "opened: https://lieu.house.gov/media-center/press-releases/rep-lieu-statement-election-joe-biden-46th-president-united-states (HTTP 404)",
+        "opened: https://abc7news.com/post/ted-lieu-trump-lawsuits-2020-election-presidential/7878572/",
+        "opened: https://lieu.house.gov/media-center/press-releases/reps-lieu-and-rice-send-criminal-referral-fbi-over-trump-call",
+        "opened: https://stanforddaily.com/?p=1176872",
+        "blocked (HTTP 404): https://www.politicususa.com/2021/02/27/ted-lieu-says-gop-poses-a-security-threat-as-long-as-it-refuses-to-acknowledge-bidens-victory.html"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.097Z",
+      "by": "source-collector"
     }
   ]
 }

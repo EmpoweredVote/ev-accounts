@@ -2024,8 +2024,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
         "method": "webfetch"
       }
     },
@@ -2044,8 +2044,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
         "method": "webfetch"
       }
     },
@@ -2064,8 +2064,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "10b5e04f9d593f3ac30920401175beb7b488ce52e493e12d1ad32bb8a22ad271",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I consider most of you very smart, believe it or not, but the idea that we would rig an election for the President but not preserve the congressional seats for all of our friends that we just lost in the last election is absurd. The idea that we would help Vice President Biden win but wouldn't make sure that we got enough Senators in the Senate for us to pass a full agenda is absurd. The idea that there was somehow nefarious border registration in Arizona that tipped the scale when, during that same time of border registration, there were more registered voters that were Republicans than Democrats is absurd.",
+      "note": "More of the same source: Gallego's House floor speech, Congressional Record, GPO. He asked colleagues to drop the objection to Arizona's electors and called a claim about border-area registration in Arizona absurd.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
         "method": "webfetch"
       }
     }
@@ -2123,6 +2143,30 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.209Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ruben Gallego January 6 2021 electoral votes objection statement Arizona",
+        "search: Ruben Gallego press release electoral college objections free and fair election 2021",
+        "blocked: https://justfacts.votesmart.org/public-statement/1636185/gallego-votes-to-protect-americas-electoral-system (403)",
+        "opened: https://www.nbcbayarea.com/news/national-international/rep-gallego-to-house-it-is-time-for-you-to-save-your-soul-it-is-time-for-you-to-save-your-country/2439088/?amp=1 (headline only)",
+        "opened: https://cronkitenews.azpbs.org/2021/01/09/arizona-lawmakers-split-on-party-lines-over-challenges-to-electoral-votes/",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (offset 100000)",
+        "not run: separate 2020 election Biden won search and interview/debate search",
+        "search: Ruben Gallego 2020 election Biden legitimately won free and fair",
+        "search: Gallego statement congratulate President-elect Biden November 7 2020",
+        "search: Rep. Ruben Gallego press release Biden Harris win",
+        "opened: https://votesmart.org/candidate/public-statements/123732/ruben-gallego/12/elections?p=2&s=date (404)",
+        "opened: https://cronkitenews.azpbs.org/2020/11/07/presidential-race-called-for-biden-arizona-plays-pivotal-role-in-historic-election"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.061Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -645,8 +645,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
         "method": "webfetch"
       }
     },
@@ -665,8 +665,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
         "method": "webfetch"
       }
     },
@@ -685,8 +685,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
         "method": "webfetch"
       }
     },
@@ -707,8 +707,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90063742aceba6d41444d0af6764701c3e7a1fc3b96b28821b1438405dedd16b",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/tommy-tuberville-2675060471",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "passage": "\"It all goes back to the 2020 election,\" Tuberville, who was elected to the Senate in 2020, said during the interview. \"They cheated the heck out of President Trump. They cheated some senators. There's people that are up here in the Senate and House right now that got in because the ballot boxes were stuffed.\"",
+      "note": "More of the same source: Tuberville quoted in a Raw Story article (news outlet, reporter's page) from Jan. 29, 2026; he also said ballot boxes were stuffed. Raw Story's reporter reported he said Trump legitimately won; fetch tool could not confirm that wording on the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
         "method": "webfetch"
       }
     }
@@ -730,6 +750,23 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.208Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tommy Tuberville January 6 2021 electoral votes statement objection reason",
+        "search: Tommy Tuberville \"2020 election\" interview Biden won legitimately OR stolen OR fraud",
+        "opened: https://www.tuberville.senate.gov/newsroom/press-releases/tuberville-statement-on-electoral-vote-certification",
+        "opened: https://www.rawstory.com/tommy-tuberville-2675060471",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.076Z",
+      "by": "source-collector"
     }
   ]
 }

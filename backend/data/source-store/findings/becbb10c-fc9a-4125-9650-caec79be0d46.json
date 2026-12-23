@@ -251,8 +251,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.096Z",
         "method": "webfetch"
       }
     },
@@ -271,8 +271,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1ce5445e9d284958b44389003b2e38f452a34ac3a67e93e0f08b27dc7f8898aa",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/fox-news-host-still-thinks-000535823.html",
+      "date": "2021-11-26",
+      "date_precision": "day",
+      "passage": "\"I think that if you look at the benefit of COVID for the Democrat Party, they won the last election based on COVID,\" Duffy said. \"They were able to change election rules. So made it far easier to cheat and potentially steal different portions of the electorate in the last election.\"",
+      "note": "More of the same source: Same Fox appearance, same page: on whether the cheating he alleged changed the outcome he said he did not know. Also said party 'won the last election based on COVID' (fragment).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.096Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3738aaaff200a840b9455a9c716748425d45dcd488dba81eb7a52d463e8d4f3c",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/fox-news-host-still-thinks-000535823.html",
+      "date": "2021-11-26",
+      "date_precision": "day",
+      "passage": "\"Do I think there was cheating in my state of Wisconsin? Hell yes, there was cheating! Now did it change the results? I don't know.\"",
+      "note": "More of the same source: Same Fox appearance, same page: on whether the cheating he alleged changed the outcome he said he did not know. Also said party 'won the last election based on COVID' (fragment).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.096Z",
         "method": "webfetch"
       }
     }
@@ -347,6 +387,22 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.207Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sean Duffy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sean Duffy January 6 2021 electoral votes statement objection Wisconsin (he had left Congress; no objection found)",
+        "opened: https://news.yahoo.com/fox-news-host-still-thinks-000535823.html (redirect)",
+        "opened: https://www.yahoo.com/news/fox-news-host-still-thinks-000535823.html"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.096Z",
+      "by": "source-collector"
     }
   ]
 }

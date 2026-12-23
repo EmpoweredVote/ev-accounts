@@ -1201,8 +1201,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.048Z",
         "method": "webfetch"
       }
     },
@@ -1221,8 +1221,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.048Z",
         "method": "webfetch"
       }
     },
@@ -1241,8 +1241,88 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "34d676813a8e4d4b4325a1464557e34708d6395a8f1406830ed1ccb399af0bb2",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "The President and a growing number of his Congressional enablers are plotting to overturn a legitimate election result, while simultaneously urging their supporters to take to the streets around the Capitol this week to intimidate or worse.",
+      "note": "More of the same source: Same King press release; says no evidence of fraud was produced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "30f66dc91713a70d7c3563c82948e2dbd5e874693fb7c060d5b05bbbb9b509ff",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "“The President lost the election, decisively. He and his supporters have had two months to demonstrate otherwise—through recounts, lawsuits, and ballot challenge procedures in each state. None of these challenges have resulted in any finding of fraud or miscounting of ballots. None. And yet, with each passing day, the allegations grow more shrill, the misinformation more intense, the threats more explicit.",
+      "note": "More of the same source: Same King press release; says no evidence of fraud was produced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f7c510407813a6102312849e104100f446be61f384a309504029eee6b8851eb",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "“Allegations do not prove fraud, evidence does, and such evidence has simply not been produced by the President or his allies. This utter failure of proof has been confirmed by the President’s hand-picked Attorney General, the nation’s election security agency, more than 60 judges, Secretaries of State in every state, and thousands of election workers across the country, Republicans and Democrats.",
+      "note": "More of the same source: Same King press release; says no evidence of fraud was produced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ba553839cc11b1a146e42d1ae474f1c421032103146639dc215ac30b0a070f18",
+      "kind": "own-words",
+      "url": "https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "“But sadly, it is the president’s ceaseless barrage of lies and unfounded charges that have taken root among his supporters, to the point where some polls show that over 70% of Republicans now believe that the election was illegitimate.",
+      "note": "More of the same source: Same King press release; says no evidence of fraud was produced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.048Z",
         "method": "webfetch"
       }
     }
@@ -1295,6 +1375,21 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.227Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Angus King \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.king.senate.gov/newsroom/press-releases/as-congress-considers-baseless-objections-to-2020-presidential-election-king-emphasizes-fragility-of-american-experiment-in-self-government",
+        "opened: https://www.king.senate.gov/newsroom/press-releases/king-congressional-efforts-to-undermine-election-one-of-the-most-serious-assaults-upon-our-countrys-democratic-system-in-american-history"
+      ],
+      "found": 7,
+      "at": "2026-12-23T03:26:29.048Z",
+      "by": "source-collector"
     }
   ]
 }

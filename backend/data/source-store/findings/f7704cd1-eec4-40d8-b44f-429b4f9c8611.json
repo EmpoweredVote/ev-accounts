@@ -2121,8 +2121,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -2141,8 +2141,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -2161,8 +2161,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -2183,8 +2183,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -2205,8 +2205,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     },
@@ -2227,8 +2227,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6001c141b2a7197d2d58bc3e06b7569bfb8c20e18695ce0d253eb5926d9d0e57",
+      "kind": "own-words",
+      "url": "https://mcclintock.house.gov/newsroom/columns/respecting-an-imperfect-system",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "From that point on, the disturbing questions about the conduct of this election pass from judges to historians. And perhaps prosecutors. We desperately need intensive state and federal investigations into all the allegations of fraud in this election. Every fraudulent vote disenfranchises an honest citizen. Until there is a full public airing and resolution of the charges, the questions will remain, and a lingering pall of illegitimacy will stalk the new administration. We might even discover the election was indeed wrongly decided – just as we occasionally find cases erroneously decided by juries. No one has ever claimed that ours is a perfect system. It is merely the best we have yet been able to design. And until we come up with something better, we owe it to our country, our Constitution and our posterity to stand by it and to respect its outcome, despite our wishes and suspicions.",
+      "note": "More of the same source: His own column on his House site, 'Respecting an Imperfect System', three days before the count. In it he also says the Constitution gives Congress and the Vice President no discretion over the count, that disputes belong to the states and courts, and that a Congress able to reject votes would have a conflict of interest. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.057Z",
         "method": "webfetch"
       }
     }
@@ -2259,6 +2279,32 @@
       "found": 6,
       "at": "2026-12-22T23:50:45.214Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom McClintock January 6 2021 statement objection electoral votes",
+        "search: mcclintock.house.gov statement electoral college January 6",
+        "search: McClintock op-ed 'No one has ever claimed that ours is a perfect system'",
+        "search: Tom McClintock 2020 election fraud interview town hall Biden won",
+        "opened: https://mcclintock.house.gov/newsroom/columns/respecting-an-imperfect-system",
+        "opened: https://mcclintock.house.gov/newsroom/speeches/the-foundation-of-democracy-is-the-integrity-of-the-vote",
+        "opened: https://roy.house.gov/media/press-releases/roy-and-colleagues-joint-statement-effort-overturn-election-results",
+        "opened: https://abc7.com/post/congress-capitol-building-california-name/9444612/",
+        "opened: https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/",
+        "blocked: https://clerk.house.gov/evs/2021/roll011.xml (503)",
+        "blocked: https://clerk.house.gov/evs/2021/roll010.xml (503)",
+        "blocked: https://localnewsmatters.org/2021/01/08/amid-violence-at-u-s-capitol-these-california-republicans-voted-to-reject-bidens-election/ (403)",
+        "blocked: https://naviga.triblive.com/news/pennsylvania/heres-who-objected-supported-certification-of-pennsylvanias-electors (403)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 7,
+      "at": "2026-12-23T03:26:29.057Z",
+      "by": "source-collector"
     }
   ]
 }

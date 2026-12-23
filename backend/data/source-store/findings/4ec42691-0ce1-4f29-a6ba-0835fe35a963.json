@@ -1383,8 +1383,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.093Z",
         "method": "webfetch"
       }
     },
@@ -1403,8 +1403,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.093Z",
         "method": "webfetch"
       }
     },
@@ -1423,8 +1423,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.093Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "16e064133f3d0102bbeb12ce525b544436ac51c075a28d43c445109dbb17d9ed",
+      "kind": "own-words",
+      "url": "https://dustyjohnson.house.gov/media/weekly-column/tested",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "As you most of South Dakota now knows, on January 6th, I voted to uphold the 2020 election results that were certified, recounted, and audited from various states across the nation. Like many South Dakotans, I am frustrated with how certain states handle their elections, and in the weeks following the 2020 election, I supported the president's right to his day in court. Legal challenges were filed in dozens of state and federal courts, but failed to overturn any votes. Despite claims, the evidence was not there.",
+      "note": "More of the same source: Johnson's own weekly column, published on his House site, looking back at the January 6 count and the court challenges. The page does not name who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.093Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1291d10c9bac2f52b22ef221ad418f7bb64380f7c8de15f773c18bbc76902f90",
+      "kind": "own-words",
+      "url": "https://dustyjohnson.house.gov/media/weekly-column/tested",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "There is no constitutional basis for Congress to substitute its judgement for that of the states and the courts.",
+      "note": "More of the same source: Johnson's own weekly column, published on his House site, looking back at the January 6 count and the court challenges. The page does not name who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.093Z",
         "method": "webfetch"
       }
     }
@@ -1455,6 +1495,32 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.259Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dusty Johnson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dusty Johnson January 6 2021 electoral votes statement objection",
+        "opened: https://dustyjohnson.house.gov/media/press-releases/johnson-statement-counting-electoral-college-votes",
+        "opened: https://dustyjohnson.house.gov/media/weekly-column/tested",
+        "opened: https://wnax.com/news/180081-moving-on-from-the-2020-election (reporter paraphrase only, no direct quote, not saved)",
+        "opened: https://www.yahoo.com/news/thune-rounds-johnson-noem-said-230414681.html (only riot comments, not saved)",
+        "Not run: the third required search (interview OR debate) and the other search years; nothing found that says who won.",
+        "search: Dusty Johnson Biden won 2020 election fair legitimately",
+        "search: Dusty Johnson Biden won election legitimate stolen fraud interview",
+        "search: Dusty Johnson statement Biden president-elect December 2020",
+        "opened: https://wnax.com/news/180081-moving-on-from-the-2020-election (reporter summary only; nothing saved)",
+        "opened: https://wnax.com/news/180081-sd-congressman-dusty-johnson-defends-president-trumps-election-challenges (paraphrase only)",
+        "opened: https://www.sdpb.org/politics-public-policy/2020-12-08/how-sds-congressional-delegation-has-acknowledged-joe-bidens-presidential-win (no full quotable sentence on who won)",
+        "blocked: https://www.axios.com/2020/11/12/republicans-who-said-joe-biden-is-president-elect (HTTP 403, not circumvented)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.093Z",
+      "by": "source-collector"
     }
   ]
 }

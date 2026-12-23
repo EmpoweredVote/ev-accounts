@@ -1688,8 +1688,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
         "method": "webfetch"
       }
     },
@@ -1708,8 +1708,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3c442a12e7df393a3260641c04543e734a8d988b1885aa38722804035161df07",
+      "kind": "own-words",
+      "url": "https://www.wgbh.org/news/politics/2021/01/07/rep-trahan-the-assault-on-our-capitol-is-an-act-of-domestic-terrorism",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "We plan to continue counting and certifying the Electoral College votes tonight. We are undeterred in upholding the integrity of our election.",
+      "note": "More of the same source: GBH interview on the Jan 6 certification. She says she plans to continue counting and certifying the Electoral College votes. Does not name the winner in the words read.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dd545ecf55176eccd44b5eb89ecba3a50cbc1a345bea0491294602f9393ffbd5",
+      "kind": "own-words",
+      "url": "https://www.wgbh.org/news/politics/2021/01/07/rep-trahan-the-assault-on-our-capitol-is-an-act-of-domestic-terrorism",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Let’s also be very clear: It’s going to end with Joe Biden and Kamala Harris as our next president and vice president of the United States.",
+      "note": "More of the same source: GBH interview on the Jan 6 certification. She says she plans to continue counting and certifying the Electoral College votes. Does not name the winner in the words read.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
         "method": "webfetch"
       }
     }
@@ -1765,6 +1805,26 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.226Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lori Trahan \"2020 election\" Biden won OR stolen OR fraud (nothing on her)",
+        "search: Lori Trahan January 6 2021 electoral votes statement objection (nothing on her)",
+        "search: Lori Trahan statement certify Electoral College January 2021",
+        "search: Lori Trahan election Capitol insurrection statement (extended)",
+        "opened: https://www.wgbh.org/news/politics/2021/01/07/rep-trahan-the-assault-on-our-capitol-is-an-act-of-domestic-terrorism",
+        "not run: search 3 (interview/debate)",
+        "search: Lori Trahan statement electoral college certification Biden won election fair January 6",
+        "opened: https://massinsider.net/press-releases/35724"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.055Z",
+      "by": "source-collector"
     }
   ]
 }

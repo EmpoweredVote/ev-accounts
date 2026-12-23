@@ -550,8 +550,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
         "method": "webfetch"
       }
     },
@@ -572,8 +572,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "968bbb2382bd51de648c3bbca58aafcb52b15ea4a7d1be070133cf0dadc836ea",
+      "kind": "own-words",
+      "url": "https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-storming-of-u-s-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "For too long, some political leaders, especially the President, have used their power and position to fuel distrust in our elections with no evidence and no purpose other than to advance their own personal political power. It’s despicable and runs counter to our oath of office, to protect the United States from all enemies foreign and domestic.",
+      "note": "More of the same source: Her official Senate statement; she says she is returning to complete the electoral count so the duly elected President and Vice President can take office as voters decided.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
         "method": "webfetch"
       }
     }
@@ -619,6 +639,24 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.269Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tina Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tina Smith January 6 2021 electoral votes statement objection",
+        "search: Tina Smith \"2020 election\" interview OR debate",
+        "opened: https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-storming-of-u-s-capitol",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm",
+        "blocked: https://minnesotareformer.com/?p=10813 (403)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.064Z",
+      "by": "source-collector"
     }
   ]
 }

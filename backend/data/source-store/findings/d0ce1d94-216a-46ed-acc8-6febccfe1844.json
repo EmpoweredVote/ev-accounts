@@ -488,8 +488,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     },
@@ -510,8 +510,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     },
@@ -530,8 +530,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8ac21c90a16a74878442e7fd5e86e2ccfd756fefa3b315f6690f5e42fade267d",
+      "kind": "own-words",
+      "url": "https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "In a filing to the high court Tuesday, The Texas Tribune reports Paxton claims the four battleground states broke the law by instituting pandemic-related changes to election policies, whether \"through executive fiat or friendly lawsuits, thereby weakening ballot integrity.\"",
+      "note": "More of the same source: Paxton in a Fox News interview on Dec 8, 2020, about his Supreme Court suit against four states. Published by ABC7. Says doubt about the count; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "558b1d951b377eff020eab02070497a40b54334dc2e8e06e3246d6779515243b",
+      "kind": "own-words",
+      "url": "https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "\"That deadline, however, should not cement a potentially illegitimate election result in the middle of this storm,\" attorneys for Texas wrote.",
+      "note": "More of the same source: Paxton in a Fox News interview on Dec 8, 2020, about his Supreme Court suit against four states. Published by ABC7. Says doubt about the count; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     }
@@ -617,6 +657,29 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.262Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Ken Paxton\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Ken Paxton\" January 6 2021 electoral votes statement objection",
+        "search: \"Ken Paxton\" \"2020 election\" interview OR debate Senate Biden legitimately",
+        "search: Ken Paxton Senate campaign 2026 Biden 2020 asked whether election stolen",
+        "opened: https://www.texastribune.org/2022/10/19/ken-paxton-texas-election-denial/",
+        "opened: https://www.texastribune.org/2020/12/08/texas-ken-paxton-election-georgia",
+        "opened: https://abc7.com/ken-paxton-texas-attorney-general-election-results-lawsuit-sues-battleground-states/8609339/",
+        "opened: https://www.democracydocket.com/news-alerts/texas-runoff-election-denier-ken-paxton-wins-gop-nod-for-u-s-senate/ (no Paxton words)",
+        "blocked: https://www.courthousenews.com/texas-ag-lone-holdout-in-condemnation-of-deadly-capitol-riot/ (403)",
+        "blocked: https://api.texastribune.org/2022/02/24/texas-attorney-general-election-integrity/ (redirected away)",
+        "blocked: dallasnews.com 2021-10-21 Paxton article (redirected to a paywall gateway; not used)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.089Z",
+      "by": "source-collector"
     }
   ]
 }

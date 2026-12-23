@@ -1768,8 +1768,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     },
@@ -1788,8 +1788,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4ec00e55fe132c801bdc737c20ecf042da789c4eecaf0d5a69b969526ed4e8ba",
+      "kind": "own-words",
+      "url": "https://courtney.house.gov/media-center/press-releases/courtney-statement-associated-press-fox-news-cnn-nbc-and-more-announce",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "\"This year, even in the face of an unprecedented global pandemic, Americans came out to vote in record numbers,\" said Congressman Courtney. \"COVID-19 couldn't stop the American people from exercising their right to vote at the ballot box, and with more people voting in this year's Presidential Election than in any other in history, the will of the people couldn't have been more emphatically expressed. Eastern Connecticut was part of that movement—over 370,000 votes were cast in the Second District, the highest ever recorded. Hard working, patriotic election officials across the country deserve tremendous credit for their stellar work under extraordinary circumstances to ensure a fair and smooth election.",
+      "note": "More of the same source: Courtney House press release, Nov 7 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f7d5500d4dc63ed3d81875ea805f78ee1f0f9b7e902f5322964d92973dbedf6",
+      "kind": "own-words",
+      "url": "https://courtney.house.gov/media-center/press-releases/courtney-statement-associated-press-fox-news-cnn-nbc-and-more-announce",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "It is time to embrace the result that, like in any election, one side has prevailed.",
+      "note": "More of the same source: Courtney House press release, Nov 7 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.089Z",
         "method": "webfetch"
       }
     }
@@ -1811,6 +1851,23 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.215Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joe Courtney \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://courtney.house.gov/media-center/press-releases/courtney-statement-congress-votes-certify-joe-biden-and-kamala-harris",
+        "opened: https://courtney.house.gov/media-center/press-releases/courtney-statement-associated-press-fox-news-cnn-nbc-and-more-announce",
+        "opened: https://www.ctpublic.org/news/2025-01-06/jan-6-riot-attack-trump-congress-ct-delegation-house-senate (nothing on 2020 result)",
+        "January 6 and interview searches not run separately"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.089Z",
+      "by": "source-collector"
     }
   ]
 }

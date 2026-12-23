@@ -2044,8 +2044,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
         "method": "webfetch"
       }
     },
@@ -2064,8 +2064,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
         "method": "webfetch"
       }
     },
@@ -2084,8 +2084,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.231Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54afc8c0d6045d0860d7dc211526d5d5f1e64085d318f66c1b52ac3cb77bf2cb",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "It's a distraction from Donald Trump's continued attempts at election fraud and his calls to overturn a free and fair election.",
+      "note": "More of the same source: Same release; clipped from a longer sentence. Also says 'that's why we elected Joe Biden and Kamala Harris'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3871b1216c1e06fd07838a0390e75e3583b255b2c35a188ec20ea4558c77036a",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The job of Congress today is to count the votes and enable the peaceful transfer of power; not to undermine our Democratic process.\"\"America doesn't need sore losers in this moment of crisis – it needs leadership, and that's why we elected Joe Biden and Kamala Harris, and why Georgia elected Senators Raphael Warnock and John Ossoff.\"",
+      "note": "More of the same source: Same release; clipped from a longer sentence. Also says 'that's why we elected Joe Biden and Kamala Harris'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
         "method": "webfetch"
       }
     }
@@ -2132,6 +2172,21 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.231Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alma Adams January 6 2021 electoral votes statement objection",
+        "opened: https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+        "opened: https://adams.house.gov/media-center/press-releases/rep-adams-votes-certify-2024-election"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.073Z",
+      "by": "source-collector"
     }
   ]
 }

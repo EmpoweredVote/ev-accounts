@@ -822,8 +822,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
         "method": "webfetch"
       }
     },
@@ -842,8 +842,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
         "method": "webfetch"
       }
     },
@@ -862,8 +862,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01523469725eb499d85851185e04ee7e8cefd52ce2c70b123db11753e7cdc380",
+      "kind": "own-words",
+      "url": "https://www.kaine.senate.gov/press-releases/kaine-statement-on-certification-of-electoral-college-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“Today’s certification makes official what we have known since November: that at noon on January 20th, President-elect Biden and Vice President-elect Harris will lead our nation to a healthier, fairer, more prosperous future. “But we all must condemn—in the strongest possible terms—the attempt yesterday to rob the American people of their duly elected leaders. Goaded by the President and abetted by some of my fellow Senators, right-wing insurrectionists stormed the U.S. Capitol in support of an effort to overturn the presidential election results and install an unelected government.",
+      "note": "More of the same source: Kaine's Senate press release after certification; refers to Biden as president-elect. Other line on page: \"Today's certification makes official what we have known since November\" (fragment).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.068Z",
         "method": "webfetch"
       }
     }
@@ -939,6 +959,21 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.266Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Kaine January 6 2021 electoral votes statement objection",
+        "opened: https://www.kaine.senate.gov/press-releases/kaine-statement-on-certification-of-electoral-college-results",
+        "opened: https://www.kaine.senate.gov/press-releases/video-kaine-on-senate-floor-urges-colleagues-to-oppose-challenges-to-electoral-college-votes"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.068Z",
+      "by": "source-collector"
     }
   ]
 }

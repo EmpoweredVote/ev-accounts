@@ -1255,8 +1255,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1277,8 +1277,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1297,8 +1297,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1317,8 +1317,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1337,8 +1337,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1357,8 +1357,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1377,8 +1377,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "914e2a62a11cde84fdd6841eca3009e6bfc88ec606c610ebf6e389bd7f3341b8",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "In the current case, the results from Arizona and Pennsylvania were contested, and as precedent has set, the objective was not to overturn the election. In fact, had the objections of these two states’ passed, President-Elect Joe Biden would still have 275 electoral votes, five votes over the threshold to clinch electoral victory.",
+      "note": "More of the same source: Her op-ed in the Staten Island Advance, republished on her House website, explaining her objection. Also says party have objected to electoral votes of every elected party President since 1989, and that Biden would still have 275 electoral votes had the objections succeeded (paraphrased by the page reader; not verbatim).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ad4e4b2d231c7238f435f05a93f1a53059fa54d2a923d8088dca248e1bc06edf",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Americans, including our editor of the Staten Island Advance, acknowledge that election fraud exists. I reject the thought that we should just accept it as part of the American electoral system. Our elections are the single most sacred thing in our Democratic Republic. We need to erase these irregularities and make the system better.",
+      "note": "More of the same source: Her op-ed in the Staten Island Advance, republished on her House website, explaining her objection. Also says party have objected to electoral votes of every elected party President since 1989, and that Biden would still have 275 electoral votes had the objections succeeded (paraphrased by the page reader; not verbatim).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     }
@@ -1429,6 +1469,25 @@
       "found": 7,
       "at": "2026-12-22T23:50:45.251Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nicole Malliotakis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nicole Malliotakis January 6 2021 electoral votes statement objection",
+        "opened: https://malliotakis.house.gov/media/in-the-news/malliotakis-my-objective-was-not-overturn-election",
+        "opened: https://www.amny.com/news/staten-islands-malliotakis-echoes-trumps-refusal-to-admit-biden-won-election",
+        "opened: https://www.cityandstateny.com/articles/politics/new-york-state/what-nys-gop-members-congress-are-saying-about-trumps-election-loss",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://clerk.house.gov/Votes/202111"
+      ],
+      "found": 9,
+      "at": "2026-12-23T03:26:29.077Z",
+      "by": "source-collector"
     }
   ]
 }

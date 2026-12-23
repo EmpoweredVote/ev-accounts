@@ -602,8 +602,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.078Z",
         "method": "webfetch"
       }
     },
@@ -622,8 +622,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.078Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "11846e4d9dd8a4b50828c4a8573ec218cf746eb4b034ceedd91fa0e718c0cf6e",
+      "kind": "own-words",
+      "url": "https://www.wowt.com/2021/01/05/there-are-no-do-overs-sen-fischer-to-vote-in-support-of-electoral-college-count/",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“There are no do-overs; if a state’s results are not counted tomorrow, millions of voters across the country will be disenfranchised. Such an extreme action should only be taken with proof of widespread malfeasance. No such proof has been presented.”",
+      "note": "More of the same source: Fischer's statement as quoted by WOWT, giving her reason: proof of widespread fraud had not been presented in court; she also said 'There are no do-overs.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.078Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d879b9049576361cc9282469c7b86ee59a980547c4af12e25df05ca513c06540",
+      "kind": "own-words",
+      "url": "https://www.wowt.com/2021/01/05/there-are-no-do-overs-sen-fischer-to-vote-in-support-of-electoral-college-count/",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“The president’s legal team failed to make the case in court to any judge, including some by appointed by President Trump” that widespread voter fraud existed to the extent that it would overturn the results in any state.",
+      "note": "More of the same source: Fischer's statement as quoted by WOWT, giving her reason: proof of widespread fraud had not been presented in court; she also said 'There are no do-overs.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.078Z",
         "method": "webfetch"
       }
     }
@@ -645,6 +685,23 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.235Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Deb Fischer January 6 2021 electoral votes statement",
+        "search: Deb Fischer \"2020 election\" Biden won OR stolen OR fraud interview",
+        "opened: https://www.wowt.com/2021/01/05/there-are-no-do-overs-sen-fischer-to-vote-in-support-of-electoral-college-count/",
+        "opened: https://www.kios.org/news/2021-01-06/fischer-announces-intent-to-certify-biden-election (AP paraphrase only, no direct quotes)",
+        "blocked: https://www.kfornow.com/senator-fischers-decision-on-electoral-votes/ (HTTP 403)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.078Z",
+      "by": "source-collector"
     }
   ]
 }

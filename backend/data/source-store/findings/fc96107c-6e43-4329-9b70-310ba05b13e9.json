@@ -1335,8 +1335,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1355,8 +1355,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1375,8 +1375,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     },
@@ -1395,8 +1395,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7e0b0efe87c2e0e4416c4cc271113f9795717a0c3006d8cf16a6b09675e6022",
+      "kind": "own-words",
+      "url": "https://speakeremeritapelosi.house.gov/newsroom/123120-0",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "Washington, D.C. – Speaker Nancy Pelosi issued this statement after the House of Representatives filed an amicus brief in the U.S. District Court for the Eastern District of Texas in the case of Gohmert v. Pence, which attempts to unconstitutionally grant the Vice President the power to personally choose presidential electors, against the results of the popular vote and the certified Electoral College results: \"President-elect Joe Biden and Vice President-elect Kamala Harris decisively won the 2020 election, with a record number of votes and an historic margin of victory. Yet, President Trump and Republicans in Congress have refused to respect the will of the American people and instead have spread dangerous conspiracy theories and brought over fifty extreme, failed lawsuits in a brazen attempt to overturn the certified results of the 2020 election.\"The Gohmert lawsuit has zero legal merit and is yet another sabotage of our democracy.\"There is no doubt that, despite this desperate unpatriotic charade, on January 6, Joe Biden will be confirmed by the acceptance of the vote of the Electoral College as the 46th President of the United States.\"",
+      "note": "More of the same source: Same statement; her reason for the House filing in that case. She presided over the January 6 joint session; no objection by her found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.077Z",
         "method": "webfetch"
       }
     }
@@ -1472,6 +1492,25 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.213Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nancy Pelosi \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nancy Pelosi January 6 2021 electoral votes statement objection",
+        "search: Nancy Pelosi \"2020 election\" interview OR debate",
+        "opened: https://speakeremeritapelosi.house.gov/newsroom/123120-0",
+        "search: Nancy Pelosi Texas v. Pennsylvania amicus brief House 2020 election Biden won",
+        "opened: https://pelosi.house.gov/news/press-releases/pelosi-statement-on-house-filing-amicus-brief-in-gohmert-v-pence",
+        "opened: https://speakeremeritapelosi.house.gov/newsroom/11720-0"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.077Z",
+      "by": "source-collector"
     }
   ]
 }

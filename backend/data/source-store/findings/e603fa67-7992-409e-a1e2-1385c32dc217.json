@@ -873,8 +873,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.634Z",
         "method": "webfetch"
       }
     },
@@ -893,8 +893,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.634Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e438e922ffb15df9422789e2cf0948e289abfa3ec69ea8f9cbb836ae57b49498",
+      "kind": "own-words",
+      "url": "https://transcripts.cnn.com/show/ctmo/date/2024-06-18/segment/04",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "you acknowledge the election was not stolen, right? MCGUIRE: I would say it was - I would say changing the rules in the middle of the game is cheating. And I think that - I think that Trump was robbed.",
+      "note": "The interviewer (Raju) asks the question; the answer is his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.634Z",
         "method": "webfetch"
       }
     },
@@ -996,6 +1016,24 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.265Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John McGuire \"2020 election\" Biden won OR stolen OR fraud Virginia",
+        "search: John McGuire \"2020 election\" interview OR debate Virginia senator",
+        "opened: https://transcripts.cnn.com/show/ctmo/date/2024-06-18/segment/04",
+        "opened: https://cardinalnews.org/2024/10/18/mcguire-and-witt-offer-contrasting-views-in-first-and-likely-only-5th-district-debate/",
+        "blocked: https://virginiamercury.com/2024/10/17/witt-and-mcguire-square-off-in-sole-5th-district-debate/",
+        "no January 6 2021 statement of his found"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:40:53.634Z",
+      "by": "source-collector"
     }
   ]
 }

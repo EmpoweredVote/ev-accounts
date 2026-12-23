@@ -2667,8 +2667,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e7949423cd52fbd5f0bdcc58ad4ede6b617809a8d8ed7c7fc7c2932a95d955c2",
+      "kind": "own-words",
+      "url": "https://meng.house.gov/media-center/press-releases/meng-statement-on-violence-at-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"Today was supposed to be a day to carry out our solemn Constitutional duties, as duly elected Members of Congress, to certify the electoral college results.",
+      "note": "More of the same source: Official House press release, Jan 6, 2021, on the Capitol violence during the electoral count. Preceded by \"The election is done.\" and \"The people have voted.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0519be953297ff783e4ce5a32f59eed9bada0c5ec23abd7d5b9657fec7442fb7",
+      "kind": "own-words",
+      "url": "https://meng.house.gov/media-center/press-releases/meng-statement-on-violence-at-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The election is done. The people have voted. The only thing left to do is to accept these results; anything else is a rejection of our democratic principles. The President continues to lie, pushing his baseless allegations and giving false hope to his supporters—up to this very day—that culminated into today's ugly chaos, violence, and bloodshed on Capitol Hill. It was nothing less than domestic terrorism to use violence to try to overturn a fair, free, and peaceful election that President-elect Joe Biden and Vice President-elect Kamala Harris clearly won.",
+      "note": "More of the same source: Official House press release, Jan 6, 2021, on the Capitol violence during the electoral count. Preceded by \"The election is done.\" and \"The people have voted.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "51bdc2e0f16a8d0f2f613eb876e55a8c95bb73e6072622215f6797563f0929b3",
+      "kind": "own-words",
+      "url": "https://meng.house.gov/media-center/press-releases/meng-statement-on-violence-at-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "No matter what happened today, I will not run from upholding my constitutional duty; tonight, Congress will resume validating the election of Joe Biden.",
+      "note": "More of the same source: Official House press release, Jan 6, 2021, on the Capitol violence during the electoral count. Preceded by \"The election is done.\" and \"The people have voted.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
         "method": "webfetch"
       }
     }
@@ -2767,6 +2827,20 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.242Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Grace Meng January 6 2021 electoral votes statement",
+        "opened: https://meng.house.gov/media-center/press-releases/meng-statement-on-violence-at-us-capitol"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.072Z",
+      "by": "source-collector"
     }
   ]
 }

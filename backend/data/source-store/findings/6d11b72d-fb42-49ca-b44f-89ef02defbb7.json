@@ -1921,8 +1921,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.075Z",
         "method": "webfetch"
       }
     },
@@ -1941,8 +1941,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0d6bd37863e502278f0d59df8086d7ca5d80fc2b48828fe0e35283051b12cd31",
+      "kind": "own-words",
+      "url": "https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Today we will not pick the next president. For the people did that on November 3rd.",
+      "note": "More of the same source: Floor speech against the objection to Pennsylvania's electoral votes, published on his House website.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ed860279f32d617918ee4f3df0b2d5ea1d141764fcdfb13d4e3bd9fe163fdbe",
+      "kind": "own-words",
+      "url": "https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "If this objection succeeds, and the will of 7 million Pennsylvania voters is cast aside, it will end our representative democracy.There is no reasonable debate about what happened in this election in Pennsylvania. Almost 7 million Pennsylvanians voted. Joe Biden won by over 80,000 votes. This was certified by bipartisan local elected officials, including Republican officials; And every single court, whether the judge is a Democrat or Republican, has reaffirmed the outcome.Now, the objectors claim we do not know the will of the people because the election in Pennsylvania was somehow conducted corruptly.",
+      "note": "More of the same source: Floor speech against the objection to Pennsylvania's electoral votes, published on his House website.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.075Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f8a83ccca26a9dcd538c03ab52384acc9c0caf3fdcd3ba784e370b4e0520708",
+      "kind": "own-words",
+      "url": "https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Objectors are alleging this law was somehow a plot by Democrats to disadvantage Republicans and rig elections. This is false.",
+      "note": "More of the same source: Floor speech against the objection to Pennsylvania's electoral votes, published on his House website.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.075Z",
         "method": "webfetch"
       }
     }
@@ -1962,6 +2022,21 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.256Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brendan Boyle January 6 2021 electoral votes statement objection",
+        "opened: https://boyle.house.gov/boyle-speech-defense-pa-electoral-votes",
+        "note: other searches not run (stopped early after finding his own words on who won)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.075Z",
+      "by": "source-collector"
     }
   ]
 }
