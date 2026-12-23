@@ -317,7 +317,25 @@ describe('aliasesFrom', () => {
   });
 });
 
-import { createPageFetcher } from './researchVerifier.js';
+import { createPageFetcher, warmCongressPages } from './researchVerifier.js';
+
+describe('warmCongressPages', () => {
+  it('loads each congress.gov bill page once, several at a time, and leaves other pages for the verifier', async () => {
+    const seen: string[] = []; let open = 0; let most = 0;
+    const fetcher = createPageFetcher(async (u) => {
+      seen.push(u); open++; most = Math.max(most, open); await new Promise((r) => setTimeout(r, 5)); open--;
+      if (u.endsWith('/3')) throw new Error('timeout');
+      return `text of ${u}`;
+    });
+    const bill = (n: number) => `https://www.congress.gov/bill/119th-congress/house-bill/${n}`;
+    const n = await warmCongressPages([1, 2, 3, 4, 5, 1].map(bill).concat('https://a.gov/x', 'https://www.congress.gov.example.com/bill/1'), fetcher, 3);
+    expect(n).toBe(5); expect(seen).toHaveLength(5); expect(most).toBe(3);
+    // the verifier reads the same results from the cache: a page that failed is still a failed page
+    expect(await fetcher(bill(1))).toEqual({ ok: true, text: `text of ${bill(1)}` });
+    expect((await fetcher(bill(3))).ok).toBe(false);
+    expect(seen).toHaveLength(5);
+  });
+});
 
 describe('createPageFetcher', () => {
   it('caches results per URL within a batch', async () => {
