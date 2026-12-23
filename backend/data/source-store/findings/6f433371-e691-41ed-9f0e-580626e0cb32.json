@@ -1,0 +1,40 @@
+{
+  "politician_id": "6f433371-e691-41ed-9f0e-580626e0cb32",
+  "findings": [
+    {
+      "id": "f19bdc49a29c5a605d59bc6278dd380a0cf2db902913b44b45dceb83901fe782",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/freshman-orientation-assemblywoman-shondra-summers-armstrong",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "Summers-Armstrong rejects the idea pushed by Donald Trump that there was widespread voting fraud, noting Nevada's high turnout in the 2020 election. \"We have people who were previously incarcerated, who had done their time, now with an opportunity to vote,\" she said. \"That's not voter fraud. That's freedom. That is participating in their civic duty.\"",
+      "note": "The paper asked new legislators about the 2020 election. Words outside the quotation marks are the paper's. ",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://thenevadaindependent.com/article/freshman-orientation-assemblywoman-shondra-summers-armstrong"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:05:03.392Z",
+      "by": "source-collector"
+    }
+  ]
+}

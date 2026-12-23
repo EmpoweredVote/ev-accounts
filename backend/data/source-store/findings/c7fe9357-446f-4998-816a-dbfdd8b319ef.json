@@ -363,7 +363,41 @@
           "sha256": "de187ef25cd5f47f0d297669b22a0cca53216d84d235bfbe721c8efdd61e379f"
         }
       }
+    },
+    {
+      "id": "ead7b6c28d02306a266b6ecac0a1e735907803f6ac32f3fbab1dab51c9b8852b",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/freshman-orientation-assemblywoman-venicia-considine",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "Since she was elected, Considine said she has received emails from constituents questioning Nevada's election integrity. In her replies, she said she linked news articles debunking any claim of electoral fraud. She added that she supports the Legislature's changes during the 2020 special sessions and believes that the new laws helped people vote during a dangerous time. \"The right to vote is sacred. So to encourage people to vote is, to me … a given and I was really proud of Nevada for doing that,\" Considine said. \"I believe it was a free and fair election. And I believe that if it wasn't, we would have heard about it from our secretary of state, from our Legislature, from everybody.\"",
+      "note": "The paper asked new legislators about the 2020 election. Words outside the quotation marks are the paper's. ",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.391Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://thenevadaindependent.com/article/freshman-orientation-assemblywoman-venicia-considine"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:05:03.391Z",
+      "by": "source-collector"
+    }
+  ]
 }

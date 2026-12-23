@@ -731,6 +731,26 @@
           "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
         }
       }
+    },
+    {
+      "id": "1b3223d089df8b2aa38cddd0aaa8bfbbeb1c15db160a23d6f0eb8bf058dbe08a",
+      "kind": "own-words",
+      "url": "https://arizonasenatedemocrats.com/post/sundareshan-hernandez-respond-to-republican-backed-voter-intimidation-plans",
+      "date": "2024-08-29",
+      "date_precision": "day",
+      "passage": "Perhaps a better way of addressing this skepticism is to stop fabricating false claims of voter fraud. Since 2020, we've seen more debunked claims of voter fraud and illegal ballot collection than we can count, and yet no evidence was ever provided. Here’s an easier solution: If you have proof of voter fraud, show it; otherwise, stop making it up.",
+      "note": "Joint press statement of two state senators on plans to watch voters.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:05:03.392Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -800,6 +820,19 @@
       ],
       "found": 1,
       "at": "2026-11-11T04:20:54.685Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and pages found by it"
+      ],
+      "places": [
+        "opened by script: https://arizonasenatedemocrats.com/post/sundareshan-hernandez-respond-to-republican-backed-voter-intimidation-plans"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:05:03.392Z",
       "by": "source-collector"
     }
   ]
