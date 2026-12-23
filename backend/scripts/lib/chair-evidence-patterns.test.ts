@@ -142,6 +142,10 @@ describe('NAMES_INSTRUMENT — the eleventh widening (dotted bill numbers, Ohio)
     }
   });
 
+  it('sees a numbered memorial, and refuses one with no number', () => {
+    for (const s of ['HJM 4003', 'SJM8008', 'HCM 2001']) expect(NAMES_INSTRUMENT.test(s), s).toBe(true);
+    for (const s of ['the HJM passed', 'HM 12 pencils', 'a memorial to Congress']) expect(NAMES_INSTRUMENT.test(s), s).toBe(false);
+  });
   it('sees a numbered HJR, HCR or SCR written without dots', () => {
     for (const s of ['HJR 2', 'HCR 18', 'SCR7', 'SJR 10']) expect(NAMES_INSTRUMENT.test(s), s).toBe(true);
   });

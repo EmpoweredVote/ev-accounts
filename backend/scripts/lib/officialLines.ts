@@ -1,27 +1,42 @@
 /** The matching half of scripts/stage5/official-lines.ts: which saved official line answers which vote. No I/O. */
 import type { OfficialLine } from '../../src/lib/officialRecordEvidence.js';
 
-export interface Need { url: string; official: string; act: string; instrument?: string }
+/** `call`: the vote's key in rollcall-map.json, for a state that files every roll call of a bill under one address (Washington). */
+export interface Need { url: string; official: string; act: string; instrument?: string; call?: string }
 export interface RollCall { legiscan: string; date: string; yea: number; nay: number }
 export interface PersonLine { url: string; line: string; parsed: OfficialLine }
 
-/** `tallies`: "<url>|<bill>|<chamber>|<date>" -> "yea-nay" of the saved record. `csv`: legiscan-evidence.csv as written. */
+const VOTES = ['yea', 'nay', 'abstain'];
+
+/**
+ * `tallies`: "<url>|<bill>|<chamber>|<date>" -> "yea-nay" of the saved record. `csv`: legiscan-evidence.csv as written.
+ * `sponsored`: "<url>|<bill>|<chamber>" -> the store's bill id, from the saved record. A sponsor list prints no date and a
+ * bill number comes back every session, so a sponsorship is matched on that id and never on the number alone.
+ */
 export function takeOfficialLines(needs: Record<string, Need[]>, map: Record<string, RollCall>, csv: string,
-  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>) {
+  linesOf: Map<string, PersonLine[]>, tallies: Map<string, string>, sponsored = new Map<string, string>()) {
   const calls = new Map(Object.entries(map).map(([k, v]) => [v.legiscan, { chamber: k.split('|')[1], ...v }]));
-  const have = new Set(csv.split('\n').slice(1).map((l) => /^"?([^",]+)"?,"?[^",]+"?,"?([^",]+)"?,/.exec(l)).filter(Boolean).map((m) => `${m![1]}|${m![2]}`));
+  // A name can hold a comma or quote marks ("Luther H. Cifers, III"), so a quoted field is read whole.
+  const field = (q: string | undefined, bare: string | undefined) => q === undefined ? bare : q.replace(/""/g, '"');
+  const have = new Set(csv.split('\n').slice(1)
+    .map((l) => /^(?:"((?:[^"]|"")*)"|([^",]*)),(?:"[^"]*"|[^",]*),(?:"([^"]*)"|([^",]*)),/.exec(l)).filter((m) => m !== null)
+    .map((m) => `${field(m[1], m[2])}|${field(m[3], m[4])}`));
   const added: { name: string; url: string; line: string }[] = [];
   let left = 0;
   const out: Record<string, Need[]> = {};
   for (const [name, vs] of Object.entries(needs)) {
     out[name] = vs.map((v) => {
       if (have.has(`${name}|${v.url}`)) return v;
-      const call = calls.get(v.url);
+      const mine = linesOf.get(name) ?? [];
+      const one = v.call ? map[v.call] : undefined;
+      const call = v.call ? one && { chamber: v.call.split('|')[1], ...one } : calls.get(v.url);
       const m = /^[A-Z]{2}-([A-Z]+)-(\d+)-/.exec(v.instrument ?? '');
-      const hits = !call || !m ? [] : (linesOf.get(name) ?? []).filter(({ url, parsed: p }) => p.act !== 'sponsor'
-        && p.bill === `${m[1]}${m[2]}` && p.date === call.date
-        && (call.chamber === 'S' ? p.chamber === 'Senate' : p.chamber === 'House' || p.chamber === 'Assembly')
-        && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`);
+      const hits = !m ? [] : !VOTES.includes(v.act)
+        ? mine.filter(({ url, parsed: p }) => p.act === 'sponsor' && sponsored.get(`${url}|${p.bill}|${p.chamber}`) === v.instrument)
+        : !call ? [] : mine.filter(({ url, parsed: p }) => p.act !== 'sponsor'
+          && p.bill === `${m[1]}${m[2]}` && p.date === call.date
+          && (call.chamber === 'S' ? p.chamber === 'Senate' : p.chamber === 'House' || p.chamber === 'Assembly')
+          && tallies.get(`${url}|${p.bill}|${p.chamber}|${p.date}`) === `${call.yea}-${call.nay}`);
       if (hits.length !== 1) { left += 1; return v; }
       // The merge pairs a line with its vote by person and page, so one page can answer only one vote per person.
       if (added.some((a) => a.name === name && a.url === hits[0].url)) throw new Error(`${name}: two votes on one saved page, ${hits[0].url}`);

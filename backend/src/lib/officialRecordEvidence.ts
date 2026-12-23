@@ -46,6 +46,8 @@ export interface OfficialRecord {
   tally?: { yea: number; nay: number };
   /** Every name the page prints for this record, exactly as printed; `side` for a vote. */
   printed: { name: string; side?: OfficialSide }[];
+  /** For a sponsor list: the store's bill id (WA-HJM-4003-2023). official-lines.ts matches on it; no check reads it. */
+  instrument?: string;
   /** Key into `rosters`: every member of that chamber in that session ("House and Senate" = both). */
   roster: string;
 }
