@@ -40,3 +40,11 @@ searches that found nothing. Make the script exit 1 if anyone is missing. On thi
 in `people/` with `useful: false`: it is a lead. A vote read in the board's own minutes, with a count, goes on an
 instrument (`school:<geoid>`). A vote known only from news or a guide is a `record` finding with the motion named and no
 instrument. When one record holds several members' words, give each text to its speaker and check the name on the page.
+
+**Coding.** A coder's brief leaves out the "Local rulings" part of RULINGS.md, and the generic template says a local
+record never seats alone. So before `coder-inputs.ts`, add a school section to the topic's `coder-notes.md` (LR1: a
+unanimous vote counts, the tally does not gate it; LR4: consent and bundled votes never count; a duty from a higher law
+never seats) and a `school:` part to `evidence_basis_by_level` in `coder-config.json`, then rebuild the coder sheet.
+There is no `school` coder unit: use `--unit state:xx`. `ladder-health.ts` takes `school:xx` units. Write the "searched,
+nothing found" codes by script from the search entries; an entry that starts with `gap:` is not a place searched.
+Measured on library books (2026-12-23): 110 members, 3 coders of 37, about 670,000 tokens, half again the estimate.
