@@ -1779,7 +1779,241 @@
           "sha256": "0b1e2ff344b67d196167d3c507dfb15463ed40ae5d0ce667561b508fa9b3a633"
         }
       }
+    },
+    {
+      "id": "d842819ebd295e2690e87c590df79c91a2016d3a7d408ad285d078dace1807bc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-04",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2025-12-04): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "0a0325a7cbbb659e72cbe1f5ec7b56e830dac6c72e44117f6bdf52ab9d95163b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-08-02",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2024-08-02): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "486bd9e737ca16b4e011b0209c86302cc887d13d60f98ccfbad968c35311b5f8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6830",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6830-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-03",
+      "note": "co sponsor of US-HR-6830-2023 (cosponsor 2024-01-03): HR 6830 (118th Congress): Books Save Lives Act.",
+      "subjects": [
+        "school libraries must hold books by and about underrepresented groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6830-2023.introduced.txt",
+          "sha256": "ea6f891e5069bce45242fda15e25bf965aa524571f7cdb83e21c8f469ab1da93"
+        }
+      }
+    },
+    {
+      "id": "0b785b8a3803984f004b0e62af57e506c868eb66be499da9acfe35fb225d1445",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1499",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1499-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-24",
+      "note": "co sponsor of US-HRES-1499-2024 (cosponsor 2024-09-24): HRES 1499 (118th Congress): Expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1499-2023.ih.htm",
+          "sha256": "89e5de10bab47f2786500a00c91666db1d944cdd904ac881d4c6e02db8eb7cf8"
+        }
+      }
+    },
+    {
+      "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-01",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-01): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
+      "id": "162b4e8ea7eac0d519e6dbce4840382723d334091b9a4cea527220b7a22e484f",
+      "kind": "own-words",
+      "url": "https://beatty.house.gov/media-center/press-releases/beatty-bats-down-republicans-desperate-effort-to-overturn-2020-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The reality is that President-elect Joe Biden won fair and square, as Trump's own officials have conceded and every court of law has concluded over and over again.\"",
+      "note": "Beatty's own press release on Jan 6 2021, published by her House office. She says Biden won fair and square. The sentence continues: 'as Trump's own officials have conceded and every court of law has concluded over and over again.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5716bdd8655200173df1fa3976f0ce6df977607551cdcb4f10ba2732844363b7",
+      "kind": "own-words",
+      "url": "https://beatty.house.gov/media-center/press-releases/beatty-bats-down-republicans-desperate-effort-to-overturn-2020-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Congresswoman Joyce Beatty (OH-03) issued the following statement in advance of the meeting of the Electoral College for the 2020 Presidential Election:\"I will vote to certify the Electoral College results because doing otherwise is bowing to Trump's demands, living with your head in the sand or, even worse, taking far-flung conspiracy theories—from the darkest corners of the Internet—as fact.",
+      "note": "Beatty's stated reason for voting to certify, in the same press release. The sentence continues past this quote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9beae4edbadde861f35664f746400b6fafb81690989f5000e561c79aebc99894",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan 6 2021, first objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "note": "House Clerk roll call, Jan 6 2021, first objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8bc287dbe702f98df15ce2999eae40d4ccabcda5aa92c6d6c0c0b5b04e9cde55",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan 7 2021, second objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "note": "House Clerk roll call, Jan 7 2021, second objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joyce Beatty \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://beatty.house.gov/media-center/press-releases/beatty-bats-down-republicans-desperate-effort-to-overturn-2020-election (twice)",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.253Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

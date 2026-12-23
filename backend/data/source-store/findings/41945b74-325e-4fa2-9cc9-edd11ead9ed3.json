@@ -1434,6 +1434,28 @@
           "sha256": "cee99fd043eed4ceaac49cefd7749b511fb3d66f334347d24d2950e7415c26d8"
         }
       }
+    },
+    {
+      "id": "e3b29e95b20f2817bbd39260fb4115aea92eea4a3b1f3223023ef05cb67690c4",
+      "kind": "record",
+      "url": "https://auchincloss.house.gov/media/press-releases/statement-auchincloss-certification-electoral-college",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "—Today, Congressman Jake Auchincloss (D, MA-04) released the following statement on his plans to vote for certification of the Electoral College and the future of our country: “Today I am voting to certify the results of the Electoral College in what should be a symbolic process that showcases our nation's commitment to democracy and the peaceful transfer of power.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: His own House press release on the day. He did not object to electors. It does not name a winner in the text read; it calls the effort a temper tantru",
+      "note": "His own House press release on the day. He did not object to electors. It does not name a winner in the text read; it calls the effort a temper tantrum from a defeated president. Exact quote not re-checked word for word beyond the page reader's copy.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1463,6 +1485,22 @@
       "found": 8,
       "at": "2026-10-30T20:49:41.318Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jake Auchincloss \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jake Auchincloss January 6 2021 electoral votes statement objection",
+        "opened: https://auchincloss.house.gov/media/press-releases/statement-auchincloss-certification-electoral-college",
+        "not run: search 3 (interview/debate)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

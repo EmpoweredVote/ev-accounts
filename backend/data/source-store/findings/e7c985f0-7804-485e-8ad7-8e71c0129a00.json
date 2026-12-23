@@ -1351,6 +1351,79 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d7a93cfd3d6771204cfc7d8d15e5197f2264c9034900c5f3857f01f961165203",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-16",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2024-05-16): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "24708b9a72d758d212026d50e12cd67c12bf3582e51340bdd23867e22057fb18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-05",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2024-01-05): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "117c87168a1ca9dfc035a3b8cd11cfb6ffd50bdd7542e5a4d9d58571fc500340",
+      "kind": "own-words",
+      "url": "https://newjerseyglobe.com/section-2/kim-statement-of-biden-nominations/",
+      "date": "2020-11-23",
+      "date_precision": "day",
+      "passage": "These nominations by President-Elect Biden give me hope that the incoming administration will not only take seriously the issues facing America on a global stage, but will do the hard work to bring our allies together and reestablish America’s leadership in the world.",
+      "note": "Words that only call Joe Biden president-elect; they do not say who won or whether the election was fair. Statement by then-Rep. Kim on Biden's nominations, published by New Jersey Globe.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.237Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1381,6 +1454,24 @@
       "found": 4,
       "at": "2026-10-31T00:46:42.077Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andy Kim \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Andy Kim January 6 2021 electoral votes statement objection",
+        "search: Andy Kim \"2020 election\" interview OR debate",
+        "search: Andy Kim 2020 election Biden won/legitimately/stolen Senate hearing nominee",
+        "opened: https://newjerseyglobe.com/section-2/kim-statement-of-biden-nominations/",
+        "blocked: https://www.kim.senate.gov/wp-content/uploads/2026/01/FLOOR-REMARKS-January-6th-Anniversary-010626.pdf (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.237Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

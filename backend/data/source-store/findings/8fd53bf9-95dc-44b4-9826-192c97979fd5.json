@@ -461,5 +461,28 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Robert Onder \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Robert Onder January 6 2021 electoral votes statement objection",
+        "search: Bob Onder Missouri congressional candidate 2020 election stolen OR legitimate OR Biden",
+        "search: Bob Onder paper ballots bill 2020 election irregularities",
+        "search: Bob Onder Congress 2020 election Biden interview OR debate 2024",
+        "search: Onder \"2020 saw some of the worst violations of election integrity\"",
+        "search: Bob Onder Schaefer primary 2024 asked Biden won 2020",
+        "blocked/404: https://www.senate.mo.gov/21web/?p=60611 (could not open; search snippet only, not saved)",
+        "opened: https://abc17news.com/news/2024/07/24/missouri-third-congressional-district-candidate-dr-bob-onder/ (nothing on 2020)",
+        "blocked: https://missouriindependent.com/2021/09/20/the-big-lie-remains-a-big-part-of-missouri-u-s-senate-race/ (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

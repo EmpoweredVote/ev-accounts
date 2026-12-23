@@ -9,6 +9,7 @@
  * file, a local record never seats alone (RULINGS.md "Stage 5 rulings"), and `evidence_basis` says what the
  * cited findings are. Pure.
  */
+import { ladderSize } from './ladderSize.js';
 import { z } from 'zod';
 import { BLANK_CLASSES, type BlankClass } from './seatRate.js';
 import type { Finding, PersonFindings } from './sourceStore.js';
@@ -79,6 +80,7 @@ export function checkCode(code: Stage5Code, pf: PersonFindings): string[] {
 
   if (code.outcome === 'seated') {
     if (code.value === undefined) out.push('a seat needs a value');
+    if (code.value !== undefined && code.value > ladderSize(code.topic_key)) out.push(`${code.topic_key} has ${ladderSize(code.topic_key)} rungs, so ${code.value} is not a rung`);
     if (cited.some((f) => f.local_record) && !cited.some((f) => f.kind === 'own-words')) {
       out.push('a local record never seats alone: it supports their own words, so cite their own words too');
     }

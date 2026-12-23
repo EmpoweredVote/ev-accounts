@@ -801,7 +801,256 @@
           "sha256": "b9ce01ed24b4adb6cec55e4957da0e10d66f240c09c0a5ea290f26a8f4878bf5"
         }
       }
+    },
+    {
+      "id": "ace018c6a61f484c029850693e1da8d9a32307894ab7ae0cd5ee3acb57c6d520",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1307",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-S-1307-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-06",
+      "note": "co sponsor of US-S-1307-2023 (cosponsor 2023-09-06): S 1307 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-S-1307-2023.introduced.txt",
+          "sha256": "0bfe8c676a16cb58d625308bc68052dec55647620a8782e5cf6103744398e065"
+        }
+      }
+    },
+    {
+      "id": "a45db270f07c2691c8664ebfa48ef2e297229e6840ae70e09144d7493eb0d71a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3365",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-3365-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-04",
+      "note": "co sponsor of US-S-3365-2025 (cosponsor 2025-12-04): S 3365 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-S-3365-2025.introduced.txt",
+          "sha256": "1747d71aa307baf516751a8a0b9f91b5de299b697c9810b877c06fdccabff394"
+        }
+      }
+    },
+    {
+      "id": "e3d37992f353b8f910856594df026f53ae445a87eb6722d2187bac0e98bace7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/372",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-372-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-09-27",
+      "note": "prime sponsor of US-SRES-372-2023 (introduced 2023-09-27): SRES 372 (118th Congress): A resolution expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-372-2023.is.htm",
+          "sha256": "23365b751d18a09e87c736fc0c188a1f378e63eb72fcfe3e19c16ec0dd57f694"
+        }
+      }
+    },
+    {
+      "id": "26403894be477962b050a2fe6ee38bf77b5897034424b33c0030a6fb24142e8f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/443",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-443-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-10-08",
+      "note": "prime sponsor of US-SRES-443-2025 (introduced 2025-10-08): SRES 443 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-443-2025.is.htm",
+          "sha256": "8813c54efe4d54d0cb7879abf18b7c2c3cc094e27bcab21f097bea7f942d190e"
+        }
+      }
+    },
+    {
+      "id": "0f1ec8ac4701fa9e4b3b69c8f5b35edd5b1a97a514c8fb0c91ffc6ef2729d683",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-resolution/838",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-838-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-11-17",
+      "note": "prime sponsor of US-SRES-838-2022 (introduced 2022-11-17): SRES 838 (117th Congress): A resolution expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-838-2021.is.htm",
+          "sha256": "a0675678b7285fe16fee83dde5bcfd26e5da3311049e3c743441a8baa8916df7"
+        }
+      }
+    },
+    {
+      "id": "d47059810208e946171c51abeb4d401d00b66e6c60aa1b3cd649da6d8144433c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/857",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-857-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-09-25",
+      "note": "prime sponsor of US-SRES-857-2024 (introduced 2024-09-25): SRES 857 (118th Congress): A resolution expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-857-2023.is.htm",
+          "sha256": "bb1ae6f6416f32a7b72598a472f93baea3b701fc7c0ebb082c15ea43bd50a0ab"
+        }
+      }
+    },
+    {
+      "id": "de0be75ab8074c62d90a39e043a71d629340da66c4b3a3ddadc67d6fc3d54fd8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-920-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-09-29",
+      "note": "prime sponsor of US-SRES-920-2026 (introduced 2026-09-29): SRES 920 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
+          "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
+        }
+      }
+    },
+    {
+      "id": "7d4814a7b88c4a81139c52b1334c2dc12570ae1e037567ec5b52b1a28b1046a6",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On the Objection (Shall the Objection Submitted by the Gentleman from Arizona, Mr. Gosar, and the Senator from Texas, Mr.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Senate roll call on the Arizona objection, Jan 6, 2021, published by senate.gov: Schatz voted Nay (did not sustain the objection). No reason from him ",
+      "note": "Senate roll call on the Arizona objection, Jan 6, 2021, published by senate.gov: Schatz voted Nay (did not sustain the objection). No reason from him found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c886688ce69070548c8f8c0d6bcac5f32c48a948999216c346abc9d1fb74deaf",
+      "kind": "own-words",
+      "url": "https://www.schatz.senate.gov/news/press-releases/schatz-warns-against-ongoing-threats-to-american-democracy-commemorates-january-6-capitol-attack",
+      "date": "2022-01-04",
+      "date_precision": "day",
+      "passage": "“A year ago, there was an attempted overthrow of American democracy right here in this building.",
+      "note": "Schatz's Senate floor remarks on the first anniversary of Jan 6, published by his Senate office. He does not name a winner in the text found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brian Schatz \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brian Schatz January 6 2021 electoral votes statement Senate floor objection",
+        "opened: https://www.schatz.senate.gov/news/press-releases/schatz-warns-against-ongoing-threats-to-american-democracy-commemorates-january-6-capitol-attack",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm (opened twice)",
+        "not run: interview/debate search"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

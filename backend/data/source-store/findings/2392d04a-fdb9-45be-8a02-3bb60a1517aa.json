@@ -1340,7 +1340,71 @@
           "sha256": "77d40f33fba81297ad687e3148b15223df968e2fc267d50e6671bcf5013bcbe7"
         }
       }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "ea41b14ab52ccdb99485c1866878be38fb7f6df83c092a9613b3b6c17bda120f",
+      "kind": "own-words",
+      "url": "https://crawford.house.gov/media/in-the-news/3-state-delegates-in-dc-accept-vote-of-electors",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "\"The Electoral College votes are cast, and Joe Biden is the President-elect.",
+      "note": "Quote attributed to Womack in an Arkansas party-Gazette article of Dec 15, 2020 (by Frank E. Lockwood and Rachel Herzog), reposted on Rep. Crawford's site. It calls Biden President-elect; it does not address fairness or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steve Womack \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Steve Womack January 6 2021 electoral votes statement objection",
+        "search: Steve Womack 2020 election interview OR town hall Biden legitimately elected",
+        "opened: https://www.nwaonline.com/news/2021/jan/06/guest-commentary-constitutionally-suspect/ (twice)",
+        "opened: https://crawford.house.gov/media/in-the-news/3-state-delegates-in-dc-accept-vote-of-electors"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

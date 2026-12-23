@@ -1366,7 +1366,128 @@
           "sha256": "cc2bfc9fbba2f185e371c30f9ef3b8fc7e6cc73b8aa71701b62fa283c45be272"
         }
       }
+    },
+    {
+      "id": "e06fd968fce85e7d0cda5b20ed6ed69412494aea43304b936ded4c2d88b1fb91",
+      "kind": "own-words",
+      "url": "https://pappas.house.gov/media/press-releases/rep-pappas-vote-affirm-2020-presidential-election-results",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Pappas To Vote to Affirm 2020 Presidential Election ResultsJanuary 6, 2021 Press ReleaseToday, ahead of the Congress's vote to affirm the results of the 2020 presidential election, Congressman Chris Pappas (NH-01) released a video confirming that he will abide by the oath of office he took on Sunday and will vote to affirm the results of the 2020 presidential election as certified by state election officials.",
+      "note": "Pappas's own press release on his House website, Jan. 6, 2021, saying he would vote to affirm the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bae9de90ad073bc1f5ca8302b2669801625bf06e9ca27c0489c97337cfe89668",
+      "kind": "own-words",
+      "url": "https://pappas.house.gov/media/press-releases/rep-pappas-vote-affirm-2020-presidential-election-results",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Despite the efforts of some members of Congress to gin up falsehoods about the November election, Rep.",
+      "note": "Same release; his reason for affirming and his view of the fraud claims. Fragment of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7e979e9a6e32b11ee03be01fb37532cec22a45dc7477acf45759258aa4bc3b2a",
+      "kind": "own-words",
+      "url": "https://pappas.house.gov/media/press-releases/rep-pappas-vote-affirm-2020-presidential-election-results",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Pappas remains confident the truth will prevail.\"The election is over. Now is the time for leadership, not politics.",
+      "note": "Same release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e32d1e97808a76cd5ec5c5cca995c3348516405db226d79d4a9e889e8e1ae957",
+      "kind": "own-words",
+      "url": "https://pappas.house.gov/media/press-releases/pappas-statement-on-january-6th-anniversary",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "Capitol:“Five years ago violent insurrectionists stormed the United States Capitol in an attempt to stop the peaceful transfer of power and overturn the results of a free and fair election.",
+      "note": "Pappas's own statement on the fifth anniversary of January 6, on his House site. It calls the election overturned in the attack \"a free and fair election\" but does not name 2020 or the winner on the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d40d10572cc768f119a16c3bc2e8bd19a88ad145f63f35c71abaa52488f8c31f",
+      "kind": "own-words",
+      "url": "https://pappas.house.gov/media/press-releases/pappas-on-two-year-anniversary-of-the-attack-on-the-capitol",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "Capitol: “Two years ago on January 6th, a group of violent insurrectionists attacked the Capitol and attempted to overturn a free and fair election.",
+      "note": "Fragment of Pappas's own two-year anniversary statement, on his House site. The page does not name 2020 or the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.235Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chris Pappas \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Pappas January 6 2021 electoral votes statement certify",
+        "opened: https://pappas.house.gov/media/press-releases/rep-pappas-vote-affirm-2020-presidential-election-results (twice)",
+        "not run: interview/debate search; official roll call not opened",
+        "search: Chris Pappas 2020 election free and fair Biden won January 6 anniversary statement",
+        "opened: https://pappas.house.gov/media/press-releases/pappas-statement-on-january-6th-anniversary",
+        "opened: https://pappas.house.gov/media/press-releases/pappas-on-two-year-anniversary-of-the-attack-on-the-capitol",
+        "opened: https://pappas.house.gov/media/press-releases/rep-pappas-statement-january-6th-anniversary"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.235Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

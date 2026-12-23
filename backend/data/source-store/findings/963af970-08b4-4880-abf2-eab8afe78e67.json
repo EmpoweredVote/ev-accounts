@@ -1804,7 +1804,185 @@
           "sha256": "0d874cea49b80e2d639ede0894fb120a630b4c5152ac55a217efd53384837856"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "138b9b2492e27df24ad2b53b08e4d1280a334b5d604d590e72d8849212282691",
+      "kind": "own-words",
+      "url": "https://www.wamc.org/north-country-news/2021-01-04/new-york-representative-to-challenge-electoral-college-results",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Reelected to a third term in November, Stefanik says she is not taking the decision lightly: “I am acting to protect our democratic process.",
+      "note": "Her Jan 4, 2021 statement announcing she would object to contested electors, as quoted by WAMC (public radio). Also quoted there: \"I believe those questions exist.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d873704e52bc651e2d012e5bce7db9576dd406a4992c855351653fe7163cc77d",
+      "kind": "own-words",
+      "url": "https://townhall.com/news/cortneyobrien/2021/01/04/elise-stefanik-statement-on-electoral-college-n2582510",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "\"I do not take this action lightly.",
+      "note": "Her statement as quoted by Townhall (news site), Jan 4, 2021. Reasons she named, in her words: \"unprecedented voting irregularities\", \"unconstitutional overreach by unelected state officials and judges ignoring state election laws\", and \"a fundamental lack of ballot integrity and ballot security.\" Her Jan 6 vote to object to Pennsylvania is reported in search results but the Congressional Record page was not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bfd25fddb5c28c195ed02e765f21d0089ac7477c5c5d4203a35cb92e601a565b",
+      "kind": "own-words",
+      "url": "https://www.wcax.com/2024/02/09/stefanik-i-would-not-have-done-what-mike-pence-did-january-6/?outputType=amp",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "It was unconstitutional when there was circumventing state legislatures, unilaterally changing election law.",
+      "note": "Her words in a CNN interview of Feb 8, 2024, reported by WCAX. She also said \"I would not have done what Mike Pence did.\" and \"There was unconstitutional overreach in states like Pennsylvania.\" She did not directly say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "befb8e6fe98534974d33d42e92c8cc961641e1a0aa5e5b03328fe0b9b5837ea2",
+      "kind": "own-words",
+      "url": "https://www.nbcnews.com/politics/2024-election/republican-elise-stefanik-wont-commit-certifying-2024-election-results-rcna132700",
+      "date": "2024-01-07",
+      "date_precision": "day",
+      "passage": "“What we saw in 2020 was unconstitutional circumventing of the Constitution, not going through state legislators when it comes to changing election law.”Elise Stefanik echoes Trump’s comments calling Jan.",
+      "note": "Partial sentence from her Meet the Press interview, Jan 7, 2024, as reported by NBC News. She did not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Elise Stefanik January 6 2021 electoral votes statement objection Pennsylvania",
+        "search: Stefanik statement I will object electoral Pennsylvania ... stefanik.house.gov",
+        "search: Elise Stefanik \"2020 election\" interview Biden won OR stolen OR fraud 2023 OR 2024 OR 2025",
+        "opened: https://townhall.com/news/cortneyobrien/2021/01/04/elise-stefanik-statement-on-electoral-college-n2582510",
+        "opened: https://www.wamc.org/north-country-news/2021-01-04/new-york-representative-to-challenge-electoral-college-results",
+        "opened: https://www.wcax.com/2024/02/09/stefanik-i-would-not-have-done-what-mike-pence-did-january-6/?outputType=amp",
+        "opened: https://www.nbcnews.com/politics/2024-election/republican-elise-stefanik-wont-commit-certifying-2024-election-results-rcna132700",
+        "blocked: https://m.washingtontimes.com/news/2024/feb/9/elise-stefanik-says-she-wouldnt-have-certified-202/ (403)",
+        "blocked: https://www.dailygazette.com/ade/news/local-news/2021/01/stefanik-objected-to-pennsylvania-electors (429)",
+        "opened (page not found): https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH112.htm",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -2109,6 +2109,73 @@
           "sha256": "0d8cf5dbb95e97dd76c7a48e4ccad96d1e61f87717b8d7fa61ae1efdb7c2371d"
         }
       }
+    },
+    {
+      "id": "eea0a99ca1f19bf788683470746c36651cd39d62e821206990692078da76bd73",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-03",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-02-03): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "5be2cb48cbc3b32973143c4dee4c85be65716e7c0304209ffbcc1e6b36c240dd",
+      "kind": "own-words",
+      "url": "https://garamendi.house.gov/?p=1701",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Former President Trump attempted to employ this very method following his defeat to President Joe Biden when he asked his supporters in Congress to decertify the lawful results of the 2020 Presidential Election.",
+      "note": "His House press release announcing an amendment on state legislatures overturning election results (page shows Nov 9, 2022). Calls the 2020 results lawful and the loss one 'to President Joe Biden'. Quote is a clause, not a whole sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "60dd6d583dbc8d40774f2af0c447d33e214624dda7cac0bc674f5643313444e2",
+      "kind": "own-words",
+      "url": "https://garamendi.house.gov/?p=1615",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“Democracy is fragile – it is all of our responsibility to protect it.",
+      "note": "His House statement on the Capitol attack and his vote to certify the 2020 election (the page shows a 2022 date; the title says it covers the vote to certify). The text I could copy exactly says little about the result itself.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2182,6 +2249,24 @@
       "found": 4,
       "at": "2026-10-30T20:03:45.677Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Garamendi January 6 2021 electoral votes statement objection",
+        "search: John Garamendi \"2020 election\" Biden won OR stolen OR fraud",
+        "(not run: the 'interview OR debate' search, for lack of time)",
+        "blocked/404: https://garamendi.house.gov/media/press-releases/rep-garamendi-s-statement-insurrection-us-capitol-and-vote-certify-2020",
+        "opened: https://garamendi.house.gov/?p=1615",
+        "opened: https://garamendi.house.gov/?p=1701"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

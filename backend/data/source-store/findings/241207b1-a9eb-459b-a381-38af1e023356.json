@@ -1051,6 +1051,53 @@
           "sha256": "cee99fd043eed4ceaac49cefd7749b511fb3d66f334347d24d2950e7415c26d8"
         }
       }
+    },
+    {
+      "id": "48e27b03c5cdac97965b5fa8f906d55c5ee0313ffa33612b9e8945446310e20c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-05-11",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-05-11): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "c1248e0670a39b894e8856e513d8cf2ed459645dd2d463e6ae8ff86d85a9b26c",
+      "kind": "own-words",
+      "url": "https://amo.house.gov/press-release/amo-statement-on-anniversary-of-january-6th-attack-on-us-capitol-and-trump-s-attempt-to-overthrow-free-and-fair-election",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "Capitol:“Five years ago, a violent mob stormed our nation’s Capitol at the behest of President Donald Trump, seeking to overturn a free and fair election.",
+      "note": "Press release from Amo's House office on the fifth anniversary of Jan 6. It calls the election 'free and fair' but does not name 2020 or the winner. Amo was not in Congress in January 2021, so there is no electoral-vote record.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1163,6 +1210,23 @@
       "found": 0,
       "at": "2026-12-22T19:22:49.027Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gabe Amo \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Gabe Amo January 6 2021 electoral votes statement objection",
+        "search: Gabe Amo \"2020 election\" interview OR debate",
+        "opened: https://amo.house.gov/press-release/amo-statement-on-anniversary-of-january-6th-attack-on-us-capitol-and-trump-s-attempt-to-overthrow-free-and-fair-election",
+        "blocked: https://www.browndailyherald.com/article/2023/11/democrat-gabe-amo-and-republican-gerry-leonard-face-off-in-cd1-election-debate (HTTP 403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.269Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

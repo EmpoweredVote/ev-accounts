@@ -990,7 +990,51 @@
           "sha256": "b15eff6d8536144d5a4a13d9e3de6be5dfe3ab59a05b8e216bc89150612eb0c0"
         }
       }
+    },
+    {
+      "id": "a987f92db9f9b76dcf5fc15769c769f9d7ae1cc800f4122197186cab1a4c20e1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-12",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2023-12-12): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jennifer McClellan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jennifer McClellan January 6 2021 state senator statement insurrection election Biden",
+        "search: Jennifer McClellan \"2020 election\" interview OR debate Biden legitimately won",
+        "no page about her opened; nothing found in results"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

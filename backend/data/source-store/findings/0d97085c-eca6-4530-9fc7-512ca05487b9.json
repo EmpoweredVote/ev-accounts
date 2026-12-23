@@ -1117,6 +1117,33 @@
           "sha256": "b6bf56ecfba90762af07308a3bbb7e260a759e010134fcf98a6766492609c242"
         }
       }
+    },
+    {
+      "id": "6152e991dc7ac2f2ae5546cbaf349256182e056549ab8bd6e6a81b0ddb77ad6c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/324",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-324-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-11",
+      "note": "co sponsor of US-HRES-324-2023 (cosponsor 2023-05-11): HRES 324 (118th Congress): Expressing support for the staff of this Nation's public, school, academic, and special libraries and the essential services they provide to our communities, recognizing the need for funding commensurate with the broad scope of social services and community supports provided by libraries, preserving the right of all citizens to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-324-2023.ih.htm",
+          "sha256": "7315c678b1749e6effe8875f951a18562b23d69a69cfc548d6b6cf16397d1252"
+        }
+      }
     }
   ],
   "searches": [
@@ -1149,6 +1176,24 @@
       "found": 10,
       "at": "2026-10-30T15:17:42.394Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bill Keating 2020 election Biden won OR stolen OR fraud",
+        "search: Bill Keating January 6 2021 electoral votes statement",
+        "search: Bill Keating 2020 election interview OR debate",
+        "search: Bill Keating statement Trump attempt overturn election Biden won",
+        "search: keating.house.gov statement January 6 2021 certify electoral college",
+        "blocked: https://votesmart.org/candidate/public-statements/4743/bill-keating/12/elections (404)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.225Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

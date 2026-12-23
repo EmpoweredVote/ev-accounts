@@ -1146,6 +1146,86 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "02b403002f0e8ac24196d7e8c6ac5d5dad851d0bffb5ac9c5ed9a93526d37e18",
+      "kind": "own-words",
+      "url": "https://speakeremeritapelosi.house.gov/newsroom/123120-0",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "Pence, which attempts to unconstitutionally grant the Vice President the power to personally choose presidential electors, against the results of the popular vote and the certified Electoral College results: \"President-elect Joe Biden and Vice President-elect Kamala Harris decisively won the 2020 election, with a record number of votes and an historic margin of victory.",
+      "note": "Pelosi statement on the House amicus brief in Gohmert v. Pence, published on her office site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fb5f354954b8c22b4d2338bdf43cea3bbfabf73e323b3e24187f269e7c8c7cb5",
+      "kind": "own-words",
+      "url": "https://speakeremeritapelosi.house.gov/newsroom/123120-0",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "Yet, President Trump and Republicans in Congress have refused to respect the will of the American people and instead have spread dangerous conspiracy theories and brought over fifty extreme, failed lawsuits in a brazen attempt to overturn the certified results of the 2020 election.\"The Gohmert lawsuit has zero legal merit and is yet another sabotage of our democracy.\"There is no doubt that, despite this desperate unpatriotic charade, on January 6, Joe Biden will be confirmed by the acceptance of the vote of the Electoral College as the 46th President of the United States.\"",
+      "note": "Same statement; her reason for the House filing in that case. She presided over the January 6 joint session; no objection by her found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d07022ec752e60e77f96f201d47bf72ef682cecd930d770cd107040935ce7ddb",
+      "kind": "own-words",
+      "url": "https://pelosi.house.gov/news/press-releases/pelosi-statement-on-house-filing-amicus-brief-in-gohmert-v-pence",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "Pence, which attempts to unconstitutionally grant the Vice President the power to personally choose presidential electors, against the results of the popular vote and the certified Electoral College results: \"President-elect Joe Biden and Vice President-elect Kamala Harris decisively won the 2020 election, with a record number of votes and an historic margin of victory.",
+      "note": "Pelosi's own press release on the House amicus brief in Gohmert v. Pence (a different filing from Texas v. Pennsylvania). Quote is the opening of the sentence only (tool limited quotes); says Biden and Harris won decisively.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "beb99b4440bf6234118a672f1ca24679b7a6ef19bc6f0ae9ad9ff15372be310b",
+      "kind": "own-words",
+      "url": "https://speakeremeritapelosi.house.gov/newsroom/11720-0",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "And in President-elect Biden, they have elected a unifier who values faith, family and community, and who will work tirelessly to heal our nation.\"President-elect Biden and Vice President-elect Harris won with a strong margin, and they will have a strong Democratic House Majority by their side.",
+      "note": "Pelosi's own Nov. 7, 2020 statement on her official site; fragment of sentence. Says who won; fairness not addressed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1170,6 +1250,25 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nancy Pelosi \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nancy Pelosi January 6 2021 electoral votes statement objection",
+        "search: Nancy Pelosi \"2020 election\" interview OR debate",
+        "opened: https://speakeremeritapelosi.house.gov/newsroom/123120-0",
+        "search: Nancy Pelosi Texas v. Pennsylvania amicus brief House 2020 election Biden won",
+        "opened: https://pelosi.house.gov/news/press-releases/pelosi-statement-on-house-filing-amicus-brief-in-gohmert-v-pence",
+        "opened: https://speakeremeritapelosi.house.gov/newsroom/11720-0"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

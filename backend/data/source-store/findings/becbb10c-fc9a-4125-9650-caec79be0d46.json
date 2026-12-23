@@ -190,6 +190,46 @@
           "sha256": "16ac8058d73137cfefc981316ca66ecbcdedd11533be8975a8b95aed6f3ebd85"
         }
       }
+    },
+    {
+      "id": "39b3cbc84a4187c977b8303ab884cb59bb8ffb4c655896f7fb2878bb72cfb93e",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/fox-news-host-still-thinks-000535823.html",
+      "date": "2021-11-26",
+      "date_precision": "day",
+      "passage": "So made it far easier to cheat and potentially steal different portions of the electorate in the last election.\"Lone liberal panelist Jessica Tarlov quickly interjected, asking Duffy if he was indeed saying \"the election was stolen,\" prompting him to double down.\"Do I think there was cheating in my state of Wisconsin? Hell yes, there was cheating!",
+      "note": "Said on Fox News' The Five on 26 Nov 2021; page is the Daily Beast report republished on Yahoo, 27 Nov 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0d4afb601e90fbdbe7cff8d8d6a0562b90a32986b63ea72bc01a4fa37a2e70ed",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/fox-news-host-still-thinks-000535823.html",
+      "date": "2021-11-26",
+      "date_precision": "day",
+      "passage": "Now did it change the results? I don't know.\"After Tarlov wondered if Duffy was saying \"you don't know or you know,\" the one-time reality TV star argued that he didn't \"say it changed the election results.\"",
+      "note": "Same Fox appearance, same page: on whether the cheating he alleged changed the outcome he said he did not know. Also said party 'won the last election based on COVID' (fragment).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -215,6 +255,22 @@
       "found": 5,
       "at": "2026-10-31T00:11:13.211Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sean Duffy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sean Duffy January 6 2021 electoral votes statement objection Wisconsin (he had left Congress; no objection found)",
+        "opened: https://news.yahoo.com/fox-news-host-still-thinks-000535823.html (redirect)",
+        "opened: https://www.yahoo.com/news/fox-news-host-still-thinks-000535823.html"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

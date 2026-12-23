@@ -1726,7 +1726,79 @@
           "sha256": "23c51961b20c3557fe1641793d9b07cbd620a8bdc784f6d3efeba719256709ef"
         }
       }
+    },
+    {
+      "id": "473603bc91f1ba31b2a752c570623f86075b6481f6bb446dddb9330ef657f412",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-13",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2023-12-13): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "c86f3401ac7b68617a718f320a923ae0c69c267bc4cae67d738a44fe75ea7efa",
+      "kind": "own-words",
+      "url": "https://foster.house.gov/media/press-releases/foster-statement-on-article-of-impeachment-charging-president-trump-with",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Capitol in an attempt to overturn the results of a democratic election.",
+      "note": "Rep. Foster's own press release. Calls the 2020 election a democratic election whose results were attacked; does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bill Foster \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Bill Foster January 6 2021 electoral votes statement objection",
+        "search: Bill Foster \"2020 election\" interview OR debate",
+        "opened: https://foster.house.gov/media/press-releases/foster-statement-on-article-of-impeachment-charging-president-trump-with",
+        "opened: https://foster.house.gov/media/press-releases/foster-statement-on-impeachment-of-donald-trump",
+        "opened: https://new.patch.com/illinois/across-il/electoral-college-count-how-ils-congressional-delegation-voted",
+        "blocked: https://clerk.house.gov/evs/2021/roll010 (503)",
+        "blocked: https://clerk.house.gov/evs/2021/roll011 (503)",
+        "blocked: https://clerk.house.gov/evs/2021/roll010.xml (503)",
+        "search: Bill Foster 2020 election Biden won fair January 6 anniversary statement",
+        "opened: https://foster.house.gov/media/press-releases/foster-statement-on-inauguration-of-president-biden-and-vice-president-harris",
+        "opened: https://foster.house.gov/media/press-releases/foster-statement-indictment-donald-trump-january-6-investigation",
+        "opened: https://foster.house.gov/media/press-releases/foster-statement-on-opening-of-117th-congress"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -1341,6 +1341,140 @@
           "sha256": "c9db86567f0d9f9caa3b8cec7a2d6138446ea07b4054a30ef85791d94654c87e"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "b0b59b9b39c9f36547a1ecb705e39ea2ea72a824448e7d31dd5822e3b7085b13",
+      "kind": "own-words",
+      "url": "https://alachuachronicle.com/congresswoman-kat-cammack-official-statement-on-electoral-certification-process/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Unfortunately, the general election this past November revealed election irregularities that still have yet to be resolved.",
+      "note": "Cammack's official statement on the electoral certification process, Jan 6, 2021 (repost by Alachua Chronicle). Her reason for objecting. Also says state laws in the 2020 election were circumvented without approval of state legislatures.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "02dd8a8012e2b5f80ed17997aef0360e3d92555367f08ebbdd99df9564d95e50",
+      "kind": "own-words",
+      "url": "https://alachuachronicle.com/congresswoman-kat-cammack-official-statement-on-electoral-certification-process/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Without the necessary investigations into these violations of our electoral laws, I will object to the electoral college certification of the states that have violated the 12th Amendment during today’s joint session of Congress.“State laws in the 2020 election were circumvented without the approval of state legislatures, egregiously violating the Constitution that I swore an oath to defend and protect.",
+      "note": "Opening of a longer sentence in the same statement (the page's remainder says it violated the Constitution she swore to defend); quote is clipped by tool limit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2fc2e60cbf3aed207d907a7a4cec364f8581e9ecb4cf4ee1de17bfc0eff18c2f",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The Clerk read the objection as follows: Objection to Counting the Electoral Votes of the State of Arizona We, a Member of the House of Representatives and a United States Senator, object to the counting of the electoral votes of the State of Arizona on the ground that they were not, under all of the known circumstances, regularly given.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Congressional Record: written objection to Arizona's electors; Cammack (FL-3) is listed among the House members joining it. Patch also lists her as vo",
+      "note": "Congressional Record: written objection to Arizona's electors; Cammack (FL-3) is listed among the House members joining it. Patch also lists her as voting to overturn votes in Arizona and Pennsylvania.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bec511674b737bc2deaec39c86b6f0f3941c4421adf8f7274945488edab9e4d4",
+      "kind": "own-words",
+      "url": "https://thecapitolist.com/kat-cammack-calls-for-pelosi-to-investigate-2020-election/",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "“If people don’t have confidence in the elections, then what are we doing here?",
+      "note": "Cammack on Fox News, Dec 15, 2020, as reported by The Capitolist, Dec 16, 2020, around her call for an inquiry into the 2020 election. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1367,6 +1501,31 @@
       "found": 1,
       "at": "2026-12-03T00:29:59.608Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kat Cammack \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kat Cammack January 6 2021 electoral votes objection statement Pennsylvania Arizona reason",
+        "search: Kat Cammack \"I think Joe Biden won the election\" interview",
+        "search: Cammack Cheddar interview Durkin fair and square",
+        "blocked: https://www.mediaite.com/politics/gop-congresswoman-claims-no-election-in-american-history-has-been-fair-after-relentless-grilling (HTTP 403; a later-year Cheddar interview in which search summaries say she said she thinks Biden won and did not believe it was rigged could not be opened, so not saved)",
+        "opened: https://thecapitolist.com/kat-cammack-calls-for-pelosi-to-investigate-2020-election/",
+        "opened: https://cammack.house.gov/media/press-releases/congresswoman-kat-cammack-fl-03-statement-events-us-capitol",
+        "opened: https://alachuachronicle.com/congresswoman-kat-cammack-official-statement-on-electoral-certification-process/",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+        "opened: https://patch.com/florida/southtampa/electoral-college-count-how-fls-congressional-delegation-voted",
+        "search: Kat Cammack 2020 election Biden won legitimately interview",
+        "search: Cammack Cheddar fair and square Biden won election Durkin",
+        "blocked: https://www.mediaite.com/politics/gop-congresswoman-claims-no-election-in-american-history-has-been-fair-after-relentless-grilling (HTTP 403). A lead only: search snippets describe a Cheddar interview in which she is said to have answered on who won and on 'fair and square'. Not opened, so nothing saved. Worth a look for the original video or transcript."
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.217Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

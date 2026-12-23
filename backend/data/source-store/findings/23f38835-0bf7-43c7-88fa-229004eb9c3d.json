@@ -1431,6 +1431,124 @@
           "sha256": "2dd5bc2f6098a82a1f9edb31050a75821c756b9469810878c816cd98ea09c7c6"
         }
       }
+    },
+    {
+      "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-07): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "c6e4dacd7206292275547981361be9c99a2b8328d89be607337fe1c66c3f1885",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-02",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-12-02): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "0a35661a129d1d7868c5e7230cbb96a7cbfad427f7dbcef29fb4976d510fe683",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2021-01-05/lakeland-congressman-joins-others-against-electoral-college-vote",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "\"For that reason, I will join my Republican colleagues in challenging the results of the 2020 presidential election to ensure that there is a fair election process that counts every legally casted vote.\"Franklin joins several other high-profile supporters of President Donald Trump.",
+      "note": "Franklin's statement reported by WUSF the day before the count. Reason given: 'Following the election, there has been a lack of transparency in counting votes' in several states that merit closer scrutiny. He does not say who won. Later (2022-01-06) his office declined comment to News 6 (clickorlando) on his objections to Arizona and Pennsylvania electors.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "38829e2666049ddfa1b893bd1dc9f33eac01c37d0a650225c408586ea19a227a",
+      "kind": "own-words",
+      "url": "https://www.lkldnow.com/new-u-s-rep-franklin-says-he-will-challenge-electoral-college-results/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "“Following the election, there has been a lack of transparency in counting votes in several states that merit closer scrutiny,” said Franklin, who was elected in November and sworn into office on Sunday.",
+      "note": "LkldNow, 4 Jan 2021, quoting Franklin's statement on why he would challenge the electoral results. It gives a reason for the objection. It does not say who won or whether the election was fair, and no use of the word fraud was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1460,6 +1578,29 @@
       "found": 4,
       "at": "2026-10-22T22:19:15.613Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Franklin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Franklin January 6 2021 electoral votes objection Arizona Pennsylvania statement reason",
+        "search: Franklin statement object electoral votes Lakeland",
+        "page opened: https://clickorlando.com/news/local/2022/01/06/do-florida-congress-members-still-object-to-certifying-election-results-on-jan-6",
+        "blocked: https://floridapolitics.com/archives/392861-scott-franklin-says-he-still-plans-to-object-to-joe-bidens-victory-despite-d-c-riot (402)",
+        "page opened: https://www.wusf.org/politics-issues/2021-01-05/lakeland-congressman-joins-others-against-electoral-college-vote",
+        "search: Scott Franklin Florida congressman 2020 election Biden won objection reason",
+        "search: Scott Franklin Biden won 2020 asked candidate debate forum interview",
+        "search: Franklin.house.gov statement January 2021 electoral college objection",
+        "blocked (402): https://floridapolitics.com/archives/392861-scott-franklin-says-he-still-plans-to-object-to-joe-bidens-victory-despite-d-c-riot",
+        "opened: https://www.lkldnow.com/new-u-s-rep-franklin-says-he-will-challenge-electoral-college-results/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

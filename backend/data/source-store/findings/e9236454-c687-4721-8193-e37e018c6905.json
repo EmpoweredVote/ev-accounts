@@ -966,6 +966,32 @@
           "sha256": "10970f5e70e5d4bcdc5a27fd8ccac289bafc3bccbe31a7c5ae1cc43b900d359d"
         }
       }
+    },
+    {
+      "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-07): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
     }
   ],
   "searches": [
@@ -992,6 +1018,25 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nathaniel Moran \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nathaniel Moran January 6 2021 electoral votes statement objection",
+        "search: Nathaniel Moran statement objecting electoral votes Pennsylvania Arizona reason",
+        "search: Nathaniel Moran Biden 2020 election legitimate asked town hall OR interview",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (no Moran entry appears in the data returned; his vote not established)",
+        "opened: https://www.tpr.org/government-politics/2021-01-07/who-are-the-texas-representatives-that-objected-to-election-results (Moran not on its list of objecting Texas members; no quotes; list not saved as evidence)",
+        "opened: https://dallasnews.com/... 2021/01/05 list article via texastribune/other (Moran not mentioned)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

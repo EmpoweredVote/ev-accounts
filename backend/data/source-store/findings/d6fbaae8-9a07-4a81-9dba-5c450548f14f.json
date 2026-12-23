@@ -1481,6 +1481,26 @@
           "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
         }
       }
+    },
+    {
+      "id": "1177ac059e3e68b6c18238ce2b693d30cb8f417b6c27f7a88fd33999abd4ec27",
+      "kind": "own-words",
+      "url": "https://davids.house.gov/media/in-the-news/we-sat-dark-we-had-tv-it-was-muted-kansas-rep-davids-recounts-riot",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "acknowledge there was no voter fraud and that the outcome of this election was valid,\" Davids said.\"And when we look at the states that were challenged… the numbers are clear.",
+      "note": "Davids' words, as quoted in a Kansas City Star article (Jan. 12, 2021) posted on her House website: she urged colleagues to acknowledge there was no voter fraud and the outcome was valid. Quote is a fragment as returned by the page reader.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1539,6 +1559,23 @@
       "found": 6,
       "at": "2026-12-22T19:25:05.237Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sharice Davids January 6 2021 electoral votes statement",
+        "search: Sharice Davids \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sharice Davids \"2020 election\" interview OR debate",
+        "opened: https://davids.house.gov/media/in-the-news/we-sat-dark-we-had-tv-it-was-muted-kansas-rep-davids-recounts-riot",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (she is not on the objection list)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.224Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

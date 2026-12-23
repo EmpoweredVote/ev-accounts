@@ -949,6 +949,25 @@
       "found": 8,
       "at": "2026-12-22T19:26:05.575Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Patty Murray \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Patty Murray January 6 2021 electoral votes statement objection Biden won fair",
+        "opened: https://www.murray.senate.gov/senator-murray-statement-on-january-6th-anniversary/ (text came back cut off; nothing usable)",
+        "opened: https://www.murray.senate.gov/senator-murray-statement-on-anniversary-of-january-6th-insurrection/ (text came back cut off)",
+        "opened: https://www.murray.senate.gov/?p=22696 (text came back cut off)",
+        "opened: https://www.yahoo.com/news/northwest-lawmakers-reflect-capitol-riot-030400138.html (only Jan 2025 words on certification generally; not saved)",
+        "leads not opened: Murray Nov 7 2020 statement on Biden election; 2022 CNN interview where she reportedly dodged a question; Tucker Carlson release"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

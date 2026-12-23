@@ -2589,6 +2589,32 @@
           "sha256": "d23ec85cb2e189ea222716271f7c9dec887c2b08a104d05c2abbec3f6283d5ad"
         }
       }
+    },
+    {
+      "id": "4ba2af1a5c28ab6f3148f791670dea4cd809a7c948c95eba869674d2a635514f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8235",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8235-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-09",
+      "note": "co sponsor of US-HR-8235-2026 (cosponsor 2026-04-09): HR 8235 (119th Congress): Books Save Lives Act.",
+      "subjects": [
+        "school libraries must hold books by and about underrepresented groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-8235-2025.introduced.txt",
+          "sha256": "3ce4fe1352a646829a7042e7c9affe92500baf26151b56a93c39880f9ff00c53"
+        }
+      }
     }
   ],
   "searches": [
@@ -2643,6 +2669,23 @@
       "found": 7,
       "at": "2026-10-27T17:04:15.272Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Quigley \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Quigley \"2020 election\" interview OR debate Trump lost \"Biden won\"",
+        "opened: https://quigley.house.gov/media-center/press-releases/quigley-statement-anniversary-january-6-insurrection (2022-01-07; page tool would only summarize, no quotable sentence under its limit)",
+        "blocked: https://projects.propublica.org/politwoops/tweet/1455218796139012100 (403)",
+        "opened: https://www.dailyherald.com/?p=76336 (returned an unrelated photo, not the article)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

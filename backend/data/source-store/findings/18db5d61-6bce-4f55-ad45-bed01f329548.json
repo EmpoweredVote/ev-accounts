@@ -1298,7 +1298,117 @@
           "sha256": "91b696a177ec47554618034e36042bfeea79134d5ac6cfbd08d8630e973d2ea5"
         }
       }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "712c891fdf752f46d6c520015a241c8a9117fa54aaacdf1147e115a11c1198d4",
+      "kind": "own-words",
+      "url": "https://obernolte.house.gov/media/press-releases/rep-obernolte-statement-electoral-count",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Representative Jay Obernolte (CA-08) released the following statement regarding Wednesday's certification of electoral college results for the 2020 presidential election:“The 2020 election took place under extremely unusual circumstances due to the unprecedented COVID-19 pandemic.",
+      "note": "Obernolte's own press release before the Jan 6, 2021 count, on his House site. It gives his reason for backing objections: only state legislatures have power over presidential electors, so he objects where rules were changed without the legislature. He says he would back objections whichever candidate won the affected state. The page text says Jan. 5, 2020, which looks like a typo for 2021. Quote is the whole sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0f8718108f29785f369e7a443b42d93191b634c557747ecc73dc9ed580e4d128",
+      "kind": "own-words",
+      "url": "https://obernolte.house.gov/media/press-releases/rep-obernolte-statement-electoral-count",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Constitution which clearly states that only state legislatures have this power with respect to presidential electors.",
+      "note": "Same release. Part of his stated reason: he says changes made by courts or governors broke Article II, Section 1, Clause 2 of the Constitution. Quote is clipped by the page reader. The release does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "813877b9c87b5813fcfc6e87de46bfa664f86336476cdca1371d93e91bc5b548",
+      "kind": "own-words",
+      "url": "https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "Jay Obernolte, who voted to object to the count, told Southern California News Group in 2022 that he still had “serious constitutional reservations about the things that happened in those two states” — Arizona and Pennsylvania.",
+      "note": "CalMatters (published 2024) quoting what Obernolte told Southern California News Group in Jan 2022 about Arizona and Pennsylvania. A news outlet's quote of him, not his own page; the quote is clipped. CalMatters 2021 page quotes his Facebook statement that violence is unacceptable, and does not give a reason for his vote or say he acknowledged Biden's win.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jay Obernolte January 6 2021 electoral votes statement objection",
+        "search: Jay Obernolte \"2020 election\" Biden won OR stolen OR fraud",
+        "https://obernolte.house.gov/media/press-releases/rep-obernolte-statement-electoral-count",
+        "https://calmatters.org/politics/2021/01/california-republicans-reject-biden-election/",
+        "https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/",
+        "blocked: https://clerk.house.gov/evs/2021/roll011.xml (HTTP 503); his objection votes rest on secondary reports (Wikipedia, ABC7, CalMatters in search results), none of which I opened as a vote record",
+        "search: Jay Obernolte Biden won 2020 election legitimate statement",
+        "search: Obernolte 2022 interview Biden legitimately won",
+        "search: Obernolte Southern California News Group serious constitutional reservations",
+        "opened: https://justfacts.votesmart.org/candidate/public-statements/151831/jay-obernolte//?s=date&p=4 (no relevant statement found)",
+        "blocked: https://www.sacbee.com/news/politics-government/capitol-alert/article248283750.html (fetch not allowed)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

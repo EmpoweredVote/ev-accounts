@@ -1387,6 +1387,120 @@
           "sha256": "feab6aa4bd4fea5f55f146b662d393dc9a5c088fc6d1b39f4683387ebf6872e6"
         }
       }
+    },
+    {
+      "id": "56191c841968ef8b1ca71ebe3398d64453e9c3a242b20669b5c2553cdf377144",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/688",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-688-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-27",
+      "note": "co sponsor of US-SRES-688-2026 (cosponsor 2026-04-27): SRES 688 (119th Congress): A resolution expressing support for the staff of public, school, academic, and special libraries in the United States and the essential services those libraries provide to communities, recognizing the need for funding commensurate with the broad scope of social service and community supports provided by libraries, preserving the right of all citizens of the United States to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-688-2025.is.htm",
+          "sha256": "650f4efb92f68586439875196e6fdcee8496c605ef141570c2ceeccfde921a36"
+        }
+      }
+    },
+    {
+      "id": "9d7a5629c6e093f346a1193a195464d0b197d494277b5f83cd5526ed8f9874b0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/920",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-SRES-920-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-29",
+      "note": "co sponsor of US-SRES-920-2026 (cosponsor 2026-09-29): SRES 920 (119th Congress): A resolution expressing concern about the growing problem of book banning, and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-SRES-920-2025.is.htm",
+          "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
+        }
+      }
+    },
+    {
+      "id": "fb67fb8cb2cfc191184d7af74724310180857d63c631199ce1c7bcf7a40f09ac",
+      "kind": "own-words",
+      "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-statement-on-congress-completing-electoral-college-count/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "On January 20th, Joe Biden and Kamala Harris will become the next President and Vice President of the United States.",
+      "note": "Luján's own Senate press release after Congress finished the electoral count; also says Congress fulfilled its constitutional duty to count the Electoral College votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.239Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "07d6e4393302c87e898b0592e8c90707b8fafad94a45f27939825d503be7608a",
+      "kind": "own-words",
+      "url": "https://www.lujan.senate.gov/?p=81112",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "issued the following statement in response to President Trump’s attempt to undermine free and fair elections in his address to the nation: “Donald Trump lost the 2020 election.",
+      "note": "Luján's own Senate press release responding to a presidential address on elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.239Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1f002537b5029fe34faae2bcdda9f1709bbd8f6982715fabc978d6e9b6a82161",
+      "kind": "own-words",
+      "url": "https://www.krwg.org/local-viewpoints/2020-11-07/ben-ray-lujan-statement-on-biden-victory",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "President-elect Biden is a proven leader who will bring Americans together to build a better future for our country.",
+      "note": "Luján's statement on the Biden-Harris win, published by KRWG. Calls Biden president-elect.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.239Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1413,6 +1527,26 @@
       "found": 7,
       "at": "2026-12-03T00:46:08.121Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ben Ray Luján \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.lujan.senate.gov/newsroom/press-releases/lujan-statement-on-congress-completing-electoral-college-count/",
+        "opened: https://www.krwg.org/local-viewpoints/2020-11-07/ben-ray-lujan-statement-on-biden-victory",
+        "opened: https://www.lujan.senate.gov/?p=81112",
+        "opened: https://www.lujan.senate.gov/?p=76488 (2025-01-06 statement on the 2024 count; not saved)",
+        "search: Ben Ray Luján 2020 election fair secure Biden won statement January 6 anniversary",
+        "opened: https://www.lujan.senate.gov/newsroom/press-releases/lujan-statement-on-5th-anniversary-of-january-6-attack-on-u-s-capitol (Jan 6, 2026; nothing on who won or fairness of 2020)",
+        "opened: https://www.lujan.senate.gov/?p=76488 (Jan 6, 2025; about certifying the 2024 election, not 2020)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.239Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

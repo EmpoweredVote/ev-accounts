@@ -2324,6 +2324,52 @@
           "sha256": "2dd5bc2f6098a82a1f9edb31050a75821c756b9469810878c816cd98ea09c7c6"
         }
       }
+    },
+    {
+      "id": "108c36fb49c62be4d837a21492f51c55c28f11c07b77ccc51370563574fa1607",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-08",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-12-08): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "9acf0a7115ddc93a0fb03aa5596df10477571f2bfecfb85a11fc25350c78d525",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/homenews/campaign/4930960-byron-donalds-cnn-2020-election/amp",
+      "date": "2024-10-13",
+      "date_precision": "day",
+      "passage": "“If you look at what happened in Pennsylvania, Arizona and other jurisdictions in 2020, they did not follow election procedures passed by the state legislature.",
+      "note": "Donalds on CNN State of the Union, as reported by The Hill (Oct 13, 2024), giving his reason about Pennsylvania and Arizona in 2020. Clipped; no fraud word and no statement of who won. His Jan 2021 objection vote and reason are only in search snippets; no page opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2377,6 +2423,27 @@
       "found": 7,
       "at": "2026-12-22T19:29:12.290Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Byron Donalds \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Byron Donalds January 6 2021 electoral votes statement objection",
+        "opened: https://digital-release.thehill.com/homenews/campaign/4930960-byron-donalds-cnn-2020-election/amp",
+        "blocked: https://www.marconews.com/story/news/government/2020/12/31/donalds-first-act-congress-objecting-counting-votes/4103597001/ (402)",
+        "blocked: https://www.fox4now.com/news/local-news/byron-donalds-to-object-certification-of-electoral-votes (404)",
+        "blocked: https://www.floridaphoenix.com/2021/01/07/capitol-incursion-didnt-deter-these-fl-republicans-from-voting-against-certification-of-biden-harris-election/ (403)",
+        "blocked: https://floridapolitics.com/archives/405392-three-florida-members-of-congress-signal-they-wont-certify-joe-biden-win (402)",
+        "blocked: House clerk roll call pages (503)",
+        "search: Byron Donalds objection electoral votes January 6 2021 reason statement Biden won"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

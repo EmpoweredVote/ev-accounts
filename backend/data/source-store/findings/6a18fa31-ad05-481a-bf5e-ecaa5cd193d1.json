@@ -1433,6 +1433,68 @@
           "sha256": "01cd1e2f384543c23454303081e839ce2091a8c7acc9657ef5a4c7c6a8b3752b"
         }
       }
+    },
+    {
+      "id": "34b60d512b6bba56e40a1109b9abb4de8cc665f64380be3fe8db9ab2ee24852a",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "The people have spoken. No amount of litigation can change that fact. End of story.\"Rep.",
+      "note": "His answer in a Texas survey on accepting the Electoral College result, as printed by ABC13; also wrote 'Joe Biden will be the 46th President of the United States.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "715e46051d24ac1d6224eb7d4168cc4f517b3910e3e961ac61b849caea1516b8",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-vote-certify-election",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "I will uphold my constitutional duty and certify Joe Biden and Kamala Harris as the next President and Vice President.\"",
+      "note": "His own House office press release on his vote to certify.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d3858194156a78536caa80b86894e8fa6d2b866d8809be3dabccf8844e1adb01",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Vicente Gonzalez (party) voted Nay; roll call 11 (Pennsylvania, 2021-01-07): Nay.",
+      "note": "House Clerk roll call 10 (Arizona): Vicente Gonzalez (party) voted Nay; roll call 11 (Pennsylvania, 2021-01-07): Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1510,6 +1572,27 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Vicente Gonzalez January 6 2021 electoral votes statement certification",
+        "opened: https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-vote-certify-election",
+        "opened: https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: separate full-name interview/debate search",
+        "search: Vicente Gonzalez 2020 election Biden won secure statement January 6 anniversary",
+        "opened: https://gonzalez.house.gov/media/press-releases/congressman-gonzalez-votes-find-truth-january-6th-insurrection (no statement on who won)",
+        "opened: https://www.texastribune.org/2020/12/14/texas-electoral-college/ (Gonzalez not quoted)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

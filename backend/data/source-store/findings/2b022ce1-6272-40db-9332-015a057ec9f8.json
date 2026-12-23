@@ -913,6 +913,46 @@
           "sha256": "1d732119b800bf9b90e4209656dc5e7d5d5adbb3d95612fd521210ea5383eac7"
         }
       }
+    },
+    {
+      "id": "b2c0d91240a0fa1bbdc1b3cf756d395fbf486e0b4bae1c5edda3aec5e251d4d1",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2021/01/05/john-cornyn-texas-republican-election-certification",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“So, unless substantial, new evidence is presented during the challenges to each state’s ballots, I will not object to the certification of that stave’s election results based on unproven allegations.”</p> <p>\"Allegations alone will not suffice,\" Cornyn said earlier in the letter.",
+      "note": "From Cornyn's January 5, 2021 letter to Texans as reported by the Texas Tribune: he would not object to certification without substantial new evidence; 'Evidence is required.' Search results (not opened pages) say he voted against the Arizona objection. Does not say the election was fair or who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d22c91835d5f732fa904f98f5bdfbf55af1b50a8ce2defc5780f291f5de62022",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2021/01/05/john-cornyn-texas-republican-election-certification",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Trump has continued to push baseless claims of widespread fraud in the election, including at a campaign rally Monday night in Georgia.</p> <p>\"As a former judge, I view this process with the same impartial, evidence-based decision-making as I did my job on the bench,” wrote Cornyn, a former justice on the Texas Supreme Court.",
+      "note": "Same letter; his stated reason for not joining the objection. Partial sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -931,6 +971,26 @@
       "found": 0,
       "at": "2026-12-03T00:29:32.292Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Cornyn January 6 2021 electoral votes statement objection",
+        "search: John Cornyn Biden won OR legitimately elected OR election wasn't stolen interview",
+        "opened: https://www.texastribune.org/2021/01/05/john-cornyn-texas-republican-election-certification",
+        "opened: https://www.tpr.org/2020-12-09/after-weeks-of-demurring-cornyn-calls-biden-president-elect (only a tweet on a cabinet pick and a Dec 3 remark)",
+        "search: John Cornyn Biden won 2020 election fair statement Texas v. Pennsylvania",
+        "opened: https://www.tpr.org/2020-12-09/after-weeks-of-demurring-cornyn-calls-biden-president-elect (only a tweet using 'President-elect', no statement of who won)",
+        "opened: https://www.texastribune.org/2020/12/14/texas-electoral-college/ (only a clipped fragment)",
+        "blocked: https://dallasnews.com/news/politics/2020/12/18/as-john-cornyn-calls-trumps-loss-conclusive-ted-cruz-wont-rule-out-objecting-to-electoral-college (redirect to paywall, HTTP 402)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.262Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

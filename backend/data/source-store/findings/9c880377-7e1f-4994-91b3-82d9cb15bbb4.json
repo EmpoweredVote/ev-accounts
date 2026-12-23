@@ -1251,7 +1251,73 @@
           "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
         }
       }
+    },
+    {
+      "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-01",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-01): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
+      "id": "51e6ce6e9556d3066caf6394077f1e14f169f905c582ffdc8dc3772def4d58d4",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/mullin-canepa-square-off-in-democratic-battle-for-jackie-speiers-house-seat",
+      "date": "2022-10-27",
+      "date_precision": "day",
+      "passage": "We have folks in public office who believe in the Big Lie -- that the 2020 election was fraudulent, and it's based on absolutely nothing.",
+      "note": "Kevin Mullin, then a state Assembly member and candidate for Congress, in a KPIX 5 (CBS News San Francisco) interview. He calls the claim that the 2020 election was fraudulent baseless. He does not name the winner in this sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kevin Mullin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kevin Mullin January 6 2021 electoral votes statement objection",
+        "search: Kevin Mullin congressman \"2020 election\" interview OR debate",
+        "search: Kevin Mullin Assemblymember statement Capitol insurrection January 2021 election Biden",
+        "opened: https://www.cbsnews.com/sanfrancisco/news/mullin-canepa-square-off-in-democratic-battle-for-jackie-speiers-house-seat",
+        "note: Mullin was a state Assembly member in January 2021, not in Congress; no objection vote exists for him."
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

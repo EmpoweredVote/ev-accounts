@@ -2624,6 +2624,26 @@
           "sha256": "7cf4bf3e08991378ca89eb3174bdc80a6e0de25e78fc7d7e9eb0d7940d4bdf71"
         }
       }
+    },
+    {
+      "id": "070f7046f36b5a84a9aff587ae7d2e50491f86778c5f6fd354e3d796dd292bdb",
+      "kind": "own-words",
+      "url": "https://neguse.house.gov/media/press-releases/congressman-joe-neguse-issues-statement-todays-breach-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We accept the results of free and fair elections.",
+      "note": "Neguse's own House office press release on January 6, 2021, after the Capitol breach, same day he led House debate against objections to electors. Also says the breach was 'fueled by baseless claims from some of my party colleagues in Congress.' Did not say who won by name in the text I saw.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2649,6 +2669,22 @@
       "found": 4,
       "at": "2026-12-03T00:28:52.172Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joe Neguse January 6 2021 electoral votes statement",
+        "search: Joe Neguse \"2020 election\" interview OR debate Biden legitimately won",
+        "opened: https://neguse.house.gov/media/press-releases/congressman-joe-neguse-issues-statement-todays-breach-us-capitol",
+        "opened: https://www.coloradopolitics.com/2021/01/05/colorados-joe-neguse-among-lawmakers-leading-house-democrats-response-to-effort-to-overturn-biden-win-0047671e-4f83-11eb-8dd4-7f7e816df09d (no direct quotes from him)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

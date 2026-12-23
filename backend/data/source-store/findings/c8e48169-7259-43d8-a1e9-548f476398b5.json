@@ -916,6 +916,26 @@
           "sha256": "eb479f5d5ff9220f2c5a00a54d48f3baacea49b555da34ee3581fd11479d0844"
         }
       }
+    },
+    {
+      "id": "827299f120e23ceb7e3b8e1c0c5c3f03df376a21379e1967146721c8463e1a51",
+      "kind": "own-words",
+      "url": "https://spartz.house.gov/media/press-releases/rep-spartz-makes-statement-inauguration-president-biden-and-vice-president",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "Spartz makes statement on the Inauguration of President Biden and Vice President Harris January 20, 2021 Press Release WASHINGTON, DC—Representative Victoria Spartz (IN-05) today made the following statement regarding today’s inauguration: “Congratulations to President Biden and Vice President Harris!",
+      "note": "Her House office's inauguration statement. It only calls Joe Biden the president; it says nothing about whether the election was fair. Her Jan 6 objection vote and any reason were not confirmed because the roll call pages were blocked.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.223Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -946,6 +966,26 @@
       "found": 0,
       "at": "2026-10-22T22:16:58.305Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Victoria Spartz January 6 2021 electoral votes statement objection",
+        "search: Victoria Spartz statement electoral college vote Biden certification January 2021",
+        "search: Spartz Biden fair OR stolen OR legitimate 2020 election interview",
+        "opened: https://spartz.house.gov/media/press-releases/rep-spartz-makes-statement-inauguration-president-biden-and-vice-president",
+        "opened: https://archive.amarkfoundation.org/the2020election/?p=7752 (a group's list; page text cut off before her entry; not used as evidence)",
+        "blocked: https://readthereporter.com/?p=53873 (HTTP 404)",
+        "blocked: https://clerk.house.gov/Votes/202110 and /202111 (HTTP 503), so her objection votes are not confirmed",
+        "opened: ipm.org and wfyi.org delegation articles (no Spartz quote)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.223Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

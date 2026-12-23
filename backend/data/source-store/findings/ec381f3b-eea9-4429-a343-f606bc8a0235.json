@@ -908,7 +908,50 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "f69b99d0a44de7e91c2a04de9f4f614b45c79375993ecdb0cf6d0666927a9dd8",
+      "kind": "own-words",
+      "url": "https://vasquez.house.gov/media/press-releases/rep-vasquez-statement-presidents-primetime-address-nation",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "Representative Gabe Vasquez (NM-02) released the following statement in response to the President’s primetime address to the nation:“New Mexicans are suffering from the President’s failed economic policy — from skyrocketing gas prices to higher grocery costs to inflated healthcare — and the President is still focused on denying the 2020 election.",
+      "note": "Fragment from Vasquez's own House press release on a presidential address; also urges the president to 'stop sowing doubt about the integrity of our elections'. It does not say outright who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.239Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gabe Vasquez \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Gabe Vasquez 2020 election interview OR debate Biden legitimately won Herrell",
+        "search: Gabe Vasquez statement Trump lost the 2020 election OR election deniers OR January 6",
+        "opened: https://vasquez.house.gov/media/press-releases/rep-vasquez-statement-presidents-primetime-address-nation",
+        "search: Gabe Vasquez 2020 election Biden won fair January 6 statement",
+        "search: Gabe Vasquez Yvette Herrell 2022 debate 2020 election",
+        "search: Vasquez Herrell debate 2022 Biden 2020 election result question",
+        "opened: https://kob.com/?p=191435 (no Vasquez words)",
+        "opened: https://www.yahoo.com/news/u-rep-yvette-herrell-gabe-153814459.html (reporter's account only, no direct Vasquez quote)",
+        "blocked: https://sourcenm.com/2022/10/23/candidates-seem-to-move-into-middle-ground-in-cd2-debate/ (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.239Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

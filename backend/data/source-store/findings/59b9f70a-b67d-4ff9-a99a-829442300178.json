@@ -613,5 +613,21 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dave Min \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dave Min January 6 2021 electoral votes statement state senator \"2020 election\" interview OR debate",
+        "opened: https://capitolreleases.com/releases/9170e41f-cf54-411e-b671-4392b9ce4370"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

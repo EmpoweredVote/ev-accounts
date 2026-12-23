@@ -837,6 +837,79 @@
           "sha256": "edad0af5f7250b2afe6bd3ad521f7e570db3ca80334cc03c5146f3770c7e969d"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "423015bd05d3d4a3dd86bfe819c61c3404dd2f273db9d0a3f96086502812f95b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/863",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-863-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-02-27",
+      "note": "co sponsor of US-HR-863-2023 (cosponsor 2023-02-27): HR 863 (118th Congress): To amend title 18, United States Code, to prohibit a publishing house from knowingly furnishing sexually explicit material to a school or an educational agency, to prohibit Federal funds from being provided to a school that obtains or an educational agency that distributes sexually explicit material, and for other purposes.",
+      "subjects": [
+        "schools with books holding sexually explicit pictures lose federal funds",
+        "penalties for publishers that supply them"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-863-2023.introduced.txt",
+          "sha256": "845addb89c11e71409cf7157dc00116485ac0949c1a82a0986923a9bb3e3a1a3"
+        }
+      }
+    },
+    {
+      "id": "5b59155c5187cdc45c399dbdda804826aaf8b10b731d59ede6fc0a1d50f0bf2f",
+      "kind": "own-words",
+      "url": "https://en.wikipedia.org/wiki/Anna_Paulina_Luna",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "I believe that President Trump won that election, and I do believe that voter fraud occurred.\"",
+      "note": "Quoted on Wikipedia as Luna's words in June 2022, cited to FiveThirtyEight (Oct 25, 2022). Secondary page; the original interview was not opened, so use as a lead to confirm.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -861,6 +934,23 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Anna Paulina Luna \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Anna Paulina Luna 2022 \"I believe that President Trump won that election\"",
+        "search: Anna Paulina Luna Trump won 2020 election town hall OR interview OR debate",
+        "opened: https://en.wikipedia.org/wiki/Anna_Paulina_Luna",
+        "blocked: https://web.archive.org/web/20221025100423/https://fivethirtyeight.com/features/most-candidates-who-think-2020-was-rigged-was-are-probably-going-to-win-in-november/ (fetch not allowed)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

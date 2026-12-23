@@ -147,6 +147,7 @@ paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, 
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
+School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
 npm run topic:stage5-find --prefix backend -- next --topic <key> --season draft --unit federal --size 20 --roster <abs>/stage5/roster.tsv --out <abs>/stage5/batches/federal-01.tsv

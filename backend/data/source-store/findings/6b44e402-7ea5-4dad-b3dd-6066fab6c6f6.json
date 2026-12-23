@@ -26,6 +26,22 @@
       "found": 0,
       "at": "2026-10-30T22:46:44.449Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rachel Fetty Anderson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rachel Fetty Anderson West Virginia Senate candidate interview election integrity 2020",
+        "search: \"Rachel Fetty Anderson\" Biden OR \"2020 election\" OR \"January 6\" OR \"election\"",
+        "not run: January 6 statement search (she held no federal office)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

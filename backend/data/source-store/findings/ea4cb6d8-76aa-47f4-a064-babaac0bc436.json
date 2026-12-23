@@ -1620,7 +1620,141 @@
           "sha256": "10970f5e70e5d4bcdc5a27fd8ccac289bafc3bccbe31a7c5ae1cc43b900d359d"
         }
       }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "ea2ce081ba8fc05486780fd903edcdc6369a380313724547f0f92866c907d6f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7661-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-24",
+      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-02-24): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
+          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
+        }
+      }
+    },
+    {
+      "id": "812d4060b5563bf4eb6bde9dd20a10ee1ee06f945e24fa009f7dbf005160d920",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/u-s-rep-elects-jerry-carl-barry-moore-sign-on-to-letter-to-pelosi-urging-investigations-into-alleged-2020-voter-fraud",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "This election was stolen.",
+      "note": "Yellowhammer News reports this as Moore's statement of 16 Dec 2020, while Congressman-elect. The page also shows he signed a 15 Dec 2020 letter with 24 other members-elect asking for investigation of alleged election violations.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "841f00ef59a69f9f6d2c9202d321f88d5af16084f86bae88f3013285f612db17",
+      "kind": "record",
+      "url": "https://barrymoore.house.gov/media/newsletter/moore-you-know-newsletter-january-2021",
+      "date": "2021-02-12",
+      "date_precision": "day",
+      "passage": "Guided by the Constitution, I joined dozens of my House colleagues in objecting to accepting the electoral college votes from states with clear voting irregularities.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Moore's own House newsletter on 6 Jan 2021. The sentence continues 'from states with clear voting irregularities.' Records that he objected, with his ",
+      "note": "Moore's own House newsletter on 6 Jan 2021. The sentence continues 'from states with clear voting irregularities.' Records that he objected, with his reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e544bc56277757ac6cb80831f9ecd0004ba67f5a5ada2ed53940e3244245d579",
+      "kind": "own-words",
+      "url": "https://barrymoore.house.gov/media/newsletter/moore-you-know-newsletter-january-2021",
+      "date": "2021-02-12",
+      "date_precision": "day",
+      "passage": "While we were not successful, several of my fellow Republican freshmen and I remain focused on restoring election integrity.",
+      "note": "Same newsletter, published by his House office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Barry Moore \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Barry Moore January 6 2021 electoral votes statement objection Arizona Pennsylvania",
+        "opened: https://yellowhammernews.com/u-s-rep-elects-jerry-carl-barry-moore-sign-on-to-letter-to-pelosi-urging-investigations-into-alleged-2020-voter-fraud",
+        "opened: https://barrymoore.house.gov/media/newsletter/moore-you-know-newsletter-january-2021",
+        "blocked: https://votesmart.org/public-statement/1493148/... (404)",
+        "opened: https://www.alreporter.com/2021/01/08/carl-doubles-down-on-vote-to-challenge-to-electoral-college-results (about Jerry Carl, not Moore)",
+        "not opened: Politwoops archived tweets (one returned 403)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

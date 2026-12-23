@@ -1494,7 +1494,85 @@
           "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
         }
       }
+    },
+    {
+      "id": "b32fc7f1e6839934c95ffae3a25b5945fd8d6b6074db9a402ea1d625c94bfad1",
+      "kind": "own-words",
+      "url": "https://fitzpatrick.house.gov/2021/1/fitzpatrick-colleagues-introduce-concurrent-resolution-to-condemn-and-censure-president-trump",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "“Joe Biden will be sworn in as President of the United States on January 20th, 2021.",
+      "note": "From his House press release on a resolution to censure the President. This is about the inauguration; the release is dated January 12, though its text says 2020 (apparent typo).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8a2c546374c45f8480c1ced03decb8240c29fd1b2e9378a5d08015bd95626d13",
+      "kind": "own-words",
+      "url": "https://fitzpatrick.house.gov/2021/1/fitzpatrick-colleagues-introduce-concurrent-resolution-to-condemn-and-censure-president-trump",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "“President Trump’s attempts to undermine the outcome of the 2020 election have been unconscionable.",
+      "note": "Same House press release, attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "881bc1a8057aab9491c3592828844a8963c8c431ca7d24eae71dc4c0373168f7",
+      "kind": "own-words",
+      "url": "https://levittownnow.com/2020/12/12/congressman-largely-silent-on-election-outcome/",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "“I have thus far seen no direct evidence of pervasive irregularities that would lead me to think the determination will be any different.",
+      "note": "His words as reported on Nov 11, 2020 by the Bucks County Courier Times and quoted by LevittownNow (a news site), published Dec 12, 2020. The same article notes his office did not respond to a Washington Post request for comment. This is a secondhand quote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brian Fitzpatrick \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brian Fitzpatrick January 6 2021 electoral votes statement objection",
+        "opened: https://fitzpatrick.house.gov/2021/1/fitzpatrick-colleagues-introduce-concurrent-resolution-to-condemn-and-censure-president-trump",
+        "opened: https://levittownnow.com/2020/12/12/congressman-largely-silent-on-election-outcome/",
+        "opened: https://fitzpatrick.house.gov/2024/11/fitzpatrick-statement-on-upholding-the-rule-of-law-to-protect-election-integrity (nothing on 2020)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

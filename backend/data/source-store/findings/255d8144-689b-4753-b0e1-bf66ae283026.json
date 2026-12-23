@@ -1182,7 +1182,190 @@
           "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "aebaa6cc46792cfd84ca1f37353b8265a76d8136872a6e30f88bff772ebe816f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Steil recorded Nay, did not vote to object. No reason given in the vote.",
+      "note": "House Clerk roll call 10 (Arizona): Steil recorded Nay, did not vote to object. No reason given in the vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e061c244bdc3dcfd56a8e542110f75361ec0401812db981585d06774567f4de7",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (Pennsylvania): Steil recorded Nay, did not vote to object.",
+      "note": "House Clerk roll call 11 (Pennsylvania): Steil recorded Nay, did not vote to object.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0c28b5b23b41c1ebf19e835f51324a00a5a63c013c51a4882c8f3ab8a5ff2767",
+      "kind": "own-words",
+      "url": "https://steil.house.gov/media/columns/gop-congressional-delegation-restore-trust-in-wisconsin-s-elections",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Representatives Glenn Grothman, Mike Gallagher, Bryan Steil, Tom Tiffany and outgoing Congressman Jim Sensenbrenner.Wisconsinites have lost trust in our election system.",
+      "note": "Joint op-ed by five House members including Steil, posted on his official site. Calls for reforms; the page text retrieved gave no statement of who won. Not a statement by Steil alone.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4331d5d2582a792f52ad0ea43dc14c550f05bb3b8eb639601c8825a8b819177e",
+      "kind": "own-words",
+      "url": "https://justthenews.com/index%2Ephp/politics-policy/elections/wisconsin-gop-bryan-steil-was-not-fully-aware-2020-election-fraud-details",
+      "date": "2026-07-21",
+      "date_precision": "day",
+      "passage": "“The revelation by the President of the United States was the first time I had been fully made aware of this,” Steil said on the Just the News No Noise TV show.",
+      "note": "Steil on Just the News No Noise, as reported by Just the News, about when he learned of 2020 election fraud claims. Does not say who won; context unclear from the excerpt.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ace3e6c4097096352396ccb927e597bffa8fbf0b8da2da7f4c708a09c35947bb",
+      "kind": "own-words",
+      "url": "https://townhall.com/news/rebeccadowns/2022/01/20/bryan-steil-on-election-legitimacy-claims-n2602135",
+      "date": "2022-01-20",
+      "date_precision": "day",
+      "passage": "Steil, spoke with Townhall on Thursday after these desperate efforts from the Democrats, calling it \"incredibly unhelpful that Americans don't have confidence in their elections\" and offered instead that \"we should be working to instill confidence in our elections,\" which would be by passing election integrity legislation as the states have been doing.",
+      "note": "Steil to Townhall. Page text gave nothing on who won; only a clipped phrase on confidence in elections. No direct answer on the 2020 result found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bryan Steil \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Bryan Steil January 6 2021 statement electoral votes objection Arizona Pennsylvania vote",
+        "search: Bryan Steil asked whether Biden legitimately won 2020 election interview answer",
+        "opened: https://steil.house.gov/media/columns/gop-congressional-delegation-restore-trust-in-wisconsin-s-elections",
+        "opened: https://www.wpr.org/politics/gop-congressman-reversing-2020-election-results-would-destroy-idea-american-government",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://justthenews.com/index%2Ephp/politics-policy/elections/wisconsin-gop-bryan-steil-was-not-fully-aware-2020-election-fraud-details",
+        "opened: https://townhall.com/news/rebeccadowns/2022/01/20/bryan-steil-on-election-legitimacy-claims-n2602135",
+        "opened: https://steil.house.gov/media/press-releases/steil-republicans-demand-biden-retract-false-election-fraud-claims",
+        "search: Bryan Steil Biden won 2020 election legitimate",
+        "search: Steil Joe Biden won 2020 election debate or interview",
+        "opened: https://www.wpr.org/politics/gop-congressional-reversing - Jan 4 2021, says Steil had not issued a statement",
+        "opened: https://steil.house.gov/media/press-releases/steil-republicans-demand-biden-retract-false-election-fraud-claims - no statement on the 2020 result"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

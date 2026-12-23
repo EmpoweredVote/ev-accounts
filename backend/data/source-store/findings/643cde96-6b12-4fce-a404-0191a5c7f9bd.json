@@ -500,6 +500,24 @@
       "found": 1,
       "at": "2026-12-03T00:26:30.112Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laura Gillen \"2020 election\" Biden won OR stolen OR fraud (nothing about her)",
+        "search: Laura Gillen Hempstead supervisor January 6 Biden won (nothing)",
+        "search: Laura Gillen D'Esposito debate 2020 election OR January 6 (nothing)",
+        "search: Laura Gillen Trump stolen OR big lie OR election deniers (nothing)",
+        "search: Rep. Laura Gillen statement January 6 anniversary (nothing from her)",
+        "note: not in Congress on January 6, 2021"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.243Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -86,6 +86,26 @@
         "fetched_at": "2026-12-02T21:53:50.434Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "838c584eeb92f78a0af1ba1287061768d56317c9310291e7b78ddf487a6bf53b",
+      "kind": "own-words",
+      "url": "https://atlantablackstar.com/2026/11/04/abdul-el-sayed-wins-michigan-senate-race/",
+      "date": "2026-10-29",
+      "date_precision": "day",
+      "passage": "You’ve got so much to hide. My first question: Epstein. Second question: Did you win the 2020 election?”",
+      "note": "El-Sayed's words at a rally at Western Michigan University, as reported by Atlanta Black Star. It is a question aimed at Trump; it does not state who won. A secondary report, not a first-hand page. No direct statement from him on who won in 2020 was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -116,6 +136,23 @@
       "found": 4,
       "at": "2026-12-02T21:53:50.434Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Abdul El-Sayed \"2020 election\" interview OR debate",
+        "search: Abdul El-Sayed January 6 2021 Trump election stolen Biden won statement",
+        "search: Abdul El-Sayed says Trump lost 2020 election OR stolen election OR Biden won Senate candidate",
+        "opened: https://atlantablackstar.com/2026/11/04/abdul-el-sayed-wins-michigan-senate-race/",
+        "not run: the Jan 6 2021 search found nothing from him (he held no federal office then)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.227Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1239,7 +1239,257 @@
           "sha256": "ad57d02e047c65f44222fdb9deccdeeebe2e39db29f08522f00bfd2bc22d6134"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "ea2ce081ba8fc05486780fd903edcdc6369a380313724547f0f92866c907d6f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7661-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-24",
+      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-02-24): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
+          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
+        }
+      }
+    },
+    {
+      "id": "8db1de377dae208b6641f3ab63a0b05ad1f57f84c60f8138a5011d5a62a8009f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/9197",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9197-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-10-18",
+      "note": "co sponsor of US-HR-9197-2022 (cosponsor 2022-10-18): HR 9197 (117th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no federal money for sexual content or gender identity topics for children under 10"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-9197-2021.introduced.txt",
+          "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
+        }
+      }
+    },
+    {
+      "id": "861e6ee6fc5344e9c8d70fb63f8e352f611b4e048f1fca7ce55ca8c172de513a",
+      "kind": "own-words",
+      "url": "https://www.fox13now.com/news/election-2020/burgess-owens-to-challenge-electoral-college-votes",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "ThursdayWhen asked if he believes Trump actually won the election in which no voter fraud has been found, Owens answered “Absolutely. Yes, I do. There’s no question in my mind that I think he won.”Although courts have thrown out voter fraud cases across the country since Biden's overwhelming Election Day victory, Owens maintains widespread fraud was prevalent.",
+      "note": "His answer, as quoted by FOX13 (from the Salt Lake Tribune), to whether he believes Trump won. Date is that of the linked Tribune piece; the FOX13 page shows no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "20bf6767cb211141e19849dcd2e2caec17585b354f9f179e8189a3f627ac9331",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2020/12/31/burgess-owens-explains",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "My goal basically is just to make sure that I’m doing everything I can to take this to every legal end we have.",
+      "note": "Salt Lake Tribune interview about why he would challenge the electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "00e7c08cd3ea95c6ee2df218cd4543606612221c4598d841ab1e3ec250ba376e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (Pennsylvania objection): Owens voted Yea. On roll call 10 (Arizona, 2021-01-06) he voted Nay.",
+      "note": "House Clerk roll call 11 (Pennsylvania objection): Owens voted Yea. On roll call 10 (Arizona, 2021-01-06) he voted Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c20fc8b83a94a81e633dc68dcb127afa881c9a70bdcb641b780921b6dd94a8f",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50096906/rep-burgess-owens-apologizes-to-liberals-says-he-accepts-biden-as-president",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "I wanted that day to be one in which people had never seen, and heard these issues get talked about and a chance to tune in and listen and hear it so we can be better next time, the next election,\" Owens said, so that Americans \"don't feel like something wrong happened.\"\"So yes, now I have accepted the president,\" Owens said.",
+      "note": "KSL report of his remarks to a Utah caucus; he also said 'I know Pennsylvania. I know the laws of Pennsylvania.' and that voting should be handled by the legislature, 'not by the county clerk, not by the Supreme Court, and not by a governor.' This is a later statement after his earlier belief that Trump won; both are saved with dates. Quote is a fragment as printed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ef85d427eb6b594bf7c94930c871600a5906da0b859c44e792fd91f4a724b16",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "He said at the time that he thought challenging the election was the right thing to do.“There’s no question in my mind that I think he won,” Owens said.But on Thursday, Owens said that he accepted Biden as the president from “the very beginning.”",
+      "note": "Owens, quoted by The Salt Lake Tribune (article of Jan. 28, 2021) from a December 2020 interview; 'he' refers to Donald Trump. Earlier view, before the later article's acceptance of Biden as president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7687b11c506f16d519d0c96439653d2978b939c4089d31508ef0fe65df8e3d37",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he",
+      "date": "2021-01-28",
+      "date_precision": "day",
+      "passage": "There’s no way it was going to happen that we were going to upturn the election.”",
+      "note": "Owens, quoted by The Salt Lake Tribune, on the electoral count outcome. Does not say in the quoted words whether the election was fair or had fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Burgess Owens January 6 2021 electoral votes statement objection",
+        "search: Burgess Owens 2022 OR 2023 OR 2024 \"2020 election\" Biden won legitimately interview",
+        "opened: https://www.ksl.com/article/50076170/utahs-burgess-owens-says-presidential-election-results-dont-make-sense-plans-challenge",
+        "opened: https://www.ksl.com/article/50096906/rep-burgess-owens-apologizes-to-liberals-says-he-accepts-biden-as-president",
+        "opened: https://www.fox13now.com/news/election-2020/burgess-owens-to-challenge-electoral-college-votes",
+        "opened: https://www.sltrib.com/news/politics/2020/12/31/burgess-owens-explains",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: later-year (2022-2026) page search beyond the one above",
+        "search: Burgess Owens Biden legitimately won 2020 election interview",
+        "opened: https://www.sltrib.com/news/2021/01/29/rep-burgess-owens-says-he"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

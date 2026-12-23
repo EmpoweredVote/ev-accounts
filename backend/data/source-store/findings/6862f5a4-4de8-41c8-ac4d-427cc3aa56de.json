@@ -870,6 +870,33 @@
           "sha256": "bbfa2cbf2d9327e6cae110f0238295f5a5ade5e2af29396d6c27f6e2b289e2dc"
         }
       }
+    },
+    {
+      "id": "7d21d76e3df7c23b12cc2ee4d9039a58aa363f53085a2f570fda1fb642838b18",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/863",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-863-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-02-07",
+      "note": "prime sponsor of US-HR-863-2023 (introduced 2023-02-07): HR 863 (118th Congress): To amend title 18, United States Code, to prohibit a publishing house from knowingly furnishing sexually explicit material to a school or an educational agency, to prohibit Federal funds from being provided to a school that obtains or an educational agency that distributes sexually explicit material, and for other purposes.",
+      "subjects": [
+        "schools with books holding sexually explicit pictures lose federal funds",
+        "penalties for publishers that supply them"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-863-2023.introduced.txt",
+          "sha256": "845addb89c11e71409cf7157dc00116485ac0949c1a82a0986923a9bb3e3a1a3"
+        }
+      }
     }
   ],
   "searches": [
@@ -904,6 +931,29 @@
       "found": 1,
       "at": "2026-12-22T19:27:02.670Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Cory Mills \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Cory Mills January 6 2021 electoral votes statement objection (not in Congress then)",
+        "search: Cory Mills \"2020 election\" interview OR debate",
+        "search: Cory Mills Orlando Sentinel Biden legitimate fraud audit 2020",
+        "search: Cory Mills \"multitude of fraud\" Biden legitimate president",
+        "search: Cory Mills 2020 election Biden did not win OR legitimate OR stolen candidate 2022",
+        "opened: https://www.fox35orlando.com/news/republican-candidates-clash-district-7-congressional-debate (nothing on 2020 from him)",
+        "opened: https://www.orlandoweekly.com/news/majority-of-orlando-area-gop-congressional-candidates-believe-2020-election-was-illegitimate-32127829/ (reporter paraphrase only; he did not attend the forum; not saved)",
+        "blocked: https://floridianpress.com/2026/08/the-boogie-woogie-showdown-the-fl-cd-7-republican-primary-debate/ (403)",
+        "blocked: https://floridianpress.com/2024/02/mills-assured-that-trump-will-win-2024-election/ (403)",
+        "blocked: https://projects.propublica.org/politwoops/tweet/1519844176984252416 (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.217Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

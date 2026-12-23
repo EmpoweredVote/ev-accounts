@@ -2703,6 +2703,46 @@
           "sha256": "365ec39321c1d8dcb3786e439d8b926eec96b97a2fc76f1b015dc9a0a14ebf16"
         }
       }
+    },
+    {
+      "id": "cc5ec280fa3c608b86b2e405c98d08ecc1be37f1158bdca063162272436c867f",
+      "kind": "own-words",
+      "url": "https://levin.house.gov/media/press-releases/icymi-rep-levin-op-ed-on-coup-attempt-by-domestic-terrorists-",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "I planned to uphold that oath by voting to certify the results of the Electoral College, and we will soon get back to our work and certify Joe Biden and Kamala Harris as our next president and vice president.",
+      "note": "Levin's House office posted his op-ed. It says Congress will certify Biden and Harris after the Capitol attack. This is a fragment of a longer sentence that opens with the 81 million votes for the President-elect.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d962f4c1babde704cb50f7b64a3ac894588934bb24e5fe569fea3005545f62a7",
+      "kind": "own-words",
+      "url": "https://levin.house.gov/media/newsletter/why-i-chose-to-stand-for-our-constitution",
+      "date": "2021-01-15",
+      "date_precision": "day",
+      "passage": "President Trump took a similar oath when he took office – an oath he violated when he repeatedly encouraged his followers to reject the results of a free and fair election and incited an insurrection.",
+      "note": "Levin's own newsletter, published on his House site. Calls the election free and fair; does not name the winner in this page. Quote is part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2730,6 +2770,25 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Levin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Levin January 6 2021 electoral votes statement objection",
+        "search: Mike Levin \"2020 election\" interview OR debate",
+        "opened: https://levin.house.gov/media/press-releases/icymi-rep-levin-op-ed-on-coup-attempt-by-domestic-terrorists-",
+        "opened: https://levin.house.gov/media/newsletter/why-i-chose-to-stand-for-our-constitution",
+        "note: results about a Michigan state legislator and about Mark Levin are other people; not used",
+        "search: Mike Levin Biden won 2020 legitimately free and fair"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

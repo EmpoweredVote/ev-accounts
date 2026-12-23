@@ -1,6 +1,47 @@
 {
   "politician_id": "b78e80fe-f111-403d-97ac-4948f63ac845",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8c84e5a434c073495b63347fdffbb42a81e9cd2ec5dbed66eddddf8a77a9be90",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/wgbh/frontline/interview/brooke-rollins",
+      "date": "2024-11-20",
+      "date_precision": "day",
+      "passage": "It wasn’t our time. There is no doubt",
+      "note": "FRONTLINE (PBS) interview of Brooke Rollins by Michael Kirk, Nov 20 2024, speaking of the 2020 result. She does not say fraud happened or that Biden won in this line; see the other entry for how she describes the loss.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a1a48565465ce2986770580cb1f01ef6cc1841273ebb79a5a99aeecbebc385fd",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/wgbh/frontline/interview/brooke-rollins",
+      "date": "2024-11-20",
+      "date_precision": "day",
+      "passage": "They were tough.And we were living in those days and those weeks, is there a chance of turning it around?The president, and to this day, still feels very strongly, and I think there’s evidence for that, that that election was taken from him, whether it was using COVID to bend some rule, whatever reason, that in a different time and place that he would have won; he should have won.1 1 AP: Fact Check: Trump’s claims of vote rigging are all wrongAnd so that was happening.And then Jan.",
+      "note": "Same FRONTLINE interview, Nov 20 2024. Her words about how the 2020 election went for Trump; the reason given is rule changes tied to COVID. Quote is a clause, not a full sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +65,24 @@
       "found": 0,
       "at": "2026-12-02T21:51:32.427Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Brooke Rollins\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Brooke Rollins\" January 6 2021 electoral votes statement objection",
+        "search: \"Brooke Rollins\" \"2020 election\" interview OR debate",
+        "search: Brooke Rollins rigged OR stolen OR legitimately 2020 election Fox interview",
+        "opened: https://www.pbs.org/wgbh/frontline/interview/brooke-rollins",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-119shrg58427/html/CHRG-119shrg58427.htm (first 100000 characters only; nothing on 2020 result found)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

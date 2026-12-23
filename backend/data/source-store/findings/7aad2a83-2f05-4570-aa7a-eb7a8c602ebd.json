@@ -447,6 +447,33 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "d38776e42f16709ec3ad01b0ce44f1f1239fc90f54fd1e9c2873b3d1910b7f9b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-05",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-05): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
     }
   ],
   "searches": [
@@ -477,6 +504,21 @@
       "found": 1,
       "at": "2026-10-30T15:02:46.342Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Janelle Bynum\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Janelle Bynum January 6 2021 Capitol attack statement Biden election",
+        "no page about Bynum opened; nothing on-topic found (only 2 of the 3 required searches; no 'interview OR debate' search run)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

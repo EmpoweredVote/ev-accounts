@@ -593,5 +593,22 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Addison McDowell 2020 election Biden won OR stolen OR fraud",
+        "search: Addison McDowell 2020 election interview OR debate",
+        "search: Addison McDowell congressman NC 2020 election stolen candidate forum",
+        "opened: https://ivoterguide.com/candidate/78216/race/1738/election/1206 (nothing on 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

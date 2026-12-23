@@ -510,5 +510,26 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Crank \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Crank January 6 2021 electoral votes statement objection",
+        "search: Jeff Crank \"2020 election\" interview OR debate Biden legitimately elected",
+        "search: Jeff Crank Colorado 5th district candidate asked whether Trump won 2020 election",
+        "search: Crank Colorado Springs congressional candidate 2024 2020 election forum",
+        "opened: https://www.coloradopolitics.com/2024/12/31/qa-with-us-rep-elect-jeff-crank-colorado-republican-optimistic-about-enacting-trumps-agenda (no mention of 2020 result)",
+        "blocked: https://www.cpr.org/2024/06/03/vg-2024-colorado-primary-elections-congressional-district-5-candidate-jeff-crank (403)",
+        "Not in Congress in Jan 2021; no objection record applies"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

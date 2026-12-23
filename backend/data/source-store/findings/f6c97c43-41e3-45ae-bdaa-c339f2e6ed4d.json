@@ -249,7 +249,48 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "ed383b19840b7756be37dead3613d8b0d56b7691e0ee02e3418912579304a5a7",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/miami/news/florida-attorney-general-ashley-moody-backs-texas-challenge-to-election-results-in-4-states/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "\"The integrity and resolution of the 2020 election is of paramount importance,\" Moody wrote in a statement as Florida joined a friend-of-the-court brief urging the Supreme Court to allow Texas to move forward with the case.",
+      "note": "Moody's written statement when Florida joined a brief backing Texas's Supreme Court suit against four states; published by CBS Miami / News Service of Florida. Brief joining is also a record (brief itself not opened). Her statement does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ashley Moody \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.cbsnews.com/miami/news/florida-attorney-general-ashley-moody-backs-texas-challenge-to-election-results-in-4-states/",
+        "opened: https://www.wptv.com/news/election-2020/florida-attorney-general-ashley-moody-backs-texas-challenge-to-election-results-in-4-states",
+        "blocked: https://floridapolitics.com/archives/387895-ashley-moody-files-brief-supporting-texas-suit-seeking-to-invalidate-election-results (402)",
+        "search: Ashley Moody Biden won 2020 legitimate",
+        "search: Sen. Ashley Moody asked whether Trump lost 2020",
+        "search: Moody Senate race 2026 2020 election Biden won",
+        "blocked (402): https://floridapolitics.com/archives/387895-ashley-moody-files-brief-supporting-texas-suit-seeking-to-invalidate-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

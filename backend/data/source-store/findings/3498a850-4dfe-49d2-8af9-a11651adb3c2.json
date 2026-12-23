@@ -1862,6 +1862,68 @@
           "sha256": "f6c16fdc020969a3837287ca9cfeba5643511790db66fd96477f75d3a00588a0"
         }
       }
+    },
+    {
+      "id": "5e44072c5d09c7e19059dbf9cd81e01e73a5c8624ddea04d171dc81f40aa3b68",
+      "kind": "own-words",
+      "url": "https://nebraskapublicmedia.org/en/news/news-articles/congressman-adrian-smith-defends-decision-to-object-to-2020-election-results/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"Our constitution is very clear that states run our elections and that the state legislatures set the rule,” Smith said.",
+      "note": "Smith, quoted by Nebraska Public Media, explaining his Jan 6 2021 objection (pandemic-era voting changes made by officials other than legislatures). He also said it was 'an opportunity to say we need to heighten our voter security'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.234Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74d93b13566ae6d4d4ba2518676cbfdf087a764bde06e7f52fc3e18deb795088",
+      "kind": "own-words",
+      "url": "https://adriansmith.house.gov/media/column/right-way-and-wrong-way",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "She continued, saying, \"this debate is fundamental to our democracy.\"Just as Democrats expressed their concerns about Presidential elections in previous years, I signed onto objections to several states' electoral votes.",
+      "note": "Smith's own House column, dated Jan 8 2021: he says changes to voting procedures did not follow the standard that state legislatures must adopt them. Column does not say whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.234Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.234Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1919,6 +1981,25 @@
       "found": 10,
       "at": "2026-10-30T20:42:08.581Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adrian Smith January 6 2021 electoral votes statement objection Nebraska",
+        "search: Adrian Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://nebraskapublicmedia.org/en/news/news-articles/congressman-adrian-smith-defends-decision-to-object-to-2020-election-results/",
+        "opened: https://adriansmith.house.gov/media/column/right-way-and-wrong-way",
+        "opened: https://patch.com/nebraska/across-ne/smith-touts-work-tax-relief-trade-he-campaigns-eighth-term-congress",
+        "blocked: https://uschamber.com/improving-government/elections/nebraska-examiner-smith-touts-work-on-tax-relief-and-trade-as-he-campaigns-for-an-eighth-term (HTTP 403; same article found on Patch)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.234Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

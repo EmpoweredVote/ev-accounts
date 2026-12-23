@@ -2600,6 +2600,72 @@
           "sha256": "957a0266eb4cf39a435af58e05a231452f004f29e5c67aa20b839bff71b5a8e9"
         }
       }
+    },
+    {
+      "id": "763378af6e9f0873295ab5ce24c5d13dec3bc1ffab5e97fa896ac2cdf5e09939",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-05",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2023-12-05): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "8b0b7b04504e34ef501fde25833e7653ef6e37499be338f2a18a1e362f92aecd",
+      "kind": "own-words",
+      "url": "https://wmnf.org/congress-member-kathy-castor-dems-counter-gop-electoral-college",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "“This is really a ministerial function of the Constitution to accept the state tabulation of the Electoral College.",
+      "note": "Castor interview on WMNF radio before the Jan 6, 2021 count, on the electoral count and expected party objections. She also said she looked forward to President Joe Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "59949b45825b4e02234a4890b0f87a0ea4340940e3d8696288a2f0b788b735b2",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2021-01-07/kathy-castor-grotesque-spectacle-for-president-to-incite-capitol-mob",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "But the first order of business is to ensure that the electors of the Electoral College from each state are accepted here in the Congress.",
+      "note": "Castor interview on WUSF, published Jan 7, 2021: she calls accepting each state's electors her primary duty. Clipped by tool limit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2628,6 +2694,26 @@
       "found": 5,
       "at": "2026-10-30T15:04:03.668Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kathy Castor \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kathy Castor statement January 6 2021 Electoral College certification",
+        "opened: https://wmnf.org/congress-member-kathy-castor-dems-counter-gop-electoral-college",
+        "opened: https://www.wusf.org/politics-issues/2021-01-07/kathy-castor-grotesque-spectacle-for-president-to-incite-capitol-mob",
+        "opened: https://patch.com/florida/southtampa/electoral-college-count-how-fls-congressional-delegation-voted",
+        "search: Kathy Castor Biden won 2020 election free and fair statement January 6 anniversary",
+        "search: castor.house.gov Castor statement electoral college certification Biden election result",
+        "no new page opened; only snippets and pages already read"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.217Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

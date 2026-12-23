@@ -771,6 +771,26 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "69a06ed1e401f201b2c4b358cadcef1168791cb6286f89773735f25c6a546ee3",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/recapping-elaine-luria-jen-kiggans-174800483.html",
+      "date": "2022-10-26",
+      "date_precision": "day",
+      "passage": "Youngkin's victory in Virginia's gubernatorial election.Kiggans — who has repeatedly dodged questions about whether she acknowledges President Joe Biden was fairly elected — said election integrity is one of her top priorities.AdvertisementAdvertisement \"We've got to restore strength and confidence in the way we conduct elections,\" she said.When asked about gun violence, Luria, a Democrat, recalled how the 2019 mass shooting at the Virginia Beach Municipal Center had \"tragically shaped\" the community.She said she supported universal background checks for firearms and an assault weapons ban.\"(Assault weapons) can kill so many people so quickly,\" she said.",
+      "note": "Kiggans at the 2022 final debate, reported by The Virginian-Pilot via Yahoo News. It is about election integrity in general; she does not say who won in 2020. The same article says she repeatedly dodged the question of whether Biden was fairly elected (reporter's description, not her words), so this is a refusal to answer, noted plainly.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -803,6 +823,27 @@
       "found": 1,
       "at": "2026-10-30T22:28:26.807Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jen Kiggans \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jen Kiggans \"2020 election\" interview OR debate",
+        "search: Kiggans Biden legitimately won 2020 election debate",
+        "search: Jen Kiggans asked whether Biden won 2020 election answer",
+        "opened: https://virginiapoliticalnewsletter.substack.com/p/the-debate-lived-up-to-expectations",
+        "opened: https://www.yahoo.com/news/recapping-elaine-luria-jen-kiggans-174800483.html",
+        "blocked: https://virginiamercury.com/2022/10/12/in-first-debate-luria-and-kiggans-battle-over-elections-abortion-and-inflation/",
+        "blocked: https://www.suffolknewsherald.com/?p=410300",
+        "did not open Party of Virginia releases (partisan lead only); no first-party Kiggans answer on who won was found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

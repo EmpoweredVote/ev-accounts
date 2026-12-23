@@ -542,6 +542,26 @@
           "sha256": "36cc8f0d9f5bdc4873df16e622d53913e1320e5ca83f6d0d5b0be25d307133a1"
         }
       }
+    },
+    {
+      "id": "ff1f81b37f9a1eb49301fa104effa86ba1311c3aae8d153a0d3e241f9b9479b5",
+      "kind": "own-words",
+      "url": "https://justthenews.com/accountability/cancel-culture/gabbard",
+      "date": "2022-12-19",
+      "date_precision": "day",
+      "passage": "\"If the polls are accurate, we have a president who won because Dems/National Security State/MSM rigged the election by deliberately suppressing Hunter Biden laptop story,” the former Hawaii congresswoman wrote.",
+      "note": "Just the News report of Gabbard's Truth Social post of 19 Dec 2022. The post was conditional ('If the polls are accurate') and says the election was rigged by suppressing a story. It does not say fraud in vote counting. Published by Just the News; the post itself was not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -609,6 +629,24 @@
       "found": 13,
       "at": "2026-12-03T00:28:15.506Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tulsi Gabbard \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tulsi Gabbard January 6 2021 electoral votes statement objection",
+        "search: Tulsi Gabbard \"2020 election\" interview Biden legitimately won",
+        "search: Tulsi Gabbard 2026 Biden won 2020 election rigged OR legitimate Fulton County",
+        "opened: https://justthenews.com/accountability/cancel-culture/gabbard",
+        "not found: any January 6 2021 statement (her House term ended 3 Jan 2021); no direct 2026 quote from her on who won"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

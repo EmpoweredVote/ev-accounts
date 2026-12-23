@@ -1434,6 +1434,88 @@
           "sha256": "4996c0941cdce23d5371c80834365f1e155db3c40d6a99ba4da953261c333cec"
         }
       }
+    },
+    {
+      "id": "7768a226be3f5d043397955388540b620a39687f37443667bbcd0b01732a6138",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/release/murkowski-congratulates-president-elect-biden-and-vice-president-elect-harris-on-presidential-campaign-victory",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "I congratulate them on their victory.",
+      "note": "Her Senate press release after the Electoral College met, about Biden and Harris.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7da5aec6472b552fcb98f356979c22eff9f2f4d2176279e9655945a4e8d78cbc",
+      "kind": "own-words",
+      "url": "https://www.murkowski.senate.gov/press/release/murkowski-i-will-vote-to-affirm-the-2020-election",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "I will vote to affirm the 2020 presidential election.",
+      "note": "Her Senate press release. Page summary: reason is her oath to the Constitution and that courts and state legislatures reviewed the challenges and found nothing to justify overturning results.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b83c8cc5d82e5faaa4d305a20c3b4b4f8e9c29756e42deb48ae62dba3887925",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": ") Vote Number: 1 Vote Date: January 6, 2021, 09:58 PM Required For Majority: 1/2 Vote Result: Objection Not Sustained",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Senate roll call on the objection to Arizona's electors; page lists her as Nay (voted against the objection). Published by the Senate.",
+      "note": "Senate roll call on the objection to Arizona's electors; page lists her as Nay (voted against the objection). Published by the Senate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8632e7813d54693ff1754c4485f13f347058fae5c3d43848bc2875c8e16ebe8b",
+      "kind": "own-words",
+      "url": "https://www.adn.com/politics/2022/08/06/candidate-qa-us-senate-lisa-murkowski/",
+      "date": "2022-08-05",
+      "date_precision": "day",
+      "passage": "If you believe there was fraud, where and how do you think it took place?Yes.Supporters of former President Donald Trump violently attacked the U.S.",
+      "note": "Her answer in an Anchorage Daily News candidate questionnaire to: Do you believe Joe Biden legitimately won the 2020 presidential election? If you believe there was fraud, where and how do you think it took place?",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1548,6 +1630,25 @@
       "found": 6,
       "at": "2026-12-22T19:19:59.252Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lisa Murkowski \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Lisa Murkowski January 6 2021 electoral votes statement objection",
+        "search: Lisa Murkowski \"2020 election\" interview OR debate",
+        "opened: https://www.murkowski.senate.gov/press/release/murkowski-i-will-vote-to-affirm-the-2020-election",
+        "opened: https://www.murkowski.senate.gov/press/release/murkowski-congratulates-president-elect-biden-and-vice-president-elect-harris-on-presidential-campaign-victory",
+        "opened: https://www.adn.com/politics/2022/08/06/candidate-qa-us-senate-lisa-murkowski/",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.269Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }
