@@ -1,6 +1,27 @@
 {
   "politician_id": "5751ccd5-8b7a-4ce4-9247-e308c703a809",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cedecb3fe0519f845ad107096e1efda59a7fd68f92383746511f2eab97dcaac8",
+      "kind": "own-words",
+      "url": "https://governor.nebraska.gov/node/9218",
+      "date": "2023-09-14",
+      "date_precision": "day",
+      "passage": "Families crossing into the U.S. illegally reached an all-time high in August. While they may be seeking asylum from a bad situation in their own homeland, the fact is, many are bringing trouble with them.",
+      "note": "Column under his name on the governor's site.",
+      "subjects": [
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 statewide own-words search",
+        "fetched_at": "2026-12-23T19:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
