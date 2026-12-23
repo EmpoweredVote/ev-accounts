@@ -1071,7 +1071,8 @@ so the words it deletes are there too. Three more rules from library books (2026
   only, in one transaction, as an `UPDATE` of an existing `politician_context` row. The old reasoning and sources go
   to `old-context.jsonl` first. It never creates a seat. For a `doesnt-fit` person with no row (Ruling 9) it creates
   the blank answer (`value = 0`) and the context row, but only when the database records that same outcome for the
-  season and the person has no answer for the topic in any season (otherwise: the review queue). That needs
+  season and the person has no answer for the topic in any season, or their newest one is itself a blank
+  (otherwise: the review queue, which writes nothing for a blank over a blank; 2026-12-23). That needs
   `--editor-id` (the editor uuid `approve-batch.ts` uses), and each pair goes to `created-rows.jsonl` first, with the run's `run_id`. A run
   that rolls back leaves its lines there, so an undo deletes only rows whose `run_id` is also in `write-log.jsonl`
   (written after the commit). `--check-db` runs the same transaction and rolls it back; step 7b's check set reads its
