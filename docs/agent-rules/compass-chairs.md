@@ -117,7 +117,7 @@ her position on abortion, even if she can't change the laws on that."* Memo:
   `voting-rights`** (Season 3, 2026-10-31: blind check run 4, 35 of 35 against a pre-set 34; `.claude/skills/
   season-topic-prep/RULINGS.md` "Own-words seats: the hold ends after a blind check"), and for **`gun-policy`**
   (Season 3, 2026-11-04: blind check run 1, 24 of 24 against a pre-set 23), and for the topics listed in
-  `stage5.own-words-hold` (`ranked-choice-voting`, `homelessness-response`), so their own-words seats are approved
+  `stage5.own-words-hold` (`ranked-choice-voting`, `homelessness-response`, `border-security`), so their own-words seats are approved
   like any other row. Every other topic keeps the hold until its own blind check passes.
 - The election-cycle rule for statements (codebook V5, Q4) applies unchanged.
 - **What a voter sees is decided by the lenses, not by `compass_topic_roles`.** The essentials compass
