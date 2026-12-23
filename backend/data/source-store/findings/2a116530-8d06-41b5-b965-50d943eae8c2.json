@@ -306,6 +306,51 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cb0692c7e01fa7c488bc210d451eaa1db78ad2b4d76e61f9c22f145e0b474b15",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/housedemocrats/Documents/Oregon%20House%20Passes%20Crucial%20Gun%20Bill%20to%20Improve%20Community%20Safety.pdf",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "“When Oregonians passed Measure 114, they sent a clear message that we need to regulate dangerous firearms,” said Representative Finger McDonald (D – Corvallis). “Rapid-fire activators turn ordinary weapons into weapons of war, and they should not be in our homes or on our streets.”",
+      "note": "Quote in a House caucus release on SB 243 (ban on rapid-fire activators; local governments may bar guns in meeting rooms). [Same words as finding 5e7c52e3fb, with the spaces in the address written as %20.]",
+      "subjects": [
+        "ban on rapid-fire activators",
+        "Measure 114",
+        "guns at local government meetings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 19 (2026-12-23)",
+        "fetched_at": "2026-12-23T22:49:07.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ec572cfee659d298bb8b597afffa85033893eac0c883adc9b56231b887285a3",
+      "kind": "own-words",
+      "url": "https://www.oregonlegislature.gov/housedemocrats/Documents/Oregon%20House%20Makes%20Fixes%20to%20Measure%20114%20to%20Reduce%20Gun%20Tragedy%20in%20Oregon.pdf",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "passage": "“This bill turns the commitment Oregon voters made to their communities into a policy that works in the real world,” said Rep. Sarah Finger McDonald (D-Corvallis). “HB 4145 ensures Measure 114 is implemented in a clear and effective way that prioritizes public safety and respects due process.”",
+      "note": "Quote in a House caucus release on HB 4145, which clarifies Measure 114 (permit to purchase, background checks, large-capacity magazines) and delays the permit requirement until court cases end. [Same words as finding 2774f89e6c, with the spaces in the address written as %20.]",
+      "subjects": [
+        "Measure 114",
+        "permit to purchase",
+        "large-capacity magazine limit",
+        "check every gun buyer"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 19 (2026-12-23)",
+        "fetched_at": "2026-12-23T22:49:07.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
