@@ -247,6 +247,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "18029e590aeb25ce7c19efb7c3bee377b069aaa12397e9beed90356f4070373c",
+      "kind": "own-words",
+      "url": "https://news.mt.gov/Governors-Office/Governor_Greg_Gianforte_Secretary_Christi_Jacobsen_Implement_Photo_ID_to_Vote",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "this new law will help preserve the integrity of our elections for the future",
+      "note": "As governor, signed Montana Senate Bill 276 in May 2025, which requires photo ID to vote. Their words: \"this new law will help preserve the integrity of our elections for the future\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -280,6 +300,31 @@
       "found": 7,
       "at": "2026-12-23T13:48:20.047Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Greg Gianforte \"voter ID\" OR \"photo ID\"",
+        "search: Greg Gianforte \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Greg Gianforte voter ID would support instead sworn statement utility bill interview",
+        "https://news.mt.gov/Governors-Office/Governor_Greg_Gianforte_Secretary_Christi_Jacobsen_Implement_Photo_ID_to_Vote",
+        "https://news.mt.gov/Governors-Office/governor-gianforte-signs-election-security-bills",
+        "https://sosmt.gov/pair-of-secretary-jacobsens-priority-bills-signed-to-montana-law/",
+        "https://www.kpax.com/news/montana-politics/gianforte-signs-bills-eliminating-election-day-registration-tightening-voter-id",
+        "https://www.democracydocket.com/alerts/montana-governor-signs-two-voter-suppression-bills",
+        "https://themontanachronicles.substack.com/p/gov-gianforte-signs-election-integrity-bill-into-law",
+        "https://projects.montanafreepress.org/capitol-tracker-2025/bills/sb-276/",
+        "https://www.yahoo.com/news/lawsuits-challenge-three-voter-related-232124026.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

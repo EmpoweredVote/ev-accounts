@@ -87,6 +87,28 @@
           "sha256": "07a6d3fe2acd8bc815687af142ae1d7acdc8fc54534857433cec42a967bfd130"
         }
       }
+    },
+    {
+      "id": "bc11896a4077788a9683f368fa51528a6b7d7bc992c9e45d4098c70a9e252f31",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0124/",
+      "date": "2023-03-09",
+      "date_precision": "day",
+      "instrument_id": "ID-H-124-2023",
+      "act": "yea",
+      "motion": "official vote or sponsor list",
+      "note": "Voted for Idaho House Bill 124 on March 9, 2023. The bill takes student cards off the accepted list and leaves only cards that carry a photo, so voters must show photo ID. It does not say what happens to a voter who has none. The bill says: \"All voters shall be required to provide personal identification before voting at the polls\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

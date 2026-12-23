@@ -986,6 +986,26 @@
         "fetched_at": "2026-12-23T08:23:22.253Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0d2096370b939487f649c466bcefd6beb30a0691ead19cbc4e607095849b4873",
+      "kind": "own-words",
+      "url": "https://www.bennet.senate.gov/2011/06/29/press-releases-id-b032ca02-6ad9-825f-588f-32a07b369b70",
+      "date": "2011-06-29",
+      "date_precision": "day",
+      "passage": "These measures have the potential to block millions of eligible American voters without addressing any problem commensurate with this kind of restriction on voting rights",
+      "note": "Signed a June 2011 letter from U.S. senators asking the Justice Department to review new state laws that require photo ID to vote. The letter says: \"These measures have the potential to block millions of eligible American voters without addressing any problem commensurate with this kind of restriction on voting rights\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1017,6 +1037,31 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.253Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jeanne Shaheen\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Jeanne Shaheen\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Jeanne Shaheen\" voter ID would support sworn statement OR utility bill OR interview OR questionnaire",
+        "https://www.shaheen.senate.gov/news/press/on-senate-floor-shaheen-slams-republicans-save-america-act-this-bill-prevents-americans-from-voting",
+        "https://www.shaheen.senate.gov/shaheen-statement-on-governor-sununu-signing-harmful-new-hampshire-voter-id-law",
+        "https://www.shaheen.senate.gov/news/press/shaheen-statement-on-voter-suppression-bill-signed-into-law",
+        "https://www.shaheen.senate.gov/news/press/shaheen-statement-on-nh-house-voter-suppression-bill",
+        "https://www.shaheen.senate.gov/news/press/shaheen-statement-on-nh-supreme-court-ruling-on-voter-suppression-bill",
+        "https://www.shaheen.senate.gov/download/senator-shaheen-voting-commission-testimony?download=1",
+        "https://patch.com/new-hampshire/across-nh/nh-democrats-requiring-proof-citizenship-vote-anti-american",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-17/html/CREC-2026-03-17-pt1-PgS1066-5.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

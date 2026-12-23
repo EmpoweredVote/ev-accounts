@@ -1527,6 +1527,26 @@
         "fetched_at": "2026-12-23T08:23:22.270Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "39da17954082aecfbd7ea7a9780a86d82a22a7dcd4d6c265b433465bf8a0986d",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/clyburn-voter-id-requirement",
+      "date": "2021-07-05",
+      "date_precision": "day",
+      "passage": "I got a voter registration card and I always present that voter registration card to vote. And that's voter ID",
+      "note": "Said in July 2021 that a voter registration card, which has no photo, is enough ID to vote. Their words: \"I got a voter registration card and I always present that voter registration card to vote. And that's voter ID\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1585,6 +1605,31 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.270Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"James E. Clyburn\" \"voter ID\" OR \"photo ID\"",
+        "search: \"James E. Clyburn\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"James E. Clyburn\" voter ID would support instead sworn statement utility bill interview",
+        "https://www.upi.com/Top_News/US/2012/04/05/Clyburn-Voter-ID-laws-Jim-Crow-law-alike/UPI-36571333641060/",
+        "https://www.wral.com/clyburn-absolutely-open-to-id-requirement-in-voting-rights-bill/19757057/",
+        "https://www.npr.org/2021/08/28/1031164994/democrats-are-now-open-to-new-voter-id-rules-it-probably-wont-win-over-the-gop",
+        "https://www.foxnews.com/politics/clyburn-voter-id-requirement",
+        "https://abcnews4.com/news/lowcountry-and-state-politics/we-are-turning-the-clock-back-rep-clyburn-says-of-save-act-on-gavin-newsoms-podcast",
+        "https://abcnews4.com/newsletter-daily/clyburn-tells-sharpton-hell-fight-trump-backed-save-act-anywhere-he-can-mid-term-elections-james-clyburn-south-carolina",
+        "https://clyburn.house.gov/clyburn-gillibrand-reintroduce-legislation-to-protect-voting-rights/",
+        "https://clyburn.house.gov/clyburn-gillibrand-and-morelle-reintroduce-voter-empowerment-act"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

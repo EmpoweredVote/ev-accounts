@@ -2653,6 +2653,28 @@
           "sha256": "69aa83c64a4b2d032d6711bb50951e34a8021499dc558d10f84ce37bc0b8ce7d"
         }
       }
+    },
+    {
+      "id": "39fd6cd1466da804e3d8d540d5a1887588f48301ec0107c50d7364fe14746745",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2018RS/bills/hb/hb1563f.pdf",
+      "date": "2018-02-09",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1563-2018",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 1563 (2018). Voters must show a current government-issued photo ID. Those without one get a provisional ballot, but the bill does not say that ballot goes uncounted unless ID is shown later. The bill says: \"REQUIRING THE VOTER TO PRESENT A CURRENT GOVERNMENT–ISSUED PHOTO IDENTIFICATION ... THE ELECTION JUDGE SHALL REFER THE INDIVIDUAL FOR PROVISIONAL BALLOT VOTING\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

@@ -344,6 +344,28 @@
           "sha256": "fc9613c35553440b69538a3fc38d07e900b2500211e6bfb76dc8fa67c7d70ac7"
         }
       }
+    },
+    {
+      "id": "cd07b21f3c4b3df10c580dd4aeaac8a1ce7fc6ec76c9f7a01e424b3bccee878a",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H685/2019",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "MA-H-685-2019",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill H685 (2019). The bill lets people register and vote on election day if they show proof of where they live. Photo ID is not required: a utility bill or bank statement is accepted on its own. The bill says: \"by presenting to the appropriate election official proof of residency ... other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

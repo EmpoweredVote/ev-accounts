@@ -1608,6 +1608,76 @@
         "fetched_at": "2026-12-23T08:23:22.253Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0063f4d564c573d17d7883b00a03ed80ec72bca4392e5a2bbd0084dcbb91fd6c",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB1/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1b107bc4e22b03250932a762a1c2f04ecd35f2265d8f76a8f6eeda2524ab9a74",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/SB2747/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2747-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3df34b3e560a9e560da22a11a80f44ffe2fb01c2d6a228e93f9cdc7a6a8175ee",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/?p=76088",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "This unlawful directive exceeds your authority over an independent agency and would likely disenfranchise millions of eligible American voters by creating barriers to voting",
+      "note": "Letter opposes proof-of-citizenship order only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1719,6 +1789,31 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.253Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Angus King\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Angus King\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Angus King\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.bangordailynews.com/2025/01/07/politics/maine-congressional-delegation-voter-id-joam40zk0w/",
+        "https://www.themainewire.com/2024/03/angus-king-cosponsors-legislation-that-would-make-it-more-difficult-for-states-to-implement-voter-id-laws-in-federal-elections",
+        "https://observer-me.com/?p=60919",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-17/html/CREC-2026-03-17-pt1-PgS1066-5.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+        "https://www.lwvme.org/node/3443",
+        "https://www.king.senate.gov/newsroom/press-releases/king-cosponsors-effort-to-repeal-anti-voter-executive-order",
+        "https://www.themainewire.com/2025/04/angus-king-co-sponsors-bill-to-block-trumps-election-integrity-executive-order/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

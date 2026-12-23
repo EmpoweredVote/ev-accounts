@@ -241,6 +241,26 @@
         "fetched_at": "2026-12-23T08:23:22.268Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a2f6d382d1f8c5fbc15c791d79d0175fe885f4fb026f00d290b9b968fae93c9b",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/news/new-jersey/nj-republicans-voter-id-governor-comments-20260803.html",
+      "date": "2026-08-03",
+      "date_precision": "day",
+      "passage": "I don’t have a problem with voter ID",
+      "note": "Backs voter ID with no kind named",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -278,6 +298,31 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.049Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mikie Sherrill\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Mikie Sherrill\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Mikie Sherrill\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://wjla.com/news/nation-world/new-jersey-gov-sherrill-says-she-would-back-state-voter-id-law-slams-save-america-act-voter-rolls-justice-department",
+        "https://newjerseymonitor.com/2026/08/03/nj-republicans-voter-id-governor-comments/",
+        "https://www.inquirer.com/news/new-jersey/nj-republicans-voter-id-governor-comments-20260803.html",
+        "https://newjerseyglobe.com/governor/sherrill-open-to-voter-id-but-calls-save-act-voter-suppression/",
+        "https://justthenews.com/politics-policy/elections/new-jersey-governor-backs-state-voter-id-laws-opposes-federal-save-act",
+        "https://nj1015.com/sherrill-supports-voter-id-laws/",
+        "https://sherrill.house.gov/media/press-releases/sherrill-stands-up-against-washington-republicans-extreme-voter-suppression-bill",
+        "https://patch.com/new-jersey/livingston/nj-governor-open-more-election-security-not-trump-s-way"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

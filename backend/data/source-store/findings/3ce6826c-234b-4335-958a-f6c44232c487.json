@@ -51,6 +51,50 @@
         "fetched_at": "2026-12-23T08:23:22.224Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5576ada10118f237c95ebbe50885fc93918fd1b1ab21d9081b4cf8e0dbb16296",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/rollcall/SB67/id/1013609",
+      "date": "2021-02-23",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-67-2021",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Bill 67 on February 23, 2021. To get a mail ballot, a voter must give a driver's license or ID card number, or a copy of an accepted ID, with the application. Only military and overseas voters are exempt, and a voter who leaves it out may fix the problem but has no sworn statement to use instead. The bill says: \"the application shall also provide either: (i) The elector's date of birth and the elector's Georgia driver's license number or the elector's personal identification card number ... A photocopy of one of the forms of identification specified in subsection (a) o",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e171cf6e0fe2c409034b001d03da8354d66b89d51f71c8f0ada32af0b3c44131",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB175/2021",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-175-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Bill 67 on February 23, 2021. To get a mail ballot, a voter must give a driver's license or ID card number, or a copy of an accepted ID, with the application. Only military and overseas voters are exempt, and a voter who leaves it out may fix the problem but has no sworn statement to use instead. The bill says: \"the application shall also provide either: (i) The elector's date of birth and the elector's Georgia driver's license number or the elector's personal identification card number ... A photocopy of one of the forms of identification specified in subsection (a) o",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

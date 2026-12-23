@@ -677,6 +677,26 @@
         "fetched_at": "2026-12-22T23:50:45.254Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0d2096370b939487f649c466bcefd6beb30a0691ead19cbc4e607095849b4873",
+      "kind": "own-words",
+      "url": "https://www.bennet.senate.gov/2011/06/29/press-releases-id-b032ca02-6ad9-825f-588f-32a07b369b70",
+      "date": "2011-06-29",
+      "date_precision": "day",
+      "passage": "These measures have the potential to block millions of eligible American voters without addressing any problem commensurate with this kind of restriction on voting rights",
+      "note": "Signed a June 2011 letter from U.S. senators asking the Justice Department to review new state laws that require photo ID to vote. The letter says: \"These measures have the potential to block millions of eligible American voters without addressing any problem commensurate with this kind of restriction on voting rights\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -743,6 +763,31 @@
       "found": 0,
       "at": "2026-12-23T07:32:57.013Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Sherrod Brown\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Sherrod Brown\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Sherrod Brown\" voter ID would support OR instead OR \"sworn statement\" OR \"utility bill\" interview OR questionnaire",
+        "https://www.journal-news.com/local/husted-push-for-federal-voter-id-fails-brown-calls-it-unnecessary/2KBRVHMWTZGUXI3BZQOMQOQADQ/[object%20Object]",
+        "https://www.foxnews.com/politics/flashback-dem-sen-candidate-was-critical-vote-in-confirming-judge-who-tied-voter-id-to-white-supremacy.amp",
+        "https://www.aol.com/articles/senate-race-centers-voter-id-174502256.html",
+        "https://www.bizpacreview.com/2026/11/04/ohio-enshrines-voter-id-into-state-constitution-and-elects-a-democrat-who-opposes-it-1666132/",
+        "https://hotair.com/headlines/2026/11/04/ohio-enshrines-voter-id-into-state-constitution-elects-a-democrat-who-opposes-it-n3820638",
+        "https://www.nrsc.org/?p=15392",
+        "https://money.yahoo.com/sen-sherrod-brown-ohio-gop-202855147.html",
+        "https://www.dailysignal.com/2026/03/25/save-america-act-thrusts-ohio-lawmakers-into-the-news/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

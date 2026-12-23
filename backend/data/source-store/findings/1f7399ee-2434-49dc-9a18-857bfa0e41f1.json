@@ -805,6 +805,53 @@
           "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
         }
       }
+    },
+    {
+      "id": "487f7b7ccf8332217f6aacf01c31bf9de460916b5fdb8cd9e721734a62860762",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCR2001/id/1709412",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCR-2001-2026",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (31-23).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f82c69bff9f6b4b588b369d5862f49da3bd70482f3ccf8484074ba12772434a",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HCM2015/id/1506638",
+      "date": "2025-03-05",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2015-2025",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (32-26).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

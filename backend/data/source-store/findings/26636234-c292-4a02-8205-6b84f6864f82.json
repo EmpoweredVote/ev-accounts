@@ -3179,6 +3179,31 @@
         "fetched_at": "2026-12-23T08:23:22.256Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3218,6 +3243,28 @@
       "found": 12,
       "at": "2026-12-23T08:23:22.256Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Adriano Espaillat \"voter ID\" OR \"photo ID\"",
+        "search: Adriano Espaillat \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Adriano Espaillat voter ID would support instead sworn statement utility bill interview",
+        "https://votolatino.org/media/press-releases/chc-and-voto-latino-warn-trumps-first-100-days-mark-escalation-in-attacks-on-voting-rights/",
+        "https://ontheissues.org/NY/Adriano_Espaillat_Government_Reform.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://www.govinfo.gov/link/crec/171/h/1381",
+        "https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-champions-new-york-state-drivers-licenses-all"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

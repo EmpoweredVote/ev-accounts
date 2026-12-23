@@ -44,6 +44,31 @@
         "fetched_at": "2026-12-23T08:23:22.220Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "06d61089267a8c58eb309ffce888d7207908e93d760a4c162d5e3541b352feb3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB23",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AK-HB-23-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -59,6 +84,86 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.220Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Alaska legislature candidates voter ID questionnaire Vote411 League of Women Voters Alaska",
+        "search: Alaska House candidates voter ID photo ID polls survey Anchorage Daily News voter guide",
+        "search: Alaska legislator SAVE Act proof of citizenship statement",
+        "search: Alaska Beacon voter ID bill legislators say election bill photo identification",
+        "search: Alaska Public Media candidate questionnaire voter identification legislature 2024",
+        "search: Alyse Galvin voter ID SAVE Act",
+        "search: Alaska Senate Bill election omnibus voter ID mail ballot ID number Sen. Shelley Hughes Sen. Cathy Giessel Sen. Scott Kawasaki",
+        "search: Alaska House Bill 2025 election integrity voter ID Rep. Vance Rep. Tilton Rep. Allard",
+        "search: Alaska candidates forum debate voter ID election integrity legislature 2026",
+        "search: Alaska Landmine OR Must Read Alaska legislators voter ID vote House floor",
+        "search: Alaska Senate candidate questionnaire voter ID Juneau Empire OR Mat-Su OR Fairbanks",
+        "search: Alaska Division of Elections voter ID legislature hearing testimony HB 2025 2026 sponsor statement akleg.gov",
+        "search: Alaska lawmakers fall 2 votes short of overriding Dunleavy veto election bill SB 64 joint session vote",
+        "search: Sarah Vance op-ed elections bill voter ID Peninsula Clarion",
+        "search: House Finance Committee narrows Senate Bill 64 targeted voter ID fix Must Read Alaska",
+        "search: Alaska Beacon 2024 voter guide state House candidates answers election voter ID ranked choice",
+        "search: Alaska Legislature voter roll transfer Dahlstrom Justice Department hearing legislators",
+        "search: Alaska senator Mike Shower OR Rob Yundt OR Mike Cronk voter ID election bill statement Senate floor",
+        "search: Alaska legislator campaign website election integrity voter ID candidate House district",
+        "search: Alaska Legislature letter Congress SAVE America Act tribal ID rural voters legislators sign letter",
+        "search: Alaska House Bill 1 voter ID legislators say",
+        "search: Alaska Senate Bill 64 elections bill voter identification Senate debate",
+        "search: Alaska House Bill 36 elections bill voter ID Rep. Tilton Vance",
+        "search: Alaska Beacon voter ID bill legislators hearing absentee ballot ID",
+        "search: Alaska legislature proof of citizenship voter registration bill SAVE Act",
+        "search: Alaska House Bill 4 2025 elections omnibus voter ID Galvin Edgmon",
+        "search: Alaska Senate Bill 33 elections voter ID Sen. Hoffman Wielechowski Kiehl testimony",
+        "search: akleg.gov House State Affairs voter ID bill hearing minutes",
+        "search: Alaska Landmine OR Alaska Public Media voter ID mail ballot witness signature legislators",
+        "search: Alaska ballot measure 2024 ranked choice repeal voter ID elections bill Giessel Dunbar",
+        "search: Alaska House passes elections bill voter ID Rep. Sarah Vance Jamie Allard Elam",
+        "search: Alaska SB 64 2024 election bill photo ID conference committee Senate Bjorkman Shower",
+        "search: Dunleavy vetoes SB 64 election bill legislators react voter ID witness signature",
+        "search: Dunleavy new elections bill 2026 special session voter ID citizenship legislators",
+        "search: Alaska HB 66 2021 elections bill state ID voter Rep. Kurka Eastman Carpenter voter ID",
+        "search: Alaska SB 39 Shower election bill voter ID Senate State Affairs",
+        "search: Alaska lawmakers voter ID Rep. House Republicans bill 2025 2026 photo ID polls",
+        "search: Alaska Legislature SAVE America Act resolution OR bill state proof of citizenship Alaska lawmakers say",
+        "search: Alaska legislators voter ID bill op-ed",
+        "search: Alaska House Bill 4 elections voter identification Rep. Vance Tilton Kopp",
+        "search: Alaska SAVE Act proof of citizenship Begich Sullivan Murkowski statement",
+        "search: Alaska Senate Bill 64 elections bill voter ID absentee ballot Sen. Shower Giessel Wielechowski",
+        "search: Alaska Republican legislators press release election integrity photo ID mail ballots",
+        "search: Alaska Beacon voter ID legislature 2025 2026 bill testimony",
+        "search: Alaska majority caucus elections bill absentee ballot ID number witness signature Galvin Dunbar Kawasaki",
+        "search: Alaska legislature Executive Order Trump elections proof of citizenship legislators respond",
+        "search: Alaska voter ID ballot measure legislators sponsor HB 36 HB 14 HB 66",
+        "search: Alaska Landmine OR Alaska Public Media voter ID elections bill Allard Vance",
+        "search: akleg.gov elections omnibus bill Senate State Affairs voter ID 2026 Claman Hoffman Myers",
+        "search: Alaska Division of Elections voter ID requirement legislators quoted",
+        "search: Dunleavy veto SB 64 election bill legislators react override",
+        "search: SB 289 Alaska elections bill voter identity verification Senate State Affairs",
+        "search: 23 Alaska legislators letter Division of Elections voters removed citizenship",
+        "search: Alaska legislature voter information resolution Alaska Current",
+        "search: Alaska Legislature joint resolution SAVE Act urging Congress",
+        "search: Alaska legislator newsletter election bill voter ID tribal ID hunting fishing",
+        "search: Alaska lawmakers react Trump March 2026 executive order mail-in ballots",
+        "https://alaskabeacon.com/voter-guides/contests/2026-house-district-23/",
+        "https://www.adn.com/politics/alaska-legislature/2026/03/25/alaska-legislature-sends-sweeping-election-reform-bill-to-governors-desk/",
+        "https://alaskabeacon.com/2026/03/25/alaska-house-passes-elections-overhaul-bill-amid-national-debate-around-voter-access/",
+        "https://thealaskacurrent.com/2026/03/24/delicate-balance-election-bill-clears-the-house-on-track-to-pass-the-legislature/",
+        "https://www.akleg.gov/pdf/34/J/H2026-03-23.pdf",
+        "https://juneauempire.com/news/alaskas-elections-get-shakeup-favoring-conservatives-under-new-trump-executive-order",
+        "https://alaskabeacon.com/2025/03/25/repub/trump-signs-broad-elections-order-requiring-proof-of-citizenship/",
+        "https://mustreadalaska.com/trump-signs-order-to-make-elections-secure-again-and-it-will-impact-alaska-election-laws",
+        "https://www.akleg.gov/pdf/33/Bills/HB0004A.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

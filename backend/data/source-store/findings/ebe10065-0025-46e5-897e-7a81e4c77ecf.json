@@ -1551,6 +1551,52 @@
         "fetched_at": "2026-12-23T08:23:22.270Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dd0bacf7fdca1fc516643ccd4bdd4547b757f904b0c775662a99e255dda5b468",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "This bill is not about voter ID, which hopefully all Americans are in",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Accepts voter ID, no kind named; opposes SAVE Act",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1641,6 +1687,30 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.270Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Elissa Slotkin\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Elissa Slotkin\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Elissa Slotkin\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://www.foxnews.com/politics/elissa-slotkin-says-save-america-act-would-make-hard-democrat-win-elections",
+        "https://www.dailysignal.com/2026/07/14/trump-white-house-responds-senate-democrat-elissa-slotkin-says-save-act-would-make-hard-for-any-democrat-any-state-win-any-election/",
+        "https://thepostmillennial.com/elissa-slotkin-claims-passing-the-save-america-act-would-make-it-harder-for-dems-to-win-elections-disenfranchise-married-women",
+        "https://thefederalist.com/2026/07/15/dem-admits-it-would-be-hard-to-win-elections-if-voting-required-proof-of-citizenship/",
+        "https://rsc-pfluger.house.gov/media/press-releases/watch-sen-slotkins-own-words-torch-her-case-against-save-america-act",
+        "https://redstate.com/rusty-weiss/2026/07/15/hard-for-any-democrat-to-win-top-dem-gives-the-game-away-on-save-america-act-n2204343",
+        "https://www.michiganpublic.org/post/election-reform-bill-passes-us-house-slotkin-amendment"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

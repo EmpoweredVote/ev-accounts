@@ -343,6 +343,28 @@
         "fetched_at": "2026-12-23T08:23:22.271Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3a7e65111ff0fab8fb7f491f109d7c28174dab526dc970d6ebb08d7d5d5c0b3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+      "date": "2026-07-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8800-2026",
+      "act": "nay",
+      "motion": "act",
+      "note": "Voted on several floor amendments to the bill, some Yes and some No, for example No on Amendment No. 1 (65-361).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -435,6 +457,25 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.271Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: James Moylan Guam \"voter ID\" OR \"photo ID\"",
+        "search: James Moylan \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: James Moylan Guam voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://moylan.house.gov/media/press-releases",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

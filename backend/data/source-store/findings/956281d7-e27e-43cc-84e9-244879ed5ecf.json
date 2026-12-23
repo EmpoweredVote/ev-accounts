@@ -3145,6 +3145,26 @@
         "fetched_at": "2026-12-23T08:23:22.268Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5dbbdf4655641b85ef68d7d0a6a401a549f3962f1b66490b096b24f085058d73",
+      "kind": "own-words",
+      "url": "https://www.rules.senate.gov/news/minority-news/senator-feinstein-representatives-brady-and-lofgren-file-amicus-brief-in-supreme-court-supporting-balanced-ballot-access-and-integrity-in-federal-elections",
+      "date": "2007",
+      "date_precision": "year",
+      "passage": "Allowing states to insist on unreasonable ID requirements, that are not permitted under federal law, disenfranchises Americans",
+      "note": "Joined a 2007 court brief against Indiana's law requiring photo ID at the polls, and said why. Their words: \"Allowing states to insist on unreasonable ID requirements, that are not permitted under federal law, disenfranchises Americans\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3182,6 +3202,30 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.268Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Zoe Lofgren \"voter ID\" OR \"photo ID\"",
+        "search: Zoe Lofgren \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Zoe Lofgren voter ID would support instead sworn statement utility bill interview",
+        "https://lofgren.house.gov/issues/voting-rights-and-election-security",
+        "https://www.rules.senate.gov/news/minority-news/senator-feinstein-representatives-brady-and-lofgren-file-amicus-brief-in-supreme-court-supporting-balanced-ballot-access-and-integrity-in-federal-elections",
+        "https://lofgren.house.gov/media/press-releases/california-lawmakers-defend-states-election-integrity-oppose-voter",
+        "https://democrats-cha.house.gov/media/press-releases/lofgren-heroes-act-20-protects-american-voters",
+        "https://lofgren.house.gov/securing-our-elections",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

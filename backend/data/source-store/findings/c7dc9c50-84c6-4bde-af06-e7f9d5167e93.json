@@ -1,0 +1,47 @@
+{
+  "politician_id": "c7dc9c50-84c6-4bde-af06-e7f9d5167e93",
+  "findings": [
+    {
+      "id": "2ae2d8521f2c254c6d8a64afdc5ac880faf8f9172cba494a7396a138fd612c3b",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1174/id/1450277",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1174-2024",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (30-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Maria Elena Durazo Supervisor California voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "search: Durazo SB 1174 vote voter ID Senate Maria Elena Durazo statement",
+        "https://calmatters.digitaldemocracy.org/bills/ca_202320240sb1174",
+        "https://legiscan.com/CA/bill/SB1174/2023"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

@@ -936,6 +936,51 @@
         "fetched_at": "2026-12-23T08:23:22.238Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "75989fa7cd7d5190fb810a7fbaa2625c7c0906f2676bfbfa68b5fecf7ea27775",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "992300077911497c287f179768c2a7d7e159cd7bd969b43adf31c59abdd204f4",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2021/dec/18/lee-zeldin/poll-shows-support-voter-id-details-unclear",
+      "date": "2021-12-18",
+      "date_precision": "day",
+      "passage": "Voter ID is supported by an overwhelming majority of NYers, from all across the state, walks of life, & political parties",
+      "note": "Own tweet says voter ID, no kind named.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1058,6 +1103,28 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.238Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Lee Zeldin \"voter ID\" OR \"photo ID\"",
+        "search: Lee Zeldin \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Lee Zeldin voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.breitbart.com/politics/2021/01/26/lee-zeldin-every-state-house-should-enact-voter-id-signature-verification",
+        "https://www.politifact.com/factchecks/2021/dec/18/lee-zeldin/poll-shows-support-voter-id-details-unclear",
+        "https://ontheissues.org/Governor/Lee_Zeldin_Government_Reform.htm",
+        "https://justfacts.votesmart.org/candidate/public-statements/110252/lee-zeldin/12/elections",
+        "https://www.wshu.org/news/2021-07-21/why-rep-zeldin-now-running-for-governor-says-he-voted-against-the-2020-election-results"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

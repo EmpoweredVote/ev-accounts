@@ -523,6 +523,28 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "058c5c753df6a185b2d21cefb7781a701353965173fb76d68535525ce5f743d9",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/HB494/2021",
+      "date": "2021-02-17",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-494-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Georgia House Bill 494 (2021). People voting by mail must send a copy of their ID with the ballot application, and must supply it before a ballot can be issued. The only way to fix a missing copy is to deliver one; there is no sworn statement instead. The bill says: \"a photocopy of one of the forms of identification specified in subsection (a) of Code ... In order to be found eligible to vote ... as well as verifying the elector's identity based upon the\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

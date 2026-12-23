@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-23T13:48:20.052Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b54c26fe39dfe25de3ffd078e94440d653e8a4ce2147b3bd6542ab67094ef118",
+      "kind": "own-words",
+      "url": "https://www.reed.senate.gov/news/speeches/reed-delivers-speech-opposing-anti-voter-save-act",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "It is already illegal for non-citizens to vote, and requiring documentation proving citizenship effectively creates a poll tax for voters",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Quoted against SAVE Act and proof of citizenship.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -40,6 +61,28 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.052Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Gregg Amore\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Gregg Amore\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Gregg Amore\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://www.yahoo.com/news/articles/lawmakers-introduce-ri-voting-rights-221340934.html",
+        "https://news.yahoo.com/opinion-amore-let-ri-vote-100023910.html",
+        "https://westerlyri.gov/DocumentCenter/View/14018/Voter-ID-Informational-Flyer",
+        "https://amo.house.gov/press-release/amo-statement-on-the-save-act",
+        "https://www.aol.com/election-reform-advocates-pan-gop-225100672.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "politician_id": "aa4994e3-4fda-49ea-b875-136307543b71",
+  "findings": [
+    {
+      "id": "20167819e438c231fc4a5e7dc885cd7bed8438f7b15ad437d0b6611701fc0f9a",
+      "kind": "own-words",
+      "url": "https://www.thedp.com/article/2026/04/penn-save-act-voter-id-registration-election-experts-trump-midterms",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "so it will make it harder to register on campus and vote in Philadelphia for students who aren’t from the city",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Raises concerns about the SAVE America Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Philadelphia \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Parker commissioners",
+        "search: Philadelphia City Commissioners Bluestein Deeley Sabir SAVE America Act voter ID statement",
+        "search: Philadelphia City Council resolution SAVE Act OR \"voter ID\" Krasner OR Parker OR Brooks OR Landau",
+        "https://www.thedp.com/article/2026/04/penn-save-act-voter-id-registration-election-experts-trump-midterms",
+        "https://www.nbcphiladelphia.com/news/politics/trump-save-america-act-congress-voting-restriction-bill-what-know",
+        "https://6abc.com/post/pennsylvania-officials-rejecting-president-trumps-call-nationalize-elections/18555171/",
+        "https://whyy.org/articles/how-the-house-s-requirement-to-prove-u-s-citizenship-could-affect-the-ability-to-register-to-vote"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

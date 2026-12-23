@@ -162,6 +162,27 @@
         "fetched_at": "2026-12-23T13:48:20.057Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "92f828249caa9a1a8d3319b8560721da503a982b9453b8a3c00706a09cc67338",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/WIGOV/bulletins/41fcd0a",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "It is for this reason that I urge you to reject the SAVE Act, whether as standalone legislation, incorporated into the next federal reconciliation process, or otherwise",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Own letter opposes SAVE Act only.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -184,6 +205,31 @@
       "found": 8,
       "at": "2026-12-23T13:48:20.057Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tony Evers\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Tony Evers\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Tony Evers\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://urbanmilwaukee.com/pressrelease/gov-evers-urges-congress-to-reject-save-act-protect-wisconsinites-right-to-vote-and-wisconsins-fair-free-and-secure-elections/",
+        "https://www.wispolitics.com/2026/gov-evers-read-gov-evers-urges-congress-to-reject-save-act-protect-wisconsinites-right-to-vote-and-wisconsins-fair-free-and-secure-elections/",
+        "https://content.govdelivery.com/attachments/WIGOV/2026/07/09/file_attachments/3709750/07092026_signed_GTE_Delegation%20Letter.pdf",
+        "https://content.govdelivery.com/accounts/WIGOV/bulletins/41fcd0a",
+        "https://news.ballotpedia.org/2026/04/22/wisconsin-governor-signs-two-election-bills-vetoes-one/",
+        "https://urbanmilwaukee.com/2026/04/01/evers-calls-trumps-order-restricting-mail-in-voting-bulls-t/",
+        "https://www.wpr.org/politics/gov-tony-evers-vetoes-6-gop-backed-election-bills",
+        "https://www.wispolitics.com/2023/gov-evers-announces-plan-to-protect-voting-rights-democracy-in-wisconsin/?pdf=283349"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

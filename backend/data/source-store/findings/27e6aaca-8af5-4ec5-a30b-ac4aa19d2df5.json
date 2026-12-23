@@ -152,6 +152,24 @@
       "found": 6,
       "at": "2026-12-23T16:47:37.015Z",
       "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Tucson Arizona city council \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" Mayor Romero",
+        "search: Mayor Regina Romero SAVE Act voter ID statement",
+        "https://www.kgun9.com/news/local-news/one-on-one-with-mayor-regina-romero-on-voting-rights",
+        "https://www.usmayors.org/2026/03/16/nations-mayors-call-on-u-s-senators-to-oppose-the-save-act/"
+      ],
+      "found": 0,
+      "at": "2026-12-23T17:38:29Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
     }
   ]
 }

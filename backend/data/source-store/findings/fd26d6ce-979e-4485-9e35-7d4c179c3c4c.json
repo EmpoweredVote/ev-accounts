@@ -60,6 +60,26 @@
         "fetched_at": "2026-12-23T13:48:20.035Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "976fcc4fb2954fd276a870ffe463ce10a3547c7e7d677c62f7f56112a2818f77",
+      "kind": "own-words",
+      "url": "https://www.alreporter.com/2025/05/13/gov-ivey-signs-bills-to-tighten-voter-id-expand-immigrant-biometric-collection/",
+      "date": "2025-05-13",
+      "date_precision": "day",
+      "passage": "These bills will do just that by closing a loophole in state law concerning voter ID",
+      "note": "Bill only bars foreign national licenses as ID; states no rung",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -81,6 +101,29 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.035Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kay Ivey\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Kay Ivey\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Kay Ivey\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://governor.alabama.gov/newsroom/2025/05/governor-ivey-signs-bills-strengthening-state-law-against-illegal-immigrants-and-other-noncitizen-voting-and-requiring-fingerprinting-and-dna-collection-of-illegal-immigrants-already-in-custody/",
+        "https://www.alreporter.com/2025/05/13/gov-ivey-signs-bills-to-tighten-voter-id-expand-immigrant-biometric-collection/",
+        "https://yellowhammernews.com/alabama-tightens-grip-on-illegal-immigration-with-new-voter-id-and-dna-laws",
+        "https://weisradio.com/?p=1010584",
+        "https://www.visaverge.com/immigration/alabama-governor-signs-senate-bill-158-to-tighten-voting-id-rules/",
+        "https://www.sos.alabama.gov/alabama-votes/photo-voter-id/law-enacted"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -249,6 +249,26 @@
         "fetched_at": "2026-11-18T03:07:22.211Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "664aaf3a3a4223d86776f5731d14de9b5f6d5313f3949e99d4fd9cb0d8a83415",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/fact-check-free-voter-ids-available-for-mississippians-under-state-law/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "The provision requiring a free Voter ID card is provided for in state law",
+      "note": "Only corrects what the law says.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -330,6 +350,31 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.047Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Delbert Hosemann \"voter ID\" OR \"photo ID\"",
+        "search: Delbert Hosemann \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Delbert Hosemann voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.mississippifreepress.org/hosemann-give-voter-id-facts-straight/",
+        "https://cdispatch.com/news/2014-04-15/hosemann-forecasts-successful-voter-id-rollout/",
+        "https://www.mississippifreepress.org/hosemanns-voter-id-subterfuge/",
+        "https://www.mississippifreepress.org/updated-hosemann-brennan-center-deceptive/",
+        "https://mississippitoday.org/2016/11/07/five-questions-for-secretary-of-state-delbert-hosemann/",
+        "https://magnoliatribune.com/2012/03/06/hosemann_wants_voter_id_in_place_by_november",
+        "https://magnoliatribune.com/2007/06/13/hosemann_backs_voter_id_decision",
+        "https://www.mississippifreepress.org/fact-check-free-voter-ids-available-for-mississippians-under-state-law/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -3344,6 +3344,31 @@
         "fetched_at": "2026-12-23T08:23:22.260Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3404,6 +3429,31 @@
       "found": 6,
       "at": "2026-12-23T08:23:22.260Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Suzanne Bonamici\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Suzanne Bonamici\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Suzanne Bonamici\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://katu.com/news/politics/proposed-save-america-act-would-have-major-implications-for-oregon-elections-vote-by-mail-secretary-state-tobias-read-bill-safeguard-american-voter-eligibility",
+        "https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/read-bonamici-your-right-to-hold-politicians-accountable-under-attack",
+        "https://rightnoworegon.com/2026/03/24/oregon-sos-read-and-rep-bonamici-say-elections-under-attack-with-save-act",
+        "https://content.govdelivery.com/accounts/ORSOS/bulletins/40ec196",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2024-07-10/html/CREC-2024-07-10-pt1-PgH4556.htm",
+        "https://www.merkley.senate.gov/?p=25044",
+        "https://bonamici.house.gov/media/press-releases/bonamici-calls-oregon-secretary-state-protect-voters-privacy-and-security"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

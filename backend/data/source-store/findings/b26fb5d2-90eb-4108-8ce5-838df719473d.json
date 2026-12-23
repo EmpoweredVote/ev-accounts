@@ -1482,6 +1482,56 @@
         "fetched_at": "2026-11-18T16:46:13.123Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cc43f6c949b981a6636ead7ce5839ebeb5c1a13ebc2083568c529f139d636133",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2019RS/votes/house/0090.pdf#HB174",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-174-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (138-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f4acd741baf60e90e30118ad88025ce461d35f353a636e70c99154f2b6122aea",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2018RS/votes/house/1535.pdf#SB333",
+      "date": "2018-04-09",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-333-2018",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (137-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1545,6 +1595,21 @@
       "found": 0,
       "at": "2026-12-23T19:15:00Z",
       "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Brooke Lierman Maryland Comptroller \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -1570,6 +1570,26 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.256Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Andrea Salinas\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Andrea Salinas\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Andrea Salinas\" voter ID would support OR instead OR \"sworn statement\" OR \"utility bill\" interview OR questionnaire",
+        "https://salinas.house.gov/media/press-releases/salinas-introduces-legislation-establish-national-right-vote-mail",
+        "https://www.klcc.org/politics-government/2026-03-18/oregon-lawmakers-raise-alarms-about-how-the-save-act-would-impact-mail-in-ballots-registration-requirements",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

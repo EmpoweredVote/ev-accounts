@@ -3128,6 +3128,26 @@
         "fetched_at": "2026-12-23T08:23:22.264Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b673581467ea8036052410b1154def11af77a8fa19d46739d2b6c97ba0717e30",
+      "kind": "own-words",
+      "url": "https://www.mediamatters.org/legacy/attacking-degette-gunny-bob-claimed-desire-have-illegal-aliens-hispanic-descent-vote-only",
+      "date": "2006-09-20",
+      "date_precision": "day",
+      "passage": "Requiring a government-issued photo ID when you vote would create similar barriers and hurdles for racial and ethnic minority voters and would have a chilling effect on voter participation",
+      "note": "Voted against a federal photo ID bill (H.R. 4844) in September 2006, and said why. Their words: \"Requiring a government-issued photo ID when you vote would create similar barriers and hurdles for racial and ethnic minority voters and would have a chilling effect on voter participation\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3207,6 +3227,30 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.264Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Diana DeGette \"voter ID\" OR \"photo ID\"",
+        "search: Diana DeGette \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Diana DeGette voter ID would support instead sworn statement utility bill interview",
+        "https://degette.house.gov/media-center/newsletters/fighting-voting-rights",
+        "https://degette.house.gov/media-center/press-releases/degette-urges-congress-support-sweeping-elections-reform-bill",
+        "https://degette.house.gov/media-center/press-releases/degette-statement-advancement-voting-rights-act",
+        "https://www.mediamatters.org/legacy/attacking-degette-gunny-bob-claimed-desire-have-illegal-aliens-hispanic-descent-vote-only",
+        "https://justfacts.votesmart.org/public-statement/1508438/larsen-veasey-introduce-bill-to-fight-discriminatory-voter-id-laws",
+        "https://veasey.house.gov/media-center/press-releases/veasey-larsen-reintroduce-bill-to-fight-discriminatory-voter-id-laws",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

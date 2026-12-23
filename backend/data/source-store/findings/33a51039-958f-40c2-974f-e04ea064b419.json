@@ -102,6 +102,28 @@
         "fetched_at": "2026-12-23T13:48:20.035Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "10f35dcca51664d43e3be4aa32f473bf11bde3d4cb30b8ea6adedde1a761d0d6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB%20%2064",
+      "date": "2026-04-29",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-64-2025",
+      "act": "vetoed",
+      "motion": "act",
+      "note": "Vetoed the bill as governor on April 29, 2026.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -122,6 +144,29 @@
       "found": 5,
       "at": "2026-12-23T13:48:20.035Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mike Dunleavy\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Mike Dunleavy\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Mike Dunleavy\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://gov.alaska.gov/governor-vetoes-senate-bill-64-due-to-its-numerous-legal-operational-concerns/",
+        "https://www.adn.com/politics/alaska-legislature/2026/05/07/gov-dunleavy-introduces-new-elections-bill-days-after-vetoing-last-version/",
+        "https://www.alaskasnewssource.com/2026/05/01/dunleavy-vetoes-election-overhaul-bill-senator-says-they-will-have-votes-override/",
+        "https://www.adn.com/politics/alaska-legislature/2026/05/04/alaska-lawmakers-fall-2-votes-short-of-overriding-dunleavys-veto-of-election-bill/",
+        "https://www.adn.com/opinions/2026/04/16/opinion-the-governor-asked-for-this-bill-he-should-sign-it/",
+        "https://www.democracydocket.com/news-alerts/alaskas-new-democratic-governor-reignites-push-for-election-improvements-outgoing-republican-vetoed/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

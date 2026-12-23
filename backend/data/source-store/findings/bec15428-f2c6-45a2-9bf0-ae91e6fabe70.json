@@ -43,6 +43,28 @@
         "fetched_at": "2026-10-30T13:29:50.971Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2ae2d8521f2c254c6d8a64afdc5ac880faf8f9172cba494a7396a138fd612c3b",
+      "kind": "record",
+      "url": "https://legiscan.com/CA/rollcall/SB1174/id/1450277",
+      "date": "2024-05-21",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1174-2024",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (30-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -149,6 +171,25 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.210Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Aisha Wahab\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Aisha Wahab\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Aisha Wahab\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://selc.senate.ca.gov/media/627",
+        "https://selc.senate.ca.gov/media/628"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

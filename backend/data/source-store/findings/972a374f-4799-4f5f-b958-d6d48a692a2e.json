@@ -1,6 +1,27 @@
 {
   "politician_id": "972a374f-4799-4f5f-b958-d6d48a692a2e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "80766c0e6423956bfa4c580c00fdcf2017a648999760a9fdb7206d2ddff0f911",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/509/race/17733/election/932",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification. Strongly Disagree",
+      "note": "Answered in a 2022 candidate survey. The survey asks whether people agree or disagree with a statement. The statement and the answer: \"People should be able to vote without photo identification. Strongly Disagree\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -18,6 +39,26 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.055Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Wayne Christian Texas Railroad Commissioner \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: \"Wayne Christian\" Railroad Commissioner voter ID election integrity noncitizen voting",
+        "https://ivoterguide.com/candidate/509/race/17733/election/932",
+        "https://ivoterguide.com/candidate/509/race/6713/election/871",
+        "https://ivoterguide.com/candidate/509/race/6713/election/943",
+        "https://dallasnews.com/voter-guide/2022-general/candidate/1711/wayne-christian"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

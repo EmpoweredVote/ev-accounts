@@ -600,6 +600,28 @@
           "sha256": "2541ecd66abc314b9c4cb87bdd8372d0471734186d590b0feb7662689c3f50f5"
         }
       }
+    },
+    {
+      "id": "08846f517c51387775b8f55fb71f089a35282d31de22eab2bf2e5e00e9e8d41b",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/bill/LD397/2025",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-397-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Maine LD 397 (2025). The bill requires photo ID to vote in person and a copy of photo ID with an absentee ballot. It offers a free photo card, but does not say what happens to a ballot or a voter without ID. The bill says: \"present proof of identity in the form of a photograph identification document or a special ... who does not possess a photograph identification document may request from the Secretary\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

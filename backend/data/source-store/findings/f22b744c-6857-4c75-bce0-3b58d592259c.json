@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-23T13:48:20.039Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8246bf5c4d1bcad22ea1f465bba423dcdf907d8aeb37f91432d1a17a41ea7ff4",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/sots/press-releases/2026-press-releases/a-disaster-for-election-administration",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "passage": "I am extremely concerned about the potential disenfranchisement of thousands of voters in our state who may not have the documentation required under this proposal",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opposes SAVE America Act only.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -39,6 +60,28 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.039Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Susan Bysiewicz\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Susan Bysiewicz\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Susan Bysiewicz\" voter ID would support instead sworn statement utility bill interview",
+        "https://portal.ct.gov/sots/press-releases/2026-press-releases/a-disaster-for-election-administration",
+        "https://ctmirror.org/2026/03/26/ct-democrats-save-america-act/",
+        "https://www.newsfromthestates.com/article/ct-governor-secretary-state-speak-out-against-save-america-act",
+        "https://connecticut.news12.com/2026/03/26/ct-leaders-warn-of-chaos-at-the-polls-under-trumps-save-america-act/2XbuISyb6ATbGIlOFjslXC",
+        "https://www.wshu.org/connecticut-news/2026-03-26/ct-voter-access-registration-save-act"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

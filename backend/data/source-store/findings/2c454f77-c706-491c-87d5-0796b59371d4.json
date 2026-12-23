@@ -547,6 +547,28 @@
           "sha256": "948a3d05a00654f1eb000d8e5d7ebb3487fa448b3b2c1c45b50363f50b5a8daa"
         }
       }
+    },
+    {
+      "id": "2ad4408f7de484c81ff5a4b4db42104e2edd4d366f89a4ea1f36011e79295564",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1283&item=1&snum=128",
+      "date": "2018-02-27",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1846-2017",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maine LD 1846 (2017). Voters must show photo ID. A voter without it casts a provisional ballot, which is rejected unless the voter shows photo ID within 3 business days after the election. Signing the provisional affidavit does not make the ballot count, and the poll-worker vouching option ends in November 2018. The bill says: \"photographic identification acceptable to verify the person's identity within 3 ... subsection 4 to indicate the ballot was rejected.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

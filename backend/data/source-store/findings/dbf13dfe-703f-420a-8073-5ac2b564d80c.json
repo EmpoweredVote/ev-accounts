@@ -20,6 +20,27 @@
         "fetched_at": "2026-11-21T02:57:13.463Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d220d02e949aa303ec48ccc9c6b7925983cb59c7a4400d19b58505f56377473e",
+      "kind": "own-words",
+      "url": "https://californiaglobe.com/fr/nevada-democrats-threaten-lawsuit-over-save-america-act/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "preparing for litigation",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Quoted fragments against SAVE America Act only The words are about the SAVE America Act.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -66,6 +87,30 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.050Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Cisco Aguilar \"voter ID\" OR \"photo ID\"",
+        "search: Cisco Aguilar \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: Cisco Aguilar voter ID would support sworn statement utility bill interview questionnaire",
+        "https://thenevadannews.com/news/video/sec-of-state-cisco-aguilar-slams-trumps-save-america-act-and-claims-of-voter-fraud/",
+        "https://www.ktnv.com/news/states-top-election-official-says-save-act-requiring-voters-prove-citizenship-not-needed-in-nevada",
+        "https://www.pbs.org/video/nv-secretary-of-state-on-election-integrity-voter-id-laws-hpfans",
+        "https://sharronangleexaminer.beehiiv.com/p/sharron-angle-will-embrace-and-enforce-voter-i-d",
+        "https://ag.nv.gov/News/PR/2025/Attorney_General_Aaron_Ford,_SoS_Francisco_Aguilar_Announce_Multistate_Lawsuit_Against_Trump_Administration_Over_Executive_Overreach_in_Elections/",
+        "https://lasvegasweekly.com/news/2025/apr/24/voting-advocates-save-act-will-disenfranchise",
+        "https://thenevadaindependent.com/article/voted-id-passed-in-nevada-what-other-election-changes-might-be-in-store-ahead-of-the-legislature"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

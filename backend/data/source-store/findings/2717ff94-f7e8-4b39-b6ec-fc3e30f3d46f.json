@@ -1433,6 +1433,49 @@
         "fetched_at": "2026-12-23T03:26:29.055Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "66b4e90e0c13ce9e510a4e0996c58d848d214ac393891df2da736c0e01bbbb88",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/SB1383/id/1671671",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-S-1383-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No on On the Cloture Motion S.Amdt. 4732 to S.Amdt. 4420 to S. 1383 (No short title on file) RC# (53-47).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ae3fe70c43d05aa837baf5f3fd8e8df97c47d2fb38fc6d429253b23a4e48bf4",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "voter-suppression bill, this so-called SAVE America Act, tooth and nail",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opposes SAVE America Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1522,6 +1565,31 @@
       "found": 3,
       "at": "2026-12-23T03:26:29.055Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Alex Padilla\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Alex Padilla\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Alex Padilla\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://www.padilla.senate.gov/?p=87684",
+        "https://www.padilla.senate.gov/?p=87658",
+        "https://www.padilla.senate.gov/?p=84574",
+        "https://www.padilla.senate.gov/wp-content/uploads/04.07.25-Padilla-SAVE-SOS-Letter.pdf",
+        "https://www.padilla.senate.gov/?p=88698",
+        "https://abc7.com/post/california-senator-alex-padilla-denounces-trumps-save-america-act-warns-voter-suppression/18887070/",
+        "https://www.padilla.senate.gov/?p=87967",
+        "https://www.sos.ca.gov/administration/news-releases-and-advisories/2017-news-releases-and-advisories/secretary-padilla-opposes-new-federal-voter-id-legislation"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

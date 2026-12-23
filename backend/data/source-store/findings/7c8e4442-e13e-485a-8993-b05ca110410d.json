@@ -720,6 +720,26 @@
         "fetched_at": "2026-12-22T23:50:45.206Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1fd55d7db40f25421b23da2ec5976654782059230702e2a39b61688c6c8292c8",
+      "kind": "own-words",
+      "url": "https://www.realclearpolitics.com/video/2022/01/12/rubio_youre_not_going_to_convince_people_that_voter_id_is_the_same_as_segregation.html",
+      "date": "2022-01-12",
+      "date_precision": "day",
+      "passage": "you're not going to convince people that having a state pass a law that says, for example, you have to produce identification [to vote] is the same as segregation.",
+      "note": "From the transcript of a U.S. Senate floor speech against a federal voting bill. The words defend state laws that ask for identification to vote and do not say what kind.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -833,6 +853,27 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.206Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Marco Rubio \"voter ID\" OR \"photo ID\"",
+        "search: Marco Rubio \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Marco Rubio voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://www.thedailybeast.com/cheats/2012/04/23/mitt-marco-push-voter-id-laws.html",
+        "https://thenation.com/article/archive/marco-rubio-wants-you-to-wait-six-hours-to-vote",
+        "https://www.presidency.ucsb.edu/documents/rubio-campaign-press-release-everything-you-need-know-vote-for-marco-rubio-florida",
+        "https://justfacts.votesmart.org/candidate/public-statements/1601/marco-rubio/12/elections"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

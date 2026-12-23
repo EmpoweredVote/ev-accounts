@@ -1,6 +1,28 @@
 {
   "politician_id": "9d0a755d-b98b-4290-b3c7-6646664914b6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f51d5a2e248ce47a8b6fefe22d894f4e22db3279b0b873fbb72b31b039aa8988",
+      "kind": "own-words",
+      "url": "https://newjerseyglobe.com/legislature/in-hearing-caldwell-says-elections-are-secure-amid-safety-concerns/amp/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "clearly, people who are economically challenged or others have a lot of challenges in the system",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Guesses who the SAVE Act would affect; takes no stand",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -16,6 +38,28 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.049Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Dale Caldwell\" New Jersey \"voter ID\" OR \"photo ID\"",
+        "search: \"Dale Caldwell\" New Jersey \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Dale Caldwell\" New Jersey voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://newjerseyglobe.com/legislature/in-hearing-caldwell-says-elections-are-secure-amid-safety-concerns/amp/",
+        "https://newjerseymonitor.com/?p=23128",
+        "https://www.nj.gov/state/press-2026-0128.shtml",
+        "https://judiciary.house.gov/media/in-the-news/house-committees-seek-records-how-new-jersey-found-noncitizen-voter-registrations",
+        "https://newjerseyglobe.com/governor/ex-mvc-director-said-secretary-of-state-was-responsible-for-verifying-voter-eligibility-in-2019-testimony/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

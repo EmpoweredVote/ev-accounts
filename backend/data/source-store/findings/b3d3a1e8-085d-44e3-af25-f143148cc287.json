@@ -1,0 +1,46 @@
+{
+  "politician_id": "b3d3a1e8-085d-44e3-af25-f143148cc287",
+  "findings": [
+    {
+      "id": "87b7d627cc14f0667bdb8d3a0eb53cabf35b6dad8e026c58e8d05963f3d1bdf9",
+      "kind": "own-words",
+      "url": "https://www.newstribune.com/news/2021/may/02/As-legislative-session-nears-end-debate-over-elect/",
+      "date": "2021-05-02",
+      "date_precision": "day",
+      "passage": "We can never underestimate the attempts some people will go to if they do want to change the outcome of the election",
+      "note": "Speaks of fraud; states no ID rule",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Greene County Missouri \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" clerk Schoeller commission",
+        "search: Shane Schoeller Greene County clerk SAVE Act OR \"proof of citizenship\" OR \"voter ID\" said",
+        "https://www.rules.senate.gov/imo/media/doc/Schoeller%20Election%20Security%20Testimony.pdf",
+        "https://greenecountymo.gov/county_clerk/news",
+        "https://greenecountymo.gov/county_clerk/election/faqs.php"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

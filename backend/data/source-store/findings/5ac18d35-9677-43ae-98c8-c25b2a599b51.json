@@ -344,6 +344,28 @@
           "sha256": "65a5f4847629a43127721168bc31890a6fd60f0aefae6ac528a3cd698d73d35e"
         }
       }
+    },
+    {
+      "id": "b0b495f6860d2c794e42196ae961a0e5d98ea44bb56e9274ae6a16d135466125",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/HB284/2025",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-284-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Pennsylvania House Bill 284 (2025). A new voter's registration is not complete until there is proof of citizenship, such as a birth certificate, a passport or a government record that shows it. The bill says: \"applicant's registration shall not be deemed to be completed ... until the applicant has provided, or the county board of ... satisfactory evidence of United States citizenship\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

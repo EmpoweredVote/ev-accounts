@@ -40,6 +40,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "25f31374fb6c05d3d08846ae63be34275304b376c9d9d6afa35303d3be57c92a",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/governor/newsroom/newsroom/2024/september2024/governor-stitt--state-election-official-provide-update-on-electi.html",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Oklahoma voter ID laws require proof of identity for every voter, regardless of whether you’re voting early, absentee, or in-person",
+      "note": "Governor's release only describes existing law",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -60,6 +80,31 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.051Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kevin Stitt\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Kevin Stitt\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Kevin Stitt\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://www.bizpacreview.com/2026/02/26/gop-gov-kevin-stitt-says-democrats-arent-trying-to-turn-illegals-into-voters-1624413/",
+        "https://dailycaller.com/2026/02/26/kevin-stitt-democrats-illegal-immigrants-voters/",
+        "https://www.yahoo.com/news/articles/stitt-catches-attention-comments-recent-002651514.html",
+        "https://oklahoma.gov/governor/newsroom/newsroom/2024/september2024/governor-stitt--state-election-official-provide-update-on-electi.html",
+        "https://news.ballotpedia.org/2026/08/11/oklahoma-lawmakers-sent-a-voter-id-constitutional-amendment-to-the-aug-25-ballot-during-the-2026-session-here-are-the-other-election-bills-they-passed/",
+        "https://ocpathink.org/post/independent-journalism/measure-requiring-absentee-voter-id-sent-to-governor",
+        "https://www.southwestledger.news/news/legislation-enacted-reverse-court-ruling-notarizing-absentee-ballots",
+        "https://m.washingtontimes.com/news/2020/may/7/oklahoma-senate-gives-final-ok-to-absentee-voter-c/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

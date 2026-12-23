@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-23T13:48:20.039Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5ddf15fb19635f5e2dd62bc9ef4fa794dcf325a9c7d55e5ed52dd6e78c5da2c0",
+      "kind": "own-words",
+      "url": "https://ctmirror.org/2025/04/11/cts-election-system-doesnt-need-to-be-saved-democracy-does/",
+      "date": "2025-04-11",
+      "date_precision": "day",
+      "passage": "Both the SAVE Act and the executive order would be bad for Connecticut, bad for voters, and bad for taxpayers.",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opinion article written by this person as Connecticut's top elections official.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -42,6 +63,29 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.039Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Stephanie Thomas Secretary of the State Connecticut \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://portal.ct.gov/sots/press-releases/2026-press-releases/a-disaster-for-election-administration",
+        "https://portal.ct.gov/sots/press-releases/2025-press-releases/secretary-of-the-state-thomas---save-act-is-bad-for-connecticut",
+        "https://ctmirror.org/2026/03/26/ct-democrats-save-america-act/",
+        "https://connecticut.news12.com/chaos-in-ct-states-top-election-official-raises-alarm-about-proposed-voting",
+        "https://www.newsfromthestates.com/article/ct-governor-secretary-state-speak-out-against-save-america-act",
+        "https://www.ctpublic.org/news/2026-04-20/what-ct-voting-registrars-are-saying-about-save-act",
+        "https://portal.ct.gov/sots/press-releases/2025-press-releases/secretary-thomas-tells-congress-invest---do-not-interfere",
+        "https://portal.ct.gov/sots/press-releases/previous-years/2025-press-releases/sots-stephanie-thomas-slams-trumps-executive-order----its-an-unlawful-overreach-that-hurts-voters"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

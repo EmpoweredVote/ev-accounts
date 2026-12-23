@@ -55,7 +55,49 @@
           "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
         }
       }
+    },
+    {
+      "id": "458741bb26b6660910524bdd0f8c4edfc25f214eb22d104f6426c78b7dccea31",
+      "kind": "record",
+      "url": "http://flsenate.gov/Session/Bill/2020/1372/ByCategory",
+      "date": "2020-02-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-1372-2020",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes on Senate Committee: Favorable with Committee Substitute (6-1).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Palm Beach County Florida voter ID OR proof of citizenship OR SAVE Act commission OR Wendy Sartory Link OR sheriff",
+        "search: Wendy Sartory Link proof of citizenship Florida law lawsuit statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

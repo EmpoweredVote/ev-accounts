@@ -1070,6 +1070,50 @@
         "fetched_at": "2026-12-22T20:46:41.828Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "161b0b847052b2509f8c86df9748924a10d7d856032f262efcf40a239985af77",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/SB1383/id/1631352",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "US-S-1383-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (218-213).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9bb3232d2efd9dbb00fe437eed0b03346ce584d6d7e38d2cde51f2fbf4df773e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB22/id/1545643",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-22-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (220-208).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1148,6 +1192,26 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.251Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Patrick Ryan\" congressman New York \"voter ID\" OR \"photo ID\"",
+        "search: \"Patrick Ryan\" congressman New York \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Patrick Ryan\" congressman New York voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://nrcc.org/?p=65041",
+        "https://ivoterguide.com/candidate/71494/race/2166/election/1230",
+        "https://patryan.house.gov/media/press-releases?page=4"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

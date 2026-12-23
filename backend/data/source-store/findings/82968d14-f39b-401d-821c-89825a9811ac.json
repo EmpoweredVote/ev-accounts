@@ -517,6 +517,28 @@
           "sha256": "316d04457c2f18e68a6df451f265b8eb88cc50dbcf7760fadcde9a27577e26b9"
         }
       }
+    },
+    {
+      "id": "613dcfa51035fe39a2f09ea133a0e679a30c414c3bdd559152c5ad7837e192f0",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB2332/2025",
+      "date": "2025-02-03",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-2332-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Texas House Bill 2739 (2025). The bill narrows the list of photo ID a voter may show, by requiring the address on a Texas licence, ID card or handgun licence to match the voter list. The list it prints is all photo ID, and it does not say what happens to a voter who has none. The bill says: \"The following documentation is an acceptable form of photo identification under this chapter:\". Joined as a sponsor of Texas House Bill 2332 (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

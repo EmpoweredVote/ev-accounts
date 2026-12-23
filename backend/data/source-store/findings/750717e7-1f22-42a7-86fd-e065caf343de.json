@@ -991,6 +991,26 @@
         "fetched_at": "2026-12-22T23:50:45.266Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "75af1625e8ed2defa5af330d1197d35f9b798a8725cc7538d75b8f03b5ba0815",
+      "kind": "own-words",
+      "url": "https://cantwell.senate.gov/news/press-releases/statement-as-prepared-by-senator-maria-cantwell-on-the-photo-id-provision-in-s-565-election-reform-legislation-before-the-senate",
+      "date": "2002",
+      "date_precision": "year",
+      "passage": "This amendment fixes this problem by allowing states the option of relying on other methods to make certain that votes are valid, including signature verification which is currently used in my state and other states",
+      "note": "Argued in the U.S. Senate in 2002 that states should be able to rely on checks such as matching a voter's signature. Their words: \"This amendment fixes this problem by allowing states the option of relying on other methods to make certain that votes are valid, including signature verification which is currently used in my state and other states\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1092,6 +1112,31 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.266Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Maria Cantwell\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Maria Cantwell\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Maria Cantwell\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://cantwell.senate.gov/news/press-releases/statement-as-prepared-by-senator-maria-cantwell-on-the-photo-id-provision-in-s-565-election-reform-legislation-before-the-senate",
+        "https://www.cantwell.senate.gov/imo/media/doc/02242026floorspeechonvotingtranscript.pdf",
+        "https://www.cantwell.senate.gov/download/02192026-seattle-presser-on-voting_transcript&download=1",
+        "https://www.cantwell.senate.gov/download/02182026-vancouver-presser-on-voting&download=1",
+        "https://www.cantwell.senate.gov/download/03172026-save-america-act-virtual-presser_mc-remarks_transcript&download=1",
+        "https://www.spokesman.com/stories/2026/mar/15/save-america-act-would-require-washingtonians-to-m",
+        "https://www.cantwell.senate.gov/news/press-releases/new-data-gops-voter-suppression-law-would-cost-wa-taxpayers-35m-this-year",
+        "https://www.aol.com/articles/fight-back-sen-cantwell-defends-022500435.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

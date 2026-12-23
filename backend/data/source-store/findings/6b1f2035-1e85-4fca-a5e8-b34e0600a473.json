@@ -42,6 +42,27 @@
         "fetched_at": "2026-12-23T13:48:20.049Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2ca8bcb07ddd9de34084743b5ba918b835ff0ffc0bf2624898a6e429215bcaad",
+      "kind": "own-words",
+      "url": "https://sos.mn.gov/media/zzia53yr/033125-secretaries-of-state-letter-on-the-save-act.pdf",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "passage": "we write to express our deep concern regarding the Safeguard American Voter Eligibility (SAVE) Act and how the legislation threatens to disenfranchise millions of eligible American citizens",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Joint letter against the SAVE Act and proof of citizenship",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -74,6 +95,31 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.049Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Maggie Toulouse Oliver \"voter ID\" OR \"photo ID\"",
+        "search: Maggie Toulouse Oliver \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: Maggie Toulouse Oliver voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.abqjournal.com/news/new-mexico-secretary-of-state-opposed-to-republican-voter-id-bill/708929",
+        "https://www.abqjournal.com/news/article_e9217973-8cc2-4581-9346-f3a2eecbe886.html",
+        "https://www.sos.nm.gov/?p=19380",
+        "https://www.sos.nm.gov/?p=21114",
+        "https://www.rules.senate.gov/download/06/04/2024/testimony_oliver?download=1",
+        "https://www.rules.senate.gov/download/03/28/2023/oliver-testimony-1",
+        "https://democrats-cha.house.gov/sites/evo-subsites/democrats-cha.house.gov/files/evo-media-document/Sec.%20Maggie%20Toulouse%20Oliver%20Written%20Testimony_Committee%20on%20House%20Administration%2C%20Sept%2011%2C%202024.pdf",
+        "https://docs.house.gov/meetings/HA/HA08/20220411/114569/HHRG-117-HA08-TTF-OliverM-20220411.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

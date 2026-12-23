@@ -2998,6 +2998,50 @@
         "fetched_at": "2026-12-23T13:48:20.056Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "baf619c72583f818968fb0a48aa2efdd8d3c7dba72151cbcc9adb9077ca4a39b",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5208/2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5208-2023",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "319800f3167246075a15a533a055dddf1a2b84cb148c7d9ad3d9e3a4e49ef21f",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5079/2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-5079-2019",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3062,6 +3106,23 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.056Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Patty Kuderer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Kuderer Washington state senator voter ID bill vote OR statement",
+        "https://legiscan.com/WA/bill/SB6269/2023"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

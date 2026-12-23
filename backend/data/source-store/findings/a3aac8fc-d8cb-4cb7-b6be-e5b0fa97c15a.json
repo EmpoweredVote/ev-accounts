@@ -1,0 +1,46 @@
+{
+  "politician_id": "a3aac8fc-d8cb-4cb7-b6be-e5b0fa97c15a",
+  "findings": [
+    {
+      "id": "35370a7c91b62619cc3e4f049749c002aee8f3feabc771e737c555fe58e185a8",
+      "kind": "own-words",
+      "url": "https://beverlypress.com/2026/11/california-voters-reject-voter-id-measure/",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "Prop 39 would invest millions of dollars into creating an entirely new voter system that we are not asking for and don’t need",
+      "note": "Opposes Proposition 39 only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: West Hollywood California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council",
+        "search: West Hollywood council member Erickson OR Byers OR Hang voter ID OR \"SAVE Act\" OR \"Prop 39\" statement",
+        "https://beverlypress.com/2026/11/california-voters-reject-voter-id-measure/",
+        "https://weho.org/city-government/city-council/councilmembers/vice-mayor-chelsea-lee-byers",
+        "https://www.weho.org/home/showpublisheddocument/60775/638878395921170000"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

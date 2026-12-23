@@ -29,7 +29,53 @@
           "sha256": "4304d02a805a1d242de73ddfcf222aafa676bbf58aab71a8fda237b3e867d3f3"
         }
       }
+    },
+    {
+      "id": "cdff2c133cf50ab8bda6cad42c28a14c691166865fb685560a976d176b824458",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/rollcall/SB5/id/653222",
+      "date": "2017-05-28",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-5-2017",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (92-56).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Travis County Texas commissioners court \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" clerk",
+        "https://www.democracydocket.com/wp-content/uploads/2025/10/2026-03-20-Brief-of-Travis-county-tax-assessor-collector-the-Travis-county-clerk-and-Travis-county-Texas-as-amici-curiae-in-support-of-plaintiffs-motion-for-summary-judgment.pdf",
+        "https://tax-office.traviscountytx.gov/files/about-us/news-pr/2025/news-250326.pdf",
+        "https://www.democracydocket.com/?p=56396",
+        "https://www.texastribune.org/2025/12/02/texas-voters-citizenship-check-secretary-of-state-department-of-public-safety/",
+        "https://www.votebeat.org/texas/2026/05/28/save-database-potential-noncitizens-voter-rolls-dps/",
+        "https://www.fox7austin.com/news/travis-county-mail-in-ballot-rule-lawsuit.amp",
+        "https://thefulcrum.us/elections/texas-voter-roll-citizenship-misidentification",
+        "https://storage.courtlistener.com/recap/gov.uscourts.dcd.285454/gov.uscourts.dcd.285454.67.1.pdf"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

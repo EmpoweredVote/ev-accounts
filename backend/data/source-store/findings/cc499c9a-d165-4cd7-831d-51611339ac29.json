@@ -1936,6 +1936,26 @@
         "fetched_at": "2026-12-23T08:23:22.269Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2a5fa10e1b4d9fefcbc08fe5619446377011eea1c9b9a3ad0f29ae27c8a04ef7",
+      "kind": "own-words",
+      "url": "https://bobbyscott.house.gov/media-center/floor-statements/voter-id-suppression-laws",
+      "date": "2011-07-19",
+      "date_precision": "day",
+      "passage": "I rise today in opposition to an unfortunate trend that seems to be creeping up all over the country: laws requiring voters to show some form of photo ID before voting",
+      "note": "Spoke in the U.S. House in July 2011 against laws that require photo ID to vote. Their words: \"I rise today in opposition to an unfortunate trend that seems to be creeping up all over the country: laws requiring voters to show some form of photo ID before voting\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2087,6 +2107,28 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.269Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Bobby Scott Virginia \"voter ID\" OR \"photo ID\"",
+        "search: Bobby Scott Virginia \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Bobby Scott Virginia voter ID would support sworn statement utility bill interview questionnaire",
+        "https://bobbyscott.house.gov/media-center/floor-statements/voter-id-suppression-laws",
+        "https://bobbyscott.house.gov/media-center/floor-statements/voting-rights-act",
+        "https://bobbyscott.house.gov/media-center/press-releases/scott-denounces-republican-bill-restrict-voting-rights",
+        "https://nwasianweekly.com/2025/04/capac-leaders-slam-gop-backed-voting-restrictions-bill",
+        "https://bobbyscott.house.gov/issue/voting-rights?page=1"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

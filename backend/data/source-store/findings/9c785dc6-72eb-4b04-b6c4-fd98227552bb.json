@@ -822,6 +822,28 @@
         "fetched_at": "2026-12-23T08:23:22.242Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "41021ba1d587e2d36eb9558db42b5dd8c838bf21a866e181298a3a830e8fb45c",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/bill/HB1061/2025",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1061-2025",
+      "act": "sponsor",
+      "motion": "listed as a sponsor",
+      "note": "Joined as a sponsor of Pennsylvania House Bill 1061 (2025). Whichever way people apply to register to vote, they must give proof of citizenship with the application. The bill says: \"documentary proof of United States citizenship with the application\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T18:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

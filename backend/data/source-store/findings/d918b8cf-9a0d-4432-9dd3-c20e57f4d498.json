@@ -1,0 +1,46 @@
+{
+  "politician_id": "d918b8cf-9a0d-4432-9dd3-c20e57f4d498",
+  "findings": [
+    {
+      "id": "5689a2b2692438c2d4e07eed323853434bbf2c78d294a9de58f25313002e359e",
+      "kind": "own-words",
+      "url": "https://brown.sd.us/department/auditors/elections",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "If you are registering for the First Time, you will need to provide proof of citizenship",
+      "note": "Auditor's office page states the current rule only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Brown County South Dakota \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commission auditor sheriff",
+        "search: Lynn Heupel Brown County auditor citizenship voter registration Aberdeen",
+        "https://brown.sd.us/department/auditors/elections",
+        "https://wtop.com/national/2026/05/confusion-emerges-over-new-south-dakota-voter-id-requirements/",
+        "https://brown.sd.us/node/42"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

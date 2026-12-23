@@ -1871,6 +1871,50 @@
           "sha256": "69aa83c64a4b2d032d6711bb50951e34a8021499dc558d10f84ce37bc0b8ce7d"
         }
       }
+    },
+    {
+      "id": "ceb651357c87168692a7f56fe9d343990e29fc7dc9f250a53b0ecee55058463b",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2020RS/bills/hb/hb0197f.pdf",
+      "date": "2020-01-16",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-197-2020",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 197 (2020). The bill requires photo ID to vote at the polls. A voter without it gets a provisional ballot, and the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"REQUIRING THE VOTER TO PRESENT A CURRENT GOVERNMENT–ISSUED PHOTO IDENTIFICATION\". Joined as a sponsor of Maryland House Bill 992 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "83e7a537c1d8fa2453b4b8e77214e367bcab04ea0c8dd1611f72b335091f6eae",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2019RS/bills/hb/hb0992f.pdf",
+      "date": "2019-02-08",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-992-2019",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 197 (2020). The bill requires photo ID to vote at the polls. A voter without it gets a provisional ballot, and the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"REQUIRING THE VOTER TO PRESENT A CURRENT GOVERNMENT–ISSUED PHOTO IDENTIFICATION\". Joined as a sponsor of Maryland House Bill 992 (2019).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

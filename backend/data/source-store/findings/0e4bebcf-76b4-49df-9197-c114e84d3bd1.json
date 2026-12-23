@@ -1,6 +1,73 @@
 {
   "politician_id": "0e4bebcf-76b4-49df-9197-c114e84d3bd1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ee4e49b41aa8d6c4e48d9f86ff573526001dbc04218c3aa8a36d0272dd712e70",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HB2492/id/1156610",
+      "date": "2022-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2492-2022",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (31-26).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fba389e668697068d00d1b65c100705f29b12e80d237f5978ef22f88f2341676",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/SB1713/id/1085489",
+      "date": "2021-05-26",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1713-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (29-31).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "29d11b985364e66cadb6fab926d1bdb8265a93aa108346c6c43908dc447bc937",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/SB1518/id/1343894",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1518-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (24-32).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -22,6 +89,22 @@
       "found": 0,
       "at": "2026-12-23T16:47:37.015Z",
       "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Pima County Arizona Board of Supervisors \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" Christy Heinz",
+        "search: Pima County supervisor Steve Christy OR Matt Heinz OR Rex Scott \"SAVE Act\" OR \"voter ID\" OR \"proof of citizenship\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

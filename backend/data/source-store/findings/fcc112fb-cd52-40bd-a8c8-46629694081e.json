@@ -1,0 +1,43 @@
+{
+  "politician_id": "fcc112fb-cd52-40bd-a8c8-46629694081e",
+  "findings": [
+    {
+      "id": "ccd296e257c84b178329ac0d250883cffb9484ae0094abf2050b58ac98bf9887",
+      "kind": "own-words",
+      "url": "https://www.kpcw.org/wasatch-county/2026-05-29/in-wasatch-back-state-audit-finds-2-likely-noncitizen-voter-registrations",
+      "date": "2026-05-29",
+      "date_precision": "day",
+      "passage": "If they were a citizen and wanted to vote in the future, they would have to provide that documentation and re-register to vote",
+      "note": "Clerk explains the process, no view given",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Summit County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council clerk Malena Stevens",
+        "https://www.kpcw.org/wasatch-county/2026-05-29/in-wasatch-back-state-audit-finds-2-likely-noncitizen-voter-registrations"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

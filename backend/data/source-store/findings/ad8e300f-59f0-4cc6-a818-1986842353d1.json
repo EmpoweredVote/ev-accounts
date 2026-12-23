@@ -2037,6 +2037,26 @@
         "fetched_at": "2026-12-23T08:23:22.265Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3a2789bb5cd98d9fbb45b156f54a895602e2f2f33e4d1a3161de66f19b969f02",
+      "kind": "own-words",
+      "url": "https://justthenews.com/government/congress/voter-id-rules-dems-election-reform-bill-negotiation-cant-always-get-what-you",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "I have always opposed voter ID because I think it discriminates particularly against seniors",
+      "note": "Rejected voter ID in general in 2021. Their words: \"I have always opposed voter ID because I think it discriminates particularly against seniors\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2098,6 +2118,27 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.265Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Lloyd Doggett \"voter ID\" OR \"photo ID\"",
+        "search: Lloyd Doggett \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Lloyd Doggett voter ID would support sworn statement utility bill interview questionnaire",
+        "https://doggett.house.gov/media/press-releases/congressman-doggett-speaks-about-new-voter-id-law-texas",
+        "https://justthenews.com/government/congress/voter-id-rules-dems-election-reform-bill-negotiation-cant-always-get-what-you",
+        "https://doggett.house.gov/issues/voting-rights",
+        "https://www.govinfo.gov/content/pkg/CREC-2012-05-07/html/CREC-2012-05-07-pt1-PgH2304.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "politician_id": "88f1acf1-e317-40f3-9732-c982280a87ec",
+  "findings": [
+    {
+      "id": "d62343bd1927ebb5ad5a9b28e02322cd2ee285fc0b335a5dd7ee8d1ed2e66206",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/?p=220001",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The SAVE Act doesn’t improve election security—it creates new and unnecessary obstacles to voting",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Opposes SAVE Act; no view on right proof.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Boulder County Colorado \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners OR clerk Molly Fitzpatrick OR sheriff",
+        "search: Molly Fitzpatrick Boulder County clerk SAVE America Act statement",
+        "https://bouldercounty.gov/elections/information/federal-activity/",
+        "https://bouldercounty.gov/elections/information/2025-federal-activity/",
+        "https://bouldercounty.gov/elections/information/safeguarding-our-elections/",
+        "https://bouldercounty.gov/?p=220001",
+        "https://www.cpr.org/2026/02/05/trump-nationalizing-elections-colorado-clerks/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

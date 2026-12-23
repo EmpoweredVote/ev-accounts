@@ -810,6 +810,56 @@
           "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
         }
       }
+    },
+    {
+      "id": "fbaa72a4f31a8fa1257bce3e2acb072530fa5c939dcae35721558df29bb5fea8",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7050/id/1311025",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7050-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (28-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d96e918fb59f8c3d6252251f5467eb39ca26dbc3a75f3c53618b70af8ad3d7b",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/rollcall/S7066/id/858547",
+      "date": "2019-05-03",
+      "date_precision": "day",
+      "instrument_id": "FL-S-7066-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (67-42).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -858,6 +908,28 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.039Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Blaise Ingoglia Florida Chief Financial Officer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "search: Ingoglia statement Florida SAVE Act citizenship voter registration CFO \"Ingoglia\" said",
+        "https://www.dailysignal.com/2026/03/12/florida-passes-voter-id-bill-national-save-act-stalls/",
+        "https://flvoicenews.com/desantis-signs-florida-save-act-aiming-to-end-non-citizen-voting-and-shoring-up-gold-standard-election-laws/",
+        "https://www.axios.com/local/tampa-bay/2026/03/02/florida-moves-to-pass-its-own-save-america-act",
+        "https://www.wlrn.org/light/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://www.foxnews.com/politics/florida-republicans-send-save-act-style-proof-of-citizenship-voting-bill-desantis-desk.amp",
+        "https://votingrightslab.org/2026/03/12/florida-approves-save-act-copycat-as-trump-elections-agenda-advances-in-the-states/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

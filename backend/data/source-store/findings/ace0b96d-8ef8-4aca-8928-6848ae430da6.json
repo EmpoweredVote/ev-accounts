@@ -105,6 +105,28 @@
         "fetched_at": "2026-12-22T23:50:45.228Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fc3801abcbff162993d64ae26cf76bf4a358508f738228d87a0feb93382bb094",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2006/roll459.xml",
+      "date": "2006-09-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4844-2005",
+      "act": "yea",
+      "motion": "official vote or sponsor list",
+      "note": "Voted for U.S. bill H.R. 4844 on September 20, 2006. From November 2010 on, people voting in person or by mail in federal elections would need a photo ID that was issued on proof of citizenship and is marked to show the holder is a citizen. That is proof of citizenship to vote; the plain photo ID rule applies only until then. The bill says: \"a copy of a government-issued, current, and valid photo identification for which the individual was required to provide proof of United States citizenship as a condition for the issuance of the identification ... if the identification displays an official ",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

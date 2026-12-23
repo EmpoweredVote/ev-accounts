@@ -164,6 +164,26 @@
         "fetched_at": "2026-12-23T13:48:20.045Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d640016e01fd94fa8f2a4df8647977b22968066777936ab3f6e19ae8a36f2b8e",
+      "kind": "own-words",
+      "url": "https://fallriverreporter.com/?p=45445",
+      "date": "2021-09-14",
+      "date_precision": "day",
+      "passage": "But the idea of making ID a prerequisite, I object to",
+      "note": "As the state's top elections official, objected in September 2021 to making ID a condition of voting. Their words: \"But the idea of making ID a prerequisite, I object to\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -283,6 +303,26 @@
       "found": 0,
       "at": "2026-12-23T19:15:00Z",
       "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: William Galvin Secretary of the Commonwealth Massachusetts \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.democracydocket.com/wp-content/uploads/2024/10/232025-01-07-MA-secretary-of-the-commonwealths-cross-motion-for-summary-judgment.pdf",
+        "https://democracydocket.com/wp-content/uploads/2024/10/122024-09-13-MA-secretary-of-the-commonwealths-answer-to-the-complaint.pdf",
+        "https://bdc2020-php8.o0bc.com/news/politics/2026/02/13/massachusetts-politicians-decry-save-america-act-voter-id",
+        "https://www.yahoo.com/news/registration-reform-supporters-build-case-153348037.html",
+        "https://fallriverreporter.com/?p=45445"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

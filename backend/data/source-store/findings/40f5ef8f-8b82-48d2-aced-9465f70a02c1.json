@@ -109,6 +109,28 @@
         "fetched_at": "2026-12-23T08:23:22.250Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f4dd9ffa2020401faffce079c41ddc60c0e72a2c3cf70c4d3540bf5c9c09658a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0761/",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-H-761-2022",
+      "act": "yea",
+      "motion": "official vote or sponsor list",
+      "note": "Voted for Idaho House Bill 761 on March 14, 2022. People registering on election day must show proof of citizenship. People registering by mail or on the ordinary form must give it unless they supply an Idaho licence or ID card number. The bill also requires photo ID at the polls and ends the sworn statement for voters without it. The bill says: \"one (1) proof of United States citizenship document. ... must be accompanied by a legible photocopy of a proof of United States citizenship document acceptable under section 34-408A(1)(c), Idaho Code.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1215,6 +1215,26 @@
         "fetched_at": "2026-12-23T08:23:22.253Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "62163df8735b92e25d97dc3bb3669b302105df576eba0c40176000798c45e598",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/collins-boosts-republican-voter-id-effort-wont-scrap-filibuster",
+      "date": "2026-02-14",
+      "date_precision": "day",
+      "passage": "I support the version of the SAVE America Act that recently passed the House",
+      "note": "Backed the House-passed SAVE America Act in February 2026. The bill requires proof of citizenship to register to vote. Their words: \"I support the version of the SAVE America Act that recently passed the House\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1337,6 +1357,31 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.253Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Susan Collins\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Susan Collins\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Susan Collins\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://bangordailynews.com/2026/02/14/politics/washington/susan-collins-save-america-act-voting-rights-janet-mills-graham-platner/",
+        "https://www.bangordailynews.com/2026/02/17/politics/washington/susan-collins-backs-voter-id-bill-not-eliminating-filibuster",
+        "https://www.foxnews.com/politics/collins-boosts-republican-voter-id-effort-wont-scrap-filibuster",
+        "https://m.washingtontimes.com/news/2026/feb/16/susan-collins-embraces-save-america-act-gop-bets-voter-id-law-winner/",
+        "https://www.aol.com/articles/senate-gop-swing-vote-comes-011734388.html",
+        "https://bangordailynews.com/2024/09/09/politics/susan-collins-jared-golden-noncitizen-voting-bill-shutdown-n6hjn1me0n/",
+        "https://local12.com/news/nation-world/senate-to-vote-on-save-america-act-as-voter-id-debate-intensifies-susan-collins-chuck-schumer-photo-id",
+        "https://www.commondreams.org/news/susan-collins-save-act"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

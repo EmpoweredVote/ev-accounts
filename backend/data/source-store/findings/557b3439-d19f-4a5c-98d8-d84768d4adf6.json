@@ -1,0 +1,48 @@
+{
+  "politician_id": "557b3439-d19f-4a5c-98d8-d84768d4adf6",
+  "findings": [
+    {
+      "id": "6200c5f5ceba314bed81ff154fc3f95a92fdd8fc469a336e9d36faa60a617fac",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=84570",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I want voters to understand the harm that would be caused by passing the SAVE Act",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Opposes SAVE Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Contra Costa County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" clerk-recorder OR sheriff OR supervisors",
+        "search: Contra Costa County Clerk-Recorder Kristin Connelly voter ID OR citizenship OR \"SAVE Act\" statement",
+        "https://www.padilla.senate.gov/?p=84570",
+        "https://www.redwoodvoice.org/wp-content/uploads/2025/04/HR-22-Letter-of-Concern.pdf",
+        "https://issueone.org/wp-content/uploads/2025/03/IO-SAVE-Act-Sign-on-Letter.pdf",
+        "https://localnewsmatters.org/2026/11/01/contra-costa-county-voter-records-doj/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

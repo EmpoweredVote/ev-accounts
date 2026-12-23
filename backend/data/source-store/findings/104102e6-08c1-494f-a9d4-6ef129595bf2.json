@@ -512,6 +512,48 @@
         "fetched_at": "2026-12-22T23:50:45.205Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "47add8a3ebeab092cd66c5380edd204ff41280814e370bf48ef8f13915737788",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202600136/pdf/DCPD-202600136.pdf",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "passage": "All voters must show voter ID. All voters must show proof of citizenship in order to vote.",
+      "note": "In the State of the Union address on February 24, 2026, asked Congress to pass the SAVE America Act and said: \"All voters must show voter ID. All voters must show proof of citizenship in order to vote.\" Also signed an executive order on March 25, 2025 to require proof of citizenship on the national mail voter registration form.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T22:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5d2be8772e82bdc9bd7bc6ea5003d41b5e419cf87a806a92962af24e9af7e887",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202500397/html/DCPD-202500397.htm",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "US-EO-14248-2025",
+      "act": "signed",
+      "motion": "executive order",
+      "note": "In the State of the Union address on February 24, 2026, asked Congress to pass the SAVE America Act and said: \"All voters must show voter ID. All voters must show proof of citizenship in order to vote.\" Also signed an executive order on March 25, 2025 to require proof of citizenship on the national mail voter registration form.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T22:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -661,6 +703,31 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.205Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Donald Trump \"voter ID\" OR \"photo ID\"",
+        "search: Donald Trump \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Donald Trump voter ID would support sworn statement utility bill interview executive order mail ballots",
+        "https://www.yahoo.com/news/articles/trump-vows-require-voter-id-223213375.html",
+        "https://www.yahoo.com/news/articles/trump-says-issue-executive-order-034510675.html",
+        "https://www.yahoo.com/news/articles/fact-check-trump-said-save-195245813.html",
+        "https://www.yahoo.com/news/articles/trump-says-not-sign-other-160219582.html",
+        "https://www.presidency.ucsb.edu/node/393206",
+        "https://www.whitehouse.gov/presidential-actions/2026/03/fact-sheet-president-donald-j-trump-ensures-citizenship-verification-and-voter-eligibility-in-federal-elections/",
+        "https://www.whitehouse.gov/fact-sheets/2025/03/fact-sheet-president-donald-j-trump-protects-the-integrity-of-american-elections",
+        "https://www.npr.org/2026/03/31/nx-s1-5508948/trump-voter-"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

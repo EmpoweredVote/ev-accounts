@@ -868,6 +868,28 @@
           "sha256": "05d706197300fdbc8c469416f4b980f73ac106d07def4fe5a2bc5fd55e0c8763"
         }
       }
+    },
+    {
+      "id": "17688c1414f683cf8724c2266523b927f5f63a9f0d81d291d601f02d177cd094",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/bill/HB1301/2021",
+      "date": "2021-01-14",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1301-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Sponsored Indiana House Bill 1301 (2021). The bill lets people register at the polls on election day if they show proof of residence. Photo ID is not the only choice for that: a utility bill, a bank statement or another voter's signed statement is accepted on its own. The bill says: \"one (1) of the following forms of identification is acceptable as proof of residence ... A current utility bill, bank statement, government check, paycheck, or government document that shows the name and address of the individual registering to vote.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1144,6 +1144,50 @@
         "fetched_at": "2026-12-22T23:30:19.281Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "00882d210f7a410fccb1e2a50aeb144deb094a42babab5b059feacf74facda69",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/SB65/id/946122",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-65-2020",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Virginia Senate Bill 65 on March 7, 2020. The bill ends Virginia's photo ID rule. Voters may show other proof, such as a utility bill or bank statement, and a voter with no ID may sign a statement and vote. The bill says: \"a copy of a current utility bill, bank statement, government check, paycheck, or other government document containing the name and address of the voter ... any voter who does not show one of the forms of identification specified in this subsection shall be allowed to vote after signing a statement\". Voted for Virginia House Bill 19 on March 7, 2020.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ea7b120c9b5c093981324b08157482a1810bcc2eed4cd69e9febfddc59b69fa",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB19/id/946115",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-19-2020",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Virginia Senate Bill 65 on March 7, 2020. The bill ends Virginia's photo ID rule. Voters may show other proof, such as a utility bill or bank statement, and a voter with no ID may sign a statement and vote. The bill says: \"a copy of a current utility bill, bank statement, government check, paycheck, or other government document containing the name and address of the voter ... any voter who does not show one of the forms of identification specified in this subsection shall be allowed to vote after signing a statement\". Voted for Virginia House Bill 19 on March 7, 2020.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

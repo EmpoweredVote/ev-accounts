@@ -123,6 +123,28 @@
         "fetched_at": "2026-12-22T20:48:01.840Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3a7e65111ff0fab8fb7f491f109d7c28174dab526dc970d6ebb08d7d5d5c0b3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+      "date": "2026-07-21",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8800-2026",
+      "act": "nay",
+      "motion": "act",
+      "note": "Voted on several floor amendments to the bill, some Yes and some No, for example No on Amendment No. 1 (65-361).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -234,6 +256,25 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.258Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Pablo José Hernández\" \"voter ID\" OR \"photo ID\" OR \"identificación electoral\"",
+        "search: \"Pablo José Hernández\" \"proof of citizenship\" OR \"SAVE Act\" OR \"prueba de ciudadanía\" statement OR \"press release\"",
+        "search: \"Pablo José Hernández\" voter ID would support instead sworn statement OR \"voto por correo\" OR \"tarjeta electoral\" interview OR questionnaire",
+        "https://hernandez.house.gov/media/press-releases",
+        "https://www.elnuevodia.com/english/news/story/a-massive-change-we-need-an-urgent-reform-of-the-electoral-code-pablo-jose-hernandez-has-still-not-been-able-to-vote-after-almost-three-hours-of-waiting/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }
