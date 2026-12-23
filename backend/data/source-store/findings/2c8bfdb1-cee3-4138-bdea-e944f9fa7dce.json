@@ -1,6 +1,49 @@
 {
   "politician_id": "2c8bfdb1-cee3-4138-bdea-e944f9fa7dce",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6b553edd72dd811f377c382b61d0c6e2f78ffa161c84e9fbf0ce9421520b6d29",
+      "kind": "own-words",
+      "url": "https://www.blakeforhouse36.com/policies",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Let’s be clear: Without these protections, we risk these lands now being open to mining logging, and drilling, or otherwise sold off to other private interests.",
+      "note": "On his campaign policies page, in a section on Bears Ears and Grand Staircase-Escalante monument reductions, he warns that the reduced protections leave those lands open to mining and drilling, and says he will work to bring back protections where possible.",
+      "subjects": [
+        "opening closed public land to drilling and mining",
+        "keeping public land protected"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:25:56.508Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a72caaf16f2ea38a082a1944711a94874148d12293219879a9bbe302af7beef",
+      "kind": "own-words",
+      "url": "https://www.blakeforhouse36.com/policies",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "If elected I will work to bring back any protections we can and ensure these lands remain in the hands of all Utahns.",
+      "note": "Same campaign page section: his stated plan to restore protections on the two monuments.",
+      "subjects": [
+        "keeping public land protected",
+        "opening closed public land to drilling and mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:25:56.508Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -76,6 +119,35 @@
       ],
       "found": 0,
       "at": "2026-11-24T16:20:21.020Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "opening public land to drilling and mining",
+        "protecting public lands from drilling and mining",
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"Blake Townsend\" oil gas drilling': only well and lease records for Townsend-named properties, nothing about this person",
+        "search 2 '\"Blake Townsend\" offshore drilling OR oil and gas leasing Utah': only federal land office lease-sale notices, nothing naming him",
+        "search 3 '\"Blake Townsend\" fracking OR coal mining OR fossil fuels OR natural gas Utah House 36': nothing from him on these; found the Salt Lake Tribune Q&A",
+        "search 4 '\"Blake Townsend\" Utah candidate energy issues': candidate guide profile (energy questions unanswered) and the Tribune Q&A",
+        "search 5 fossil fuels / natural gas / coal mine statement Utah: covered by search 3 query, nothing on the subject",
+        "search 6 site:blakeforhouse36.com drilling oil gas energy: search engine returned no pages from the site; site read directly instead",
+        "campaign site https://www.blakeforhouse36.com/ and /policies (read in full; one passage on drilling and mining on public lands)",
+        "https://www.sltrib.com/news/politics/2026/10/12/jim-dunnigan-faces-blake-townsend/ (candidate Q&A; nothing on drilling or mining)",
+        "https://ivoterguide.com/candidate/97388/race/33768/election/1486 (energy questions marked did not answer)",
+        "Ballotpedia: not reviewed, no allowance spent",
+        "sponsor list: covered by bulk bill data; candidate is a challenger for the Utah House District 36 seat in the 3 Nov 2026 general election, not a sitting legislator"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:25:56.508Z",
       "by": "source-collector"
     }
   ]

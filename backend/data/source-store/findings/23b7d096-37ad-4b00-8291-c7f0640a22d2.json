@@ -1292,6 +1292,35 @@
         "fetched_at": "2026-11-11T04:12:32.832Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a648cafb510d62f6b5d93f00c99814a4069d837d0c6ab1524b18333c1e85e1d8",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "yea",
+      "motion": "Passed",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "AZ Senate, Passed, 2023-03-20: yea (tally 16–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
     }
   ],
   "searches": [

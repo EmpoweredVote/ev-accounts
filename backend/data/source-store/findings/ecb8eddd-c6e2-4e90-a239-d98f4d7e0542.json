@@ -984,6 +984,32 @@
           "sha256": "b7e244d1160344a629d8f1cc39aed97a71bd52451fa1762a4383b460e9ec7d30"
         }
       }
+    },
+    {
+      "id": "1bb1d3f00332fd17b5a03658cbd805c3892f63186ac39e987f76d1c8db565a36",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280087047",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1008-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-03-07, sponsor list on file",
+      "note": "co sponsor of ME-LD-1008-2023 (introduced 2023-03-07, sponsor list on file): LD 1008 (2023-2024 Maine Regular Session): An Act to Establish a Rating System for Books in School Libraries.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ME-LD1008-2023",
+          "sha256": "8264e2d978f5b1c32a72eecb3d17e1d8ea44819c09534e25d653b814db3b0d08"
+        }
+      }
     }
   ],
   "searches": []

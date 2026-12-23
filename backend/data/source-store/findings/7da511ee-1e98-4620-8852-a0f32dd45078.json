@@ -453,6 +453,69 @@
         "fetched_at": "2026-10-30T23:17:47.491Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "99e8ea01585703433b9a3914c21ab80d0c4ef1a30208900c25b4717c602d6d7a",
+      "kind": "own-words",
+      "url": "https://royalexaminer.com/virginia-delegate-eric-phillips-warns-of-growing-strain-on-power-grid-calls-for-in-state-energy-expansion/",
+      "date": "2026-02-22",
+      "date_precision": "day",
+      "passage": "“These plants provide certainty,” he said. “They don’t depend on the sun shining. They don’t depend on the wind blowing.”",
+      "note": "Direct quote in a local news story (published 2026-02-22) about a House floor speech from the week before. The story says he urged building modern natural gas combined-cycle power plants inside Virginia. It is about power plants, not drilling or mining.",
+      "subjects": [
+        "natural gas power plants in Virginia",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:52:02.438Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7992dd6c5e181b054f9ef70ac3b294a9c429b247891cef5a0d0ca60a57da5c4",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2025/12/30/phillips-growing-virginia-together-closing-the-gap-between-virginias-regions/",
+      "date": "2025-12-30",
+      "date_precision": "day",
+      "passage": "Restrictions on natural gas and reduced flexibility in the generation mix make it harder for rural regions to compete, especially as energy demand continues to grow and concentrate in Northern Virginia.",
+      "note": "Opinion column under his byline in Cardinal News. He says the Virginia Clean Economy Act's limits on natural gas have raised costs for consumers in Southside and Southwest Virginia. It concerns gas generation, not drilling.",
+      "subjects": [
+        "natural gas restrictions",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:52:02.438Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a8b17e65db557934521e2c05b4050d6db54cb354a2814fff8bc46975e5bd3881",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2025/12/30/phillips-growing-virginia-together-closing-the-gap-between-virginias-regions/",
+      "date": "2025-12-30",
+      "date_precision": "day",
+      "passage": "Moving forward, Virginia needs a more balanced, regionally aware approach. That means modernizing the grid while preserving sufficient reliable baseload power; allowing natural gas and other dependable sources to complement renewables rather than be prematurely sidelined;",
+      "note": "Same opinion column. He calls for keeping natural gas alongside renewables in the power mix. This is about electricity generation, not about drilling or mining itself.",
+      "subjects": [
+        "natural gas power plants in Virginia",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:52:02.438Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -497,6 +560,36 @@
       ],
       "found": 2,
       "at": "2026-10-30T23:17:47.491Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "natural gas power plants in Virginia",
+        "natural gas restrictions",
+        "coal production decline",
+        "all of the above energy",
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name, oil gas drilling): returned the House member page, Ballotpedia, VPAP and a questionnaire page; nothing of his on drilling itself",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): returned only general background on offshore leasing; nothing naming him",
+        "search 3 (fracking or coal or natural gas statement): led to a news story on a House floor speech and his own opinion column; the questionnaire page lists the fracking item as 'Did not answer', so not saved",
+        "search 4 (energy issues, campaign page): no campaign issue page found; Ballotpedia has no self-reported survey",
+        "search 5 (fossil fuels or natural gas or coal mine statement): returned the floor-speech story and his opinion column; nothing on coal mines or drilling permits",
+        "search 6 (official site, drilling oil gas energy): the House member page has no issue text; no campaign site surfaced",
+        "sponsor list: covered by bulk bill data",
+        "https://ivoterguide.com/candidate/87532/race/18975/election/1312 (fetched; energy items unanswered)",
+        "https://royalexaminer.com/virginia-delegate-eric-phillips-warns-of-growing-strain-on-power-grid-calls-for-in-state-energy-expansion/ (fetched)",
+        "https://cardinalnews.org/2025/12/30/phillips-growing-virginia-together-closing-the-gap-between-virginias-regions/ (fetched)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:52:02.438Z",
       "by": "source-collector"
     }
   ]

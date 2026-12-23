@@ -744,6 +744,35 @@
       "found": 5,
       "at": "2026-11-13T20:47:15.754Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "natural gas",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 meetings",
+        "search 1 oil gas drilling: returned only other people named Torres; nothing on her",
+        "search 2 offshore drilling or oil and gas leasing Washington: general federal leasing-plan coverage, no mention of her",
+        "search 3 fracking or coal mining: nothing on her",
+        "search 4 energy issues: her legislative pages, a candidate questionnaire summary on hydropower, a clean energy video post; nothing on drilling or mining",
+        "search 5 fossil fuels or natural gas or coal mine statement: one state news story names her, but the page returned 403 to the fetch tool and to curl",
+        "blocked: https://washingtonstatestandard.com/2025/10/04/attacking-the-science-wa-ecology-director-slams-trumps-climate-policies/",
+        "search 6 her official site only: no pages on the subject indexed",
+        "her official senate site https://nikkitorres.src.wastateleg.org/ home and about pages read: nothing on drilling or mining",
+        "https://src.wastateleg.org/blog/video-sen-torres-wsu-tri-cities-chancellor-sandra-haynes-discuss-washingtons-clean-energy-future: fetched, nothing on drilling or mining",
+        "https://ballotpedia.org/Nikki_Torres: page returned empty to the fetch tool; not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:03:21.710Z",
+      "by": "source-collector"
     }
   ]
 }

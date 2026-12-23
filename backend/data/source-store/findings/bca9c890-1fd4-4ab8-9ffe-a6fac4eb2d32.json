@@ -1861,6 +1861,61 @@
           "sha256": "c3349d386ed9e4d0d06175590e2ffcc81c8dc59c843a73bae2b56f9866d3179d"
         }
       }
+    },
+    {
+      "id": "83874f271332496e4cd452ccfbcb7139895ff2bcceb8fbc087b43dad40a7d36e",
+      "kind": "record",
+      "url": "http://wapp.capitol.tn.gov/apps/BillInfo/default.aspx?BillNumber=SB2407&GA=112",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2407-2022",
+      "act": "nay",
+      "motion": "FLOOR VOTE: Third Consideration",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: Third Consideration, 2022-02-24: nay (tally 26–5); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-2407-2022.txt",
+          "sha256": "85b9b2303c070cd4efd70a6a5ef6e6c8bd21593de2b83d529dd49fc5147d27e8"
+        }
+      }
+    },
+    {
+      "id": "3c0a63b9aa3e37501dbeb1a15c1d6bfca41676774684bd8bece6ec5c5dba51ba",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB1130.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1130-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-02-06, sponsor list on file",
+      "note": "co sponsor of TN-SB-1130-2025 (introduced 2025-02-06, sponsor list on file): SB 1130 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, Chapter 1 and Title 49, Chapter 6, relative to educational materials.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-1130-2025.txt",
+          "sha256": "5e8364c9ac74b756e4b676e4e48bffe25fd9dbe3a741b592b45d6b442553c063"
+        }
+      }
     }
   ],
   "searches": [

@@ -654,8 +654,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
         "method": "webfetch"
       }
     },
@@ -674,8 +674,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a28069a8437f05fc9bd41fc1a613e79af556c8ecd366b0a36bf70ce557d65760",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2022/10/12/arizona-attorney-general-abe-hamadeh-republican-running-against-leftist-mob/",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "In April 2022, he tweeted, “My message to those who worked to rob President Trump in the rigged 2020 election: Your day of reckoning is coming when I take office January 2023.”",
+      "note": "More of the same source: Hamadeh in a Cronkite News (Arizona PBS) interview, expressing doubt about voting procedures. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ff58adb02d7c5f5d5ff24bdab8dce69927c72afbbb3ba24b05ef6e4724f21d2d",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2022/10/12/arizona-attorney-general-abe-hamadeh-republican-running-against-leftist-mob/",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "My message to those who worked to rob President Trump in the rigged 2020 election: Your day of reckoning is coming when I take office January 2023… #perpwalks",
+      "note": "More of the same source: Hamadeh in a Cronkite News (Arizona PBS) interview, expressing doubt about voting procedures. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.047Z",
         "method": "webfetch"
       }
     }
@@ -722,6 +762,22 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.209Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Abraham Hamadeh \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Abraham Hamadeh \"2020 election\" interview OR debate",
+        "opened: https://www.azfamily.com/2022/09/29/arizona-attorney-general-candidates-argue-over-2020-election-abortion-during-debate/?outputType=amp",
+        "opened: https://cronkitenews.azpbs.org/2022/10/12/arizona-attorney-general-abe-hamadeh-republican-running-against-leftist-mob/"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.047Z",
+      "by": "source-collector"
     }
   ]
 }

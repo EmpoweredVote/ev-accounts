@@ -1,0 +1,64 @@
+{
+  "politician_id": "1782db44-a802-4a6b-b179-5406d5224bc6",
+  "findings": [
+    {
+      "id": "4a781789eae9999c095e03ee918fb61fd1125f1ab148835b3fadb237271ccd7c",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0314/",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-314-2023",
+      "act": "nay",
+      "motion": "Read Third Time in Full –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, Read Third Time in Full –, 2023-03-20: nay (tally 40–30); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-H314-2023",
+          "sha256": "8cd31e3a565726572b21bda1fd53bdf34cb154c9147192b8424d3d137b689918"
+        }
+      }
+    },
+    {
+      "id": "1d9ad8365ed30266e62e8e2d2b696daeab5c51e7ef0d1a9f83f26620d3ee8467",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0314/",
+      "date": "2023-03-31",
+      "date_precision": "day",
+      "instrument_id": "ID-H-314-2023",
+      "act": "nay",
+      "motion": "Rules Suspended: Ayes 63 Nays 0 Abs/Excd 7, read in full as required –",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "ID House, Rules Suspended: Ayes 63 Nays 0 Abs/Excd 7, read in full as required –, 2023-03-31: nay (tally 42–26); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ID-H314-2023",
+          "sha256": "8cd31e3a565726572b21bda1fd53bdf34cb154c9147192b8424d3d137b689918"
+        }
+      }
+    }
+  ],
+  "searches": []
+}

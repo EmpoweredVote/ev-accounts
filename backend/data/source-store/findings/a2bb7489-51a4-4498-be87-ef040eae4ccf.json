@@ -76,6 +76,84 @@
         "fetched_at": "2026-11-03T21:09:28.181Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1f6b62a95115fd7f5d4d07c1de86815b348525f122eb79446ff05805cb04085b",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/senate/17",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-17-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-04, sponsor list on file",
+      "note": "co sponsor of IN-SB-17-2022 (introduced 2022-01-04, sponsor list on file): SB 17 (2022 Indiana Regular Session): Material harmful to minors.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:37:12.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/e6687a6b15260db8a2c5aa07e34429250fe3cdc3.txt",
+          "sha256": "75a26bc4849ab457a7183b26e17f11e0aa75bd0f8605ca21aef0a71ccf9571c3"
+        }
+      }
+    },
+    {
+      "id": "870a5218cdc727f11105827190125ba91629399ca34c41d4774ae0384fc76073",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1362",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1362-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-11, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of IN-HB-1362-2022 (introduced 2022-01-11, sponsor list on file, which does not name a lead sponsor): HB 1362 (2022 Indiana Regular Session): Education matters.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:01:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/in/743f4d4e4985cac8c46d87216c1459fbc8a575b9.txt",
+          "sha256": "221479cf5af5756e3e35b073839b54391fb9bcc669032f169b3095a09d42a97e"
+        }
+      }
+    },
+    {
+      "id": "1ac4b2b2bd052905fe588ed1953271ea0ce7b46aee273e06a1a0ac782b6d8fd4",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/house/1040",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1040-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-01-04, sponsor list on file",
+      "note": "prime sponsor of IN-HB-1040-2022 (introduced 2022-01-04, sponsor list on file): HB 1040 (2022 Indiana Regular Session): Education matters.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:01:51.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/in/f25c67fa67e524c532554becfdf6d8ea0af1dd92.txt",
+          "sha256": "4104c5b36139090f1b0d08a58e5e488e12452de3dd8734e37a9eb872b57769a8"
+        }
+      }
     }
   ],
   "searches": [

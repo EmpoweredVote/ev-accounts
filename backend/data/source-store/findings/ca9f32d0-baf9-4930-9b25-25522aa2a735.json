@@ -670,6 +670,58 @@
           "sha256": "8e46f277ca1343b04474249982c1aa4a70abd6a327df52f560d5a92aa7f57901"
         }
       }
+    },
+    {
+      "id": "5a16b0b96a3a20dcb25c42461d7f3b24dd911948ccabc5b42e4feb4492a5003f",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3827&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3827-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-26, sponsor list on file",
+      "note": "co sponsor of SC-H-3827-2023 (introduced 2023-01-26, sponsor list on file): H 3827 (2023-2024 South Carolina Regular Session): SC Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-H-3827-2023.txt",
+          "sha256": "86f94c013ea011ab54f33d9108abc3c7ebc300accb6c18f8c6df41a9ba2222ab"
+        }
+      }
+    },
+    {
+      "id": "fea163c9023217ea60cddb5086f91cd103838eb9bb2bb320d2fed3e17ce1de39",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3826&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3826-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-26, sponsor list on file",
+      "note": "co sponsor of SC-H-3826-2023 (introduced 2023-01-26, sponsor list on file): H 3826 (2023-2024 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-H-3826-2023.txt",
+          "sha256": "195c0863126724c762bdcc4e740a47515769759e3baaecad720a2e6740c255f2"
+        }
+      }
     }
   ],
   "searches": [

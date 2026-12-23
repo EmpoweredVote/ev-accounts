@@ -532,6 +532,64 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "6e130de43ad26730e8b3af4d1a47d41532dd2301a6a438af86ac4b6773c6fd66",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #177",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #177, 2021-03-08: yea (tally 35–16); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "72b0df40fa7f3ba11a06a5cde6b776ae61de3f8d51029c3718aa0e7255a3187a",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Agree To House Substitute: Senate Vote #757",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #757, 2022-03-30: yea (tally 29–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
     }
   ],
   "searches": [

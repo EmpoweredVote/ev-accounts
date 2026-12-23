@@ -480,6 +480,61 @@
           "sha256": "38d1bdcb626cc1614fee0c352427248f5e599df007fead7d1a6031742385df55"
         }
       }
+    },
+    {
+      "id": "3a1e29c415a67d158f7d11d053bcd6d49e35b0d66c1d9398228142f635286770",
+      "kind": "record",
+      "url": "http://www.legis.state.pa.us/cfdocs/billinfo/billinfo.cfm?syear=2021&sind=0&body=S&type=B&BN=1277",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-1277-2022",
+      "act": "yea",
+      "motion": "Floor: SB 1277 PN 1832, Final Passage",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "PA Senate, Floor: SB 1277 PN 1832, Final Passage, 2022-06-29: yea (tally 30–20); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. 1832); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-1277-2022.txt",
+          "sha256": "b9563cc51597bf555bcb6aea6573de14b8249e53053cded99bbf068b3a7e2a5c"
+        }
+      }
+    },
+    {
+      "id": "595012835bb76bad7a75c8f265a97ee9ab37932473767bc869ef65c99f877a5d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb230",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-230-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-03, sponsor list on file",
+      "note": "prime sponsor of PA-SB-230-2025 (introduced 2025-02-03, sponsor list on file): SB 230 (2025-2026 Pennsylvania Regular Session): In terms and courses of study, providing for parental control relating to instructional materials and books containing sexually explicit content.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Printer's No. PN0176); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/PA-SB-230-2025.txt",
+          "sha256": "384e248114865fd154d03f924349d5c1e5cc39f4d0060a40e6a232e2ec060ce9"
+        }
+      }
     }
   ],
   "searches": [

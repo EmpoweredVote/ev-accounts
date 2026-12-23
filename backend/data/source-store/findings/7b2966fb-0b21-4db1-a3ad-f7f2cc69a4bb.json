@@ -2780,8 +2780,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.074Z",
         "method": "webfetch"
       }
     },
@@ -2800,8 +2800,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.074Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "08fa2e8d88008381ab024e9336cda534ac46b64f93e14598beac470fe08d4128",
+      "kind": "own-words",
+      "url": "https://cohen.house.gov/media-center/press-releases/congressman-cohen-s-statement-today-s-lawless-invasion-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "He has continually pushed the false idea that the election he lost by seven million votes was ‘stolen' from him. As recently as last Saturday, he urged the Georgia Secretary of State to ‘find' the votes he needed to win that state. Trump's sixty lawsuits, claiming without evidence that irregularities and fraud explained his loss, have been denied, including by Republican and Trump-appointed judges, and his arguments for a victory have gone from bizarre to delusional.",
+      "note": "More of the same source: Cohen's own press release on January 6, 2021. It also says he planned to vote that evening to certify the Electoral College votes. Published by his House office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.074Z",
         "method": "webfetch"
       }
     }
@@ -2859,6 +2879,21 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.260Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steve Cohen 2020 election Biden won electoral votes January 6 statement",
+        "opened: https://cohen.house.gov/media-center/press-releases/congressman-cohen-s-statement-today-s-lawless-invasion-us-capitol",
+        "opened: https://cohen.house.gov/media-center/press-releases/congressman-cohen-responds-trump-speech-obsessing-about-2020-election"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.074Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -792,6 +792,35 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "6d226e3a6ecab7492707bcbdec1ecb24954f12720f8a7db02d5a0a1e8d474943",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "nay",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: nay (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
     }
   ],
   "searches": [
@@ -845,6 +874,39 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "new drilling permits",
+        "fossil fuels",
+        "natural gas",
+        "clean energy"
+      ],
+      "places": [
+        "identity confirmed: https://house.vga.virginia.gov/members/H0349 names Jackie Hope Glass as the Norfolk (part) 93rd District delegate; the page has no energy or drilling content",
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were unrelated oil-lease listings",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): nothing on the subject; results were general Virginia offshore-drilling pages that do not name her",
+        "search 3 (name + fracking OR coal mining): nothing on the subject; no results name her",
+        "search 4 (name + energy issues): nothing on the subject; returned her House pages and campaign-finance filings only",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Virginia): nothing on the subject; advocacy pages that do not name her",
+        "search 6 (official-site search for drilling oil gas energy): nothing on the subject; no pages from her own site were returned",
+        "extra search (name + campaign priorities climate energy offshore wind): found a 2022 candidate questionnaire link, but it returned HTTP 404 when fetched",
+        "blocked: https://chasingfreedomvirginia.com/hod2022-jackie-glass-89/ (404)",
+        "blocked: https://www.jackie4norfolk.com/ (campaign site did not respond)",
+        "blocked: https://ballotpedia.org/Jackie_Glass_(Virginia) (empty response, HTTP 202)",
+        "sponsor list: covered by bulk bill data",
+        "House member page read; no own words on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:52:54.376Z",
+      "by": "source-collector"
     }
   ]
 }

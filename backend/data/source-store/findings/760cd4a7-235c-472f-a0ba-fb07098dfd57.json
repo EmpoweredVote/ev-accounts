@@ -766,6 +766,32 @@
           "sha256": "2a1c925f844b233c26c910eb051a263b0a42c2796fe157d162fbd6b39417432a"
         }
       }
+    },
+    {
+      "id": "b3e7f6b8855b44e185df7d0b0affc2bf0d9dcbf88b1b54a25cb6ca26f59e8809",
+      "kind": "record",
+      "url": "http://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0785?ys=2024RS&search=True",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-785-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-31, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of MD-HB-785-2024 (introduced 2024-01-31, sponsor list on file, which does not name a lead sponsor): HB 785 (2024 Maryland Regular Session): Freedom to Read Act.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/MD-HB785-2024",
+          "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
+        }
+      }
     }
   ],
   "searches": []

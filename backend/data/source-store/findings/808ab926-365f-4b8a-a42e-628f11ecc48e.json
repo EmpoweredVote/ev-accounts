@@ -792,8 +792,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -812,8 +812,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -832,8 +832,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -852,8 +852,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -874,8 +874,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -894,8 +894,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     },
@@ -916,8 +916,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "53e31b96d3cb650bdbf3eff66e7a69fea921c996070b4ef38a333cc2f3bef77b",
+      "kind": "own-words",
+      "url": "https://www.newschannel5.com/news/tenn-sen-marsha-blackburn-sen-elect-bill-hagerty-will-vote-to-oppose-electoral-college-results",
+      "date": "2021-01",
+      "date_precision": "month",
+      "passage": "“On behalf of Tennesseans, we are taking a united stand against the tainted electoral results from the recent Presidential election,” Blackburn and Hagerty said in a statement. “American democracy relies on the consent of the governed. Allegations of voter fraud, irregularities and unconstitutional actions diminish public confidence in what should be a free, fair and transparent process. Protecting the integrity of the electoral process is paramount to preserving trust and legitimacy in the final outcome.”",
+      "note": "More of the same source: WTVF NewsChannel 5 quoting the Blackburn-Hagerty statement on why they would oppose certification. The page shows no date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.049Z",
         "method": "webfetch"
       }
     }
@@ -952,6 +972,36 @@
       "found": 7,
       "at": "2026-12-22T23:50:45.204Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Marsha Blackburn \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Marsha Blackburn January 6 2021 electoral votes statement objection",
+        "search: Marsha Blackburn \"2020 election\" interview OR debate",
+        "search: Blackburn statement 'voice concerns about irregularities' voted objection Arizona",
+        "blocked: https://www.blackburn.senate.gov/index.php/2021/1/blackburn-hagerty-and-colleagues-will-vote-to-oppose-electoral-college-results (403)",
+        "opened: https://www.mprnews.org (not used); opened: https://www.newschannel5.com/news/tenn-sen-marsha-blackburn-sen-elect-bill-hagerty-will-vote-to-oppose-electoral-college-results",
+        "opened: https://www.breitbart.com/clips/2021/01/02/blackburn-on-senate-republican-electoral-college-challenge-we-should-get-answers-to-this",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+        "opened: https://www.hagerty.senate.gov/press-releases/2021/01/07/blackburn-and-hagerty-joint-statement/ (Jan 7 joint statement on the attack; no statement on who won)",
+        "opened: https://www.blackburn.senate.gov/2021/7/blackburn-statement-on-scotus-arizona-election-law-decision (general, no 2020 mention)",
+        "opened: https://www.blackburn.senate.gov/2020/11/sen-blackburn-says-let-s-put-the-people-first (summary only, no her words)",
+        "opened: https://newschannel9.com/news/local/29-tennessee-lawmakers-support-efforts-objecting-joe-bidens-electoral-victory-over-donald-trump-president-electoral-college (no direct Blackburn quote)",
+        "opened: https://www.timesfreepress.com/news/2023/feb/18/jan-6-testimony-hagerty-in-sync-blackburn-vote-tfp/ (paywalled)",
+        "Her later reversal and her 'president-elect' remark of Nov 2020 were seen only in search summaries, so they are not saved.",
+        "blocked: https://www.blackburn.senate.gov/index.php/2021/1/blackburn-hagerty-and-colleagues-will-vote-to-oppose-electoral-college-results (HTTP 403)",
+        "opened: https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+        "opened: https://newschannel5.com/news/sen-hagerty-sen-blackburn-vote-certify-arizona-election-results",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 8,
+      "at": "2026-12-23T03:26:29.049Z",
+      "by": "source-collector"
     }
   ]
 }

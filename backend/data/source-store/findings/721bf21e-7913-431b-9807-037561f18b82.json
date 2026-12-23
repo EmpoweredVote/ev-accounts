@@ -519,6 +519,46 @@
           "sha256": "da656b648898af17ae7edc650443c93f8a38f7613af74f16685630a98fc0fad8"
         }
       }
+    },
+    {
+      "id": "2240d07a59c41e9274cfac35d8c33d6d71d3babfa08f17ac70f8bb0f03f29268",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/shavers/2024/02/29/legislative-update-our-budget-requests-protection-of-our-environment/",
+      "date": "2024-02-29",
+      "date_precision": "day",
+      "passage": "First, I am committed to investing in clean energy technologies that create good-paying jobs, lowers energy bills, and supports a path toward energy independence.",
+      "note": "Newsletter from the member's own site on clean energy investment and fusion; says nothing directly about drilling or mining for oil, gas or coal. Saved only as closest related material.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:30:15.995Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "35467b74e4aed362e364babbae3b5ee7e0855ff8598351989eeb32735b4c5c7b",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/shavers/2026/04/23/recapping-the-2026-legislative-session/",
+      "date": "2026-04-23",
+      "date_precision": "day",
+      "passage": "Building our fusion energy future (HB 1018): Reliable, affordable energy is essential for our future, and Washington is now racing to build the world’s first fusion plant. HB 1018 creates a streamlined permitting path for fusion facilities, ensuring Washington leads in the next generation of clean energy.",
+      "note": "Session recap on a fusion facility permitting bill; no statement about oil, gas or coal drilling or mining. Saved only as closest related material.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:30:15.995Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -549,6 +589,31 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:38:05.919Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "fusion energy permitting",
+        "no statement found on ending, limiting or expanding oil, gas or coal drilling or mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only Texas and Oklahoma lease and operator pages for similar surnames, nothing about this person",
+        "search 2 offshore drilling OR oil and gas leasing Washington: returned general offshore leasing news, nothing naming this person",
+        "search 3 fracking OR coal mining: returned general fracking and mining pages, nothing naming this person",
+        "search 4 energy issues: returned old general energy documents; a follow-up campaign search found his House member site and newsletters, which cover fusion and clean energy only",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Washington: nothing from this person; only a name in a state siting council attendee list",
+        "search 6 site:housedemocrats.wa.gov/shavers drilling oil gas energy: nothing on drilling; surfaced newsletters on fusion and clean energy, which I read",
+        "official House member site (https://housedemocrats.wa.gov/shavers/): read 2024-02-29, 2024-03-19, 2025-02-18 and 2026-04-23 newsletters and the issues page; no drilling or mining content",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Clyde_Shavers (empty response); a search snippet shows he is the sitting 10th District representative and was in the August 2026 primary, general-election status not confirmed from a page I fetched",
+        "news search on name plus subject words: nothing quoting him on drilling or mining"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:30:15.995Z",
       "by": "source-collector"
     }
   ]

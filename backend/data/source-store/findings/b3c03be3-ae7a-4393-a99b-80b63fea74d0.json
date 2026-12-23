@@ -164,6 +164,58 @@
           "sha256": "fbb47c123b27eae84175225b3f36034532cd7be496f4a56cb8ff2c6f3c7bbe41"
         }
       }
+    },
+    {
+      "id": "921d40d56bd680d64ebf8375aabca5327653263b274ad06fe1983e6036880563",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of VA-HB-714-2020 (Open States sponsor list): HB714 (2020 Regular): Virginia Energy Plan; climate change pressing challenge..",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "5c318bfbdd4469469f19e2731a553deb5d54fc99cfd4b0a33108a66ba0953288",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB77",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-77-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of VA-HB-77-2020 (Open States sponsor list): HB77 (2020 Regular): Green New Deal Act; fossil fuel projects moratorium, clean energy mandates, civil penalties..",
+      "subjects": [
+        "Stops all new state approvals for fossil fuel exploration, with no end date"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-77-2020.introduced.txt",
+          "sha256": "f88063ed7ec6fa93f520afdad98b0904322575b9ba1a6d1e150085889f009282"
+        }
+      }
     }
   ],
   "searches": [

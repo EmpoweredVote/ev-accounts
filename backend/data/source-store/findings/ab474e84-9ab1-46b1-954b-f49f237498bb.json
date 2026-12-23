@@ -741,7 +741,67 @@
           "sha256": "94b984934095112c128ea57c3a6b6d0f8c03ee5eefd39970afb718b33e489762"
         }
       }
+    },
+    {
+      "id": "64599546dee57297e0978ae3037537bc8dc7e83f535b2ebbb100f5341aedd154",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=4003&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2023 (Open States sponsor list): HJM4003 (2023-2024 Regular): Requesting that the United States join in developing a Fossil Fuel Nonproliferation Treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2023.introduced.txt",
+          "sha256": "445360e6657dc4a54cb37f9150751f7e621e7b05d2004b3dc6f935bd3b6c1d7d"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and spills",
+        "severance taxes",
+        "clean energy transition"
+      ],
+      "places": [
+        "On the Record (script returned 0 appearances)",
+        "search 1 (name oil gas drilling): returned only general industry pages, nothing naming her",
+        "search 2 (name offshore drilling OR oil and gas leasing Washington): returned federal offshore leasing coverage, nothing naming her",
+        "search 3 (name fracking OR coal mining): returned general fracking and coal pages, nothing naming her",
+        "search 4 (name energy issues): returned general energy policy pages, nothing naming her",
+        "search 5 (name fossil fuels OR natural gas OR coal mine statement Washington): returned a state climate superfund news item and federal pages, nothing naming her",
+        "search 6 (her official site, drilling oil gas energy): search engine ignored the site restriction; the site's own search for energy, drilling, oil gas and fossil returned zero results; her biography page and press release list had no energy, oil, drilling or fossil text",
+        "https://housedemocrats.wa.gov/farivar/ (her official legislative site, read)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Darya_Farivar (empty response); a search summary shows she is a sitting member for the 46th District, term through January 2027, with a 2026 race listed",
+        "sponsor list: covered by bulk bill data",
+        "news search on name plus climate, energy, pipeline, refinery: nothing on drilling or mining; only a sponsored low-income energy assistance bill (HB 1837) which is off subject"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:01:47.883Z",
+      "by": "source-collector"
+    }
+  ]
 }

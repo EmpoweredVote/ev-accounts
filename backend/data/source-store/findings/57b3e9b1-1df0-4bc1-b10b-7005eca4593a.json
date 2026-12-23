@@ -59,6 +59,92 @@
           "sha256": "96f3d68e094e7438812650edc88a468959aa2048490e6a8299d390837cb09d12"
         }
       }
+    },
+    {
+      "id": "7092855bd6f23cfbb14f052524e05af8563b29106e901ad34792ea11b8a9a005",
+      "kind": "own-words",
+      "url": "https://dennyheck.com/2020/08/congressman-heck-on-trump-administrations-approval-of-anwr-oil-leasing-plan/",
+      "date": "2020-08-17",
+      "date_precision": "day",
+      "passage": "Last year I cosponsored the Arctic Cultural and Coastal Plain Protection Act, which would prohibit oil and gas leasing, development, production, and transportation in ANWR’s coastal plain. This crucial legislation passed the House in September. Unfortunately, it has not been taken up by the Senate.",
+      "note": "Statement from his campaign site (then a US House member) opposing the approved oil leasing plan for the Arctic refuge coastal plain; says he cosponsored a bill barring oil and gas leasing there, and that we should reduce dependence on fossil fuels.",
+      "subjects": [
+        "no oil and gas leasing in Arctic refuge coastal plain",
+        "keep refuge closed to drilling",
+        "reduce dependence on fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9707887f6a9ef989abe4239d89e4ce7f020e8b7f0a45d4931094997553035270",
+      "kind": "own-words",
+      "url": "https://www.merkley.senate.gov/?p=6028",
+      "date": "2014-07-23",
+      "date_precision": "day",
+      "passage": "There is nothing to be gained by leasing the waters off the Pacific Northwest coast for oil and gas leasing; there is only tremendous and unnecessary risk.",
+      "note": "Joint letter to the federal ocean energy bureau, quoted in a Senate press release that lists him as a signer; urges excluding the Oregon and Washington planning area from offshore oil and gas lease sales.",
+      "subjects": [
+        "offshore drilling kept closed off Pacific coast",
+        "no new offshore leases",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bee529eb25f4698951b6df6b0c22bb742c7581341d0351eebf1ed3ee49dff6b7",
+      "kind": "own-words",
+      "url": "https://www.murray.senate.gov/senator-murray-pacific-northwest-lawmakers-to-secretary-zinke-hands-off-our-coast/",
+      "date": "2018-02-01",
+      "date_precision": "day",
+      "passage": "We write to express our strong opposition to inclusion of Pacific Northwest waters in the Trump Administration’s National Outer Continental Shelf Oil and Gas Leasing Program for 2019-2024.",
+      "note": "Joint letter to the Interior Secretary, quoted in a Senate press release that lists him as a signer; calls for removing the Washington/Oregon planning area from the 2019-2024 offshore leasing program.",
+      "subjects": [
+        "offshore drilling kept closed off Pacific coast",
+        "no new offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1a1c0ec098cf9792099012ab1a023a8140e959d2cf1d15c383a6ee8dd218a3ec",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/1326643",
+      "date": "2024-02-16",
+      "date_precision": "day",
+      "passage": "Transition off fossil fuels and towards more renewable and green energy.",
+      "note": "Answer in a campaign email sent in his name to the question of what needs to be done about climate change; general statement, nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "transition off fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:59:23.501Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -84,6 +170,32 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:39:31.703Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling kept closed off Pacific coast",
+        "no oil and gas leasing in Arctic refuge coastal plain",
+        "moving to clean energy",
+        "reduce dependence on fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Denny Heck\" oil gas drilling: only unrelated well and lease records, nothing on him",
+        "search 2 offshore drilling or oil and gas leasing Washington: found 2014 and 2018 delegation letters opposing Pacific coast leasing; both fetched",
+        "search 3 fracking or coal mining: nothing on him",
+        "search 4 energy issues: old House issues page (fetched, nothing on drilling), vote lead pages, vote-tracking pages and a statement list; the ANWR statement was found from this lead",
+        "search 5 fossil fuels, natural gas, coal mine statement: found a 2024 campaign email on moving off fossil fuels (fetched) and a 2019 letter on a British Columbia copper/gold mine (not fossil fuel, not saved)",
+        "search 6 site:ltgov.wa.gov drilling oil gas energy: nothing from the site; fetched ltgov.wa.gov home page, nothing on the subject",
+        "campaign site https://dennyheck.com: home and issues pages fetched, nothing on the subject; 2020 news release fetched",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/126058/denny-heck/29/energy (bot check)",
+        "Ballotpedia: not reviewed, no separate fetch; vote-tracking page ontheissues.org used as a lead only (Gulf of Mexico offshore study ban amendment, H.R. 5538, 2016, original roll call not fetched)",
+        "sponsor list: covered by bulk bill data (state); congress.gov not fetched, so his House sponsorship of the Arctic Cultural and Coastal Plain Protection Act is taken from his own release"
+      ],
+      "found": 4,
+      "at": "2026-12-22T22:59:23.501Z",
       "by": "source-collector"
     }
   ]

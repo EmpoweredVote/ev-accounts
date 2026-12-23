@@ -724,6 +724,28 @@
         "fetched_at": "2026-11-13T20:43:56.625Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "38ff29bf34b41b698e3fb670ff270676bc5cd02c39dbe27037735703616b85cd",
+      "kind": "own-words",
+      "url": "https://src.wastateleg.org/leonard-christian/state-taxes-cause-gas-prices-skyrocket-olympia-wont-back-off/",
+      "date": "2026-06-05",
+      "date_precision": "day",
+      "passage": "They wanted to discourage the people of the state from using fossil fuels.",
+      "note": "From his e-newsletter on state fuel taxes (Climate Commitment Act, Clean Fuel Standard). He describes the majority's aim of discouraging fossil fuel use and calls for pausing the climate fuel taxes while prices are high. Nothing on drilling or mining itself; saved because nothing closer exists.",
+      "subjects": [
+        "fuel taxes and gas prices",
+        "moving to clean energy",
+        "discouraging fossil fuel use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:25.704Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -751,6 +773,31 @@
       ],
       "found": 7,
       "at": "2026-11-13T20:43:56.625Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fuel taxes and gas prices",
+        "moving away from fossil fuels",
+        "clean energy policy",
+        "no drilling or mining statements found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: only unrelated well and lease listings, nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: general offshore leasing coverage, nothing naming this person",
+        "search 3 fracking or coal mining: unrelated results, nothing on this person",
+        "search 4 energy issues: other people with similar names, nothing on this person",
+        "search 5 fossil fuels, natural gas, coal mine statement Washington: found his June 5, 2026 e-newsletter on state fuel taxes (saved)",
+        "search 6 his official Senate site, drilling oil gas energy: site search for drilling, oil and gas, and energy returned nothing on the site",
+        "his official Senate member site (https://src.wastateleg.org/leonard-christian/), read the one newsletter and ran site searches",
+        "blocked: https://ballotpedia.org/Leonard_Christian (empty page or bot check)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:03:25.704Z",
       "by": "source-collector"
     }
   ]

@@ -29,6 +29,35 @@
       "found": 0,
       "at": "2026-11-13T20:38:23.880Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "fossil fuels"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file",
+        "search 1 (name + oil gas drilling): returned only an offshore drilling company named Noble; nothing about this person",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing naming this person",
+        "search 3 (fracking or coal mining): nothing naming this person",
+        "search 4 (energy issues): returned voter-guide profiles confirming a 2026 general-election run for state House, District 32, Position 1 (https://ivoterguide.com/candidate/93097/race/34993/election/1502), and an advocacy-group survey with no energy answers; no energy statement",
+        "search 5 (fossil fuels or natural gas or coal mine statement, Washington): nothing naming this person",
+        "search 6 (campaign site drilling oil gas energy): no results from the campaign site",
+        "campaign site https://electdanica.com and https://www.electdanica.com/platform: read; platform page has only a heading and a support-the-campaign section, no text on energy, drilling or mining",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not reviewed (allowance spent on the six searches and campaign pages)",
+        "not reviewed: https://arcwa.org/wp-content/uploads/2026/06/Danica_Noble.pdf (survey on disability topics per search excerpt)",
+        "not a sitting legislator, so no floor votes or sponsorships to check"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:57:24.713Z",
+      "by": "source-collector"
     }
   ]
 }

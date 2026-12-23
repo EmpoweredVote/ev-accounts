@@ -51,6 +51,37 @@
       "found": 0,
       "at": "2026-11-23T21:54:39.679Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "new drilling permits and leases",
+        "fracking",
+        "coal mining",
+        "limits on where or how to drill",
+        "opening closed public land",
+        "energy production"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"Jackie Larson\" oil gas drilling Utah: returned only state and federal land-agency pages, nothing naming her",
+        "search 2 \"Jackie Larson\" offshore drilling OR oil and gas leasing Utah: returned only federal lease-sale notices, nothing naming her",
+        "search 3 \"Jackie Larson\" fracking OR coal mining OR natural gas Utah House: nothing naming her; a Wyoming legislator with a similar surname surfaced and is a different person",
+        "search 4 \"Jackie Larson\" energy issues (also Utah legislator energy issues and District 64 campaign issues): found a voter-guide listing with insufficient information and a news candidate questionnaire she did not answer; no issue page",
+        "search 5 \"Jackie Larson\" fossil fuels OR coal mine statement Utah: only coal and federal-policy news, nothing naming her",
+        "search 6 site:house.utleg.gov \"Jackie Larson\" drilling oil gas energy: only general House energy pages, nothing naming her",
+        "https://www.sltrib.com/news/politics/2026/10/12/jackie-larson-faces-alan-wessman/ (read: confirms she is the incumbent in the House District 64 race; she did not answer the questionnaire; nothing on drilling or mining)",
+        "campaign site: none found",
+        "official House member page: https://house.utleg.gov/members/jackie-larson/ returned 404; no own page reached",
+        "blocked: https://ballotpedia.org/Utah_House_of_Representatives_District_64 (fetch returned empty page)",
+        "blocked: https://ballotpedia.org/Jackie_Larson (fetch returned empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:27:40.491Z",
+      "by": "source-collector"
     }
   ]
 }

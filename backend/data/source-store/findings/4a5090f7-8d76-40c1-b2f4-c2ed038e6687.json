@@ -827,6 +827,35 @@
           "sha256": "3861935c2658428bcc55de737ffe1a9d4bb8b59f34707211b4149280a25acc6b"
         }
       }
+    },
+    {
+      "id": "6d226e3a6ecab7492707bcbdec1ecb24954f12720f8a7db02d5a0a1e8d474943",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "nay",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: nay (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
     }
   ],
   "searches": [
@@ -884,6 +913,35 @@
       ],
       "found": 2,
       "at": "2026-10-30T20:58:23.368Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "clean energy",
+        "pipelines"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: returned only unrelated well and lease records, nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Virginia: returned general Virginia offshore history, nothing naming this person",
+        "search 3 fracking or coal mining: returned unrelated Appalachian articles, nothing naming this person",
+        "search 4 energy issues: returned other people with similar names, nothing on this person",
+        "search 5 fossil fuels, natural gas, coal mine statement Virginia: returned advocacy and agency pages, none naming this person",
+        "search 6 official site drilling oil gas energy: search returned no pages from the site; fetched the site directly (home, background, experience, services pages, blog feed) and found no mention of drilling, mining, oil, gas, coal or energy policy",
+        "official site https://www.hollyseibold.com (Delegate, District 12): read, nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Holly_Seibold: confirms House of Delegates District 12 seat, won the November 2025 general election; no energy or drilling content",
+        "additional news search on clean energy, pipeline, offshore wind statements: nothing naming this person",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:52:21.337Z",
       "by": "source-collector"
     }
   ]

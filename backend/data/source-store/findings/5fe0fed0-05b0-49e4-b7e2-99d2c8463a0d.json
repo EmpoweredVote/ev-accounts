@@ -389,6 +389,27 @@
       }
     },
     {
+      "id": "199df5906a1d64249d55757db981a0c3353e5838b393419d007d344c74d0adc3",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/?p=1575321",
+      "date": "2020-05-01",
+      "date_precision": "day",
+      "passage": "I think we need to be moving away from an economy that’s based on fossil fuels, that’s the way of the past and we need to be moving toward the future.",
+      "note": "Quoted in a March 2022 news story from a 2020 video interview with Georgia Conservation Voters, answering a question on carbon tax legislation. He says the economy should move away from fossil fuels; it is about the economy as a whole, not about drilling or mining directly.",
+      "subjects": [
+        "moving to clean energy",
+        "moving away from fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:21.438Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "fbcd50df80b4945cbefcf83594da9e5dbd3e76ece1ab1d533fc796ff1dfb5980",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/372",
@@ -518,6 +539,39 @@
       ],
       "found": 5,
       "at": "2026-12-03T00:29:24.657Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "ending fossil fuel use",
+        "oil and gas leasing on federal land",
+        "offshore drilling",
+        "Arctic refuge leasing",
+        "fracking",
+        "coal leasing",
+        "pipelines",
+        "windfall profits tax on oil companies",
+        "gas prices"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: official site pages on gas prices and a windfall profits tax on oil companies, opposing-side attack pages, a fact-check; no sentence from him on the drilling itself",
+        "search 2 offshore drilling or public lands leasing: nothing naming him; results were other officials and advocacy groups",
+        "search 3 fracking or coal mining: attack pages and a scorecard listing; nothing in his own words on fracking or coal mining",
+        "search 4 energy issues: official site pages on clean energy tax credits, data centers, gas costs; nothing on drilling or mining",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing from him; other senators and groups only",
+        "search 6 official site only: pages on a gas tax suspension, a windfall profits tax and oil company scrutiny (read three, all about prices); nothing on drilling or mining",
+        "official Senate site (https://www.warnock.senate.gov): read three press releases, all on prices, imports or a windfall tax",
+        "congress.gov: not opened; the five votes on file already cover the record search",
+        "blocked: https://ballotpedia.org/Raphael_Warnock (returned almost no page text)",
+        "ontheissues.org: lead only; shows a 2020 questionnaire line on climate, nothing on drilling",
+        "not reviewed: the 2020 Georgia Conservation Voters interview video on YouTube (quoted by a news story instead)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:42:21.438Z",
       "by": "source-collector"
     },
     {

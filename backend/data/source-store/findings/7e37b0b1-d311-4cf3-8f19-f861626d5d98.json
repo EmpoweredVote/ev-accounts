@@ -881,6 +881,28 @@
       }
     },
     {
+      "id": "af393f66fd4193bd11a650c7cc2867f79c7d4aec238e7f0fb36cc9e6afb76e8a",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/wben/news/local/flip-the-switch-energy-bill-in-washington-raises-questions",
+      "date": "2025-10-21",
+      "date_precision": "day",
+      "passage": "It needs to be studied more,",
+      "note": "A Buffalo radio news story quoted him on the Energy Choice Act, a House bill that would stop states and cities from banning energy sources such as natural gas. He said the bill needs more study and tied his concern to proposed federal cuts to the Home Energy Assistance Program. This is about gas-ban limits and energy costs, not about drilling or mining itself. Quoted by WBEN (Audacy).",
+      "subjects": [
+        "natural gas ban limits (Energy Choice Act)",
+        "home energy costs",
+        "nothing closer on drilling found"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:10.441Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
       "kind": "record",
       "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
@@ -1007,6 +1029,37 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "drilling limits and closed coasts or refuges",
+        "more or faster drilling and mining",
+        "opening closed public land or waters",
+        "natural gas bans and energy choice",
+        "home energy costs",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: zero meetings on file for this person",
+        "search 1 (oil gas drilling): returned only other members with the same surname; nothing on this person",
+        "search 2 (offshore drilling or public lands leasing): returned only other members with the same surname; nothing on this person",
+        "search 3 (fracking or coal mining): returned only other members; nothing on this person",
+        "search 4 (energy issues): found a local radio story quoting him on a bill that bars bans on natural gas, plus a conservation scorecard page (a rating, not his words)",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned statements by other lawmakers; nothing from this person",
+        "search 6 (his official site, drilling oil gas energy): the site: filter returned no pages from his site, only other members' pages",
+        "official House site https://kennedy.house.gov/ : fetched the home page and the issue pages linked from the issues list; none mention drilling, oil, gas, fracking or coal. Its search page returned 403 (blocked: https://kennedy.house.gov/search?search_api_fulltext=drilling). Press-release feed fetched; no energy-production titles in it",
+        "blocked: https://www.congress.gov/member/timothy-kennedy/K000401 (bot check), so sponsorship lists were not read there",
+        "Ballotpedia: fetch returned an empty page; not reviewed: https://ballotpedia.org/Timothy_Kennedy",
+        "Wikipedia page for him: summary only, no stated position on drilling or fracking; it names the official site kennedy.house.gov",
+        "scope: sitting House member for NY-26, confirmed by the official site and the news story"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:47:10.441Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

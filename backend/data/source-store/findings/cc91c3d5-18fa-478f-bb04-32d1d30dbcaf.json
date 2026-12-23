@@ -385,6 +385,36 @@
       "found": 0,
       "at": "2026-10-28T16:31:20.090Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "all of the above energy",
+        "pipelines"
+      ],
+      "places": [
+        "identity: sitting Virginia state senator for District 1, confirmed on https://apps.senate.virginia.gov/Senator/memberpage.php?id=S121 (search result) and his own site https://timmyfrench.com (fetched)",
+        "On the Record: 0 meetings found for this person",
+        "search 1 (name + oil gas drilling): returned only Texas well and lease listings, nothing about this person",
+        "search 2 (name + offshore drilling or oil and gas leasing, Virginia): returned general Virginia offshore drilling news, nothing naming him",
+        "search 3 (name + fracking or coal mining): returned general fracking and coal articles, nothing naming him",
+        "search 4 (name + energy issues): returned other officials' energy pages, nothing about him",
+        "search 5 (name + fossil fuels, natural gas, coal mine, statement, Virginia): returned his Senate profile, campaign finance and donor pages, no statement on the subject",
+        "search 6 (his official site, drilling oil gas energy): site operator did not restrict results; instead fetched https://timmyfrench.com directly: issues pages cover agriculture, education, public safety, values, Second Amendment, jobs and economy, taxes; nothing on drilling, mining, oil, gas or coal",
+        "his campaign and official site https://timmyfrench.com: nothing on the subject",
+        "blocked: https://ballotpedia.org/Timmy_French (403 on curl, empty on fetch)",
+        "Virginia Senate member page: committee list only, nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:34:21.417Z",
+      "by": "source-collector"
     }
   ]
 }

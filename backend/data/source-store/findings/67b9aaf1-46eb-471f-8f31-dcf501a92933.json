@@ -904,6 +904,62 @@
         "fetched_at": "2026-11-13T20:42:35.866Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "64599546dee57297e0978ae3037537bc8dc7e83f535b2ebbb100f5341aedd154",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=4003&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2023 (Open States sponsor list): HJM4003 (2023-2024 Regular): Requesting that the United States join in developing a Fossil Fuel Nonproliferation Treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2023.introduced.txt",
+          "sha256": "445360e6657dc4a54cb37f9150751f7e621e7b05d2004b3dc6f935bd3b6c1d7d"
+        }
+      }
+    },
+    {
+      "id": "dec7533c32b9b1a30605d275294ff7eb404c0202ea4c4906123f6553c650d391",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary/?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2025 (Open States sponsor list): HJM4003 (2025-2026 Regular): Concerning the United States government joining the global community in formally developing a fossil fuel non-proliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2025.introduced.txt",
+          "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
+        }
+      }
     }
   ],
   "searches": [
@@ -928,6 +984,36 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:42:35.866Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "energy issues"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 '\"Julia Reed\" oil gas drilling': returned only general drilling news and an unrelated person; nothing on this person",
+        "search 2 '\"Julia Reed\" offshore drilling OR \"oil and gas\" leasing Washington': returned federal officials with similar names and state agency items; nothing on this person",
+        "search 3 '\"Julia Reed\" fracking OR coal mining': returned general fracking and coal pages; nothing on this person",
+        "search 4 '\"Julia Reed\" energy issues' (run with Washington legislator wording): returned bill trackers and her House member pages; her listed energy items are fusion energy siting, thermal energy networks and clean energy bills, nothing on drilling or mining; no campaign issue page found",
+        "search 5 '\"Julia Reed\" fossil fuels OR natural gas OR coal mine statement Washington': returned a 2025 memorial listing a 'Reed' among sponsors (no first name) and general coal plant news; no statement by this person",
+        "search 6 (official site only, run as plain keywords): returned no Reed item on drilling, oil, gas or coal",
+        "the official House member news page https://housedemocrats.wa.gov/reed/news/ read: items cover housing, road safety, rail, transit and budget; nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Julia_Reed (403 and empty page)",
+        "blocked: curl of https://housedemocrats.wa.gov/reed/news/ (403; read through the fetch tool instead)",
+        "campaign site: none found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:01.593Z",
       "by": "source-collector"
     }
   ]

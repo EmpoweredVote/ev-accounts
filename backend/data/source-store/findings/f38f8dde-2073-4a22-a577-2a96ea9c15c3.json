@@ -734,6 +734,74 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "71865fc367b13cd92f98dcb118a2c3c2ae035a9ed39f76e126310e42b58ca9ed",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll145.xml",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 145)",
+      "note": "Voted no on the House reconciliation bill H.R. 1, which includes required oil and gas lease sales, Arctic refuge and NPR-A leasing and coal leasing provisions.",
+      "subjects": [
+        "required lease sales",
+        "Arctic refuge leasing",
+        "coal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:54.913Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5302e341480643789c9a390cc6bf34d108aa1ece481b982a9bbd948a3946bda0",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment (Roll 190)",
+      "note": "Voted no on final passage of H.R. 1 as amended by the Senate, which includes required quarterly oil and gas lease sales and lower royalty rates.",
+      "subjects": [
+        "required lease sales",
+        "royalty rates",
+        "coal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:54.913Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "297fc7c09c314732939cd762e40db2e69a778fc01bb78351482e23e66579335b",
+      "kind": "own-words",
+      "url": "https://dondavis.house.gov/media/press-releases/congressman-don-davis-leads-fight-suspend-diesel-tax-and-lower-costs-eastern",
+      "date": "2026-05-13",
+      "date_precision": "day",
+      "passage": "High diesel prices have squeezed eastern North Carolina farmers, truckers, and small businesses.",
+      "note": "Release supporting H.R. 8772 to pause the federal diesel tax through 2026. About fuel prices only, not drilling or mining; saved because nothing closer was found.",
+      "subjects": [
+        "fuel prices only"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:45:54.913Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -758,6 +826,37 @@
       ],
       "found": 1,
       "at": "2026-12-03T00:28:50.607Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "mandated oil and gas lease sales",
+        "Arctic refuge and NPR-A leasing",
+        "federal coal leasing",
+        "royalty rates",
+        "fast-track mining permits",
+        "offshore drilling",
+        "fracking",
+        "fuel prices only"
+      ],
+      "places": [
+        "On the Record (2 House floor days, 2026-11-17 and 2026-12-03): nothing on the subject",
+        "search 1 \"Donald G. Davis\" oil gas drilling: returned only unrelated oil operators and companies; nothing on this member",
+        "search 2 offshore drilling OR public lands leasing: a public-lands scorecard page and his House site listing; no own words on offshore drilling",
+        "search 3 fracking OR coal mining: mostly other members; the same scorecard page; nothing in his own words",
+        "search 4 energy issues: his House site press releases on diesel tax and E15 fuel; an advocacy-group profile (page returned 404 when fetched)",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: statements by other members only; none by him",
+        "search 6 site search of his official site: returned nothing from his site; other members only",
+        "official site https://dondavis.house.gov: read the May 13, 2026 diesel-tax release; the votes-and-legislation page returned no text; the issues/energy page blocked: https://dondavis.house.gov/issues/energy (403); year-end review page had no drilling text",
+        "House Clerk roll-call pages for H.R. 1 (rolls 145 and 190): fetched and confirmed his votes",
+        "https://morethanjustparks.com/congressional-public-lands-score/m/nc-donald-davis/ read as a lead only (a summary; the votes it lists beyond those on file were not confirmed against official pages, so not saved)",
+        "Ballotpedia: page returned empty, not reviewed: https://ballotpedia.org/Don_Davis_(North_Carolina)",
+        "congress.gov sponsorships: not reviewed, no drilling or mining sponsorship found in other sources"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:45:54.913Z",
       "by": "source-collector"
     },
     {

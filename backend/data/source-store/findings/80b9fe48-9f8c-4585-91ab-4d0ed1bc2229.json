@@ -609,6 +609,28 @@
           "sha256": "e4b8636e27eea6abe2eeee464b8cdd72a994b215097d6037daa034b53e82d4ab"
         }
       }
+    },
+    {
+      "id": "e0cded6e6075a148a63dc2e2d9e0fcd79a451b984fd6d10a2a44de2490c28e80",
+      "kind": "own-words",
+      "url": "https://lauferfordelegate.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We need to take climate change seriously by investing in green infrastructure and renewable energy while reducing our dependence on fossil fuels. That includes our continued opposition to oil and gas pipelines that harm our land and direct resources away from green infrastructure.",
+      "note": "Issue page of her campaign site; calls for less reliance on fossil fuels and opposes oil and gas pipelines. Says nothing directly about drilling or mining itself. Page date not shown; year is approximate.",
+      "subjects": [
+        "moving to clean energy",
+        "oil and gas pipelines",
+        "reduce reliance on fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:50:47.697Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -653,6 +675,31 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "reduce reliance on fossil fuels",
+        "oil and gas pipelines",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on this person, only other people",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia coverage, nothing naming her",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: nothing on this person",
+        "search 5 fossil fuels, natural gas, coal mine statement Virginia: nothing naming her",
+        "search 6 site search of her official site: returned no pages from the site; fetched the campaign site issues page directly instead",
+        "campaign site https://lauferfordelegate.com/issues/ read; one climate and fossil fuel paragraph",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Amy_Laufer (403)",
+        "one extra news search on energy and offshore wind: nothing from her on drilling or mining"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:50:47.697Z",
+      "by": "source-collector"
     }
   ]
 }

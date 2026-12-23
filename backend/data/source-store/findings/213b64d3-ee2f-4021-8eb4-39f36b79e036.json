@@ -836,6 +836,79 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "af63cded2ee151f39e151b4d4ef1a3400770ac4c5875307514e00e593f1ccde8",
+      "kind": "own-words",
+      "url": "https://www.branch.vote/races/2025-virginia-general-election-state-delegate-va-state-house-84/candidates/nadarius-clark",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "stand up to fossil fuel industry leaders who overcharge working families, then pocket their overages.",
+      "note": "Phrase quoted by a candidate-guide site from his 2025 campaign materials, listed under energy and environment; it is about fossil fuel companies and utility prices, not about drilling or mining itself. The same page also says, in the site's own words, that he opposes construction of the Mountain Valley Pipeline.",
+      "subjects": [
+        "fossil fuel industry and utility prices",
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:54:47.236Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5799fb1be5c90a174ba81e27350f3eb313f86523e495df9dfdb03c458c5aa377",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2136",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2136-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-10, sponsor list on file",
+      "note": "co sponsor of VA-HB-2136-2023 (introduced 2023-01-10, sponsor list on file): HB 2136 (2023 Virginia Regular Session): Public school libraries; removal or restriction of access to printed or audiovisual material.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/VA-HB2136-2023",
+          "sha256": "ca127ca59bcdb09480d208e23f08e4917e1b39bf4cdb4cb375f77f7596ba896a"
+        }
+      }
+    },
+    {
+      "id": "e0863d252e5b819b645306d15c1f9cfeaf6c539490de1cf9122dc9eb6399e8ef",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB236",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-236-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2026-01-08, sponsor list on file",
+      "note": "co sponsor of VA-HB-236-2026 (introduced 2026-01-08, sponsor list on file): HB 236 (2026 Virginia Regular Session): Local, regional, and school library material; establishment of model policies.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/VA-HB-236-2026.txt",
+          "sha256": "8b14a323f6548b720d0e6ccdcc2acd9eea31f3dd99ad7f1062475aa40ddb9947"
+        }
+      }
     }
   ],
   "searches": [
@@ -891,6 +964,35 @@
       ],
       "found": 4,
       "at": "2026-10-30T19:40:50.295Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "phase out oil gas coal",
+        "setbacks and fracking limits",
+        "offshore drilling",
+        "more drilling or faster permits",
+        "pipelines",
+        "utility price gouging by fossil fuel companies",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "search 1 oil gas drilling: only unrelated companies named Clark",
+        "search 2 offshore drilling / oil and gas leasing Virginia: general Virginia offshore news, nothing naming him",
+        "search 3 fracking or coal mining: nothing naming him",
+        "search 4 energy issues: nothing naming him",
+        "search 5 fossil fuels / natural gas / coal mine statement Virginia: found a climate-group donor profile page (https://www.givegreen.com/candidates/nadarius-clark, later returned 404 and its text could not be re-fetched), Ballotpedia and a candidate-guide page",
+        "search 6 his official site: no official or campaign site was found by search; https://nadariusclark.com did not resolve",
+        "Ballotpedia: blocked: https://ballotpedia.org/Nadarius_Clark (empty page)",
+        "candidate guide page https://www.branch.vote/races/2025-virginia-general-election-state-delegate-va-state-house-84/candidates/nadarius-clark read; summarises campaign materials",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:54:47.236Z",
       "by": "source-collector"
     }
   ]

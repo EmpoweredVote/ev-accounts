@@ -585,6 +585,35 @@
       "found": 0,
       "at": "2026-10-28T16:25:35.857Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "natural gas",
+        "clean energy",
+        "offshore wind"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject, results were unrelated drilling pages",
+        "search 2 offshore drilling or oil and gas leasing Virginia: nothing on the subject, only general Virginia offshore history",
+        "search 3 fracking or coal mining: nothing on the subject, unrelated results",
+        "search 4 energy issues: returned his campaign profile, Ballotpedia, and clean-energy and utility bill listings; nothing on drilling or mining",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing on the subject",
+        "search 6 his own site on drilling oil gas energy: the search tool returned no pages from the site; a direct site search for drilling at https://michaelfeggans.com/?s=drilling returned no results",
+        "campaign site legislation page https://michaelfeggans.com/?p=510: read, no drilling or fossil-fuel text, only an offshore wind workforce bill (HB1616)",
+        "blocked: https://newdealleaders.org/news/feggans-op-ed-virginia-clean-energy/ (403, op-ed on clean energy, not read)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:54:11.562Z",
+      "by": "source-collector"
     }
   ]
 }

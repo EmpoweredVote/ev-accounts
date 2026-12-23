@@ -471,6 +471,142 @@
           "sha256": "79e90ebc48e656276b1cf2a56ef9e94e0cf0286d51d38dec17f5f451ff55443d"
         }
       }
+    },
+    {
+      "id": "6e130de43ad26730e8b3af4d1a47d41532dd2301a6a438af86ac4b6773c6fd66",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021-03-08",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage By Substitute: Senate Vote #177",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #177, 2021-03-08: yea (tally 35–16); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "72b0df40fa7f3ba11a06a5cde6b776ae61de3f8d51029c3718aa0e7255a3187a",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Agree To House Substitute: Senate Vote #757",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA Senate, Agree To House Substitute: Senate Vote #757, 2022-03-30: yea (tally 29–21); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "ef2e6571e192ef83df436079d141a4dff18f94471913cc7010b39d9baaee27dd",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-154-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-13, sponsor list on file",
+      "note": "co sponsor of GA-SB-154-2023 (introduced 2023-02-13, sponsor list on file): SB 154 (2023-2024 Georgia Regular Session): Sale or Distribution of Harmful Materials to Minors; provisions of Code Section 16-12-103 shall be applicable to libraries operated by schools; provide.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:23.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB154-2023",
+          "sha256": "f2ed99a146f9625a18ee734cf69f540e9786652ded095c1405a78fcaf679dad3"
+        }
+      }
+    },
+    {
+      "id": "67503c734b9fa33dee5b2b194895d21f045eb34bdf8795f0adebcb80d7789c09",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-248-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-24, sponsor list on file",
+      "note": "prime sponsor of GA-SB-248-2025 (introduced 2025-02-24, sponsor list on file): SB 248 (2025-2026 Georgia Regular Session): Georgia Council on Library Materials Standards; establish and provide.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:20.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB248-2025",
+          "sha256": "dbb0a9dd7e6b11c3837b9f4966846d7e1b6aac62668d6a153c4f9c97d343a28b"
+        }
+      }
+    },
+    {
+      "id": "d34e7ae2e55ca85c83471f2c4b9e23ae59eb67b0a65f57d24ee31fb9b1ae296a",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-394-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-24, sponsor list on file",
+      "note": "prime sponsor of GA-SB-394-2024 (introduced 2024-01-24, sponsor list on file): SB 394 (2023-2024 Georgia Regular Session): \"Restricting Explicit and Adult-designated Educational Resources (READER) Act\"; enact.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/GA-SB394-2023",
+          "sha256": "33402b8273846f9ac8459fbfca2e415b2a73429235b3a3de9447b30d8cc21d90"
+        }
+      }
     }
   ],
   "searches": [

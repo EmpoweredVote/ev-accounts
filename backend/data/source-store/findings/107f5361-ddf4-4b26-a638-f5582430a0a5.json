@@ -251,6 +251,37 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: no results about her, only other people and places",
+        "search 2 offshore drilling or oil and gas leasing Virginia: nothing on her, only general Virginia offshore policy pages",
+        "search 3 fracking or coal mining: nothing on her",
+        "search 4 energy issues: nothing on her, results were about a different member of Congress with a similar surname",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing quoting her; a climate-group candidate page and an endorsement list only",
+        "search 6 official site drilling oil gas energy: no campaign site pages came back; a voter guide came back showing the fracking question and the environmental laws question both marked did not answer (https://ivoterguide.com/candidate/76567/race/19009/election/1312)",
+        "official House member page https://house.vga.virginia.gov/members/H0399 (fetched, nothing on the subject)",
+        "blocked: https://www.kimadamsforvirginia.com (no connection)",
+        "campaign site: could not locate or reach",
+        "https://www.givegreen.com/candidates/kim-pope-adams (read, nothing on drilling or mining)",
+        "Wikipedia page read: lists endorsements only, no statement on the subject",
+        "Ballotpedia: not separately fetched",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:53:37.726Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -812,6 +812,220 @@
           "sha256": "aec24880eb60a1cd8426dd2df4725f2ab3d34a596d3b9e887d080e4018887f72"
         }
       }
+    },
+    {
+      "id": "5838a88fa7f28f716b4c6cc369cf30a5aadd9b931208d91cc334c288ce339109",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "yea",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: yea (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "caae066ea25de43e314f47d75a1b01375edc181dfc4e0e0c9ed34c569b7a83ff",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#351",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#351, 2023-04-20: yea (tally 95–52); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "577c5880d6a9890af65ddee62518e63356b9e6ad6d5c0e6b4bda312654d50301",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-03-07, sponsor list on file",
+      "note": "prime sponsor of TX-HB-900-2023 (introduced 2023-03-07, sponsor list on file): HB 900 (2023-2024 Texas Regular Session): Relating to the regulation of library materials sold to or included in public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "85ef619256a0441c08dc18691911ca7a7dfcf618c9cce322b3f58f1452cc9925",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4010",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4010-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-03-06, sponsor list on file",
+      "note": "prime sponsor of TX-HB-4010-2025 (introduced 2025-03-06, sponsor list on file): HB 4010 (2025-2026 Texas Regular Session): Relating to a school district's library collection development policies; authorizing a civil penalty.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB4010-2025",
+          "sha256": "9d9d7b851e5c970ced1f820fd04a1d62b2a8d3d6690d2ecdbd0850bd370bee0e"
+        }
+      }
+    },
+    {
+      "id": "b74f50c75018a25d8406c750a33da3db08ce00ce6e6429b7b417f8796d8a7bf2",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB183",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-183-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-11-12, sponsor list on file",
+      "note": "prime sponsor of TX-HB-183-2025 (introduced 2024-11-12, sponsor list on file): HB 183 (2025-2026 Texas Regular Session): Relating to the regulation and the review of certain library materials included in public school libraries.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:28.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB183-2025",
+          "sha256": "2279da8bf96848089bf5f768aaad4eb453fe034507d2296d06cf904a2eaca1d3"
+        }
+      }
+    },
+    {
+      "id": "48fb22518456791bed8b5240ab97fb873e194af115447a832fa4d2d364affdda",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB1655",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1655-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-01-26, sponsor list on file",
+      "note": "prime sponsor of TX-HB-1655-2023 (introduced 2023-01-26, sponsor list on file): HB 1655 (2023-2024 Texas Regular Session): Relating to the regulation of books sold to or included in public school libraries.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB1655-2023",
+          "sha256": "2c126307e4f399326917efe4e834654b77480383db91b3a3977479bb8ac50e74"
+        }
+      }
+    },
+    {
+      "id": "12b7cfaedfce99e135201d410163aeceaeeef6fc3856100b15a0e36caf972896",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB2736",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2736-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-23, sponsor list on file",
+      "note": "co sponsor of TX-HB-2736-2023 (introduced 2023-02-23, sponsor list on file): HB 2736 (2023-2024 Texas Regular Session): Relating to requirements regarding certain student resources provided to public and private school students by a public or private primary or secondary school, institution of higher education, state agency, or public library.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TX-HB-2736-2023.txt",
+          "sha256": "487852efde96cb2f1155dca6f298a88a67aa1becca84a80133c4c86ae727434e"
+        }
+      }
+    },
+    {
+      "id": "8d4a206fef8703828cf458baa4c02de4b2d499f1f43a753ec19825099bd7cbc3",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB2875",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2875-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-27, sponsor list on file",
+      "note": "co sponsor of TX-HB-2875-2023 (introduced 2023-02-27, sponsor list on file): HB 2875 (2023-2024 Texas Regular Session): Relating to requirements regarding certain student resources provided to public and private school students by a public or private primary or secondary school, institution of higher education, state agency, or public library.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TX-HB-2875-2023.txt",
+          "sha256": "bd8c9624d22c271155d9101cbc8fd6bcd63488c3866ae9f09ceb1fef12dbdb83"
+        }
+      }
     }
   ],
   "searches": [

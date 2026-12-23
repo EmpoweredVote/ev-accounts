@@ -764,6 +764,32 @@
           "sha256": "40d130991a361334fe4bb1f27b4b113fb92b63a13bc195b177bd7ac852253235"
         }
       }
+    },
+    {
+      "id": "2372b77d9c2cc82bd7e6641528deae6b37e4eb6740a940935363b8bd0807ee10",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1856&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1856-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-03-04, sponsor list on file",
+      "note": "prime sponsor of MN-HF-1856-2021 (introduced 2021-03-04, sponsor list on file): HF 1856 (2021-2022 Minnesota Regular Session): School library and media center provided equitable and free access to students.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-HF-1856-2021.txt",
+          "sha256": "626185cc3eaf276a97987febd74c652dee3ae1b982b7c2fc20f9f83a275592c0"
+        }
+      }
     }
   ],
   "searches": [

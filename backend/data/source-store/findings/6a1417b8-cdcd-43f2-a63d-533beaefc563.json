@@ -693,6 +693,110 @@
           "sha256": "426e99608dd3434f4109a75d5b47f866808dbc2cd245680ec46b9ebd10e9fae7"
         }
       }
+    },
+    {
+      "id": "c428e2a97a15648d51d830b05a95a530d651793778124bf365bf4bf537bf8449",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81928?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1099-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-15, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1099-2025 (introduced 2025-01-15, sponsor list on file): SB 1099 (2025 Arizona Regular Session): Sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:37.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1099-2025",
+          "sha256": "cff10a0db81af32e50d6d7cb101454686b019ba9442d0720931851086aed613d"
+        }
+      }
+    },
+    {
+      "id": "cae9c0187ef62bca1bab268abb1b3b16d6b5ac78ae7712ef428d526ee55bcb4b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80803?SessionId=128",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1287-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-30, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1287-2024 (introduced 2024-01-30, sponsor list on file): SB 1287 (2024 Arizona Regular Session): sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1287-2024",
+          "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
+        }
+      }
+    },
+    {
+      "id": "df25fe258ac3a05cc0b5949845c1bc3490c577cc6efc8e90f8b439a46e7c0a1f",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1700-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-02, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of AZ-SB-1700-2023 (introduced 2023-02-02, sponsor list on file, which does not name a lead sponsor): SB 1700 (2023 Arizona Regular Session): schools; school libraries; books; prohibition.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:24:39.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1700-2023",
+          "sha256": "2f47725d4103e0a49a3ab2581f31ceb4282858a68bd121228969781b79b5018b"
+        }
+      }
+    },
+    {
+      "id": "89be198da646145c857486a4db3ea7c04ec4e07aa15d46325efbb4c44f92d3e4",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81920?SessionId=129",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1090-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-01-16, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1090-2025 (introduced 2025-01-16, sponsor list on file): SB 1090 (2025 Arizona Regular Session): Schools; libraries; explicit materials; classification.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:13.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/AZ-SB1090-2025",
+          "sha256": "2469e921fb83da49e4252cc979f92b9b3c0437817d6db8c7dd455f8474b10911"
+        }
+      }
     }
   ],
   "searches": [

@@ -2,6 +2,27 @@
   "politician_id": "2e19b56e-a4cd-4fb1-8e21-e92f526e1844",
   "findings": [
     {
+      "id": "19d831b596ffae72a52b7d4cef5b17262efa83dfc3226fcf47dc6c3af7081ee5",
+      "kind": "own-words",
+      "url": "https://www.propublica.org/article/video-donald-trump-russ-vought-center-renewing-america-maga",
+      "date": "2023-05",
+      "date_precision": "month",
+      "passage": "We want the bureaucrats to be traumatically affected. When they wake up in the morning, we want them to not want to go to work because they are increasingly viewed as the villains. We want their funding to be shut down so that the EPA can't do all of the rules against our energy industry because they have no bandwidth financially to do so.",
+      "note": "From a private speech to a think tank event, shown in video published by ProPublica and Documented. He says he wants EPA funding cut so it cannot write rules against the energy industry. It is about EPA rules on the energy industry, not drilling or mining directly.",
+      "subjects": [
+        "fewer federal rules on the energy industry",
+        "cutting EPA funding"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:56.857Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "7c979fffdf32920a5cc9bad7561a1d72708de85b83abd5495adc9f0d19c56267",
       "kind": "own-words",
       "url": "https://justthenews.com/government/congress/vought-maintains-2020-election-was-rigged-senate-confirmation-questionnaire",
@@ -44,6 +65,35 @@
       ],
       "found": 0,
       "at": "2026-10-30T20:06:35.206Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling or mining",
+        "drilling permits and lease sales",
+        "offshore and public-land leasing",
+        "fracking and coal mining",
+        "rules on the energy industry",
+        "energy budget"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: only general news on the administration's drilling policy and a profile naming him as budget director; no words of his on drilling",
+        "search 2 offshore drilling or public lands leasing: results about Interior leasing programs; none quote or name him",
+        "search 3 fracking or coal mining: general coal and fracking news; one news story on his private speeches led to the ProPublica original",
+        "search 4 energy issues: coverage of his budget role and an April 2026 House budget hearing; the story only paraphrases him",
+        "search 5 drilling permits, lease sale, Arctic refuge: Arctic refuge lease sale coverage; none names him",
+        "search 6 official site (OMB at whitehouse.gov): the search returned no OMB page on the subject; White House energy page is not in his name",
+        "Ballotpedia: page returned no usable text",
+        "blocked: https://www.axios.com/2024/11/25/trump-vought-bessent-energy-policy",
+        "blocked: https://www.oilandgas360.com/trump-budget-spares-oil-sector-from-deep-cuts/",
+        "House and Senate energy hearings on govinfo (Feb 2025, June 2025): he did not appear; nothing from him",
+        "ProPublica original of the 2023 speech: read; DeSmog profile repeats the same quote"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:39:56.857Z",
       "by": "source-collector"
     },
     {

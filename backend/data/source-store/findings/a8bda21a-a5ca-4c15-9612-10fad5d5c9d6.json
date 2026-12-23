@@ -1126,8 +1126,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
         "method": "webfetch"
       }
     },
@@ -1148,8 +1148,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
         "method": "webfetch"
       }
     },
@@ -1168,8 +1168,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
         "method": "webfetch"
       }
     },
@@ -1188,8 +1188,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
         "method": "webfetch"
       }
     },
@@ -1208,8 +1208,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
         "method": "webfetch"
       }
     },
@@ -1228,8 +1228,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
         "method": "webfetch"
       }
     },
@@ -1250,8 +1250,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2a5affb4cbd0aa718071911ce77abef848fc77ff959bf5693acfd762fdfa41f9",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "The 2020 election, however, featured unprecedented allegations of voter fraud, violations and lax enforcement of election law, and other voting irregularities. \"Voter fraud has posed a persistent challenge in our elections, although its breadth and scope are disputed. By any measure, the allegations of fraud and irregularities in the 2020 election exceed any in our lifetimes. \"And those allegations are not believed just by one individual candidate. Instead, they are widespread. Reuters/Ipsos polling, tragically, shows that 39% of Americans believe ‘the election was rigged.' That belief is held by Republicans (67%), Democrats (17%), and Independents (31%). \"Some Members of Congress disagree with that assessment, as do many members of the media. \"But, whether or not our elected officials or journalists believe it, that deep distrust of our democratic processes will not magically disappear. It should concern us all. And it poses an ongoing threat to the legitimacy of any subsequent administrations. \"Ideally, the courts would have heard evidence and resolved these claims of serious election fraud. Twice, the Supreme Court had the opportunity to do so; twice, the Court declined. \"On January 6, it is incumbent on Congress to vote on whether to certify the 2020 election results. That vote is the lone constitutional power remaining to consider and force resolution of the multiple allegations of serious voter fraud.",
+      "note": "More of the same source: Same joint statement, same date; further reasoning for the objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.094Z",
         "method": "webfetch"
       }
     }
@@ -1313,6 +1333,32 @@
       "found": 7,
       "at": "2026-12-22T23:50:45.264Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ted Cruz January 2 2021 statement objecting electoral votes Arizona reason electoral commission",
+        "search: Ted Cruz Senate floor speech January 6 2021 Electoral Commission",
+        "search: cruz.senate.gov statement Electoral Commission January 2021",
+        "opened: https://www.texastribune.org/2021/01/02/ted-cruz-joe-biden/",
+        "opened: https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+        "opened: https://www.cruz.senate.gov/newsroom/press-releases/sen-cruz-issues-statement-on-electoral-college-certification-process-calls-for-peaceful-and-orderly-transition-of-power",
+        "opened: https://www.texastribune.org/2022/10/24/ted-cruz-2020-election-january-6/",
+        "opened: https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS18-2.htm (first 100000 characters; his own speech not found there)",
+        "blocked/timeout: https://www.npr.org/sections/congress-electoral-college-tally-live-updates/2021/01/06/954014749/citing-history-sen-cruz-wants-a-panel-to-probe-elections",
+        "search: Ted Cruz Biden won 2020 election legitimately interview podcast",
+        "opened: https://abc7.com/post/ted-cruz-dc-riots-did-cause-interview-riot/9445093/ (reporter paraphrase only, no direct quotes)",
+        "opened: https://www.texastribune.org/2020/12/14/texas-electoral-college/",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 8,
+      "at": "2026-12-23T03:26:29.094Z",
+      "by": "source-collector"
     }
   ]
 }

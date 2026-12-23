@@ -2044,8 +2044,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
         "method": "webfetch"
       }
     },
@@ -2064,8 +2064,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
         "method": "webfetch"
       }
     },
@@ -2084,8 +2084,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
         "method": "webfetch"
       }
     },
@@ -2106,8 +2106,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
         "method": "webfetch"
       }
     },
@@ -2128,8 +2128,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
         "method": "webfetch"
       }
     },
@@ -2150,8 +2150,68 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "944340deeb4372321a65931c158bf6a32875e299b69ee21ec3fcabf4dc69ea1a",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/?p=567597",
+      "date": "2021-08-12",
+      "date_precision": "day",
+      "passage": "“There’s certain cities with problems, but don’t kid yourself into believing that’s why we lost. It’s not. It’s not,” Crenshaw said.",
+      "note": "More of the same source: Crenshaw to a heckler at a fundraiser, as quoted by The Hill. Also: 'There's certain cities with problems, but don't kid yourself into believing that's why we lost.' and 'Is there a lot of voter fraud? Yeah, there probably is.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6e036c6aab613bafd2cfa37900ec3cfbadb38f3cd3399527a68c9bc936318d7f",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/?p=567597",
+      "date": "2021-08-12",
+      "date_precision": "day",
+      "passage": "“It won’t. It won’t,” Crenshaw said dismissively. “And you’ve gotta flip all five states.”",
+      "note": "More of the same source: Crenshaw to a heckler at a fundraiser, as quoted by The Hill. Also: 'There's certain cities with problems, but don't kid yourself into believing that's why we lost.' and 'Is there a lot of voter fraud? Yeah, there probably is.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d1e3c6c498497ee3797a0a582a431ee1cc687fe9da28c05527bc61bb6e26ca9",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/?p=567597",
+      "date": "2021-08-12",
+      "date_precision": "day",
+      "passage": "“This is something you gotta accept. Is there a lot of voter fraud? Yeah, there probably is. Enough that Trump won? No, absolutely not. Absolutely not. Five different states? Hundreds of thousands of votes? You’re kidding yourself,” Crenshaw said.",
+      "note": "More of the same source: Crenshaw to a heckler at a fundraiser, as quoted by The Hill. Also: 'There's certain cities with problems, but don't kid yourself into believing that's why we lost.' and 'Is there a lot of voter fraud? Yeah, there probably is.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.059Z",
         "method": "webfetch"
       }
     }
@@ -2231,6 +2291,27 @@
       "found": 6,
       "at": "2026-12-22T23:50:45.261Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dan Crenshaw \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dan Crenshaw January 6 2021 electoral votes statement why voted certify",
+        "opened: https://www.texastribune.org/2022/11/04/dan-crenshaw-election-deniers",
+        "opened: https://digital-release.thehill.com/?p=567597",
+        "opened: https://crenshaw.house.gov/2021/1/crenshaw-in-wsj-the-rioters-and-those-challenging-the-electoral-count-misunderstand-how-america-elects-presidents",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run separately: interview/debate query",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 9,
+      "at": "2026-12-23T03:26:29.059Z",
+      "by": "source-collector"
     }
   ]
 }

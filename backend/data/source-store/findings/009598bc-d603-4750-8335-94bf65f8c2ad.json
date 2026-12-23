@@ -44,6 +44,58 @@
         "fetched_at": "2026-11-04T14:14:55.232Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a4c0af116e26ed67e25751f9372d5d23efa12f60e87f7a9f68c073285966d84f",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB462&year=2025&code=R&style=new",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-462-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-12-09, sponsor list on file",
+      "note": "prime sponsor of MO-HB-462-2025 (introduced 2024-12-09, sponsor list on file): HB 462 (2025 Missouri Regular Session): Requires schools to adopt school policies governing materials that are obscene or harmful to minors.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:12.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-HB462-2025",
+          "sha256": "4198492a62f09a54cd2e512d8460c41c8e10214e8623d0a1ca8484cce3c27b5f"
+        }
+      }
+    },
+    {
+      "id": "47ff9240c9fd785519a8f12773772b07ea345ca14093616981d2b9eb40328af4",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB2374&year=2024&code=R&style=new",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2374-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-10, sponsor list on file",
+      "note": "prime sponsor of MO-HB-2374-2024 (introduced 2024-01-10, sponsor list on file): HB 2374 (2024 Missouri Regular Session): Requires schools to adopt school policies governing materials that are obscene or harmful to minors.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:58.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-HB2374-2024",
+          "sha256": "df46612dcea452e91d104fd7d0fe4a0681b53a851483f32c5cbf5553d85fbdb7"
+        }
+      }
     }
   ],
   "searches": [

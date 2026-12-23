@@ -2384,8 +2384,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
         "method": "webfetch"
       }
     },
@@ -2404,8 +2404,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
         "method": "webfetch"
       }
     },
@@ -2424,8 +2424,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
         "method": "webfetch"
       }
     },
@@ -2446,8 +2446,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e2219b5066a3649f4bb3a240dd3e2d9a8b1680ae1d60955742eed86c34f49f43",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2020/12/24/lauren-boebert-says-she-will-join-republican-challenge-of-electoral-college-results/",
+      "date": "2020-12-24",
+      "date_precision": "day",
+      "passage": "“Ensuring the integrity of elections that take place in America is essential to our Republic,” Boebert said in a statement. “Several states removed voter safeguards during the 2020 elections that violated provisions in their respective state constitutions and the United States Constitution. “As a Representative sworn to defend the U.S. Constitution, it is my responsibility to object to the Electoral College results that were recorded under these circumstances. The American people deserve secure and fair elections. Unfortunately, the 2020 election was neither of those things. I will be voicing my objection on January 6th.”",
+      "note": "More of the same source: Boebert's own statement announcing she will object to electoral votes on January 6; 'those things' = 'secure and fair elections' (the article quotes 'The American people deserve secure and fair elections.'). Published by Colorado Politics. She also said it was her responsibility 'to object to the Electoral College results that were recorded under these circumstances.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.072Z",
         "method": "webfetch"
       }
     }
@@ -2472,6 +2492,26 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.215Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lauren Boebert January 6 2021 electoral votes statement objection",
+        "search: Lauren Boebert \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://boebert.house.gov/media/press-releases/rep-boebert-responds-rep-jayapals-baseless-and-partisan-complaint",
+        "opened: https://www.coloradopolitics.com/2021/01/06/electoral-college-vote-lauren-boebert-argues-against-counting-arizonas-votes-in-bid-to-overturn-bidens-win/",
+        "opened: https://www.coloradopolitics.com/2020/12/24/lauren-boebert-says-she-will-join-republican-challenge-of-electoral-college-results/",
+        "search: Lauren Boebert Biden legitimately won asked answer",
+        "opened: https://www.coloradopols.com/?p=156475",
+        "opened: https://truthout.org/articles/boebert-demands-blocking-of-dems-from-committee-for-being-conspiracy-theorists/"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.072Z",
+      "by": "source-collector"
     }
   ]
 }

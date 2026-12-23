@@ -2152,8 +2152,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
         "method": "webfetch"
       }
     },
@@ -2172,8 +2172,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5927c2ec7300213b4d798085ed624a92e98a0d23fa700f4f58e948a3b6807b54",
+      "kind": "own-words",
+      "url": "https://garamendi.house.gov/?p=1615",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“An armed mob, emboldened by the sitting President who continues to lie about the results of a lawful election, launched a violent insurrection at the Capitol with the intent of stopping the election of Joe Biden and Kamala Harris as President and Vice President.",
+      "note": "More of the same source: His House statement on the Capitol attack and his vote to certify the 2020 election (the page shows a 2022 date; the title says it covers the vote to certify). The text I could copy exactly says little about the result itself.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cbf132dc774b1788a8dd9ff42d4c178b94cd9304e86265f04c6af2b6e7b81ea1",
+      "kind": "own-words",
+      "url": "https://garamendi.house.gov/?p=1615",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“This blatant attack on our democratic process did not succeed, and when Capitol Police cleared out this violent mob, Members returned to fulfill their obligation to certify the results of a lawful election,” Garamendi continued. “Today’s vote was neither about supporting nor opposing a particular candidate, it was about fulfilling our hallowed responsibility as elected officials to certify the results of a Presidential election and the Electoral College vote. There will be a transfer of power on January 20th, when Joe Biden and Kamala Harris will become President and Vice President of the United States.",
+      "note": "More of the same source: His House statement on the Capitol attack and his vote to certify the 2020 election (the page shows a 2022 date; the title says it covers the vote to certify). The text I could copy exactly says little about the result itself.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
         "method": "webfetch"
       }
     }
@@ -2267,6 +2307,24 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.211Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Garamendi January 6 2021 electoral votes statement objection",
+        "search: John Garamendi \"2020 election\" Biden won OR stolen OR fraud",
+        "(not run: the 'interview OR debate' search, for lack of time)",
+        "blocked/404: https://garamendi.house.gov/media/press-releases/rep-garamendi-s-statement-insurrection-us-capitol-and-vote-certify-2020",
+        "opened: https://garamendi.house.gov/?p=1615",
+        "opened: https://garamendi.house.gov/?p=1701"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.097Z",
+      "by": "source-collector"
     }
   ]
 }

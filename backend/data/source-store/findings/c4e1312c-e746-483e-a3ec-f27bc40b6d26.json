@@ -1904,6 +1904,77 @@
         "fetched_at": "2026-11-13T20:46:36.351Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f66d47154beb626a312ab82d3cbfcb25ac5b92b82649e9bf24619575c7b6bc08",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "nay",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: nay (tally 61–37); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
+      "id": "e80ee95dae1743ea58163061e8c1fab5481fc5f9260e83595c69f55f57b3ff47",
+      "kind": "own-words",
+      "url": "https://paulharris.src.wastateleg.org/rep-harris-speaks-against-a-bill-aimed-at-severely-limiting-the-use-of-natural-gas-in-washington/",
+      "date": "2023-03-09",
+      "date_precision": "day",
+      "passage": "Rep. Paul Harris, R-Vancouver, opposes a bill on the House floor that takes aim at the natural gas industry. the bill is expensive, poorly thought out, and it would delay new construction and design.",
+      "note": "A post from his own office summarising his House floor speech against a bill limiting natural gas use in buildings. It is the office's wording, not a verbatim quote, and is about gas use, not drilling or mining.",
+      "subjects": [
+        "natural gas use limits",
+        "opposes limits on natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:30:46.812Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "48d0ac16ba33d62a33a50b263e9bec1f7c4b1569e95a400bd93ca59b20cf9583",
+      "kind": "own-words",
+      "url": "https://columbian.com/news/2013/jul/24/state-representatives-tout-coal-exports-during-pre",
+      "date": "2013-07-24",
+      "date_precision": "day",
+      "passage": "During the press conference, Rep. Harris said there is no perfect energy source and that fossil fuels undergird the U.S. economy, with 68 percent of all the country's electricity coming from coal, natural gas and petroleum.",
+      "note": "The Columbian's report, in its own paraphrase rather than a direct quote, of his remarks at a Vancouver press conference backing proposed coal export terminals. He spoke of fossil fuels as basic to the economy and of the terminals as bringing jobs and trade. It concerns coal exports, not mining itself.",
+      "subjects": [
+        "coal export terminals",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:30:46.812Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1930,6 +2001,36 @@
       ],
       "found": 3,
       "at": "2026-11-13T20:46:36.351Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil gas coal production",
+        "no new drilling permits or leases",
+        "limits on drilling and mining",
+        "more drilling or mining",
+        "opening closed public land or waters",
+        "coal export terminals",
+        "natural gas use limits",
+        "carbon market",
+        "all of the above energy"
+      ],
+      "places": [
+        "search 1 (name + oil gas drilling): returned only unrelated people and well databases, nothing on this person",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): returned general Washington offshore drilling stories, nothing naming this person",
+        "search 3 (fracking or coal mining): returned his Senate caucus pages and the legislature member page; nothing on fracking or coal mining",
+        "search 4 (energy issues): returned an editorial endorsing him that mentions natural gas, plus his caucus pages; nothing on drilling or mining",
+        "search 5 (fossil fuels, natural gas, coal mine statement): found a 2013 news story on a coal export terminal press event and his 2023 natural gas floor-speech post",
+        "search 6 (official site, drilling oil gas energy): no drilling or mining page; returned natural gas and carbon market posts",
+        "On the Record (0 appearances, no meetings found)",
+        "the Senate caucus member site (https://paulharris.src.wastateleg.org/): read the natural gas post and member page; nothing on drilling or mining",
+        "blocked: https://ballotpedia.org/Paul_Harris (empty page returned)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:30:46.812Z",
       "by": "source-collector"
     }
   ]

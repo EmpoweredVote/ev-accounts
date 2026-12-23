@@ -1,6 +1,48 @@
 {
   "politician_id": "a40d272c-1577-4764-a4ea-b235fabbedc4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4de852d8f98bdf628a74a7ce84a53cb004a789cf10d26fad6dbab1907aade14c",
+      "kind": "own-words",
+      "url": "https://www.shepardforsenate.com/issues/conservation",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Climate change is real, and we must continue to lead in reducing greenhouse gas emissions, as voters have mandated. I support sustainable energy and conservation policies that create jobs, reduce utility costs, and protect our way of life — without loading extra costs on families.",
+      "note": "Campaign issues page on conservation. Says nothing about drilling or mining for oil, gas or coal; speaks of reducing emissions and supporting sustainable energy. Page is undated; 2026 campaign year.",
+      "subjects": [
+        "moving to clean energy",
+        "emissions reduction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:44.093Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ae6da4d3bc8a6f394646d09dd5c95ccae9e49dea85f506e505f8ece8ffbe0643",
+      "kind": "own-words",
+      "url": "https://www.cascadiadaily.com/2026/jul/19/affordability-is-top-of-mind-for-42nd-district-senate-candidates/",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "I’m going to be asking just a lot of questions about how the state can look to revenue-positive opportunities with growing our business community,” Shepard said, citing clean energy as one example.",
+      "note": "Quoted in Cascadia Daily News. He names clean energy as one source of state revenue and business growth. Nothing on drilling or mining.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:44.093Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +70,37 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:44:33.278Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "climate and emissions",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing"
+      ],
+      "places": [
+        "status: on the 2026 general-election ballot for the 42nd District state Senate seat (confirmed by https://www.cascadiadaily.com/2026/jul/19/affordability-is-top-of-mind-for-42nd-district-senate-candidates/ and the Nov. 5, 2026 results story https://www.cascadiadaily.com/2026/nov/05/analysis-swing-district-picks-a-side-and-sticks-with-it-other-races-follow-suit/)",
+        "On the Record: 0 appearances, 0 sources",
+        "search 1 (name + oil gas drilling): returned only unrelated well-operator and industry pages, nothing about this person",
+        "search 2 (name + offshore drilling OR oil and gas leasing, Washington): returned only general offshore-leasing coverage, nothing naming this person",
+        "search 3 (name + fracking OR coal mining): returned only unrelated fracking and coal articles, nothing naming this person",
+        "search 4 (name + energy issues): found candidate guides and the campaign site; no drilling or mining statement",
+        "search 5 (name + fossil fuels OR natural gas OR coal mine statement, Washington): returned only agency and other officials' pages, nothing naming this person",
+        "search 6 (site search of the campaign site for drilling oil gas energy): no pages from the campaign site indexed; fetched the campaign site home page, issues page and conservation issue page directly instead; no drilling or mining text",
+        "sponsor list: covered by bulk bill data",
+        "Cascadia Daily News July 2026 candidate story: read; one clean-energy remark, nothing on drilling or mining",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/washington-state-senate-district-42-2026-primary/ (bot check page)",
+        "Ballotpedia and ontheissues.org: not fetched; searches surfaced no page for this person",
+        "no office held that touches drilling or mining leasing (port commissioner; state Senate winner not yet seated)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:58:44.093Z",
       "by": "source-collector"
     }
   ]

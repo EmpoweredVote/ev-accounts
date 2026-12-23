@@ -77,6 +77,34 @@
       "found": 0,
       "at": "2026-11-24T16:20:23.459Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "fracking",
+        "coal mining",
+        "offshore drilling and leasing",
+        "fossil fuels",
+        "energy issues"
+      ],
+      "places": [
+        "status: confirmed as the winning candidate for Utah State Board of Education District 14 in the Nov 2026 general election, per https://www.sltrib.com/news/politics/2026/11/03/utah-2026-election-results-utah/ ; a state school board seat does not touch drilling or mining, so searches 1 and 4 would have been enough",
+        "On the Record: 0 meetings",
+        "search 1 (name + oil gas drilling): returned only her election listings and general Utah drilling stories; nothing by her on the subject",
+        "search 2 (name + offshore drilling OR oil and gas leasing Utah): returned only federal lease-sale notices; nothing naming her",
+        "search 3 (name + fracking OR coal mining): nothing naming her",
+        "search 4 (name + energy issues Utah): nothing naming her",
+        "search 5 (name + fossil fuels OR natural gas OR coal mine statement Utah): nothing naming her",
+        "search 6 (her campaign site only): the search engine returned nothing from the site; I fetched https://www.linda4stateschoolboard.com directly and its page has no words on drilling, oil, gas, coal, mining or energy",
+        "https://ivoterguide.com/candidate/80649/race/25429/election/1383: every questionnaire item unanswered; nothing on the subject",
+        "Ballotpedia: https://ballotpedia.org/Utah_State_Board_of_Education_election,_2026 returned an empty page (blocked); the search summary of her Ballotpedia page shows no survey answers",
+        "sponsor list: covered by bulk bill data (she holds no legislative office)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:49:25.744Z",
+      "by": "source-collector"
     }
   ]
 }

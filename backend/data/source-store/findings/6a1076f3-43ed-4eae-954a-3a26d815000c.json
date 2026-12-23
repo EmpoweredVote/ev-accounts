@@ -113,6 +113,35 @@
       "found": 4,
       "at": "2026-11-13T20:50:28.608Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy production",
+        "carbon taxes"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file",
+        "search 1 (name + oil gas drilling): returned only unrelated pages (a Texas well lease for a different Bingle, industry news); nothing on this person",
+        "search 2 (name + offshore drilling or oil and gas leasing, Washington): nothing about this person; general offshore leasing news only",
+        "search 3 (name + fracking or coal mining): nothing about this person",
+        "search 4 (name + energy issues): nothing about this person",
+        "search 5 (name + fossil fuels, natural gas, coal mine, Washington): nothing about this person",
+        "search 6 (site search of the campaign site for drilling oil gas energy): no pages from the site returned",
+        "https://jonathanbingle.com (campaign site, read): issue list covers crime, homelessness, affordability, taxes, education, transportation, veterans; affordability blurb names carbon taxes and mandates as cost drivers but says nothing on drilling or mining; full issue pages not reachable (the /issues path is a 404)",
+        "https://www.spokesman.com/elections/2026/washington-primary-election-aug-4/candidates/jonathan-bingle/ (read): confirms House Pos. 2, Legislative District 6 candidate who finished first in the Aug. 4 2026 primary and so advanced to the general; no statements on drilling or energy",
+        "Ballotpedia: page fetch came back empty; nothing on the subject found by curl",
+        "ivoterguide: nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:58:31.492Z",
+      "by": "source-collector"
     }
   ]
 }

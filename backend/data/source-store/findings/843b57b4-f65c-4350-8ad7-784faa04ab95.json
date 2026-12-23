@@ -1,6 +1,27 @@
 {
   "politician_id": "843b57b4-f65c-4350-8ad7-784faa04ab95",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a60b2d6fd53b30a9d56eeddfa222c3e2d7de403bf810ec1e4b27af78cc7eb2bd",
+      "kind": "own-words",
+      "url": "https://www.electivawilliams.com/priorities",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Legislative priorities include addressing property taxes for retired individuals, addressing the supply of starter homes, and lowering electricity costs by supporting innovative energy supplies.",
+      "note": "Campaign priorities page. Mentions energy supply only as a way to lower electricity costs; says nothing about drilling or mining for oil, gas or coal. Saved only because nothing closer exists. Page date not shown.",
+      "subjects": [
+        "energy supply and electricity costs (nothing on drilling or mining)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:26:56.053Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -53,6 +74,35 @@
       ],
       "found": 0,
       "at": "2026-11-23T21:48:25.332Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new leases and permits",
+        "electricity costs and energy supply",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): returned voter-guide pages and a news story on her House District 42 race; nothing on drilling",
+        "search 2 (offshore drilling / oil and gas leasing Utah): only federal land-office lease pages; nothing naming her",
+        "search 3 (fracking OR coal mining): nothing naming her",
+        "search 4 (energy issues): nothing naming her; a voter-guide page listed her energy line, fetched from the guide's own page",
+        "search 5 (fossil fuels / natural gas / coal mine statement Utah): nothing naming her",
+        "search 6 (site search of her campaign site): returned nothing from her site; read her campaign site priorities page directly instead: no drilling or mining text",
+        "campaign site https://www.electivawilliams.com/priorities read in full",
+        "news story https://www.sltrib.com/news/politics/2026/10/12/clint-okerlund-faces-iva-williams/ : confirms she is the challenger in House District 42 on the Nov. 3 ballot; nothing on energy production",
+        "https://www.ballotready.org/people/iva-williams: read; no oil, gas or coal",
+        "blocked: https://bluevoterguide.org/UT/candidate_Iva_Williams/721847",
+        "sponsor list: covered by bulk bill data; she holds no office that touches the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:26:56.053Z",
       "by": "source-collector"
     }
   ]

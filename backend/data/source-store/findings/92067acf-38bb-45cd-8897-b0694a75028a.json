@@ -201,6 +201,38 @@
       "found": 0,
       "at": "2026-10-30T23:44:49.132Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "new drilling permits",
+        "lease sales",
+        "fossil fuels",
+        "natural gas",
+        "energy issues",
+        "clean energy",
+        "utility bills"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 sources)",
+        "search 1 'Leslie Mehta' oil gas drilling: nothing on the subject (only general Virginia drilling pages, none naming her)",
+        "search 2 'Leslie Mehta' offshore drilling / oil and gas leasing Virginia: nothing on the subject (older general offshore-drilling stories, none naming her)",
+        "search 3 'Leslie Mehta' fracking OR coal mining: nothing on the subject",
+        "search 4 'Leslie Mehta' energy issues: found only her office listing for House District 73 (took office January 2026) and a campaign-focused interview; no energy statement",
+        "search 5 'Leslie Mehta' fossil fuels OR natural gas OR coal mine statement Virginia: nothing on the subject",
+        "search 6 official/campaign site (https://lesliemehta.com) drilling oil gas energy: home page and issues page returned nothing on the subject; the site's own search for 'energy' returned 0 results",
+        "https://www.vpm.org/generalassembly/2026-01-05/leslie-mehta-house-of-delegates-hd73-earley-chesterfield-county-affordability: interview read; covers drug prices, health care, taxes, housing, minimum wage; nothing on energy or drilling",
+        "blocked: https://ballotpedia.org/Leslie_Mehta (fetch returned empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:53:56.129Z",
+      "by": "source-collector"
     }
   ]
 }

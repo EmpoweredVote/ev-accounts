@@ -88,6 +88,109 @@
           "sha256": "fbb47c123b27eae84175225b3f36034532cd7be496f4a56cb8ff2c6f3c7bbe41"
         }
       }
+    },
+    {
+      "id": "249ceefacfcbeb738d61e2d0794925264b747fd2f4d027b0f8e684b9fabb8666",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/kilgore-va-house-gop-members-092554793.html",
+      "date": "2025-06-12",
+      "date_precision": "day",
+      "passage": "You don’t solve an energy shortage by asking people to get used to less. You solve it by building more power,",
+      "note": "Line from a letter to the governor's energy plan signed by eleven House members including her; the news story (a Virginia Mercury story syndicated on Yahoo) names her as a signer. The story also says the letter favours speeding up permitting for all energy sources, not just renewable ones. It does not mention drilling or mining for oil, gas or coal; saved as the closest item.",
+      "subjects": [
+        "more energy production",
+        "faster permits for all energy sources",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:17.521Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "yea",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: yea (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "0990c70ae2b126d596bccc210d2d97d564309bfdd4aec7d8044537b287717686",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?221+sum+SB275",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-275-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-11, sponsor list on file",
+      "note": "co sponsor of VA-SB-275-2022 (introduced 2022-01-11, sponsor list on file): SB 275 (2022 Virginia Regular Session): Public school libraries; printed and audiovisual materials, selection, evaluation, checkout, etc.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Prefiled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:09.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-SB275-2022",
+          "sha256": "b34dc2f4a9cef643240a76343b2ab17d1a6493d634cc0ab7d73d929d71caffc3"
+        }
+      }
+    },
+    {
+      "id": "34ccf91c8472b7dd8753ba913315b8f8bf1066a7c152a2a58ad61899819fc8eb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of VA-HB-1379-2023 (introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor): HB 1379 (2023 Virginia Regular Session): Public elementary and secondary school libraries; catalog of printed and audiovisual materials, etc.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
     }
   ],
   "searches": [
@@ -139,6 +242,35 @@
       ],
       "found": 0,
       "at": "2026-10-30T22:27:30.062Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "energy production",
+        "all of the above energy",
+        "faster energy permits",
+        "oil and gas drilling",
+        "offshore drilling",
+        "coal mining",
+        "fracking"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject; results were other people and companies named Tata",
+        "search 2 offshore drilling or leasing Virginia: nothing on the subject; general Virginia offshore-drilling coverage that does not name her",
+        "search 3 fracking or coal mining: nothing on the subject; results do not name her",
+        "search 4 energy issues: nothing on the subject; results were about an Indian energy company",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing naming her; general Virginia advocacy pages",
+        "search 6 official site: no own campaign or issue page found by search; the House clerk contact page only lists her as District 99 delegate; not reviewed: https://house.vga.virginia.gov/contact/H0345/new",
+        "extra search on her name, House of Delegates and energy found one news story quoting a joint House letter she signed (fetched with curl)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Anne_Ferrell_Tata (fetch returned an empty page)",
+        "Virginia Mercury story of 2025-06-12 via https://www.yahoo.com/news/kilgore-va-house-gop-members-092554793.html: names her as a signer of a House letter on energy"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:51:17.521Z",
       "by": "source-collector"
     }
   ]

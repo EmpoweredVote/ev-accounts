@@ -149,6 +149,28 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "5e17cabad894ec3de7b8e00807e1e9fe3ff546f49515f8b9f50d017852b7c62e",
+      "kind": "own-words",
+      "url": "https://www.pencefordelegate.com/",
+      "date": "2025-09-17",
+      "date_precision": "day",
+      "passage": "Relying on renewables for power generation will raise electricity prices and stifle our economy. I will support energy policies that ensure Virginians always have reliable and affordable energy.",
+      "note": "Campaign site energy section for the 2025 House District 33 race. Says nothing directly about drilling or mining; it is about renewable power and reliable, affordable energy. Date is when a voter guide noted the page content; the page itself is undated.",
+      "subjects": [
+        "moving to clean energy",
+        "reliable and affordable energy",
+        "nothing closer on drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:08.508Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -193,6 +215,36 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "energy policy",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Justin Pence\" oil gas drilling: returned only other people named Pence; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore news, nothing naming him",
+        "search 3 fracking or coal mining: nothing naming him",
+        "search 4 energy issues: returned his Ballotpedia, House member page, campaign finance and voter-guide pages; led to the campaign site energy line",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing naming him",
+        "search 6 site search of the campaign site for drilling, oil, gas, energy: nothing indexed from that site; read the campaign site home page directly instead",
+        "campaign site https://www.pencefordelegate.com/ read: one energy line, about renewables and reliable energy",
+        "Ballotpedia https://ballotpedia.org/Justin_Pence: fetch returned an empty page; search results confirm he won the November 2025 District 33 general election",
+        "https://house.vga.virginia.gov/members/H0398: member page, no issue statements on the subject",
+        "iVoterGuide candidate page: did not answer the fracking question",
+        "Branch voter guide page: energy summary matches the campaign site",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:53:08.508Z",
+      "by": "source-collector"
     }
   ]
 }

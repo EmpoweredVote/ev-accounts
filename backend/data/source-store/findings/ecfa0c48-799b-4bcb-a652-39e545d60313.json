@@ -376,6 +376,87 @@
           "sha256": "f3383faa3b85b22922b268ff733c78969bf7745386e967a71e6a9f02136f1fc2"
         }
       }
+    },
+    {
+      "id": "b74c928d7833fc89acdda79f5993e903c73dd73b3bcebe80ca36dcbb372f84c7",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2022-03-25",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-226-2021",
+      "act": "yea",
+      "motion": "Passage: House Vote #772",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "GA House, Passage: House Vote #772, 2022-03-25: yea (tally 97–61); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:02.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/GA-SB226-2021",
+          "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
+        }
+      }
+    },
+    {
+      "id": "591c96961a8093769e3b496762fe1bd3d47a540ab92e882796ad8fc27b220d57",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1041-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2020-02-26, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of GA-HB-1041-2020 (introduced 2020-02-26, sponsor list on file, which does not name a lead sponsor): HB 1041 (2019-2020 Georgia Regular Session): Crimes and offenses; provisions of Code Section 16-12-103 shall be applicable to libraries operated by schools; provide.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (LC 41 2387/a); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/GA-HB-1041-2020.txt",
+          "sha256": "4b7a08e4189bbecaa26bb0e53e14a8abb33cc7b9486018e1b4b8c63ce2d01bdb"
+        }
+      }
+    },
+    {
+      "id": "acbc70e7aa477a16fd7f8f3b177cc826643505b3915e5ccc03c6bbf4ba07f3ce",
+      "kind": "record",
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-516-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2021-02-17, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of GA-HB-516-2021 (introduced 2021-02-17, sponsor list on file, which does not name a lead sponsor): HB 516 (2021-2022 Georgia Regular Session): Crimes and offenses; sale or distribution of harmful materials to minors; provisions.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (LC 41 2889/a); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/GA-HB-516-2021.txt",
+          "sha256": "90c182ed9bd280acb624f2009ebb844e2df54ebfa24337ea00a67163d7314c29"
+        }
+      }
     }
   ],
   "searches": [

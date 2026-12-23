@@ -474,6 +474,49 @@
           "sha256": "e430ebeaaa373b39f30fe5ea9dfb0e58c258c92dd8c149f23b777bc8630e1644"
         }
       }
+    },
+    {
+      "id": "05f7098442616a57521041d0b0bcf7b647d0ba6fc7ff94f83096a239cb708e18",
+      "kind": "own-words",
+      "url": "https://gray.house.gov/media/press-releases/reps-gray-and-kim-introduce-bipartisan-bill-secure-reliable-clean-energy-and",
+      "date": "2025-09-26",
+      "date_precision": "day",
+      "passage": "The bipartisan HEATS Act would lower energy costs for Valley families and move our country toward energy independence by unleashing geothermal production.",
+      "note": "Statement in his name on his bill with a House colleague to exempt geothermal activity on state and private land from federal drilling permits. It is about geothermal, not oil, gas or coal; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "faster drilling permits (geothermal only)",
+        "energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:13.961Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "49ae157282362bda0e017c41de51fe01e26071bf03d628b50c4e038ac11f2709",
+      "kind": "own-words",
+      "url": "https://gray.house.gov/media/press-releases/gray-issues-statement-federal-permitting-reform-agreement",
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "passage": "Streamlining regulations and cutting through red tape allows America to remain competitive in infrastructure and energy reliability on the global scale.",
+      "note": "Statement in his name welcoming a Senate permitting reform deal covering NEPA, the Clean Water Act and the Endangered Species Act. It does not mention oil, gas or coal; saved only as a general energy-permitting sentence.",
+      "subjects": [
+        "faster permits for energy projects (general)",
+        "energy reliability"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:13.961Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -501,6 +544,40 @@
       ],
       "found": 1,
       "at": "2026-10-30T14:59:55.107Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "public lands leasing",
+        "fracking",
+        "coal mining",
+        "drilling permits",
+        "lease sales",
+        "Arctic refuge",
+        "permitting speed for energy projects",
+        "all of the above energy",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 '\"Adam Gray\" oil gas drilling': only unrelated oil-company and well pages, nothing about this person",
+        "search 2 '\"Adam Gray\" offshore drilling OR \"public lands\" leasing': general offshore leasing news, nothing naming this person",
+        "search 3 '\"Adam Gray\" fracking OR coal mining': unrelated fracking and coal articles, nothing about this person",
+        "search 4 '\"Adam Gray\" energy issues': led to his official natural resources issue page, press releases and a lead page on the state-legislature record",
+        "search 5 '\"Adam Gray\" statement drilling permits OR lease sale OR Arctic refuge': other members' statements only, nothing by this person",
+        "search 6 official site query: search tool ignored the site filter and returned other members' pages; read https://gray.house.gov pages directly instead (natural resources issues list, in-the-news list, press releases); no statement on oil, gas or coal drilling or mining found",
+        "official site: https://gray.house.gov/issues/natural-resources, https://gray.house.gov/media/in-the-news, press releases on the geothermal bill, permitting reform and Yosemite read; blocked: https://gray.house.gov/issues/energy (403)",
+        "extra search on offshore drilling off California: results named other California members, none named this person",
+        "blocked: https://ballotpedia.org/Adam_Gray (empty page returned)",
+        "blocked: https://www.congress.gov/bill/119th-congress/house-bill/7329 (403)",
+        "blocked: https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201320140SB4 and legiscan (bot check); ontheissues.org page lists 2013 state fracking-study bill SB 4 yes vote as a lead only, not cited because the original could not be reached"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:41:13.961Z",
       "by": "source-collector"
     },
     {

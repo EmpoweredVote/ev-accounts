@@ -750,8 +750,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.086Z",
         "method": "webfetch"
       }
     },
@@ -770,8 +770,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.086Z",
         "method": "webfetch"
       }
     },
@@ -792,8 +792,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.086Z",
         "method": "webfetch"
       }
     },
@@ -812,8 +812,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.086Z",
         "method": "webfetch"
       }
     },
@@ -832,8 +832,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.086Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a85d6de25aae7566c0e82a7a3b33c24426ca658e39f5e7ebbfd35ec7926bcf28",
+      "kind": "own-words",
+      "url": "https://www.hawley.senate.gov/sen-hawley-will-object-during-electoral-college-certification-process-jan-6",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "But now those of us concerned about the integrity of this election are entitled to do the same. “I cannot vote to certify the electoral college results on January 6 without raising the fact that some states, particularly Pennsylvania, failed to follow their own state election laws. And I cannot vote to certify without pointing out the unprecedented effort of mega corporations, including Facebook and Twitter, to interfere in this election, in support of Joe Biden. At the very least, Congress should investigate allegations of voter fraud and adopt measures to secure the integrity of our elections. But Congress has so far failed to act. “For these reasons, I will follow the same practice Democrat members of Congress have in years past and object during the certification process on January 6 to raise these critical issues.”",
+      "note": "More of the same source: Same press release: he calls for investigation of fraud allegations. It does not say who won or that fraud changed the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.086Z",
         "method": "webfetch"
       }
     }
@@ -927,6 +947,28 @@
       "found": 5,
       "at": "2026-12-22T23:50:45.229Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Hawley \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Josh Hawley January 6 2021 electoral votes statement objection",
+        "search: Josh Hawley Biden won 2020 election legitimately interview",
+        "opened: https://www.hawley.senate.gov/sen-hawley-will-object-during-electoral-college-certification-process-jan-6",
+        "opened: https://digital-release.thehill.com/homenews/senate/536311-hawley-denies-trying-to-overturn-election-results/amp",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00002.htm",
+        "blocked: https://www.mediaite.com/politics/dont-try-to-censor-cancel-and-silence-me-here-josh-hawley-clashes-with-washington-post-reporter-on-2020-election-objection",
+        "timeout: https://www.npr.org/sections/trump-impeachment-effort-live-updates/2021/01/13/956497657/hawley-defends-decision-to-object-to-electoral-votes",
+        "search: Josh Hawley Biden won 2020 election legitimate interview",
+        "opened: https://www.yahoo.com/news/josh-hawley-dodges-during-fox-140333446.html"
+      ],
+      "found": 6,
+      "at": "2026-12-23T03:26:29.086Z",
+      "by": "source-collector"
     }
   ]
 }

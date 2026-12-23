@@ -1608,8 +1608,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.042Z",
         "method": "webfetch"
       }
     },
@@ -1628,8 +1628,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.042Z",
         "method": "webfetch"
       }
     },
@@ -1650,8 +1650,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.269Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.042Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ae7661d13c496156a30c268ee2367434d1f9b5a22250f5c18aeb6dd6ecc84fe",
+      "kind": "own-words",
+      "url": "https://wagner.house.gov/media-center/press-releases/wagner-statement-electoral-college-certification-vote",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "It is time for Congress to count the electoral votes from each State and fulfill our Constitutional duty.\"I cannot and will not unconstitutionally insert Congress into the Presidential election in this manner.",
+      "note": "More of the same source: Same release; her warning about Congress changing the outcome. A search summary hinted at a conflicting Missouri Independent report that I could not open (blocked), so how she voted on Jan. 6 is not confirmed from a page I opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.042Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c9bad6f3e60270d84038482ab095cd2e6919015e872671aa6f0f0a9c6e0bf12c",
+      "kind": "own-words",
+      "url": "https://wagner.house.gov/media-center/press-releases/wagner-statement-electoral-college-certification-vote",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "\"At this point, all States have certified their election results and electors and alleged irregularities have been taken to State and Federal court over five dozen times and rejected, even by judges appointed by President Trump.\"I even signed on to an amicus brief to the Supreme Court of the United States asking the Justices to examine the election changes made by several States and determine if they went beyond the scope of the Constitution's State legislative requirements. The Supreme Court made a ruling and rejected the merits of our filing in an exceptionally expeditious manner.\"Although some States needlessly injected controversy into this year's election by making last minute ballot changes and casting doubt over the management and integrity of their election process, that controversy must be decided either by the States themselves, or the Supreme Court. Both avenues have been tried, the legal process followed, and with that comes a finality that Congress and our nation must respect. \"While I may not like the outcome of the election, that does not mean I can, nor should I, try to usurp the powers of the individual States of our republic. To allow Congress to alter the decided outcome of the election would irreparably damage our system of government and defy the Constitution. It is for these reasons I will not support any objection to the certification of electoral college results.\"",
+      "note": "More of the same source: Same release; her warning about Congress changing the outcome. A search summary hinted at a conflicting Missouri Independent report that I could not open (blocked), so how she voted on Jan. 6 is not confirmed from a page I opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.042Z",
         "method": "webfetch"
       }
     }
@@ -1674,6 +1714,24 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.269Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ann Wagner \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ann Wagner January 6 2021 electoral votes statement objection",
+        "search: Ann Wagner \"2020 election\" interview OR debate",
+        "opened: https://wagner.house.gov/media-center/press-releases/wagner-statement-electoral-college-certification-vote",
+        "blocked: https://missouriindependent.com/2021/01/06/majority-of-missouri-gop-congressional-delegation-will-object-to-joe-bidens-victory/ (403)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.042Z",
+      "by": "source-collector"
     }
   ]
 }

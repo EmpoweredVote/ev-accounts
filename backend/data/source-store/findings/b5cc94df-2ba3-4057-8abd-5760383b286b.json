@@ -182,6 +182,48 @@
         "fetched_at": "2026-10-31T00:12:31.522Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f0669cc719d2b8597162d006a5493eb4f38992e6b2a8a309e7e3a58197ca40fb",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/green-new-deal-splits-dems-vying-to-take-on-mcconnell/",
+      "date": "2020-06-18",
+      "date_precision": "day",
+      "passage": "The Green New Deal, in short, is a way of putting regulations in place that prevent fossil fuel corporations, these big industries, from exploiting communities like ours in the West End, Appalachia, across Kentucky,",
+      "note": "Quoted by E&E News during his 2020 Senate primary run. He describes the Green New Deal as regulation to keep fossil fuel companies from exploiting communities. It does not say what should happen to drilling or mining itself.",
+      "subjects": [
+        "limits on fossil fuel companies",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:54.962Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b7285d23b99ba10778150343b78493435d9f4d311ba333e55bc573545d401786",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/green-new-deal-splits-dems-vying-to-take-on-mcconnell/",
+      "date": "2020-06-18",
+      "date_precision": "day",
+      "passage": "We’re talking about dealing with environmental injustice and harm by creating sustainable economies,\" he said. \"Those coal miners, their jobs are gone. And there’s nothing else left for them but dollar stores.",
+      "note": "Quoted by E&E News in 2020. He speaks of coal jobs as already gone and of building other economies in coal country; no statement on permits, leases or limits.",
+      "subjects": [
+        "coal communities",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:54.962Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -209,6 +251,38 @@
       ],
       "found": 7,
       "at": "2026-10-31T00:12:31.522Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out coal, oil and gas production",
+        "no new drilling permits or leases",
+        "setbacks and fracking limits",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "moving to clean energy",
+        "coal miners and coal communities",
+        "pipelines",
+        "mine land clean-up"
+      ],
+      "places": [
+        "status note: the brief calls this person a sitting member of Congress, but pages show a Senate nominee and former state representative; won the May 19, 2026 primary (https://www.wvxu.org/2026-05-19/charles-booker-wins-democratic-primary-for-us-senate-in-kentucky-will-face-barr) and was on the November 3 ballot",
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: only well and lease records for other people named Booker; nothing on the subject",
+        "search 2 offshore drilling OR public lands leasing: returned a different Booker (the New Jersey senator); nothing for this person",
+        "search 3 fracking OR coal mining: nothing naming him; general fracking and coal pages",
+        "search 4 energy issues: led to a 2020 news story that quotes him on the Green New Deal and coal (saved), a Dec 2025 launch story (saved), and an OnTheIssues summary (a lead only; its original campaign page https://bookerforkentucky.com could not be reached)",
+        "search 5 statement drilling permits OR lease sale OR Arctic refuge: only statements by other lawmakers on the Arctic refuge sale; nothing from him",
+        "search 6 official site: the campaign site could not be found by search; charlesbooker.org redirects to an unrelated Kentucky coalition site and charlesbooker.com is a composer's site, so neither was used; https://www.charlesbookerforsenate.com/ loaded with no readable text; blocked: https://bookerforkentucky.com/issues (no connection); the archive copy of that page returned 404",
+        "Congress.gov: not applicable, he has never held federal office; his state legislative votes are not on a bill page I could reach (OnTheIssues lists one 2019 state vote on a solar bill, a lead only)",
+        "Ballotpedia: search returned the pages, but the fetch came back empty; blocked: https://ballotpedia.org/Charles_Booker",
+        "news: the Oct 19, 2026 televised debate story (https://www.fox19.com/2026/10/20/barr-booker-clash-prices-surveillance-cameras-mcconnells-legacy/) has no words from him on drilling or mining; the Nov 2022 LPM story has only a third party on his coal views; the debate video itself was not reviewed: not reviewed: debate video",
+        "the Dec 2025 launch story (https://www.wvxu.org/politics/2025-12-04/booker-to-run-for-u-s-senate-in-kentucky-for-3rd-time) only paraphrases him on coal miners' pay, so it was not saved"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:43:54.962Z",
       "by": "source-collector"
     },
     {

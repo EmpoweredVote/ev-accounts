@@ -1443,8 +1443,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
         "method": "webfetch"
       }
     },
@@ -1463,8 +1463,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
         "method": "webfetch"
       }
     },
@@ -1483,8 +1483,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bb1ed23e779fa75831cab56bbe4948f4bb2f5cf73eedf4d1191d366d55f1ddbe",
+      "kind": "own-words",
+      "url": "https://lex18.com/news/covering-kentucky/rep-hal-rogers-stands-by-objection-to-certify-2020-presidental-election-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "\"Uncertainty and a lack of confidence began to grow amongst voters across the country as some states made late changes to the election process, resulting in mounting reports of irregularities and election fraud,\" he said. \"Postponed election audits and legal hearings have also led to valid questions about the integrity of this election that are still unresolved.\"",
+      "note": "More of the same source: Rogers' statement on objecting to electoral votes, quoted by LEX 18 (date not on page; statement issued Jan. 7, 2021 per his office and LPM). Quote is a fragment as returned. Same statement says an objection will not likely change the course of the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a626294e27f096a3be0e100dd19184633d15bbb00733133dfd2cac6e6ba0ee2",
+      "kind": "own-words",
+      "url": "https://lex18.com/news/covering-kentucky/rep-hal-rogers-stands-by-objection-to-certify-2020-presidental-election-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "\"Therefore, on behalf of the people of Kentucky's Fifth Congressional District, I am objecting to electoral votes tied to allegations of election fraud and voting irregularities in the 2020 presidential election,\" he said.",
+      "note": "More of the same source: Rogers' statement on objecting to electoral votes, quoted by LEX 18 (date not on page; statement issued Jan. 7, 2021 per his office and LPM). Quote is a fragment as returned. Same statement says an objection will not likely change the course of the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.056Z",
         "method": "webfetch"
       }
     }
@@ -1509,6 +1549,26 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.224Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Hal Rogers Harold Rogers January 6 2021 electoral votes statement objection",
+        "search: Hal Rogers \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://halrogers.house.gov/2021/1/congressman-rogers-statement-on-electoral-college-vote",
+        "opened: https://lex18.com/news/covering-kentucky/rep-hal-rogers-stands-by-objection-to-certify-2020-presidental-election-results",
+        "opened: https://lpm.org/news/2021-01-07/ky-rep-hal-rogers-objects-to-election-claims-fraud-without-evidence",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (Hal Rogers not in list; only Mike Rogers AL-3, a different person)",
+        "blocked: https://clerk.house.gov/evs/2021/roll010.xml and roll012.xml (HTTP 503)",
+        "search: Hal Rogers statement 2020 election Biden won fair January 6 anniversary"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.056Z",
+      "by": "source-collector"
     }
   ]
 }

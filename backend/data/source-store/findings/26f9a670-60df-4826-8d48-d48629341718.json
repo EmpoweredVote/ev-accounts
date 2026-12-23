@@ -58,6 +58,50 @@
           "sha256": "fbb47c123b27eae84175225b3f36034532cd7be496f4a56cb8ff2c6f3c7bbe41"
         }
       }
+    },
+    {
+      "id": "4c539bc97704f8537c8913ed6030d204402855a7827abfddbfd4eacd4cf661fe",
+      "kind": "own-words",
+      "url": "https://www.virginiascope.com/a-pro-dominion-grassroots-group-has-financial-ties-to-dominion/",
+      "date": "2025-10-08",
+      "date_precision": "month",
+      "passage": "I wholeheartedly support the Virginia Clean Economy Act and its stated policy goals, but as elected and appointed we also have an obligation to ensure Virginians have the energy they need in both the near term and the long term",
+      "note": "Quoted in a Virginia Scope story (a reprint of an Inside Climate News piece) from her remarks at a state air-permit public hearing on the proposed Chesterfield gas-fired peaker power plant. Her remarks are about a gas power plant, not drilling or mining. Date is the month of the hearing; the story is dated 2025-10-24.",
+      "subjects": [
+        "gas power plant",
+        "moving to clean energy",
+        "energy supply",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:51.235Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "38a4a009ae36180b26bbfeee7070a919bedd75e31a7a4b4fcc436ccb42d865c3",
+      "kind": "own-words",
+      "url": "https://www.virginiascope.com/a-pro-dominion-grassroots-group-has-financial-ties-to-dominion/",
+      "date": "2025-10-08",
+      "date_precision": "month",
+      "passage": "We cannot ignore facts. The data is clear: Without additional peaking capacity Virginia runs a real risk of not meeting demand when it matters the most.",
+      "note": "Quoted in the same story, from her remarks at the same hearing, on the need for added gas peaking capacity. Power plant, not drilling or mining.",
+      "subjects": [
+        "gas power plant",
+        "energy supply"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:51.235Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -105,6 +149,38 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "pipelines and export terminals",
+        "moving to clean energy",
+        "gas power plant",
+        "energy supply"
+      ],
+      "places": [
+        "scope: sitting House member for the 80th District, won the November 2025 general election, so still in scope",
+        "search 1 (name + oil gas drilling): nothing on the subject; returned only unrelated companies",
+        "search 2 (name + offshore drilling or oil and gas leasing, Virginia): nothing on the subject; general Virginia offshore drilling pages that do not name her",
+        "search 3 (name + fracking or coal mining): nothing on the subject",
+        "search 4 (name + energy issues): nothing on the subject; unrelated wellness pages",
+        "search 5 (name + fossil fuels, natural gas, coal mine, statement, Virginia): found an advocacy petition and a news story quoting her on the Chesterfield gas power plant",
+        "search 6 (official site / House member page, drilling oil gas energy): the House member page loaded but has nothing on drilling, oil, gas or coal; no campaign site found",
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: page returned empty text to the fetch tool, not reviewed: https://ballotpedia.org/Destiny_LeVere_Bolling",
+        "advocacy petition page (not her words, not saved): https://actionnetwork.org/petitions/tell-delegate-levere-bolling-oppose-the-chesterfield-gas-plant",
+        "news story quoting her on the Chesterfield gas plant: https://www.virginiascope.com/a-pro-dominion-grassroots-group-has-financial-ties-to-dominion/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:51:51.235Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -251,6 +251,32 @@
         "fetched_at": "2026-10-30T23:52:14.826Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e0863d252e5b819b645306d15c1f9cfeaf6c539490de1cf9122dc9eb6399e8ef",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB236",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-236-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2026-01-08, sponsor list on file",
+      "note": "co sponsor of VA-HB-236-2026 (introduced 2026-01-08, sponsor list on file): HB 236 (2026 Virginia Regular Session): Local, regional, and school library material; establishment of model policies.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/VA-HB-236-2026.txt",
+          "sha256": "8b14a323f6548b720d0e6ccdcc2acd9eea31f3dd99ad7f1062475aa40ddb9947"
+        }
+      }
     }
   ],
   "searches": [
@@ -301,6 +327,34 @@
       ],
       "found": 1,
       "at": "2026-10-30T23:52:14.826Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Karen Robins Carnegie\" oil gas drilling: returned only unrelated think-tank pages, nothing on her",
+        "search 2 offshore drilling OR oil and gas leasing Virginia: general Virginia offshore coverage, nothing naming her",
+        "search 3 fracking OR coal mining: nothing about her",
+        "search 4 energy issues: nothing about her (unrelated academics)",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Virginia: general advocacy pages, nothing naming her",
+        "search 6 official site drilling oil gas energy: no campaign or official site found (guessed domain did not resolve); nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "a candidate-profile news story: nothing on the subject (covers traffic, wages, health, schools)",
+        "a public-radio news story (vpm.org): only remarks on data centers and electricity rates, nothing on drilling or mining",
+        "blocked: https://ballotpedia.org/Karen_Robins_Carnegie (empty page returned)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:53:21.037Z",
       "by": "source-collector"
     }
   ]

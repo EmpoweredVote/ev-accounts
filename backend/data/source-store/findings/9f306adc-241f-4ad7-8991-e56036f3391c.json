@@ -1,6 +1,49 @@
 {
   "politician_id": "9f306adc-241f-4ad7-8991-e56036f3391c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b43f07c1688195a8527c11e34510f56513bdb29a58fa37309459b20ade67db70",
+      "kind": "own-words",
+      "url": "https://votekayleekuehn.com",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "As a State Representative, I will support policies that reduce emissions, mitigate the risks of climate change, invest in sustainable practices, and protect our water, forests, and other natural resources.",
+      "note": "Campaign-site policy section on natural resources and climate. Says nothing about drilling or mining for oil, gas or coal; saved only because nothing closer exists. Date is the day the page was read, as the page carries no date.",
+      "subjects": [
+        "moving to clean energy",
+        "reducing emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:06.963Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7bbb78dc91f4ad76c2156a522681335c0be59b70da5ddd067b2b0776b6255284",
+      "kind": "own-words",
+      "url": "https://votekayleekuehn.com",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "We should continue reducing emissions while avoiding leakage by keeping energy-intensive, trade-exposed (EITE) industries and union jobs here under strong environmental standards instead of pushing production elsewhere with weaker protections.",
+      "note": "Same campaign-site section, on climate policy and industry. Not about drilling or mining directly. Date is the day the page was read.",
+      "subjects": [
+        "reducing emissions",
+        "industry and jobs under environmental standards"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:06.963Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +74,38 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:42:56.531Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil gas coal production",
+        "no new drilling permits or leases",
+        "limits on drilling and mining",
+        "more or faster drilling",
+        "opening closed land or waters",
+        "moving to clean energy",
+        "methane and emissions",
+        "pipelines and export terminals"
+      ],
+      "places": [
+        "status check: a news story from March 2026 and a voter guide page show her as a candidate for state House, 24th District, Position 2; an August 2026 news story says she advanced from the primary to the November general election; no certified general-election result found",
+        "On the Record (0 meetings)",
+        "search 1 'Kaylee Kuehn oil gas drilling': returned only unrelated oil-company and law-firm pages, nothing about her",
+        "search 2 'offshore drilling OR oil and gas leasing Washington': nothing naming her",
+        "search 3 'fracking OR coal mining': nothing naming her",
+        "search 4 'energy issues' (campaign or issue page): found her campaign site, a voter guide page and a news profile; the voter guide shows her energy and climate questions unanswered; the news profile covers affordability, health care, education and veterans, nothing on drilling",
+        "search 5 'fossil fuels OR natural gas OR coal mine statement': nothing naming her",
+        "search 6 'site:votekayleekuehn.com drilling oil gas energy': search tool returned no pages from her site; I read the campaign site home page directly and found no mention of drilling, oil, gas or coal; its policy section on natural resources and climate is saved as the closest passage",
+        "campaign site https://votekayleekuehn.com (home page read; /issues returns 404)",
+        "https://ivoterguide.com/candidate/93064/race/34978/election/1502: climate and electricity-source questions marked did not answer; nothing on drilling",
+        "https://www.peninsuladailynews.com/?p=266425: news profile, nothing on drilling or energy",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not opened; a first-time candidate with no prior office, nothing on the subject expected"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:57:06.963Z",
       "by": "source-collector"
     }
   ]

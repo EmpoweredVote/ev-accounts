@@ -1076,6 +1076,32 @@
         "fetched_at": "2026-11-05T22:07:11.520Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1fdf0f39e7b3609f7df2340cd65ae037c7ceb1126c5e980852bde8fb1233118a",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2024-SB-0741",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-741-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-03-06, sponsor list on file",
+      "note": "co sponsor of MI-SB-741-2024 (introduced 2024-03-06, sponsor list on file): SB 741 (2023-2024 Michigan Regular Session): Education: school districts; school library and participation in interlibrary loan system; require in all public schools. Amends 1976 PA 451 (MCL 380.1 - 380.1852) by adding sec. 1161. TIE BAR WITH: SB 0742'24, SB 0743'24.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Senate Introduced Bill); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MI-SB-741-2024.txt",
+          "sha256": "57100f7e8a249e9708106385ea08df23b231a2626b9dbf76c5f42b1fa8de01e6"
+        }
+      }
     }
   ],
   "searches": [

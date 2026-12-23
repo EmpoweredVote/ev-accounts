@@ -1433,6 +1433,73 @@
       }
     },
     {
+      "id": "688d7e5cfd5cd46b1c4ce4001324b19ef26fdc6f46058cb822a43cc95f64efc4",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/issues/issue/?IssueID=10177",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Sadly, he chose to cancel the Keystone XL pipeline, release millions of barrels from the Strategic Petroleum Reserve (SPR) and block federal oil and gas leasing, which has contributed to record-high prices at the pump.",
+      "note": "On his official energy issue page he criticizes the previous president for blocking federal oil and gas leasing and cancelling a pipeline, and says the House passed H.R. 1, which he says would fast-track domestic energy production. Page is undated; written after the March 2023 vote.",
+      "subjects": [
+        "federal oil and gas leasing",
+        "faster permits",
+        "pipelines",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dfef50e64190cc603f16be84e6e06ae46d7c8ea1fbee15c25589fa753e14e888",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=434",
+      "date": "2022-03-07",
+      "date_precision": "day",
+      "passage": "Before the U.S. can provide for Europe, the Biden Administration must end its war on American energy.",
+      "note": "In an op-ed he calls for ramping up U.S. oil and gas production, criticizes the suspension of oil and gas drilling leases, and asks for less red tape for American energy producers.",
+      "subjects": [
+        "more drilling",
+        "federal oil and gas leasing",
+        "faster permits",
+        "domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1cf0d933ee15a82bfec040bc78f6529f0ef8bfb15d4150036ed3005cad007114",
+      "kind": "own-words",
+      "url": "https://franklin.house.gov/news/documentsingle.aspx?DocumentID=296",
+      "date": "2022-03-11",
+      "date_precision": "day",
+      "passage": "The solution to America’s energy needs is to unleash our domestic oil market and buy American, not filling the coffers of brutal foreign dictators.",
+      "note": "In a release on his bill to block Venezuelan oil imports, he says the answer to energy needs is more domestic oil production. Mostly about imports.",
+      "subjects": [
+        "domestic oil production",
+        "oil imports"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:52.873Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
       "kind": "record",
       "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
@@ -1525,8 +1592,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.050Z",
         "method": "webfetch"
       }
     },
@@ -1545,8 +1612,48 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.050Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f93b95fcf5179ee5dbc49e253774b3a0057f5c709ddd0dd719318a009d381a2",
+      "kind": "own-words",
+      "url": "https://www.lkldnow.com/new-u-s-rep-franklin-says-he-will-challenge-electoral-college-results/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "From the partisan impeachment witch hunt to mass mailing unsolicited ballots, the other side willing used every option available to sway the 2020 election in their favor. “While I unequivocally support a peaceful transfer of power in our esteemed democracy, it must be done in accordance with fairness, transparency and integrity. There are many valid questions that have been raised about this process. That is why I joined many of my freshman colleagues in asking Speaker Pelosi to hold a hearing to look into discrepancies in the election process.",
+      "note": "More of the same source: LkldNow, 4 Jan 2021, quoting Franklin's statement on why he would challenge the electoral results. It gives a reason for the objection. It does not say who won or whether the election was fair, and no use of the word fraud was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.050Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6e53993a8a48ef9b0c9a5d4dd6d7c5bbe678e94a6536b92f710974e438d1af89",
+      "kind": "own-words",
+      "url": "https://www.lkldnow.com/new-u-s-rep-franklin-says-he-will-challenge-electoral-college-results/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "“Following the election, there has been a lack of transparency in counting votes in several states that merit closer scrutiny. For that reason, I will join my Republican colleagues in challenging the results of the 2020 presidential election to ensure that there is a fair election process that counts every legally casted vote.”",
+      "note": "More of the same source: LkldNow, 4 Jan 2021, quoting Franklin's statement on why he would challenge the electoral results. It gives a reason for the objection. It does not say who won or whether the election was fair, and no use of the word fraud was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.050Z",
         "method": "webfetch"
       }
     }
@@ -1580,6 +1687,36 @@
       "by": "source-collector"
     },
     {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling",
+        "federal oil and gas leasing",
+        "faster permits",
+        "domestic oil production",
+        "all of the above energy",
+        "pipelines",
+        "strategic petroleum reserve"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only unrelated well and lease listings, nothing about this member",
+        "search 2 offshore drilling or public lands leasing: nothing about this member",
+        "search 3 fracking or coal mining: nothing about this member",
+        "search 4 energy issues: led to the member's own site; no energy position in the snippet",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing about this member",
+        "search 6 official site drilling oil gas energy: the site filter did not work; no pages from the member's site returned",
+        "official site: https://franklin.house.gov/issues/issue/?IssueID=10177 (energy issue page, read)",
+        "official site press releases: DocumentID 296, 353 and 434 (read)",
+        "official site search page: blocked: https://franklin.house.gov/search?q=drilling",
+        "Ballotpedia: blocked: https://ballotpedia.org/Scott_Franklin",
+        "congress.gov bill pages: not reviewed: https://www.congress.gov (sponsorships and votes already on file)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:00:52.873Z",
+      "by": "source-collector"
+    },
+    {
       "topic_key": "2020-election",
       "season": 3,
       "subjects": [
@@ -1601,6 +1738,29 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.218Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Franklin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Franklin January 6 2021 electoral votes objection Arizona Pennsylvania statement reason",
+        "search: Franklin statement object electoral votes Lakeland",
+        "page opened: https://clickorlando.com/news/local/2022/01/06/do-florida-congress-members-still-object-to-certifying-election-results-on-jan-6",
+        "blocked: https://floridapolitics.com/archives/392861-scott-franklin-says-he-still-plans-to-object-to-joe-bidens-victory-despite-d-c-riot (402)",
+        "page opened: https://www.wusf.org/politics-issues/2021-01-05/lakeland-congressman-joins-others-against-electoral-college-vote",
+        "search: Scott Franklin Florida congressman 2020 election Biden won objection reason",
+        "search: Scott Franklin Biden won 2020 asked candidate debate forum interview",
+        "search: Franklin.house.gov statement January 2021 electoral college objection",
+        "blocked (402): https://floridapolitics.com/archives/392861-scott-franklin-says-he-still-plans-to-object-to-joe-bidens-victory-despite-d-c-riot",
+        "opened: https://www.lkldnow.com/new-u-s-rep-franklin-says-he-will-challenge-electoral-college-results/"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.050Z",
+      "by": "source-collector"
     }
   ]
 }

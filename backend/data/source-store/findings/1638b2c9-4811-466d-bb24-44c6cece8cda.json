@@ -2816,8 +2816,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "72ace48180977ff4b69dda06b8dfde947e3d8c005419d8b1f72593c59fda1adb",
+      "kind": "own-words",
+      "url": "https://bangordailynews.com/2021/01/12/politics/chellie-pingree-backs-probe-into-more-than-140-lawmakers-who-sought-to-alter-election-outcome/",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "“After witnessing violent insurrectionists overtake the Capitol and put their colleagues lives at danger, more than 140 members of the House and Senate voted to uphold Donald Trump’s lies about the election and undermine our democracy. Instead of choosing to move forward with unity after this attempted coup, 140 of my Republican colleagues instead chose division,” Pingree said Monday.",
+      "note": "More of the same source: Pingree's words as quoted by the Bangor Daily News (about Jan 11, 2021) when she backed a resolution on lawmakers who voted against counting electors. The same article quotes her calling the objection votes support for \"Donald Trump's lies about the election\". The page does not state her own Jan 6 vote or who won in her own phrasing.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.053Z",
         "method": "webfetch"
       }
     }
@@ -2844,6 +2864,28 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.227Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chellie Pingree January 6 2021 electoral votes statement objection",
+        "search: Chellie Pingree \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://bangordailynews.com/2021/01/12/politics/chellie-pingree-backs-probe-into-more-than-140-lawmakers-who-sought-to-alter-election-outcome/",
+        "blocked: https://votesmart.org/public-statement/1510493/pingree-joins-resolution-calling-for-accountability-from-members-of-congress-who-voted-to-undermine-results-of-2020-election (404)",
+        "blocked: https://votesmart.org/public-statement/1632620/pingree-votes-to-strengthen-election-safeguards-prevent-another-jan-6-attack&speechType=4 (404)",
+        "not run: the interview/debate search, and no page opened showing her own Jan 6 vote",
+        "search: Chellie Pingree statement electoral votes certification Biden won free and fair election",
+        "search: Pingree votes to strengthen election safeguards prevent another Jan. 6 attack press release",
+        "blocked (404): https://votesmart.org/public-statement/1632620/pingree-votes-to-strengthen-election-safeguards-prevent-another-jan-6-attack&speechType=4",
+        "opened: https://www.bangordailynews.com/2022/06/30/politics/chellie-pingree-trump-reaction-joam40zk0w/ (no Pingree words on the result)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.053Z",
+      "by": "source-collector"
     }
   ]
 }

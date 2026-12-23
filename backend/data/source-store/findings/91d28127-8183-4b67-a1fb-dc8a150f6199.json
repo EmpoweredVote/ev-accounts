@@ -2177,8 +2177,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
         "method": "webfetch"
       }
     },
@@ -2197,8 +2197,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e92bbcba74972ee6c3980bc532992d45f803a40c17667c941afcc5ca12a1b1db",
+      "kind": "own-words",
+      "url": "https://michiganpublic.org/politics-government/2022-01-06/a-year-after-the-u-s-capitol-attack-rep-dingell-looks-back-and-forward",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "And people have been trying to undermine people's confidence that their vote was counted accurately. Throughout the country and in Michigan, we have had Republican and Democratic clerks say, and even the elected officials, Republican leaders of our state legislature have said that we had open, honest, transparent elections,\" she said.",
+      "note": "More of the same source: Dingell in a Michigan Public interview on the first anniversary of Jan 6. Reported as saying Michigan's 2020 election was affirmed as honest by clerks of both kinds, but that wording was not copied exactly. She does not name the winner in the quote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
         "method": "webfetch"
       }
     }
@@ -2304,6 +2324,29 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.227Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Debbie Dingell January 6 2021 electoral votes statement objection",
+        "search: Debbie Dingell \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Debbie Dingell statement Biden president-elect electoral college Trump claims fraud",
+        "search: Debbie Dingell Jan. 6 anniversary stolen election OR big lie",
+        "opened: https://www.fox2detroit.com/news/michigan-reps-ride-out-washington-dc-siege-violence-has-no-place-in-our-politics",
+        "opened: https://michiganpublic.org/politics-government/2022-01-06/a-year-after-the-u-s-capitol-attack-rep-dingell-looks-back-and-forward",
+        "blocked: https://votesmart.org/public-statement/1490971/cnn-cnn-newsroom-transcript-interview-with-congresswoman-debbie-dingell&speechType=3 (404)",
+        "search: Debbie Dingell Biden won election legitimately statement Electoral College certification",
+        "search: Rep. Dingell statement Big Lie OR legitimate 2020 election Biden won Michigan press release 2021",
+        "blocked (403): https://www.newsfromthestates.com/article/congress-certifies-biden-president-3-michigan-gop-reps-object-electoral-votes-2-states",
+        "not found (404): https://votesmart.org/public-statement/1490971/cnn-cnn-newsroom-transcript-interview-with-congresswoman-debbie-dingell&speechType=3"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.070Z",
+      "by": "source-collector"
     }
   ]
 }

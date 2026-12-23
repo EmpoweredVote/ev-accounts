@@ -2932,8 +2932,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     },
@@ -2952,8 +2952,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     },
@@ -2974,8 +2974,8 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     },
@@ -2996,8 +2996,28 @@
         "2020-election"
       ],
       "provenance": {
-        "fetched_by": "claude-sonnet-search",
-        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d790f7b1d993c398a24a2689c7954155a22f18443feddd63ab3fd482af9c8bf",
+      "kind": "own-words",
+      "url": "https://velazquez.house.gov/media-center/press-releases/velazquez-today-s-attacks-domestic-terror-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The American people deserve so much better than the gaslighting that has been propagated by President Trump and every Congressional Republican who stands by his coup to undermine a free and fair election.\"",
+      "note": "More of the same source: Her own press release of Jan 6 2021 on her House website.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.052Z",
         "method": "webfetch"
       }
     }
@@ -3049,6 +3069,24 @@
       "found": 4,
       "at": "2026-12-22T23:50:45.251Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nydia Velázquez January 6 2021 electoral votes statement objection",
+        "search: Nydia Velázquez statement Biden election victory 2020 Trump election press release electors",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://clerk.house.gov/Votes/202111",
+        "opened: https://velazquez.house.gov/media-center/press-releases/vel-zquez-one-year-anniversary-january-6th-insurrection-capitol",
+        "opened: https://velazquez.house.gov/media-center/press-releases/velazquez-today-s-attacks-domestic-terror-us-capitol"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.052Z",
+      "by": "source-collector"
     }
   ]
 }
