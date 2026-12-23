@@ -449,7 +449,7 @@
       ],
       "provenance": {
         "fetched_by": "source-collector",
-        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "fetched_at": "2026-12-23T23:24:31.737Z",
         "method": "webfetch"
       }
     },
@@ -459,10 +459,10 @@
       "url": "https://www.senatorstevesantarsiero.com/?p=119472",
       "date": "2020-12-10",
       "date_precision": "day",
-      "passage": "It seeks to perpetuate the lie that the presidential election was somehow stolen.",
+      "passage": "Every vote cast for Joe Biden was cast freely and fairly, whether in person or by mail. In each state the vote-counting process was transparent and undertaken pursuant to law. Local and state officials, both Republican and Democratic alike, have attested to those facts, and, as noted, the courts have agreed. Joe Biden won the election. Donald Trump has lost his bid for re-election; he seems incapable of accepting that fact.",
       "act": "signed",
       "motion": "Signed: joint statement of 16 Pennsylvania state senators and senators-elect on the Texas lawsuit, December 10, 2020",
-      "note": "From the same statement. The same text was read once for every signer.",
+      "note": "Joint statement; every signer is named under it. The same text was read once for every signer.",
       "subjects": [
         "the result of the 2020 presidential election"
       ],
@@ -471,7 +471,7 @@
       ],
       "provenance": {
         "fetched_by": "source-collector",
-        "fetched_at": "2026-12-23T23:16:58.424Z",
+        "fetched_at": "2026-12-23T23:24:31.737Z",
         "method": "webfetch"
       }
     }
@@ -572,6 +572,34 @@
       ],
       "found": 3,
       "at": "2026-12-23T23:16:58.424Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472"
+      ],
+      "found": 3,
+      "at": "2026-12-23T23:24:18.451Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pasenate.com/philadelphia-progressive-electeds-issue-joint-public-statement-on-the-january-6-insurrection-and-the-challenge-to-democracy-in-pennsylvania-and-across-the-united-states/",
+        "opened by script: https://www.senatorstevesantarsiero.com/?p=119472"
+      ],
+      "found": 2,
+      "at": "2026-12-23T23:24:31.737Z",
       "by": "source-collector"
     }
   ]

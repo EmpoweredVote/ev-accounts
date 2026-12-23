@@ -353,7 +353,7 @@
       "date": "2021-11-08",
       "date_precision": "day",
       "passage": "“Republican legislators are obsessed with making it harder to vote, especially for poor, Black and brown people, because they aren’t satisfied with the outcomes of a free and fair election.”",
-      "note": "On new voting bills. The next sentence of the release, not in quotation marks, names the 2020 presidential election.",
+      "note": "On new voting bills.",
       "subjects": [
         "the result of the 2020 presidential election"
       ],
@@ -362,7 +362,27 @@
       ],
       "provenance": {
         "fetched_by": "source-collector",
-        "fetched_at": "2026-12-23T23:16:58.425Z",
+        "fetched_at": "2026-12-23T23:20:41.942Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7725e43e2f5b440126c172ac4ba45a2d6a2678a6ee06ec7ed9e0c450d27b1341",
+      "kind": "own-words",
+      "url": "https://pahouse.com/InTheNews/NewsRelease/?id=121642",
+      "date": "2021-11-08",
+      "date_precision": "day",
+      "passage": "Young said since the 2020 presidential election, the Republican majority in Pennsylvania has spent an enormous amount of resources to suppress votes and investigate election results, despite overwhelming evidence that a free and fair election occurred.",
+      "note": "From the same release of the representative's own office, not in quotation marks.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T23:20:41.942Z",
         "method": "webfetch"
       }
     }
@@ -543,6 +563,19 @@
       ],
       "found": 1,
       "at": "2026-12-23T23:16:58.425Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of three of the four caucuses"
+      ],
+      "places": [
+        "opened by script: https://pahouse.com/InTheNews/NewsRelease/?id=121642"
+      ],
+      "found": 2,
+      "at": "2026-12-23T23:20:41.942Z",
       "by": "source-collector"
     }
   ]
