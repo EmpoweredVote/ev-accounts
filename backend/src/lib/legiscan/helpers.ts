@@ -71,6 +71,8 @@ const NICKNAME_GROUPS: Array<[string, string]> = [
   // task 35, 2026-12-06: LegiScan prints PA Sen. Judith L. Schwank as "Judy" (people_id 13010) and PA Sen. Judy Ward
   // as "Judith" (17529); found by the given-name check (legiscanSeatCheck.givenAgrees) over every link on disk.
   ['judy', 'judith'],
+  // education-library-books PA, 2026-12-23: LegiScan prints Sen. Art Haywood (SD-004) as "Arthur Haywood" (people_id 16957).
+  ['art', 'arthur'],
 ];
 
 const NICKNAME_MAP: Map<string, Set<string>> = (() => {

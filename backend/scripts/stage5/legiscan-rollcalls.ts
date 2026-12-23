@@ -24,6 +24,8 @@ if (!st || !inp || !outp || !key) {
   process.exit(2);
 }
 const pages: any[] = JSON.parse(readFileSync(inp, 'utf8'));
+// A lower chamber named the Assembly is 'A' in LegiScan and 'H' in a vote read from the legislature's own page (Nevada AB 416, 2025).
+const lower = (c: string) => (c === 'A' ? 'H' : c);
 const memo = new Map<string, any>();
 const q = async (op: string, p: Record<string, string>) => {
   const k = op + JSON.stringify(p);
@@ -41,7 +43,7 @@ for (const pg of pages) {
       if (k === 'session' || b?.number !== pg.bill) continue;
       const bill = (await q('getBill', { id: String(b.bill_id) })).bill;
       for (const v of bill.votes ?? []) {
-        if (v.chamber === pg.chamber && (pg.yea < 0 || (Number(v.yea) === pg.yea && Number(v.nay) === pg.nay))) {
+        if (lower(v.chamber) === lower(pg.chamber) && (pg.yea < 0 || (Number(v.yea) === pg.yea && Number(v.nay) === pg.nay))) {
           // A bill converted from Open States data (scripts/stage5/openstates/) has no legiscan.com page: its roll call
           // is cited on the legislature's own page, `state_link` (state_legiscan.py pairs).
           hits.push({ session: s.session_name, roll_call_id: v.roll_call_id, date: v.date, desc: v.desc, yea: v.yea, nay: v.nay, bill_url: bill.url,

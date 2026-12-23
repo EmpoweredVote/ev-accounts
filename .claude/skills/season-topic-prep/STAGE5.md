@@ -299,6 +299,15 @@ One Opus `stage5-coder` subagent per batch of about 20 people. Build the batches
 
 Each cost at least one re-code round or a store fix. Check them before coding a new topic.
 
+- **Read the journal's "statement of vote" lines when you compare a roll call.** A member can print a correction or a
+  signed reason beside the vote. education-library-books, Texas, 2026-12-23: one House member was "shown voting yes. I
+  intended to vote no", and three senators voted Yes on a content ban beside a signed statement that they oppose book
+  bans. LegiScan and Open States carry neither. Hold the person (`one_person.py add`), do not seat on the bare vote.
+- **A committee redraft has no signers of its own.** The "sponsors" LegiScan and Open States print on it signed the
+  earlier petitions it replaces, which can say something else (Massachusetts S 2839 of 2024 replaced five; three of them
+  change public library law only). File each person against the text they signed; the petition prints its own list.
+- **A name in brackets beside a vote is a substitute's vote** (Idaho prints "Member(Substitute)" in the House and
+  "Substitute(Member)" in the Senate). It is not the member's act.
 - **Read bill text before coding.** Get the full text of broad or much-voted bills with `npm run bill-text --prefix backend --
   get <bill>... --out <abs stage5>/legiscan/texts` (our saved copy first; SOURCE-STORE.md "Bill texts") and draft each bill's verdict
   (an Opus draft, then a review) before the coders run. Never overwrite a stored instrument's text with an earlier
