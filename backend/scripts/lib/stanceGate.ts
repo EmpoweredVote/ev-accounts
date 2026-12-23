@@ -285,6 +285,10 @@ export function officialBillPageIdentifiers(url: string): string[] {
     const kind = { B: ls[1] === 'H' ? 'R' : '', R: 'RES', JR: 'JRES', CR: 'CONRES' }[ls[2]];
     return [`${ls[1]}${kind} ${ls[3]}`];
   }
+  // Massachusetts (education-library-books ma-01, 2026-12-23): the petitioner list on a bill's PDF, or the bill's page,
+  // prints "SENATE . . . No. 2528", never "S 2528". The address names the bill: /Bills/193/S2528 or S2528.pdf.
+  const ma = url.trim().match(/^https?:\/\/(?:www\.)?malegislature\.gov\/Bills\/\d+\/(HD|SD|H|S)(\d{1,5})(?:\.pdf)?\/?$/);
+  if (ma) return [`${ma[1]} ${ma[2]}`];
   const m = url.trim().match(/^https?:\/\/(?:www\.)?leg\.colorado\.gov\/bills\/([a-z]{2,3}\d{2}[ab]?-\d{3,4})\/?(?:[?#].*)?$/i);
   return m ? extractInstrumentIdentifiers(m[1].toUpperCase()) : [];
 }

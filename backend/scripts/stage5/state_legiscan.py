@@ -318,6 +318,36 @@ def hi_introducer_line(cited, full_name):
     return cited, t[st:m.end(1)].strip(), None
 
 
+def ma_petitioner_line(cited, full_name):
+    """Massachusetts (ma-01, 2026-12-23): (the bill's PDF, the petitioner list's own words around the name), or
+    (None, None). LegiScan lists one sponsor of S 2328 (2025) where the bill prints 21, and the bill page prints four.
+    The PDF prints every signer under "PETITION OF:", so it is cited. The first and the family name must stand together
+    in that list; a committee's redraft prints no list and gets no line here."""
+    import hashlib, subprocess, time, unicodedata
+    m = re.match(r'(https://malegislature\.gov/Bills/\d+/[A-Z]+\d+)(?:\.pdf)?$', cited)
+    if not m: return None, None
+    pdf = m.group(1) + '.pdf'; f = f'{B}/pages/{hashlib.sha1(pdf.encode()).hexdigest()}.txt'
+    if os.path.exists(f): t = open(f).read()
+    else:
+        time.sleep(1)
+        body = subprocess.run(['curl', '-sL', '--compressed', '--max-time', '40', '-A', 'Mozilla/5.0', pdf], capture_output=True).stdout
+        if body[:5] != b'%PDF-': return None, None
+        t = re.sub(r'\s+', ' ', subprocess.run(['pdftotext', '-layout', '-', '-'], input=body, capture_output=True).stdout.decode('utf-8', 'replace')).strip()
+        os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'w').write(t)
+    # pdftotext prints a page's number after the page ("... 4/3/2025 1 of 2"), the verifier's reader before it. The words
+    # are quoted in the verifier's order, or a line that crosses a page is not found on the live page (ma-01: 6 of 59).
+    s = re.split(r'\b(\d+ of \d+)\b', t)
+    t = re.sub(r'\s+', ' ', ''.join(f' {n} {page}' for page, n in zip(s[::2], s[1::2])) + ' ' + s[-1]).strip()
+    i = t.find('PETITION OF:'); j = t.find(' DOCKET, NO', i)  # the list ends where the bill's own first page begins
+    if i < 0 or j < 0: return None, None
+    fold = lambda s: ''.join(unicodedata.normalize('NFKD', c)[0] for c in s).replace('\u2019', "'")
+    names = re.sub(r',?\s+(?:jr|sr|ii|iii|iv)\.?$', '', full_name, flags=re.I).split()
+    hits = [h for h in re.finditer(r'(?<!\w)' + re.escape(fold(names[0])) + r'(?: [\w.\'-]+){0,2} ' + re.escape(fold(names[-1])) + r'(?!\w)', fold(t[i:j]), re.I)]
+    if len(hits) != 1 or len(fold(t[i:j])) != j - i: return None, None  # two people of the name, or folding moved the letters
+    a = i + hits[0].start()
+    return pdf, ' '.join(t[:a].split()[-9:] + t[a:].split()[:20])
+
+
 def introduced_text_line(bill_file, cited, full_name):
     """See _text_line. Nevada: a member added as a joint sponsor after introduction is printed first on a reprint
     ("JOINT SPONSOR: SENATOR SCHEIBLE" on 2021 AB 286's third reprint, not on the introduced text), so when the
@@ -442,6 +472,10 @@ else:
                 ls = f"https://legiscan.com/{ST}/rollcall/{bill}/id/{hs[0]['roll_call_id']}"
             rmap[kid(k)] = {**hs[0], 'legiscan': ls}
         elif act in AUTH:
+            if ST == 'MA' and (got := ma_petitioner_line(u, n))[0]:
+                e = {'url': got[0], 'official': u, 'act': act, 'instrument': ins}
+                if e not in needs.setdefault(n, []): needs[n].append(e)
+                text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': got[0], 'snippet': got[1], 'snippet_index': ''}); continue
             m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP(\d)-)?(\d{4})$', ins)
             if m and (bf := openstates_bill(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))):
                 # A sponsorship on a bill converted from Open States data has no LegiScan page to line. It keeps the

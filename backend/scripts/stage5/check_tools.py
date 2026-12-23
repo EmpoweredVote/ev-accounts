@@ -249,6 +249,30 @@ def state_legiscan_places_a_conference_report_and_names_bills_as_the_datasets_do
 
 
 @check
+def massachusetts_signer_is_cited_on_the_petitioner_list_the_bill_prints(t):
+    """Massachusetts ma-01 (2026-12-23): LegiScan lists 1 sponsor of S 2328 (2025), the PDF prints 21. The PDF is cited for
+    a person its petitioner list names; anyone else (another first name, a name only in the bill's text) keeps the LegiScan page."""
+    people = [('Jack P. Lewis', 'a'), ('Jason M. Lewis', 'b'), ('Ann Lewis', 'c'), ('Paul W. Mark', 'd')]
+    u = 'https://malegislature.gov/Bills/194/S2328'
+    B = batch(f'{t}/b', people, [{'full_name': n, 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [u]} for n, _ in people])
+    os.makedirs(f'{t}/f'); os.makedirs(f'{t}/ds'); os.makedirs(f'{B}/pages')
+    for n, p in people:
+        json.dump({'findings': [{'kind': 'record', 'url': u, 'act': 'sponsor', 'instrument_id': 'MA-S-2328-2025'}]}, open(f'{t}/f/{p}.json', 'w'))
+    open(f'{B}/pages/{hashlib.sha1((u + ".pdf").encode()).hexdigest()}.txt', 'w').write(
+        'SENATE DOCKET, NO. 141 FILED ON: 1/8/2025 An Act regarding free expression. PETITION OF: NAME: DISTRICT/ADDRESS: Julian Cyr Cape and Islands '
+        'Jack Patrick Lewis 7th Middlesex 1/15/2025 Jason M. Lewis Fifth Middlesex 4/3/2025 1 of 2 SENATE DOCKET, NO. 141 By Mr. Cyr, a petition. For the committee, Paul W. Mark')
+    env = {'LEGISCAN_DATASETS': f'{t}/ds'}
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'MA', '--host', 'malegislature.gov', env=env)
+    json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'MA', '--host', 'malegislature.gov', '--topic', 'tp', env=env)
+    got = {r['full_name']: r for r in read_csv(f'{B}/legiscan/sponsor-text-lines.csv')}
+    assert sorted(got) == ['Jack P. Lewis', 'Jason M. Lewis'], sorted(got)
+    assert all(r['source_url'] == u + '.pdf' for r in got.values()) and 'Jack Patrick Lewis 7th Middlesex' in got['Jack P. Lewis']['snippet'], got
+    assert '4/3/2025 SENATE DOCKET, NO. 141' in got['Jason M. Lewis']['snippet'], 'the page number is read before its page, as the verifier reads it'
+    assert sorted(r['full_name'] for r in read_csv(f'{B}/legiscan/pairs.csv')) == ['Ann Lewis', 'Paul W. Mark']
+
+
+@check
 def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
     """Oregon (runner, 2026-11-21): a sponsorship on a converted bill is cited on its introduced text, not the OLIS
     Overview. "LEVY B" names Bobby Levy and never Emerson Levy; a sponsor the introduced text does not print is

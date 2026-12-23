@@ -472,6 +472,13 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HR5/id/1').map(canonicalizeInstrumentId)).toEqual(['hres5']);
     expect(officialBillPageIdentifiers('https://legiscan.com/MI/rollcall/HJR38/id/1')).toEqual([]);
   });
+  it('reads the bill from a Massachusetts bill page or PDF address (2026-12-23), and no other page there', () => {
+    const at = (p: string) => officialBillPageIdentifiers(`https://malegislature.gov/${p}`).map(canonicalizeInstrumentId);
+    expect(at('Bills/193/S2528.pdf')).toEqual(['s2528']);
+    expect(at('Bills/194/H3598')).toEqual(['h3598']);
+    expect(at('Bills/194/H3598/Cosponsor')).toEqual([]);
+    expect(at('RollCall/193/HouseRollCall135.pdf')).toEqual([]);
+  });
   it('matches the Clerk\'s "H. J. RES. 44" to a reasoning\'s "HJRES 44", and still flags HJRES 45', () => {
     const j = [{ ...ev[0], snippet: 'Roll Call 102 | Bill Number: H. J. RES. 44 | 118th Congress Vote Question: On Passage' }];
     expect(ids({ ...good, reasoning: 'Voted Yea on HJRES 44 (2023).' }, { evidence: j })).not.toContain('instrument-not-cited');
