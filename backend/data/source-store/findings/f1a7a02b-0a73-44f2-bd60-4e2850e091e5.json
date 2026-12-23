@@ -1,0 +1,88 @@
+{
+  "politician_id": "f1a7a02b-0a73-44f2-bd60-4e2850e091e5",
+  "findings": [
+    {
+      "id": "b65cc002295d8e7528f11b5438fef0894af4c6504f5fc1ff05f41711d2510922",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/898077.pdf",
+      "date": "2022-09-07",
+      "date_precision": "day",
+      "instrument_id": "UT-WEBER-8200-2022",
+      "act": "yea",
+      "motion": "Motion to approve revised Policy 8200, 8210 and 8220 on first reading",
+      "gate_by_topic": {
+        "education-library-books": "higher-law-duty"
+      },
+      "note": "Weber School District Board of Education, Motion to approve revised Policy 8200, 8210 and 8220 on first reading, 2022-09-07: yea (tally 7–0); census gate: higher-law-duty.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:21:11.761Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/pmn898077.txt",
+          "sha256": "91203d1720b0d873dd09352599046fee341d47f140d939b6cb2d244f929fff6d"
+        }
+      }
+    },
+    {
+      "id": "5699ea73f08a67b05dafac3a09ba4d42bee2e196cae4a239a65f5cd1a1917beb",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/1189457.pdf",
+      "date": "2024-10-02",
+      "date_precision": "day",
+      "instrument_id": "UT-WEBER-8250-2024",
+      "act": "yea",
+      "motion": "Motion to approve new Policy 8250 on first reading",
+      "gate_by_topic": {
+        "education-library-books": "higher-law-duty"
+      },
+      "note": "Weber School District Board of Education, Motion to approve new Policy 8250 on first reading, 2024-10-02: yea (tally 7–0); census gate: higher-law-duty.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:21:10.415Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/pmn1189457.txt",
+          "sha256": "8a7cc7f176649788f1a919457ee7147eb324ff5219e0b8a90696d3acc3e1f9c7"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "search: Weber School District school board candidates Christensen Widdison Williams Hurst questions books",
+        "gap: No document with this member's own words found.",
+        "https://www.utah.gov/pmn/files/898077.pdf",
+        "https://www.utah.gov/pmn/files/1189457.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:38:25.705Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

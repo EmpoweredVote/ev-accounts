@@ -1,0 +1,60 @@
+{
+  "politician_id": "dde04c35-5c57-4b8b-9622-a1efda0030df",
+  "findings": [
+    {
+      "id": "339c2facdd2a30348fb5cef5987c06d7719176e05e9daa45a497fc7c678102b6",
+      "kind": "record",
+      "url": "https://bangormaine.gov/AgendaCenter/ViewFile/Minutes/_02142024-123",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "instrument_id": "ME-BANGOR-IIA-2024",
+      "act": "yea",
+      "motion": "Motion to approve the second reading of the listed revised policies",
+      "gate_by_topic": {
+        "education-library-books": "multi-subject"
+      },
+      "note": "Bangor School Committee, Motion to approve the second reading of the listed revised policies, 2024-02-14: yea (tally 6–0); census gate: multi-subject.",
+      "subjects": [
+        "school library books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:18:54.772Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/newengland/bgr_min0214.txt",
+          "sha256": "f67e9458f36b69ea92dc32abf330024970001b9b826555b9b8d1eccdfaf4f55f"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://bangormaine.gov/AgendaCenter/ViewFile/Minutes/_02142024-123",
+        "search: Bangor Policy IIA adopted February 14 2024",
+        "search: Bangor school committee IIA February 2024 vote",
+        "search: \"Bangor\" school committee library book challenge OR removal OR reconsideration vote Maine",
+        "search: Bangor school committee candidates library books",
+        "search: Bangor School Department policy IJJ ... 2022 2023 2024",
+        "search: \"Bangor School Committee\" minutes IJJ",
+        "search: Bangor policy IIA selection of instructional and library-media materials"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:28:59.321Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "politician_id": "3006c348-e909-4c65-8222-412062653060",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.chalkbeat.org/indiana/2026/10/20/ips-school-board-election-candidate-forum-touches-on-closures-funding-ai/",
+        "https://www.chalkbeat.org/indiana/2026/03/27/indianapolis-public-school-board-selects-rashid-for-vacant-seat/",
+        "https://mirrorindy.org/here-are-the-14-candidates-running-for-the-indianapolis-public-schools-board-in-2026/",
+        "search: Indianapolis Public Schools board candidate Rashid Bultman questionnaire library books",
+        "search: WFYI voter guide 2026 Indianapolis Public Schools board candidates answers Rashid Duarte Bultman Cornett \"library\"",
+        "gap: Chalkbeat/WFYI guides saved, but candidate answers are not in the saved page text; forum report names but does not quote.",
+        "gap: Chalkbeat/WFYI survey answers sit in an embed on s3.amazonaws.com whose robots.txt returned 403; not opened."
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:43:26.627Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

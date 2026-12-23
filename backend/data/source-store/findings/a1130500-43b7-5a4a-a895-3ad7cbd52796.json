@@ -1,0 +1,54 @@
+{
+  "politician_id": "a1130500-43b7-5a4a-a895-3ad7cbd52796",
+  "findings": [
+    {
+      "id": "ec8b41cf8f71f573dbef098f73e5adad446fef40d7310e1aa43da624bdc10814",
+      "kind": "own-words",
+      "url": "https://www.jcouncil.org/sites/default/files/documents/School%20Board%20Voter%27s%20Guide.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I believe the history and details of the Holocaust should be taught and books should be provided. Civil Rights books should be taught along with the history of this country. The good and the bad. I DO NOT believe LGBTQ books should be given out or taught in the schools. Books on sexuality should NOT be discussed in K-12. If you are in High School, you can go to the local library. These books should not be available in school libraries. Not necessary.",
+      "note": "JCRC / Washington Jewish Week Northern Virginia school board voter's guide, 2023 general election; written answer to the question on books about the Holocaust, LGBTQ narratives, racial equality and other sensitive topics being removed from school libraries, classrooms and curriculum. PDF page 20. Source type: voter guide.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:40:29.022Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-A/lou_jcrc.txt",
+          "sha256": "1f54f3a3b6b7d5c20b3d3fe504a5ca4d26f85373fe22f87f59718a53df581228"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.jcouncil.org/sites/default/files/documents/School%20Board%20Voter%27s%20Guide.pdf",
+        "search: Loudoun school board 2024 2025 vote library book removal appeal",
+        "search: Loudoun school board candidates 2023 questionnaire library books",
+        "search: LoudounNow 2024 2025 book challenge appeal committee",
+        "search: LoudounNow select committee book challenge 2024",
+        "search: Loudoun School Board 2024 committee vote challenged book"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:40:29.070Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "politician_id": "aa906e12-56fb-4f5c-9599-d666e7b7f8b3",
+  "findings": [
+    {
+      "id": "473303d9389502027d654d107486698d91fc4c5304654d193a0ea723d5a768cc",
+      "kind": "own-words",
+      "url": "https://sacobaynews.com/ten-vie-for-seven-atlarge-seats-on-biddeford-school-committee.htm",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "In that regard, she said she will support “the science of reading, using experiential and project-based approaches to help students connect their learning to their lives outside of school; restorative justice and community-based approaches to promoting accountability; and ensuring that students have access to a diverse library to promote inclusion of all students and cultural backgrounds.”",
+      "note": "Saco Bay News candidate profile; her priorities, quoted by the reporter. Only the words in quotation marks are the person's own. Source type: news profile quote.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:38:14.223Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-B/bidd-saco-ten.txt",
+          "sha256": "18519625dad9167741ca91cf127236f7e57daa6b1c4b80f234f0431fca23088a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://sacobaynews.com/ten-vie-for-seven-atlarge-seats-on-biddeford-school-committee.htm",
+        "search: \"Biddeford\" school committee library book challenge OR removal OR reconsideration vote Maine",
+        "search: Biddeford School Committee minutes policy IJJ",
+        "search: Westbrook OR Biddeford school committee 2025 candidates library books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:49:45.280Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}
