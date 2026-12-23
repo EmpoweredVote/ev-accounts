@@ -130,6 +130,46 @@
         "fetched_at": "2026-12-23T13:48:20.038Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d18421e189ec148e8e33d66dd82cca0c364b462e020afe597d62659b42c6170c",
+      "kind": "own-words",
+      "url": "https://gazette.com/2024/06/18/colorado-democrats-applaud-bidens-latest-immigration-order-while-republicans-call-it-madness/",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "“President Biden is stepping up once again as Congressional Republicans fail to pass the bipartisan border security, workforce and asylum reform bill,” Gov. Jared Polis said. “I thank President Biden for expanding pathways to citizenship for Dreamers and others who have been in the U.S. for more than a decade.”",
+      "note": "Written statement quoted by a newspaper; it is about a different order, on families already here.",
+      "subjects": [
+        "bipartisan border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 statewide own-words search",
+        "fetched_at": "2026-12-23T19:30:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8e15fbfeefcda8baa3d79dd0f08872dd1a0ca27112d89a438a8e24c64e46a978",
+      "kind": "own-words",
+      "url": "https://governorsoffice.colorado.gov/news/11396-governor-polis-and-fellow-governors-call-upon-congress-secure-border-act-assist-cities",
+      "date": "2024-01-22",
+      "date_precision": "day",
+      "passage": "“We need Congress to take action to secure our border and pass comprehensive immigration reform. States can’t do this alone. It’s time to put politics aside and deliver the real solutions and support that states like Colorado, and many others, need,”",
+      "note": "Statement in his own release.",
+      "subjects": [
+        "border security deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 statewide own-words search",
+        "fetched_at": "2026-12-23T19:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
