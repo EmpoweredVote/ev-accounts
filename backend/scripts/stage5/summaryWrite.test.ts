@@ -298,6 +298,20 @@ describe('summary-write', () => {
     expect(u.params).toContain(shownSha256(mkText('p1')));
   });
 
+  it('a bare site address never replaces the precise link the row has, and never becomes a row\'s only source', async () => {
+    const { dir } = setup();
+    const b = loadBatch(dir);
+    const rows = evaluate(b.summaries, b.checks, REQUIRED);
+    for (const e of rows) e.summary.sources = ['https://old'];
+    rows[1].summary.sources = ['https://elsewhere.org'];
+    const db = fakeDb();
+    const r = await applyWrite(db.q, { rows, topicKey: 'gun-policy', seasonId: 'S3', dir });
+    expect(db.ctx.get('p1')!.sources).toEqual(['https://old/p1']);
+    expect(r.written).toEqual(['p1', 'p3']);
+    expect(r.refused).toEqual([{ politician_id: 'p2', reason: expect.stringMatching(/bare site address \(https:\/\/elsewhere\.org\)/) }]);
+    expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
+  });
+
   it('refuses a seated person with no context row, and inserts nothing', async () => {
     const { profile } = setup();
     const db = fakeDb({ missing: ['p2'] });
