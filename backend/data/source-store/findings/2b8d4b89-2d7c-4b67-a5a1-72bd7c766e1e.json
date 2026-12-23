@@ -985,7 +985,155 @@
           "sha256": "c0afea1f0d479b546ee8934d80836438cb6bb8d29013f51af3db1bdb5917fa32"
         }
       }
+    },
+    {
+      "id": "80166973e867d6f7fbc1f0c073b148b603534ef799b2772572d7da93269e356c",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/?p=4110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Our Constitution and the law requires that I accept the states’ final decision on an election.",
+      "note": "Lankford op-ed (Tulsa World, republished on his Senate site) explaining his planned objection to some electors; also says he wanted confidence in the results. He objected to Arizona, then withdrew after the Capitol attack (statement with Sen. Daines).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "36f22e4a6f3176e55a9a735c0400861ce48227f57005c2853ee50b7b02aa931e",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/?p=4110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Oklahomans want to have confidence in our election system and in the election results.",
+      "note": "Same op-ed; his reason for acting. Does not say directly who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "742a0ad8b21329fd3d0e49b5dd1326a99f802cd259a57db26544d41e39393e59",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/news/press-releases/lankford-defends-americans-questions-regarding-election-fraud/",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "There are problems in the system.",
+      "note": "Lankford's remarks at a Senate committee hearing on election fraud questions, as posted on his Senate site; he does not claim fraud changed the outcome.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42203c7ec7846f6803bc56900abf34cf8de1b333fea75e43a3db49dfaf6305e7",
+      "kind": "own-words",
+      "url": "https://www.lankford.senate.gov/news/press-releases/lankford-and-daines-statement-on-electoral-vote-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Today is a sad day for our country. The destruction and violence at our nation’s Capitol is an assault on democracy.",
+      "note": "Joint Lankford-Daines statement after the Capitol attack, saying they would no longer object and urging Congress to certify. Published on his Senate site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4d706ff797d4768abc2b4e2d4c75743f03c2b13ec64418a4a28acadf25cb8acd",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/gop-sen-james-lankford-apologizes-175845585.html",
+      "date": "2021-01-15",
+      "date_precision": "day",
+      "passage": "\"We are headed tonight towards the certification of Joe Biden being the president of the United States",
+      "note": "Lankford's words as quoted by USA TODAY on Yahoo, from the January 6, 2021 night session; he calls Biden the president-to-be but does not say whether the election was fair. Quote is part of a longer sentence (page was read in short excerpts).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2c5f0a558113c7dc546766b7916e2cf373166cc6537e78535b098c98997a157",
+      "kind": "record",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "act": "signed",
+      "motion": "Signed a joint statement on the 2020 result",
+      "note": "Signed a joint statement on the 2020 result. It says: Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: James Lankford \"2020 election\" Biden won OR stolen OR fraud",
+        "search: James Lankford January 6 2021 electoral votes statement objection",
+        "search: James Lankford \"2020 election\" interview OR debate Biden legitimately won",
+        "opened: https://www.lankford.senate.gov/news/press-releases/lankford-and-daines-statement-on-electoral-vote-certification",
+        "opened: https://www.lankford.senate.gov/?p=4110",
+        "opened: https://www.lankford.senate.gov/news/press-releases/lankford-defends-americans-questions-regarding-election-fraud/",
+        "blocked (403): https://kvia.com/politics/2021/01/15/gop-sen-lankford-appeals-to-black-constituents-after-sowing-doubt-about-election/",
+        "blocked (403): https://www.axios.com/2021/01/15/james-lankford-electoral-challenge-black-oklahomas",
+        "search: James Lankford Biden won 2020 election legitimately OR free and fair",
+        "blocked: https://ktvz.com/politics/cnn-us-politics/2021/07/30/james-lankfords-vote-on-january-6-sparks-backlash-in-trump-country/ (HTTP 403)",
+        "blocked: https://kvia.com/politics/2021/01/15/gop-sen-lankford-appeals-to-black-constituents-after-sowing-doubt-about-election/ (HTTP 403)",
+        "opened: https://www.yahoo.com/news/gop-sen-james-lankford-apologizes-175845585.html (USA TODAY, 2021-01-15)",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:50:45.255Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

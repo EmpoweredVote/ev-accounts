@@ -2140,7 +2140,44 @@
           "sha256": "96d113c5147d7f3846b9a34856faa62949e31404852bde5e8c5eaf931f39973b"
         }
       }
+    },
+    {
+      "id": "4bb17c6d3ebcb55e0dbe2eadc337c612d9345353117fb82fc628b134c30ddb1c",
+      "kind": "own-words",
+      "url": "https://omar.house.gov/media/press-releases/rep-omar-statement-vote-certify-2020-election-results",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Every Republican who objects to these fair and accurate results will have their name etched in history for this treasonous act.\"",
+      "note": "Press release from her House office, issued January 6, 2021, before the vote to certify. She calls the 2020 results fair and accurate and criticizes objections to them.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ilhan Omar January 6 2021 electoral votes statement",
+        "opened: https://omar.house.gov/media/press-releases/rep-omar-statement-vote-certify-2020-election-results",
+        "opened: https://www.cbsnews.com/amp/minnesota/news/nothing-less-than-an-attack-on-our-republic-rep-ilhan-omar-decries-objections-during-congress-vote-count",
+        "search 1 and 3 (name + 2020 election Biden won/stolen; interview/debate) not run separately for this person"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.229Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

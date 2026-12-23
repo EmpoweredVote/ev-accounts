@@ -1782,7 +1782,91 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "44eb1582b86ee3d6021722aa4146a2320d60132475effc2788c975d203d1548e",
+      "kind": "record",
+      "url": "https://www.wfaa.com/article/news/politics/van-duyne-split-vote-on-challenging-electors/287-21edab29-90f3-4448-9ef3-21b4899f6615",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "\"Pro-active courts changed the rules on the fly and didn't follow constitutional procedure,\" Van Duyne said.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: WFAA report quoting Van Duyne. She voted against objecting to Arizona's electors and for objecting to Pennsylvania's. This is her stated reason. She a",
+      "note": "WFAA report quoting Van Duyne. She voted against objecting to Arizona's electors and for objecting to Pennsylvania's. This is her stated reason. She also said 'I think we need to move on and get over it,'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "75589b26e964da3cd7d88b59d34e34067039f14abd6199ac83a1cfd2fc971d07",
+      "kind": "own-words",
+      "url": "https://rollcall.com/2021/08/04/gops-van-duyne-tries-to-write-her-own-headline-after-winning-district-biden-won-too/",
+      "date": "2021-08-04",
+      "date_precision": "day",
+      "passage": "“I recognize Biden is our president, but I also believe there was voter fraud,” she said.",
+      "note": "Roll Call (Stephanie Akin) quoting Van Duyne in an interview. The article says she would not say whether she thought Biden won the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee9cf5d7065c5b845cf21142762a6857a70f934682389af9ad840fd25cc43971",
+      "kind": "record",
+      "url": "https://vanduyne.house.gov/2021/1/van-duyne-leads-texas-freshmen-sending-election-integrity-letter-texas",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“While there are several uncertainties surrounding the 2020 election, one thing is for certain: irregularities and unconstitutional power grabs have led millions of Americans – including many Texans – to question both the integrity and the outcome of the presidential election,” they wrote.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Partial text of a joint letter to Texas Attorney General Ken Paxton that Van Duyne led and signed, posted on her official site. The page tool would no",
+      "note": "Partial text of a joint letter to Texas Attorney General Ken Paxton that Van Duyne led and signed, posted on her official site. The page tool would not return the full sentence. It does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Beth Van Duyne January 6 2021 electoral votes objection statement reason",
+        "search: Beth Van Duyne 2020 election interview OR debate",
+        "opened: https://www.wfaa.com/article/news/politics/van-duyne-split-vote-on-challenging-electors/287-21edab29-90f3-4448-9ef3-21b4899f6615",
+        "opened: https://rollcall.com/2021/08/04/gops-van-duyne-tries-to-write-her-own-headline-after-winning-district-biden-won-too/",
+        "blocked: https://dallasnews.com/news/politics/2021/01/07/irving-rep-beth-van-duyne-was-sole-texas-representative-to-split-vote-on-electoral-college-count (redirect to a paywall host, not followed)",
+        "search: Beth Van Duyne 2020 election Biden legitimately won fraud statement",
+        "opened: https://vanduyne.house.gov/2021/1/van-duyne-leads-texas-freshmen-sending-election-integrity-letter-texas"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.260Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

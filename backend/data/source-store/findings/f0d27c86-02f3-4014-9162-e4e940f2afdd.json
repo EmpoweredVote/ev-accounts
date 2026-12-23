@@ -1402,7 +1402,112 @@
           "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
         }
       }
+    },
+    {
+      "id": "c59b6c26491daee9de3bb670c016e455c6941c96a3b23d5f241415d5a5f7e88f",
+      "kind": "own-words",
+      "url": "https://www.wcbu.org/peoria-public-radio-news/2020-12-09/lahood-trumps-legal-paths-narrowing-but-remaining-election-fraud-lawsuits-need-to-be-resolved",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "State and federal officials repeatedly have said there is no evidence of widespread fraud as Trump alleges.\"Thus far, I haven't seen adequate facts and evidence to support overturning the election, even though it was very, very close,\" said LaHood.",
+      "note": "LaHood quoted by WCBU Peoria Public Radio (Tim Shelley), before the Dec 2020 Supreme Court brief he signed. Continues 'even though it was very, very close'; he also said every allegation of fraud needs to be looked into. Earlier, same report, wants remaining lawsuits resolved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "256d1f074efd3bbc9704a26e156ba1239938cbf73c001c3997647873ab4fbf39",
+      "kind": "own-words",
+      "url": "https://lahood.house.gov/media-center/press-releases/rep-lahood-statement-electoral-college-vote-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“The Constitution is clear—our elections are entrusted to the states, not Congress.",
+      "note": "LaHood's own press release explaining his vote on the electoral votes (he voted against the objections). Also states Congress' power is limited to counting certified electoral votes. He also says he shares concerns about irregularities in states that changed election laws; the statement does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b69af59149c8f76dc1995fd96d3beaba5ef51270f070d1bf0c4d8fc66dd74a7b",
+      "kind": "own-words",
+      "url": "https://shawlocal.com/news/election/2022/10/31/election-2022-lahood-haderlein-agree-2020-election-was-legitimate-but-disagree-on-extent-of-voter-fraud",
+      "date": "2022-10-31",
+      "date_precision": "day",
+      "passage": "He said while he thinks there was illegal voting, he isn’t convinced it was enough to swing the results.“I’m a prosecutor. I believe in facts and evidence,” he said.",
+      "note": "LaHood quoted in Shaw Local (James T. Norman), 2022 campaign. He goes on to say he has not seen facts and evidence to lead him to believe the election did not turn out the way it did. The article's own paraphrase (not evidence) says he thinks illegal voting occurred but not enough to swing the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Darin LaHood \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Darin LaHood January 6 2021 electoral votes statement objection",
+        "search: Darin LaHood \"2020 election\" interview OR debate",
+        "opened: https://lahood.house.gov/media-center/press-releases/rep-lahood-statement-electoral-college-vote-certification",
+        "opened: https://shawlocal.com/news/election/2022/10/31/election-2022-lahood-haderlein-agree-2020-election-was-legitimate-but-disagree-on-extent-of-voter-fraud",
+        "opened: https://www.wcbu.org/peoria-public-radio-news/2021-01-06/darin-lahood-votes-to-certify-bidens-electoral-college-win",
+        "opened: https://www.wcbu.org/peoria-public-radio-news/2020-12-09/lahood-trumps-legal-paths-narrowing-but-remaining-election-fraud-lawsuits-need-to-be-resolved",
+        "opened: https://new.patch.com/illinois/across-il/electoral-college-count-how-ils-congressional-delegation-voted",
+        "blocked: https://clerk.house.gov/evs/2021/roll010 (503)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

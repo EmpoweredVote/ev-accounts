@@ -588,6 +588,21 @@
       "found": 3,
       "at": "2026-12-03T00:27:57.692Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adelita Grijalva \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Adelita Grijalva 2020 election Trump Biden January 6 statement Pima County Supervisor",
+        "note: she was a Pima County supervisor in 2021, not in Congress; no page opened because no search lead was her own words. A separate interview/debate search was not run."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

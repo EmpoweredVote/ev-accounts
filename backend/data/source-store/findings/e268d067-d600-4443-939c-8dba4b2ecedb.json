@@ -1957,7 +1957,94 @@
           "sha256": "3ce4fe1352a646829a7042e7c9affe92500baf26151b56a93c39880f9ff00c53"
         }
       }
+    },
+    {
+      "id": "362700c48f5eca1211ff647c124da195ab8e5cdcb480105132d472ed5054ec97",
+      "kind": "own-words",
+      "url": "https://spectrumnews1.com/wi/milwaukee/news/2026/06/05/gwen-moore-fbi-2020-election",
+      "date": "2026-06-05",
+      "date_precision": "day",
+      "passage": "“President Trump, you did not win the 2020 election.",
+      "note": "Moore in a Spectrum News (Milwaukee) interview by Charlotte Scott.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6483b67f6df9abbdb21ec650a93712da27a966d01f2843ec22d468208f620341",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Moore (WI) recorded Nay.",
+      "note": "House Clerk roll call 10 (Arizona): Moore (WI) recorded Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "378984f6ff9885979c6aeed1d2ed482359e96d21bb0ce734c673bce39ae9cf9e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (Pennsylvania): Moore (WI) recorded Nay.",
+      "note": "House Clerk roll call 11 (Pennsylvania): Moore (WI) recorded Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gwen Moore \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Gwen Moore January 6 2021 electoral votes statement Congress certification Biden",
+        "search: Gwen Moore \"2020 election\" interview OR debate Trump stolen lie Milwaukee",
+        "opened: https://spectrumnews1.com/wi/milwaukee/news/2026/06/05/gwen-moore-fbi-2020-election",
+        "opened: https://urbanmilwaukee.com/2021/01/06/rep-moore-blames-trump-for-todays-chaos/",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://www.wispolitics.com/2021/dc-wrap-tiffany-fitzgerald-oppose-electoral-votes-as-congress-finalizes-bidens-win-in-bipartisan-vote/",
+        "search: Gwen Moore 2020 election free and fair Biden won statement",
+        "opened: https://www.wispolitics.com/2020/u-s-rep-moore-statement-on-the-election-of-president-elect-biden-and-vice-president-elect-harris/"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -1051,5 +1051,23 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Carey Ohio \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Carey congressman \"2020 election\" interview OR debate",
+        "search: Mike Carey 15th district candidate 2021 stolen election",
+        "search: Mike Carey January 6 2021 electoral votes statement objection (not in Congress then; nothing found)",
+        "blocked: https://m.washingtontimes.com/news/2021/jun/27/stolen-election-key-among-supporters-1st-major-tru/ (HTTP 403, not worked around; the search snippet only mentions him as a Trump-endorsed candidate)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.254Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

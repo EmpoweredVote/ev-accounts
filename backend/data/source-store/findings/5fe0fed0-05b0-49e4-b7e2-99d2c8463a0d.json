@@ -519,6 +519,25 @@
       "found": 5,
       "at": "2026-12-03T00:29:24.657Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Raphael Warnock \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Raphael Warnock January 6 2021 electoral votes statement objection",
+        "opened: https://www.nbcnews.com/politics/2020-election/loeffler-refuses-say-whether-trump-lost-spars-warnock-over-their-n1250172 (no Warnock quote on result)",
+        "opened: https://www.ajc.com/politics/senate-watch/campaign-check-warnock-criticizes-loeffler-over-ga-ballot-battles/MXGP4VWUNRDWZC6AVPTTZBB4EE (no quote saying Biden won)",
+        "opened: https://www.warnock.senate.gov/?p=68852 (Dec 2022 floor remarks, not about the result)",
+        "blocked: https://m.washingtontimes.com/news/2021/jan/5/raphael-warnock-kelly-loefflers-objection-election/ (403)",
+        "not run: interview/debate search; he was not yet seated on Jan 6 2021"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

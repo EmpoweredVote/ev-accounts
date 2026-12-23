@@ -2162,6 +2162,24 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ayanna Pressley 2020 election Biden won OR stolen OR fraud",
+        "search: Ayanna Pressley January 6 2021 electoral votes statement",
+        "search: Ayanna Pressley 2020 election interview OR debate",
+        "opened: https://pressley.house.gov/2021/01/05/pressley-joins-johnson-colleagues-resolution-censure-trump-call-georgia/ (no usable sentence on who won; about Trump's Georgia call)",
+        "opened: https://pressley.house.gov/2021/01/13/statement-rep-pressley-house-vote-impeach-donald-trump/ (impeachment statement; no sentence on the result)",
+        "not opened: OnTheIssues page saying she voted against objections (secondary lead only); House Clerk roll call not found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.225Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

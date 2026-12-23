@@ -844,6 +844,25 @@
       "found": 3,
       "at": "2026-10-22T21:44:10.075Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dale Strong \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dale Strong January 6 2021 electoral votes statement objection Madison County Commission chairman",
+        "search: Dale Strong Alabama congressman \"2020 election\" interview OR debate",
+        "search: \"Dale Strong\" Biden election 2020 stolen OR legitimate OR fraud candidate forum",
+        "search: Strong Alabama 5th district candidate 2022 survey 2020 election Biden won fair",
+        "opened: https://alreporter.com/2022/06/15/strong-wardynski-debate-lots-of-attacks-little-substance (no Strong words on 2020 result)",
+        "not opened: Athens-Limestone forum article; a 'stole an election' quote there is not tied to Strong and is not used"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

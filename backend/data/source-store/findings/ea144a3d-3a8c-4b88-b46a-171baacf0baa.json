@@ -2842,7 +2842,86 @@
           "sha256": "3ccfaf635abe8f8ebb0ede347a3ac458ae08bbac4a0701654f0cefd2218dd7ed"
         }
       }
+    },
+    {
+      "id": "68d49cfd83a31a71207023f6d06ca3ac7be788121fa07efd23aa70535e454f47",
+      "kind": "own-words",
+      "url": "https://jayapal.house.gov/2020/11/07/election-results/",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "“I extend my enthusiastic congratulations to President-elect Joe Biden on his victory and for showing us that compassion, truth and science win out over cruelty, fear and lies.",
+      "note": "Statement on Jayapal's House website, Nov 7, 2020. She says Biden won. The quote is the page's own wording, cut at the end of the clause.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2ac8973101c3fb975f505085dd30b4b75366937cdcf304b940babf6a4640b0c2",
+      "kind": "own-words",
+      "url": "https://jayapal.house.gov/2021/01/08/remove-trump",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "There is absolutely no question that on January 20, Joe Biden will be our new president.",
+      "note": "Jayapal House website statement, Jan 8, 2021, after the count. She says Biden will be president and that Congress certified the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eca764cfcd07e4fba42e060002b3f855046b3dc02144bc17227892191cfe759b",
+      "kind": "own-words",
+      "url": "https://jayapal.house.gov/2024/01/06/jayapal-statement-on-anniversary-of-january-6th/",
+      "date": "2024-01-06",
+      "date_precision": "day",
+      "passage": "What happened on January 6, 2021 was a violent insurrection — an attempt to stop the certification of a free and fair election.",
+      "note": "Jayapal's House website statement on the Jan 6 anniversary, 2024. She describes the 2020 election as free and fair. The quote is a clause from a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pramila Jayapal \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pramila Jayapal January 6 2021 electoral votes statement certify Biden legitimate",
+        "opened: https://jayapal.house.gov/2020/11/07/election-results/",
+        "opened: https://jayapal.house.gov/2021/01/08/remove-trump",
+        "opened: https://jayapal.house.gov/2024/01/06/jayapal-statement-on-anniversary-of-january-6th/",
+        "opened: https://www.yahoo.com/news/northwest-lawmakers-reflect-capitol-riot-030400138.html"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

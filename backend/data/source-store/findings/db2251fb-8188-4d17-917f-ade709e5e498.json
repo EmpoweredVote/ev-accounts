@@ -672,6 +672,23 @@
       "found": 5,
       "at": "2026-12-03T00:29:12.659Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Julie Johnson Texas \"2020 election\" Biden won OR stolen OR fraud (results about other people)",
+        "search: Julie Johnson congresswoman January 6 anniversary statement 2020 election Big Lie",
+        "search: Julie Johnson congresswoman \"2020 election\" Trump lost interview OR debate Dallas",
+        "opened: https://juliejohnson.house.gov/issues/democracy (nothing on 2020 result)",
+        "blocked: https://voterguide.dallasnews.com/2024-primary/candidates/3733 (host not found); a 2024 voter-guide question on whether 2020 was stolen was seen only in a search snippet, her answer not read"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.262Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

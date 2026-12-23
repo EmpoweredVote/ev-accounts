@@ -744,7 +744,50 @@
           "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
         }
       }
+    },
+    {
+      "id": "c637b45537b19b2cde1de3a345362b51d41b8191ac02bec60d26537d923dd029",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/election-2022/ohio-republicans-up-and-down-the-ballot-claimed-fraud-in-2020-election",
+      "date": "2022-09",
+      "date_precision": "month",
+      "passage": "I think there were a lot of irregularities within the election that need to be looked into immediately to give the American people the confidence that they know when they cast a vote that it counts,” he said.The House Select Committee to Investigate the Jan.",
+      "note": "Published Oct 13, 2022 by News 5 Cleveland (Ohio Capital Journal article). Reported as Miller's words from a Sept 2022 Cleveland.com interview. This is a reporter's quotation of him, not the interview itself; the original interview was not found or opened. Says nothing about who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.254Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Max L. Miller Ohio \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Max Miller January 6 2021 electoral votes statement objection Biden president (he was not in Congress then; nothing found)",
+        "search: Max Miller cleveland.com interview 2022 irregularities",
+        "search: Max L. Miller \"2020 election\" interview OR debate (returned a different person, Jason Miller)",
+        "opened: https://www.news5cleveland.com/news/election-2022/ohio-republicans-up-and-down-the-ballot-claimed-fraud-in-2020-election",
+        "opened: https://spectrumnews1.com/oh/columbus/news/2022/09/09/max-miller-full-interview-campaign-ohio (no statement on the 2020 result)",
+        "search: Max Miller Ohio 2020 election Biden legitimately won OR stolen",
+        "search: Rep. Max Miller 2020 election Biden won rigged OR fair OR legitimate",
+        "search: cleveland.com Max Miller Biden is president interview",
+        "opened: https://spectrumnews1.com/oh/columbus/news/2022/12/13/former-trump-aide-max-miller-prepares-congress (only a reporter's description, no Miller words on 2020 result)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.254Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

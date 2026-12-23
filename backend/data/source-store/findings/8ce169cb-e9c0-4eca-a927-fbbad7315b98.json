@@ -1826,7 +1826,68 @@
           "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
         }
       }
+    },
+    {
+      "id": "f72443254833980f57d660cf20d8d092f1f6d17583936d5561a082571186d225",
+      "kind": "own-words",
+      "url": "https://himes.house.gov/?p=3254",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On January 20th, Joe Biden will be President. Kamala Harris will be Vice President.",
+      "note": "Himes press statement 'Himes Statement on Seditious Riots' on his House website, Jan 6 2021. The same statement calls the riot an attempt 'to overturn the rightful election of Joe Biden'. No objection to electors found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8f896442bf51bd7365cf33317c73c1a9ff186720f01341345e8a37d7debbcbc1",
+      "kind": "own-words",
+      "url": "https://ctmirror.org/2026/07/17/jim-himes-donald-trump-election-fraud-lies/",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "Our elections are safe and secure. This has been litigated, especially the 2020 election",
+      "note": "Himes quoted in CT Mirror (reporter Lisa Hagen), July 2026, on whether the 2020 election was corrupt; he also says 'He started by saying our elections were corrupt. They are not.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jim Himes \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jim Himes January 6 2021 electoral votes statement objection",
+        "opened: https://himes.house.gov/?p=3254",
+        "opened: https://ctmirror.org/2026/07/17/jim-himes-donald-trump-election-fraud-lies/",
+        "blocked (timeout): https://www.npr.org/transcripts/nx-s1-5896138",
+        "blocked (timeout): https://www.npr.org/2026/07/17/nx-s1-5896138/rep-jim-himes-reacts-to-trumps-speech-on-election-security",
+        "opened: https://www.ctpublic.org/news/2025-01-06/jan-6-riot-attack-trump-congress-ct-delegation-house-senate (no usable quote)",
+        "search for '2020 election interview OR debate' not run separately"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

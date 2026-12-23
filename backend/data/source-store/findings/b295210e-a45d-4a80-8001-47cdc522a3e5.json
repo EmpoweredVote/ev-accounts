@@ -1007,6 +1007,23 @@
       "found": 6,
       "at": "2026-10-22T21:40:41.422Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Richard McCormick Georgia congressman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rich McCormick 2020 election Biden legitimately won OR stolen interview OR debate",
+        "search: Rich McCormick January 6 2021 electoral votes statement objection",
+        "search (extended): Rich McCormick congressman says Biden won 2020 election",
+        "blocked: https://x.com/RichforGA/status/1811124163974943156 (402 payment required; search snippet only, not saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1346,7 +1346,86 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "02befcc1ee465acf141e3c0c0c1fb36e874f43d9f3f6ba70c4ced8fab64f9504",
+      "kind": "own-words",
+      "url": "https://hinson.house.gov/media/press-releases/hinson-joins-colleagues-affirming-states-authority-election-process",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "We must count the electoral votes submitted by the states.\"",
+      "note": "Letter to House leadership signed by Hinson and 11 others, posted on her House website Jan 5 2021, the day before the count. It also says Congress counts electors the states send and does not decide which electors states should have sent. It does not name a winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68511842e5f50c73843dc774ffe841e1b9b695ddd0fe61c4bc510ba9cf708a9a",
+      "kind": "own-words",
+      "url": "https://hinson.house.gov/media/press-releases/hinson-votes-uphold-constitution-condemns-violence-us-capitol",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Congress fulfilled our Constitutional duty by formalizing the electors’ votes for President-elect Joe Biden.",
+      "note": "Hinson's own House press release after the count; calls Biden President-elect and gives a constitutional-duty reason for her vote. Does not address fairness.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "08ccef88e4ed8c2e9f77ab161840f3d49f55dac23524aba3a9eb906f8b4cde5f",
+      "kind": "own-words",
+      "url": "https://www.iowapublicradio.org/political-news/2021-09-09/at-cedar-rapids-town-hall-hinson-faces-questions-about-2020-election-outcome",
+      "date": "2021-09-08",
+      "date_precision": "day",
+      "passage": "Attendees broke out into boos, yelling over Hinson as she talked about the race.“We’ve seen that happen with the attempted steal of an election here in Iowa with Mariannette Miller-Meeks.",
+      "note": "Said at a Cedar Rapids town hall (Iowa Public Radio, Sept 9 2021). This is about the 2020 Iowa 2nd District House race, not the presidential result; saved for context because the article is about questions on 2020 election outcome.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ashley Hinson January 6 2021 electoral votes statement objection Arizona Pennsylvania",
+        "search: Ashley Hinson \"2020 election\" interview OR debate Biden legitimately won",
+        "opened: https://hinson.house.gov/media/press-releases/hinson-joins-colleagues-affirming-states-authority-election-process",
+        "opened: https://hinson.house.gov/media/press-releases/hinson-votes-uphold-constitution-condemns-violence-us-capitol",
+        "opened: https://www.iowapublicradio.org/political-news/2021-09-09/at-cedar-rapids-town-hall-hinson-faces-questions-about-2020-election-outcome",
+        "lead only, not opened: Bleeding Heartland piece quoting a Jan 2021 Hinson post saying Biden's election was legitimate"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

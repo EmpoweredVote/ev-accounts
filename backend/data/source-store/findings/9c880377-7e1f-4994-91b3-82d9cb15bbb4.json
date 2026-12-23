@@ -1278,7 +1278,46 @@
           "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
         }
       }
+    },
+    {
+      "id": "51e6ce6e9556d3066caf6394077f1e14f169f905c582ffdc8dc3772def4d58d4",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/mullin-canepa-square-off-in-democratic-battle-for-jackie-speiers-house-seat",
+      "date": "2022-10-27",
+      "date_precision": "day",
+      "passage": "We have folks in public office who believe in the Big Lie -- that the 2020 election was fraudulent, and it's based on absolutely nothing.",
+      "note": "Kevin Mullin, then a state Assembly member and candidate for Congress, in a KPIX 5 (CBS News San Francisco) interview. He calls the claim that the 2020 election was fraudulent baseless. He does not name the winner in this sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kevin Mullin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kevin Mullin January 6 2021 electoral votes statement objection",
+        "search: Kevin Mullin congressman \"2020 election\" interview OR debate",
+        "search: Kevin Mullin Assemblymember statement Capitol insurrection January 2021 election Biden",
+        "opened: https://www.cbsnews.com/sanfrancisco/news/mullin-canepa-square-off-in-democratic-battle-for-jackie-speiers-house-seat",
+        "note: Mullin was a state Assembly member in January 2021, not in Congress; no objection vote exists for him."
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -1281,6 +1281,66 @@
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
       }
+    },
+    {
+      "id": "878352d523dc13457a1e01b7c72ef9215d7f5fc3cb6b548871289062f7547302",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-speaks-on-senate-floor-against-dangerous-and-unfounded-republican-attempts-to-block-electoral-college-vote-certification-mob-violence-at-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "So it should be easy for us, all together, to tell the truth.On January 20, Joe Biden will be sworn in as the next President of the United States.",
+      "note": "Van Hollen's Senate floor remarks against objections to electoral votes, Jan 6, 2021; published by his Senate office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9de307ec83daa9a6592cb79aaee0f48fa2ad7e8691c2c324a8d3faff86ba6285",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-speaks-on-senate-floor-against-dangerous-and-unfounded-republican-attempts-to-block-electoral-college-vote-certification-mob-violence-at-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "And in all those 60 cases, under penalty of perjury, there was no evidence of widespread fraud.",
+      "note": "Same floor remarks; his reason for opposing the objections (courts found no widespread fraud). Published by his Senate office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f85a980652264099b1c8eec8d31ba449c1a6edb420ba05def77e344c0bd3c9fc",
+      "kind": "own-words",
+      "url": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-delivers-floor-speech-on-anniversary-of-january-6th-insurrection",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "When the violent mob failed to overturn the election results in this chamber a year ago today, the Big Lie did not end.",
+      "note": "Van Hollen's one-year-anniversary Senate floor speech. In the same speech he says Joe Biden beat Donald Trump in a free and fair election (page tool gave only a truncated sentence). Published by his Senate office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1363,6 +1423,24 @@
       "found": 4,
       "at": "2026-10-30T15:00:13.379Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chris Van Hollen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Van Hollen January 6 2021 electoral votes statement objection",
+        "search: Chris Van Hollen \"2020 election\" interview OR debate",
+        "opened: https://www.vanhollen.senate.gov/news/press-releases/van-hollen-speaks-on-senate-floor-against-dangerous-and-unfounded-republican-attempts-to-block-electoral-college-vote-certification-mob-violence-at-us-capitol",
+        "opened: https://www.vanhollen.senate.gov/news/press-releases/in-senate-floor-speech-van-hollen-slams-republican-refusal-to-accept-election-results",
+        "opened: https://www.vanhollen.senate.gov/news/press-releases/van-hollen-delivers-floor-speech-on-anniversary-of-january-6th-insurrection"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -844,6 +844,22 @@
       "found": 5,
       "at": "2026-12-22T19:21:17.507Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Yassamin Ansari \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Yassamin Ansari Tempe vice mayor OR Congress 2020 election Trump January 6 statement",
+        "opened: https://ansari.house.gov/media/press-releases/ansari-119th-congress-certify-2024-election-results (about the 2024 certification only, not 2020)",
+        "not run: January 6 2021 search and interview/debate search as worded"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

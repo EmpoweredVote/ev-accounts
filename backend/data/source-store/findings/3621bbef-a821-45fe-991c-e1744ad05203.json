@@ -885,6 +885,66 @@
           "sha256": "af3a3ca9f779ce7f80bac4ec0aeec3a45a24affaa44e4d463350577eb8c5cdb4"
         }
       }
+    },
+    {
+      "id": "ce72903014f7eff17493a3419f6a1d90337e2464ee010243ebac7b087acb63d6",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2021/1/boozman-statement-on-formal-count-of-electoral-college-votes",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "For these reasons, I intend to support the decision of the Electoral College.”",
+      "note": "Boozman's own Senate press release on the formal count of electoral votes. He says he will support the Electoral College decision rather than object.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "09540cfd4507f4e8aca5e86786868fd4a1330d756987fb9bcb34abba6009b949",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2021/1/boozman-statement-on-formal-count-of-electoral-college-votes",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Similarly, not a single state’s outcome changed as a result of requested recounts.",
+      "note": "Same Senate press release; part of the reason he gave for supporting the Electoral College decision. He also wrote that many Americans are concerned about the integrity of the election. He does not say who won in so many words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "771ad3dd298f34a76949f22650bb3fe9a3e363cc1667eadabaaeb0ae7922f309",
+      "kind": "own-words",
+      "url": "https://www.boozman.senate.gov/public/index.cfm/2021/1/boozman-statement-on-formal-count-of-electoral-college-votes",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Like many Arkansans, I am disappointed by the results of the 2020 presidential election.",
+      "note": "Same Senate press release; he states disappointment and does not claim fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -916,6 +976,23 @@
       "found": 9,
       "at": "2026-12-22T19:27:19.177Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Boozman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: John Boozman January 6 2021 electoral votes statement objection",
+        "search: Boozman 2020 election interview OR debate Biden legitimately won Senate primary 2022",
+        "opened: https://www.boozman.senate.gov/public/index.cfm/2021/1/boozman-statement-on-formal-count-of-electoral-college-votes",
+        "opened: https://crawford.house.gov/media/in-the-news/3-state-delegates-in-dc-accept-vote-of-electors"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

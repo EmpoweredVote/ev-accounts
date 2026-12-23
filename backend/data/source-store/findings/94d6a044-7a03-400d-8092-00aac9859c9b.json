@@ -1583,6 +1583,66 @@
           "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
         }
       }
+    },
+    {
+      "id": "d615b58c3344aafae815715839b7b42b677479ce571d2ce9352531df7be66523",
+      "kind": "own-words",
+      "url": "https://clyde.house.gov/media/in-the-news/rep-andrew-clyde-reaffirms-commitment-object-elections-certification-condemns",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "I also share and understand the frustration of the millions of Americans that feel cheated out of a fair election.",
+      "note": "Clyde's statement on his House website, after Jan 6 violence, reaffirming his plan to object to certification. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.219Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ba0bcf852fd5315fcfe373114e39df4410ad3931e07b9a0aeb64869a1c66a804",
+      "kind": "own-words",
+      "url": "https://clyde.house.gov/media/in-the-news/rep-andrew-clyde-reaffirms-commitment-object-elections-certification-condemns",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "That is why I remain steadfast in my decision to object to the certification of electoral votes, and I am prepared to speak on the House floor against certification when the process resumes.",
+      "note": "Same Clyde statement: the objection and the reason given just before it (frustration of Americans who feel cheated out of a fair election).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.219Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "03154e0c4a1852852a82d8b0e21bdd1cc6e85352984c8367bf9505ca60ba4b84",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=2612016",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "passage": "Congress has now certified the election in favor of President Biden, and former President Donald Trump has peacefully handed over power, continuing our centuries-old tradition that has existed since George Washington left office in 1797.In the wake of the tragic events that occurred on Capitol Hill on Jan.",
+      "note": "Clyde's own op-ed in the Washington Examiner ('Election security is too important to cast aside post-inauguration'), written after the count. He also wrote that it is 'imperative that we address the irregularities and misconduct that have littered' elections, which 'led millions of people ... to question the electoral process'. Sentence is clipped at the page's line break; says certification, not whether fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.219Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1637,6 +1697,26 @@
       "found": 7,
       "at": "2026-10-30T15:02:31.639Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andrew Clyde \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Andrew Clyde January 6 2021 electoral votes statement objection",
+        "search: Andrew Clyde \"2020 election\" interview OR debate OR floor speech",
+        "page opened: https://clyde.house.gov/media/in-the-news/rep-andrew-clyde-reaffirms-commitment-object-elections-certification-condemns",
+        "page opened: https://www.washingtonexaminer.com/?p=2612016",
+        "search: Andrew Clyde Joe Biden won 2020 election fair statement",
+        "search: Rep. Andrew Clyde January 6 anniversary statement or interview election Biden president won",
+        "blocked: https://www.mediaite.com/media/tv/andrew-clyde-slams-politicians-who-side-with-criminals/ (HTTP 403)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

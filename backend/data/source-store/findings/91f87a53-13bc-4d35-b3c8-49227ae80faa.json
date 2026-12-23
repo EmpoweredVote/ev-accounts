@@ -1233,6 +1233,66 @@
           "sha256": "5453a5cf4bb84437e0ab811088fa8b90377f878542cd15e6aba939c54f723abb"
         }
       }
+    },
+    {
+      "id": "ea848ba69cff22147bc49550c4c174d67637d0511136e09da164b2d80c886f3b",
+      "kind": "own-words",
+      "url": "https://www.cortezmasto.senate.gov/?p=40425",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "No state found evidence of any widespread voter fraud, and neither did any court asked to review the states’ findings.",
+      "note": "Her Senate floor speech on the Arizona objection, posted on her Senate site, Jan 6, 2021. She also said 'The people have spoken in this election, and our only job here today is to do what they ask.' Another search summary lists her as voting No on the Arizona objection; I did not open the roll call.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d3c028d9aa9d671d768c29b0bcf3f0609d5c7a0ed93b9707d6b63031a48f3eb4",
+      "kind": "own-words",
+      "url": "https://www.cortezmasto.senate.gov/?p=40125",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "I was in my Capitol office here, as we all have an office here in the Capitol, and I was getting ready to come to the floor of the Senate and certify that Joe Biden had won the presidency in a free and fair election.",
+      "note": "Her Senate floor remarks on the first anniversary of Jan 6, posted on her Senate site. In the same remarks: 'continue to spread the Big Lie that the election was stolen.' Excerpt of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "abc0c39424431fd89acf61768e37858fe5598d74879142e7f0ced7a92b191ff2",
+      "kind": "own-words",
+      "url": "https://www.cortezmasto.senate.gov/news/press-releases/cortez-masto-statement-on-events-at-us-capitol-certification-of-electoral-vote",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "I’m proud Congress has chosen to defend democracy by finishing the essential process of certifying this safe and secure election and protecting the voices of voters in Nevada, and across the country.”",
+      "note": "Her own press release, Jan 7, 2021. Excerpt; the page's introduction (not her words) says the votes affirmed Joe Biden as President-elect.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1258,6 +1318,24 @@
       "found": 12,
       "at": "2026-12-03T00:30:54.359Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Catherine Cortez Masto \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Catherine Cortez Masto January 6 2021 electoral votes statement objection",
+        "search: Catherine Cortez Masto \"2020 election\" interview OR debate",
+        "opened: https://www.cortezmasto.senate.gov/?p=40425",
+        "opened: https://www.cortezmasto.senate.gov/news/press-releases/cortez-masto-statement-on-events-at-us-capitol-certification-of-electoral-vote",
+        "opened: https://www.cortezmasto.senate.gov/?p=40125"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.240Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

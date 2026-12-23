@@ -2368,7 +2368,110 @@
           "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
         }
       }
+    },
+    {
+      "id": "c0efa519bacbb862a7671760e7956afd98f3f146404b38e258123f06dc9217d9",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2020/12/24/lauren-boebert-says-she-will-join-republican-challenge-of-electoral-college-results/",
+      "date": "2020-12-24",
+      "date_precision": "day",
+      "passage": "Unfortunately, the 2020 election was neither of those things.",
+      "note": "Boebert's own statement announcing she will object to electoral votes on January 6; 'those things' = 'secure and fair elections' (the article quotes 'The American people deserve secure and fair elections.'). Published by Colorado Politics. She also said it was her responsibility 'to object to the Electoral College results that were recorded under these circumstances.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9574991933c17295cb92b72550cb8186c11d6f9881aae698c416ef9d6dc007f1",
+      "kind": "own-words",
+      "url": "https://boebert.house.gov/media/press-releases/rep-boebert-responds-rep-jayapals-baseless-and-partisan-complaint",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "passage": "My objections to the counting of Electoral College votes in Arizona and Pennsylvania were based on the Constitution and changes to state law that were not made by the state legislature, not election fraud.",
+      "note": "Her own House office letter, dated April 16, 2021, giving her reason for objecting to Arizona and Pennsylvania electors. The page does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f5d2441d21f709d2c5339d3f7c5f3c9380cae3f7a521029cccb641cc98d3f939",
+      "kind": "own-words",
+      "url": "https://truthout.org/articles/boebert-demands-blocking-of-dems-from-committee-for-being-conspiracy-theorists/",
+      "date": "2023-01-17",
+      "date_precision": "day",
+      "passage": "“There is no way that anyone can call the 2020 presidential election fair,” Boebert said on social media following Trump’s loss.",
+      "note": "Boebert's words from a social media post after the 2020 result, as quoted by Truthout (article dated 2023-01-17; the sentence sits in a related story dated 2022-12-03). Exact date of the post not given. Secondary quotation of her post, original not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8a6b6bc2d76e230e19d7eb34e341121ee8a2af08719344809ea4a946ed35278e",
+      "kind": "record",
+      "url": "https://www.coloradopols.com/?p=156475",
+      "date": "2021-04-11",
+      "date_precision": "day",
+      "passage": "“There are certain states that went against their states’ constitutions,” she said.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Boebert at a Club 20 event, as reported by Colorado Pols. Gives reason for her challenge; Colorado Pols reports she did not respond to a question on w",
+      "note": "Boebert at a Club 20 event, as reported by Colorado Pols. Gives reason for her challenge; Colorado Pols reports she did not respond to a question on whether Biden's election was legitimate (refusal to answer).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lauren Boebert January 6 2021 electoral votes statement objection",
+        "search: Lauren Boebert \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://boebert.house.gov/media/press-releases/rep-boebert-responds-rep-jayapals-baseless-and-partisan-complaint",
+        "opened: https://www.coloradopolitics.com/2021/01/06/electoral-college-vote-lauren-boebert-argues-against-counting-arizonas-votes-in-bid-to-overturn-bidens-win/",
+        "opened: https://www.coloradopolitics.com/2020/12/24/lauren-boebert-says-she-will-join-republican-challenge-of-electoral-college-results/",
+        "search: Lauren Boebert Biden legitimately won asked answer",
+        "opened: https://www.coloradopols.com/?p=156475",
+        "opened: https://truthout.org/articles/boebert-demands-blocking-of-dems-from-committee-for-being-conspiracy-theorists/"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

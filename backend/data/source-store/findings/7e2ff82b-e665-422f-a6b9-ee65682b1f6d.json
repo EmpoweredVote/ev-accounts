@@ -1403,6 +1403,70 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "49f4bda0d0b740c2ea3d9e3b7e8136d5d56f1127624fad8fef916ea93eb3ca3b",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Fitzgerald recorded Yea, i.e. voted to object. Vote alone gives no reason.",
+      "note": "House Clerk roll call 10 (Arizona): Fitzgerald recorded Yea, i.e. voted to object. Vote alone gives no reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13d63f54a48f0586e64901f935b47116fb20e8212018b497d5cffda209c2a2dd",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (Pennsylvania): Fitzgerald recorded Yea, i.e. voted to object.",
+      "note": "House Clerk roll call 11 (Pennsylvania): Fitzgerald recorded Yea, i.e. voted to object.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ca8b7e871b645a8aa54cc5173dd1c123b85fefdf2f6d3ae48f697ed189ab7292",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/rep-fitzgerald-says-congress-shouldnt-110705828.html",
+      "date": "2023-12-15",
+      "date_precision": "day",
+      "passage": "Fitzgerald declined to weigh in.\"There were all kinds of corners cut in Wisconsin as a result of COVID,\" Fitzgerald said.",
+      "note": "Fitzgerald to the Milwaukee Journal Sentinel (via Yahoo). Same article: asked whether he still backed his objections he said 'Absolutely,' and 'The point is, I think that whole process is ridiculous.' Looks back on his 2021 objections; does not name who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1457,6 +1521,34 @@
       "found": 4,
       "at": "2026-12-22T19:26:42.123Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Fitzgerald Wisconsin congressman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Fitzgerald congressman statement January 6 2021 objection electoral votes Pennsylvania Arizona reason",
+        "search: Scott Fitzgerald \"2020 election\" interview OR debate town hall",
+        "search (extended): Rep. Scott Fitzgerald statement electoral Wisconsin congressman explains vote",
+        "opened: https://www.wpr.org/politics/wisconsin-us-reps-tiffany-fitzgerald-object-some-biden-electors",
+        "opened: https://www.fox6now.com/news/wi-gop-reps-tiffany-fitzgerald-object-to-certifying-biden-win",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://wisconsinwatch.org/2023/02/did-wisconsin-us-rep-scott-fitzgerald-vote-against-certifying-2020-election-results/",
+        "opened: https://www.wisn.com/article/us-rep-scott-fitzgerald-stands-by-decision-to-object-during-electoral-vote-count/35169790",
+        "opened: https://www.yahoo.com/news/rep-fitzgerald-says-congress-shouldnt-110705828.html",
+        "opened: https://www.wispolitics.com/2021/dc-wrap-tiffany-fitzgerald-oppose-electoral-votes-as-congress-finalizes-bidens-win-in-bipartisan-vote/",
+        "search: Scott Fitzgerald Congress 2020 election Biden won fraud statement Wisconsin",
+        "search: Scott Fitzgerald 2020 election Biden legitimate president interview",
+        "opened: https://wisconsinwatch.org/2023/02/did-wisconsin-us-rep-scott-fitzgerald-vote-against-certifying-2020-election-results-2/ (no words of his own)",
+        "blocked: https://www.aol.com/rep-fitzgerald-says-congress-shouldnt-110705868.html (404)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

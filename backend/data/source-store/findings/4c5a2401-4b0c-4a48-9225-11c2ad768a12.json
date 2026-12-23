@@ -824,6 +824,46 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "f1d69cfb4bb3dd65c7d2ae8ea0acc6b3766d6b8a0ab1101b0baa79a0a2fea766",
+      "kind": "own-words",
+      "url": "https://www.wshu.org/news/2020-11-11/long-islanders-echo-officials-in-every-state-no-evidence-of-voter-fraud",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "tell The New York Times that there is no evidence of voting irregularities, in response to false statements made by President Trump and his allies claiming rampant voter fraud denied him a second term.“Both Biden and Trump supporters can be confident their ballots were counted properly.",
+      "note": "Said as party Commissioner of the Suffolk County Board of Elections (not yet in Congress), reported by WSHU public radio. Speaks to the county count and fairness; does not state who won the presidency.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.249Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da2183e6f80b224346acf16e966265af5e8f8ceff2d9e60fca06c4e657d1e5ef",
+      "kind": "own-words",
+      "url": "https://www.wshu.org/news/2020-11-11/long-islanders-echo-officials-in-every-state-no-evidence-of-voter-fraud",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "And this is to prevent the fraud, the funny business, which is alleged in several other states right now",
+      "note": "Same WSHU report, same interview. Explains why New York's bipartisan boards guard against fraud; refers to claims elsewhere as alleged.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.249Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -878,6 +918,27 @@
       "found": 5,
       "at": "2026-12-22T19:23:08.538Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nick LaLota \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nick LaLota January 6 2021 electoral votes statement objection",
+        "search: Nick LaLota \"2020 election\" interview OR debate Biden legitimately elected",
+        "search: LaLota Suffolk Board of Elections 2020 election Biden Trump fraud claims said",
+        "opened: https://www.wshu.org/news/2020-11-11/long-islanders-echo-officials-in-every-state-no-evidence-of-voter-fraud",
+        "search: Nick LaLota Did Joe Biden win 2020 election legitimately candidate questionnaire",
+        "search: LaLota 2020 election Biden won Newsday Zeldin Suozzi",
+        "search: Nick LaLota 2020 election Biden legitimately OR won Long Island congressional candidate 2022",
+        "opened: https://cityandstateny.com/politics/2020/12/what-nys-gop-members-of-congress-are-saying-about-trumps-election-loss/175399 (no LaLota content)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.249Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

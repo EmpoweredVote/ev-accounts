@@ -1536,7 +1536,50 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "8a5a9110610f129a9b09d1c3a93b4db5679e95b5f0f368c8b9f97b87ad74df86",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House roll call 10, Jan 6 2021, 11:08 PM, published by the Clerk of the House. Fallon is recorded Yea; the objection failed 121 to 303 (tally matches ",
+      "note": "House roll call 10, Jan 6 2021, 11:08 PM, published by the Clerk of the House. Fallon is recorded Yea; the objection failed 121 to 303 (tally matches the Arizona objection, but the page does not name the state). No reason given in this record.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pat Fallon \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pat Fallon January 6 2021 electoral votes statement objection",
+        "search: Pat Fallon statement why he voted to object electoral college Biden",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "blocked: https://www.pressreader.com/usa/san-antonio-express-news/20210108/281479279047726 (403; a Facebook post by him is described in a search snippet only, so not saved)",
+        "blocked: https://tollbit.dallasnews.com/... (402 payment required)",
+        "interview/debate search not run"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

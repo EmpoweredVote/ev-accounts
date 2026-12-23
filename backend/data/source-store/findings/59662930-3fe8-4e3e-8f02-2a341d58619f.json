@@ -2819,7 +2819,111 @@
           "sha256": "96d113c5147d7f3846b9a34856faa62949e31404852bde5e8c5eaf931f39973b"
         }
       }
+    },
+    {
+      "id": "372b09a15e37df2a915978c73fece3f1df7f6d5a03ddd9be16d56ed6ecf0ec3e",
+      "kind": "own-words",
+      "url": "https://pocan.house.gov/media-center/press-releases/pocan-disgusted-by-gableman-s-phony-report",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "passage": "It's time for the GOP to end this charade, start working for the American people, and accept that Joe Biden won the election nearly 16 months ago.\"",
+      "note": "Pocan press release on his official site, on the Gableman report; second half of a longer sentence urging party to accept the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e77acd6a0210bf0be86019ef51f5454e5a30f12f2210b87ebdbcb8f1332c488a",
+      "kind": "own-words",
+      "url": "https://pocan.house.gov/media-center/press-releases/pocan-urges-attorney-general-garland-to-investigate-fraudulent-electors",
+      "date": "2022-01-21",
+      "date_precision": "day",
+      "passage": "\"I urge Attorney General Garland to investigate these individuals in Wisconsin and any of the individuals in six other states who tried to connive their way into overthrowing an election by impersonating a member of the electoral college.\"Representative Pocan will be introducing legislation soon that will make this kind of election fraud a specific criminal violation for all future electionsA copy of the letter can be found here.",
+      "note": "Pocan press release on fake electors in Wisconsin; clipped part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a32e301a9f4a85f33eb0aee9aa34c10ce381fac2153314a37d0f86907b47ce82",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Pocan recorded Nay.",
+      "note": "House Clerk roll call 10 (Arizona): Pocan recorded Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5793b84aa24279d4fd0ecaa1105596be7884891a01c381ecf4418b28e29409a6",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (Pennsylvania): Pocan recorded Nay.",
+      "note": "House Clerk roll call 11 (Pennsylvania): Pocan recorded Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Pocan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Pocan statement January 6 2021 electoral college objections Trump lies",
+        "opened: https://pocan.house.gov/media-center/press-releases/pocan-disgusted-by-gableman-s-phony-report",
+        "opened: https://pocan.house.gov/media-center/press-releases/pocan-urges-attorney-general-garland-to-investigate-fraudulent-electors",
+        "opened: https://www.wispolitics.com/2021/dc-wrap-tiffany-fitzgerald-oppose-electoral-votes-as-congress-finalizes-bidens-win-in-bipartisan-vote/",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

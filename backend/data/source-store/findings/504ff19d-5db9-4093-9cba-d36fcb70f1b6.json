@@ -523,6 +523,26 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "5072b86e3b37026a1ec63ff34310cb95633284e3907e44809e07d5375a574439",
+      "kind": "own-words",
+      "url": "https://olszewski.house.gov/media/press-releases/olszewski-issues-statement-election-certification",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "violent efforts to overthrow the 2020 election on January 6, 2021, and pray for all those who were injured and lost their lives.",
+      "note": "Clause only (the page tool would not give the whole sentence) from his House press release on certification of the 2024 election; he honors officers who defended the country from these efforts. Not in Congress in 2021 (county executive then). Weak: does not name a winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -546,6 +566,23 @@
       "found": 2,
       "at": "2026-12-03T00:26:26.990Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Johnny Olszewski \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Johnny Olszewski January 6 2021 electoral votes statement",
+        "search: Johnny Olszewski \"2020 election\" interview OR debate",
+        "search: Johnny Olszewski Baltimore County Executive statement January 2021 Capitol insurrection election Biden",
+        "opened: https://olszewski.house.gov/media/press-releases/olszewski-issues-statement-election-certification"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.227Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

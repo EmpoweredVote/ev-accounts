@@ -1265,7 +1265,59 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "fa782a565299f984dd649bd6759cebb66670d590b6583aaf25d57d9c94cf7a62",
+      "kind": "own-words",
+      "url": "https://millermeeks.house.gov/media/press-releases/rep-miller-meeks-statement-certification-electoral-college",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "To me the text of the Constitution is clear: states select electors, Congress does not.",
+      "note": "Her official House statement on the certification vote. Page summary: she voiced concerns about how elections were run in some states, said she would vote to accept state-certified electors, and called for oversight of irregularities. Reason given rests on states' authority over electors.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.203Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mariannette Miller-Meeks \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mariannette Miller-Meeks January 6 2021 electoral votes statement objection",
+        "search: Mariannette Miller-Meeks \"2020 election\" interview OR debate",
+        "search: Miller-Meeks Biden legitimately OR fairly won town hall",
+        "search: Miller-Meeks Iowa Press December 2020 electors Constitution",
+        "opened: https://www.pbs.org/video/12172021-rep-mariannette-miller-meeks-qp670h (only general trust in Iowa elections, nothing on presidential result)",
+        "blocked: https://iowatorch.com/2021/01/07/iowas-congressional-delegation-condemns-violent-protest-at-capitol-opposes-electoral-vote-objections (403)",
+        "blocked: https://www.thegazette.com/?p=93235 (429)",
+        "blocked: https://www.thegazette.com/?p=93288 (429)",
+        "not usable: https://www.thegazette.com/?p=81087 (no Miller-Meeks text)",
+        "not followed: https://iowatorch.com/?p=784 redirected to unrelated site",
+        "404: https://iowapbs.org/shows/iowapress/episode/3500/sen-mariannette-miller-meeks",
+        "search: Miller-Meeks Biden won 2020 election legitimate fraud said",
+        "search: Miller-Meeks Iowa Press December 2020 Biden president",
+        "opened: https://www.iowapublicradio.org/political-news/2021-09-09/at-cedar-rapids-town-hall-hinson-faces-questions-about-2020-election-outcome - no Miller-Meeks statement on the presidential result",
+        "blocked: https://www.thegazette.com/?p=93235 (HTTP 429)",
+        "opened: https://www.thegazette.com/?p=81087 - returned a homepage with nothing on her",
+        "opened: https://millermeeks.house.gov/media/press-releases/rep-miller-meeks-statement-certification-electoral-college",
+        "opened: https://www.iowapublicradio.org/ipr-news/2022-01-06/iowa-republican-members-of-congress-are-up-for-re-election-heres-how-they-talk-about-the-capitol-insurrection-one-year-later (no words from her on the vote)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.203Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -104,6 +104,26 @@
         "fetched_at": "2026-12-02T21:52:28.069Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7fde73ef47311ae879f69908ede1d961cbcfbf2b937e594aee7965f04d035e82",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/rfk-jr-repeats-unfounded-covid-200021149.html?fr=sycsrp_catchall",
+      "date": "2023-12-15",
+      "date_precision": "day",
+      "passage": "They should be allowed to produce evidence.\"AdvertisementAdvertisement \"We all should be allowed to debate it. And we should be debating it without vitriol.",
+      "note": "CNN report (via Yahoo), 15 Dec 2023, of his remarks on the election system. The page says he said there are questions with our election system and he had not gone into detail to examine fraud claims. CNN's line that he believes Biden fairly won is the reporter's summary, a lead only; his exact words on who won were not found on the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -133,6 +153,27 @@
       "found": 5,
       "at": "2026-12-02T21:52:28.069Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Robert F. Kennedy Jr. \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Robert F. Kennedy Jr. Biden \"won\" 2020 election asked interview fair",
+        "opened: https://news.yahoo.com/gop-tells-republicans-not-support-183351826.html (redirected, no 2020 words)",
+        "opened: https://www.yahoo.com/news/rfk-jr-repeats-unfounded-covid-200021149.html?fr=sycsrp_catchall",
+        "not run: separate January 6 2021 search (private citizen then)",
+        "search: Robert F. Kennedy Jr. 2020 election Biden won fair stolen said interview",
+        "opened: https://abc17news.com/?p=1257041 (blocked: 403)",
+        "opened: https://www.yahoo.com/news/rfk-jr-calls-biden-greater-043504540.html (nothing from him on 2020)",
+        "opened: https://kioncentralcoast.com/?p=980593 (blocked: 403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

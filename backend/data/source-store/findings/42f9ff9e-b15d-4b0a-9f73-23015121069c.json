@@ -1706,6 +1706,68 @@
           "sha256": "36cc8f0d9f5bdc4873df16e622d53913e1320e5ca83f6d0d5b0be25d307133a1"
         }
       }
+    },
+    {
+      "id": "b96d5ef7e298715abd93a63792c8682a7181f2939ecc99917680d5c4916b7c5e",
+      "kind": "own-words",
+      "url": "https://jeffries.house.gov/2020/12/16/rep-jeffries-on-house-floor-the-treacherous-and-seditious-behavior-must-end",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "Joe Biden was duly elected as the next President of the United States of America, and yet there are some in this nation who are behaving like members of the Jefferson Davis Caucus, including a former member of this chamber who suggested that Texas secede.",
+      "note": "Jeffries' House floor remarks, published by his office. He also said Joe Biden will be the 46th President and listed officials and courts that found no evidence of voter fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "33a2da3a593de08ea7d5220d77c1172c59376fe159dd74d4a9554d0ef3280237",
+      "kind": "own-words",
+      "url": "https://jeffries.house.gov/2020/12/16/rep-jeffries-on-house-floor-the-treacherous-and-seditious-behavior-must-end",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "The Republican-led Department of Justice found no evidence of voter fraud.",
+      "note": "Same floor remarks; reason he gave for saying the result stands.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c9369fff5936e8aa48f276d9803533bbde1fa2858605c447a8bd5d646cbd84f1",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House roll call 10, January 6, 2021 (failed 121-303). Page lists Jeffries as Nay. Published by the Clerk of the House.",
+      "note": "House roll call 10, January 6, 2021 (failed 121-303). Page lists Jeffries as Nay. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1792,6 +1854,22 @@
       "found": 5,
       "at": "2026-12-22T19:22:19.966Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Hakeem Jeffries \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://jeffries.house.gov/2020/12/16/rep-jeffries-on-house-floor-the-treacherous-and-seditious-behavior-must-end",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "not run: searches 2 and 3 for this person (first search and page opens already showed his own words on who won)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

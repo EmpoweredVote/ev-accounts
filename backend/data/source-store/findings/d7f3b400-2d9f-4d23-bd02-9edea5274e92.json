@@ -1566,6 +1566,46 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "f01db10365ea4be273b63146a9800b55de29981eb4d7afc9067d361d21d7e250",
+      "kind": "own-words",
+      "url": "https://www.wcpo.com/news/national-politics/ohio-rep-warren-davidson-will-object-to-certification-of-bidens-win",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Millions of Americans have doubts about the integrity of the 2020 election and look to Congress to represent these concerns in accordance with the Constitution,” Davidson wrote in his statement.",
+      "note": "Davidson's announcement that he would object to electors from six states on Jan 6, 2021; WCPO (Scripps) reports his statement. He gave an equal-protection 'one person, one vote' reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.254Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "122179b4d1585b155fdd4b7accfb445b5e6114bb32accaa28b8b65dfb991961c",
+      "kind": "own-words",
+      "url": "https://www.wcpo.com/news/national-politics/ohio-rep-warren-davidson-will-object-to-certification-of-bidens-win",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“This isn’t about overturning the results of the election; it’s about a duty to defend the United States Constitution.”Other local Congressmen, including Sen.",
+      "note": "Same statement, his stated reason for the objection. No later statement on who won was opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.254Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1593,6 +1633,29 @@
       "found": 0,
       "at": "2026-10-22T21:56:31.324Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Warren Davidson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Warren Davidson January 6 2021 electoral votes statement objection",
+        "search: Warren Davidson \"2020 election\" interview OR debate",
+        "blocked (404): https://davidson.house.gov/2021/1/rep-davidson-on-the-january-6th-electoral-count-joint-session",
+        "blocked (404): https://davidson.house.gov/2021/1/davidson-rejects-attempts-to-remove-president-trump",
+        "blocked (429): https://www.journal-news.com/news/rep-davidson-to-join-congressmen-in-objecting-to-counting-electoral-votes-from-biden-won-states/ISNV47NSXBB6BET6TMKNMON26A/",
+        "opened: https://www.wcpo.com/news/national-politics/ohio-rep-warren-davidson-will-object-to-certification-of-bidens-win",
+        "search: Warren Davidson Biden won 2020 election fair Texas v. Pennsylvania",
+        "search: Davidson house.gov January 6 electoral count joint session statement",
+        "blocked/not found (HTTP 404): https://davidson.house.gov/2021/1/rep-davidson-on-the-january-6th-electoral-count-joint-session",
+        "blocked/not found (HTTP 404): https://davidson.house.gov/2021/1/davidson-condemns-storming-of-us-capitol"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.254Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

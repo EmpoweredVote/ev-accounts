@@ -170,6 +170,66 @@
         "fetched_at": "2026-12-02T21:51:32.474Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e68fa6dc58bd6c898cd9632d9a68f9200c9104694ec4b5b866f7e0e521bec050",
+      "kind": "own-words",
+      "url": "https://goodmorningamerica.com/news/story/trump-primary-opponent-doug-burgum-joe-biden-won-102044123",
+      "date": "2023-08-06",
+      "date_precision": "day",
+      "passage": "6 indictment.But he acknowledged in an appearance on ABC's \"This Week\" that \"I believe that Joe Biden won the election,\" marking the first time on the trail he has said that.Following that declaration, Burgum told \"This Week\" anchor George Stephanopoulos: \"I believe that we have to move on to the future.\"Stephanopoulos had been pressing Burgum for his view on Trump's alleged conduct in challenging the 2020 results: \"It's not simply a legal question, sir.",
+      "note": "ABC / GMA, Aug 6 2023. Asked about Trump and Jan 6 charges, he declined to weigh in. Saved as a plain refusal to answer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0f2051c6e3aec6eba1b2a495ad457733288a1910f71cd79f97941d57e019ea80",
+      "kind": "own-words",
+      "url": "https://ca.news.yahoo.com/doug-burgum-says-smooth-transition-195045723.html",
+      "date": "2024-06-30",
+      "date_precision": "day",
+      "passage": "6 wasn't exactly a smooth transition.\"\"Well, I think we have to say that there was a smooth transition, and everybody in both parties is going to challenge elections if they don't think they're fair,\" Burgum added.On Jan.",
+      "note": "Burgum on NBC Meet the Press, Jun 30 2024, as reported by Yahoo News. Answer to Jan 6 question; he did not say who won in this exchange.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "77d8eea79ef67e7166b9921cb65782cebad5f631104ca1af2f039730e4fc7396",
+      "kind": "own-words",
+      "url": "https://redstate.com/smoosieq/2024/01/21/doug-burgum-on-this-week-n2169009",
+      "date": "2024-01-21",
+      "date_precision": "day",
+      "passage": "Now when you look back?BURGUM: No, I'm not saying that.",
+      "note": "Burgum on ABC This Week, 21 Jan 2024, asked whether the 2020 election was stolen (page is a RedState post on the interview). In the same interview he said there were 'irregularities' and that mail-out ballots in COVID 'creates all kinds of opportunities for mischief.' He did not say who won or that it was fair. Quote is a fragment; the question is given in the note.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -238,6 +298,27 @@
       "found": 6,
       "at": "2026-12-02T21:51:32.474Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Doug Burgum\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Burgum January 2021 North Dakota governor statement Biden election certified electoral college (no Jan 2021 statement found)",
+        "opened: https://goodmorningamerica.com/news/story/trump-primary-opponent-doug-burgum-joe-biden-won-102044123",
+        "opened: https://ca.news.yahoo.com/doug-burgum-says-smooth-transition-195045723.html",
+        "not run separately: 'interview OR debate' search (first search already returned his 2023-24 interviews)",
+        "search: Doug Burgum 2020 election Biden won fair questionnaire OR debate",
+        "opened: https://www.pbs.org/wnet/firing-line/video/doug-burgum-8we13h (no statement on who won)",
+        "opened: https://redstate.com/smoosieq/2024/01/21/doug-burgum-on-this-week-n2169009",
+        "opened: https://www.nbcnews.com/politics/2024-election/north-dakota-doug-burgum-biden-trump-debate-rcna159652 (nothing on 2020)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

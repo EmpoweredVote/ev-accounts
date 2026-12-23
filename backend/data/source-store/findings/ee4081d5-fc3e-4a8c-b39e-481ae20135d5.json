@@ -2398,7 +2398,47 @@
           "sha256": "96d113c5147d7f3846b9a34856faa62949e31404852bde5e8c5eaf931f39973b"
         }
       }
+    },
+    {
+      "id": "4db988a2dc8af57459433c7df0c9b06a162a0855af2435ad467eec3335d7a59c",
+      "kind": "own-words",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "And the president to this day continues to perpetrate the lie that somehow he won this election by a landslide.",
+      "note": "McGovern, as Rules Committee chair, in a hearing aired by CNN (rush transcript). In the same hearing he asked Jim Jordan whether Joe Biden won fair and square. No Jan 6 objection by him found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jim McGovern \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jim McGovern January 6 2021 electoral votes statement objection",
+        "search: Jim McGovern Rules Committee statement 2020 presidential election Biden won",
+        "opened: https://www.thenation.com/?p=235104 (this is about his Jan 2017 objection to Alabama electors over the 2016 election, not 2020; not saved)",
+        "opened: https://www.nbcnews.com/video/rep-mcgovern-pushes-rep-jordan-to-acknowledge-biden-won-a-fair-election-99340357800 (reporter summary only, not saved)",
+        "opened: https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+        "not run: search 3 (interview/debate)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

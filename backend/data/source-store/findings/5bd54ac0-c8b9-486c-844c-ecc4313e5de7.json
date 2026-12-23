@@ -3340,6 +3340,46 @@
           "sha256": "3ccfaf635abe8f8ebb0ede347a3ac458ae08bbac4a0701654f0cefd2218dd7ed"
         }
       }
+    },
+    {
+      "id": "bfc6a69765fa7e186ef086616d1c76cc98a8698f888d190037b2a6cdbd0478ca",
+      "kind": "own-words",
+      "url": "https://barragan.house.gov/2022/09/22/rep-barragan-votes-for-the-presidential-election-reform-act/",
+      "date": "2022-09-22",
+      "date_precision": "day",
+      "passage": "“After the 2020 election, we saw attempts across the country to invalidate the results of the election, culminating in the January 6th attack.",
+      "note": "Barragán's House office release on her vote for the Presidential Election Reform Act. She does not name the winner on this page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2f26a1661ac6fc5180792540890413da8c88cb72a61d433c2945b6daac1a3ba4",
+      "kind": "own-words",
+      "url": "https://barragan.house.gov/2021/01/20/barragan-statement-on-the-inauguration-of-joseph-biden-and-kamala-harris/",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "“Our free and fair election chose leaders to meet this decisive moment in our history.",
+      "note": "Barragán's own inauguration statement on her House site; calls the election free and fair and says it chose Biden and Harris.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3396,6 +3436,28 @@
       "found": 1,
       "at": "2026-10-27T19:13:45.280Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nanette Barragán \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nanette Barragán January 6 2021 electoral votes statement objection",
+        "search: Nanette Barragán \"2020 election\" interview OR debate",
+        "opened: https://barragan.house.gov/barragan-calls-for-trumps-removal-from-presidency",
+        "opened: https://barragan.house.gov/2022/09/22/rep-barragan-votes-for-the-presidential-election-reform-act/",
+        "lead only, not opened: https://clerk.house.gov/Votes/2021010 (search snippet listed her Nay on a January 6 objection vote)",
+        "search: Nanette Barragán January 6 2021 statement Biden won election",
+        "search: Barragán statement election of Joe Biden Kamala Harris November 2020",
+        "opened: https://barragan.house.gov/2021/01/13/barragan-statement-on-impeaching-president-trump (nothing on the result)",
+        "opened: https://barragan.house.gov/2021/01/20/barragan-statement-on-the-inauguration-of-joseph-biden-and-kamala-harris/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

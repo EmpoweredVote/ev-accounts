@@ -1299,6 +1299,22 @@
       "found": 5,
       "at": "2026-10-30T15:00:34.985Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sydney Kamlager-Dove 2020 election Biden won OR stolen OR fraud",
+        "search: Sydney Kamlager-Dove January 6 2021 electoral votes statement objection (she was not in Congress then)",
+        "search: Sydney Kamlager-Dove 2020 election interview OR debate",
+        "opened: https://kamlager-dove.house.gov/media/press-releases/kamlager-dove-statement-certifying-results-2024-election"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

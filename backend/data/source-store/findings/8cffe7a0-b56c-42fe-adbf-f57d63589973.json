@@ -653,6 +653,66 @@
           "sha256": "9943a50ac1214fa46af91665ab215b431fab42b59af2cd6bb380ae9f0614717f"
         }
       }
+    },
+    {
+      "id": "c77888507997f86474e735df9e1abd5bbf5e6a8cdf3540e681e24cd27efdd830",
+      "kind": "own-words",
+      "url": "https://www.kaine.senate.gov/press-releases/video-kaine-on-senate-floor-urges-colleagues-to-oppose-challenges-to-electoral-college-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Instead we're contemplating an unprecedented objection that would be a massive disenfranchisement of American voters,” Kaine said.",
+      "note": "Senate floor remarks on objecting to electoral votes, published on his Senate site. He urged colleagues to oppose the objections; reason given was disenfranchisement of voters.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0392232d7e3c483e3247e46d1f5120fe0a9712180ff123756830f65ce92cbf60",
+      "kind": "own-words",
+      "url": "https://www.kaine.senate.gov/press-releases/video-kaine-on-senate-floor-urges-colleagues-to-oppose-challenges-to-electoral-college-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We are saying to states no matter how secure and accurate your elections are, we’ll gladly overthrow them if we don't like who you voted for.",
+      "note": "Same floor remarks; reason for opposing objections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d5dce34424239ee12f91f73b7209fcb9df102943f3eb4b4daf4ea5c4a8240ef5",
+      "kind": "own-words",
+      "url": "https://www.kaine.senate.gov/press-releases/kaine-statement-on-certification-of-electoral-college-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Senator Tim Kaine released the following statement upon the certification of the Electoral College results: “Today’s certification makes official what we have known since November: that at noon on January 20th, President-elect Biden and Vice President-elect Harris will lead our nation to a healthier, fairer, more prosperous future.",
+      "note": "Kaine's Senate press release after certification; refers to Biden as president-elect. Other line on page: \"Today's certification makes official what we have known since November\" (fragment).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -681,6 +741,21 @@
       "found": 3,
       "at": "2026-12-03T00:28:56.930Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Kaine January 6 2021 electoral votes statement objection",
+        "opened: https://www.kaine.senate.gov/press-releases/kaine-statement-on-certification-of-electoral-college-results",
+        "opened: https://www.kaine.senate.gov/press-releases/video-kaine-on-senate-floor-urges-colleagues-to-oppose-challenges-to-electoral-college-votes"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

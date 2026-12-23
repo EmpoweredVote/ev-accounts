@@ -21,6 +21,26 @@
         "fetched_at": "2026-10-30T14:59:41.460Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b4995ea444c8a4d84d40975fddbf843351b3300e3bd7861d99df32188d11844d",
+      "kind": "own-words",
+      "url": "https://michiganpublic.org/politics-government/2024-07-24/michigans-u-s-senate-race-meet-republican-candidate-mike-rogers",
+      "date": "2024-07-24",
+      "date_precision": "day",
+      "passage": "In that column, you wrote, “Refusing to recognize state-certified elections without evidence of fraud is an abdication of the higher responsibility to our Constitution.",
+      "note": "Michigan Public interview (2024). The host read out part of Rogers's January 2021 Washington Post column (about 2021-01-05); Rogers said he stands behind it and that if there is no evidence of fraud, results should be accepted. Quote is a partial excerpt of the column as printed by Michigan Public. It does not state who won. Later 2025-26 reports (not opened, blocked) describe other statements; not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -48,6 +68,26 @@
       "found": 1,
       "at": "2026-10-30T14:59:41.460Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Rogers Michigan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Rogers Michigan Senate \"2020 election\" interview OR debate",
+        "blocked: https://michiganadvance.com/2025/11/21/mike-rogers-once-denounced-election-denial-of-the-2020-election-now-hes-surrounded-by-it/ (403)",
+        "blocked: https://www.electionlawblog.org/2026/in-michigan-a-former-trump-critic-shifts-toward-election-skepticism/ (403)",
+        "blocked: https://www.aol.com/articles/mike-rogers-once-denounced-election-143034004.html (404)",
+        "opened: https://michiganpublic.org/politics-government/2024-07-24/michigans-u-s-senate-race-meet-republican-candidate-mike-rogers",
+        "search: Mike Rogers Senate Michigan Biden won 2020 election legitimately said",
+        "opened, not found: https://www.aol.com/articles/mike-rogers-once-denounced-election-143034004.html (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.228Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

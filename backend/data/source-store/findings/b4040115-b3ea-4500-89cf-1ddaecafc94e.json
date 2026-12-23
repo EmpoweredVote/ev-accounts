@@ -1968,6 +1968,24 @@
       "found": 1,
       "at": "2026-10-27T21:56:46.618Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lois Frankel \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Lois Frankel statement January 6 2021 electoral votes objection",
+        "search: Lois Frankel Trump 2020 election lost OR Biden won OR big lie",
+        "opened: https://capitolreleases.com/releases/4020377a-3633-49a4-971d-f5d1f7cc51f4",
+        "opened: https://patch.com/florida/southtampa/electoral-college-count-how-fls-congressional-delegation-voted",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/8102/lois-frankel/12/elections (HTTP 403)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

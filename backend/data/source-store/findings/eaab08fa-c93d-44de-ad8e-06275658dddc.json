@@ -696,6 +696,46 @@
           "sha256": "5d54f80e59f67742771b49111dd89b3579744127ee8bcd9a3c113d9b0a0fc570"
         }
       }
+    },
+    {
+      "id": "ca091a0d66e067e1167e87bf1940c1a02629007663a0c920bc07fae57b032f18",
+      "kind": "own-words",
+      "url": "https://www.coons.senate.gov/news/press-releases/senator-coons-statement-on-republican-efforts-to-overturn-2020-election-results",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“On November 3, the American people elected Joe Biden and Kamala Harris to serve as the next President and Vice President of the United States.",
+      "note": "Coons's own Senate press release of Jan 6, 2021 saying who won. Quote is a clipped phrase of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1848b9304b8d37a7a23cfa35dae556160fe67fe46d4855968f22ff143cb093a0",
+      "kind": "own-words",
+      "url": "https://www.coons.senate.gov/news/press-releases/senator-coons-statement-on-republican-efforts-to-overturn-2020-election-results",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The election results have been certified by election officials and governors of both parties in every state.",
+      "note": "Same Coons press release (coons.senate.gov), on certification of the result. Quote is a single sentence as returned.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -723,6 +763,21 @@
       "found": 3,
       "at": "2026-10-31T00:47:09.038Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chris Coons \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Coons January 6 2021 electoral votes statement objection",
+        "opened: https://www.coons.senate.gov/news/press-releases/senator-coons-statement-on-republican-efforts-to-overturn-2020-election-results"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

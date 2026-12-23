@@ -1696,7 +1696,108 @@
           "sha256": "18a85447c70d416fdda5515ce24fe0e90a8da894fdd8c9abba6bb0db60f77e2c"
         }
       }
+    },
+    {
+      "id": "1094a092ac85764170d27fddccc3097b282bc1af6fdc5e38441a2df2a5e7df17",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-statement-on-vote-during-electoral-certification-process",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "As I said I would, I voted in support of an objection raised during the Electoral College certification in order to voice concerns about irregularities that occurred in the 2020 election.",
+      "note": "Fleischmann's own House press release; a record of an objection vote with his stated reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "637989313805c77810740ef39d4205e9b7fe4292784bfec529abf1a7ef1b2288",
+      "kind": "own-words",
+      "url": "https://fleischmann.house.gov/media/press-releases/fleischmann-statement-on-vote-during-electoral-certification-process",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Millions of Americans, including many of my constituents, have expressed these concerns over these last two months.",
+      "note": "Same press release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "247341cbc0057fa101f860dd18b7c04892338c9560798058437b478c8cd31964",
+      "kind": "own-words",
+      "url": "https://newschannel9.com/news/beyond-the-podium/know-your-candidates/rep-fleischmann-discusses-his-tweet-on-election-that-said-what-were-seeing-is-fraud",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "To me that smacks of the term fraud",
+      "note": "Fleischmann in a NewsChannel 9 (Chattanooga) interview about his tweet, discussing voting rolls in Nevada.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chuck Fleischmann \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Fleischmann \"2020 election\" interview OR debate OR town hall Biden legitimate president irregularities",
+        "opened: https://fleischmann.house.gov/media/press-releases/fleischmann-statement-on-vote-during-electoral-certification-process",
+        "opened: https://newschannel9.com/news/beyond-the-podium/know-your-candidates/rep-fleischmann-discusses-his-tweet-on-election-that-said-what-were-seeing-is-fraud",
+        "Not opened: Times Free Press Jan 2021 constituents story (pressreader). No later change of view found; no own words after January 2021 found.",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.260Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

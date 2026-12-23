@@ -1752,7 +1752,63 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "87fbd8c8fa25afc7c8457384ee662f4ae3f7c5cec3a95ed8b3010e201b678231",
+      "kind": "own-words",
+      "url": "https://sewell.house.gov/2021/1/rep-sewell-statement-certification-electoral-college-results",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Terri Sewell released the following statement as the House and Senate vote to certify the Electoral College results: “In November, the American people spoke loud and clear – and they chose Joe Biden to be the next president of the United States.",
+      "note": "Sewell's official House press release before the joint session; fragment of sentence as returned by fetch tool.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "07f3a17b4682cc3d7d5705a3abaf19e614c39ae35590cdc7aafe4bec1a156922",
+      "kind": "own-words",
+      "url": "https://sewell.house.gov/2021/1/rep-sewell-statement-certification-electoral-college-results",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“I will vote against all efforts today to overturn the lawful election of our duly elected President-Elect Joe Biden and Vice President-Elect Kamala Harris.",
+      "note": "Same official press release; states she will vote against objections to electors.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Terri Sewell January 6 2021 electoral votes statement objection",
+        "search: Terri Sewell \"2020 election\" interview Biden won",
+        "opened: https://sewell.house.gov/2021/1/rep-sewell-statement-certification-electoral-college-results"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

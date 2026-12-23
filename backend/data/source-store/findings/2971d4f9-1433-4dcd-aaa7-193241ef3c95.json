@@ -1017,6 +1017,86 @@
           "sha256": "35d01ce574ab810b0690ffb4a7c33fdee46c314dfbfe96eb917e2480f40e8c4d"
         }
       }
+    },
+    {
+      "id": "e5b7fa3b20559982a11ba92c410e1d17d8839f79830fd9f47be63aa067b61acb",
+      "kind": "own-words",
+      "url": "https://www.crapo.senate.gov/media/newsreleases/crapo-statement-on-january-6-joint-session-of-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "That is why I will not join efforts to have Congress reject validly certified Electoral College votes.”",
+      "note": "Senator Crapo's own press release (crapo.senate.gov). Reason given: the election of the president is entrusted to the states, not Congress. He does not say in this text who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7cc3fd2d64dbd5331e2774ec4b1a41e43a00c5104b9221376415912472840a12",
+      "kind": "own-words",
+      "url": "https://www.crapo.senate.gov/media/newsreleases/crapo-statement-on-january-6-joint-session-of-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“During the course of our nation’s history, there have been occurrences of voting irregularities and fraud, including in this election.",
+      "note": "Same press release. He says irregularities and fraud occurred and calls for a thorough examination, especially where allegations are strongest; he does not say whether they changed who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4e3b98fec878b4487c1d860b7a34dcd6028d6de9548f8817d26fd206367d890",
+      "kind": "own-words",
+      "url": "https://www.spokesman.com/stories/2020/dec/15/mcmorris-rodgers-newhouse-other-nw-republicans-ack",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "“The Electoral College certified Joe Biden as President-elect,” Crapo said.",
+      "note": "Crapo's statement as quoted in The Spokesman-Review, 15 Dec 2020, after the Electoral College vote. It says the Electoral College certified Biden as President-elect. It does not say whether the election was fair or had problems. The quote is cut off at the comma, and the quote marks and 'Crapo said' come from the newspaper.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "81f5c942f40e8d12ec0bbf4dddeadb3efac12372f95d12e6144282fa7780c55f",
+      "kind": "own-words",
+      "url": "https://www.crapo.senate.gov/media/newsreleases/crapo-risch-submit-idaho-committees-recommended-standards-for-fair-and-honest-elections-to-congressional-record",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "It is imperative that Congress moves quickly to convene a commission to study irregularities in the 2020 presidential election and make recommendations for meaningful reforms.",
+      "note": "Joint statement of Sens. Crapo and Risch, 5 Jan 2021, published on Crapo's Senate website. It calls for a commission to study 'irregularities' in the 2020 election. It does not say whether any such problems changed who won. The quote is the start of a longer sentence, which goes on to mention recommendations for reforms.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1044,6 +1124,26 @@
       "found": 9,
       "at": "2026-12-03T00:29:41.723Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Crapo \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Crapo January 6 2021 electoral votes statement objection",
+        "search: Mike Crapo \"2020 election\" interview OR debate",
+        "opened: https://www.crapo.senate.gov/media/newsreleases/crapo-statement-on-january-6-joint-session-of-congress",
+        "search: Mike Crapo 2020 election Biden won fair statement certification",
+        "opened: https://www.crapo.senate.gov/media/newsreleases/crapo-risch-submit-idaho-committees-recommended-standards-for-fair-and-honest-elections-to-congressional-record",
+        "opened: https://www.spokesman.com/stories/2020/dec/15/mcmorris-rodgers-newhouse-other-nw-republicans-ack",
+        "opened: https://www.crapo.senate.gov/media/newsreleases/crapo-statement-on-january-6-joint-session-of-congress (date check only)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

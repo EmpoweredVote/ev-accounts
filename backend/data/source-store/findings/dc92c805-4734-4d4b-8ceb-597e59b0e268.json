@@ -990,7 +990,67 @@
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
       }
+    },
+    {
+      "id": "33d5a7a7acbe74eca45c44922404a10890f556823114c94e6388b2a617de96a3",
+      "kind": "own-words",
+      "url": "https://www.hirono.senate.gov/news/videos/view/senator-hirono-on-electoral-college-certification-i-intend-to-do-whats-right",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "Donald Trump lost the election and Joe Biden will become the 46th President.",
+      "note": "Senator Hirono's own Senate website, release titled 'Senator Hirono on Electoral College Certification: I Intend To Do What's Right'; page date read as January 8, 2021. Says who won. Her roll-call vote on objections was only seen on a third-party page (not opened), so not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5b1c8d8f2eec4e55012d42740079f6d964bf4a5ebe185184491ecb872c321bdd",
+      "kind": "own-words",
+      "url": "https://www.hirono.senate.gov/news/videos/view/senator-hirono-the-one-person-who-does-not-acknowledge-that-the-election-is-over-is-donald-trump",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "The President must acknowledge the election is over.",
+      "note": "Hirono's remarks on her Senate video page. She says the election is over. She does not name the winner or say whether it was fair. Open point only partly addressed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mazie Hirono January 6 2021 electoral votes statement objection",
+        "opened: https://www.hirono.senate.gov/news/videos/view/senator-hirono-on-electoral-college-certification-i-intend-to-do-whats-right",
+        "opened: https://www.hirono.senate.gov/news/press-releases/senator-hirono-statement-on-anniversary-of-the-january-6th-attack-on-the-us-capitol",
+        "search: Mazie Hirono statement January 6 anniversary 2020 election free and fair",
+        "search: Hirono Biden won 2020 election Trump big lie",
+        "opened: https://www.hirono.senate.gov/news/press-releases/video-hirono-presses-bonditrump-nominee-for-attorney-generalon-2020-election-results-independence-of-doj",
+        "opened: https://www.hirono.senate.gov/news/videos/view/senator-hirono-the-one-person-who-does-not-acknowledge-that-the-election-is-over-is-donald-trump"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

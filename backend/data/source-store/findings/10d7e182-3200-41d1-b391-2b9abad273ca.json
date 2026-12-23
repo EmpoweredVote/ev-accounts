@@ -1095,6 +1095,26 @@
           "sha256": "96d113c5147d7f3846b9a34856faa62949e31404852bde5e8c5eaf931f39973b"
         }
       }
+    },
+    {
+      "id": "09e5dc1c9cce08ea7d92cbf633f587a9f0beaf942a184a8e6fec203779ea5ccd",
+      "kind": "own-words",
+      "url": "https://crockett.house.gov/media/press-releases/congresswoman-jasmine-crockett-appointed-new-january-6th-subcommittee",
+      "date": "2025-09-08",
+      "date_precision": "day",
+      "passage": "A violent mob, fueled by Donald Trump’s lies, stormed the Capitol to overturn a free and fair election.",
+      "note": "Crockett's statement in her official House press release on being named to a January 6 subcommittee. Calls the election overturned in the attack 'free and fair'; does not name the winner. Not in Congress in Jan 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1117,6 +1137,21 @@
       "found": 0,
       "at": "2026-12-03T00:28:37.166Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jasmine Crockett \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jasmine Crockett \"Trump lost\" 2020 election stolen lie",
+        "opened: https://crockett.house.gov/media/press-releases/congresswoman-jasmine-crockett-appointed-new-january-6th-subcommittee"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -565,5 +565,23 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Craig Goldman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Craig Goldman January 6 2021 electoral votes statement objection",
+        "search: Craig Goldman \"2020 election\" interview OR debate",
+        "search: Craig Goldman Texas state representative 2020 election Biden legitimate OR fraud",
+        "search: Craig Goldman Fort Worth congressional candidate 2024 Trump 2020 election"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

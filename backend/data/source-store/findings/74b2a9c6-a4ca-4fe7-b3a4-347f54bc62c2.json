@@ -2338,7 +2338,42 @@
           "sha256": "7d6209c3b179cb629112c557e54f52e53b8f76cb55e6751a6735e7efb0453ddd"
         }
       }
+    },
+    {
+      "id": "160e153f4df0d863bf22bf7e9f06cf932b58244a5ec869d498bc3b0df31f0ecf",
+      "kind": "own-words",
+      "url": "https://adamsmith.house.gov/news/press-releases/rep-smith-statement-capitol-campus-insurrection",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Congress will do its job. This election will be certified, and Joe Biden will, as he was duly elected to do, take office as our next President on January 20th.\"",
+      "note": "Smith's House press release issued during the Capitol breach; says Congress will certify. Does not say who won or discuss fairness.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adam Smith congressman January 6 2021 electoral votes statement Biden election",
+        "opened: https://adamsmith.house.gov/news/press-releases/rep-smith-statement-capitol-campus-insurrection"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

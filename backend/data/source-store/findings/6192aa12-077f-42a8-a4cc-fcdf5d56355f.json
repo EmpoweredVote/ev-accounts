@@ -903,6 +903,26 @@
           "sha256": "7315c678b1749e6effe8875f951a18562b23d69a69cfc548d6b6cf16397d1252"
         }
       }
+    },
+    {
+      "id": "ede6535ce32f5c1e7a376cc2f5e22da2dbf5381923cbbd5c8cef34584f74ab2c",
+      "kind": "own-words",
+      "url": "https://budzinski.house.gov/posts/budzinski-statement-on-the-anniversary-of-the-january-6th-attack-on-the-u-s-capitol",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "“Two years ago, a violent mob attacked our nation’s capitol in an attempt to overthrow a free and fair election.",
+      "note": "From Budzinski's own House statement on the anniversary of January 6. She calls the election free and fair; it does not name Biden or the year.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -927,6 +947,21 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nikki Budzinski \"2020 election\" Biden won OR stolen OR fraud (nothing about her)",
+        "search: Nikki Budzinski January 6 anniversary OR \"election deniers\" OR \"Biden\" 2020 election statement",
+        "opened: https://budzinski.house.gov/posts/budzinski-statement-on-the-anniversary-of-the-january-6th-attack-on-the-u-s-capitol"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1267,7 +1267,87 @@
           "sha256": "1edd92d82b8676f92e296e20a860b4f2432597fe5334ebf47a95e7606774d9e0"
         }
       }
+    },
+    {
+      "id": "5694cabf25257d956f7c99098476190d949e73694f8dd40d45bccc13eb0ac419",
+      "kind": "own-words",
+      "url": "https://leaderarchive-hoyer.house.gov/content/hoyer-statement-electoral-college-affirming-results-election",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "The 2020 election is now definitively over.",
+      "note": "Hoyer's own press release on the Electoral College vote, published on his House leader archive page. The page also says Biden and Harris crossed the 270-vote threshold.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a6b81208ead7c8c63d8653ecd2c71adededa12d40f0266d3d470a34b7aad41c7",
+      "kind": "own-words",
+      "url": "https://leaderarchive-hoyer.house.gov/content/hoyer-urges-members-honor-oaths-defend-and-preserve-constitution-and-our-democracy",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I will vote to respect the people's decision and defend our system of government as we know it.\"“I urge my colleagues to vote no on this objection, as McConnell said, a danger to our democracy.”",
+      "note": "Hoyer's floor remarks on the objection to Arizona's electors, published by his office. He gave the reason that the objection was a danger to democracy and said it would not change the clear victory of President-elect Biden. This quote is the reason he gave, not a record of a vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9234145a32ba4e1e0248c696a10352374f3d4c27ad44838a81796140c647eab2",
+      "kind": "own-words",
+      "url": "https://leaderarchive-hoyer.house.gov/content/hoyer-statement-supreme-court-rejecting-texas-led-lawsuit-overturn-election",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "The results are clear, there was no widespread fraud, and Joe Biden is the next President of the United States.",
+      "note": "Press release by Hoyer's office on the Supreme Court rejecting the Texas-led suit. Says who won and that there was no widespread fraud. The page does not use the words fair or free.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steny Hoyer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Steny Hoyer January 6 2021 House floor objection Arizona Pennsylvania electors remarks",
+        "opened: https://leaderarchive-hoyer.house.gov/content/hoyer-statement-electoral-college-affirming-results-election",
+        "opened: https://leaderarchive-hoyer.house.gov/content/hoyer-urges-members-honor-oaths-defend-and-preserve-constitution-and-our-democracy",
+        "not run: the interview/debate search and later-year searches (his office pages already settle who won)",
+        "search: Steny Hoyer statement 2020 election free and fair Biden won Texas v. Pennsylvania",
+        "opened: https://leaderarchive-hoyer.house.gov/content/hoyer-statement-supreme-court-rejecting-texas-led-lawsuit-overturn-election"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.227Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

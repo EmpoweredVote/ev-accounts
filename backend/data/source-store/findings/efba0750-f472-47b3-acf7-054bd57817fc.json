@@ -1878,7 +1878,90 @@
           "sha256": "96d113c5147d7f3846b9a34856faa62949e31404852bde5e8c5eaf931f39973b"
         }
       }
+    },
+    {
+      "id": "360993beb94502f279f4ca21057ed1ac6787cca0deb86c2523dc121b037a81c9",
+      "kind": "own-words",
+      "url": "https://hayes.house.gov/2021/1/hayes-statement-us-capitol-security-breach",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I will not be dissuaded by a band of menacing cowards who refuse to concede an election.",
+      "note": "Hayes's own House office statement on January 6, 2021 after the Capitol breach. Does not name who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "574f944036bcd1a307225e6d49d1f3827f67d2d600e7a0b3e6386b5002ec1c49",
+      "kind": "own-words",
+      "url": "https://hayes.house.gov/2021/1/hayes-calls-removing-president-trump-office",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "He violated his oath to protect and defend our country for the express purpose of overturning a national election.",
+      "note": "Hayes's own House office statement calling for removal of the then-president. Does not mention electoral votes or Biden by name.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8130892eedcc0915ae3b54fa1b92e08b77435669f9a9f72b42fbe69df2053f38",
+      "kind": "own-words",
+      "url": "https://hayes.house.gov/2021/8/hayes-statement-passage-thejohn-lewis-voting-rights-advancement-act",
+      "date": "2021-08-24",
+      "date_precision": "day",
+      "passage": "This year, Republican-controlled state legislatures across the nation have accelerated their voter suppression campaign, fed by former President Trump’s Big Lie about the results of the 2020 election.",
+      "note": "Hayes's own press release, House site. Calls claims about the 2020 results a lie; does not name the winner. Quote is the end of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jahana Hayes January 6 2021 electoral votes statement",
+        "search: Jahana Hayes \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jahana Hayes House floor Biden won election objection electoral votes 2021 remarks (no floor remarks found)",
+        "opened: https://hayes.house.gov/2021/1/hayes-calls-removing-president-trump-office",
+        "opened: https://hayes.house.gov/2021/1/hayes-statement-us-capitol-security-breach",
+        "opened: https://hayes.house.gov/media/press-releases/hayes-statement-vote-impeachment-president-trump",
+        "search: Jahana Hayes Biden won 2020 fair secure certification",
+        "search: Hayes election Biden won Trump lost statements",
+        "opened: https://hayes.house.gov/2021/8/hayes-statement-passage-thejohn-lewis-voting-rights-advancement-act",
+        "opened: https://hayes.house.gov/2022/1/hayes-statement-on-the-freedom-to-vote-john-r-lewis-act (nothing on 2020)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

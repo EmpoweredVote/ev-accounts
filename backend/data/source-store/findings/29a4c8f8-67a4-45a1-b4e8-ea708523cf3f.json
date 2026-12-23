@@ -2818,6 +2818,46 @@
           "sha256": "f3ddc07c904710d317243c9ff95212a29eac9b2a6fbc64d76db0b2a94ffcc547"
         }
       }
+    },
+    {
+      "id": "8e8927c17c511d2e66c4d80995371095fad7197557c23b4f19527f49ee84e85b",
+      "kind": "own-words",
+      "url": "https://panetta.house.gov/media/press-releases/congressman-panetta-statement-capitol-ground-riot-0",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "There is no valid dispute who won, and who lost, the 2020 election.",
+      "note": "Press release on his own House site, January 7, 2021, after the Capitol riot. States who won and that no valid dispute exists.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7949b227995e275cb657f6dc945bf7ce26729898120fc2b165a817c1c2dc3c4",
+      "kind": "own-words",
+      "url": "https://panetta.house.gov/media/press-releases/congressman-panetta-statement-capitol-ground-riot-0",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Our nation definitively chose Joe Biden and Kamala Harris to serve as our next President and Vice President.",
+      "note": "Same release. Also says he would certify the results of a 'free, fair, and decisive election'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2869,6 +2909,22 @@
       "found": 2,
       "at": "2026-10-27T18:41:55.795Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jimmy Panetta January 6 2021 electoral votes statement objection",
+        "search: Jimmy Panetta \"2020 election\" Biden won OR stolen OR fraud",
+        "(not run: the 'interview OR debate' search, for lack of time)",
+        "opened: https://panetta.house.gov/media/press-releases/congressman-panetta-statement-capitol-ground-riot-0"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

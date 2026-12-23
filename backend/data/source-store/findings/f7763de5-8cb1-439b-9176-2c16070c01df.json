@@ -1041,5 +1041,21 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chuck Edwards 2020 election Biden won OR stolen OR fraud",
+        "search: Chuck Edwards 2020 election interview OR debate Cawthorn certify",
+        "opened: https://casite-498466.cloudaccess.net/archives/item/33744-will-chuck-edwards-condemn-attempt-to-steal-election (the 'legitimate' quote is from his opponent's spokesperson, not Edwards; not used)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

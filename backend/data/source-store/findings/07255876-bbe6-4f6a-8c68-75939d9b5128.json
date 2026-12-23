@@ -2968,7 +2968,46 @@
           "sha256": "89e5de10bab47f2786500a00c91666db1d944cdd904ac881d4c6e02db8eb7cf8"
         }
       }
+    },
+    {
+      "id": "63ba2a1a1bad88883de47d935e030d715d39a3297aac37c7b72e27d324c46bb3",
+      "kind": "own-words",
+      "url": "https://khanna.house.gov/media/press-releases/statement-khanna-anniversary-january-6-insurrection",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "We're still learning just how far the Trump administration was willing to go to overturn the results of our election.",
+      "note": "Khanna's own office statement on the one-year anniversary of January 6. It speaks of efforts to overturn the result; it does not say outright who won. No record found of him objecting to electors.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ro Khanna 2020 election Biden won OR stolen OR fraud",
+        "search: Ro Khanna January 6 2021 electoral votes statement objection",
+        "search: Ro Khanna 2020 election interview OR debate",
+        "opened: https://www.wbur.org/hereandnow/2021/01/06/ro-khanna-electoral-certification (interview description only, no usable words)",
+        "opened: https://khanna.house.gov/media/press-releases/statement-khanna-anniversary-january-6-insurrection",
+        "blocked (HTTP 429): https://www.democracynow.org/2020/11/9/ro_khanna_2020_election_progressives"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

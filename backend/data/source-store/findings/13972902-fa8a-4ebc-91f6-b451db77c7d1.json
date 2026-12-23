@@ -2350,6 +2350,26 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "9acf0a7115ddc93a0fb03aa5596df10477571f2bfecfb85a11fc25350c78d525",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/homenews/campaign/4930960-byron-donalds-cnn-2020-election/amp",
+      "date": "2024-10-13",
+      "date_precision": "day",
+      "passage": "“If you look at what happened in Pennsylvania, Arizona and other jurisdictions in 2020, they did not follow election procedures passed by the state legislature.",
+      "note": "Donalds on CNN State of the Union, as reported by The Hill (Oct 13, 2024), giving his reason about Pennsylvania and Arizona in 2020. Clipped; no fraud word and no statement of who won. His Jan 2021 objection vote and reason are only in search snippets; no page opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2403,6 +2423,27 @@
       "found": 7,
       "at": "2026-12-22T19:29:12.290Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Byron Donalds \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Byron Donalds January 6 2021 electoral votes statement objection",
+        "opened: https://digital-release.thehill.com/homenews/campaign/4930960-byron-donalds-cnn-2020-election/amp",
+        "blocked: https://www.marconews.com/story/news/government/2020/12/31/donalds-first-act-congress-objecting-counting-votes/4103597001/ (402)",
+        "blocked: https://www.fox4now.com/news/local-news/byron-donalds-to-object-certification-of-electoral-votes (404)",
+        "blocked: https://www.floridaphoenix.com/2021/01/07/capitol-incursion-didnt-deter-these-fl-republicans-from-voting-against-certification-of-biden-harris-election/ (403)",
+        "blocked: https://floridapolitics.com/archives/405392-three-florida-members-of-congress-signal-they-wont-certify-joe-biden-win (402)",
+        "blocked: House clerk roll call pages (503)",
+        "search: Byron Donalds objection electoral votes January 6 2021 reason statement Biden won"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

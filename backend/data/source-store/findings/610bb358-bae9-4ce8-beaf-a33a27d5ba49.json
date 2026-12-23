@@ -2936,6 +2936,86 @@
           "sha256": "22db2af8c3bd47efdabd8aab69db3b62c1b5f32541e225bd184b387c9ebfba1b"
         }
       }
+    },
+    {
+      "id": "54bbe6d777f8ba30a4fe3eab312b3dca8131b485c023f7fd52c743b111712b83",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-was-not-protest-it-was-attempted-coup",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We will return to the floor as soon as possible to finish certifying the results of the electoral college and declaring Joe Biden and Kamala Harris the next president and vice president of the United States.\"",
+      "note": "Her press release on her House site, written the day of the Capitol attack; says Congress would return to finish certifying the electoral results. Quote is a fragment returned exactly by the page tool; the surrounding sentence was not given.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0e233a2df030dcfdcdcca1631e73ba1608d2f03ea45bf8d1ccd3b50c1d6096c6",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-was-not-protest-it-was-attempted-coup",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Capitol Building to try to prevent us from certifying the election for his opponent.",
+      "note": "Same release; she describes the attack as an effort to block certification of the election result. Fragment only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "243eaae2429adcb49bca4c16b2375cd37d5777aae90459839ecc65519039f3ae",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2021/01/06/colorado-reacts-electoral-college-melee-in-d-c-rattles-rockies-delegation/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“The Arizona Supreme Court has already unanimously rejected the GOP’s attempt to challenge the election there,” DeGette said, nodding to Cruz’s likely run for the party’s nomination in 2024.",
+      "note": "DeGette's reason, as quoted by Colorado Politics (Joey Bunch), for opposing the objection to Arizona's electors on Jan 6, 2021. She also said \"This is nothing more than a shameful publicity stunt.\" Does not say in so many words who won or that the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cee1f2a2a08dd4246dfb850175d0d205a60255d6824ee1e03a61673e419c2fa3",
+      "kind": "own-words",
+      "url": "https://degette.house.gov/media-center/press-releases/degette-statement-anniversary-jan-6-attack-us-capitol",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Despite Trump and his supporters' deadly attempt to thwart our democratic process, our Democracy held.",
+      "note": "DeGette's own press release on the first anniversary of Jan 6. Does not name the winner or address fairness.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2968,6 +3048,23 @@
       "found": 8,
       "at": "2026-12-22T19:23:20.055Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Diana DeGette January 6 2021 electoral votes statement 2020 election",
+        "opened: https://degette.house.gov/media-center/press-releases/degette-was-not-protest-it-was-attempted-coup",
+        "opened: https://degette.house.gov/media-center/press-releases/degette-statement-anniversary-jan-6-attack-us-capitol",
+        "search: Diana DeGette statement January 6 2021 electoral votes objection Biden legitimately won",
+        "opened: https://www.coloradopolitics.com/2021/01/06/colorado-reacts-electoral-college-melee-in-d-c-rattles-rockies-delegation/"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

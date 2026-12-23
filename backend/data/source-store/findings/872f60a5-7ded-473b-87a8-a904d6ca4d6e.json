@@ -1333,6 +1333,28 @@
           "sha256": "a0ca1c79bc4a0ecbc825e566563093c8257f3a66ef1fdb54ba51d2125ddca304"
         }
       }
+    },
+    {
+      "id": "d3867225e3cd5961d82adbad7b619c1c0b684452d396b032cb06aaa59c717423",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS38.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "YEAS--7 Cruz Hawley Hyde-Smith Lummis Marshall Scott (FL) Tuberville NAYS--92 Baldwin Barrasso Bennet Blackburn Blumenthal Blunt Booker",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Congressional Record roll call: Booker is listed among the Senators voting nay on the Pennsylvania objection (not sustained, 7 yeas, 92 nays). The quo",
+      "note": "Congressional Record roll call: Booker is listed among the Senators voting nay on the Pennsylvania objection (not sustained, 7 yeas, 92 nays). The quote is only his name in the roll call; no reason from him on this page. Quote is thin.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.237Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1358,6 +1380,26 @@
       "found": 7,
       "at": "2026-12-03T00:47:03.070Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Cory Booker \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Cory Booker January 6 2021 electoral votes statement objection",
+        "search: Cory Booker \"2020 election\" interview OR debate",
+        "search: Cory Booker \"Biden won\" 2020 election hearing nominee",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS38.htm",
+        "opened: https://thehub.news/booker-rips-trump-for-fanning-the-flames-of-conspiracy (only clipped fragments, not saved)",
+        "opened: https://www.booker.senate.gov/news/videos/watch/senator-cory-bookers-floor-remarks-remember-january-6th-insurrection (video, no transcript)",
+        "blocked: https://www.mediaite.com/media/tv/be-a-man-cory-booker-berates-trump-judicial-nominee-in-2020-election-grilling/ (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.237Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

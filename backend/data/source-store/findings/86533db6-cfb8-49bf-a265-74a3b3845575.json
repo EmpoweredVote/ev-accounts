@@ -2089,7 +2089,44 @@
           "sha256": "aa87c9db0ad4aa60607a066f0399ca2b5d69be4505c00d48b2a9b31d11801fd8"
         }
       }
+    },
+    {
+      "id": "95042cae6ef7a83e521953e77dd56cdc7da240eb1fb67da085e9d8afdbfafc2e",
+      "kind": "own-words",
+      "url": "https://www.commondreams.org/news/2021/01/07/ocasio-cortez-says-cruz-and-hawley-must-resign-or-be-expelled-senate",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "\"If you do not, the Senate should move for your expulsion",
+      "note": "Her tweet to Sens. Cruz and Hawley, as reported by Common Dreams (a news site). It concerns their objections to electors; it does not itself say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alexandria Ocasio-Cortez January 6 2021 electoral votes statement objection Biden won",
+        "search: Ocasio-Cortez \"2020 election\" Biden won legitimate statement House floor electoral votes Jan 6",
+        "opened: https://www.commondreams.org/news/2021/01/07/ocasio-cortez-says-cruz-and-hawley-must-resign-or-be-expelled-senate",
+        "opened: https://www.huffpost.com/entry/ocasio-cortez-biden-presidency-gop-house-certification_n_60d6b632e4b0dcd799a71de2"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.241Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

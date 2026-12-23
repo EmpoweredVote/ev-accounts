@@ -43,6 +43,23 @@
       "found": 1,
       "at": "2026-10-30T15:01:44.691Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Bessent \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Bessent asked who won 2020 election Biden confirmation hearing",
+        "search: Scott Bessent \"2020 election\" interview OR debate",
+        "search: Scott Bessent January 6 2021 electoral votes statement objection",
+        "no page opened: no result carried his words on the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

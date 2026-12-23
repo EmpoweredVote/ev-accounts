@@ -441,6 +441,26 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "ea09458a019354efa59750591cdb3167855314d4a117c07add4532e41f0bad84",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/asked-nys-19th-house-district-090411686.html?fr=sycsrp_catchall",
+      "date": "2022-11-04",
+      "date_precision": "day",
+      "passage": "We need to restore and strengthen our Democracy and our faith in it, not undermine it.Who won the 2020 presidential election?Joe Biden.",
+      "note": "Riley's answer to the questionnaire question 'Who won the 2020 presidential election?' as a candidate for NY-19, in a Times Herald-Record (USA TODAY Network) piece republished on Yahoo. He added: 'The fact that candidates even need to be asked this question demonstrates the perilous state of our Democracy.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -469,6 +489,27 @@
       "found": 2,
       "at": "2026-12-03T00:28:15.740Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Riley \"2020 election\" Biden won OR stolen OR fraud (nothing about him)",
+        "search: Josh Riley congressman Ithaca January 6 election certified Biden legitimately won (nothing)",
+        "search: Josh Riley statement January 6 anniversary (nothing)",
+        "search: Josh Riley 2022 Biden election Molinaro",
+        "opened: https://www.yahoo.com/news/asked-nys-19th-house-district-090411686.html (Times Herald-Record candidate questionnaire, 2022)",
+        "note: not in Congress on January 6, 2021",
+        "search: Josh Riley Biden legitimately won 2020 election debate Marc Molinaro",
+        "search: Josh Riley 2020 election Biden won NY-19 candidate says election legitimate January 6",
+        "opened: https://riley.house.gov/issues/congress (nothing on the 2020 result)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -486,6 +486,66 @@
           "sha256": "1a134dc6fb78b4f47993004c2a93c2a9d74788d27cd3d4245cd3df348afa4ae5"
         }
       }
+    },
+    {
+      "id": "cefd33971cad2df55e7e43eef90439998fb64b62cacfa6df60ba20bedf74404f",
+      "kind": "own-words",
+      "url": "https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "6, 2021, saying, “Democracy is held together by people’s confidence in the election and their willingness to abide by its results.”",
+      "note": "Rubio's words from a Jan 6, 2021 clip, played back on NBC's Meet the Press (May 2024) and quoted by FactCheck.org. It is general; it does not name the 2020 winner. He voted against objections that day (Congressional Record S38 roll call lists him among the 92 nays on the Pennsylvania objection), but I found no text of his own reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cc66d7a789a0ead94cf2187ab0dd52e8f08de1bfdbff5605e7ddf41800c32662",
+      "kind": "own-words",
+      "url": "https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims",
+      "date": "2024-05-19",
+      "date_precision": "day",
+      "passage": "“They look at what happened in Arizona, 200,000 ballots that the signatures didn’t match,” he said.",
+      "note": "Rubio on NBC Meet the Press, May 19, 2024, on why people lose confidence in elections; quoted by FactCheck.org (which disputes the claim). He did not say in this piece who won in 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4478e5bab3d5bcdc07bd66ef5757d2f065d425d153a827fa80d086cbe15ffdb0",
+      "kind": "own-words",
+      "url": "https://www.nhpr.org/national/2020-11-16/sen-rubio-joins-small-group-of-republican-senators-calling-biden-president-elect",
+      "date": "2020-11-16",
+      "date_precision": "day",
+      "passage": "\"Ultimately that's what the results, the preliminary results, seem to indicate.",
+      "note": "Rubio to reporters on 16 Nov 2020 (NPR story) about Biden being president-elect. He called the results preliminary and added the president 'has legal claims in court and he'll continue to pursue those.' He does not say the election was fair or free of problems.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -516,6 +576,28 @@
       "found": 4,
       "at": "2026-12-03T00:27:20.395Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Marco Rubio \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Marco Rubio January 6 2021 electoral votes statement objection",
+        "search: Marco Rubio \"2020 election\" interview OR debate",
+        "search: Rubio Senate floor speech January 6 2021 text",
+        "opened: https://www.factcheck.org/2024/05/rubio-spreads-debunked-2020-election-fraud-claims",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS38.htm (roll call only, no remarks)",
+        "opened: https://www.news4jax.com/news/local/2021/01/07/marco-rubio-rick-scott-vote-no-on-challenge-to-bidens-arizona-win (no reason given)",
+        "search: Marco Rubio 2020 election Biden won legitimately statement Senate",
+        "opened: https://www.npr.org/sections/biden-transition-updates/2020/11/16/935594118/sen-rubio-joins-small-group-of-republican-senators-calling-biden-president-elect (timed out)",
+        "opened: https://www.nhpr.org/national/2020-11-16/sen-rubio-joins-small-group-of-republican-senators-calling-biden-president-elect (same NPR story)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

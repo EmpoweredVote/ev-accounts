@@ -929,7 +929,88 @@
           "sha256": "1d7218dd621806c2c6d183a90b23c8f28687d168f26d9c3b3f1b3c4f1baf9ca5"
         }
       }
+    },
+    {
+      "id": "9b74b94e540cfc11d3c4bd1d1e8526ed862adc922d2ff9aa66f58861c2979a3e",
+      "kind": "record",
+      "url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-votes-to-count-the-electoral-college-vote",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "My conclusion was that by objecting to state-certified Electoral College votes, the Congress would be dramatically expanding its limited constitutional role in presidential elections by usurping the explicit constitutional power of the states and the people to elect the president.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Sullivan's own press release explaining his vote to count the electoral votes (no objection). Reason: Congress would expand its limited role and usurp",
+      "note": "Sullivan's own press release explaining his vote to count the electoral votes (no objection). Reason: Congress would expand its limited role and usurp the states' power. The sentence continues 'its limited constitutional role in presidential elections by usurping the explicit constitutional power of the states and the people to elect the president.' He calls Biden 'President-elect' in the same release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "28042616dfe6bf9abd9b78a431c1f5af1b2c9aae93edc79a90b1255c3ed4c94e",
+      "kind": "own-words",
+      "url": "https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-votes-to-count-the-electoral-college-vote",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Although I stand ready to work in a bipartisan manner with President-elect Biden, I am deeply concerned that the incoming administration will work to undermine much of the progress we have achieved in the past few years.",
+      "note": "Same press release. Only calls Biden President-elect and pledges to work with him; no statement about fairness or fraud found in it.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8d84d7dc8abc6189f866f53d697ad5b24ed6d9864113483d9a5fbeac9ac6011d",
+      "kind": "own-words",
+      "url": "https://adn.com/alaska-news/2020/12/14/alaska-sen-dan-sullivan-acknowledges-president-elect-joe-bidens-win",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "Don Young, said they believed Biden won.“This is not the result that I, and the majority of Alaska voters who supported President Trump, had hoped for,” Sullivan said in the statement.",
+      "note": "Alaska Dispatch News report of Sullivan's statement the day the Electoral College met. ADN reports he acknowledged that Biden won; his reason was his oath to the Constitution and the orderly transfer of power.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dan Sullivan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dan Sullivan senator 2020 election Biden legitimate interview town hall 2022 OR 2024",
+        "opened: https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-votes-to-count-the-electoral-college-vote",
+        "opened: https://adn.com/alaska-news/2020/12/14/alaska-sen-dan-sullivan-acknowledges-president-elect-joe-bidens-win",
+        "opened: https://www.sullivan.senate.gov/newsroom/press-releases/sullivan-statement-on-2024-presidential-and-senate-election-results (no 2020 mention)",
+        "not opened: Juneau Empire opinion saying he cosponsored a 2020 election commission bill (lead only, unverified)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

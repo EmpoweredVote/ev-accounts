@@ -1901,6 +1901,94 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "262719f99758e6b18f289e16649807cc2880fc8491df74d0159dc03605b55115",
+      "kind": "record",
+      "url": "https://reschenthaler.house.gov/media/press-releases/pennsylvania-members-congress-release-statement-regarding-certification",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "These unlawful actions were taken without the authority or consent of the Pennsylvania state legislature.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Joint statement of eight Pennsylvania House members, Thompson listed as a signer, published on Reschenthaler's House site. States they would not suppo",
+      "note": "Joint statement of eight Pennsylvania House members, Thompson listed as a signer, published on Reschenthaler's House site. States they would not support the state's electors; reason given is that state officials and courts changed election rules without the legislature.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d94733b9ad312d6b3030e695c3975103f2f8fbc2a1ce3f3ccd1e44bdd02b9e0",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan. 7, 2021 (the Pennsylvania objection). Thompson (PA) voted Yea. The reason is the joint statement above; no separate Thomps",
+      "note": "House Clerk roll call, Jan. 7, 2021 (the Pennsylvania objection). Thompson (PA) voted Yea. The reason is the joint statement above; no separate Thompson words were retrieved (a local report with his floor remarks was blocked). His own words on who won were not found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e1d6447ffd5fc0f36c9b4766883cc8c60bdeb56c8322f89ea1a6bdd163411148",
+      "kind": "record",
+      "url": "https://reschenthaler.house.gov/media/press-releases/pennsylvania-members-congress-release-statement-regarding-certification",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "Therefore, the state's official certification of electors was based upon a flawed system and an inaccurate vote count. Thus, very possibly resulting in an erroneous certification.",
+      "act": "signed",
+      "motion": "Signed a joint statement on the 2020 result",
+      "note": "Signed a joint statement on the 2020 result. It says: Therefore, the state's official certification of electors was based upon a flawed system and an inaccurate vote count. Thus, very possibly resulting in an erroneous certification.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1935,6 +2023,31 @@
       "found": 6,
       "at": "2026-12-22T19:27:17.315Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Glenn Thompson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Glenn \"GT\" Thompson January 6 2021 statement why he voted to object Pennsylvania electors",
+        "search: Glenn Thompson congressman statement 2020 election Pennsylvania unlawful press release January 2021",
+        "search: Glenn Thompson \"2020 election\" interview OR debate Biden legitimate",
+        "blocked: https://www.timesobserver.com/news/local-news/2021/01/thompson-objects-to-certification-of-pa-votes/ (403)",
+        "blocked: https://www.sungazette.com/news/top-news/2021/01/thompson-keller-allege-unlawful-election-tally/ (403)",
+        "blocked: https://naviga.triblive.com/news/pennsylvania/heres-who-objected-supported-certification-of-pennsylvanias-electors (403)",
+        "opened: https://www.bradfordera.com/2021/01/09/thompson-votes-against-certification-of-electoral-votes (no Thompson words)",
+        "opened: https://reschenthaler.house.gov/media/press-releases/pennsylvania-members-congress-release-statement-regarding-certification",
+        "opened: https://kelly.house.gov/media/press-releases/pennsylvania-us-house-members-release-statement-certification-electors",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+        "https://reschenthaler.house.gov/media/press-releases/pennsylvania-members-congress-release-statement-regarding-certification"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

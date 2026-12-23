@@ -1217,6 +1217,22 @@
       "found": 4,
       "at": "2026-12-22T19:25:31.654Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Ezell \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Ezell Mississippi congressman January 6 2021 electoral votes statement",
+        "search: Mike Ezell Jackson County sheriff 2022 congressional candidate 2020 election interview",
+        "opened: https://ivoterguide.com/candidate/59784/race/11108/election/889"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

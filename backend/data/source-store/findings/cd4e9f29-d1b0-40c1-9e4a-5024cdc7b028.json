@@ -998,6 +998,25 @@
       "found": 6,
       "at": "2026-12-03T00:28:28.825Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Lawler \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Michael Lawler January 6 2021 electoral votes statement objection",
+        "search: Mike Lawler \"2020 election\" interview OR debate \"Biden won\" OR \"legitimately\" OR \"Trump lost\"",
+        "search: Mike Lawler Assembly 2020 election Biden Trump fraud claims statement November 2020",
+        "opened: https://westchester.news12.com/rep-elect-lawler-refuses-to-endorse-trumps-calls-to-terminate-parts-of-the",
+        "blocked: https://ktvz.com/politics/cnn-us-politics/2023/08/11/people-were-horrified-inside-the-battle-to-flip-a-new-york-seat-key-to-house-gop-majority/ (403)",
+        "opened: https://www.cityandstateny.com/articles/politics/new-york-state/what-nys-gop-members-congress-are-saying-about-trumps-election-loss (no Lawler content)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.243Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

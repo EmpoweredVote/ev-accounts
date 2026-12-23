@@ -50,6 +50,23 @@
       "found": 1,
       "at": "2026-12-02T21:52:35.338Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ankit Jain shadow senator \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ankit Jain \"2020 election\" interview OR debate shadow senator Trump Biden January 6",
+        "search: Ankit Jain DC shadow senator candidate Trump election insurrection OR free and fair",
+        "opened: https://www.dmcityview.com/political-mercury/2025/10/01/shadow-senator-sees-energy-momentum-for-statehood-an-unintended-trump-legacy/ (Trump comments, nothing on 2020 result)",
+        "January 6 electoral-vote search covered by combined query; he was not in office in 2021"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

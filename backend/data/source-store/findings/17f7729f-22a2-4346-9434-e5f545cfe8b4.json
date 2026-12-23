@@ -379,6 +379,23 @@
       "found": 6,
       "at": "2026-12-03T00:26:04.606Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Angela Alsobrooks \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Angela Alsobrooks January 6 2021 electoral votes statement objection",
+        "search: Angela Alsobrooks \"2020 election\" interview OR debate",
+        "search: Alsobrooks Prince George's County Executive Biden election win statement November 2020",
+        "no page opened; nothing relevant found in results"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -987,6 +987,22 @@
       "found": 5,
       "at": "2026-12-22T19:24:13.718Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Monica De La Cruz \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Monica De La Cruz January 6 2021 electoral votes statement objection",
+        "search: Monica De La Cruz \"2020 election\" interview OR debate Biden legitimately elected",
+        "Not run for lack of budget in this pass: posts, press releases, campaign debate/voter-guide searches (she was a candidate in 2020 and 2022). Not in Congress on Jan 6 2021. No page about her own words opened; only a party committee research book surfaced as a lead and was not used."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

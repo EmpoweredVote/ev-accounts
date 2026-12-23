@@ -890,6 +890,26 @@
           "sha256": "845addb89c11e71409cf7157dc00116485ac0949c1a82a0986923a9bb3e3a1a3"
         }
       }
+    },
+    {
+      "id": "5b59155c5187cdc45c399dbdda804826aaf8b10b731d59ede6fc0a1d50f0bf2f",
+      "kind": "own-words",
+      "url": "https://en.wikipedia.org/wiki/Anna_Paulina_Luna",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "I believe that President Trump won that election, and I do believe that voter fraud occurred.\"",
+      "note": "Quoted on Wikipedia as Luna's words in June 2022, cited to FiveThirtyEight (Oct 25, 2022). Secondary page; the original interview was not opened, so use as a lead to confirm.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -914,6 +934,23 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Anna Paulina Luna \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Anna Paulina Luna 2022 \"I believe that President Trump won that election\"",
+        "search: Anna Paulina Luna Trump won 2020 election town hall OR interview OR debate",
+        "opened: https://en.wikipedia.org/wiki/Anna_Paulina_Luna",
+        "blocked: https://web.archive.org/web/20221025100423/https://fivethirtyeight.com/features/most-candidates-who-think-2020-was-rigged-was-are-probably-going-to-win-in-november/ (fetch not allowed)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

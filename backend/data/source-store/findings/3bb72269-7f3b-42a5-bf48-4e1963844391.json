@@ -308,5 +308,23 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Sheehy 2020 election Biden won OR stolen OR fraud",
+        "search: Tim Sheehy asked if Biden legitimately won debate Tester",
+        "search: Sheehy says Biden won 2020 election legitimate OR stolen Montana Free Press",
+        "opened: https://keyt.com/politics/cnn-us-politics/2024/10/05/these-2024-republican-candidates-disputed-the-2020-election-results/ (CNN says it found no statement; not evidence)",
+        "opened: https://apps.montanafreepress.org/election-guide-2024/candidates/tim-sheehy/ (nothing on 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

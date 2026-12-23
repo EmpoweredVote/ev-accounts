@@ -1665,7 +1665,110 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "56a039ec7a7f8b2aaf058e3e20319b3ee1e40acad35794522c0a1a19442ae931",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/news/2021-01-04/florida-u-s-rep-brian-mast-says-he-will-oppose-certifying-the-presidential-election-results",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "He said on his Twitter account yesterday that he is protesting congressional leadership and will oppose the certification of the Presidential election results.“I will oppose certifying the Presidential election results on January 6th,” Mast wrote.",
+      "note": "Mast's own post of Jan 3, 2021 as reported by WLRN (Jan 4, 2021). Objection record; the vote itself was not confirmed on an opened official page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8999687c65c72cbe4637b907290cbc9fbfec4bf84181224010a1fc2b70cc9f5f",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/news/2021-01-04/florida-u-s-rep-brian-mast-says-he-will-oppose-certifying-the-presidential-election-results",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "He justified his decision because “millions of Americans have important questions about voter fraud.”There is no evidence to support the claim that President Donald Trump won re-election.",
+      "note": "Reason Mast gave in the same Jan 3, 2021 post, per WLRN. Clipped phrase.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a036359309432fe2db799b356099b7312a00be5c6151e5b8c5691fb052070b5",
+      "kind": "own-words",
+      "url": "https://mast.house.gov/2021/1/statement-from-congressman-brian-mast",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "Regardless of the actions taken by Congress today, however, former Vice President Joe Biden will be the next President of the United States and will take office in just a few days’ time.",
+      "note": "Mast's own press statement on his House site, 12 Jan 2021, about the 25th Amendment and impeachment. It says Biden will be the next President; it does not say whether the election was fair or had problems. The same statement says he does not believe the conduct rises to the standard for invoking the 25th Amendment or impeachment.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7b4d9bff3b1ced6c2b766cb11063edcb796261642121c24c793fcf6b535366a1",
+      "kind": "own-words",
+      "url": "https://www.wptv.com/news/election-2020/us-rep-brian-mast-in-no-rush-to-call-joe-biden-president-elect",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "a reporter asked the Republican lawmaker.\"I think you have a lot going on in the courts, and the courts need to have their opportunity to go out there and make their determinations on anything going on in each state,\" Mast said.",
+      "note": "WPTV interview, mid-November 2020 (exact date not stated on page). Mast did not say who won; he said he was waiting on the courts and wanted transparency. This counts as not saying who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brian Mast January 6 2021 electoral votes statement objection",
+        "search: Brian Mast \"2020 election\" interview OR debate Biden legitimate",
+        "opened: https://mast.house.gov/2021/1/statement-from-congressman-brian-mast",
+        "opened: https://www.wlrn.org/news/2021-01-04/florida-u-s-rep-brian-mast-says-he-will-oppose-certifying-the-presidential-election-results",
+        "opened: https://www.wptv.com/news/election-2020/us-rep-brian-mast-in-no-rush-to-call-joe-biden-president-elect",
+        "blocked: https://floridianpress.com/?p=17336 (403)",
+        "blocked: House clerk roll call pages (503)",
+        "search: Brian Mast Biden legitimately won",
+        "search: Brian Mast Biden president 2020 election stolen/legitimate/fair",
+        "opened: https://keysweekly.com/42/nearly-all-republican-lawmakers-in-florida-side-with-trump-oppose-election/"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }
