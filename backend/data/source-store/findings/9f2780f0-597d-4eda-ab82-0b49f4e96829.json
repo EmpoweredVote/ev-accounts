@@ -432,6 +432,28 @@
           "sha256": "745b47640ca966676751f59d2ee4c4177c413db7ca03dd53336d2e147d5b530b"
         }
       }
+    },
+    {
+      "id": "c328a4d5b30283fc28d34e0f8f7adc10fe05479e8fadb0704c393109a5a68524",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/sess124_2021-2022/prever/469_20210113.htm",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Now, therefore,\\r \\r Be it resolved by the Senate:\\r \\r That the members of the South Carolina Senate, by this resolution, recognize and congratulate President-Elect Joseph R. Biden and Vice President-Elect Kamala D. Harris on their history-making victory in the 2020 United States presidential election and wish them well as they begin their term of office.\\r \\r Be it further resolved that a copy of this resolution be presented to President-Elect Biden and Vice President-Elect Harris.\\r \\r \\r \\r This web page was last updated on\\r January 22, 2021 at 12:19 PM\\r",
+      "act": "sponsor",
+      "motion": "Sponsor of SC S469 (2021): President-elect Joseph R. Biden",
+      "note": "The measure they sponsored, dated 2021-01-13; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.253Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -501,6 +523,19 @@
       "found": 0,
       "at": "2026-11-14T17:58:12.605Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.253Z",
+      "by": "signed-papers"
     }
   ]
 }

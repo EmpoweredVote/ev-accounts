@@ -69,6 +69,18 @@ TOPICS["fossil-fuels"] = (re.compile(r"\b(fossil fuels?|oil (and|or|&) (natural 
     re.compile(r"land ?mines?|data mining|(crypto\w*|bitcoin|digital asset)[^.]{0,30} mining|essential oils?|cooking oil|used oil|"
                  r"motor oil|heating oil|offshore wind|water well|dental|undermin\w+", re.I),
     r"oil (and|or|&) (natural )?gas|fossil|frack?ing|fractur|coal|petroleum|drilling")
+# homelessness-response (2026-12-23): housing, shelter and services for homeless people. Many of the bills name only the tool ("supportive
+# housing", "housing support services", "rapid rehousing"), so those words are kept. Camping bans place nobody but are kept: such a bill
+# can also fund shelter. Checked on the 750 bills our own tags gave this topic; the counts are in the pull request.
+TOPICS["homelessness-response"] = (re.compile(r"\b(homeless(ness)?|unhoused|unsheltered|houseless(ness)?|housing.first|(permanent )?supportive housing|"
+                 r"(housing|tenancy) (and tenancy )?(support(ive|s)?|sustaining|navigat(ion|ors?)|stabili[sz]ation) ?(services?|programs?)?|"
+                 r"rapid re.?housing|transitional housing|shelters?|(warming|cooling) centers?|ohana zones?|"
+                 r"navigation centers?|continuums? of care|coordinated (entry|access)|(find|obtain|sustain|retain)(ing)? housing|tiny (homes?|houses?)( villages?)?|safe (parking|sleeping|camping|rest)|"
+                 r"encamp(ments?|ed)|(public|unauthori[sz]ed|unlawful|street|urban) camping|camping (on|in) public|sleeping (on|in) public|"
+                 r"right to (shelter|housing)|recovery (housing|residences?)|sober living|single.room occupancy)\b", re.I),
+    re.compile(r"(animal|pet|dog|cat|wildlife) shelters?|tax shelters?|shelter animals?|(state|public) parks? camping|campgrounds?|bus shelters?|"
+                 r"(storm|tornado|hurricane) shelters?|shelter.in.place|domestic violence shelters?|(military|student|farm ?worker) housing", re.I),
+    r"homeless|unhoused|unsheltered|supportive housing|transitional housing|housing first")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)

@@ -139,6 +139,16 @@ describe('collapseBatch', () => {
   const table = { 'XX-HB-1-2025': { rung: 4, deciding_words: 'may carry', why: 'Carry made easier.' }, 'XX-HB-2-2025': { rung: null, why: 'A dealer rule.' } };
   const c = collapseBatch(ppl, 'gun-policy', 3, (id) => `state-xx/${id}.json`, table);
 
+  // North Dakota SB 2307 (2025) was filed as a rung 5 text and voted on as rung 3. The brief left the table's note out, so
+  // a coder read four sponsors at 3 (education-library-books, 2026-12-23).
+  it('passes on the note that some act on a bill is read at another rung', () => {
+    const per_vote = { rungs: [4, 5], note: 'As filed: rung 5.' };
+    const d = collapseBatch(ppl, 'gun-policy', 3, (id) => `state-xx/${id}.json`, { ...table, 'XX-HB-1-2025': { ...table['XX-HB-1-2025'], per_vote } });
+    expect(d.bills['XX-HB-1-2025'].per_vote).toEqual(per_vote);
+    expect(d.about).toContain('"per_vote"');
+    expect(collapsedRoundTripProblems(ppl, d, 'gun-policy', 3)).toEqual([]);
+  });
+
   it('writes one line per bill and act, with the bill table\'s rung, and states the reading once per bill', () => {
     expect(c.people[0].record).toEqual([
       { bill: 'XX-HB-1-2025', act: 'yea', rung: 4, on: [['1'.repeat(64), '2025-05-01', 'XX House', '70–20', 'none'], ['2'.repeat(64), '2025-06-01', 'XX House', '71–19', 'none']] },
@@ -146,6 +156,7 @@ describe('collapseBatch', () => {
     ]);
     expect(c.bills['XX-HB-1-2025']).toMatchObject({ rung: 4, deciding_words: 'may carry', why: 'Carry made easier.' });
     expect(c.bills['XX-HB-9-2025'].rung).toBeUndefined();
+    expect(c.bills['XX-HB-1-2025'].per_vote).toBeUndefined();
     expect(c.people[1].record.find((l) => l.bill === 'XX-HB-9-2025')!.rung).toBeUndefined();
   });
   it('shows a coder that a Yea is a vote against the bill, word for word', () => {

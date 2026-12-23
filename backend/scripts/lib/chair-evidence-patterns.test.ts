@@ -50,6 +50,13 @@ describe('NAMES_INSTRUMENT — what each widening admits', () => {
     expect(NAMES_INSTRUMENT.test('Proposal No. 12345, 2026')).toBe(false);
   });
 
+  it('sees a case on the Supreme Court original docket, and only with ", Original" (2020-election)', () => {
+    expect(NAMES_INSTRUMENT.test('Signed the brief in Texas v. Pennsylvania, No. 155, Original')).toBe(true);
+    expect(NAMES_INSTRUMENT.test('Signed the brief in Texas v. Pennsylvania')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('No. 155 on the list')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('original')).toBe(false);
+  });
+
   it('sees a county commissioners court (Travis wave)', () => {
     expect(NAMES_INSTRUMENT.test('Travis County Proposition A carried in Nov 2024')).toBe(true);
     expect(NAMES_INSTRUMENT.test('the Commissioners Court approved the budget')).toBe(true);

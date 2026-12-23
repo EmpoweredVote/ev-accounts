@@ -562,6 +562,29 @@ def archive_fallback_when_live_page_is_refused(t):
 
 
 @check
+def evidence_cites_only_this_topics_roll_calls(t):
+    """build_evidence.py cited every stored House roll call of a seated person, whatever its topic: 173 rows of the
+    2020-election federal batch got voting-rights votes as sources (2026-12-22). Only this topic's votes are cited."""
+    import hashlib as _h
+    B = f'{t}/b'; os.makedirs(f'{B}/pages'); os.makedirs(f'{t}/store/findings'); os.makedirs(f'{t}/store/instruments/us')
+    json.dump([{'politician_id': 'p1', 'full_name': 'Ann Poe'}], open(f'{B}/politicians.json', 'w'))
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\np1\tAnn Poe\tfederal\tIL\n')
+    fs = []
+    for n, topic in ((1, 'tp'), (2, 'other')):
+        u = f'https://clerk.house.gov/evs/2025/roll{n}.xml'
+        json.dump({'urls': [u], 'votes': [{'members': [{'politician_id': 'p1', 'name': 'Poe'}]}]}, open(f'{t}/store/instruments/us/US-HB{n}-2025.json', 'w'))
+        fs.append({'id': f'f{n}', 'kind': 'record', 'act': 'yea', 'instrument_id': f'US-HB{n}-2025', 'url': u, 'topic_keys': [topic]})
+        open(f'{B}/pages/{_h.sha1(u.encode()).hexdigest()}.xml', 'w').write(f'<rollcall-num>{n}</rollcall-num><legis-num>H R {n}</legis-num><vote-question>On Passage</vote-question>'
+            '<recorded-vote><legislator name-id="P1" state="IL">Poe</legislator><vote>Yea</vote></recorded-vote>')
+    json.dump({'politician_id': 'p1', 'findings': fs}, open(f'{t}/store/findings/p1.json', 'w'))
+    write_csv(f'{B}/research.csv', [{'full_name': 'Ann Poe', 'topic_key': 'tp', 'value': '1', 'reasoning': 'Voted for it.', 'evidence_type': 'record', 'blank_reason': '', 'source_url_1': ''}])
+    run('build_evidence.py', B, f'{t}/r.tsv', f'{t}/store/findings')
+    out = open(f'{B}/research.csv').read()
+    assert 'roll1.xml' in out, 'this topic\'s own roll call must be cited: ' + out
+    assert 'roll2.xml' not in out, 'another topic\'s roll call must not be cited: ' + out
+
+
+@check
 def evidence_bill_anchor_reads_a_zero_padded_number(t):
     """Maryland md-01 (2026-11-18): a sponsorship cited on the bill's own page (mgaleg .../Details/hb0083) got only the
     sponsor-list window; the page heads itself "Legislation - HB0083", which the anchor missed, and the gate held 89
@@ -790,6 +813,48 @@ def stage5_init_lint_writes_set_up_ok_only_when_clean(t):
     P, _ = lint_fixture(f'{t}/no-config'); os.remove(f'{os.path.dirname(P)}/coder-config.json')
     p = run('stage5_init.py', 'lint', '--profile', P, env=env, ok=False)
     assert p.returncode == 2 and 'set_up_ok' not in json.load(open(P)), 'no coder-config.json is no verdict'
+
+
+@check
+def add_fallback_grows_the_source_columns_and_says_what_each_old_page_was(t):
+    """Homelessness, 2026-12-23: (1) a person who gained more sources than research.csv has columns added a column to the
+    header only, so the next person crashed on KeyError 'source_url_3'. (2) --seen wrote "the same records weighed above" on
+    old pages that were not among the row's sources."""
+    text = lambda name: f'{name} spoke at the meeting on Tuesday about the city plan and the money it needs. {name} said the council should look at the plan again next month, hear from more residents, and then vote on it in the open.'
+    u = {k: f'https://{k}.example.org/page' for k in ('kept', 'other', 'fresh', 'quiet', 'late')}
+    people = ['Ann Alder', 'Bo Birch', 'Cy Cedar']
+    B = batch(t, [(n, f'p{i}') for i, n in enumerate(people)],
+              [{'full_name': n, 'topic_key': 'x', 'reasoning': n[0] + '.', 'urls': v} for n, v in zip(people, ([u['kept'], u['other']], [u['kept']], []))])
+    os.makedirs(f'{B}/fallback/pages')
+    read = {'Ann Alder': [('kept', 'on-topic'), ('fresh', 'on-topic'), ('quiet', 'nothing-on-topic')], 'Bo Birch': [('kept', 'on-topic')], 'Cy Cedar': [('late', 'nothing-on-topic')]}
+    json.dump({n: {'urls': [u[k] for k, _ in v]} for n, v in read.items()}, open(f'{B}/fallback/fallback-required.json', 'w'))
+    json.dump({n: {'urls': [{'url': u[k], 'verdict': w} for k, w in v]} for n, v in read.items()}, open(f'{B}/fallback/fallback-read.json', 'w'))
+    json.dump({u[k]: f'{k}.txt' for k in u}, open(f'{B}/fallback/pages/index.json', 'w'))
+    for k in u: open(f'{B}/fallback/pages/{k}.txt', 'w').write(' '.join(text(n) for n in people))
+    run('add_fallback.py', B, '--topic', 'x', '--gloss', 'the plan', '--seen', 'Ann Alder', '--seen', 'Bo Birch', '--date', '2026-12-23')
+    a, b, c = read_csv(f'{B}/research.csv')
+    assert urls(a) == [u['kept'], u['other'], u['fresh'], u['quiet']], urls(a)
+    assert urls(b) == [u['kept']] and urls(c) == [u['late']], (urls(b), urls(c))
+    old = 'Old Season 1 sources examined (2026-12-23): '
+    assert b['reasoning'] == f'B. {old}kept.example.org — the same records weighed above.', b['reasoning']
+    assert c['reasoning'] == f'C. {old}late.example.org — nothing on the plan.', c['reasoning']
+    assert a['reasoning'] == (f'A. {old}kept.example.org — the same records weighed above; fresh.example.org — on the plan, read and weighed, but it settles no answer; '
+                              'quiet.example.org — nothing on the plan.'), a['reasoning']
+
+
+@check
+def bill_scan_list_for_homelessness_finds_the_bills_that_name_only_the_tool(t):
+    """Checked on the 35 bills that match a rung. A first list missed "encamped" (WA SB 5662) and Hawaii's "ohana zones"."""
+    os.makedirs(t); titles = {
+        1: 'RELATING TO SUPPORTIVE HOUSING.', 2: 'Medi-Cal: housing support services.', 3: 'Housing Navigator and Aftercare Program',
+        4: 'Concerning transitioning persons encamped on state public rights-of-way to permanent housing solutions.', 5: 'RELATING TO OHANA ZONES.',
+        6: 'Animal shelters: adoption fees.', 7: 'Local government: bus shelters.', 8: 'Highway bridge inspections.', 9: 'Campgrounds: transitional housing.'}
+    d = f'{t}/ds/XX-1/a/b/bill'; os.makedirs(d)
+    for i, title in titles.items():
+        json.dump({'bill': dict(bill_id=i, title=title, description=title, subjects=[], bill_type='B', bill_number=f'HB{i}', state_link='', url='', status=1, sponsors=[], votes=[],
+                                session=dict(session_name='s', year_start=2023, special=0))}, open(f'{d}/{i}.json', 'w'))
+    run('scan_bills.py', f'{t}/ds', 'XX', f'{t}/out.json', '--topic', 'homelessness-response')
+    got = sorted(x['bill_id'] for x in json.load(open(f'{t}/out.json'))); assert got == [1, 2, 3, 4, 5, 9], got
 
 
 @check
@@ -10930,6 +10995,33 @@ def auto_yes_batch_approve_holds_with_own_words_seats_named_to_skip(t):
     assert ay_log(B, 'batch-approve')['files']['approve-skip.txt'] != 'absent'
     open(f'{B}/approve-skip.txt', 'w').write('Ann A\n')
     p = ay('batch-approve', B, env=env); assert p.returncode == 1 and 'Bo B' in p.stdout, p.stdout
+
+
+@check
+def auto_yes_holds_a_record_seat_at_an_own_words_level(t):
+    """A federal sponsor's seat is written as `record` (it cites a bill), but on a topic Congress has no lever on it is
+    an own-words seat: 142 of 144 federal seats on education-library-books would have passed the hold (2026-12-23).
+    The profile's own_words_levels holds them; a level or a name the roster lacks gives no verdict."""
+    B, env = ay_batch(t); S = f'{t}/s3-prep-tp/stage5'
+    open(f'{t}/own-words.md', 'w').write('---\nid: stage5.own-words-hold\nstatus: active\n---\n- **Ruling:** hold.\n')
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    roster = lambda *rows: open(f'{S}/roster.tsv', 'w').write('politician_id\tfull_name\tlevel\n' + ''.join('\t'.join(r) + '\n' for r in rows))
+    prof = lambda v: json.dump({'topic_key': 'tp', **v}, open(f'{S}/topic-profile.json', 'w'))
+    go = lambda: ay('batch-approve', B, env=env)
+    full = (('a', 'Ann A', 'federal'), ('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    roster(*full); prof({})
+    assert ',record' in open(f'{B}/research.csv').read()
+    p = go(); assert p.returncode == 0, 'no own_words_levels: a record seat is not held: ' + p.stdout
+    prof({'own_words_levels': ['federal']})
+    p = go(); assert p.returncode == 1 and 'Ann A' in p.stdout and 'Cy C' not in p.stdout, p.stdout
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\nAnn A\n')
+    p = go(); assert p.returncode == 0, p.stdout
+    files = ay_log(B, 'batch-approve')['files']
+    assert '../../topic-profile.json' in files and '../../roster.tsv' in files, 'the log goes stale when the levels or the roster change'
+    prof({'own_words_levels': ['fedral']}); p = go(); assert p.returncode == 2 and 'NO VERDICT' in p.stdout and 'fedral' in p.stdout, p.stdout
+    prof({'own_words_levels': 'federal'}); p = go(); assert p.returncode == 2 and 'not a list' in p.stdout, p.stdout
+    prof({'own_words_levels': ['federal']}); roster(('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    p = go(); assert p.returncode == 2 and 'level is unknown' in p.stdout, p.stdout
 
 
 @check

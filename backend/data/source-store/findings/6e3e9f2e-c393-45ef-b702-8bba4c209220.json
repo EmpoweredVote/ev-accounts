@@ -144,6 +144,28 @@
           "sha256": "d1c8aca51be26a8ce7048274dfed3b9489e5b8f31c6cc4aefc64d15a44aa86f7"
         }
       }
+    },
+    {
+      "id": "9383e0e3e165fde00a72df87be9313cc9f5bdb63b41d55d3fb21fa0ca2253152",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/document/proposaltext/2021/REG/SR3.pdf",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "passage": "now, therefore, be it Resolved by the senate, That in recognition of the fair, impartial, and legitimate November 3, 2020, general election for President of the United States, the Wisconsin State Senate recognizes and affirms Joseph R. Biden and Kamala D. LRB-1363/1 2021 - 2022 Legislature -3- RAC:cjs Harris as the certified winners of Wisconsin's Electoral College votes;",
+      "act": "sponsor",
+      "motion": "Sponsor of WI SR3 (2021): Relating to: condemning the violent insurrection in Washington, D.C.",
+      "note": "The measure they sponsored, dated 2021-01-21; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.274Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -196,6 +218,19 @@
       "found": 0,
       "at": "2026-11-10T22:15:40.206Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.274Z",
+      "by": "signed-papers"
     }
   ]
 }

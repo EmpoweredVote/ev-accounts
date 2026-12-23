@@ -653,6 +653,28 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "5c861695c840f61c1788b888e1584d2a33f967b124fed4a5c0e274e8c38ecc62",
+      "kind": "record",
+      "url": "http://www.legis.ga.gov/Legislation/20232024/220877.pdf",
+      "date": "2024-01-08",
+      "date_precision": "day",
+      "passage": "WHEREAS, on January 6, 2021, domestic terrorists attacked the United States capitol to overturn the results of the 2020 presidential election and stop the peaceful transfer of power;",
+      "act": "sponsor",
+      "motion": "Sponsor of GA HR767 (2024): Free and fair elections are foundational to our democratic republic; recognize; commemorate all who died or were injured on January 6th 2021",
+      "note": "The measure they sponsored, dated 2024-01-08; the same text was read once for every signer. It also says: WHEREAS, the Georgia House of Representatives denounces the domestic terrorists for attacking our nation's capitol on January 6, 2021, in an attempt to overturn the 2020 presidential election and stop the peaceful transfer of power; The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -726,6 +748,19 @@
       "found": 2,
       "at": "2026-11-12T01:42:01.930Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.222Z",
+      "by": "signed-papers"
     }
   ]
 }

@@ -661,6 +661,28 @@
         "fetched_at": "2026-11-05T22:11:56.617Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3577084fb6429697fa5898000a137d86a31a2a356cba546a72bc23729d718679",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/documents/2025-2026/resolutionintroduced/House/pdf/2025-HIR-0015.pdf",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "The inflammatory speech included false claims of voter fraud in Michigan, with an eye toward unjustifiably challenging the clear and convincing decision of Michigan voters to award the state?s electoral votes to President-elect Joe Biden.",
+      "act": "sponsor",
+      "motion": "Sponsor of MI HR15 (2025): A resolution to condemn the sweeping presidential pardons for those involved in the attempted coup to overturn the 2020 presidential election at the United States Capitol.",
+      "note": "The measure they sponsored, dated 2025-01-29; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.230Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -730,6 +752,19 @@
       "found": 2,
       "at": "2026-11-05T22:11:56.617Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.230Z",
+      "by": "signed-papers"
     }
   ]
 }

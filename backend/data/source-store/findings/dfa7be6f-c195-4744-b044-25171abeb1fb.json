@@ -717,6 +717,28 @@
           "sha256": "aaac882863d314b329c46360d0fb6e793a66881b1a34a57f3d4d7c7203980ea6"
         }
       }
+    },
+    {
+      "id": "0a5ba2866d853268763717c6aaf0df602d85f34011d8f53bbd64ce3b42ca1ddb",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/documents/2019-2020/concurrentresolutionintroduced/Senate/htm/2020-SICR-0037.htm",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "Allegations of fraud and irregularities, such as deceased persons voting, mismatched signatures on absentee ballots, error-prone voting equipment, and other things demand a thorough prosecutorial investigation.",
+      "act": "sponsor",
+      "motion": "Sponsor of MI SCR37 (2020): A concurrent resolution to call for a continued commitment to investigating allegations of fraud and irregularities in our elections, to considering and implementing reforms to improve our elections and audit processes, and to restoring citizens’ faith in the accuracy and integrity of elections in Michigan.",
+      "note": "The measure they sponsored, dated 2020-12-18; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.236Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -757,6 +779,19 @@
       "found": 3,
       "at": "2026-10-28T22:55:46.342Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.236Z",
+      "by": "signed-papers"
     }
   ]
 }

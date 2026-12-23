@@ -532,6 +532,28 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "97a044db97e6d6d4c63c0dfe9cb4f6e7c622b8ddda68554442ccbfbb983076cb",
+      "kind": "record",
+      "url": "http://www.legis.ga.gov/Legislation/20232024/221783.pdf",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "passage": "WHEREAS, Donald John Trump lost the 2020 presidential election, both nationally and in the State of Georgia;",
+      "act": "sponsor",
+      "motion": "Sponsor of GA HR869 (2024): Secretary of State; keep Donald John Trump off any ballots related to nomination of candidates for election to Office of President; urge",
+      "note": "The measure they sponsored, dated 2024-01-24; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -599,6 +621,19 @@
       "found": 4,
       "at": "2026-11-12T01:42:02.278Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.222Z",
+      "by": "signed-papers"
     }
   ]
 }

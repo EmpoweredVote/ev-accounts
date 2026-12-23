@@ -543,6 +543,72 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "6f6947a55f341cb612e48ee2539da2b4b6e563e838c0aab0ffe696b54dadb30d",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163389/20201210145527909_Motion%20and%20Brief%20House%20Leaders%20SCOTUS%20Amicus%20Texas%20v%20Pa%20et%20al.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "The Plaintiff and others have raised important questions about how this procedural malfeasance affected the 2020 General Election.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief for Bryan Cutler, Speaker of the Pennsylvania House, and Kerry Benninghoff, Majority Leader, as Amici Curiae in Support of Plaintiff",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1fbf6771d6a6e2b751fae5a61e06eb4956aba3650a7b897095280b5dd8086776",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/Display/SiteFiles/1/2020/120420CongressElection2020B.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "§15, empowers Congress to reject electoral votes that are not 'regularly given' or 'lawfully certified.' The aforementioned conduct has undermined the lawful certification of Pennsylvania's delegation to the Electoral College.",
+      "act": "signed",
+      "motion": "Signed: Letter from members of the Pennsylvania General Assembly to Pennsylvania's Congressional Delegation, Re: 2020 Election Review",
+      "note": "Signed paper, dated 2020-12-04; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e3c5fc7adc2affd69975ecf5d2546c956ebb233b03412bb30c3d7dfbd00777bf",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/Display/SiteFiles/1/2020/electionreform120320.pdf",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "passage": "There are very legitimate and credible issues which need to be resolved after the 2020 election about the security of mail-in ballots and the process of counting votes.",
+      "act": "signed",
+      "motion": "Signed: Statement on Election Reform by Pennsylvania Senate and leaders",
+      "note": "Signed paper, dated 2020-12-03; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.217Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -665,6 +731,19 @@
       "found": 2,
       "at": "2026-10-30T22:33:58.680Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 3,
+      "at": "2026-12-23T08:23:22.217Z",
+      "by": "signed-papers"
     }
   ]
 }

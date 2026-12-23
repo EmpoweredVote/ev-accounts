@@ -1846,7 +1846,43 @@
           "sha256": "a78498c4e150d9a6a30c5910457d955967899bda8c8880f3b35b9dbb64649e6b"
         }
       }
+    },
+    {
+      "id": "445c7279281c3e4732a999fb9008f953505ed6d4b80e1307017bc52dd76fb38b",
+      "kind": "record",
+      "url": "http://lawfilesext.leg.wa.gov/Biennium/2021-22/Pdf/Bills/Senate%20Bills/5843.pdf",
+      "date": "2022-01-13",
+      "date_precision": "day",
+      "passage": "Unfortunately, during the 2020 election, false statements and claims regarding the validity of the 2020 election results were made by individuals who were attempting to undermine the election results because their preferred candidate or candidates were not successful in the 2020 general election.",
+      "act": "sponsor",
+      "motion": "Sponsor of WA SB5843 (2022): Making it unlawful for public officials and candidates to knowingly make false statements and claims regarding the election process or results of elections conducted within the state.",
+      "note": "The measure they sponsored, dated 2022-01-13; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.273Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.273Z",
+      "by": "signed-papers"
+    }
+  ]
 }

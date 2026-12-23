@@ -1492,6 +1492,28 @@
         "fetched_at": "2026-12-22T23:50:45.230Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cd4375385473d4f6af8f4789b01a7df63b5b39fb37f549199f9eca4347ce5061",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-resolution/1131/text",
+      "date": "2022-05-18",
+      "date_precision": "day",
+      "passage": "Whereas President Trump received approximately 10,100,000 more votes than in the 2016 Presidential election, making President Trump the first incumbent President in 132 years, since Grover Cleveland's failed bid for reelection in 1888, to have increased his vote from his initial election and seemingly still not won reelection in the subsequent cycle;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 1131, 117th Congress: Expunging the January 13, 2021, impeachment of President Donald John Trump.",
+      "note": "The measure they sponsored, dated 2022-05-18; the same text was read once for every signer. It also says: Whereas public officials in key swing States ignored, and took great steps to resist, calls for accountability and transparency in election administration and the counting and recounting of ballots in their respective States, further sowing the seed of doubt in the electorate as to the legitimacy and fairness in the final result; The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.263Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1592,6 +1614,19 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.230Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.263Z",
+      "by": "signed-papers"
     }
   ]
 }
