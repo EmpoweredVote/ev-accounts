@@ -147,6 +147,11 @@ paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, 
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
+Federal own words: first read, by script, the Congressional Record for the days the topic's bills or amendments were
+debated (senators: `floor-statement-sweep.mjs --days`; House: the day's list at `govinfo.gov/metadata/pkg/CREC-<day>/mods.xml`).
+Send collectors only for people still without words. On library books this gave the clearest quotes at almost no cost,
+while three collectors spent 245,000 tokens on 10 quotes. One person per search query; test campaign addresses by
+script, never by guess.
 School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
@@ -207,7 +212,9 @@ python3 -I scripts/stage5/bill_table.py questions <stage5>/bill-table-xx.json --
 
 `questions` lists the flagged bills. They are settled before coding starts: by the rulings, then by the two bill
 readers (card A's A5, after `cited_law.py` looks up the law each flagged bill repeals; spec 2026-12-12 §7), or at stop 1 for a topic whose readers are not calibrated. A runner's
-answers go into `coder-notes.md`. A person with a Yes on both sides of the middle rung is not a question: the
+answers go into `coder-notes.md`. Sponsors sign the filed text and voters vote on a later one: where the two support
+different rungs, the row holds the voted text's rung and `per_vote` holds the sponsors' (rungs, note, votes). Leave the
+sponsors out when nobody read the filed text. A person with a Yes on both sides of the middle rung is not a question: the
 tool adds each to `<stage5>/one-person-cases.tsv` (cause `yes-both-sides-of-middle`) and the spoke stays blank (see
 "One-person cases" below).
 
@@ -310,6 +317,11 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **What counts as evidence** (Chris Andrews, 2026-12-22): the person's own words, words they signed, or an act they
   took. Never someone else's description: a reporter, a group's list, or minutes that paraphrase a speaker (the
   clerk's words). A person with only such accounts is recorded as nothing found, and the entry says so.
+- **Own words, before any reader sees them** (homelessness-response, 2026-12-23). Take the reporter's words out first: one
+  person's rung rested partly on a reporter's summary inside a quote, and all 13 places had to be read again. The word-for-word check
+  does not catch this, because the reporter's words are on the page too. The passage must give the rung by itself: 16 seats
+  were held because the quote was too short, vague or joined from pieces. Call a page a reprint only after reading
+  it: three "reprints" were answers given to that site.
 - **Prove an act with the official record.** News only locates an act or names a person. For a council, look for its
   minutes by meeting date before searching member by member, and note for each vote: own item or consent list, own
   motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
@@ -409,7 +421,9 @@ is a No vote (`nay-only`) or a gated vote (`gate`) are reported apart and left o
 rung change can seat them. A large unit may be checked on a **seeded sample** (record the seed and the draw before
 drawing); the rest of the unit follows once the check passes. 🛑 Over the bar, file a ladder proposal (SKILL.md
 "How to ask for a ruling"): fix the rungs first (back to Stage 2, or a split), or carry on, with the split, the
-themes and the cases that show why. It blocks the topic's coding and writes; searching goes on.
+themes and the cases that show why. It blocks the topic's coding and writes; searching goes on. Show the result by
+level too: on library books Congress, which has no power there, gave 161 of the 164 misfits and four states gave 3 of
+323. The bar itself still counts everyone.
 
 ### 5a. Ladder health after EVERY batch (Chris Andrews, 2026-12-21)
 
@@ -923,7 +937,13 @@ is a vote on an amendment, whatever its label says: leave it out. Several checke
 tool-less call, with different neighbours in the two passes, and with the rules and shared bill texts printed once. Before
 trusting a call shape, run it on about 20 summaries with planted errors (a flipped side, a wrong year, "let" turned into
 "require", a reach the bill does not have): both checks must fail every one. Store the clause that proves each piece of
-the sentence: a true sentence fails when the stored excerpt leaves its clause out.
+the sentence: a true sentence fails when the stored excerpt leaves its clause out. Show the bill with its change marks,
+so the words it deletes are there too. Three more rules from library books (2026-12-23, 737 people):
+- Group people by the finding itself, never by a note on it. Grouping by note gave one person another person's quote.
+  Compare every quote with that person's own source before any check runs.
+- A bill or policy known only by its title gets no description. Say what the record does not show.
+- A checker call costs about 6,000 tokens before its text. Count that and the full bill texts in the estimate, and
+  start calls in groups of four, adding up after each group (reference/head-session.md).
 
 | # | Step | Command or agent | Leaves |
 |---|---|---|---|
