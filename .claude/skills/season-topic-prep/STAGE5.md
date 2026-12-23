@@ -668,6 +668,7 @@ prints no party by the names. Otherwise cite a LegiScan line instead. The legisl
 | IN | iga.in.gov is a JavaScript app to a plain fetch; the official MyIGA API reads it (2026-11-02) | official roll-call lines (`iga-votes.ts`, below); LegiScan as before when `IGA_API_KEY` is unset |
 | MA | House roll-call PDFs print a vote mark and a surname only (an initial where two share it); LegiScan has no record of some House roll calls | official roll-call lines (`ma-rollcall-votes.ts`, below) |
 | TX | robots-blocked bill pages | LegiScan lane (PR #1218) |
+| UT | roll-call pages barred by robots.txt since 2026-11-23 | LegiScan copies on disk for 2025 and 2026; the official journals for earlier years, through `official-records.json` (`official-lines.ts`, tools README) |
 | OH | the vote pages print a party letter by each name; the legislature's API lists member ids only | LegiScan lines (`state_legiscan.py … --session-start odd` for sponsor pages); HB 458's 2022-12-14 House vote is not in LegiScan |
 | US | House: the Clerk XML prints a party by each name; Senate: senate.gov blocks a fresh fetch | House: Clerk XML lines; Senate: LegiScan lines (`federal-votes.ts`, below) |
 

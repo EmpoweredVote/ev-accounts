@@ -120,8 +120,10 @@ def steps(c, b):
         'none': [],
     }[c.get('votes', 'legiscan-plan')]
     if c.get('votes') in ('legiscan', 'legiscan-plan', 'federal'):
-        votes += [f"{TSX} scripts/legiscan-evidence-lines.ts --in {b}/legiscan/pairs.csv --out {b}/legiscan/legiscan-evidence.csv",
-                  f"{PY} scripts/stage5/legiscan_merge.py {b} --host {host}"]
+        votes += [f"{TSX} scripts/legiscan-evidence-lines.ts --in {b}/legiscan/pairs.csv --out {b}/legiscan/legiscan-evidence.csv"]
+        # Votes whose roll-call page is closed to crawlers, read from saved official pages such as a journal (Utah ut-01).
+        if os.path.exists(f"{b}/official-records.json"): votes += [f"{TSX} scripts/stage5/official-lines.ts {b}"]
+        votes += [f"{PY} scripts/stage5/legiscan_merge.py {b} --host {host}"]
     mx = f" --max-urls {c['max_urls']}" if c.get('max_urls') else ''
     # --evidence-from pre|research reaches step 4's build_evidence.py as --from-pre / --from-research (Utah ut-01,
     # 2026-11-15: without it a changed research.csv stopped `--from 4` and step 4 had to be run by hand).

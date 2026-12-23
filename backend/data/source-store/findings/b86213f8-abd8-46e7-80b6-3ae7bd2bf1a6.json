@@ -284,6 +284,27 @@
         "fetched_at": "2026-12-22T22:50:48.905Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fdb1b1b60f4928825128e346e296c6ed4eea23f36e3db0cb7af9b796e6b8803b",
+      "kind": "own-words",
+      "url": "https://utahnewsdispatch.com/2025/03/20/cox-criticizes-radical-agenda-of-the-extreme-environmental-movement-after-legal-win/",
+      "date": "2025-03-20",
+      "date_precision": "day",
+      "passage": "We believe energy should be affordable and abundant. We believe it should be reliable, and we believe in an all-of-the-above strategy that makes full use of our fossil fuels, our renewable energy resources and our critical minerals.",
+      "note": "Monthly news conference, March 2025, on an energy compact with Idaho and Wyoming.",
+      "subjects": [
+        "all of the above energy",
+        "full use of fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "head session (old sources, ut-01)",
+        "fetched_at": "2026-12-23T03:43:36.284Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -367,6 +388,19 @@
       "found": 7,
       "at": "2026-12-22T22:50:48.905Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "sources of the earlier season's answer, read again for this question: https://utahnewsdispatch.com/2025/03/20/cox-criticizes-radical-agenda-of-the-extreme-environmental-movement-after-legal-win/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T03:43:36.284Z",
+      "by": "head session (old sources, ut-01)"
     }
   ]
 }

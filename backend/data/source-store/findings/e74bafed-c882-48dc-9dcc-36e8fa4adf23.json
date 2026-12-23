@@ -64,6 +64,27 @@
         "fetched_at": "2026-12-22T22:49:36.902Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a6b70cd8396f0527a1923709e8c55b65da209ceacc8c911a79d955291624ee2",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2026/06/09/how-democrats-utahs-house-district/",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "Our air is too polluted to expand fossil fuels.",
+      "note": "Newspaper candidate questionnaire, 2026 primary. The question was whether the state should continue to pursue nuclear energy and how to meet growing energy needs. The answer goes on to rooftop solar, wind and near-zero-emission power.",
+      "subjects": [
+        "no expansion of fossil fuels",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "head session (old sources, ut-01)",
+        "fetched_at": "2026-12-23T03:43:36.284Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -176,6 +197,19 @@
       "found": 1,
       "at": "2026-12-22T22:49:36.902Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "sources of the earlier season's answer, read again for this question: https://www.sltrib.com/news/politics/2026/06/09/how-democrats-utahs-house-district/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T03:43:36.284Z",
+      "by": "head session (old sources, ut-01)"
     }
   ]
 }
