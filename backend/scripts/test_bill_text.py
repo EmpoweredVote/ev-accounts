@@ -67,6 +67,14 @@ class T(unittest.TestCase):
         eng = 'https://content.leg.colorado.gov/sites/default/files/documents/2023A/bills/2023a_159_h_awn_01.pdf'   # a committee's version of the whole bill stays
         self.assertEqual(bt.wanted([{'type': 'Draft', 'state_link': u} for u in (co[0], eng)], None)['state_link'], eng)
 
+    def test_introduced_is_the_first_text_when_a_state_calls_every_version_introduced(self):   # Ohio SB 219 (2025): the House version was given for the introduced one
+        L = [{'type': 'Introduced', 'date': '', 'state_link': f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb219/{c}/pdf/'} for c in ('00_IN', '01_RS', '02_PS', '04_PH')]
+        self.assertIn('00_IN', bt.wanted(L, 'introduced')['state_link'])
+        self.assertIn('02_PS', bt.wanted(L, '02_PS')['state_link'])
+        D = [{'type': 'Introduced', 'date': d, 'state_link': f'https://x.gov/{d}'} for d in ('2025-03-01', '2025-01-01')]
+        self.assertIn('2025-01-01', bt.wanted(D, 'introduced')['state_link'])
+        self.assertIn('04_PH', bt.wanted(L, None)['state_link'])
+
     def test_held_bill_makes_no_request(self):
         self.plant(cand('/lib')); d, how = bt.get(self.s, self.ID); self.assertEqual((how, H.hits), ('fetched', ['/lib']))
         H.hits.clear(); bt.REQUESTS.clear(); d2, how = bt.get(self.s, self.ID)
