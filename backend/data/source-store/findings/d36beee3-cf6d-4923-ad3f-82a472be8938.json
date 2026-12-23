@@ -1,0 +1,30 @@
+{
+  "politician_id": "d36beee3-cf6d-4923-ad3f-82a472be8938",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Foley Nebraska Auditor \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Foley Nebraska auditor Board of State Canvassers voted against certifying election reason",
+        "opened: https://en.wikipedia.org/wiki/Mike_Foley_(Nebraska_politician) (nothing on 2020)",
+        "blocked: https://www.newsfromthestates.com/node/441272 (403)",
+        "lead only (not opened, and about a later election, not 2020): joemygod.com repost of a Nebraska Examiner story on a certification vote",
+        "search: \"Mike Foley\" Nebraska \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Mike Foley\" Nebraska 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Mike Foley\" Nebraska auditor \"2020 election\" interview OR debate",
+        "search: Lt. Gov. Mike Foley Nebraska Biden president-elect 2020 election Trump fraud claims Ricketts",
+        "search: Nebraska Examiner Foley auditor Board of State Canvassers 2024 certify election \"2020\" Foley said Trump",
+        "blocked: https://www.newsfromthestates.com/node/441272 (HTTP 403; it covers his 2026 vote against certifying, not the 2020 result)",
+        "not opened: Nebraska 2020 certification release (sos.nebraska.gov) - the 2020 board did not list him; he was Lt. Governor then"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.049Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

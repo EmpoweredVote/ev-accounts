@@ -292,6 +292,66 @@
         "fetched_at": "2026-11-18T21:48:00.715Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3ee730418de858a902ce639a09c9cb59ab1d6af41b0ff6138d168e78dd52a059",
+      "kind": "own-words",
+      "url": "https://www.kshb.com/news/election-2020/kansas-gov-laura-kelly-thanks-voters-for-participation-urges-patience",
+      "date": "2020-11-04",
+      "date_precision": "day",
+      "passage": "\"Kansans turned out in record numbers yesterday to make their voices heard about the issues and candidates they support,\" Kelly said at a briefing on Wednesday afternoon. \"I'm pleased with the number of Kansans who chose to participate whether they opted to vote by mail, early in-person or on Election Day.\"",
+      "note": "Gov. Laura Kelly at a briefing. KSHB (Kansas City TV) report of Kelly's briefing the day after Election Day (date inferred; page has none). About the pace of the count, not who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3df22252fb6a005d20d31e37e441976797b82e1f84c14f0665e15bc896f7d4f1",
+      "kind": "own-words",
+      "url": "https://www.kshb.com/news/election-2020/kansas-gov-laura-kelly-thanks-voters-for-participation-urges-patience",
+      "date": "2020-11-04",
+      "date_precision": "day",
+      "passage": "\"These delayed results, while they may be frustrating, are a sign of our democracy at work,\" Kelly said.",
+      "note": "Gov. Laura Kelly at a briefing. KSHB (Kansas City TV) report of Kelly's briefing the day after Election Day (date inferred; page has none). About the pace of the count, not who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2fe4ea5ab1e9ad5c32b72e3af006c1791e579f6885abb040e8617ac0e9bcf673",
+      "kind": "own-words",
+      "url": "https://www.kshb.com/news/election-2020/kansas-gov-laura-kelly-thanks-voters-for-participation-urges-patience",
+      "date": "2020-11-04",
+      "date_precision": "day",
+      "passage": "\"Thank you to the hardworking employees and volunteers who counted votes in our state and who continue to count votes,\" Kelly said. \"I also want to give a special thanks to those who volunteered their time and energy as poll workers yesterday.",
+      "note": "Gov. Laura Kelly at a briefing. KSHB (Kansas City TV) report of Kelly's briefing the day after Election Day (date inferred; page has none). About the pace of the count, not who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -334,6 +394,27 @@
       "found": 5,
       "at": "2026-11-18T21:48:00.715Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laura Kelly \"2020 election\" Biden won OR stolen OR fraud Kansas governor",
+        "search: Laura Kelly Kansas 2020 presidential election results certified OR lawsuit OR \"January 6\" statement governor",
+        "search: Laura Kelly \"2020 election\" interview OR debate Kansas governor Biden legitimate",
+        "search: Kansas Gov. Laura Kelly Derek Schmidt 2022 debate 2020 election",
+        "opened: https://www.kshb.com/news/election-2020/kansas-gov-laura-kelly-thanks-voters-for-participation-urges-patience",
+        "blocked: https://www.governor.ks.gov/?p=41905 (403)",
+        "blocked: https://www.washingtontimes.com/news/2020/nov/30/kansas-certifies-election-results-showing-trump-wi/ (403)",
+        "not opened (binary PDF, unreadable): https://www.Archives.gov/files/electoral-college/2020/ascertainment-kansas.pdf",
+        "Note: search results say she sat on the State Board of Canvassers that certified on Nov 30, 2020; I could not open a page to cite that."
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.043Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

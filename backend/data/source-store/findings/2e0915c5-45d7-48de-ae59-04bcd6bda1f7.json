@@ -197,6 +197,24 @@
       "found": 8,
       "at": "2026-11-15T02:07:15.816Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: James Uthmeier \"2020 election\" Biden won OR stolen OR fraud",
+        "search: James Uthmeier Florida \"2020 election\" interview OR statement Trump won OR election integrity",
+        "search: Uthmeier Florida attorney general said 2020 election Biden stolen OR rigged OR legitimately (extended)",
+        "search: Uthmeier 2020 election Trump won OR legitimate OR fraud DeSantis chief of staff",
+        "search: Uthmeier 2020 election Florida attorney general Trump lost OR won asked Biden legitimate president",
+        "blocked: https://www.myfloridalegal.com/newsrelease/attorney-general-james-uthmeier-announces-arrests-charges-against-20-defendants (403)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.039Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

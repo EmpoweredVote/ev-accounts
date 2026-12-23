@@ -209,6 +209,26 @@
         "fetched_at": "2026-11-05T22:09:45.269Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b7e389610e8d87afd96952867afa556a9d6b744a39febcb7b70119965c6bbf81",
+      "kind": "own-words",
+      "url": "https://my.lwv.org/node/43738",
+      "date": "2021-12-21",
+      "date_precision": "day",
+      "passage": "“Michigan election professionals carried out more than 250 audits across the state, including a hand count of every ballot cast for president in Antrim County, and every one of those nonpartisan audits, as well as numerous court cases across the state and nation, and a report by the Republican-led State Senate Oversight Committee, have affirmed the accuracy and integrity of the 2020 election. Yet calls persist from those who have been lied to and taken advantage of by partisan state legislators, national figures, and others for unofficial, illegitimate reviews of the election results. These elites who lie about 2020 without a shred of evidence, who fail to speak the truth, are fueled by opportunism and cowardice. Over a year into this grift their goal is now clear. They no longer want only to change the outcome of the 2020 election, but to also undermine citizens’ faith in our democracy and dissuade them from being engaged and informed voters in future elections. This small group of grifters and wealthy supporters is pursuing a political strategy that threatens the survival of our democracy, and our nation. Regardless of whether the petition language delivered today is part of this strategy, we are proud that the Bureau of Elections staff will process it in a nonpartisan and unbiased manner, as they would any other submission.",
+      "note": "Jocelyn Benson, in her public statement. Benson's statement of 2021-12-21 on calls for further review, republished by the League of Women Voters (the Michigan.gov original was blocked). She says 250+ audits, court cases and the party-led state Senate committee report affirmed the 2020 result's accuracy. Quote is a clause; the page tool limited quote length, so the sentence start is clipped.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -268,6 +288,25 @@
       "found": 4,
       "at": "2026-11-05T22:09:45.269Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jocelyn Benson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jocelyn Benson Michigan 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "blocked: https://www.michigan.gov/sos/resources/news/2020/11/23/statement-from-secretary-of-state-jocelyn-benson-on-the-board-of-state-canvassers-certification-of- (403)",
+        "blocked: https://www.michigan.gov/sos/resources/news/2021/01/05/michigans-election-was-secure-and-fair-and-the-results-are-accurate (403)",
+        "blocked: https://www.michigan.gov/sos/resources/news/2021/12/21/secretary-of-state-jocelyn-bensons-statement-on-calls-for-further-review-of-the-2020-election (403)",
+        "blocked: https://www.npr.org/2020/11/20/937201015/michigan-secretary-of-state-on-challenges-certifying-election-results-in-her-sta (timeout, twice)",
+        "opened: https://my.lwv.org/node/43738"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

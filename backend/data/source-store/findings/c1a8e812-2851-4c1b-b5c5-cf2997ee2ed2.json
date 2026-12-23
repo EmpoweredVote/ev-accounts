@@ -100,6 +100,26 @@
         "fetched_at": "2026-10-31T17:23:45.656Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c61617168e900de7d541ee6a8b038ed43003437f48589a7e2fbe8fdda8fb16e5",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/dave-sunday-pennsylvania-attorney-general-primary-election-2024",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "passage": "When asked about lingering doubts about election integrity, Sunday said that in York County he assigned detectives to investigate criminal election complaints. “And as a result of that, we were able to see … that there was not material fraud in the county of York to have changed the York County election,” he said. “I can’t speak to any other place.”",
+      "note": "Dave Sunday, quoted from a March 2024 debate. WHYY profile (2024-04-11). Sunday, as York County District Attorney, answered a question on lingering doubts about election integrity by saying there was no material fraud in York County that would have changed its election; 'I can't speak to any other place.' This covers the county, not the presidential result. Quote is a fragment; the full sentence was not returned by the fetch.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.052Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -150,6 +170,25 @@
       "found": 2,
       "at": "2026-10-31T17:23:45.656Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Dave Sunday\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Dave Sunday\" Pennsylvania 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Dave Sunday\" \"2020 election\" interview OR debate",
+        "search: Dave Sunday Pennsylvania attorney general candidate asked whether Biden won 2020 election",
+        "opened: https://www.spotlightpa.org/news/2024/10/pennsylvania-election-2024-attorney-general-candidates-voting-laws/",
+        "opened: https://www.inquirer.com/opinion/editorials/attorney-general-republican-primary-2024-dave-sunday-20240418.html",
+        "opened: https://whyy.org/articles/dave-sunday-pennsylvania-attorney-general-primary-election-2024"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.052Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

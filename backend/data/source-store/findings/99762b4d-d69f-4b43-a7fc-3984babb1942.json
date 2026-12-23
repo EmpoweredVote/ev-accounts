@@ -235,6 +235,66 @@
         "fetched_at": "2026-12-22T22:58:45.239Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dd4cfad64bc99ca1d59dfc30854b1201b982a6ef7e2f7f20ce5340d302d04bb9",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-releases-statement-president-trump-s-latest-unlawful-executive-order",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "passage": "\"It’s no surprise that the same man that claims he won the 2020 election and advances nonsense conspiracy theories now wants total control over elections, but he has no authority here – a fact already reaffirmed by the courts in this administration's ongoing attacks on the right to vote.",
+      "note": "Nick Brown, official statement. Brown's statement on a Trump executive order on elections, published by the WA Attorney General's office. It rejects the claim Trump won in 2020 without naming Biden. The quote is a clause; the page sentence is longer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.056Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5c01cea34dc1e3b86a009204e3e75abaeefa6193d5f738e01d686a71870d6cd3",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-releases-statement-president-trump-s-latest-unlawful-executive-order",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "passage": "The law is on our side, there is nothing to support the Election-Denier-in-Chief’s voter fraud claims, and we are once again prepared to defend Washingtonians' rights.\"",
+      "note": "Nick Brown, official statement. Brown's statement on a Trump executive order on elections, published by the WA Attorney General's office. It rejects the claim Trump won in 2020 without naming Biden. The quote is a clause; the page sentence is longer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.056Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b7e782bd71712e5a12b25e6f25b5485069a65ebc46829f9c82e8c1125a954e4f",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/wa-led-coalition-opposes-doj-s-frivolous-challenge-california-elections",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "passage": "“This is more than a frivolous lawsuit against one state – it is part of the President’s inquisition against American democracy,” Brown said. “Rather than assist states with legitimate security threats, this administration has put the weight of the federal government behind the same lies that drove the violent riots of January 6, 2021.”",
+      "note": "Nick Brown, quoted in their office's news release. Brown's quoted statement in an AG office release. It calls the claims behind January 6 'lies' but does not state who won. The page sentence is longer than this clause.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.056Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -289,6 +349,23 @@
       "found": 5,
       "at": "2026-12-22T22:58:45.239Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nick Brown Washington Attorney General \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Nick Brown\" Washington attorney general candidate 2024 \"2020 election\" Trump stolen OR lost OR January 6 interview",
+        "opened: https://www.atg.wa.gov/news/news-releases/ag-brown-releases-statement-president-trump-s-latest-unlawful-executive-order",
+        "opened: https://www.atg.wa.gov/news/news-releases/wa-led-coalition-opposes-doj-s-frivolous-challenge-california-elections",
+        "not opened (search lead only): KUOW and Hacks & Wonks 2024 interviews"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.056Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

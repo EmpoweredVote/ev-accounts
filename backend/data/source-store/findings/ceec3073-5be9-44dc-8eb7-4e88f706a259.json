@@ -343,6 +343,26 @@
           "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
         }
       }
+    },
+    {
+      "id": "4869eeef17bdcb403929e37dd044561b7d372e0049ff9936fc83172952b54c4a",
+      "kind": "own-words",
+      "url": "https://www.wusf.org/politics-issues/2021-01-06/florida-lawmakers-respond-to-violence-in-u-s-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"The right to protest is very important, but there is absolutely no excuse for attacking law enforcement and destroying property,\" the Senate leader said in a second tweet.",
+      "note": "Wilton Simpson, in a tweet. Part of a Jan. 6, 2021 tweet by then-Florida Senate President Simpson, reported by WUSF. It addresses the Capitol violence only; it does not say who won or whether the election was fair. The page reportedly has no mention of the election result. Quote is a clipped phrase because the page summary would not give the full sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -371,6 +391,23 @@
       "found": 5,
       "at": "2026-11-15T02:18:57.654Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Wilton Simpson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Wilton Simpson Florida 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Wilton Simpson \"2020 election\" interview OR debate agriculture commissioner Trump Biden legitimate",
+        "search: Wilton Simpson Senate President Capitol riot statement January 2021 Florida Senate",
+        "opened: https://www.wusf.org/politics-issues/2021-01-06/florida-lawmakers-respond-to-violence-in-u-s-capitol"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

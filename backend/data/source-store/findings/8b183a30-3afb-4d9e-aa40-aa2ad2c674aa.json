@@ -1696,6 +1696,86 @@
           "sha256": "bf18858ee6a3b69982554e97b6a486abb09a7319cabcadc09e5804d695dbb80f"
         }
       }
+    },
+    {
+      "id": "d2dc9d5efba36093f01eff31d6367a71af40a1a2431728ef7bf1e2b532dd4fe0",
+      "kind": "own-words",
+      "url": "https://www.wunc.org/2026-06-09/californias-attorney-general-refutes-trumps-baseless-claim-of-election-fraud",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "\"Every count, recount, hand count, audit and court case has demonstrated there is no widespread voter fraud,\" Bonta said. \"It is very unfortunate that we're in a place now where people disregard inconvenient facts, manufacture their own facts.\"",
+      "note": "Rob Bonta, NPR Morning Edition interview. NPR interview carried by WUNC, June 9 2026, about Trump's fraud claims on California's primary. Does not name 2020 or Biden in the part read; interviewer question not on the page. Relevant only as his general view of fraud claims.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f9f54341039a92b018889a3a4b169505c6a3bab5b93794250905ad0876f6b83",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/543424",
+      "date": "2021-08-02",
+      "date_precision": "day",
+      "passage": "Today’s action comes in the aftermath of the 2020 presidential election where the then-sitting president, assisted by certain elected officials, took steps to try to directly undermine the election.",
+      "note": "Rob Bonta, quoted in his office's press release. California AG release, Aug 2 2021, urging Congress to pass voting rights legislation. Bonta's own quote does not name 2020 or Jan 6; the release narrative about 2020 is not attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "df2e19915a25ac98156ebd3f01d7e28e5e5630d9a5e5f18f4eca3c870efa7beb",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/543424",
+      "date": "2021-08-02",
+      "date_precision": "day",
+      "passage": "“Instead of strengthening those rights, several states across the country have passed laws that create new barriers to voting or make it easier to overturn election results. These actions are a threat to the integrity of our federal elections.",
+      "note": "Rob Bonta, quoted in his office's press release. California AG release, Aug 2 2021, urging Congress to pass voting rights legislation. Bonta's own quote does not name 2020 or Jan 6; the release narrative about 2020 is not attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e4787365b26a2ddd7ac71b2ccabdd203051da24f34319437db835f0abb310ae",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/543424",
+      "date": "2021-08-02",
+      "date_precision": "day",
+      "passage": "Rather than standing up to the former president’s ill-conceived, deleterious attempts to challenge the results of the 2020 presidential election that directly contributed to the unprecedented Jan. 6 insurrection at the U.S. Capitol, numerous elected officials across the country have instead taken steps to further efforts to undermine free and fair elections.",
+      "note": "Rob Bonta, quoted in his office's press release. California AG release, Aug 2 2021, urging Congress to pass voting rights legislation. Bonta's own quote does not name 2020 or Jan 6; the release narrative about 2020 is not attributed to him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.038Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1721,6 +1801,27 @@
       "found": 7,
       "at": "2026-10-28T16:09:20.226Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rob Bonta \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rob Bonta December 2020 Texas lawsuit Supreme Court election Biden statement",
+        "search: Rob Bonta 2020 election stolen OR lie attorney general interview",
+        "opened: https://www.npr.org/transcripts/nx-s1-5850269 (timeout)",
+        "opened: https://laist.com/news/californias-attorney-general-refutes-trumps-baseless-claim-of-election-fraud",
+        "opened: https://www.wunc.org/2026-06-09/californias-attorney-general-refutes-trumps-baseless-claim-of-election-fraud",
+        "opened: https://www.yahoo.com/news/articles/trump-trying-subvert-californias-nov-211514385.html (no direct 2020 quote)",
+        "opened: https://oag.ca.gov/node/543424",
+        "opened (unreadable PDF): https://www.padilla.senate.gov/wp-content/uploads/AG-Remarks-Election-DC-3.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-23T13:48:20.038Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

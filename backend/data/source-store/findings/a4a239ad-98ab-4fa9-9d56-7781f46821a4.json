@@ -107,6 +107,26 @@
         "fetched_at": "2026-10-28T22:55:46.342Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ef9bd1cccf978aed3a98e4f8451f9f69e963a0650b0c4b0fd3087ab126ae2d03",
+      "kind": "own-words",
+      "url": "https://katu.com/news/nation-world/michigan-state-leaders-react-to-results-certification-trump-campaign-continues-fight",
+      "date": "2020-11-23",
+      "date_precision": "day",
+      "passage": "“I commend the three members of the State Board of Canvassers who voted to follow the law and certify the 2020 election results today. The people of Michigan have spoken. President-elect Biden won the State of Michigan by more than 154,000 votes, and he will be our next president on January 20th. I also want to thank Secretary of State Jocelyn Benson and the local clerks across Michigan who made sure this year's election was free, fair and secure, and the voters who turned out in record numbers to make their voices heard. Now, it’s time to put this election behind us and come together as a state to defeat our common enemy: COVID-19.”",
+      "note": "Gov. Gretchen Whitmer in her statement. Governor's statement on the day the State Board of Canvassers certified the 2020 result, as reproduced by a news outlet (the governor's own release page was blocked). Per the page, she also said Biden won Michigan by more than 154,000 votes and thanked officials for a free, fair and secure election; only this short sentence was copied verbatim by the reader tool.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.046Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -149,6 +169,21 @@
       "found": 1,
       "at": "2026-10-28T22:55:46.342Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gretchen Whitmer \"2020 election\" Biden won certified Michigan statement",
+        "blocked: https://www.michigan.gov/whitmer/news/press-releases/2020/11/23/governor-whitmer-statement-on-state-board-of-canvassers-vote-to-certify-2020-election-results (403)",
+        "opened: https://katu.com/news/nation-world/michigan-state-leaders-react-to-results-certification-trump-campaign-continues-fight"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.046Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

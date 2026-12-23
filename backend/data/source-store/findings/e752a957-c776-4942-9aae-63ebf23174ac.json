@@ -196,6 +196,66 @@
           "sha256": "359530c01b5c7908d31ea22eeb5f578a24f771cfce7428c52da715076a271927"
         }
       }
+    },
+    {
+      "id": "06e6574849338bfaa09a9f1e372ff94ccc4f37646cc9eb89f6c41dc34ce77c03",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/kansas-top-elections-official-running-142311648.html",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "\"There are people who try to make money off conspiracy theories — it's nothing new,\" Schwab said in an interview with The Associated Press. \"I think that train has run to the end of its track, that there's no money in trying to spread those type of things anymore.\"",
+      "note": "Scott Schwab, in an AP interview. Schwab on election conspiracy theories, in a news report (AP via Yahoo) on his run for governor. Does not name who won 2020; the page only reports he pushed back on such claims.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "697af367a2a15a39a92b165cf1135f980adcbf4daf2a6f7c1617f12c83226eb5",
+      "kind": "own-words",
+      "url": "https://www.ksal.com/working-to-build-election-trust/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“If there’s any election fraud, it’s the United States Post Office, because they don’t deliver ballots. And if there’s any voter suppression, it’s the United States Post Office because they don’t deliver ballots,” Schwab said. “Now they have something they can bite into and complain about, because I’m complaining about the post office too.”",
+      "note": "Scott Schwab, quoted by the reporter. Schwab, quoted by a Kansas radio site, on voter fraud claims generally; does not state who won in 2020. Date not confirmed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe01662970a74b19bffbc03126fd3502b5ea350270e6f467d24920fa273950f7",
+      "kind": "own-words",
+      "url": "https://www.ksal.com/working-to-build-election-trust/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "“So when you ask somebody saying that there’s massive voter fraud, but they can’t say what’s the benefit, who did it, how it happened, suddenly people don’t believe you anymore,” Schwab said. “We’re seeing more and more that the folks who are loud on voter fraud, they’re just not swaying anybody anymore.",
+      "note": "Scott Schwab, quoted by the reporter. Schwab, quoted by a Kansas radio site, on voter fraud claims generally; does not state who won in 2020. Date not confirmed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -235,6 +295,23 @@
       "found": 0,
       "at": "2026-11-18T21:47:59.681Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Schwab Kansas \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Schwab Kansas secretary of state 2020 election no fraud OR secure OR legitimate",
+        "opened: https://www.yahoo.com/news/kansas-top-elections-official-running-142311648.html",
+        "opened: https://www.pbs.org/newshour/politics/kansas-secretary-of-state-defeats-election-conspiracy-promoter (no direct Schwab quotes)",
+        "opened: https://www.ksal.com/working-to-build-election-trust/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.043Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

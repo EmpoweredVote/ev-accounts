@@ -1,6 +1,27 @@
 {
   "politician_id": "43b17d54-473e-46f8-add4-bf395e423ba1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "887d7220e05e7c5c77ba7425678a6773ecfa8d9524c44b121550806b16406413",
+      "kind": "own-words",
+      "url": "https://plantingseedsblog.cdfa.ca.gov/index.php/2021/04/27/secretary-ross-praises-appointment-of-jenny-lester-moffitt-as-usda-undersecretary/",
+      "date": "2021-04-27",
+      "date_precision": "day",
+      "passage": "I am thrilled that someone of Jenny Lester Moffitt’s caliber has been selected by President Biden to serve as USDA Undersecretary for Marketing and Regulatory Programs.",
+      "note": "Karen Ross, in a written statement. Words that only call Joe Biden the president, in a CDFA (state agency) blog statement. Says nothing about the 2020 count, fairness or fraud. Quote is the opening part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.037Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -24,6 +45,28 @@
       "found": 0,
       "at": "2026-10-28T15:58:36.149Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Karen Ross California agriculture secretary \"2020 election\" Biden won OR stolen OR fraud (no relevant results; no pages opened)",
+        "search: \"Karen Ross\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Karen Ross\" California Secretary of Agriculture 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Karen Ross\" California \"2020 election\" interview OR debate",
+        "search: Karen Ross CDFA secretary statement election Biden Harris transition agriculture November 2020",
+        "search: Secretary Ross statement Biden administration climate smart agriculture Vilsack CDFA January 2021",
+        "opened: https://plantingseedsblog.cdfa.ca.gov/wordpress/?p=22709",
+        "opened: https://plantingseedsblog.cdfa.ca.gov/index.php/2021/04/27/secretary-ross-praises-appointment-of-jenny-lester-moffitt-as-usda-undersecretary/",
+        "opened: https://agri-pulse.com/articles/14303-ross-rural-opportunities-are-real-with-dem-ticket/amp",
+        "opened: https://plantingseedsblog.cdfa.ca.gov/index.php/2021/01/27/california-welcomes-biden-administration-actions-on-climate-change/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.037Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

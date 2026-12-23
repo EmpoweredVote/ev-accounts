@@ -107,6 +107,68 @@
         "fetched_at": "2026-12-23T08:23:22.217Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b3db8a9441037593dc7814f63014956e0814b1c6f10adf5a9aa2ffca97cae5fa",
+      "kind": "own-words",
+      "url": "https://dems.ag/statement-on-republican-attempts-to-circumvent-electoral-college/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“The voters have spoken; they chose Joe Biden and Kamala Harris. In other races, Democrats and Republicans won seats up and down the ballot. This election was free, fair, and accurate.” “Any attempts by Congress or the Vice President to throw out the results in the states—the votes of hardworking Americans—are an affront to the rule of law and an affront to us as Americans. Just as the dozens of lawsuits contesting the election results have failed—these attempts will too.” “The claim by Senator Josh Hawley, a former state Attorney General, and others in Congress that the presidential election process allows Congress—or anyone—to overturn the results is wrong. They know better—and they are choosing to further divide our nation and ignore the Constitution for perceived political gain.” “Regardless of the President’s twitter feed, Joe Biden will be sworn in as the 46th President of the United States and Kamala Harris will be sworn in as the 49th Vice President of the United States on January 20, 2021.”",
+      "note": "Joint statement of Maura Healey, then Massachusetts attorney general, and Aaron Ford. Joint statement by Healey and another state attorney general as co-chairs of a national association of state attorneys general, published by that association on Jan 6, 2021. The same statement says \"The voters have spoken; they chose Joe Biden and Kamala Harris.\" and rejects claims that Congress can overturn the result. Quote is short because the page was read through a summarizer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.045Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bf5bf77523cb2ff1b628ba921671e4c47ae64d27fd39ea3f357f961bb6172721",
+      "kind": "own-words",
+      "url": "https://www.bostonglobe.com/2020/12/10/nation/mass-joins-22-other-states-territories-court-filing-against-texas-lawsuit-seeking-overturn-election/?outputType=amp",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "The court filing, signed by Healey and 22 other attorneys general, says the lawsuit will “upend state election systems nationwide, and invert core principles of federalism.”“Texas’s lawsuit is unconscionable,” Healey wrote in a Twitter thread posted Thursday, saying it belongs in the “trashbin of history.”",
+      "note": "Maura Healey, then Massachusetts attorney general, on Twitter. Healey's Twitter thread of Dec 10, 2020 as reported by the Boston Globe, on the day Massachusetts joined 22 other states and territories in a filing against the Texas suit seeking to overturn the 2020 result. She also wrote that Texas's attorney general was 'coming for voters' in four states. The Globe reports the filing as an act of Massachusetts.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.045Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a4c925e94e86b43d2cad0af59dbba9a45fa8f538da6f3d0f0f7742ebfa1a280a",
+      "kind": "record",
+      "url": "https://www.bostonglobe.com/2020/12/10/nation/mass-joins-22-other-states-territories-court-filing-against-texas-lawsuit-seeking-overturn-election/?outputType=amp",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Massachusetts Attorney General Maura Healey has joined attorneys general from more than 20 states and territories to oppose a Texas lawsuit that seeks to invalidate President-elect Joe Biden’s win in the November election.The court filing, signed by Healey and 22 other attorneys general, says the lawsuit will “upend state election systems nationwide, and invert core principles of federalism.”",
+      "act": "signed",
+      "motion": "On the 2020 presidential result: Healey signed a court filing with other attorneys general opposing the Texas lawsuit that sought to invalidate Joe Biden's win, saying the suit would upend state election systems nationwide and invert core principles of federalism.",
+      "note": "What the page reports they did: Healey signed a court filing with other attorneys general opposing the Texas lawsuit that sought to invalidate Joe Biden's win, saying the suit would upend state election systems nationwide and invert core principles of federalism.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.045Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -203,6 +265,24 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.217Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maura Healey \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Maura Healey Massachusetts attorney general 2020 presidential election results certified lawsuit \"January 6\" statement",
+        "blocked: https://www.mass.gov/news/ag-healey-joins-bipartisan-coalition-condemning-attack-on-the-us-capitol",
+        "opened: https://dems.ag/statement-on-republican-attempts-to-circumvent-electoral-college/",
+        "opened: https://www.bostonglobe.com/2020/12/10/nation/mass-joins-22-other-states-territories-court-filing-against-texas-lawsuit-seeking-overturn-election/?outputType=amp",
+        "opened: https://www.wgbh.org/news/national/2020-11-20/ag-healey-trumps-efforts-to-subvert-michigan-election-may-violate-civil-rights-laws (no usable direct quote on result)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.045Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

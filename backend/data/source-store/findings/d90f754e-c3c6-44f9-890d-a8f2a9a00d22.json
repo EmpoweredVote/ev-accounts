@@ -22,6 +22,68 @@
         "fetched_at": "2026-12-23T08:23:22.223Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0ec7d1402f5958e6081602555fc61789a6789c125a8589e3f26933bfe98c7096",
+      "kind": "own-words",
+      "url": "https://www.ajc.com/politics/trump-warns-georgia-ag-not-to-rally-other-republicans-against-texas-lawsuit/37ASZD4PJNENHOLVIXZHRXCIJI",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "Earlier in the day, Carr’s office called the lawsuit by Texas Attorney General Ken Paxton “constitutionally, legally and factually wrong.”",
+      "note": "Chris Carr's office, quoted by the AJC. AJC: Carr's office, on Dec 8 2020, said the Texas suit over Georgia's result was wrong; Georgia filed a response opposing it rather than joining. Fragment as returned; it is an office statement, not necessarily Carr's own words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d71d78950f92a79ff79d6f2c3ae300394bd166e4b654b3b588e53a5ab0c93321",
+      "kind": "own-words",
+      "url": "https://www.ajc.com/politics/georgia-attorney-general-chris-carr-didnt-pursue-2020-election-case/J3QP45EYQND5VNRGP6F66FFHME",
+      "date": "2024-04-16",
+      "date_precision": "day",
+      "passage": "“We analyzed it from our perspective and chose not to go down that route,” Carr, a potential candidate for governor, said on The Atlanta Journal-Constitution’s “Politically Georgia” radio show. “We felt that based on the facts and the evidence, what the right thing or the wrong thing to do would be, is to not file charges in that particular situation.”",
+      "note": "Chris Carr, on the Politically Georgia radio show. Carr on AJC 'Politically Georgia' radio show about not pursuing a 2020 election case. Does not state who won. The PBS May 2022 report says Carr said Trump and the two senators lost and no investigation was needed, but that is the reporter's paraphrase, so not saved as his words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a438d2a029529f6b0d6b04f3a598ba5588f1527a84e17a08c4fa2eae46948d0e",
+      "kind": "record",
+      "url": "https://www.ajc.com/politics/georgia-attorney-general-chris-carr-didnt-pursue-2020-election-case/J3QP45EYQND5VNRGP6F66FFHME",
+      "date": "2024-04-16",
+      "date_precision": "day",
+      "passage": "Georgia Attorney General Chris Carr said Tuesday that he looked into allegations of wrongdoing surrounding the 2020 election but decided against seeking charges.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: He looked into allegations of wrongdoing surrounding the 2020 election and decided not to seek charges, saying that was based on the facts and the evidence.",
+      "note": "What the page reports they did: He looked into allegations of wrongdoing surrounding the 2020 election and decided not to seek charges, saying that was based on the facts and the evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -53,6 +115,24 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.223Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chris Carr \"2020 election\" Biden won OR stolen OR fraud Georgia attorney general",
+        "search: Chris Carr Georgia attorney general Texas lawsuit December 2020 Pennsylvania election Carr statement declined to join",
+        "opened: https://www.ajc.com/politics/georgia-attorney-general-chris-carr-didnt-pursue-2020-election-case/J3QP45EYQND5VNRGP6F66FFHME",
+        "opened: https://www.pbs.org/newshour/politics/georgia-attorney-general-chris-carr-defeats-trump-backed-gop-rival",
+        "opened: https://www.ajc.com/politics/trump-warns-georgia-ag-not-to-rally-other-republicans-against-texas-lawsuit/37ASZD4PJNENHOLVIXZHRXCIJI",
+        "blocked: https://wabe.org/?p=279895 (403)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

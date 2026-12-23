@@ -155,6 +155,27 @@
       "found": 1,
       "at": "2026-12-23T03:43:36.284Z",
       "by": "head session (old sources, ut-01)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Tina Cannon\" Utah auditor \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tina Cannon Utah auditor election integrity 2020 election audit statement",
+        "blocked: https://auditor.at.utah.gov/about-us/meet-auditor-tina-cannon (certificate name mismatch; not worked around)",
+        "no other page opened; results showed bio and signature-gathering audit only",
+        "search: \"Tina Cannon\" Utah 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: \"Tina Cannon\" Utah state auditor \"2020 election\" interview OR debate",
+        "search: Tina Cannon Utah 1st District congress candidate 2020 election integrity fraud Trump Biden position",
+        "opened: https://sltrib.com/news/politics/2024/10/15/2024-election-utah-auditor",
+        "opened: https://sltrib.com/news/politics/2024/06/07/auditor-candidates-tina-cannon"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.055Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

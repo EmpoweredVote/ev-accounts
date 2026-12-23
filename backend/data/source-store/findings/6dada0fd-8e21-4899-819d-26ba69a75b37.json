@@ -405,6 +405,27 @@
       "found": 0,
       "at": "2026-11-18T21:46:39.444Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Steven Johnson\" Kansas Treasurer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Steven Johnson Kansas treasurer candidate 2022 asked whether Biden legitimately won 2020 election",
+        "search: \"Steven Johnson\" Kansas state representative Biden legitimate OR certified OR election integrity treasurer",
+        "opened: https://insurancenewsnet.com/oarticle/what-ks-candidates-for-attorney-general-treasurer-secretary-of-state-say-on-key-issues-the-kansas-city-star-2",
+        "opened: https://www.pbs.org/video/your-voice-your-vote-2022-kansas-state-treasurer-forum-v3m2dk (no 2020 election talk)",
+        "opened: https://en.wikipedia.org/wiki/Steven_C._Johnson_(Kansas_politician) (nothing)",
+        "opened: https://www.kcur.org/politics-elections-and-government/2026-09-22/kansas-treasurer-election-steven-johnson (nothing)",
+        "opened: https://ballotpedia.org/Steven_C._Johnson_(Kansas_state_treasurer) (empty)",
+        "blocked: https://www.aol.com/ks-candidates-attorney-general-treasurer-102100100.html (HTTP 404)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.043Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

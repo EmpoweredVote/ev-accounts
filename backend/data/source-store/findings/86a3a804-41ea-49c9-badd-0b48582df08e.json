@@ -65,6 +65,66 @@
         "fetched_at": "2026-11-19T16:06:34.682Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6e3af099b1f264a7db8aab27b6eb2a471a8108d871cf3a93476b94c10c9d0a52",
+      "kind": "own-words",
+      "url": "https://www.kvrr.com/2022/09/27/wrigley-says-he-did-nothing-wrong-in-sharing-recount-ideas-with-cramer/",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "passage": "“I know that I would never, and did not advocate for anything other than compliance with state and federal law,” Wrigley said. “I also pointed out that the Trump legal team made a farce of the whole thing,”“I would hope that people on both sides of this issue, whether they’re for Donald Trump, or against him, would recognize that there was some farcical lawyering going on there. It just kind of made a clown show out of it, which is really too bad, because there is a constitutional process to be followed.”Wrigley says that although the 2020 election was “contested very heavily” for some time, he believes President Biden fairly won the contest. “Yes, he was lawfully elected by the Electoral College.”",
+      "note": "Drew Wrigley, in a radio interview. Wrigley answering reports (from a book) that, as U.S. Attorney after the 2020 election, he sent Sen. Cramer recount ideas. Published by KVRR; quote copied with closing attribution. / Wrigley, then ND Attorney General, on Biden's 2020 win. The page does not show the question; the reporter's lead-in says he believes President Biden fairly won the contest. Published by KVRR.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "da04cc77dbec45ba8852a3a47a55e5ba2a1ed3512ef8e95ccf446e3e9fc633aa",
+      "kind": "own-words",
+      "url": "https://www.inforum.com/news/north-dakota/north-dakotas-wrigley-advocated-for-recounts-in-contested-states-after-2020-election-book-says",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "passage": "North Dakota senator Kevin Cramer forwarded Meadows a note from that state’s US attorney, Drew Wrigley, who felt “the Trump legal team has made a joke of this whole thing” and had his own idea for a “last ditch effort” in crucial states.“Demand state wide recount of absentee/mail-in ballots in line with pre-existing state law with regard to signature comparisons. Legislative leaders could pledge to abide by the results, no matter what. If state officials refuse that recount, the legislature would then act under the constitution, selecting the slate of electors,” Wrigley explained.Wrigley suggested a rejection of the demand for a recount would “call into question the vote itself” and lend “credibility” to any alternate electors.",
+      "note": "Drew Wrigley's note, as quoted in Riggleman's book. From a note Wrigley wrote to Sen. Cramer after the 2020 election, as quoted from Denver Riggleman's book The Breach in an InForum article. Shows a post-election recount idea; Wrigley says he advocated only strict adherence to law.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d8979a674939178953ea6228eec7e2e7446798a2199692ce5bf6c3f7498f39cb",
+      "kind": "own-words",
+      "url": "https://www.inforum.com/news/north-dakota/north-dakotas-wrigley-advocated-for-recounts-in-contested-states-after-2020-election-book-says",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "passage": "Wrigley said he cannot recall crafting the message to Cramer and has not located record of the correspondence, but he does not dispute the characterization of his advocacy for \"integrity in voting and compliance with state and federal law.\"",
+      "note": "Drew Wrigley's note, as quoted in Riggleman's book. From a note Wrigley wrote to Sen. Cramer after the 2020 election, as quoted from Denver Riggleman's book The Breach in an InForum article. Shows a post-election recount idea; Wrigley says he advocated only strict adherence to law.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -92,6 +152,26 @@
       "found": 3,
       "at": "2026-11-19T16:06:34.682Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Drew Wrigley \"2020 election\" Biden won OR stolen OR fraud North Dakota",
+        "search: Drew Wrigley North Dakota 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Drew Wrigley U.S. Attorney North Dakota 2020 election",
+        "search: Wrigley Cramer recount absentee ballots ...",
+        "search: Drew Wrigley attorney general North Dakota Biden 2020 election contested very heavily fairly won",
+        "opened: https://www.kvrr.com/2022/09/27/wrigley-says-he-did-nothing-wrong-in-sharing-recount-ideas-with-cramer/",
+        "opened: https://www.inforum.com/news/north-dakota/north-dakotas-wrigley-advocated-for-recounts-in-contested-states-after-2020-election-book-says",
+        "blocked: https://www.kvrr.com/?p=3210886 (429, same article read later at the dated URL)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.048Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

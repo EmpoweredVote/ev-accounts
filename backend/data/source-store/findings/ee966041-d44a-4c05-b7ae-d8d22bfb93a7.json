@@ -558,6 +558,26 @@
       "found": 0,
       "at": "2026-11-15T02:23:24.806Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jay Collins Florida \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jay Collins Florida 2020 presidential election results OR \"January 6\" statement",
+        "search: Jay Collins lieutenant governor \"2020 election\" interview OR debate",
+        "search: \"Jay Collins\" Tampa senator election Biden OR 2020 stolen OR rigged",
+        "opened: https://www.flgov.com/eog/leadership/people/jay-collins (no mention of 2020 election)",
+        "blocked: https://www.wabe.org/collins-and-other-gop-candidates-still-echo-trumps-2020-claims/ (403)",
+        "blocked: https://electjon.com/ajc-collins-on-2020-trump-won/ (403)",
+        "blocked: https://projects.propublica.org/politwoops/tweet/1484285209201848325 (403); a search result suggested a retweet but it was not opened and the account owner is unconfirmed. Many search hits concern Mike Collins of Georgia, a different person, and were not used."
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

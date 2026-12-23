@@ -170,6 +170,26 @@
         "fetched_at": "2026-11-21T17:23:54.563Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "af3802752330009d2ad7d9be6c2a52bc3bed72d02998bf007832ea1113d5a7d0",
+      "kind": "own-words",
+      "url": "https://www.tinafororegon.com/news/governor-tina-kotek-joins-democratic-governors-in-response-to-president-trumps-address/",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "“It’s deeply alarming that President Trump continues to try to undermine free and fair elections. No amount of lies and conspiracy theories can change the fact that our country’s elections have repeatedly been proven to be safe and secure.",
+      "note": "joint statement of party governors, joined by Tina Kotek. Statement dated July 16, 2026 reacting to a presidential address, published on a Kotek campaign site. It does not name the 2020 election or say who won; general statement on election security.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.052Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -198,6 +218,23 @@
       "found": 2,
       "at": "2026-11-21T17:23:54.563Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Tina Kotek\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tina Kotek Oregon 2020 presidential election results certified OR lawsuit OR January 6 statement",
+        "search: Tina Kotek \"2020 election\" interview OR debate Drazan Biden won",
+        "opened: https://apps.oregon.gov/oregon-newsroom/OR/GOV/Posts/Post/governor-kotek-responds-to-president-trumps-attacks-on-us-elections",
+        "opened: https://www.tinafororegon.com/news/governor-tina-kotek-joins-democratic-governors-in-response-to-president-trumps-address/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.052Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

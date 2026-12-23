@@ -1,0 +1,44 @@
+{
+  "politician_id": "1d10c52b-e94a-40a2-a3bf-5f6ae8169818",
+  "findings": [
+    {
+      "id": "8e832997c56847febec6cb27c2ea0e42a69af9ebdb75acf9ba2e1e610d7b9452",
+      "kind": "own-words",
+      "url": "https://www.primerahora.com/noticias/gobierno-politica/notas/jenniffer-gonzalez-retira-su-respaldo-a-donald-trump-tras-caos-en-el-capitolio/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“¿Usted todavía apoya a Donald Trump?”, le preguntó el periodista Rubén Sánchez a la comisionada residente.“No, y no lo respaldo para un nuevo término del 2024 como ha planteado que estaría haciendo”, aseguró González.“Yo creo que las acciones de ayer rayaron y fueron incitando a esa violencia de manera directa, y una persona que quiere aferrarse al poder a la mala no merece ser presidente de los Estados Unidos”, agregó.",
+      "note": "Jenniffer González, WKAQ 580 radio interview. Radio interview (WKAQ 580) reported by Primera Hora the day after January 6, 2021. She withdrew support for Trump over the Capitol violence. She also said the day's actions incited violence directly. The excerpt does not itself say who won the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.052Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jenniffer González-Colón \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jenniffer González Colón Biden Trump elecciones 2020 resultado fraude comisionada residente",
+        "opened: https://www.primerahora.com/noticias/gobierno-politica/notas/jenniffer-gonzalez-retira-su-respaldo-a-donald-trump-tras-caos-en-el-capitolio/",
+        "opened: https://www.metro.pr/noticias/2020/11/05/jenniffer-gonzalez-presidente-electo (no quote on the count)",
+        "not run: the full-name-and-state and the interview/debate searches as separate queries; the second search covered similar ground"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.052Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

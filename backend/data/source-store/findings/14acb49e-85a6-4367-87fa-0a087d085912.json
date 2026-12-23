@@ -525,6 +525,48 @@
         "fetched_at": "2026-12-23T08:23:22.221Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "de30ed6ab36aa4ad916e5de62a47fc2608a36dd36527ab2f53ca79f1a4545b59",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/georgia-republican-burt-jones-uses-153022638.html",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "In announcing the Ethics Committee meeting, Jones said Fulton County admitted that \"315,000 ballots were not properly signed by poll workers.\"",
+      "note": "Burt Jones, announcement of Ethics Committee meeting. Jones's words about Fulton County 2020 ballots, quoted in a Yahoo-hosted news report of 22 Jan 2026. Shows he raises 2020 election problems; he does not say here who won. Report says Georgia ballots are not signed and it was a tabulator-tape issue. Fragment only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "927c5f81aa41caf0717bb4bb473e0baac88d33d49116c7367ccca35e31cb76ea",
+      "kind": "record",
+      "url": "https://www.yahoo.com/news/articles/georgia-republican-burt-jones-uses-153022638.html",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Jones was one of 16 Georgia Republicans who declared themselves electors in 2020 even though Biden had won the state. He also backed a call for a special session to declare Trump the winner.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: He was one of 16 people who declared themselves Georgia's electors in 2020 although Biden had won the state, and he backed a call for a special session to declare Trump the winner; the page prints no reason from him.",
+      "note": "What the page reports they did: He was one of 16 people who declared themselves Georgia's electors in 2020 although Biden had won the state, and he backed a call for a special session to declare Trump the winner; the page prints no reason from him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.040Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -570,6 +612,26 @@
       "found": 2,
       "at": "2026-12-23T08:23:22.221Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Burt Jones \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Burt Jones \"2020 election\" interview OR debate \"Trump won\" OR \"rigged\" OR \"stolen\"",
+        "opened: https://abcnews.go.com/US/wireStory/georgias-lieutenant-governor-wont-charged-2020-election-interference-113674973 (404 after redirect)",
+        "opened: https://www.ajc.com/politics/georgia-lieutenant-governor-wont-be-charged-in-trump-election-interference-case/RMUUQFKCVZHCHJYQ4P23B33ISY (reporter paraphrase only, no direct quote)",
+        "opened: https://www.yahoo.com/news/articles/georgia-republican-burt-jones-uses-153022638.html",
+        "blocked: https://www.wabe.org/a-fake-elector-for-trump-burt-jones-could-be-georgias-next-lieutenant-governor/",
+        "blocked: https://www.wabe.org/?p=830558",
+        "blocked: https://www.mediaite.com/politics/georgias-lt-gov-whos-being-investigated-as-a-fake-elector-defends-role-in-2020-election-not-going-to-apologize"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.040Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

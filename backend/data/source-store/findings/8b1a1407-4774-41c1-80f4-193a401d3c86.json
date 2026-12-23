@@ -8,6 +8,7 @@
       "date": "2015-08-05",
       "date_precision": "day",
       "passage": "“In light of ongoing voter fraud, it is imperative that Texas has a voter ID law that prevents cheating at the ballot box. Texas will continue to fight for its voter ID requirement to ensure the integrity of elections in the Lone Star State.”",
+      "instrument_id": "TX-SB-14-2011",
       "note": "Governor's statement after a federal appeals court ruling on the state's voter ID law; he says the state will keep defending the ID requirement. The Texas voter ID law in force on that date is SB 14 (2011), linked here so its rung can be read (W3-R8; blind check run 3, 2026-10-31).",
       "subjects": [
         "voter ID at the polls",
@@ -20,8 +21,7 @@
         "fetched_by": "source-collector-wave2",
         "fetched_at": "2026-10-28T15:17:40.958Z",
         "method": "webfetch"
-      },
-      "instrument_id": "TX-SB-14-2011"
+      }
     },
     {
       "id": "837358ef8579e92a1a979ef9345edf1cea1bb785dec354e5b5acecc707f54185",
@@ -406,6 +406,66 @@
         "fetched_at": "2026-10-30T23:35:10.683Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "de1c8018145585a08cfe8d397068401f8c84449d81bd1778e33ccd96654f74dc",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2020/11/09/greg-abbott-presidential-election",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "“Democracy depends upon fair and open elections. We all agree that every legal vote counts and that illegal votes do not. There are processes in place in each state to determine if any vote is legal, and we must respect those processes to ensure the integrity of our elections,” Abbott said in a written statement Monday evening.",
+      "note": "Abbott, in a written statement. Abbott's written statement of Nov. 9, 2020 on the vote count, as reported by The Texas Tribune. He does not name Biden or say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.054Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "44a3bedbe708bece045c5c87b2dce83c9264df5f36f79ea08f1754126e476ee4",
+      "kind": "own-words",
+      "url": "https://abc13.com/gov-abbott-interview-texas-governor-on-abc13-greg-what-is-doing-about-coronavirus/7905235/",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "Earlier in the week, Abbott insisted \"that every legal vote counts and that illegal votes do not,\" echoing a still unfounded allegation of voter fraud made by President Trump.",
+      "note": "Abbott, in an ABC13 interview. Abbott in an interview with ABC13's Ted Oberg, held Nov. 12, 2020, asked whether he had seen illegally cast ballots in disputed states (question paraphrased by the article). He also said he had seen 'verified facts' of votes cast for dead people and did not elaborate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.054Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f45fa2f896c72ef48c9e4a6f62adba3988e225f52f93ef331e7426e0ce3ac4c6",
+      "kind": "own-words",
+      "url": "https://abc13.com/gov-abbott-interview-texas-governor-on-abc13-greg-what-is-doing-about-coronavirus/7905235/",
+      "date": "2020-11-13",
+      "date_precision": "day",
+      "passage": "\"What we have seen are verified facts that votes have been cast for dead people,\" Abbott responded to a question about whether he has seen illegally cast ballots in six states where vote totals were in dispute. \"Votes have been cast by people who are not authorized to vote. I haven't seen numbers yet adding it up to being a difference-maker in the presidential race, but they're just beginning to uncover some of the votes that were cast illegally.\"",
+      "note": "Abbott, in an ABC13 interview. Abbott in an interview with ABC13's Ted Oberg, held Nov. 12, 2020, asked whether he had seen illegally cast ballots in disputed states (question paraphrased by the article). He also said he had seen 'verified facts' of votes cast for dead people and did not elaborate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.054Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -463,6 +523,23 @@
       "found": 8,
       "at": "2026-10-30T23:35:10.683Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Abbott \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Greg Abbott asked whether Biden legitimately won 2020 election interview OR debate Beto",
+        "opened: https://www.texastribune.org/2020/11/09/greg-abbott-presidential-election",
+        "opened: https://abc13.com/gov-abbott-interview-texas-governor-on-abc13-greg-what-is-doing-about-coronavirus/7905235/",
+        "nothing found: 2022 debate coverage did not show him asked about the 2020 result"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.054Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

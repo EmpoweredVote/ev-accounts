@@ -298,6 +298,68 @@
         "fetched_at": "2026-11-11T04:19:21.279Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3cc61f3000d4d18b8181df18bc786e7bd9f586e9a07d71f9cd344dcb4fe9ba1a",
+      "kind": "own-words",
+      "url": "https://www.azag.gov/press-release/arizona-attorney-generals-office-releases-documents-related-2020-election",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "passage": "“The results of this exhaustive and extensive investigation show what we have suspected for over two years – the 2020 election in Arizona was conducted fairly and accurately by elections officials,” said Attorney General Kris Mayes. “The ten thousand plus hours spent diligently investigating every conspiracy theory under the sun distracted this office from its core mission of protecting the people of Arizona from real crime and fraud.”",
+      "note": "Kris Mayes, quoted in her office's press release. Arizona AG office release, Feb 22 2023, Mayes on the results of her office's review of 2020 election complaints. Quote is the end of a longer sentence; the opening 'The results of this exhaustive and extensive investigation show what we have suspected for over two years' was also read.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.037Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "91ab225fc69ace0ca35b4e7ac084675604c5d74fda94d42d4f0e62c8177afc06",
+      "kind": "own-words",
+      "url": "https://www.azag.gov/press-release/arizona-attorney-generals-office-releases-documents-related-2020-election",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "passage": "And while a small number of cases were submitted for prosecution review due to these investigations, these numbers align with historical trends. They do not indicate widespread fraud or conspiracy related to the 2020 election. “Voter fraud is rare, and instances should be handled according to applicable laws when they do occur,” continued Attorney General Mayes.",
+      "note": "Kris Mayes, quoted in her office's press release. Arizona AG office release, Feb 22 2023, Mayes on the results of her office's review of 2020 election complaints. Quote is the end of a longer sentence; the opening 'The results of this exhaustive and extensive investigation show what we have suspected for over two years' was also read.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.037Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7c04260ec0693de14e9c5e76e911d94fffa9a5206b1376bdb79b590a6484523",
+      "kind": "record",
+      "url": "https://www.azag.gov/press-release/arizona-attorney-generals-office-releases-documents-related-2020-election",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "passage": "Arizona Attorney General Kris Mayes released documents related to the investigations into the handling of the 2020 election in Arizona.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Kris Mayes released documents from the Attorney General's Office investigations into the handling of the 2020 election in Arizona.",
+      "note": "What the page reports they did: Kris Mayes released documents from the Attorney General's Office investigations into the handling of the 2020 election in Arizona.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.037Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -357,6 +419,20 @@
       "found": 9,
       "at": "2026-11-11T04:19:21.279Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kris Mayes \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.azag.gov/press-release/arizona-attorney-generals-office-releases-documents-related-2020-election"
+      ],
+      "found": 3,
+      "at": "2026-12-23T13:48:20.037Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

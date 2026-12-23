@@ -1,0 +1,45 @@
+{
+  "politician_id": "90369b67-99c3-4e29-9f6c-8529350cf1eb",
+  "findings": [
+    {
+      "id": "68eb3ec98258c92583d56ba5611f1e1928973159edfa07dd05c8274e86791429",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/new-york-governors-debate-hochul-zeldin",
+      "date": "2022-10-25",
+      "date_precision": "day",
+      "passage": "\"You can't throw out someone who's duly elected,\" Hochul retorted. \"But for someone who voted to overturn a presidential election, I'm not surprised.\"",
+      "note": "Kathy Hochul, governor's debate. Hochul in the Oct. 25, 2022 governor debate, about her opponent's vote against certifying 2020 results. CBS News report; the moderator's question was not given on the page. She does not here say in her own words who won or whether the count was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.050Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Kathy Hochul\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kathy Hochul New York 2020 presidential election results certified OR lawsuit OR January 6 statement",
+        "search: Hochul Biden 2020 election stolen OR big lie Zeldin voted against certifying",
+        "opened: https://www.politifact.com/article/2022/oct/30/fact-checking-claims-hochul-zeldin-debate/ (no Hochul words on 2020)",
+        "opened: https://www.cbsnews.com/news/new-york-governors-debate-hochul-zeldin",
+        "blocked: https://www.syracuse.com/politics/2020/12/electoral-college-ny-electors-formally-vote-for-president-elect-joe-biden.html"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.050Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

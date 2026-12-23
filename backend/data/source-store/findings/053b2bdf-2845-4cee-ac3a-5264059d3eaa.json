@@ -18,6 +18,24 @@
       "found": 0,
       "at": "2026-12-01T22:29:27.540Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Shenna Bellows \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Shenna Bellows Maine 2020 presidential election results certified OR lawsuit OR \"January 6\" statement",
+        "search: Shenna Bellows \"2020 election\" interview OR debate ... \"Trump lost\" OR \"Biden won\" OR \"free and fair\"",
+        "blocked: https://www.newsfromthestates.com/article/bellows-says-unsubstantiated-noncitizen-voting-claims-lay-groundwork-challenge-results (403)",
+        "blocked: https://heavy.com/?p=4649044 (404)",
+        "opened: https://themainemonitor.org/shenna-bellows-interview (May 2024; nothing on the 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-23T13:48:20.045Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }

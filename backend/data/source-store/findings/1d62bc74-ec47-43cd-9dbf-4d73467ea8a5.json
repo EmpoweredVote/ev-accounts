@@ -1,0 +1,47 @@
+{
+  "politician_id": "1d62bc74-ec47-43cd-9dbf-4d73467ea8a5",
+  "findings": [
+    {
+      "id": "2676eb693f1fe244de07796c73e32f6df9dca14c868d66394c6eb39534106273",
+      "kind": "own-words",
+      "url": "https://www.capeandislands.org/2022-10-18/voter-id-voter-fraud-take-center-stage-in-connecticut-secretary-of-the-state-debate",
+      "date": "2022-10-18",
+      "date_precision": "day",
+      "passage": "“You think about the 1.8 million voters who vote here in Connecticut – it’s what most people would call an acceptable risk. I think zero fraud is naive and unrealistic,” Thomas said.",
+      "note": "Stephanie Thomas, in a candidate debate. Debate for Connecticut Secretary of the State, reported by public radio. About voter fraud in general, not the 2020 presidential result; no statement from her on who won 2020 found. Question asked is not in the opened text.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.039Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Stephanie Thomas \"2020 election\" Biden won OR stolen OR fraud Connecticut",
+        "search: Connecticut Secretary of the State Stephanie Thomas 2020 presidential election Biden legitimate OR big lie OR election denial statement",
+        "search: Stephanie Thomas Connecticut secretary of the state 2022 campaign 2020 election Rapini Thomas said Biden fair",
+        "search: Stephanie Thomas Dominic Rapini debate secretary of the state 2020 election Biden won question answer",
+        "opened: https://ctmirror.org/2022/10/18/ct-secretary-of-the-state-debate-stephanie-thomas-dominic-rapini/",
+        "opened: https://www.capeandislands.org/2022-10-18/voter-id-voter-fraud-take-center-stage-in-connecticut-secretary-of-the-state-debate",
+        "opened: https://www.theday.com/?p=328571 (no article text)",
+        "blocked: https://www.pressreader.com/usa/new-haven-register/20221021/281681143801613 (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T13:48:20.039Z",
+      "by": "statewide search 2026-12-23"
+    }
+  ]
+}

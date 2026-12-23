@@ -403,6 +403,48 @@
         "fetched_at": "2026-11-18T21:48:15.051Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7b66302f55568f06cb4e5c63c54963cdbe48ee9b0d4d9915843d2aaed1541342",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/kris-kobach-helped-donald-trump-100000031.html",
+      "date": "2023-12",
+      "date_precision": "month",
+      "passage": "\"That lawsuit was drafted by a group of five attorneys who assisted the state of Texas,\" Kobach told a right-wing podcast in December. \"I was one of those five attorneys, behind the scenes, drafting that lawsuit.\"",
+      "note": "Kris Kobach, on a podcast. Kobach on a podcast (as reported by the Kansas City Star via Yahoo): says he was one of the attorneys drafting the Texas suit asking the Supreme Court to set aside other states' 2020 results. The reporter also says he called the Court's refusal to take the case 'erroneous'. No reason stated in the words I could copy; secondhand report, original podcast not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74236d0766518c088d566df438cc9e4835b9d13409d4a80dcb15d6b096b29f0a",
+      "kind": "record",
+      "url": "https://www.yahoo.com/news/kris-kobach-helped-donald-trump-100000031.html",
+      "date": "2023-12",
+      "date_precision": "month",
+      "passage": "When Texas filed a last-ditch lawsuit in December 2020 asking the U.S. Supreme Court to invalidate President Joe Biden's victory over then-President Donald Trump in key battleground states, Kris Kobach helped develop the complaint that would have overturned the election if it had succeeded.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: As a private citizen in 2020, he helped draft the Texas lawsuit asking the U.S. Supreme Court to invalidate the presidential result in key battleground states.",
+      "note": "What the page reports they did: As a private citizen in 2020, he helped draft the Texas lawsuit asking the U.S. Supreme Court to invalidate the presidential result in key battleground states.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "statewide search 2026-12-23",
+        "fetched_at": "2026-12-23T13:48:20.043Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -467,6 +509,24 @@
       "found": 4,
       "at": "2026-11-18T21:48:15.051Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kris Kobach \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kris Kobach \"2020 election\" interview OR debate attorney general Kansas Biden legitimately",
+        "search: Kobach Biden legitimate election Kansas attorney general race 2022 debate",
+        "opened: https://www.yahoo.com/news/kris-kobach-helped-donald-trump-100000031.html",
+        "opened: https://www.yahoo.com/news/kris-kobach-pushed-trump-election-175553515.html",
+        "blocked: https://electionlawblog.org/?p=118901 (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T13:48:20.043Z",
+      "by": "statewide search 2026-12-23"
     }
   ]
 }
