@@ -93,7 +93,14 @@ const bump = (tid, title, w, n = 1) => {
   tf.set(w, (tf.get(w) || 0) + n);
 };
 for (const r of rungs) for (const w of toks(`${r.text} ${r.title}`)) bump(r.topic_id, r.title, w, 3);
-for (const row of ctx) for (const w of toks(row.reasoning)) bump(row.topic_id, row.topic, w, 1);
+// 🔴 LEARN ONLY FROM ROWS THAT SEAT A CHAIR. A blank (value 0) carries an explanation too, and that
+// text describes evidence that did NOT fit the topic. On 2026-12-23 one write of 2,195 explained
+// blanks for the Season 3 voting-rights draft widened that topic's vocabulary until "requiring proof
+// of citizenship to register to vote" scored higher on Immigration (0.0446 vs 0.0430), and this
+// self-test blocked every PR. Seated rows alone: Voting Rights 0.0745, Immigration 0.0620.
+// Blanks are still JUDGED below; they just do not teach.
+const teaching = ctx.filter((row) => row.chair > 0);
+for (const row of teaching) for (const w of toks(row.reasoning)) bump(row.topic_id, row.topic, w, 1);
 
 const N = topicDoc.size;
 const df = new Map();
