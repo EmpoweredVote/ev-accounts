@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parseOfficialLine } from '../../src/lib/officialRecordEvidence.js';
-import { takeOfficialLines, type PersonLine } from './officialLines.js';
+import { takeOfficialLines, withOwnPages, type PersonLine } from './officialLines.js';
 
 const J = 'https://le.utah.gov/~2021/journal/h0045.pdf';
 const V = 'https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2021GS&voteid=1298&house=H';
@@ -61,5 +61,16 @@ describe('takeOfficialLines', () => {
       {}, head, own, new Map(), new Map([[`${T}|HJM4003|House`, 'WA-HJM-4003-2023']]));
     expect(go('WA-HJM-4003-2023').added).toEqual([{ name: 'Liz Berry', url: T, line: s }]);
     expect(go('WA-HJM-4003-2025').added).toEqual([]); expect(go('WA-HJM-4003-2025').left).toBe(1);
+  });
+  it('offers a sponsorship left on the bill page only when a saved sponsor list names that bill (South Dakota)', () => {
+    const U = 'https://sdlegislature.gov/Session/Bill/24265';
+    const s = 'Official record SD 2023 Regular Session HB1163 (House and Senate): "May" (Liz May, District 27) is listed as a sponsor.';
+    const sponsored = new Map([[`${U}|HB1163|House and Senate`, 'SD-HB-1163-2023']]);
+    const own: [string, string, string, string][] = [['Liz M. May', U, 'SD-HB-1163-2023', 'sponsor'], ['Liz M. May', 'https://sdlegislature.gov/Session/Bill/1', 'SD-SB-193-2023', 'sponsor']];
+    const needs = withOwnPages({}, own, sponsored);
+    expect(needs).toEqual({ 'Liz M. May': [{ url: U, official: U, act: 'sponsor', instrument: 'SD-HB-1163-2023' }] });
+    expect(withOwnPages(needs, own, sponsored)).toEqual(needs); // a second run adds nothing
+    const r = takeOfficialLines(needs, {}, head, new Map([['Liz M. May', [{ url: U, line: s, parsed: parseOfficialLine(s)! }]]]), new Map(), sponsored);
+    expect(r.added).toEqual([{ name: 'Liz M. May', url: U, line: s }]); expect(r.left).toBe(0);
   });
 });

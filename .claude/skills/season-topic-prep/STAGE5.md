@@ -916,6 +916,10 @@ the first real state still stopped four times):
 - **Rehearse the approval too.** The verifier accepting a line does not mean `approve-batch.ts` will: it has its own
   test, `validStoredSpan` (`src/lib/researchEvidenceService.ts`). A new kind of evidence line is added to the verifier,
   to `validStoredSpan` and to the gates in one PR, with a test in each. This was missed for Utah in 2026-11 and again here.
+- **Before holding a sponsor because a page does not print the name**, save the state's own sponsor list and add it to
+  `official-records.json` (`act: sponsor`, with `instrument`). It cleared 20 of 20 such people in five states. Taking a held
+  person back in needs steps 0 to 12, then dry run 2 (it remakes `pids-write.txt`), then a new preview.
+  (education-library-books, 2026-12-23)
 - **Read the refusals in the dry run, not only the acceptances.** `refused (N)` must be 0, and accepted + blank + held
   must equal the roster. Fourteen refused blanks sat unread in the rehearsal's output.
 - **First write one small state with a placement, then one that also has a blank.** Read both back, run the undo inside

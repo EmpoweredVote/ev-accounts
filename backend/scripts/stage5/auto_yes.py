@@ -424,6 +424,10 @@ def c_held(x):
         if pid in cases: bad.append(f'{pid} (one-person case: {",".join(cases[pid])})')
         if pid in splits: bad.append(f'{pid} (open bill-split: {",".join(splits[pid])})')
         if pid in out: bad.append(f'{pid} (in held.txt or moved.txt)')
+    q = watch(os.path.join(x.b, 'pids.txt'))
+    if os.path.exists(q):   # the write makes pids-write.txt afresh, so a list older than the batch hides people from this check
+        gone = [l.strip() for l in open(q) if l.strip() and l.strip() not in {*ids, *out, *cases}]
+        if gone: return False, len(ids), f'pids-write.txt is older than the batch: {len(gone)} person(s) of pids.txt are neither in it nor held. Run the dry run again (write-batch.sh … 2), then this check.'
     return not bad, len(ids), (f'{len(bad)} held person(s) in pids-write.txt: ' + '; '.join(bad[:6]) + (' …' if len(bad) > 6 else '')) if bad \
         else f'none of {len(ids)} id(s) in pids-write.txt is held'
 

@@ -11199,6 +11199,20 @@ def standing_yes_alias_keeps_its_exit_codes(t):
 
 
 @check
+def auto_yes_refuses_a_write_list_older_than_the_batch(t):
+    """education-library-books ms-01, 2026-12-23: a held person was taken back into the batch and no dry run was made after
+    it, so pids-write.txt still named one of two people. The check examined one, the write took two, and the verify step
+    stopped with the write already in the database."""
+    B, env = ay_batch(t)
+    open(f'{B}/pids.txt', 'w').write('a\nb\nc\n')
+    p = ay('batch-write', B, env=env); assert p.returncode == 0, p.stdout + p.stderr
+    open(f'{B}/pids-write.txt', 'w').write('a\nb\n')
+    p = ay('batch-write', B, env=env); assert p.returncode == 1 and 'older than the batch' in p.stdout, p.stdout + p.stderr
+    open(f'{B}/held.txt', 'w').write('c\n')   # held: rightly left out of the write list
+    p = ay('batch-write', B, env=env); assert 'older than the batch' not in p.stdout, p.stdout
+
+
+@check
 def verify_log_refuses_a_changed_file_another_set_and_a_failed_condition(t):
     """verify_log is what a write's --auto runs: a log is usable only for its own set, with every condition held, every
     hashed file unchanged (and every file it relied on being absent still absent), and the switch still on."""
