@@ -52,7 +52,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { assertDraftSeason } from '../lib/stage5Write.js';
 import { checkAuto } from '../lib/autoYes.js';
-import { isBareRoot, keepPreciseSources, wouldBecomeBare } from '../lib/bareSource.js';
+import { brokenSources, isBareRoot, keepPreciseSources, wouldBecomeBare } from '../lib/bareSource.js';
 import { shownSha256 } from '../lib/stage5QuoteCheck.js';
 import { resolveSeasonTarget } from '../lib/seasonTarget.js';
 import { SummaryCheckSchema, agreementRate, missingChecks, summaryVerdict, type SummaryCheck } from '../lib/stage5Summary.js';
@@ -373,6 +373,8 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
       const refuse = (reason: string) => refused.push({ politician_id: pid, reason });
       // A stored finding can carry a bare site root; never let it overwrite the precise link the row already has.
       const sources = keepPreciseSources(e.summary.sources, rows[0]?.sources ?? null);
+      const broken = brokenSources(sources);
+      if (broken.length > 0) { refuse(`a source is not one plain address (${broken.join(' ; ')}); correct it in the finding and the summary`); continue; }
       if (wouldBecomeBare(sources, rows[0]?.sources ?? null)) {
         refuse(`every source is a bare site address (${sources.filter(isBareRoot).join(', ')}); cite the page or section that carries the words`);
         continue;

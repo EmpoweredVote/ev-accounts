@@ -312,6 +312,19 @@ describe('summary-write', () => {
     expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
   });
 
+  it('refuses a source address with a note stuck to it, for that person only (voting-rights, 2026-12-23: 241 rows)', async () => {
+    const { dir } = setup();
+    const b = loadBatch(dir);
+    const rows = evaluate(b.summaries, b.checks, REQUIRED);
+    const noted = 'https://www.legis.ga.gov/legislation/ (detail pages answer 401; not used)';
+    rows[1].summary.sources = ['https://a.gov/1', noted];
+    const db = fakeDb();
+    const r = await applyWrite(db.q, { rows, topicKey: 'gun-policy', seasonId: 'S3', dir });
+    expect(r.written).toEqual(['p1', 'p3']);
+    expect(r.refused).toEqual([{ politician_id: 'p2', reason: expect.stringContaining(noted) }]);
+    expect(db.ctx.get('p2')).toEqual({ reasoning: 'old p2', sources: ['https://old/p2'] });
+  });
+
   it('refuses a seated person with no context row, and inserts nothing', async () => {
     const { profile } = setup();
     const db = fakeDb({ missing: ['p2'] });
