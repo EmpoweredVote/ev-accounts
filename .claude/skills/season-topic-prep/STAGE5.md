@@ -909,7 +909,13 @@ leaves files in `<stage5>/summaries/<batch>/`.
 
 **When many people did the same thing** (ranked-choice-voting, 2026-12-22: 607 blanks, 41 bills), a script may write the
 draft from one sentence per bill that a person has read against the bill's text, with the name, year and citations filled
-in from the findings. The lint and both checks still run on **every** person. Several checker files may go in one
+in from the findings. The lint runs on every person. Both checks run on every **different text**: when two checker prompts are
+the same but for the person's name, id and text hash, one person is checked and `summary-same-text.ts` gives the others the
+same two verdicts, labelled "via" that person's id. Run `summary-same-text.ts groups --batch-dir <batch dir>` after step 3,
+check the people in `check-these.txt`, then run `… copy`. It proves the match from the files each time and copies a fail as a
+fail (homelessness-response, 2026-12-22: 1,712 people, 189 texts). Check one text per bill first and fix the wording before
+checking the rest: 24 of the first 93 failed, each for a real overstatement. A vote whose tally failed on a day the bill passed
+is a vote on an amendment, whatever its label says: leave it out. Several checker files may go in one
 tool-less call, with different neighbours in the two passes, and with the rules and shared bill texts printed once. Before
 trusting a call shape, run it on about 20 summaries with planted errors (a flipped side, a wrong year, "let" turned into
 "require", a reach the bill does not have): both checks must fail every one. Store the clause that proves each piece of
