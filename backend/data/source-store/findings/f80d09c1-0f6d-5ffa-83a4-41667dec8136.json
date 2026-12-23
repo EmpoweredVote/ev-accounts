@@ -1,0 +1,50 @@
+{
+  "politician_id": "f80d09c1-0f6d-5ffa-83a4-41667dec8136",
+  "findings": [
+    {
+      "id": "93398bbc8b3f1bd0badf5925b3b2e01279c40bbdff71eb4fcd508e8a0337b2b9",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1sYWeqdcJEa10JgKPG3KSOjvJzKI-bvD_Ar34n-Iac5k/export?format=txt",
+      "date": "2022-08-22",
+      "date_precision": "day",
+      "passage": "“We’re seeing a focus on God again, we’re seeing a focus on schools again, on education.”",
+      "note": "Public comment before he joined the board, at the meeting that adopted library content rules. Source type: voter guide. Third-party guide. The quote does not name books; meeting date assumed from context.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:47.799Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/guideA.txt",
+          "sha256": "b371125ab101c0838cb67a8d4a157c28aa2290447abe69c8522a9f606df903e0"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://docs.google.com/document/d/1sYWeqdcJEa10JgKPG3KSOjvJzKI-bvD_Ar34n-Iac5k/export?format=txt",
+        "search: Keller ISD board 2025 2026 library books vote SB 13",
+        "search: Keller ISD trustees 2024 2025 library books vote",
+        "search: Keller ISD September 2025 vote library policy EFB"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

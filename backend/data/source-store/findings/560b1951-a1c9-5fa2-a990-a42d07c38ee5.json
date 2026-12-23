@@ -1,0 +1,86 @@
+{
+  "politician_id": "560b1951-a1c9-5fa2-a990-a42d07c38ee5",
+  "findings": [
+    {
+      "id": "05f446d08463447e4d5d14b37733a138bdd0a89caa8d4578d2ae69a1d6ab5862",
+      "kind": "own-words",
+      "url": "https://www.click2houston.com/news/local/2024/08/20/debate-over-gender-fluidity-book-ban-takes-center-stage-at-katy-isd-meeting",
+      "date": "2024-08-20",
+      "date_precision": "day",
+      "passage": "“If you go back to 2021, 2022, we only had 11 books removed, and we already have 16 books removed in one month.”",
+      "note": "Work session on extending the 'gender fluidity' limit to library books. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:25:37.286Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/katy_c2h.txt",
+          "sha256": "8b8f7674350487fb988235058f7cec6872d648b96454bca738bfa23a2e7501e4"
+        }
+      }
+    },
+    {
+      "id": "73ed50080683a7f21e3935ff34427362700f5fb8d8e65434b3e72778f2b72959",
+      "kind": "record",
+      "url": "https://docs.google.com/document/d/13VseX7-AeDOQmTBRUReZJ7idJ-HsTAeqnDxMmYE-y30/export?format=txt",
+      "date": "2023-07-31",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Library policy limiting elementary library materials (consent agenda item 8.9)",
+      "gate_by_topic": {
+        "education-library-books": "consent"
+      },
+      "note": "Library policy limiting elementary library materials with sexual or nude depictions: adds that Fox and Champagne voted for it. Tally: not given. Text on the page: Rebecca Fox voted for the district’s new, hyper-restrictive book policy in July, but also acknowledged its flaws Known from a third-party guide; not checked against the minutes. Third-party guide (secondhand); meeting date from earlier results. Confirm against minutes. Census gate: consent.",
+      "subjects": [
+        "school library books",
+        "sexual content in school library books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:45.550Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/guide24.txt",
+          "sha256": "fa6ca237b4fa7bd0f7d8111ea1341e0d913c71b95c79d13c0fae6f629d383a8e"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.click2houston.com/news/local/2024/08/20/debate-over-gender-fluidity-book-ban-takes-center-stage-at-katy-isd-meeting",
+        "https://docs.google.com/document/d/13VseX7-AeDOQmTBRUReZJ7idJ-HsTAeqnDxMmYE-y30/export?format=txt",
+        "search: Katy ISD July 31 2023 EFB (LOCAL) minutes",
+        "search: Katy ISD EFB(LOCAL) policy text",
+        "search: Katy ISD July 31 2023 trustee vote",
+        "search: Katy ISD trustees 2025 2026 library books vote SB 13",
+        "search: Katy ISD board 2025 2026 trustee library books said vote policy",
+        "search: Katy ISD March 2026 library titles pulled for review",
+        "search: Katy ISD trustee Taylor OR Davidson OR Shipley OR Cross library books 2026"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:28:59.321Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

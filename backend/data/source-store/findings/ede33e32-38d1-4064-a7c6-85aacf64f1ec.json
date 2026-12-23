@@ -1,0 +1,51 @@
+{
+  "politician_id": "ede33e32-38d1-4064-a7c6-85aacf64f1ec",
+  "findings": [
+    {
+      "id": "63c0ad1540d6e5c379479aea9d42378f3d775a4c37058b1044e00a0f9af51a03",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/tristan-smith-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Progressive Mass 2025 municipal questionnaire. The text is the group's question; the candidate's answer is the final word YES. Source type: questionnaire.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:34:55.890Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-B/pm-tristan-smith.txt",
+          "sha256": "f23d420d78504a19e6b12d696d454172f3a84a1ef2590e98464e160ad82b2b39"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.progressivemass.com/tristan-smith-2025-questionnaire",
+        "search: \"Lynn School Committee\" book OR library challenge OR removal vote",
+        "search: Lynn school committee candidates 2023 2025 library books",
+        "search: Lynn OR Boston school committee member quote banned books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:49:45.280Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "politician_id": "b7dc60f1-7d9f-4ac8-abb1-a977ffd25d26",
+  "findings": [
+    {
+      "id": "afe49b7d3233bf1926a0a8567a44265095426f6c7df5bba3a87c8c033a24553e",
+      "kind": "own-words",
+      "url": "https://myburbank.com/?p=96517",
+      "date": "2021-05-20",
+      "date_precision": "day",
+      "passage": "“This is not banning books. I’ve said this before and I’ll say it again. I come from a country that you would have been thrown in prison and probably never come back because you read a book that was banned,” Aghakhanian added.",
+      "note": "Board member, same meeting. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:37.320Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/burbank-96517.txt",
+          "sha256": "a0a2a2e3a256d79e15ad7824805294cfd62be0b8973c752d7b8742bf3157ab7a"
+        }
+      }
+    },
+    {
+      "id": "456e22574e7d468c3d3fabca3fbb348fe00712b3d35105f7aa8584d893d0b99e",
+      "kind": "own-words",
+      "url": "https://myburbank.com/?p=96517",
+      "date": "2021-05-20",
+      "date_precision": "day",
+      "passage": "“I am certain there are many, many books out there that can talk about all these topics that don’t use the N-word.",
+      "note": "Board member, same meeting. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:37.320Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/burbank-96517.txt",
+          "sha256": "a0a2a2e3a256d79e15ad7824805294cfd62be0b8973c752d7b8742bf3157ab7a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://myburbank.com/?p=96517",
+        "search: candidate questionnaire 2024 school board Los Angeles County \"book bans\" candidates answer Glendale Burbank Pasadena Torrance",
+        "search: Burbank Unified board book challenge To Kill a Mockingbird Of Mice and Men decision",
+        "search: Burbank Unified board core novel list vote / candidates book banning / N-word policy vote / Of Mice and Men (six queries)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:22:10.000Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

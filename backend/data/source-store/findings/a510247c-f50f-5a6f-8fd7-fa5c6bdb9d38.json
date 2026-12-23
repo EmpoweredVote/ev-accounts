@@ -1,0 +1,52 @@
+{
+  "politician_id": "a510247c-f50f-5a6f-8fd7-fa5c6bdb9d38",
+  "findings": [
+    {
+      "id": "bf5fdb4bfe8339f2e97a9c732941579afaf1b51826cd52b2b08d3edf653868e1",
+      "kind": "own-words",
+      "url": "https://www.wuwf.org/local-news/2025-09-15/escambia-discusses-eliminating-citizen-book-committees-centralizing-reviews-under-superintendent",
+      "date": "2025-09-11",
+      "date_precision": "day",
+      "passage": "“I’m still on the fence about review committees,” she said. “I’m still researching them and studying them and talking with my constituents about it.”",
+      "note": "Tom Harrell and Carissa Bergosh at a workshop on replacing citizen review committees with a staff process. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:18:10.112Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/mixed/esc_wuwf_elim.txt",
+          "sha256": "e991be681596a6e259b9e88d33bd32faa2cced9f00b3108df0fb3356e27fea06"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.wuwf.org/local-news/2025-09-15/escambia-discusses-eliminating-citizen-book-committees-centralizing-reviews-under-superintendent",
+        "search: \"Escambia County\" school board vote book removed OR keep 2025 2026 library appeal board member said",
+        "search: Escambia school board candidate 2024 2026 questionnaire library books Williams Fetsko Harrell Adams Bergosh",
+        "search: Escambia school board 2023 2024 book appeal vote Bergosh OR Harrell OR Williams voted to keep OR remove \"board member\" WUWF",
+        "search: Escambia school board October 2025 vote book review committees policy 4.06 final hearing"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:24:20.029Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

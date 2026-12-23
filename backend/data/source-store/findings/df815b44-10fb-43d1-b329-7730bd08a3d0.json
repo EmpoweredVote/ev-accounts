@@ -1,0 +1,78 @@
+{
+  "politician_id": "df815b44-10fb-43d1-b329-7730bd08a3d0",
+  "findings": [
+    {
+      "id": "9161c57465d21bc9d93f3f52dbdd19041f99fbc47337ee462b473253f8a53c90",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2024/aug/04/whos-grooming-who-school-board-candidates-fight-ag/",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "“If you still feel like fighting parents who want to remove these books that rape the innocence of our children, make no mistake, you are a sick and perverted individual,” Biassotti said during a January board meeting.",
+      "note": "Lorena Biassotti, public comment at a board meeting before she was elected. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:23.189Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/nv-sun.txt",
+          "sha256": "ece392a9918714a71be950b103f50d3288af2034154c28423be9f43734072e8d"
+        }
+      }
+    },
+    {
+      "id": "d5910365a6025ecf2c5165e8e119943d7c485a0358b00db301dfe4788261b69e",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2024/aug/04/whos-grooming-who-school-board-candidates-fight-ag/",
+      "date": "2024-07-31",
+      "date_precision": "day",
+      "passage": "“When you make children hyper-aware of these issues that are cultural issues, but they’re in the classroom, I think it breaks a certain barrier of innocence,” Biassotti said.",
+      "note": "Lorena Biassotti, candidate, on books in classrooms. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:23.189Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/nv-sun.txt",
+          "sha256": "ece392a9918714a71be950b103f50d3288af2034154c28423be9f43734072e8d"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://lasvegassun.com/news/2024/aug/04/whos-grooming-who-school-board-candidates-fight-ag/",
+        "search: \"Clark County School District board of trustees library book removal vote policy\"",
+        "search: \"CCSD trustees book policy 6150 vote December 2024\"",
+        "search: \"Clark County school board candidates questionnaire book bans\"",
+        "search: \"CCSD trustees comments library books board meeting\"",
+        "search: \"Nevada Independent 2024 candidate questionnaire library books\""
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:27:30.513Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

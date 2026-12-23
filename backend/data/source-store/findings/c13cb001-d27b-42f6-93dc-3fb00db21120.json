@@ -1,0 +1,76 @@
+{
+  "politician_id": "c13cb001-d27b-42f6-93dc-3fb00db21120",
+  "findings": [
+    {
+      "id": "0eade85be49978dbbe044b736b205a6269869033b714a7ece92e76bbc45d22c0",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/117033",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "As an elected school board member I recognize how much the argument for \"local control\" can be used as a cover for discrimination.",
+      "note": "David Linn, testimony in support of SB 1583, signed as Centennial School Board Director. Only the words in quotation marks are the person's own. Source type: other.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:48.519Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-t-linn24.txt",
+          "sha256": "e982e6bb38cbfdd9747ec8456c229cd6a120f6e98d6faea1eec7e54e0cea3129"
+        }
+      }
+    },
+    {
+      "id": "d4f77c90941cf148b6364639cbee13d2c9a990eaf1eb8dc56489ad98cd182ff9",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/117033",
+      "date": "2024-03",
+      "date_precision": "month",
+      "passage": "Protecting our students from this kind of targeted erasure is far more important than anything they could read in a public library.",
+      "note": "David Linn, testimony in support of SB 1583, signed as Centennial School Board Director. Source type: other.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:48.519Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-t-linn24.txt",
+          "sha256": "e982e6bb38cbfdd9747ec8456c229cd6a120f6e98d6faea1eec7e54e0cea3129"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/117033",
+        "search: county voters' pamphlets May 2021, 2023, 2025 (keyword search: librar, book, ban, censor, curriculum, parent)",
+        "search: web searches for candidate questionnaires and board members on library books",
+        "search: \"David Douglas OR Parkrose OR Reynolds OR Centennial school board candidates 2025 library books challenge\"",
+        "search: Multnomah County voters pamphlet May 2023 and May 2025 (keyword search)",
+        "search: Oregon Legislature testimony lists for SB 1583 (2024) and SB 1098 (2025), matched against roster names"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:31:21.878Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

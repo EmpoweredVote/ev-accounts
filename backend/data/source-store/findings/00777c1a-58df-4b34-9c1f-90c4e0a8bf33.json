@@ -1,0 +1,53 @@
+{
+  "politician_id": "00777c1a-58df-4b34-9c1f-90c4e0a8bf33",
+  "findings": [
+    {
+      "id": "306879ff56d700ca9e02b30671dbc36edd3747c2a817f0192d76e2ffb81b800c",
+      "kind": "own-words",
+      "url": "https://franklinstrong.substack.com/p/what-just-happened-in-plano-isd",
+      "date": "2023-11-17",
+      "date_precision": "day",
+      "passage": "“When asked about things like safety and security at one of the first candidate forums,” Lantz told the Observer, “while my opponent said they thought the alleged existence of pornography in the library was our biggest issue, instead I talked about the bond money we have committed to safety and security and the addition of doors that can create barriers should a shooter be inside a school.”",
+      "note": "On library books as a campaign issue in her 2023 race. Only the words in quotation marks are the person's own. Source type: other. Secondhand: the author quotes the Texas Observer.",
+      "subjects": [
+        "school library books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:27:56.862Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/plano_strong.txt",
+          "sha256": "2444eef8511cb7ce9c0e04943246914d6410643bf6a7528fd9b5a751ea6dd777"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://franklinstrong.substack.com/p/what-just-happened-in-plano-isd",
+        "search: \"Plano ISD\" board of trustees library books vote 2025 SB 13",
+        "search: Plano ISD school board votes challenged library book appeal",
+        "search: Community Impact Q&A candidates Plano ISD library books",
+        "search: Plano ISD December 2025 board vote advisory committee",
+        "search: \"Plano ISD\" trustee names said library books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

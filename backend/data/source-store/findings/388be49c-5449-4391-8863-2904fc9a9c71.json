@@ -1,0 +1,54 @@
+{
+  "politician_id": "388be49c-5449-4391-8863-2904fc9a9c71",
+  "findings": [
+    {
+      "id": "16184c2e453b3eb70808dd3dc81bd038cbb5457b814df544d6ccd91865df2a2e",
+      "kind": "own-words",
+      "url": "https://www.localprofile.com/news/which-books-belong-on-library-shelves-plano-isd-creates-new-council-to-decide-11075532",
+      "date": "2025-08-14",
+      "date_precision": "day",
+      "passage": "“My concern is that by bringing in such a small amount of parents, we are not representing the 47,000 kids we have, and it would be better for us just to use our own library staff with the instruction that we've already got from the state to follow the law and other things. I'm not sure why we're adding this extra advisory committee to that.“",
+      "note": "Concern about a small parent council deciding on library books. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:12.040Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/plano_local.txt",
+          "sha256": "e0be8935186b742f07b8870af5b517d4f51ed48f2d4f9676821e5cfa44f3bc7a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.localprofile.com/news/which-books-belong-on-library-shelves-plano-isd-creates-new-council-to-decide-11075532",
+        "search: \"Plano ISD\" board of trustees library books vote 2025 SB 13",
+        "search: Plano ISD school board votes challenged library book appeal",
+        "search: Community Impact Q&A candidates Plano ISD library books",
+        "search: Plano ISD December 2025 board vote advisory committee",
+        "search: \"Plano ISD\" trustee names said library books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

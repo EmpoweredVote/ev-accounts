@@ -1,0 +1,76 @@
+{
+  "politician_id": "86cda689-ec82-4dbe-b63e-a53508369139",
+  "findings": [
+    {
+      "id": "ab03baf06234ddf8bceb1fbaa6ea6dd23fc03980b3095e7783998108c2e0d36b",
+      "kind": "own-words",
+      "url": "https://claremont-courier.com/?p=74246",
+      "date": "2023-06-22",
+      "date_precision": "day",
+      "passage": "“I think banning books and limiting debate and limiting ideas is undemocratic and not appropriate.",
+      "note": "Candidate (now a member), special election for Trustee Area 4. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:19:39.492Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/clar-74246.txt",
+          "sha256": "d15a52ad091bea9029cf6d3b64600b8cfe78d68dd5135357fe216a6e7770c0ea"
+        }
+      }
+    },
+    {
+      "id": "cf9813b766973db20f9798f4ea779f602d2549dcf3a76e6eab4f3d39fe3bf47f",
+      "kind": "own-words",
+      "url": "https://claremont-courier.com/?p=74246",
+      "date": "2023-06-22",
+      "date_precision": "day",
+      "passage": "“That being said, we need to make sure we are providing age-appropriate education and information.",
+      "note": "Candidate (now a member), special election for Trustee Area 4. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:19:39.492Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/clar-74246.txt",
+          "sha256": "d15a52ad091bea9029cf6d3b64600b8cfe78d68dd5135357fe216a6e7770c0ea"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://claremont-courier.com/?p=74246",
+        "search: \"AB 1078\" school board trustee Los Angeles County ... Glendora OR Claremont OR Arcadia OR \"San Gabriel\"",
+        "search: Claremont OR Glendora OR Bonita OR Covina OR Walnut Valley OR Arcadia school board book controversy",
+        "search: Claremont Unified school board books candidates Claremont Courier 2024"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:22:10.000Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

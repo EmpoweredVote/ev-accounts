@@ -1,0 +1,52 @@
+{
+  "politician_id": "b8805582-53b8-4143-88ee-620f00ca989f",
+  "findings": [
+    {
+      "id": "e8cfc8655ada291c412e0e7960bb3ea8981e9701af427f7e5374183e96f1eb82",
+      "kind": "own-words",
+      "url": "https://easyreadernews.com/api/posts/rbusd-parents-comments-lead-to-further-online-controls-book-policy-review",
+      "date": "2024-11-14",
+      "date_precision": "day",
+      "passage": "“Normally no, I wouldn’t think so,” said Board President Raymur Flinn a few days after Grant’s comments. “We absolutely have guidelines, and it’s handled through the district office.”",
+      "note": "Asked whether books a parent read aloud at a board meeting (Heartstopper series, in a middle school classroom library and library) fit district policy; said a few days after the comments. Next sentence in the article is also Flinn: \"We absolutely have guidelines, and it's handled through the district office.\" (in the quote field). Only the words in quotation marks are the person's own. Source type: local news, direct quote (Easy Reader, Garth Meyer).",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T22:33:00.066Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave2-F/er_rb_policy.txt",
+          "sha256": "8b58bcef7e43b9d42d8548c37ac76d1e3fd4e27073a6df41d86daf04b5a49bda"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://easyreadernews.com/api/posts/rbusd-parents-comments-lead-to-further-online-controls-book-policy-review",
+        "search: South Bay school board candidates 2024 book banning question Easy Reader Manhattan Beach Redondo Beach Hermosa Palos Verdes El Segundo",
+        "search: Palos Verdes OR Redondo Beach OR Manhattan Beach OR El Segundo school board book challenge Gender Queer",
+        "search: Manhattan Beach OR Redondo Beach OR Torrance school board book banning candidates 2022",
+        "search: Redondo Beach school board Raymur Flinn library books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:35:35.797Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

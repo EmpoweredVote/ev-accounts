@@ -1,0 +1,52 @@
+{
+  "politician_id": "e50396c0-4a92-4d55-a68a-bf73c6ee79c9",
+  "findings": [
+    {
+      "id": "cf28f4ab8079e09b562c9cbb62e856e34a90653b09e00d527a44d02123e2abb5",
+      "kind": "own-words",
+      "url": "https://www.centraloregondaily.com/archives/central-oregon-daily/bend-la-pine-school-board-candidate-forum-tackles-books-safety/article_b01e5f20-5352-50e9-b63d-b0372cec5a48.html",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "passage": "And I feel like this even having this kind of going there with this whole topic is kind of breeding the battleground for culture wars,\" said Fischer.",
+      "note": "Cameron Fischer, candidate forum, asked about banning books involving queer people and people of color (article quotes a second sentence that names a party; left out). Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:20:13.882Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-cod.txt",
+          "sha256": "6d5c9a0142295496232577d5239648ae024f14e4bc82e716f2a90e0413ebb004"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.centraloregondaily.com/archives/central-oregon-daily/bend-la-pine-school-board-candidate-forum-tackles-books-safety/article_b01e5f20-5352-50e9-b63d-b0372cec5a48.html",
+        "search: county voters' pamphlets May 2021, 2023, 2025 (keyword search: librar, book, ban, censor, curriculum, parent)",
+        "search: web searches for candidate questionnaires and board members on library books",
+        "search: \"Bend-La Pine school board book challenge vote library appeal\"",
+        "search: \"Bend-La Pine school board candidates book bans library question\""
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:31:21.878Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}
