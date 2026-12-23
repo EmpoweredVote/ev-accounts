@@ -154,6 +154,24 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-12-22, Chris Andrews, homelessness-response Stage 5
   (`.planning/research/s3-prep-homelessness-response/TRAIL.md` T45).
 - **Scope:** every topic.
+### Nineteen library-books batches may be written before two roll calls are compared
+- **Ruling:** these nineteen batches may be written to the hidden draft with fewer than two roll calls compared with the
+  state's own record: `education-library-books/va-01`, `education-library-books/pa-01`, `education-library-books/tn-01`,
+  `education-library-books/ma-01`, `education-library-books/sc-01`, `education-library-books/mn-01`,
+  `education-library-books/in-01`, `education-library-books/nc-01`, `education-library-books/wi-01`,
+  `education-library-books/or-01`, `education-library-books/hi-01`, `education-library-books/az-01`,
+  `education-library-books/me-01`, `education-library-books/wa-01`, `education-library-books/mo-01`,
+  `education-library-books/mi-01`, `education-library-books/sd-01`, `education-library-books/ms-01`,
+  `education-library-books/oh-01`. No other batch, state or topic is covered.
+- **What it does not lift:** every other condition of the check set, and a difference or an odd line in the comparison
+  that was made. What can be compared is compared. `desk-check.json` gives the true counts, names this ruling in
+  `uncompared_ruling`, and says in `not_compared` which votes were not compared; `auto_yes.py` refuses it otherwise.
+- **Before the season opens:** the votes that were never compared are listed in the topic's
+  `stage5/write/unverified-votes.md` and must be settled. Tennessee and Pennsylvania votes come from LegiScan's copy
+  only, because both legislatures' sites refused our tools.
+- **Date and source:** 2026-12-23, Chris Andrews: "yes to all, you have blanket permission on almost anything except
+  changes to rung wording which needs my input".
+- **Scope:** the nineteen batches above.
 ## Stage 5 rulings
 
 ### A vote on the record carries a joint seat
