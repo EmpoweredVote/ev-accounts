@@ -1,6 +1,29 @@
 {
   "politician_id": "d90f754e-c3c6-44f9-890d-a8f2a9a00d22",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9ba7f3e4a64c62a7d61eded0c311f7142136c111c06a855b4c44d7a897360fcc",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163383/20201210145849997_Georgia%20--%20Brief%20in%20Opposition.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "To ensure the accuracy of the results of that process, it has completed three total counts of the vote for its presidential electors, including a historic 100 percent manual recount—all in accordance with state law.",
+      "act": "signed",
+      "motion": "Signed: Georgia's Opposition to Texas's Motion for Leave to File Bill of Complaint and Motion for Preliminary Relief",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: Georgia's legislature enacted laws governing elections and election disputes, and the State and its officers have implemented and followed those laws.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.223Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +40,19 @@
       "found": 0,
       "at": "2026-10-28T20:40:31.863Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.223Z",
+      "by": "signed-papers"
     }
   ]
 }

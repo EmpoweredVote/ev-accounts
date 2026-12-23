@@ -588,6 +588,94 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "ed1149585ff8e86770a684c9bb5a67fde4eeeffc40b0d4715a8e691eeb221135",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163378/20201210144150193_22O155%20Amicus%20Brief.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "Both the decision of the Supreme Court of Pennsylvania and the directive of the Secretary of the Commonwealth violated the prerogative of the state legislature to make election policy as prescribed under the United States Constitution.",
+      "act": "signed",
+      "motion": "Signed: Motion for Leave to File and Brief for Members of the Pennsylvania General Assembly as Amicus Curiae",
+      "note": "Signed paper, dated 2020-12-10; the same text was read once for every signer. It also says: A resolution of this case will resolve concerns regarding the results of the most recent elections and avoid future claims that may continue to plague elections in Pennsylvania.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1fbf6771d6a6e2b751fae5a61e06eb4956aba3650a7b897095280b5dd8086776",
+      "kind": "record",
+      "url": "https://www.pahousegop.com/Display/SiteFiles/1/2020/120420CongressElection2020B.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "§15, empowers Congress to reject electoral votes that are not 'regularly given' or 'lawfully certified.' The aforementioned conduct has undermined the lawful certification of Pennsylvania's delegation to the Electoral College.",
+      "act": "signed",
+      "motion": "Signed: Letter from members of the Pennsylvania General Assembly to Pennsylvania's Congressional Delegation, Re: 2020 Election Review",
+      "note": "Signed paper, dated 2020-12-04; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e0373eeb6a97268ee8413ca79279eb25393615fc8b3713e97ea0a1c24f9cdcf1",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2019/0/HR1094/PN4634",
+      "date": "2020-11-30",
+      "date_precision": "day",
+      "passage": "(4) Declare that the selection of presidential electors and other Statewide electoral contest results in this Commonwealth is in dispute.",
+      "act": "sponsor",
+      "motion": "Sponsor of PA HR1094 (2020): A Resolution declaring the results of Statewide electoral contests in the 2020 general election to be in dispute.",
+      "note": "The measure they sponsored, dated 2020-11-30; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bfa4792e086f1d9681bfa9c75ec2a9287e10afdc0c35ed694dd70520985061f2",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20210811113553id_/https://senatorjudyward.com/wp-content/uploads/sites/92/2021/01/1-McConnell-investigateltr.pdf",
+      "date": "2020-12-30",
+      "date_precision": "day",
+      "passage": "These numbers simply do not add up, and the alleged certification of Pennsylvania's presidential election results was absolutely premature, unconfirmed, and in error resulting in a disparity of 205,122 voters cast without identification with a voter.",
+      "act": "signed",
+      "motion": "Signed: Letter from Pennsylvania state senators and representatives to Sen. Mitch McConnell, RE: General Election Irregularities in Pennsylvania during the November 2020 cycle",
+      "note": "Signed paper, dated 2020-12-30; the same text was read once for every signer. It also says: This has nothing to do with overturning any election results, but rather ascertaining if the allegations of fraud corrupted the outcome of the vote. / Without a thorough investigation into these allegations, the certification of the Pennsylvania election results is suspect at best.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.242Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -709,6 +797,19 @@
       "found": 0,
       "at": "2026-10-30T22:56:15.312Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 4,
+      "at": "2026-12-23T08:23:22.242Z",
+      "by": "signed-papers"
     }
   ]
 }

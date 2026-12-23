@@ -1583,6 +1583,50 @@
         "fetched_at": "2026-12-22T23:50:45.207Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bd518ec76174946a6089ed2023c9926ee94aafce67342b224b7ff21ce41d46cc",
+      "kind": "record",
+      "url": "https://webster.house.gov/2021/1/electoral-college-session-statement",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "That usurpation of the legislatures' sole authority, delegated by the Constitution, was a primary reason why the election of 2020 became riddled with an unprecedented number of serious allegations of fraud and irregularities. National polls indicate a large percentage of Americans now have serious doubts about not just the outcome of the current presidential contest, but also the future reliability of our election system itself.",
+      "act": "signed",
+      "motion": "Signed: 37 Members Release Statement Ahead of Electoral College Vote",
+      "note": "Signed paper, dated 2021-01-06; the same text was read once for every signer. It also says: Since we are convinced the election laws in certain states were changed in an unconstitutional manner, the slates of electors produced under those modified laws are thus unconstitutional, not \"regularly given\" or \"lawfully certified\" as required by the Electoral Count Act of 1887 (codified as 3 U.S.C.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.227Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee56b9ed13b9b091b438fc0e5e89dcab65bc7a36dcddf5178e604c5734f939c6",
+      "kind": "record",
+      "url": "https://oversight.house.gov/wp-content/uploads/2020/12/12-15-20-FINAL-COR-Letter-to-Secretary-Raffensperger.pdf",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "Moreover, it is far from clear that the outcome in this case was unaffected, as the candidates in the presidential race in Georgia are separated by less than 13,000 votes out of almost 5 million cast in the state.5 Despite your assurances that the general election was \"the most secure in history\"6 and \"a resounding success,\"7 it has been reported that your own office is investigating approximately 250 cases of election law violations in connection with the 2020 election that you have deemed to be \"credible.",
+      "act": "signed",
+      "motion": "Signed: Letter from Oversight Committee to Georgia Secretary of State Raffensperger",
+      "note": "Signed paper, dated 2020-12-15; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.227Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1635,6 +1679,19 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.207Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 2,
+      "at": "2026-12-23T08:23:22.227Z",
+      "by": "signed-papers"
     }
   ]
 }

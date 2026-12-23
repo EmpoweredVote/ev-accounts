@@ -771,6 +771,28 @@
           "sha256": "d814ae14dfcc4c45223cdbba60030204499773c3386b2eafc65e75acd3f7ac1a"
         }
       }
+    },
+    {
+      "id": "5514cb23e71d5e6652804834efcbca00119fba876970f16de113575d7c3ae172",
+      "kind": "record",
+      "url": "https://legis.wisconsin.gov/senate/07/Larson/media/gm3czg0x/2-2-22-lemahieu-letter.pdf",
+      "date": "2022-02-02",
+      "date_precision": "day",
+      "passage": "These electors met on the same day Wisconsin's actual electors met to certify Joe Biden and Kamala Harris as the next President and Vice President, respectively, having prevailed by 20,682 votes in our state.",
+      "act": "signed",
+      "motion": "Signed: Wisconsin legislators letter to Senate Majority Leader LeMahieu on the alternate electors and Commissioner Spindell",
+      "note": "Signed paper, dated 2022-02-02; the same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.273Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -841,6 +863,19 @@
       "found": 10,
       "at": "2026-11-10T22:15:40.247Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.273Z",
+      "by": "signed-papers"
     }
   ]
 }

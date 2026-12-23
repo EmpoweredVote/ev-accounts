@@ -388,6 +388,28 @@
           "sha256": "90c182ed9bd280acb624f2009ebb844e2df54ebfa24337ea00a67163d7314c29"
         }
       }
+    },
+    {
+      "id": "44d009e208b86e3c9b501517255fa748b38388697d431a51c9df619a25ce231e",
+      "kind": "record",
+      "url": "https://wendyrogers.org/wp-content/uploads/2021/11/MFR-Election-Integrity-Statement-v6.pdf",
+      "date": "2021-11-23",
+      "date_precision": "day",
+      "passage": "If it is shown that either Joe Biden would receive fewer than 270 tallied electoral votes, or Donald Trump would receive more than 270 electoral votes, then we call for the US House of Representatives to convene and vote per the US Constitution by means of one vote per state to decide the rightful winner of the election in accordance with the constitutional process of choosing electors.",
+      "act": "signed",
+      "motion": "Signed: Letter from State Legislators to the American People Reference the 2020 Election",
+      "note": "Signed paper, dated 2021-11-23; the same text was read once for every signer. It also says: then it is clear that certification of many electors was improperly rendered in January 2021 of the November 2020 United States presidential election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.251Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -456,6 +478,19 @@
       "found": 1,
       "at": "2026-11-12T01:42:01.922Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.251Z",
+      "by": "signed-papers"
     }
   ]
 }

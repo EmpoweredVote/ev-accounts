@@ -910,6 +910,28 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "a605095cae5a8a8cb107f9c2e999f7058584ab00f406ed0f59cdbd585df7cd1f",
+      "kind": "record",
+      "url": "http://www.legis.ga.gov/Legislation/20212022/195636.pdf",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "WHEREAS, the 2020 election has been thoroughly investigated, and no evidence of fraud or widespread irregularities has been discovered;",
+      "act": "sponsor",
+      "motion": "Sponsor of GA SR5 (2021): United States Capitol; disgraceful actions of right wing violence and sedition that took place on January 6, 2021; condemn",
+      "note": "The measure they sponsored, dated 2021-01-11; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.225Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -952,6 +974,19 @@
       "found": 5,
       "at": "2026-10-28T20:51:14.413Z",
       "by": "identity-ga-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.225Z",
+      "by": "signed-papers"
     }
   ]
 }

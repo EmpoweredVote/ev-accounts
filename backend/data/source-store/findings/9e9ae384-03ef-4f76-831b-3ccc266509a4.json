@@ -994,6 +994,28 @@
           "sha256": "c8c5e69e23a444f0f3047ae24923c73c26a4b9a6a6037ac8c4b3b3f2442426c5"
         }
       }
+    },
+    {
+      "id": "a3243237247d30ddb26f33fc24488ddd6bda863f2fe991fa8b91067f81f2b3ff",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=HR1&version=0&session=ls92&session_year=2021&session_number=0&type=resolution&format=pdf",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "BE IT FURTHER RESOLVED, that the House of Representatives of the State of Minnesota stands behind the will of Minnesota voters and supports the full certification of its electoral college votes by the United States Congress.",
+      "act": "sponsor",
+      "motion": "Sponsor of MN HR1 (2021): A resolution condemning violence and violent rhetoric directed at our United States Capitol and state capitols, and affirming support for democracy, rule of law, and the certified results of Minnesota's election.",
+      "note": "The measure they sponsored, dated 2021-01-19; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.236Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1021,6 +1043,19 @@
       "found": 0,
       "at": "2026-12-03T23:43:53.248Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.236Z",
+      "by": "signed-papers"
     }
   ]
 }

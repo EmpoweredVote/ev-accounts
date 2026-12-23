@@ -425,6 +425,28 @@
           "sha256": "494cfe800bdb89be85cf7c2a28a81c203b581e7614e7bc8f69211cb4c736f5dd"
         }
       }
+    },
+    {
+      "id": "c491ab868627b87fe6b49787454498462337fbed74d18e29322f6f718699dfda",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/text/PDF/2021/0/HR0042/PN0362",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "passage": "WHEREAS, The largely ceremonial event to affirm that President-elect Joe Biden won the November 2020 election was halted as pro-President Trump domestic terrorists broke through blockades around the United States Capitol Building;",
+      "act": "sponsor",
+      "motion": "Sponsor of PA HR42 (2021): A Resolution condemning President Donald J. Trump for his involvement in the insurrection against the United States Capitol Building on January 6, 2021.",
+      "note": "The measure they sponsored, dated 2021-02-03; the same text was read once for every signer. It also says: WHEREAS, The final vote totals were 306 votes for Joseph R. Biden and 232 for Donald J. Trump; The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.247Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -491,6 +513,19 @@
       "found": 1,
       "at": "2026-10-31T15:52:56.609Z",
       "by": "identity-pa-2026-10-31-a02365"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.247Z",
+      "by": "signed-papers"
     }
   ]
 }

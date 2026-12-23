@@ -1386,6 +1386,28 @@
         "fetched_at": "2026-12-22T23:50:45.203Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "07864695a94967e99df774bea44970a0ab153893467549690caaa591e9ff169e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/644/text",
+      "date": "2023-08-04",
+      "date_precision": "day",
+      "passage": "Trump conspired to overturn the legitimate results of the 2020 presidential election by using knowingly false claims of election fraud;",
+      "act": "sponsor",
+      "motion": "Sponsor or cosponsor of H. Res. 644, 118th Congress: Calling on the Judicial Conference of the United States to authorize that the trial of former President Donald J. Trump for his alleged crimes related to his efforts to overturn the 2020 election and his role in the January 6, 2021, insurrection be broadcast to the American public.",
+      "note": "The measure they sponsored, dated 2023-08-04; the same text was read once for every signer. The date is the day it was introduced; a cosponsor may have joined later.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "signed-papers",
+        "fetched_at": "2026-12-23T08:23:22.272Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1497,6 +1519,19 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.203Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "sponsor lists"
+      ],
+      "places": [
+        "Signed papers and sponsored measures about the 2020 presidential result, 2020 to 2026: session data for 34 states and Congress, court dockets, the Congressional Record, signed letters"
+      ],
+      "found": 1,
+      "at": "2026-12-23T08:23:22.272Z",
+      "by": "signed-papers"
     }
   ]
 }
