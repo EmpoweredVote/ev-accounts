@@ -3,7 +3,7 @@
  * Chris Andrews, 2026-12-22: a blank with evidence says what the evidence is, why it fits no rung, and cites it; a blank
  * with no evidence says the person was researched.)
  *
- *   npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key> [--list]
+ *   npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key> [--codes <stage5>/codes] [--list]
  *
  * Reads the draft season only, and writes nothing.
  *   seated      an answer, an explanation and at least one source
@@ -11,8 +11,13 @@
  *               passed its checks), or a passage of their own words, which
  *               carries its source. With neither, the profile shows nothing at all
  *   no-stance   nothing more: the profile prints "We researched <name> and found no public stance" from the outcome
+ * --codes also compares the draft with the newest code files, because a recode can sit unsaved for days (9 gun-policy
+ * people, 2026-12-22). It names a different outcome or rung, and a draft row with no code file; it counts the people
+ * coded but not in the draft, which is normal before a unit's write.
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export interface ExplainedRow {
@@ -34,9 +39,18 @@ export function missing(r: ExplainedRow): string | null {
   return r.outcome === 'no-stance' ? null : `unknown outcome ${r.outcome}`;
 }
 
+export interface SavedCode { outcome: string; value?: number | null }
+/** How the draft differs from the person's newest code file, or null. `saved` is null when there is no code file. */
+export function codeMismatch(r: { outcome: string; value: number | null }, saved: SavedCode | null): string | null {
+  if (!saved) return 'in the draft with no code file';
+  const label = (o: string, v: number | null | undefined) => (o === 'seated' ? `seated ${v}` : o);
+  const [draft, file] = [label(r.outcome, r.value), label(saved.outcome, saved.value)];
+  return draft === file ? null : `draft ${draft}, code file ${file}`;
+}
+
 // @draft-reads: ADMIN-ONLY — a runner's check of the draft season; never shown to a voter.
 // @zero-scope: counts-blanks — a blank answer row (value 0) is what this check looks for.
-const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer,
+const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer, a.value::float8 AS value,
     CASE WHEN res.outcome = 'doesnt-fit' THEN coalesce(x.summary_sha256 = encode(sha256(convert_to(x.reasoning, 'UTF8')), 'hex'), false)
          ELSE coalesce(btrim(x.reasoning), '') <> '' END AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources,
     (SELECT count(*)::int FROM inform.own_words_passages w
@@ -46,18 +60,38 @@ const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NO
   LEFT JOIN inform.politician_context x ON x.politician_id = res.politician_id AND x.topic_id = res.topic_id AND x.season_id = res.season_id
  WHERE res.topic_id = $1 AND res.season_id = $2 AND res.politician_id IS NOT NULL ORDER BY res.politician_id`;
 
+/** Options this tool does not have. A copy without --codes ignored it, and the run read as "no differences" (2026-12-22). */
+export function unknownOptions(args: string[]): string[] {
+  return args.filter((a) => a.startsWith('--') && !['--topic', '--codes', '--list'].includes(a));
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const extra = unknownOptions(process.argv.slice(2));
+  if (extra.length) { console.error(`check-explained: no such option ${extra.join(', ')}; nothing was checked`); process.exit(2); }
   const { flag, topicId, draftSeasonId } = await import('./batch-db.js');
   const { pool } = await import('../../src/lib/db.js');
-  const topic = flag('--topic', 'check-explained.ts --topic <key> [--list]');
-  const { rows } = await pool.query<ExplainedRow>(SQL, [await topicId(topic), await draftSeasonId()]);
+  const topic = flag('--topic', 'check-explained.ts --topic <key> [--codes <dir>] [--list]');
+  const codesDir = process.argv.includes('--codes') ? flag('--codes', 'check-explained.ts --topic <key> --codes <stage5>/codes') : null;
+  const { rows } = await pool.query<ExplainedRow & { value: number | null }>(SQL, [await topicId(topic), await draftSeasonId()]);
   await pool.end();
   if (!rows.length) { console.error(`${topic}: nobody researched in the draft season, so nothing was checked`); process.exit(2); }
   const bad = new Map<string, string[]>();
   for (const r of rows) { const m = missing(r); if (m) bad.set(m, [...(bad.get(m) ?? []), r.politician_id]); }
+  let unsaved = 0;
+  if (codesDir) {
+    const files = readdirSync(codesDir).filter((f) => f.endsWith('.json'));
+    if (!files.length) { console.error(`${codesDir}: no code files, so nothing was compared`); process.exit(2); }
+    const codes = new Map(files.map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(codesDir, f), 'utf8')) as SavedCode]));
+    for (const r of rows) {
+      const m = codeMismatch(r, codes.get(r.politician_id) ?? null);
+      if (m) { unsaved++; bad.set(m, [...(bad.get(m) ?? []), r.politician_id]); }
+    }
+    const inDraft = new Set(rows.map((r) => r.politician_id));
+    console.log(`compared with ${files.length} code files: ${unsaved} differ; ${files.filter((f) => !inDraft.has(f.slice(0, -5))).length} coded but not in the draft`);
+  }
   const n = (o: string) => rows.filter((r) => r.outcome === o).length;
   console.log(`${topic}: ${rows.length} researched (seated ${n('seated')}, doesnt-fit ${n('doesnt-fit')}, no-stance ${n('no-stance')})`);
-  for (const [m, ids] of bad) { console.log(`MISSING ${ids.length}  ${m}`); if (process.argv.includes('--list')) for (const i of ids) console.log(`  ${i}`); }
-  console.log(bad.size ? 'NOT EXPLAINED' : 'OK: everyone is explained');
+  for (const [m, ids] of bad) { console.log(`${m.startsWith('draft ') || m.startsWith('in the draft') ? 'DIFFERS' : 'MISSING'} ${ids.length}  ${m}`); if (process.argv.includes('--list')) for (const i of ids) console.log(`  ${i}`); }
+  console.log(bad.size ? (unsaved ? 'NOT DONE: the draft and the code files differ' : 'NOT EXPLAINED') : 'OK: everyone is explained');
   process.exit(bad.size ? 1 : 0);
 }

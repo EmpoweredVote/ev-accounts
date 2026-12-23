@@ -437,6 +437,8 @@ export interface VerifiedSnippet {
   verdict: SnippetVerdict;
   /** I6: the publishable span (matchedSpan) — set exactly when verdict is 'verified'. */
   matchedSpan?: string;
+  /** Set when the name came from the page's headings, not from beside the quote (headingAttribution.ts). */
+  attributedBy?: string;
 }
 
 export interface VerifiedSource {
@@ -508,10 +510,18 @@ export async function verifyEvidence(args: {
   memberLinkCheck?: (url: string, names: {
     fullName: string; lastName: string; aliases?: string[]; memberIds?: Record<string, string[]>;
   }) => Promise<boolean>;
+  /**
+   * Attribution by the page's own headings (headingAttribution.ts). Consulted only when the snippet was
+   * found on the page and the name-proximity test failed: a questionnaire names the person once, in its
+   * heading. Yes only when the heading that governs the quote names them and nobody else.
+   */
+  headingCheck?: (url: string, span: string, pageText: string, names: {
+    fullName: string; lastName: string; aliases?: string[];
+  }) => Promise<{ ok: true; by: string } | { ok: false; why: string }>;
   /** Saved official vote and sponsor lists (officialRecordEvidence.ts). Absent = every official line is refused. */
   officialRecords?: OfficialRecords | null;
 }): Promise<VerifyResult> {
-  const { stanceRows, evidenceRows, fetcher, threshold, politicianNames, match, ownSiteUrls, memberLinkCheck, officialRecords } = args;
+  const { stanceRows, evidenceRows, fetcher, threshold, politicianNames, match, ownSiteUrls, memberLinkCheck, headingCheck, officialRecords } = args;
 
   const grouped = new Map<string, Map<string, EvidenceRow[]>>();
   for (const ev of evidenceRows) {
@@ -651,8 +661,19 @@ export async function verifyEvidence(args: {
             })) {
             proxVerdict = { verdict: 'verified', matchOffset: span.offset };
           }
+          let attributedBy: string | undefined;
+          if (proxVerdict.verdict === 'name_not_present' && headingCheck) {
+            const h = await headingCheck(url, span.text, fetched.text, {
+              fullName: names.fullName, lastName: names.lastName, aliases: aliasesFrom(names.aliases),
+            });
+            if (h.ok) {
+              proxVerdict = { verdict: 'verified', matchOffset: span.offset };
+              attributedBy = h.by;
+            }
+          }
           judged.push({
             snippet: ev.snippet, snippet_index: ev.snippet_index, verdict: proxVerdict,
+            ...(attributedBy ? { attributedBy } : {}),
             // I6 + display: the span is what a voter reads, so it is stored decoded. The snippet beside it
             // keeps the researcher's copy of the page; both fold through normalizeText, so
             // validStoredSpan still pairs them at approval.

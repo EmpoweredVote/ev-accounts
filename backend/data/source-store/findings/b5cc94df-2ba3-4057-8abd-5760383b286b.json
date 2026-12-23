@@ -284,6 +284,21 @@
       "found": 2,
       "at": "2026-12-22T20:43:54.962Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Charles Booker \"2020 election\" Biden won OR stolen OR fraud (results mostly a different person, Cory Booker)",
+        "search: Charles Booker January 6 2021 Capitol electoral votes statement Trump election",
+        "search: Charles Booker Kentucky Senate candidate 2022 Trump election lie Biden won Capitol riot (only snippets; no page opened)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.224Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -11123,6 +11123,20 @@ def shared_set_up_scripts_build_skeletons_a_fill_wave_and_the_staged_store(t):
     assert json.load(open(f'{L}/merge-report-ks.json'))['dropped'] == [['KS-SB-7-2025', 'no part on the topic']] and not os.path.exists(f'{t}/store'), 'the store itself is never written'
     fill('KS-HB-2001-2025', True); mg(); g = [l.split('\t') for l in open(f'{L}/gates-add-ks.tsv').read().splitlines()]
     assert [r[12] for r in g] == ['', 'near-unanimous'], 'single subject: 40 of 120 No is no gate; 2 of 40 is near-unanimous'
+    # Colorado: a chamber votes to accept the other's amendments (CONCUR), then on the bill again (REPASS). REPASS is the final vote, in
+    # either file order; Missouri adopts a substitute, then passes it. A vote on another day still wins by date.
+    def last(*vs):
+        f = f'{L}/inst-ks/KS-HB-2001-2025.json'; keep = open(f).read(); d = json.loads(keep)
+        d['votes'] = [{**d['votes'][0], 'body': 'KS House', 'date': day, 'motion': m, 'yes': y, 'no': n} for day, m, y, n in vs]; J(f, d); mg(); open(f, 'w').write(keep)
+        (r,) = [l.split('\t') for l in open(f'{L}/gates-add-ks.tsv').read().splitlines()]; return r[3], r[5], r[6], r[12]
+    C, R = ('2025-04-01', 'House Senate Amendments - CONCUR', '60', '2'), ('2025-04-01', 'House Senate Amendments - REPASS', '38', '25')
+    C, R = ((*x[:2], int(x[2]), int(x[3])) for x in (C, R))
+    assert last(C, R) == last(R, C) == (R[1], '38', '25', ''), 'REPASS outranks the CONCUR of the same day, and sets the gate'
+    A = ('2025-04-01', 'Conference Committee Report - ADOPT', 50, 10); assert last((*R[:1], 'Conference Committee Report - REPASS', 38, 25), A)[1] == '38'
+    M = ('2025-05-01', 'HCS No. 2 for SJR 2, as amended, read the 3rd time and passed', 80, 30)
+    assert last(M, ('2025-05-01', 'Motion that HCS No. 2 for SJR 2 be adopted (concurrence)', 90, 20))[1] == '80'
+    assert last(('2025-04-01', 'Third Reading - BILL', 38, 25), C)[1] == '60', 'with no vote on the bill after it, the concurrence is the final vote'
+    assert last(R, ('2025-04-02', 'House Senate Amendments - CONCUR', 60, 2))[1] == '60'
     # refusals: a wrong on-topic key (it would drop every bill), a saved file that is not the one the text names, a bill already in the store
     p = mg(ok=False, flag='other_key'); assert p.returncode == 2 and 'no `other_key` key' in p.stdout, p.stdout
     open(f'{L}/texts/KS-HB-2001-2025.introduced.pdf', 'wb').write(b'%PDF changed'); p = mg(ok=False); assert p.returncode == 2 and 'sha256' in p.stdout, p.stdout
@@ -13352,6 +13366,21 @@ def check_tools_side_by_side_runs_every_check_and_keeps_each_verdict(t):
     def go(jobs, *x): p = subprocess.run([sys.executable, '-I', me, '--jobs', jobs, *x], capture_output=True, text=True, env={**env, 'CHECK_TOOLS_ONLY': 'leave_out_'}); return p.returncode, sorted(re.findall(r'(?m)^(?:ok  |FAIL) \w+$', p.stdout)), p.stdout.splitlines()[-1]
     a, b = go('1'), go('3'); assert a[0] == b[0] == 0 and a[1] == b[1] and len(a[1]) >= 6 and 'side by side' in b[2] and 'side by side' not in a[2], (a, b)
     a, b = go('1', '--tools', f'{t}/empty'), go('3', '--tools', f'{t}/empty'); assert a[0] == b[0] == 1 and a[1] == b[1] and sum(x.startswith('FAIL') for x in b[1]) >= 5 and a[2].split()[0] == b[2].split()[0], (a, b)
+
+
+@check
+def two_chambers_finds_a_namesakes_vote_and_not_a_real_move(t):
+    """2026-12-22: House votes of a namesake sat under a Kansas senator, and two readers of one summary found it, not a tool."""
+    v = lambda i, d, note, act='yea': {'id': i * 8, 'act': act, 'date': d, 'instrument_id': 'KS-SB-1-2023', 'note': note}
+    def go(xs, *extra):
+        shutil.rmtree(f'{t}/f', ignore_errors=True); os.makedirs(f'{t}/f'); open(f'{t}/f/p.json', 'w').write(json.dumps({'findings': xs}))
+        r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'two_chambers.py'), '--findings', f'{t}/f', *extra], capture_output=True, text=True); return r.returncode, r.stdout
+    S, H = v('a', '2023-04-05', 'KS Senate, report adopted'), v('b', '2023-04-05', 'KS House, report adopted')
+    c, o = go([S, H]); assert c == 1 and 'SAME DAY p' in o and '1 people in both chambers' in o, o
+    moved = v('b', '2023-03-20', 'KS House, passed'); c, o = go([S, moved]); assert c == 0 and '2 votes read' in o, o
+    c, o = go([S, moved], '--days', '30'); assert c == 0 and 'near    p' in o, o
+    c, o = go([S, v('b', '2023-04-05', 'MO House, passed')]); assert c == 0, o
+    c, o = go([S, v('b', '2023-04-05', 'Roll call lists the name')]); assert c == 0 and '1 votes with no chamber' in o, o
 
 
 @check

@@ -348,6 +348,48 @@
         "fetched_at": "2026-12-22T20:39:07.418Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "28b0b93f96b23acff2c22a8d78944494a5f561544f7d38316a3ed6e7b1306f4c",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/gop-rep-doug-collins-election-fight-not-over",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "“It’s not over until every LEGAL vote is counted.”“This is America.",
+      "note": "Doug Collins tweet of Nov 7 2020, reported by Fox News, after the media called the race for Biden. Disputes that the result was settled; gives no fraud claim in this line. Nothing found from him since 2020 on who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -404,6 +446,34 @@
       "found": 2,
       "at": "2026-12-22T20:39:07.418Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Doug Collins\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Doug Collins\" January 6 2021 electoral votes statement objection Georgia (Collins left Congress Jan 3 2021; no objection by him found)",
+        "search: \"Doug Collins\" VA secretary \"2020 election\" interview Biden won",
+        "search: Doug Collins confirmation hearing Veterans Affairs 2020 election",
+        "search: Doug Collins statement Texas v. Pennsylvania amicus brief",
+        "search: Doug Collins VA secretary asked 2020 election (extended; results mostly about a namesake, Rep. Mike Collins, whose quotes were NOT used)",
+        "search: Doug Collins Veterans Affairs Biden 2020 stolen OR rigged OR legitimate",
+        "opened: https://www.foxnews.com/politics/gop-rep-doug-collins-election-fight-not-over",
+        "opened: https://www.wrdw.com/2020/11/09/rep-collins-will-lead-trumps-georgia-recount-team/ (AP, only a partial quote)",
+        "opened: https://rev.com/transcripts/doug-collins-confirmation-hearing (first 100000 characters; no 2020 remarks)",
+        "opened: https://www.foxnews.com/media/doug-collins-trump-will-ultimately-prevail-against-biden-and-leftist-takeover-bid (July 2020, before election; not used)",
+        "opened: SCOTUS and allen.house.gov PDFs of the 126-Representative amicus brief; text unreadable, so not saved",
+        "blocked: https://www.wabe.org/trump-campaign-rep-collins-will-lead-georgia-recount-team/ (403)",
+        "blocked: https://www.npr.org/transcripts/nx-s1-5269946 (timeout)",
+        "blocked: https://www.washingtonpost.com/graphics/2020/politics/congress-republicans-trump-election-claims/ (403)",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

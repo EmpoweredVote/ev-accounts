@@ -1315,7 +1315,145 @@
           "sha256": "e7b21c6ae1b1f126a0a25b97f4a05e24540e87a4a775505be3d04fd1c01f68c9"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "51a8dcd91ead560d03f4d108a4b46202db160be6b06a27e2607e527bf1cbc79b",
+      "kind": "own-words",
+      "url": "https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "9)Yes\"Yes, I accept Joe Biden as President-Elect today, and on January 20, as President of the United States of America; the Constitution has prevailed.\"Rep. Michael McCaul (R, Dist. 10)Yes\"Yes.\"Rep.",
+      "note": "Texas Tribune survey of Texas House members, published by ABC13: the page records his answer as \"Yes\" to accepting Biden as president-elect. One-word survey answer; the quote here is only the survey entry label.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1a007efeeb45c4b788551995e25686fd402914d7b0dbe2cca9777ac7f4571da5",
+      "kind": "own-words",
+      "url": "https://mccaul.house.gov/media-center/press-releases/mccaul-teams-up-with-texas-leaders-to-restore-faith-in-us-election",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "passage": "The Election Protection Act of 2021 is supported by Members of the Texas House and Senate that overlap with the 10th District of Texas.\"The 2020 election unfortunately instilled much doubt for American people regarding the integrity of our election systems.",
+      "note": "McCaul's own House press release announcing an election-commission bill. Speaks of doubt about election systems; does not say who won or that fraud changed the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9a6a99ecbc3b5084be220f608fc4569bd0e0b78d876a86cebe41e42c8f8ed73e",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/michael-mccaul-mike-pence-january-6-2021-avoided-a-major-constitutional-crisis",
+      "date": "2023-03-12",
+      "date_precision": "day",
+      "passage": "\"He avoided a major constitutional crisis that day.\"Transcript: Rep.",
+      "note": "McCaul on CBS 'Face the Nation', about Pence's role in counting the electoral votes on Jan 6, 2021. Does not directly say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.263Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Michael McCaul\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Michael McCaul\" January 6 2021 electoral votes statement certify Biden",
+        "search: McCaul \"my statement on why I plan to certify\" electoral college January 2021",
+        "opened: https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647",
+        "opened: https://mccaul.house.gov/media-center/press-releases/mccaul-teams-up-with-texas-leaders-to-restore-faith-in-us-election",
+        "opened: https://www.cbsnews.com/news/michael-mccaul-mike-pence-january-6-2021-avoided-a-major-constitutional-crisis",
+        "opened: https://www.texastribune.org/2022/01/06/texas-congress-ted-cruz-2020-election-jan-6 (lists him as not objecting; no quote)",
+        "blocked: dallasnews.com 2021-01-05 (redirected to a paywall gateway; not used)",
+        "not found: text of McCaul's own Jan 6, 2021 statement on why he planned to certify (seen only as a search-result mention)",
+        "search: Michael McCaul Biden won 2020 election legitimate interview",
+        "search: Rep. Michael McCaul Pence certify Biden won 2020 election fair",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/49210/michael-mccaul/12/elections (HTTP 403)",
+        "opened: https://www.texastribune.org/2020/12/14/texas-electoral-college/ (McCaul not quoted)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -1301,7 +1301,113 @@
           "sha256": "9b7e2a94a969cc6304bdc0df18de5dd458f02b0bc7bb7ce106d5a50f0b93340e"
         }
       }
+    },
+    {
+      "id": "701cff7a34e0af4f60c191a4975304e4c301ea06d23e3355e2f98c03153fb5d8",
+      "kind": "record",
+      "url": "https://abc7.com/congress-capitol-building-california-name/9444612/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Jay Obernolte (R-Big Bear Lake) all voted against confirming Biden's presidential win in both states.Only two Republicans from California voted with the majority to accept the results, Rep.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: ABC7 report listing Issa among California party who voted against confirming the Arizona and Pennsylvania results on Jan 6 2021. This is a reporter's ",
+      "note": "ABC7 report listing Issa among California party who voted against confirming the Arizona and Pennsylvania results on Jan 6 2021. This is a reporter's account of the vote, not Issa's words; the page gives no reason from him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4764e3735f9d543b558ecbdac4e8944b992605ea27a91fc60559b4255d9fccc8",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2021/01/09/after-capitol-stormed-issa-and-most-california-republicans-still-rejected-bidens-victory/",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "passage": "“My colleagues and I spoke out in support of ballot integrity and the sacred right to vote,” said Issa after the votes.",
+      "note": "Issa's statement after the Jan 6 2021 votes, as quoted by Times of San Diego. This is the only reason found. It does not say who won or whether there was fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "959801f1df23920185142645996bb9d3cd2e2624076339440fd75c15fe8fa379",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2021/01/09/after-capitol-stormed-issa-and-most-california-republicans-still-rejected-bidens-victory/",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "passage": "“The process is now complete and a peaceful and orderly transition of power will occur, as it should.”",
+      "note": "Same Issa statement, same article. Accepts the process as complete; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "26e10914755ff0b0e7a174f3cec127d6818cb837fba06ad557b608b963fba652",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2021/01/20/rep-issa-praises-president-biden-and-celebrates-peaceful-transition-of-power/",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "“I have known President Biden for more than 20 years, I welcome his words of unity, and the country stands to benefit if he keeps the promises he made during the campaign to bring us together.",
+      "note": "Issa on Inauguration Day, as quoted by Times of San Diego. Words that call Biden president only; no view on the 2020 result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Darrell Issa \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Darrell Issa January 6 2021 electoral votes statement objection",
+        "search: Darrell Issa \"2020 election\" interview OR debate",
+        "search: Issa statement objecting Arizona Pennsylvania electoral votes January 6 2021 reason",
+        "search: issa.house.gov Issa statement electoral college certification January 2021 \"ballot integrity\"",
+        "opened: https://timesofsandiego.com/politics/2021/01/09/after-capitol-stormed-issa-and-most-california-republicans-still-rejected-bidens-victory/",
+        "opened: https://timesofsandiego.com/politics/2021/01/20/rep-issa-praises-president-biden-and-celebrates-peaceful-transition-of-power/",
+        "opened: https://timesofsandiego.com/politics/2022/03/25/rep-issa-takes-aim-at-california-tech-companies-over-2020-election/",
+        "opened: https://abc7.com/congress-capitol-building-california-name/9444612/",
+        "blocked/failed: https://www.congress.gov/117/crec/2021/01/06/CREC-2021-01-06-pt1-PgH112.pdf (unreadable PDF)",
+        "blocked/failed: https://clerk.house.gov/Votes/202111 (503)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

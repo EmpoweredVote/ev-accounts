@@ -851,6 +851,66 @@
         "fetched_at": "2026-12-22T22:00:41.914Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bcd3e4e2424fdd844fb897bfbeb53e2badb576c93213943879a9407a03c5f31e",
+      "kind": "own-words",
+      "url": "https://www.theepochtimes.com/us/sen-rick-scott-says-well-see-about-objecting-to-electoral-college-votes-on-jan-6-3622638",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "We know there was a lot of fraud.”“If you remember in the beginning, the Democrats would say there was no fraud,” he said.",
+      "note": "Scott's quoted words from a Newsmax interview, as reported by The Epoch Times (a news outlet) on 2020-12-17. He also said 'We’re going to continue to listen about the fraud.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5fbaa4cf337089c5b2e05a22aff3119b6afa4b419b0fc72abf5932b27c6910e3",
+      "kind": "own-words",
+      "url": "https://www.fox35orlando.com/news/sen-rick-scott-it-would-be-prudent-for-congress-to-object-to-pennsylvanias-electors",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Rick Scott: 'It would be prudent for Congress to object to Pennsylvania’s electors",
+      "note": "Scott's statement on the day of the electoral count, as reported by FOX 35. Reason he gave: 'until these important constitutional questions are resolved.' He objected to Pennsylvania only. The record of his vote itself was not opened on a primary page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa49127d0b362d6af5621ccdbdabb9267f06ebd96cfd47bc2bed94179e4b760d",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/sen-rick-scott-objected-pennsylvania-193117957.html",
+      "date": "2021-02-28",
+      "date_precision": "day",
+      "passage": "\"Joe Biden is the president. We went through the constitutional process. Joe Biden won the election.\"AdvertisementAdvertisement AdvertisementAdvertisement The Florida Republican's comments come during the Conservative Political Action Conference, the primetime annual event of the conservative movement.",
+      "note": "Scott, answering Chris Wallace on Fox News Sunday (reported by Yahoo News) after being asked whether Biden 'won this election fair and square'; the page quotes him first answering 'Absolutely'. A view change from the December 2020 fraud remark; both are saved with dates. Mother Jones (2022-05-22) reports he answered 'Absolutely' on Face the Nation when asked if Biden was duly elected.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -934,6 +994,28 @@
       "found": 7,
       "at": "2026-12-22T22:00:41.914Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rick Scott \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rick Scott January 6 2021 electoral votes statement objection",
+        "search: Rick Scott Newsmax lot of fraud December 2020",
+        "page opened: https://www.rickscott.senate.gov/2021/1/sen-rick-scott-fights-defend-free-and-fair-elections (blocked: 404)",
+        "page opened: https://www.fox35orlando.com/news/sen-rick-scott-it-would-be-prudent-for-congress-to-object-to-pennsylvanias-electors",
+        "page opened: https://www.yahoo.com/news/sen-rick-scott-objected-pennsylvania-193117957.html",
+        "page opened: https://www.motherjones.com/politics/2022/05/rick-scott-admits-biden-won-2020-election/",
+        "page opened: https://www.theepochtimes.com/us/sen-rick-scott-says-well-see-about-objecting-to-electoral-college-votes-on-jan-6-3622638",
+        "blocked: https://www.axios.com/local/tampa-bay/2024/08/23/rick-scott-dials-up-election-denialism (403)",
+        "blocked: https://floridapolitics.com/archives/385855-rick-scott-says-donald-trumps-fate-subject-to-electoral-college-decision (402)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

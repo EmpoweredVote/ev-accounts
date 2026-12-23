@@ -1716,6 +1716,144 @@
           "sha256": "59347506efc803708b1f185274a90261ae48188f0d213ae524f020b808e220cc"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "349867ba1f1d5a1cc91247c9ba19c8e738d5f4bf3e0e07b643fab4a06973a407",
+      "kind": "record",
+      "url": "https://meuser.house.gov/media/press-releases/meuser-statement-certification-pa-electors",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "We should not certify these electors, which were derived by unlawful actions, and a result of inaccurate vote tallies.\"To watch Congressman Meuser's remarks on the House Floor, please click HERE.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: His House press release saying he voted to object to Pennsylvania's electors. It gives his reason: state officials' actions, such as late-arriving bal",
+      "note": "His House press release saying he voted to object to Pennsylvania's electors. It gives his reason: state officials' actions, such as late-arriving ballots, signature checks, ballot curing and drop boxes. It does not name a winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cfe125a208b629c3c440ab31f6ced657d099044a16b9a1c903954c25cca331b4",
+      "kind": "own-words",
+      "url": "https://meuser.house.gov/media/press-releases/meuser-statement-certification-pa-electors",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "In Pennsylvania, this authority was indisputably usurped by the Pennsylvania Governor's Office",
+      "note": "A fragment of the sentence giving the reason for his objection (state officials took over the legislature's authority over election rules). From the same press release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e1d6447ffd5fc0f36c9b4766883cc8c60bdeb56c8322f89ea1a6bdd163411148",
+      "kind": "record",
+      "url": "https://reschenthaler.house.gov/media/press-releases/pennsylvania-members-congress-release-statement-regarding-certification",
+      "date": "2020-12-31",
+      "date_precision": "day",
+      "passage": "Therefore, the state's official certification of electors was based upon a flawed system and an inaccurate vote count. Thus, very possibly resulting in an erroneous certification.",
+      "act": "signed",
+      "motion": "Signed a joint statement on the 2020 result",
+      "note": "Signed a joint statement on the 2020 result. It says: Therefore, the state's official certification of electors was based upon a flawed system and an inaccurate vote count. Thus, very possibly resulting in an erroneous certification.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1740,6 +1878,24 @@
       "found": 4,
       "at": "2026-10-22T22:01:03.309Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Daniel Meuser \"2020 election\" Biden won OR stolen OR fraud (nothing about him)",
+        "search: Daniel Meuser January 6 2021 electoral votes statement objection",
+        "opened: https://meuser.house.gov/media/press-releases/meuser-statement-certification-pa-electors",
+        "note: interview/debate search and later-year statements not run, so no look yet for words after January 2021",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+        "https://reschenthaler.house.gov/media/press-releases/pennsylvania-members-congress-release-statement-regarding-certification"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

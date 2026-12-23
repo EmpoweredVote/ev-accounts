@@ -497,6 +497,33 @@
         "fetched_at": "2026-12-22T20:40:36.184Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c18ff61cdd8a8d3d17dd665b29ac48af6f8d94a796fd6f20e35877c3c37b1158",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-07-13",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-07-13): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
     }
   ],
   "searches": [
@@ -526,6 +553,23 @@
       "found": 2,
       "at": "2026-12-22T20:40:36.184Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Shomari Figures \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Shomari Figures 2024 debate Caroline Wilson \"2020 election\" Biden legitimately won",
+        "search: Shomari Figures election denial OR \"Biden won\" OR \"2020 election\" interview",
+        "not run: January 6 2021 statement search (not in office in 2021; no search for it)",
+        "no pages opened"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

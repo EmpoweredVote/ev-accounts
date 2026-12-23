@@ -1122,6 +1122,24 @@
       "found": 2,
       "at": "2026-12-22T20:42:38.594Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Frank Mrvan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Frank Mrvan January 6 2021 electoral votes statement objection",
+        "search: Frank Mrvan \"2020 election\" interview OR debate legitimate OR certify",
+        "search: Frank Mrvan voted against objection Arizona Pennsylvania electors January 2021",
+        "search: mrvan.house.gov statement January 6 certification",
+        "blocked: https://clerk.house.gov/Votes/202110 (503; roll call not confirmed)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

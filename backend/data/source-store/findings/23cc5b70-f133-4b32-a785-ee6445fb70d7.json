@@ -1668,6 +1668,108 @@
         "fetched_at": "2026-12-22T22:00:08.849Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e28b8dc80967207cc47da3a7b10373c45e1114b41339c78d2bc02c0bae8a6fcf",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/press-releases/cole-statement-electoral-college-count",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The voters I represent are not concerned about the fairness of elections in Oklahoma.",
+      "note": "Cole's own press release, Jan 6 2021, explaining his vote against certification. Does not name a winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5fbd738fbb7309e0f6bb112d34071a5083f5bd3b4a101f0de202bf873864f5b4",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media/press-releases/cole-statement-electoral-college-count",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "However, they are concerned about fairness and transparency in other states.",
+      "note": "Reason given for the objection vote: constituents' concerns about other states. Same release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4879a6a4095db44b13483f46c30682f1732ca73ae7e6a001138f5c037cf9c893",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/live-update/election-news-2024/republican-tom-cole-says-hell-accept-election-results",
+      "date": "2024-11-05",
+      "date_precision": "day",
+      "passage": "But, you know, it has been manipulated in my view in the past, could be again, but I don't think to the point that it really changed the outcome,\" Cole said.",
+      "note": "PBS NewsHour live page, Nov 5 2024, Cole speaking about elections in general; the page does not mention 2020. Fragment of a longer answer; also said he does not think it changed the outcome. Weak relevance.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ef42ebdb74216a24f6429086afc4322f4c0d81148d9f3123d23de9bfad55ba3d",
+      "kind": "record",
+      "url": "https://www.publicradiotulsa.org/local-regional/2022-01-06/one-year-after-the-insurrection-oklahomas-house-delegation-isnt-answering-questions-about-their-vote-to-overturn-the-election",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Despite following up five times with each office, we received no responses, not even to decline comment.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Public Radio Tulsa reporter's words: Cole's office did not respond to questions including whether it recognizes Biden was legitimately elected. A non-",
+      "note": "Public Radio Tulsa reporter's words: Cole's office did not respond to questions including whether it recognizes Biden was legitimately elected. A non-answer, not his words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e112573c7a5bb02f5b5e88bdf00404256000be3f2c267350178d3abf876b4f77",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/media-center/press-releases/cole-introduces-protect-american-election-administration-act",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "passage": "\"After a tumultuous 2020 election cycle, it is clear that this confidence has taken a hit.",
+      "note": "Cole's own press release introducing a bill on election administration; speaks of public confidence after 2020. Does not say who won or whether problems changed the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1729,6 +1831,29 @@
       "found": 7,
       "at": "2026-12-22T22:00:08.849Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Cole January 6 2021 electoral votes statement objection",
+        "search: \"Tom Cole\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tom Cole interview Biden legitimately won 2020 election",
+        "opened: https://cole.house.gov/media/press-releases/cole-statement-electoral-college-count",
+        "opened: https://www.pbs.org/newshour/live-update/election-news-2024/republican-tom-cole-says-hell-accept-election-results",
+        "opened: https://www.publicradiotulsa.org/post/after-attack-all-5-oklahoma-us-representatives-still-vote-oppose-certified-election-results (no direct Cole quotes)",
+        "search: Tom Cole Biden legitimately won 2020",
+        "search: Cole Biden won 2020 interview free and fair legitimate stolen",
+        "opened: https://cole.house.gov/media/press-releases/while-republicans-stand-united-cole-slams-democratic-elite-dismissing-votes (2024 statement on 2024 nomination; nothing on 2020)",
+        "opened: https://www.publicradiotulsa.org/local-regional/2022-01-06/one-year-after-the-insurrection-oklahomas-house-delegation-isnt-answering-questions-about-their-vote-to-overturn-the-election",
+        "opened: https://cole.house.gov/media-center/press-releases/cole-introduces-protect-american-election-administration-act"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.255Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -470,7 +470,72 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "044571408901226e91995344b9cbf8b101e2c8ef7a9fb74f02ec7a16b6232303",
+      "kind": "own-words",
+      "url": "https://americanjournalnews.com/gop-michigan-candidates-still-claim-trump-won-2020-election/",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "passage": "“Who here believes the president won in 2020? All right, well, if you do, I outperformed President Trump in 2020, and there are five judges that agree with you that Jocelyn Benson had her thumb on the scale in 2020.”",
+      "note": "Words James said at an April 13, 2026 campaign event, as quoted by American Journal News (citing Midland Daily News). He asks the audience who believes the president won; the page quotes no direct statement from him of who won. A reporter's page, so the date of the event is 2026-04-13.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b4696aededac15e778157ad6d68a54a6b9053a13e58aad3c1120015f5b58bd6",
+      "kind": "own-words",
+      "url": "https://americanjournalnews.com/gop-michigan-candidates-still-claim-trump-won-2020-election/",
+      "date": "2026-04-21",
+      "date_precision": "day",
+      "passage": "All right, well, if you do, I outperformed President Trump in 2020, and there are five judges that agree with you that Jocelyn Benson had her thumb on the scale in 2020.”",
+      "note": "Same event, same page. He says judges agree an official had her thumb on the scale in 2020, a claim of a problem; he does not say here that it changed who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John James January 6 2021 electoral votes statement objection Michigan",
+        "search: John James \"2020 election\" Biden won OR stolen OR fraud interview OR debate",
+        "search: John James governor 2026 2020 election Trump won OR lost says Biden legitimately won",
+        "search: John James podcast 2020 election rigged and manipulated Michigan governor candidate",
+        "blocked: https://www.metrotimes.com/news-hits/archives/2020/11/05/republican-senate-hopeful-john-james-refuses-to-concede-to-gary-peters (403; Nov 2020 refusal to concede not opened)",
+        "blocked: https://mediaite.com/media/news/gop-congressman-butters-trump-up-at-rally-by-parroting-his-false-election-claim-youve-won-three-times (403)",
+        "opened: https://democraticgovernors.org/updates/mi-ga-pa-and-il-gop-gov-candidates-drag-baseless-2020-election-denial-into-2026-campaigns/ (a group's page, used only to find the original)",
+        "opened: https://americanjournalnews.com/gop-michigan-candidates-still-claim-trump-won-2020-election/",
+        "not found: original of the reported podcast remark and of a reported earlier statement that Biden was duly elected; he was not in Congress on January 6, 2021 (Senate nominee in 2020)",
+        "search: John James Michigan congressman 2020 election Biden won fair statement",
+        "search: John James Biden legitimately OR won the election 2020 governor candidate interview",
+        "opened: https://thedailybeast.com/republican-john-james-admits-2020-battle-is-over-concedes-in-michigan-senate-race (only his Senate-race concession; nothing on the presidential result)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.228Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

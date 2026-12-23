@@ -1122,6 +1122,112 @@
           "sha256": "c12b4e60475dc82af141d394d8fe3e8442c6275765ed18720059c1d431c0d77d"
         }
       }
+    },
+    {
+      "id": "15178ca9be259891ea8b17f3a16c786eece844bf684c8b26344a2e4425512767",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-22",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2023-05-22): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "d9d67f7d02a5063f0db6a557493410e17428ed5c9fb5f422dde38900af64bf1a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-02",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-02-02): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "d54b09bd80b3a2418faf626744cb53dd740a1ee2855dbb40d059af95b80c4bfc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-01-03",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2024-01-03): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "46ff3b3ddc532085ec1d11606a22480325f10dd9e1398f28f756bc2e365fa464",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7691",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7691-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-06-10",
+      "note": "co sponsor of US-HR-7691-2026 (cosponsor 2026-06-10): HR 7691 (119th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-7691-2025.introduced.txt",
+          "sha256": "d59bd19e1a9d106ff2a777bff59f3eeda2686614d610c81f91dcf5a9c396edfa"
+        }
+      }
     }
   ],
   "searches": [
@@ -1157,6 +1263,21 @@
       "found": 8,
       "at": "2026-12-22T19:22:21.523Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Seth Magaziner 2020 election Biden won OR stolen OR fraud",
+        "search: Seth Magaziner 2020 election interview OR debate Trump Biden legitimate",
+        "opened: https://thepublicsradio.org/political-roundtable/u-s-rep-seth-magaziner-on-the-presidential-race-inflation-climate-change-and-more/ (only a reporter's summary about 2024; not evidence, not saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.258Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

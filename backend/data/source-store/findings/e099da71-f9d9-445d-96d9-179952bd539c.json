@@ -651,6 +651,33 @@
           "sha256": "26cb0fe0d7375f3927853312a0608019dcc2932f30876c8633bd2e94c161d03b"
         }
       }
+    },
+    {
+      "id": "3777c4f88e098c09c10ae027dad62de2643446d673d4d23e7caf57cfa93c5046",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/797",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-797-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-10-21",
+      "note": "co sponsor of US-HRES-797-2025 (cosponsor 2025-10-21): HRES 797 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-797-2025.ih.htm",
+          "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
+        }
+      }
     }
   ],
   "searches": [
@@ -680,6 +707,24 @@
       "found": 2,
       "at": "2026-12-03T00:28:11.803Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laura Friedman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Laura Friedman January 6 2021 electoral votes statement objection",
+        "search: Laura Friedman \"2020 election\" interview OR debate",
+        "search: Laura Friedman assemblymember January 6 insurrection statement Biden election",
+        "search: asmdc.org Assemblymember Laura Friedman statement Capitol riots January 2021",
+        "no pages opened: no result held her own words on the 2020 result. She was a state Assembly member in January 2021, not in Congress."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

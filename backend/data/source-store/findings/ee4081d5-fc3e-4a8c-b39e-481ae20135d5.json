@@ -2182,7 +2182,263 @@
           "sha256": "16dab77af955babe009ad6253d67b5c6924b424b839ab9cab054b6cf490c39f4"
         }
       }
+    },
+    {
+      "id": "6c89e043a67b51438f3af26d09833b8330c2f5bc49f6870f4d93255411cd2b87",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-26",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2023-04-26): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "cdb6f970429d901e8f324800b06cfc2a3cf4e7d6cd7c1acf192a4c8a5cc9d38a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-08",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-01-08): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "8c0ceb4ab9ddf97851ff186277dd6f03940be97394614474f004d2c4d2fb21a2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1212",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1212-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-23",
+      "note": "co sponsor of US-HRES-1212-2026 (cosponsor 2026-04-23): HRES 1212 (119th Congress): Expressing support for the staff of public, school, academic, and special libraries in the United States and the essential services those libraries provide to communities, recognizing the need for funding commensurate with the broad scope of social service and community supports provided by libraries, preserving the right of all citizens of the United States to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1212-2025.ih.htm",
+          "sha256": "b9be41f6a981fded9e7d0e3520fc5889b91e127513ae21d0ae0454220e9a530f"
+        }
+      }
+    },
+    {
+      "id": "0b785b8a3803984f004b0e62af57e506c868eb66be499da9acfe35fb225d1445",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/1499",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1499-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-24",
+      "note": "co sponsor of US-HRES-1499-2024 (cosponsor 2024-09-24): HRES 1499 (118th Congress): Expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1499-2023.ih.htm",
+          "sha256": "89e5de10bab47f2786500a00c91666db1d944cdd904ac881d4c6e02db8eb7cf8"
+        }
+      }
+    },
+    {
+      "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-01",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-01): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
+      "id": "99d400166314ed740bc3cff39f852736c350d4a43981658935b5503bcd27a400",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/324",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-324-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HRES-324-2023 (cosponsor 2023-04-25): HRES 324 (118th Congress): Expressing support for the staff of this Nation's public, school, academic, and special libraries and the essential services they provide to our communities, recognizing the need for funding commensurate with the broad scope of social services and community supports provided by libraries, preserving the right of all citizens to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-324-2023.ih.htm",
+          "sha256": "7315c678b1749e6effe8875f951a18562b23d69a69cfc548d6b6cf16397d1252"
+        }
+      }
+    },
+    {
+      "id": "d0eb54eb3b75ede48a8a06382f39a4aa62a1a7e975a91e70ffb3f2c0b452d830",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/328",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-328-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-21",
+      "note": "co sponsor of US-HRES-328-2025 (cosponsor 2025-04-21): HRES 328 (119th Congress): Expressing support for the staff of public, school, academic, and special libraries in the United States and the essential services those libraries provide to communities, recognizing the need for funding commensurate with the broad scope of social service and community supports provided by libraries, preserving the right of all citizens of the United States to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-328-2025.ih.htm",
+          "sha256": "3ccfaf635abe8f8ebb0ede347a3ac458ae08bbac4a0701654f0cefd2218dd7ed"
+        }
+      }
+    },
+    {
+      "id": "fddfe94c5b5553e139a131c00d7266880d5b63320e7d07d71ae991d1fd525d8f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/733",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-733-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-09-27",
+      "note": "co sponsor of US-HRES-733-2023 (cosponsor 2023-09-27): HRES 733 (118th Congress): Expressing concern about the spreading problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-733-2023.ih.htm",
+          "sha256": "96d113c5147d7f3846b9a34856faa62949e31404852bde5e8c5eaf931f39973b"
+        }
+      }
+    },
+    {
+      "id": "4db988a2dc8af57459433c7df0c9b06a162a0855af2435ad467eec3335d7a59c",
+      "kind": "own-words",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "And the president to this day continues to perpetrate the lie that somehow he won this election by a landslide.",
+      "note": "McGovern, as Rules Committee chair, in a hearing aired by CNN (rush transcript). In the same hearing he asked Jim Jordan whether Joe Biden won fair and square. No Jan 6 objection by him found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jim McGovern \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jim McGovern January 6 2021 electoral votes statement objection",
+        "search: Jim McGovern Rules Committee statement 2020 presidential election Biden won",
+        "opened: https://www.thenation.com/?p=235104 (this is about his Jan 2017 objection to Alabama electors over the 2016 election, not 2020; not saved)",
+        "opened: https://www.nbcnews.com/video/rep-mcgovern-pushes-rep-jordan-to-acknowledge-biden-won-a-fair-election-99340357800 (reporter summary only, not saved)",
+        "opened: https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+        "not run: search 3 (interview/debate)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

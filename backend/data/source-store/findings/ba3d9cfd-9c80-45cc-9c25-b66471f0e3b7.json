@@ -180,6 +180,66 @@
         "fetched_at": "2026-12-22T20:38:58.150Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e073779675a192d284a7c2a5c00950e1e2c3edcee9558b4f0651ef7b3e5390ce",
+      "kind": "own-words",
+      "url": "https://www.nbcnews.com/politics/2020-election/loeffler-refuses-say-whether-trump-lost-spars-warnock-over-their-n1250172",
+      "date": "2020-12-06",
+      "date_precision": "day",
+      "passage": "But she did not go further.Asked again, she said that the process \"is still playing out\" and that \"we also have to make sure that Georgians know we have a process that works.\"Asked directly whether Trump lost, Loeffler said he \"has every right to use every legal recourse available.\"Warnock tells Georgia Sen.",
+      "note": "Refusal to answer. At the Dec 6, 2020 Georgia Senate debate she would not say whether Trump lost; she said the election process 'is still playing out'. Published by NBC News (reporter Allan Smith). The page text I could copy was partial.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a6acf6e751536addc39f8b25f99245acc190ccf0a4893ff968c1792d6a39aa1b",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/live-update/pro-trump-mob-breaches-u-s-capitol/loeffler-i-cannot-now-in-good-conscience-object-to-electoral-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "\"I cannot now in good conscience object to the certification of these electors,\" Loeffler said.",
+      "note": "Her Senate floor statement on Jan 6, 2021. She had planned to object to Georgia's electors and withdrew it, giving the day's events at the Capitol as the reason. The page (PBS NewsHour, from AP) says she still believed there were election 'irregularities', but only that one word is directly quoted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aebf24551e9a7769c1116f4f0bce5611e8e32979a947893217b14d3e97886c86",
+      "kind": "own-words",
+      "url": "https://komonews.com/news/connect-to-congress/loeffler-declines-to-rule-out-formal-protest-of-bidens-win",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "5 runoffs as Loeffler takes on Democrat Raphael Warnock and Perdue faces Democrat Jon Ossoff.Loeffler, when asked whether she'd consider disputing the election when a joint session of Congress convenes for the final certification of Biden's election, replied, “I haven't looked at it.”",
+      "note": "Her answer (AP report on a local TV site, 16 Dec 2020) when asked if she would dispute the election result at the Jan. 6 joint session. It is a non-answer on who won; she does not say who won or whether it was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -242,6 +302,28 @@
       "found": 3,
       "at": "2026-12-22T20:38:58.150Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kelly Loeffler \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kelly Loeffler January 6 2021 electoral votes statement objection",
+        "search: Kelly Loeffler \"2020 election\" interview OR debate",
+        "opened: https://www.nbcnews.com/politics/2020-election/loeffler-refuses-say-whether-trump-lost-spars-warnock-over-their-n1250172",
+        "opened: https://www.pbs.org/newshour/live-update/pro-trump-mob-breaches-u-s-capitol/loeffler-i-cannot-now-in-good-conscience-object-to-electoral-certification",
+        "blocked: https://www.rev.com/blog/?p=19003 (redirected, not followed)",
+        "search: Kelly Loeffler Biden legitimately won 2020 election said",
+        "opened: https://komonews.com/news/connect-to-congress/loeffler-declines-to-rule-out-formal-protest-of-bidens-win",
+        "search: Kelly Loeffler Biden won 2020 election SBA administrator confirmation hearing asked",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-119shrg59472/html/CHRG-119shrg59472.htm (first 100000 characters; nothing on the 2020 result)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

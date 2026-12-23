@@ -668,6 +668,24 @@
       "found": 2,
       "at": "2026-12-22T20:49:01.927Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Eugene Vindman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Eugene Vindman congressman \"2020 election\" interview OR debate Biden legitimately won",
+        "search: Eugene Vindman Biden won 2020 election opponent debate OR interview",
+        "opened: https://vindman.house.gov/2025/01/06/vindman-upholds-will-people-and-peaceful-transfer-power/ (about Jan 6 attack and 2024 certification; does not state who won 2020)",
+        "opened: https://thedailyrecord.com/2026/07/22/senate-nominees-acknowledge-2020-election-results/ (does not mention him)",
+        "(he was not in office in Jan 2021; no Jan 6 2021 statement found)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

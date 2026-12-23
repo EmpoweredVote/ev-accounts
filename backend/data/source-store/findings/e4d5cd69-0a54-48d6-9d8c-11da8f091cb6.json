@@ -1609,7 +1609,88 @@
           "sha256": "a49160bfe6d9f92b4ce0bd47ce408f96bbd73671a6533d7d51f9cd6f73f0a18e"
         }
       }
+    },
+    {
+      "id": "1d12ef91c8509899cf762638de2e04f0bd8a57752782225999656e33e1a60b15",
+      "kind": "own-words",
+      "url": "https://torres.house.gov/media-center/press-releases/torres-responds-trump-incited-assault-democracy",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The day's events were the result of an unconstitutional effort by President Donald Trump and his allies on Capitol Hill to overturn the will of the American people as Congress certified President-elect Joe Biden's Electoral College victory.",
+      "note": "Torres's House office release. It refers to Congress certifying President-elect Joe Biden's Electoral College victory. This is a fragment of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f288d196077ac02a91330a804a6d31c6bb97096b76df61abb35c67f0e857c584",
+      "kind": "own-words",
+      "url": "https://torres.house.gov/media-center/press-releases/congresswoman-norma-torres-statement-on-4th-anniversary-of-january-6th",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "Torres (CA-35) issued the following statement on 4th anniversary of January 6th insurrection at the United States Capitol: Four years ago today, a violent mob, incited by President Trump, stormed the U.S. Capitol in an attempt to overturn the 2020 election.",
+      "note": "Torres's House office statement on the fourth anniversary. This is a clause from a longer sentence; it does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "39be2a2c88c25f9711490e1ea4dd2ba8587cccd4d0e4616490afc0ae77fe18b4",
+      "kind": "own-words",
+      "url": "https://torres.house.gov/media-center/press-releases/statement-congresswoman-torres-3rd-anniversary-january-6-attack-us",
+      "date": "2024-01-06",
+      "date_precision": "day",
+      "passage": "“The insurrection and its legacy demonstrate the true intentions of the former president – who has been charged for his efforts to overturn the 2020 election and remains a leader in the Republican party.",
+      "note": "Fragment (page tool limited quotes to about 125 characters) from Torres's own 3rd-anniversary statement on her House site. Calls his acts efforts to overturn the 2020 election; does not directly say who won or call it fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Norma Torres \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Norma Torres January 6 2021 electoral votes statement objection",
+        "search: Norma Torres \"2020 election\" interview OR debate",
+        "opened: https://torres.house.gov/media-center/press-releases/torres-responds-trump-incited-assault-democracy",
+        "opened: https://torres.house.gov/media-center/press-releases/congresswoman-norma-torres-statement-on-4th-anniversary-of-january-6th",
+        "search: Norma Torres 2020 election Biden won fair secure statement",
+        "search: torres.house.gov Norma Torres statement January 6 2021 certify electoral college",
+        "opened: https://torres.house.gov/media-center/press-releases/statement-congresswoman-torres-3rd-anniversary-january-6-attack-us"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

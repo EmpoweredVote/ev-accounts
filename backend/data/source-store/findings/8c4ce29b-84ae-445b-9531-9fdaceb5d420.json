@@ -404,6 +404,24 @@
       "found": 2,
       "at": "2026-12-22T20:42:46.417Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Clay Fuller \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Clay Fuller Georgia 14th district special election 2020 election Biden won Trump rigged",
+        "search: Clayton Fuller 2020 election Trump won OR stolen OR rigged forum",
+        "opened: https://newschannel9.com/news/election/fuller-and-harris-meet-in-atlanta-debate-ahead-of-april-7-georgia-14th-district-runoff (nothing on 2020 result)",
+        "opened: https://www.timesfreepress.com/news/2026/mar/29/clay-fuller-qa-his-views-on-iran-immigration-the/ (paywalled; nothing visible on 2020 result)",
+        "Atlanta Press Club forum videos on pbs.org were found but not opened."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

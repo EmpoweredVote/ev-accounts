@@ -534,7 +534,54 @@
           "sha256": "72627c72d5f63ab348d0ac5e4dded952c19391f6289fc3e6dce96ca9007e44b4"
         }
       }
+    },
+    {
+      "id": "e8ad238f249dc15c977c18c9c3997b91819c35eeffb2442c7fa41da040f8360e",
+      "kind": "own-words",
+      "url": "https://westfaironline.com/?p=129984",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "I think we will see the kind of bipartisan efforts to improve our country that we have missed over the last four years.",
+      "note": "Westfair Business Publications (Westchester County Business Journal), Nov 12 2020. Latimer, then Westchester County Executive, speaking of the coming Biden administration (the same article quotes him as excited for 'the coming of the Biden administration'; the page's apostrophes were garbled so that sentence is not saved as a quote). Only treats Biden as the incoming president; does not address fairness or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: George Latimer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: George Latimer Westchester County Executive January 6 2021 Trump election Biden legitimately won statement",
+        "search: Rep. George Latimer congressman 2025 January 6 anniversary OR \"2020 election\" statement",
+        "search: Latimer Bowman debate 2024 January 6 Trump election Latimer said 2020 election",
+        "no page opened; no result contained his own words on the 2020 result",
+        "search: George Latimer Westchester January 6 2021 electoral votes statement objection",
+        "search: George Latimer \"2020 election\" interview OR debate",
+        "search: Westchester County Executive George Latimer statement Capitol attack January 6 Trump election lie",
+        "search: Latimer congressman Biden won the election OR legitimately elected OR stolen Trump 2020 latimer.house.gov",
+        "search: Latimer Westchester county executive January 6 Capitol insurrection Trump statement 2021 lohud",
+        "search: Rep. George Latimer January 6 anniversary statement democracy election",
+        "search: George Latimer Trump peaceful transfer of power OR election denier OR Biden is the legitimate Westchester",
+        "opened: https://latimer.house.gov/media/press-releases?page=3 (nothing on 2020 result)",
+        "opened: https://westfaironline.com/?p=129984"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

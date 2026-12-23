@@ -1819,6 +1819,86 @@
           "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
         }
       }
+    },
+    {
+      "id": "6dda6f939697db0ff8e96b1206903e5793a795c254bc077b3a8fb5953899688d",
+      "kind": "own-words",
+      "url": "https://crow.house.gov/media/press-releases/rep-jason-crow-statement-election-president-elect-joe-biden",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Jason Crow (D-CO) issued the following statement:\"Congratulations to President-elect Joe Biden and Vice-President-elect Kamala Harris!",
+      "note": "His press release on his House site the day the race was called; accepts Biden as the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "177ba93e9b6a6a194be6f761818ea353638b528822e346178a4bb47fd9278934",
+      "kind": "own-words",
+      "url": "https://crow.house.gov/media/press-releases/rep-jason-crow-statement-election-president-elect-joe-biden",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "\"In electing Joe Biden, a man whose compassion and kindness has defined his service, America made clear who we want to be.",
+      "note": "Same release; says America elected Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "384b1279abeac122e8322a6c3a5636cc076a1176b8ed25f792dfac4c9fbb34fe",
+      "kind": "own-words",
+      "url": "https://crow.house.gov/media/press-releases/congressman-crow-statement-marking-four-years-since-the-january-6th-attack",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "I will never forget being trapped in the House gallery as the mob of President Trump supporters stormed the Capitol to try and stop the certification of a free and fair presidential election.“Today, four years later, Congress will vote to certify the first presidential election since the attack, as is our constitutional duty.“We can never repeat the events of January 6, 2021.",
+      "note": "His House-site statement on the fourth anniversary; fragment returned by the page tool (he says a mob tried to stop it). Calls the 2020 election free and fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "55731c7faa9bdb4d3580db0ad0db6b93ce34db2ed8af322b2dc71fa5f2d04280",
+      "kind": "own-words",
+      "url": "https://crow.house.gov/media/press-releases/crow-statement-republicans-electoral-college-gambit",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The blame now falls squarely on his enablers.",
+      "note": "His Jan 6, 2021 release 'Crow Statement on party Electoral College Gambit'. Criticises members challenging the count; the portion returned does not name Biden or the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1851,6 +1931,23 @@
       "found": 6,
       "at": "2026-12-22T19:25:08.339Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jason Crow January 6 2021 electoral votes statement Biden legitimately won",
+        "search: Jason Crow '2020 election' interview OR speech Trump lost Biden won",
+        "opened: https://crow.house.gov/media/press-releases/crow-statement-republicans-electoral-college-gambit",
+        "opened: https://crow.house.gov/media/press-releases/rep-jason-crow-statement-election-president-elect-joe-biden",
+        "opened: https://crow.house.gov/media/press-releases/congressman-crow-statement-marking-four-years-since-the-january-6th-attack"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

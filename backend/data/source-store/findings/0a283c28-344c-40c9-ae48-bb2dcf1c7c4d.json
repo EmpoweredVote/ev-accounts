@@ -105,6 +105,22 @@
       "found": 2,
       "at": "2026-12-22T20:42:25.753Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: James Gallagher assemblyman \"2020 election\" Biden won OR stolen OR fraud (nothing)",
+        "search: James Gallagher Assembly leader January 6 2021 statement (results were a different Gallagher; discarded)",
+        "search: \"James Gallagher\" Yuba City Assembly 2020 election fraud Biden Trump (nothing)",
+        "blocked: https://www.pressreader.com/usa/los-angeles-times/20201121/281492163863506 (HTTP 403); no other page found for the same fact"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

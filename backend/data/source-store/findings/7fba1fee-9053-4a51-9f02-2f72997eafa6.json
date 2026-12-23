@@ -1217,6 +1217,46 @@
         "fetched_at": "2026-12-22T22:02:20.437Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0c7cd786252f2b60c9f17a7d9a345657775f3160b605d5a6271d7d2049962c42",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/maria-elvira-salazar-missed-election-195710612.html",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Hastings, who is fighting pancreatic cancer, was counted as \"not voting\" last week.AdvertisementAdvertisement The day before the riot, Salazar gave an interview to YouTube host Alexander Otaola, a Miami-based Cuban-American influencer, telling him, \"Tomorrow is a very important day because tomorrow is when the evidence will be revealed.\"\"We will listen to the evidence,\" Salazar said.",
+      "note": "Salazar in a Jan 5, 2021 interview with YouTube host Alexander Otaola, quoted by Miami Herald (Jan 11, 2021). She was absent from the Jan 6 objection votes (COVID-19) and, per the article, did not state how she would have voted. Gives no view on who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7c9b60f197ae7c9152ee1c9ac7c66db766d37e492af4eafa64456ccb8a80dae",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/shame-miami-republican-lawmakers-congress-165516417.html",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "11, after it became well established that lies about widespread fraud during the 2020 elections fueled rioters who disrupted Congress' certification of election results.\"How is it possible that in Pennsylvania there are 200,000 more votes on Election Day than there were [voters] in the electoral rolls?",
+      "note": "Salazar on a Jan 11 radio show, as quoted in a Miami Herald editorial (opinion piece; quote is hers). Questions Pennsylvania's count; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1276,6 +1316,28 @@
       "found": 3,
       "at": "2026-12-22T22:02:20.437Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maria Elvira Salazar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Maria Elvira Salazar January 6 2021 electoral votes statement objection Biden",
+        "search: Salazar 2020 election interview Biden legitimately won OR fraud",
+        "opened: https://www.yahoo.com/news/shame-miami-republican-lawmakers-congress-165516417.html",
+        "opened: https://www.yahoo.com/news/maria-elvira-salazar-missed-election-195710612.html",
+        "opened: https://www.wlrn.org/news/2021-01-07/heres-how-south-florida-representatives-voted-on-decertifying-electoral-college-results",
+        "search: Maria Elvira Salazar Biden won 2020 election legitimately asked",
+        "search: Salazar Biden won 2020 election Miami congresswoman said legitimate or fair interview 2022",
+        "opened: https://www.cbsnews.com/miami/news/facing-south-florida-1-on-1-with-maria-elvira-salazar/ (Sept 2020 interview page, nothing on the result)",
+        "opened: https://www.cbsnews.com/amp/miami/news/facing-south-florida-debate-donna-shalala-maria-elvira-salazar/ (nothing on the result)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

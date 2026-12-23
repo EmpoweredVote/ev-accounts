@@ -1856,6 +1856,78 @@
         "fetched_at": "2026-12-22T22:02:44.068Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "8df265386373aec3c3e1e9c45d0d2f1e21bb1a0a844ac87d6947d47b6de493ce",
+      "kind": "own-words",
+      "url": "https://www.srqmagazine.com/srq-daily/2021-01-09/15925_The-Pillars-of-Democracy-Stand-Strong",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "passage": "“But after witnessing the sad spectacle that occurred today, I voted to certify the results of the Electoral College because it’s time to move past this election.”",
+      "note": "Buchanan's statement as quoted by SRQ Magazine after the January 6, 2021 vote to not object. Per the page he referred to Biden as President-elect earlier that week. He does not here say whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1910,6 +1982,24 @@
       "found": 8,
       "at": "2026-12-22T22:02:44.068Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Vern Buchanan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Vern Buchanan January 6 2021 electoral votes statement objection",
+        "search: Vern Buchanan \"2020 election\" interview OR debate",
+        "page opened: https://www.srqmagazine.com/srq-daily/2021-01-09/15925_The-Pillars-of-Democracy-Stand-Strong",
+        "blocked: https://floridapolitics.com/archives/382638-vern-buchanan-no-stranger-to-challenged-elections-defends-donald-trumps-reluctance-to-concede (402)",
+        "page opened: https://www.wusf.org/politics-issues/2026-09-24/candidates-to-replace-vern-buchanan-in-congress-spar-in-an-online-forum (the 2020 fraud remark there was a different candidate, not Buchanan; not saved)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

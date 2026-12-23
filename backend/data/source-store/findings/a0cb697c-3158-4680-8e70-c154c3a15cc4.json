@@ -1669,6 +1669,46 @@
         "fetched_at": "2026-12-22T20:49:47.074Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e2a53c03234486ade268080468efba884ccf91d6cf69d73191aa6b0ee436dfbd",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/?p=896",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "And clearly, former Vice President Biden has prevailed by more than 7 million votes in the last presidential election cycle, and to have this sort of chicanery foisted upon the American people, in an effort to subvert their will, is a terrible miscalculation.",
+      "note": "WAMC interview by Ian Pickus, reposted on his House site, the day before the count. He also says Trump lost the election and that the election is over; clipped, may continue past the quote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13d0f3a3c7f3d52d5d935ac775cf8caa77a0fbd8bee2af335653ee036abe9aec",
+      "kind": "own-words",
+      "url": "https://neal.house.gov/?p=896",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "And I think that President Trump lost the election, the election was conducted with the world at watch and witness, and Joe Biden won.",
+      "note": "Same WAMC interview. Clipped mid-sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.226Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1751,6 +1791,21 @@
       "found": 2,
       "at": "2026-12-22T20:49:47.074Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Richard Neal \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://neal.house.gov/?p=896 (twice)",
+        "not run: searches 2 and 3 (Jan 6 statement; interview/debate) — first search already surfaced the Jan 5 2021 interview"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

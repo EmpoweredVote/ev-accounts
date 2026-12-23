@@ -76,6 +76,7 @@ python3 -I scripts/stage5/run_state.py --profile $P --state xx --round <name> --
 python3 -I scripts/stage5/bill_table.py affected <table> <late bill ids…> --ids <ids file> --out <file>   # who a late bill moves
 python3 -I scripts/stage5/rule_impact.py check --stage5 <stage5> --changes <tsv> --sides <profile sides> --out <run.json> --log <log.tsv>   # before ANY rung change: reference/rule-impact.md
 python3 -I scripts/stage5/rule_impact.py unsupported --stage5 <stage5> --sides <profile sides>   # after the re-code, and before a topic opens: placements left with no support
+python3 -I scripts/stage5/two_chambers.py --findings data/source-store/findings   # after votes are loaded, and before summaries: a person in both chambers on one day holds a namesake's votes. Remove those votes, add a data-error row, and check the member id map for two LegiScan ids matched by name
 ```
 
 ## One-person cases never stop a run
@@ -102,7 +103,8 @@ python3 -I scripts/stage5/run_recipe.py <batch> [--from N] [--to 12]
 
 Stops at an agent or hand step (exit 10, with the `--from` to resume). Then the desk runs `desk.py write --profile $P
 --state xx --auto` (check, write, verify, read back, approve); exit 4 is a held batch on the list.
-Last, `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key>`: exit 1 means section 7b
+Last, `npx tsx --env-file=.env scripts/stage5/check-explained.ts --topic <key> --codes <stage5>/codes`: `DIFFERS` is a
+recode that was never saved, or a row with no code file. `MISSING ... doesnt-fit` means section 7b
 (position summaries) is still owed for people whose evidence fits no rung (STAGE5.md step 16). A topic's first write: STAGE5.md "A topic's first write".
 
 ## Checks and commit

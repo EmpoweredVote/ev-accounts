@@ -101,6 +101,21 @@
       "found": 0,
       "at": "2026-12-22T20:41:43.414Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Aisha Wahab \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Aisha Wahab January 6 2021 electoral votes OR \"2020 election\" statement senator",
+        "note: interview/debate search not run separately; nothing about her surfaced in either search"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

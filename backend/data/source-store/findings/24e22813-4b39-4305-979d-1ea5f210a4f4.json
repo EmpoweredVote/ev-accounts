@@ -1016,6 +1016,113 @@
         "fetched_at": "2026-12-22T20:48:10.293Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8eda208431ba511be899325ce14f43b5b92ea63fd84b31a5eb057538e1f72cde",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-19",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2024-09-19): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "763378af6e9f0873295ab5ce24c5d13dec3bc1ffab5e97fa896ac2cdf5e09939",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-05",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2023-12-05): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "99d400166314ed740bc3cff39f852736c350d4a43981658935b5503bcd27a400",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/324",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-324-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-04-25",
+      "note": "co sponsor of US-HRES-324-2023 (cosponsor 2023-04-25): HRES 324 (118th Congress): Expressing support for the staff of this Nation's public, school, academic, and special libraries and the essential services they provide to our communities, recognizing the need for funding commensurate with the broad scope of social services and community supports provided by libraries, preserving the right of all citizens to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-324-2023.ih.htm",
+          "sha256": "7315c678b1749e6effe8875f951a18562b23d69a69cfc548d6b6cf16397d1252"
+        }
+      }
+    },
+    {
+      "id": "37461d6594681a562b69c09e4b58a28f8ff1c7ca61343f5e5101f0ccb06d76e5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/328",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-328-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-10",
+      "note": "co sponsor of US-HRES-328-2025 (cosponsor 2025-04-10): HRES 328 (119th Congress): Expressing support for the staff of public, school, academic, and special libraries in the United States and the essential services those libraries provide to communities, recognizing the need for funding commensurate with the broad scope of social service and community supports provided by libraries, preserving the right of all citizens of the United States to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-328-2025.ih.htm",
+          "sha256": "3ccfaf635abe8f8ebb0ede347a3ac458ae08bbac4a0701654f0cefd2218dd7ed"
+        }
+      }
     }
   ],
   "searches": [
@@ -1051,6 +1158,23 @@
       "found": 4,
       "at": "2026-12-22T20:48:10.293Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Casar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Greg Casar January 6 2021 electoral votes statement objection",
+        "search: Greg Casar \"2020 election\" interview OR debate",
+        "search: Casar Austin council 2021 Jan. 6 Capitol Trump election statement",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (not a member then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

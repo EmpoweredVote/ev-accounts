@@ -1216,6 +1216,26 @@
           "sha256": "acf39ba341bc32eedcac91ad9bb30398403fd713977aca209b816cf6db30944f"
         }
       }
+    },
+    {
+      "id": "69a69e0c10f25bb26c72904eed57fde0b1fb41e8c42cfc64fcabd6a7204951df",
+      "kind": "own-words",
+      "url": "https://www.kjrh.com/news/local-news/brecheen-gives-views-on-data-centers-smelter-election-denial-in-mcalester",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Brecheen's last question from a member of the audience before heading to his next town hall in Holdenville was whether he believed Joe Biden won the 2020 Presidential Election.\"I think the election was rigged to benefit Democrats. No doubt in my mind,\" Brecheen said to those in attendance.",
+      "note": "Brecheen's answer at an Aug. 27 McAlester town hall when asked if Biden won 2020; KJRH-TV report. Year is not shown on the page, inferred as 2026. He was not in Congress on Jan 6, 2021, so no objection vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.255Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1268,6 +1288,23 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Brecheen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Josh Brecheen January 6 2021 electoral votes statement objection",
+        "search: Josh Brecheen Biden 2020 election legitimate OR stolen OR won",
+        "search: Josh Brecheen \"2020 election\" interview OR debate",
+        "opened: https://www.kjrh.com/news/local-news/brecheen-gives-views-on-data-centers-smelter-election-denial-in-mcalester"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.255Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

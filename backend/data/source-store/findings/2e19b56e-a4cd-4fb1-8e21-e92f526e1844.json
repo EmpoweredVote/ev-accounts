@@ -21,6 +21,26 @@
         "fetched_at": "2026-12-22T20:39:56.857Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7c979fffdf32920a5cc9bad7561a1d72708de85b83abd5495adc9f0d19c56267",
+      "kind": "own-words",
+      "url": "https://justthenews.com/government/congress/vought-maintains-2020-election-was-rigged-senate-confirmation-questionnaire",
+      "date": "2025-01-28",
+      "date_precision": "day",
+      "passage": "Holiday Gift Guide Donate Marketplace Subscribe Log in Breadcrumb Home Government Congress Vought maintains that 2020 election was 'rigged' in Senate confirmation questionnaire Vought, who was believed to be a major player in the controversial \"Project 2025\" blueprint, wrote \"I believe that the 2020 election was rigged.”",
+      "note": "His written answer to Sen. Whitehouse's question in the Senate Budget Committee confirmation questionnaire, as quoted by Just The News. No reason given in the quoted text. Official questionnaire itself not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -75,6 +95,21 @@
       "found": 1,
       "at": "2026-12-22T20:39:56.857Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Russell Vought \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://justthenews.com/government/congress/vought-maintains-2020-election-was-rigged-senate-confirmation-questionnaire",
+        "not run: other searches; own answer found; official questionnaire PDF not opened"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

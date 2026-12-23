@@ -360,6 +360,24 @@
       "found": 7,
       "at": "2026-12-22T20:46:50.044Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John E. Sununu \"2020 election\" Biden won OR stolen OR fraud (results were about Chris Sununu, a different person)",
+        "search: John E. Sununu 2020 election interview OR debate Trump won OR lost legitimate",
+        "search: \"John E. Sununu\" former senator Biden won election Trump 2020 said",
+        "search: John E. Sununu 2026 Senate campaign asked whether Trump won 2020 election",
+        "opened: https://www.yahoo.com/news/articles/mulling-senate-run-john-e-090006709.html (no statement on the 2020 result)",
+        "A search summary said he called Trump's 2020 claims 'completely inappropriate'; I did not open that source, so it is not saved. Nothing saved: namesake risk with Chris Sununu."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.236Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

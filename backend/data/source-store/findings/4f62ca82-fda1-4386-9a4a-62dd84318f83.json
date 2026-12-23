@@ -1017,7 +1017,105 @@
           "sha256": "5dcc97c01c110ad1683445f0dd3d7a712883f9367e6ecf84ec9426d33289ee02"
         }
       }
+    },
+    {
+      "id": "373618113a9ba400419df1cf9adf4c377b8df910d169e9f2fab71794b0810be6",
+      "kind": "own-words",
+      "url": "https://www.lee.senate.gov/public/index.cfm/2020/12/sen-lee-notes-electoral-college-certification",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "Concerns regarding fraud and irregularities in this election remain active in multiple states, and those concerns need to be addressed by Congress and state and local officials throughout the country.",
+      "note": "Lee's own press release (senate.gov) the day electors voted; it also says Joe Biden will become president on January 20, 2021 absent new information. Quote assembled from consecutive lines of the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71e9e778ddea38430ebaa7d66c1c9f01bc72edb277debc8078891d6538306dbc",
+      "kind": "own-words",
+      "url": "https://www.lee.senate.gov/2021/1/sen-lee-speaks-on-counting-electoral-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Our job is to open and then count.",
+      "note": "Floor speech on Jan 6, 2021 (senate.gov). He argued Congress has no authority over presidential elections ('There is no corresponding authority with respect to presidential elections.') and that concerns belong with the states. He voted to count the votes (no objection vote found in the pages opened).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3697583961abab83e95fc108bef2035eb9ac863f041f7748e891d6554046e92c",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50420986/how-fact-checkers-and-sen-mike-lee-differ-on-new-film-about-2020-election",
+      "date": "2022-06-09",
+      "date_precision": "day",
+      "passage": "Lee told the Deseret News in April that the texts don't signal advocacy for overturning the results in favor of the former president and that he wasn't doing the Trump administration's bidding in exploring those ideas.The senator voted to certify the 2020 presidential election.\"President Biden is the President of the United States. He was elected.",
+      "note": "C-SPAN Washington Journal remarks reported by KSL. Same article quotes him on the film: 'I did see the movie '2000 Mules,' and that movie does raise significant questions about what might have happened in that election.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0e3f76c8e2d515bb844d16f531135a7605afad70b906dc1187d84ebe0818bff9",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50420986/how-fact-checkers-and-sen-mike-lee-differ-on-new-film-about-2020-election",
+      "date": "2022-06-09",
+      "date_precision": "day",
+      "passage": "The documentary, according to the Times, is based on arguments that fall apart under scrutiny.\"I did see the movie '2000 Mules,' and that movie does raise significant questions about what might have happened in that election.",
+      "note": "Same C-SPAN appearance, reported by KSL; quote copied from the KSL page's rendering.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Lee \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Lee January 6 2021 statement objection electors vote reason Senate floor",
+        "opened: https://www.lee.senate.gov/public/index.cfm/2020/12/sen-lee-notes-electoral-college-certification",
+        "opened: https://www.lee.senate.gov/2021/1/sen-lee-speaks-on-counting-electoral-votes",
+        "opened: https://www.ksl.com/article/50420986/how-fact-checkers-and-sen-mike-lee-differ-on-new-film-about-2020-election"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

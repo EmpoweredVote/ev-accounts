@@ -510,6 +510,32 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "ea2ce081ba8fc05486780fd903edcdc6369a380313724547f0f92866c907d6f1",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7661",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7661-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-02-24",
+      "note": "co sponsor of US-HR-7661-2026 (cosponsor 2026-02-24): HR 7661 (119th Congress): Stop the Sexualization of Children Act.",
+      "subjects": [
+        "no money from the main school-aid law for books or programs with sexual content or on transgender topics"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-7661-2025.introduced.txt",
+          "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
+        }
+      }
     }
   ],
   "searches": [
@@ -541,6 +567,23 @@
       "found": 0,
       "at": "2026-10-22T21:44:48.230Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Marlin Stutzman January 6 2021 electoral votes statement objection (nothing about him)",
+        "search: Marlin Stutzman \"2020 election\" Biden OR fraud OR stolen OR objected electoral (nothing)",
+        "search: Stutzman Facebook statement electoral college objection January 2021 (nothing)",
+        "search: Stutzman 2024 Indiana 3rd district candidate Biden 2020 election (results only)",
+        "no pages opened with his statements; he was out of Congress in Jan 2021"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.223Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -951,6 +951,46 @@
           "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
         }
       }
+    },
+    {
+      "id": "8bb0274550335b5d9adfaf2eced893ceeb3e567db3fba83ece6276d83fc12707",
+      "kind": "own-words",
+      "url": "https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+      "date": "2022-07-15",
+      "date_precision": "day",
+      "passage": "However, when something of such magnitude that we had of the 2020 election happens, we've got to fully investigate.",
+      "note": "Alford in a candidate interview published by ABC17 News (Missouri). Calls for investigation of the 2020 election; does not say who won. Another line from the same page: \"We're going to investigate the 2020 election.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ef1e9ee5992d81d6f956771ba080d7b0afbfa703b57134a2101a39b9af6d9d52",
+      "kind": "own-words",
+      "url": "https://www.aol.com/always-fight-mark-alford-controversial-110000563.html",
+      "date": "2022-11-02",
+      "date_precision": "day",
+      "passage": "Schmitt, the Republican Senate nominee, supported a baseless lawsuit that sought to block Biden's victory.In his response to The Star's 2022 voter guide questionnaire, Alford did not specifically answer when asked if he believed the 2020 election was secure and that Joe Biden was the legitimate president.\"Both parties have denied election results over the years,\" he wrote.",
+      "note": "Alford's written answer to The Kansas City Star 2022 voter guide (via AOL). The article says he did not directly answer whether the 2020 election was secure and Biden legitimate: a non-answer. Page also has him writing \"I don't support violence in any way.\" The 'has promoted claims' line is the reporters', not his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -976,6 +1016,26 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Alford \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Alford \"2020 election\" interview OR debate",
+        "search: Mark Alford Kansas City Star 2020 election secure Biden legitimate written answer",
+        "search: Alford Missouri congress Biden legitimate stolen rigged Kansas City Star voter guide",
+        "opened: https://www.aol.com/always-fight-mark-alford-controversial-110000563.html",
+        "opened: https://abc17news.com/news/2022/07/15/fourth-district-candidate-interviews-mark-alford/",
+        "opened: https://www.yahoo.com/news/town-hall-missouri-congressman-tells-194318456.html (nothing on 2020)",
+        "blocked: https://abc17news.com/video/2022/10/28/interview-with-fourth-congressional-district-candidate-mark-alford/ (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

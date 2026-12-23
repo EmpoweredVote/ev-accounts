@@ -566,6 +566,24 @@
       "found": 1,
       "at": "2026-12-22T20:42:06.583Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jon Ossoff \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jon Ossoff January 6 2021 electoral votes statement certification Biden president-elect",
+        "search: Ossoff statement 2020 election senate.gov Trump lies Georgia election audited",
+        "search: Ossoff \"Biden won\" OR \"Trump lost\" Georgia election 2020 interview Senate",
+        "opened: https://www.thedailybeast.com/dem-star-eviscerates-sore-loser-trump-ahead-of-primetime-speech/ (July 2026, Daily Beast; the page text did not contain Ossoff's own words on the 2020 result, so nothing saved)",
+        "Search leads not opened: CBS and Amanpour interviews from late 2020 (a snippet says he called Trump 'in denial' of losing). Saved nothing, because snippets are not sources."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

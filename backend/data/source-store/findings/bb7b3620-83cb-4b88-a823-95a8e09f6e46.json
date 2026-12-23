@@ -1375,7 +1375,54 @@
           "sha256": "2769544c95bf7d3c9c9b37430424e00976202f1cc463c5226d43910231ddf9ab"
         }
       }
+    },
+    {
+      "id": "ed2f727e859908cf9f7410b9c3bdb5e902b99282d1ce3e8115d77884da8318be",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-03",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-03): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jake Ellzey \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jake Ellzey January 6 2021 electoral votes statement objection",
+        "search: Jake Ellzey 2021 runoff debate Trump election irregularities",
+        "search: Jake Ellzey says Biden legitimately won 2020 election interview",
+        "opened: https://insurrectionindex.org/records/person/jake-ellzey (password-gated, no content; advocacy group page, lead only)",
+        "opened: https://www.texastribune.org/2021/07/21/jake-ellzey-susan-wright-texas-congressional-6/ (no statement by Ellzey on 2020 election)",
+        "opened: https://www.texastribune.org/2022/01/06/texas-congress-ted-cruz-2020-election-jan-6 (does not mention Ellzey)",
+        "Not in Congress on Jan 6 2021 (took office July 2021), so no objection vote exists."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

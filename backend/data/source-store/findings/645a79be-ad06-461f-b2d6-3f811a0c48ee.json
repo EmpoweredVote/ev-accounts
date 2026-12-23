@@ -580,6 +580,88 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "35611ad2db9a75b23d8f41ec98daca6c89c7e83f4c383ed42bd179615a88815a",
+      "kind": "own-words",
+      "url": "https://www.newstribune.com/news/2026/jun/19/after-years-of-refusing-to-answer-kiley-says/",
+      "date": "2026-06-19",
+      "date_precision": "day",
+      "passage": "\"I said at the time, have always said, that absolutely Biden was the winner.",
+      "note": "Sacramento Bee story (Mathew Miranda) reprinted by the Jefferson City News Tribune, June 19, 2026, quoting Kiley on NewsNation. He says Biden won. The story says he had earlier avoided the question.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e9c2d77dc2429a5439cc6843eec5ab1a20fdcb3173ece4cf5141ebda3ca1cd6a",
+      "kind": "own-words",
+      "url": "https://www.newstribune.com/news/2026/jun/19/after-years-of-refusing-to-answer-kiley-says/",
+      "date": "2021-08",
+      "date_precision": "month",
+      "passage": "\"I don't delve into national politics,\" Kiley said.",
+      "note": "Earlier answer, as reported in the same story: his reply to the LA Times editorial board in August 2021 when asked if the 2020 election was stolen or rigged. A non-answer, per the reporter's account.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7b3e8103b6a04b36f4209be472da900fc11dc23368137c7b604f7e45b0b4474d",
+      "kind": "own-words",
+      "url": "https://www.newstribune.com/news/2026/jun/19/after-years-of-refusing-to-answer-kiley-says/",
+      "date": "2022-03",
+      "date_precision": "month",
+      "passage": "\"I don't think it does us any good to be litigating past battles,\" Kiley told The Bee.",
+      "note": "Told the Sacramento Bee in March 2022, as quoted in the same story. A refusal to say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8abede7b3bc8a376394a53b2482182d7ae4f7cd826adddaeef175581f5b12aed",
+      "kind": "record",
+      "url": "https://www.capradio.org/177228",
+      "date": "2022-05-31",
+      "date_precision": "day",
+      "passage": "When asked if President Joe Biden \"was legitimately elected president in 2020,\" both Kiley and Scott Jones would not answer yes.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: CapRadio (co-host of the May 31, 2022 debate) reports the moderators' question; says Kiley did not answer yes. His own answer is not quoted on that pa",
+      "note": "CapRadio (co-host of the May 31, 2022 debate) reports the moderators' question; says Kiley did not answer yes. His own answer is not quoted on that page. A refusal to answer, per the reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -635,6 +717,36 @@
       "found": 0,
       "at": "2026-12-03T00:31:45.191Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kevin Kiley \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kevin Kiley January 6 2021 electoral votes statement objection (he was a state Assemblyman then; no House vote found)",
+        "search: Kevin Kiley \"2020 election\" interview OR debate",
+        "search: Kiley 'I don't delve into' LA Times recall 2021",
+        "search: Kiley says Biden legitimately won 2020 election Sacramento Bee",
+        "search: Kiley NewsNation Cuomo 2020 election completely false",
+        "opened: https://www.capradio.org/177228",
+        "opened: https://calmatters.org/politics/2021/08/newsom-recall-candidates-kevin-kiley-interview/ (nothing on 2020)",
+        "opened: https://dccc.org/fact-check-kevin-kiley-is-trying-to-rewrite-his-election-denying-record/ (lead only, not cited)",
+        "opened: https://en.wikipedia.org/wiki/Kevin_Kiley_(politician) (lead only, not cited)",
+        "opened: https://www.newstribune.com/news/2026/jun/19/after-years-of-refusing-to-answer-kiley-says/",
+        "blocked: https://www.latimes.com/california/story/2021-08-21/politics-california-recall-gop-candidates-what-to-know (fetch refused)",
+        "blocked (403): https://www.pressreader.com/usa/los-angeles-times/20201121/281492163863506",
+        "404: https://www.kcra.com/article/40154206",
+        "arcamax page returned a different article",
+        "search: Kevin Kiley Biden legitimately won 2020",
+        "search: Kiley 'Biden was the winner' Sacramento Bee",
+        "opened: https://www.arcamax.com/politics/politicalnews/s-4231884 (page was a headline list, no Kiley text)"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

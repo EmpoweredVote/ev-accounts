@@ -1665,7 +1665,122 @@
           "sha256": "cc364a8dfb00aa840f5fdd4f3b4132e25ec78b2ade4020a5821e34505c942536"
         }
       }
+    },
+    {
+      "id": "959b5ec3be4b4653ba7c0ccc4b39909f337038decd5d18bf5bef22d7ca5bb59e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-22",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-04-22): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "763378af6e9f0873295ab5ce24c5d13dec3bc1ffab5e97fa896ac2cdf5e09939",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-12-05",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2023-12-05): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "310fa0a7a4a893fc54e06de285e12d194cf6e8d29dac40aff0367b48b1e43af4",
+      "kind": "own-words",
+      "url": "https://sarajacobs.house.gov/news/press-releases/statement-from-congresswoman-sara-jacobs-on-the-attack-on-the-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "So let us be unyieldingly clear: Joe Biden and Kamala Harris won the election on November 3 and will be sworn in as President and Vice President on January 20.",
+      "note": "Jacobs's own press release on January 6 2021, from her House site. She says Biden and Harris won. This is the first part of a longer sentence. No objection vote found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "18f413ceabd08f66f5127715a7fe49d48631366ed09333690e35a005b1b7f5a9",
+      "kind": "own-words",
+      "url": "https://sarajacobs.house.gov/news/press-releases/remarks-from-congresswoman-jacobs-on-impeachment-vote",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "A violent mob threatened our lives in this chamber, and almost succeeded, incited by the President of the United States, who broadcast lies about the outcome of the election.",
+      "note": "Jacobs' floor remarks on impeachment, published on her House site. This is a clipped phrase from a longer sentence, so it is a partial quote. It calls the President's statements about the outcome lies. It does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sara Jacobs 2020 election Biden won OR stolen OR fraud",
+        "search: Sara Jacobs January 6 2021 electoral votes statement objection",
+        "search: Sara Jacobs 2020 election interview OR debate",
+        "opened: https://sarajacobs.house.gov/news/press-releases/statement-from-congresswoman-sara-jacobs-on-the-attack-on-the-capitol",
+        "search: Sara Jacobs 2020 election Biden won fair statement electoral college certification",
+        "search: Sara Jacobs January 6 2021 statement Capitol electoral Biden free and fair",
+        "opened: https://sarajacobs.house.gov/news/press-releases/statement-from-congresswoman-jacobs-on-the-inauguration-of-president-joe-biden-and-vice-president-kamala-harris (no clear words on the result)",
+        "opened: https://sarajacobs.house.gov/news/press-releases/remarks-from-congresswoman-jacobs-on-anniversary-of-january-6 (nothing on the result)",
+        "opened: https://sarajacobs.house.gov/news/press-releases/remarks-from-congresswoman-jacobs-on-impeachment-vote"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

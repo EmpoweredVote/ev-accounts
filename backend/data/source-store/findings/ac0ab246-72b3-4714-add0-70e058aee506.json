@@ -560,6 +560,23 @@
       "found": 1,
       "at": "2026-12-22T20:44:47.136Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Wesley Bell \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Wesley Bell January 6 2021 electoral votes statement",
+        "search: Wesley Bell St. Louis County prosecutor 2020 election Trump Biden won statement",
+        "search: Wesley Bell congress 2024 Cori Bush debate OR interview Trump 2020 election",
+        "search: Wesley Bell Trump 2020 election OR election denier OR certify St. Louis Public Radio"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

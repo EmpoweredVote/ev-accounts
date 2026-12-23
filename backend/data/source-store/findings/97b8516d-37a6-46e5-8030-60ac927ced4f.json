@@ -1570,7 +1570,186 @@
           "sha256": "feb5f5d00291dd62148e8402b66d7024427a7398dc763096d240de2ff3bdb535"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "8f889e60be1f70b542cb0ffd9c405b8c3209f6d8f667142fe8071b3ac3768001",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-12-07",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-12-07): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "7b05131c6b8067ca520334a67f6cc16a583d4a203ee3261e474c65570fb318fd",
+      "kind": "own-words",
+      "url": "https://calvert.house.gov/media/press-releases/rep-calvert-statement-2020-presidential-election",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "I will certainly respect that outcome.\"",
+      "note": "His own House press release of November 19, 2020. Same release says 'Overall, I believe the election was fair, but any time you change the rules while an election is underway' (sentence continues beyond the copied part).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a9c60652f4df8511d79995468f5c42ed1fd2a40fada6e4b47cf984076ccee1de",
+      "kind": "record",
+      "url": "https://calvert.house.gov/media/press-releases/rep-calvert-statement-counting-electoral-college-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "In a state where the margin of victory was .3%, it is imperative that we have confidence in the vote tabulation.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: His House press release, January 7, 2021, explaining why he objected to counting electoral votes (Arizona and Pennsylvania). The release gives his rea",
+      "note": "His House press release, January 7, 2021, explaining why he objected to counting electoral votes (Arizona and Pennsylvania). The release gives his reasons: investigation of alleged fraud or irregularities, and rule changes by courts or officials rather than state legislatures.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0c2fa87f1e428555d216b7023374414ab2999b98a915e920145b7f2489e84154",
+      "kind": "own-words",
+      "url": "https://calvert.house.gov/media/press-releases/rep-calvert-statement-counting-electoral-college-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Boockvar) to this matter remains pending before the United States Supreme Court.I believe we need a thorough investigation of those instances of alleged voter fraud or irregularities.",
+      "note": "Same release. He objected but acknowledged a new President on January 20th.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c0f131861276b4565e077ffa8af138dbe8ea6c26f980bfd313b89a983f138565",
+      "kind": "record",
+      "url": "https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/",
+      "date": "2024-10-24",
+      "date_precision": "day",
+      "passage": "Calvert’s campaign did not say why his position has shifted from four years ago.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: CalMatters reporter's line, not his own words: used only as a lead. It reports that he committed to certifying the 2024 result after objecting in 2021",
+      "note": "CalMatters reporter's line, not his own words: used only as a lead. It reports that he committed to certifying the 2024 result after objecting in 2021. No original statement of his was opened for 2024.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ken Calvert \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ken Calvert January 6 2021 electoral votes statement objection",
+        "search: Ken Calvert \"2020 election\" interview OR debate",
+        "opened: https://calvert.house.gov/media/press-releases/rep-calvert-statement-2020-presidential-election",
+        "opened: https://calvert.house.gov/media/press-releases/rep-calvert-statement-counting-electoral-college-votes",
+        "opened: https://patch.com/california/lakeelsinore-wildomar/gop-rep-calvert-explains-why-he-rejected-az-pa-election-results",
+        "opened: https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

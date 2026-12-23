@@ -1270,7 +1270,150 @@
           "sha256": "4fe8ad68171e30fd5950390cce100838bfb1327849d467637b15af0702084a81"
         }
       }
+    },
+    {
+      "id": "255334c86396cb76d710f2e61079ef85a263179d8de252bee453ee9988110635",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan 6 2021, first objection vote. Joyce (OH) voted Nay. His reason is in his statement below. Published by the Clerk of the Hou",
+      "note": "House Clerk roll call, Jan 6 2021, first objection vote. Joyce (OH) voted Nay. His reason is in his statement below. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "585816eca5c209b39762522e750bab99a99a1fe894ab6a8ec05b89854cff7ae1",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan 7 2021, second objection vote. Joyce (OH) is listed as Not Voting. Published by the Clerk of the House.",
+      "note": "House Clerk roll call, Jan 7 2021, second objection vote. Joyce (OH) is listed as Not Voting. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "23d00d500e3ad227571fd0b31f9d6d148db94cc44eeaf411d6836e238d67e05e",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/posts/joyce-issues-statement-on-jan-6th-joint-session-of-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Therefore, I will abide by that oath today by certifying Ohio’s electoral votes when they are counted for President Trump and respecting the will of the people in each of the other 49 states by not objecting when their electoral votes are counted.",
+      "note": "Joyce's own Jan 6 2021 statement, published by his House office. He says he will not object to the other 49 states' votes. The quote is the end of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7b727ea1b188b22eab96ddf5ee1a69b586e74f13b741b6a6509744d6e4bf62d8",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/posts/joyce-issues-statement-on-jan-6th-joint-session-of-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Unfortunately, my support for those efforts does not change the fact that over the last two months, not a single state recount changed its results and no court – including those of Republican judges appointed by the President – determined it had been presented with any evidence to sustain any of the dozens of lawsuits alleging widespread fraud.",
+      "note": "Joyce's own words, same statement. He says no recount changed the results and no court found evidence of widespread fraud. The quote is part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ca5b2511fe92b5975eb1ce239ee1c29682b83fd544fc2beaa26cdd83f0ea63f",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/posts/joyce-issues-statement-on-jan-6th-joint-session-of-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“The states, not Congress, were entrusted with our elections.",
+      "note": "The reason Joyce gives for not objecting: states, not Congress, run elections. In the same statement he also said Congress should look at election integrity. Same page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ab50093a45903e37ed65eff1738051a5f03743cf595fa058b813061c5819674",
+      "kind": "own-words",
+      "url": "https://joyce.house.gov/posts/joyce-issues-statement-on-electoral-college-vote",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "While Ohio’s 18 electoral votes went to President Trump, when votes from all 50 states were compiled, Joe Biden was certified as President-elect with 306 votes.",
+      "note": "Joyce's statement on the Dec 14 2020 Electoral College vote. It states the certification and does not say whether the election was fair. In the same statement he said he was glad President Trump could use his legal right to address reports of irregularities. Published by his House office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dave Joyce \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://joyce.house.gov/posts/joyce-issues-statement-on-jan-6th-joint-session-of-congress (three times)",
+        "opened: https://joyce.house.gov/posts/joyce-issues-statement-on-electoral-college-vote",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: searches 2 and 3 for Joyce beyond the first; search 1 results were specific to his official statements. Pages with John Joyce (PA) were excluded as a different person"
+      ],
+      "found": 6,
+      "at": "2026-12-22T23:50:45.253Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

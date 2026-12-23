@@ -795,6 +795,46 @@
         "fetched_at": "2026-12-22T20:41:20.796Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b25fdc62c283e775f83d79ffee6878afe3c57d4771b5d64f833f21b3d9ce29df",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=66870",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Despite this unpatriotic attempt to silence the voices of Arizona voters, democracy prevailed.",
+      "note": "Kelly's statement on the first anniversary of January 6, on his Senate site. It refers to the objection to Arizona's electors. His January 6 2021 statement was blocked (403).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "536b4467ae5aaa8ef2788cf1f724e54d514d10a63478ed3c65d16d2aa8b9ecc4",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=84994",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "An insurrection aimed at overturning a free and fair election.",
+      "note": "Kelly's Senate floor speech on the fifth anniversary, on his Senate site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -845,6 +885,24 @@
       "found": 4,
       "at": "2026-12-22T20:41:20.796Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Kelly senator January 6 2021 certify electoral votes statement",
+        "blocked: https://kelly.senate.gov/?p=63217 (403)",
+        "opened: https://www.kelly.senate.gov/?p=84994",
+        "opened: https://www.kelly.senate.gov/?p=66870",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS18-2.htm (first 100000 characters; no Kelly text seen)",
+        "not run: separate 2020 election Biden won search and interview/debate search"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

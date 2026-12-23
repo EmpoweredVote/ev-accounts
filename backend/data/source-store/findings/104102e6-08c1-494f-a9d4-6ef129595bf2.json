@@ -268,6 +268,106 @@
         "fetched_at": "2026-12-22T20:39:18.079Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "383a99ae46a03bc230b0ca4c8e0f43100d1c3b05396dd4861f71c5663d61213a",
+      "kind": "own-words",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-the-presidential-election-0",
+      "date": "2020-12-02",
+      "date_precision": "day",
+      "passage": "If we are right about the fraud, Joe Biden can't be President.",
+      "note": "Trump, 'Remarks on the Presidential Election', Dec 2 2020, published by the American Presidency Project (UCSB). He says the election was fraudulent and that the outcome would change if the fraud claims are right.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7c9461b7ae4bf93a0c062eeb88d6720d21814d183cef97fa435b8e6bae6d634c",
+      "kind": "own-words",
+      "url": "https://www.presidency.ucsb.edu/documents/remarks-the-presidential-election-0",
+      "date": "2020-12-02",
+      "date_precision": "day",
+      "passage": "It is statistically impossible that the person, me, that led the charge lost.",
+      "note": "Same Dec 2 2020 remarks (UCSB). He says the result is not credible.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "35f543a8737e839a3bf6e30fa02d2ef18d8572e435753e7e0a4b1045a7eaac7a",
+      "kind": "own-words",
+      "url": "https://presidency.ucsb.edu/node/347328",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "A new administration will be inaugurated on January 20th.",
+      "note": "Trump videotaped remarks recorded Jan 7 2021 after the Capitol attack and certification, published by UCSB. He accepts the transition.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "025bbfb0d33339281f446a111aa8260287ce3166480638f4d626602ba4bf2054",
+      "kind": "own-words",
+      "url": "https://presidency.ucsb.edu/node/347328",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "My campaign vigorously pursued every legal avenue to contest the election results.",
+      "note": "Same Jan 7 2021 remarks (UCSB). He says he contested the results; he gives the aim as integrity of the vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "96dbc21f8d4bf9b04f131fde88d8cfacb3b9da088845883aff38b7dcfb924cdc",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/news/white-house/3864462/trump-pressures-doj-investigate-2020-election/",
+      "date": "2025-10-26",
+      "date_precision": "day",
+      "passage": "The 2020 Presidential Election, being Rigged and Stolen, is a far bigger SCANDAL.",
+      "note": "Trump Truth Social post of Oct 26 2025, quoted by the Washington Examiner. He still says the 2020 election was rigged and stolen.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -328,6 +428,27 @@
       "found": 5,
       "at": "2026-12-22T20:39:18.079Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Donald Trump\" \"2020 election\" won OR stolen OR fraud statement",
+        "search: Trump says 2020 election rigged Truth Social 2026",
+        "search: Trump video message January 7 2021 new administration inaugurated",
+        "opened: https://www.presidency.ucsb.edu/documents/remarks-the-presidential-election-0",
+        "opened: https://presidency.ucsb.edu/node/347328",
+        "opened: https://www.mprnews.org/story/2026/07/16/president-donald-trump-talks-elections-primetime-at-the-white-house (no 2020 quote)",
+        "opened: https://www.washingtonexaminer.com/news/white-house/3864462/trump-pressures-doj-investigate-2020-election/",
+        "opened: https://www.nbcnews.com/politics/justice-department/trump-posts-social-media-calling-special-prosecutor-investigate-2020-e-rcna214099 (no usable 2020 sentence)",
+        "blocked/timeout: https://www.npr.org/2024/10/02/nx-s1-5135984/vp-debate-vance-walz-trump-2020-election (not needed for Trump)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

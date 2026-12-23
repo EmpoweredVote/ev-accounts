@@ -2711,6 +2711,99 @@
           "sha256": "7c4bdaaeb787fca0b51f89ebde00765501fb0210de1987a427a0a68f78501917"
         }
       }
+    },
+    {
+      "id": "9dceb4257a772ac1a36a2a86a95f7749ac456b9eef27262cb449e04f37bf23c2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/6592",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6592-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-04-29",
+      "note": "co sponsor of US-HR-6592-2023 (cosponsor 2024-04-29): HR 6592 (118th Congress): Fight Book Bans Act.",
+      "subjects": [
+        "pays school districts for the cost of defending a decision to keep a book"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:14:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6592-2023.introduced.txt",
+          "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
+        }
+      }
+    },
+    {
+      "id": "8c0ceb4ab9ddf97851ff186277dd6f03940be97394614474f004d2c4d2fb21a2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1212",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1212-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-23",
+      "note": "co sponsor of US-HRES-1212-2026 (cosponsor 2026-04-23): HRES 1212 (119th Congress): Expressing support for the staff of public, school, academic, and special libraries in the United States and the essential services those libraries provide to communities, recognizing the need for funding commensurate with the broad scope of social service and community supports provided by libraries, preserving the right of all citizens of the United States to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1212-2025.ih.htm",
+          "sha256": "b9be41f6a981fded9e7d0e3520fc5889b91e127513ae21d0ae0454220e9a530f"
+        }
+      }
+    },
+    {
+      "id": "cb788bce4b8468ac6fa259b754ac56e896dfc8410e1a2d903d9e9ffa521b4bca",
+      "kind": "own-words",
+      "url": "https://cohen.house.gov/media-center/press-releases/congressman-cohen-s-statement-today-s-lawless-invasion-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "He has continually pushed the false idea that the election he lost by seven million votes was ‘stolen' from him.",
+      "note": "Cohen's own press release on January 6, 2021. It also says he planned to vote that evening to certify the Electoral College votes. Published by his House office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b16306ce1615335de6212a2bbb3575264d123681ff679860601f598dee223aa7",
+      "kind": "own-words",
+      "url": "https://cohen.house.gov/media-center/press-releases/congressman-cohen-responds-trump-speech-obsessing-about-2020-election",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "Tourism Information Trump's Executive Orders Home Media Press Releases Congressman Cohen Responds to Trump Speech Obsessing about the 2020 Election Image July 16, 2026 Press Release WASHINGTON – Congressman Steve Cohen (TN-9) watched President Trump’s prime time East Room speech to the nation tonight and made the following statement:“Donald Trump is obsessed with the 2020 election that dozens and dozens of audits and court rulings established he lost.",
+      "note": "Cohen's own press release on his House site, dated July 16, 2026 as shown on the page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2751,6 +2844,21 @@
       "found": 0,
       "at": "2026-10-27T20:37:29.926Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steve Cohen 2020 election Biden won electoral votes January 6 statement",
+        "opened: https://cohen.house.gov/media-center/press-releases/congressman-cohen-s-statement-today-s-lawless-invasion-us-capitol",
+        "opened: https://cohen.house.gov/media-center/press-releases/congressman-cohen-responds-trump-speech-obsessing-about-2020-election"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.260Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

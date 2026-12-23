@@ -622,6 +622,26 @@
         "fetched_at": "2026-12-22T20:45:17.102Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0479a30c9c159527172bb0733426a5a7f23b866166969045a8a88dbdbc664c46",
+      "kind": "own-words",
+      "url": "https://www.rules.senate.gov/news/majority-news/ranking-member-klobuchar-statement-on-some-republicans-refusal-to-accept-election-results",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "“Joe Biden will be inaugurated on January 20th, and no publicity stunt will change that.",
+      "note": "Her statement as ranking member, published by the Senate Rules Committee. The page also has the sentence 'Joe Biden won.' She called the planned objections undemocratic.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -654,6 +674,21 @@
       "found": 4,
       "at": "2026-12-22T20:45:17.102Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Amy Klobuchar January 6 2021 electoral votes statement objection Senate floor 2020 election",
+        "opened: https://www.rules.senate.gov/news/majority-news/ranking-member-klobuchar-statement-on-some-republicans-refusal-to-accept-election-results",
+        "not run: the other two required searches"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.229Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

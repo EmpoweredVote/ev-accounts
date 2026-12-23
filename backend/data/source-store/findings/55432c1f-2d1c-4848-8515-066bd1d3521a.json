@@ -1689,6 +1689,162 @@
           "sha256": "080bb7a2bfe0adae90c18bd15201c40a0fcb3c64253e057a4b1409faf7805539"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "b94fd975b027a240c24563ac4873fc208cf1262d304f7706ebbc05c1347244d3",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-statement-amicus-brief-regarding-2020-election",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "\"There have been several reports of election irregularities in Michigan and across the country.",
+      "note": "His press release on signing the amicus brief supporting the State of Texas Supreme Court case. Gives his reason as election integrity and reports of irregularities. Published on his House site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a36a24731b42a326c89b0a0e6f7c6c648c9c0e915400536e0148be35a01ce68e",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-statement-electoral-college-results",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "I will uphold that oath and accept the electoral results sent to Congress by the states of our republic",
+      "note": "His statement the day before the count: he will accept the electoral results sent by the states. The page also says he has strong concerns about what happened in November (mail-in voting changes, voter ID laws); it does not say Biden won or the election was unfair. Published on his House site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cd65c2efaa9fa069051d814e235976c6b35b5c709c863ed65f52d2317865e2aa",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, January 6, 2021 count: he is recorded Nay on agreeing to an objection to electoral votes; also Nay on roll011.xml. Reason is in",
+      "note": "House Clerk roll call, January 6, 2021 count: he is recorded Nay on agreeing to an objection to electoral votes; also Nay on roll011.xml. Reason is in his January 5 statement above.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ce1eacefceac880142b2f3313bca491a17cd0886fb4bd378f3e3e8e0c6377b77",
+      "kind": "own-words",
+      "url": "https://moolenaar.house.gov/media-center/press-releases/moolenaar-statement-president-joe-bidens-inauguration",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "Today, Congressman John Moolenaar attended the inauguration of President Joe Biden, the 46th President of the United States.\"It was an honor to attend the 59th presidential inauguration today and I am thankful to the men and women of law enforcement and the military who helped ensure this was a safe event,\" said Moolenaar.",
+      "note": "Words that only call Joe Biden the president; no mention of the election result or fairness. Published on his House site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1712,6 +1868,27 @@
       "found": 6,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Moolenaar January 6 2021 electoral votes statement objection",
+        "search: Moolenaar 2020 election interview OR debate Biden won OR stolen OR fraud",
+        "opened: https://moolenaar.house.gov/media-center/press-releases/moolenaar-statement-electoral-college-results",
+        "opened: https://moolenaar.house.gov/media-center/press-releases/moolenaar-statement-amicus-brief-regarding-2020-election",
+        "opened: https://moolenaar.house.gov/media-center/press-releases/moolenaar-statement-president-joe-bidens-inauguration",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not found: any interview, debate or later statement on who won",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.228Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

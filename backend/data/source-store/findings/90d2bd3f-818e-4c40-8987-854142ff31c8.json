@@ -153,6 +153,66 @@
         "fetched_at": "2026-12-22T20:39:57.377Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ba538bf00e361fd4629334d5068c5fb54d1f2859b10bd6669c7215c0e76fadd9",
+      "kind": "own-words",
+      "url": "https://www.mediamatters.org/pete-hegseth/fox-host-it-premature-declare-joe-biden-president-elect",
+      "date": "2020-11-22",
+      "date_precision": "day",
+      "passage": "And it is premature to declare that Joe Biden is the president-elect.",
+      "note": "Said on Fox & Friends Weekend, 22 Nov 2020, as shown on a Media Matters page (the group's transcript of his broadcast words). Words only about whether to call Biden president-elect; a single sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5a30249331ea585063e5b9e8f50b48df068c3dfa111031e9f809486f2b0ef3c8",
+      "kind": "own-words",
+      "url": "https://radio.foxnews.com/2020/11/16/pete-hegseth-so-much-in-this-election-stinks-to-high-heaven",
+      "date": "2020-11-16",
+      "date_precision": "day",
+      "passage": "You can drive a truck through these election results and future election results, which is bad for all of us.",
+      "note": "Fox News Radio page (Jimmy Failla Show), date taken from the page address; page showed no date. Hegseth on the fairness of the election process, mail-in ballots.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a722f3932a1adcf44344a503ca4ca0f648f6f0fe0e9e2e5d0e9e8fe8c22a5327",
+      "kind": "own-words",
+      "url": "https://www.mediamatters.org/fox-news/watch-fox-host-pete-hegseths-pathetic-bumbling-response-when-asked-if-donald-trump-lost",
+      "date": "2021-07-13",
+      "date_precision": "day",
+      "passage": "HEGSETH: I think I'm answering the questions. I'm not -- don't really feel any obligation to answer anything for you.",
+      "note": "REFUSAL record: on Fox News Primetime 13 Jul 2021 he was repeatedly asked to say Trump lost 2020 and did not answer. Transcript on Media Matters page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.206Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -208,6 +268,27 @@
       "found": 3,
       "at": "2026-12-22T20:39:57.377Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pete Hegseth \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pete Hegseth confirmation hearing 2020 election Biden legitimately won answer",
+        "search: Pete Hegseth Fox \"Trump lost\" OR \"Biden won\" 2020 Talarico transcript",
+        "opened: https://radio.foxnews.com/2020/11/16/pete-hegseth-so-much-in-this-election-stinks-to-high-heaven",
+        "blocked: https://www.mediaite.com/media/tv/pete-hegseth-says-its-premature-to-declare-biden-the-president-elect-after-fox-news-calls-him-the-president-elect/ (403)",
+        "opened: https://www.mediamatters.org/pete-hegseth/fox-host-it-premature-declare-joe-biden-president-elect",
+        "opened: https://thedailybeast.com/texas-democrat-james-talarico-confronts-fox-news-host-pete-hegseth-on-trump-2020-lies (no Hegseth words on page)",
+        "opened: https://www.mediamatters.org/fox-news/watch-fox-host-pete-hegseths-pathetic-bumbling-response-when-asked-if-donald-trump-lost",
+        "not searched: the January 6 2021 statement search (he was not in Congress); no Congressional Record entry found"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

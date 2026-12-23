@@ -1157,6 +1157,32 @@
           "sha256": "ba1bfa72be0ac7c7d4014ae5bca1aead924e9e8fbee41ca9c28d9d2ac9330a1d"
         }
       }
+    },
+    {
+      "id": "17b1d4e56cb138092ca915e50e71c371a693cbe62ca956950fbc359592b5eb8e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-01",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-01): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
     }
   ],
   "searches": [
@@ -1191,6 +1217,22 @@
       "found": 4,
       "at": "2026-12-22T19:25:31.654Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Ezell \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Ezell Mississippi congressman January 6 2021 electoral votes statement",
+        "search: Mike Ezell Jackson County sheriff 2022 congressional candidate 2020 election interview",
+        "opened: https://ivoterguide.com/candidate/59784/race/11108/election/889"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

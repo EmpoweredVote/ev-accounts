@@ -1644,6 +1644,48 @@
           "sha256": "36cc8f0d9f5bdc4873df16e622d53913e1320e5ca83f6d0d5b0be25d307133a1"
         }
       }
+    },
+    {
+      "id": "0a791f8a21fa3978db69259cedba2792292c1062eea0c126f02acc2ad8590ef4",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House roll call 10, January 6, 2021 (failed 121-303). Page lists Meeks as Nay. Published by the Clerk of the House. The page does not state the object",
+      "note": "House roll call 10, January 6, 2021 (failed 121-303). Page lists Meeks as Nay. Published by the Clerk of the House. The page does not state the objection's subject (believed to be Arizona) and no reason from Meeks was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b00ddb7d6ceab4841225d7ab5d4d3586b44f46ea00c6642019d1fcffa53c9288",
+      "kind": "own-words",
+      "url": "https://www.queensdems.com/news/chairman-meeks-democratic-leaders-hold-rally-to-demand-votes-be-counted",
+      "date": "2020-11-05",
+      "date_precision": "day",
+      "passage": "“We’ve known well in advance that the results of this election will take time as we count every ballot, including the ones that have been mailed in.",
+      "note": "Meeks at a Queens rally on vote counting, as published by Queens party. It does not say who won; only that all votes must be counted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1678,6 +1720,25 @@
       "found": 0,
       "at": "2026-12-22T20:50:56.622Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gregory Meeks \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Gregory Meeks January 6 2021 electoral votes statement objection Arizona Pennsylvania",
+        "search: Gregory Meeks \"2020 election\" interview OR floor remarks Trump lost OR legitimately Biden",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://www.queensdems.com/news/chairman-meeks-democratic-leaders-hold-rally-to-demand-votes-be-counted",
+        "opened: https://meeks.house.gov/media/press-releases/rep-gregory-w-meeks-statement-president-joseph-r-biden-jr (nothing on 2020 result)",
+        "note: no reason given by him for the January 6 vote was found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

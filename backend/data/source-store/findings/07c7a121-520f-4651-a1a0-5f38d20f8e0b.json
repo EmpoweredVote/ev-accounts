@@ -706,6 +706,86 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "a54c4d9047ee4bc6b61c5339d141e0ade1ec2ef2362b3846620d8f430b95001c",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/2022-07-07/just-answers-alaskas-us-house-candidates-on-the-election-of-president-biden",
+      "date": "2022-07-07",
+      "date_precision": "day",
+      "passage": "We need more information from various investigations of the voting processes used in that election.”Nick Begich III (R): “Unfortunately, Biden is the President.",
+      "note": "Begich's written answer to Alaska Public Media's candidate question whether Biden won 2020 fair and square. He added a 'crisis of confidence' and a call for more transparency. Only says Biden is president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d229d64b7af5cb7fc2e17394cfe467350cc0e6cbb9b86d614a2b8389a0ea2d9e",
+      "kind": "own-words",
+      "url": "https://www.dermotcole.com/reportingfromalaska/2022/7/7/begich-ducks-questions-about-trumps-election-lies-while-palin-falls-in-line",
+      "date": "2022-07-07",
+      "date_precision": "day",
+      "passage": "It’s clear that we have a crisis of confidence in our election system and there needs to be more transparency",
+      "note": "Same 2022 candidate answer as quoted on Dermot Cole's blog (a writer's site).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a82975218bb85af47ae6aec8e79658c8976c870ba31774dfb65e9cf744cfe52",
+      "kind": "own-words",
+      "url": "https://www.dermotcole.com/reportingfromalaska/2022/7/7/begich-ducks-questions-about-trumps-election-lies-while-palin-falls-in-line",
+      "date": "2021-10",
+      "date_precision": "month",
+      "passage": "Last October, according to the Associated Press, Begich refused to say whether he believes Trump’s lies.“The election was adjudicated through a constitutional process, and we have the result that we have,” Begich said at the start of his campaign.Eight months later, Begich remains unable to answer the simple question with a direct reply.",
+      "note": "Cole's page quotes an Associated Press report from the start of Begich's campaign (Oct 2021). The AP original was not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4de29b13df86655de51f76fd75e6cfb8a1b96a425bb1c6ec4c44e401e8181d92",
+      "kind": "own-words",
+      "url": "https://www.juneauempire.com/news/debate-peltola-declines-to-endorse-harris-begich-questions-2020-election-legitimacy",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "“He was elected president. The techniques that were used in order to get him elected, I don’t think they’re legitimate,” Begich said.",
+      "note": "Begich in a televised debate on whether Biden legitimately won. Juneau Empire (Alaska Beacon copy) report. He also cited last-minute election changes under the COVID emergency.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -738,6 +818,24 @@
       "found": 3,
       "at": "2026-10-22T22:06:59.727Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nicholas Begich \"2020 election\" Biden won OR stolen OR fraud",
+        "blocked: https://alaskabeacon.com/2024/10/10/peltola-declines-to-endorse-harris-begich-questions-2020-election-legitimacy/ (403)",
+        "opened: https://www.juneauempire.com/news/debate-peltola-declines-to-endorse-harris-begich-questions-2020-election-legitimacy",
+        "opened: https://alaskapublic.org/news/2022-07-07/just-answers-alaskas-us-house-candidates-on-the-election-of-president-biden",
+        "opened: https://www.dermotcole.com/reportingfromalaska/2022/7/7/begich-ducks-questions-about-trumps-election-lies-while-palin-falls-in-line",
+        "no January 2021 statement sought (not in Congress then); only the first search group run for him"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

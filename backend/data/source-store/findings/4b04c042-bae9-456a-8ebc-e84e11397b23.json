@@ -1541,7 +1541,116 @@
           "sha256": "5aa712dfd42149f486169c2e3fb745369945e9e3da86ed50fd3d062e75c56b3f"
         }
       }
+    },
+    {
+      "id": "f16f52ed9a0b71fc5237e13b434f845674b9a60d950ccd36bb6a640bb6d8f08d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-19",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-19): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "6dcf9672be4da668b628be0bce9146746a5264d5d32efc44272c8f5744922e10",
+      "kind": "own-words",
+      "url": "https://sanangelolive.com/node/55666",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "“The American people expect and deserve free and fair elections, and any reported fraudulent activities surrounding the 2020 presidential election should be thoroughly investigated,” the letter states.",
+      "note": "San Angelo LIVE! report on a letter Pfluger signed with other incoming members asking for an investigation. The letter lists absentee ballot signatures, missing memory cards and limits on observers. It does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e926a922f43f3e67b15015f0d23ce19894d00c38758bf96391d0753b5053386",
+      "kind": "own-words",
+      "url": "https://sanangelolive.com/node/56665",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "\"I will be supporting an election challenge in the U.S. House of Representatives.",
+      "note": "Pfluger statement as quoted by San Angelo LIVE! before the vote. He also says 'For our democracy to function everyone must trust in it, and millions of Americans right now do not,'. Later, the same outlet reported he voted to object to Arizona and Pennsylvania electors and framed it as a constitutional duty. That later report is a paraphrase, so it is not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "567d3d15d7595d017e536e4b450d5c02200ae528b3f114ee6d9862d86dfb08e8",
+      "kind": "record",
+      "url": "https://vanduyne.house.gov/2021/1/van-duyne-leads-texas-freshmen-sending-election-integrity-letter-texas",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“While there are several uncertainties surrounding the 2020 election, one thing is for certain: irregularities and unconstitutional power grabs have led millions of Americans – including many Texans – to question both the integrity and the outcome of the presidential election,” they wrote.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Partial text of a joint letter to Texas Attorney General Ken Paxton signed by Pfluger with Reps. Van Duyne, Jackson, Fallon and Gonzales, posted on Va",
+      "note": "Partial text of a joint letter to Texas Attorney General Ken Paxton signed by Pfluger with Reps. Van Duyne, Jackson, Fallon and Gonzales, posted on Van Duyne's official site. The page tool would not return the full sentence; the letter says irregularities and unconstitutional power grabs led millions to question the integrity and outcome. It does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.260Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: August Pfluger January 6 2021 electoral votes objection statement reason",
+        "search: August Pfluger 2020 election interview OR debate",
+        "opened: https://sanangelolive.com/node/56908 (news report, no direct quotes)",
+        "opened: https://sanangelolive.com/node/56665",
+        "opened: https://sanangelolive.com/node/55666",
+        "search: August Pfluger 2020 election Biden won fair statement",
+        "opened: https://sanangelolive.com/node/56908 (no direct quotes from him on the point)",
+        "opened: https://vanduyne.house.gov/2021/1/van-duyne-leads-texas-freshmen-sending-election-integrity-letter-texas"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.260Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

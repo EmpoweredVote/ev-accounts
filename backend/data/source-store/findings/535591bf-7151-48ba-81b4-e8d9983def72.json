@@ -1167,6 +1167,46 @@
           "sha256": "d76c77419821fd86f1ed0cf746d68fa046e83608ff6facef3e07f71b2f8c5c33"
         }
       }
+    },
+    {
+      "id": "379af3b0cb58a54ccead8aa0fbe5016e075372ba8e7d88b72128fbc9171201c3",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2021/01/08/trail-mix-senate-floor-speech-was-classic-bennet",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Go out there and tell them the truth, which is that every single member of this Senate knows this election wasn’t stolen.”",
+      "note": "Bennet's Senate floor speech on January 6, 2021, arguing against Sen. Cruz's objection to Arizona's electors; quoted by Colorado Politics (the 2021-01-08 column). Published date of the column is January 8; the speech was January 6.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "49ad0341b43313dc612affcbd0841b2718e2742b41d49791e5f841da3d3b6b3c",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2021/01/07/sen-michael-bennet-denounces-attack-on-us-capitol-attempt-to-overturn-presidential-election-ef76276e-5099-11eb-ac12-c70a6d1af860/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“And by the way, the fact that 37% or 39% of Americans think there’s evidence of fraud does not mean there is fraud,” Bennet said.",
+      "note": "Same floor speech, as quoted by Colorado Politics on January 7, 2021. He ended by urging colleagues to reject the objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1193,6 +1233,22 @@
       "found": 7,
       "at": "2026-12-03T00:46:29.254Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Bennet January 6 2021 electoral votes statement",
+        "opened: https://www.coloradopolitics.com/2021/01/07/sen-michael-bennet-denounces-attack-on-us-capitol-attempt-to-overturn-presidential-election-ef76276e-5099-11eb-ac12-c70a6d1af860/",
+        "opened: https://www.coloradopolitics.com/2021/01/08/trail-mix-senate-floor-speech-was-classic-bennet",
+        "search: Hickenlooper query results also covered Bennet"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

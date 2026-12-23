@@ -635,6 +635,24 @@
       "found": 3,
       "at": "2026-12-22T22:03:55.574Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Haridopolos \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Haridopolos January 6 2021 electoral votes statement objection",
+        "search: Mike Haridopolos \"2020 election\" interview OR debate",
+        "search: Haridopolos Brevard clerk 2020 election Biden President-elect OR election integrity statement",
+        "page opened: https://clickorlando.com/news/local/2022/01/06/do-florida-congress-members-still-object-to-certifying-election-results-on-jan-6 (does not mention him)",
+        "not in Congress in Jan 2021; no statement on the 2020 result found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

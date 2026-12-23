@@ -823,6 +823,26 @@
       "found": 3,
       "at": "2026-12-22T22:00:01.514Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Kean Jr. \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tom Kean Jr. January 6 2021 electoral votes statement objection Pennsylvania Arizona",
+        "search: Thomas Kean Jr. Malinowski debate 2020 election result",
+        "search: Tom Kean Jr. Biden legitimately OR won the election",
+        "opened: https://newjerseyglobe.com/congress/kean-campaign-pledges-to-fight-stolen-election-starts-raising-money-for-legal-defense-fund/ (only his campaign manager's pre-election words, 2020-11-02; not saved)",
+        "opened: https://newjerseyglobe.com/congress/malinowski-on-the-attack-at-7th-district-debate-kean-focuses-on-inflation-pelosi/ (2022-10-16 debate; only a reporter's summary that Kean called Biden the rightful winner, no Kean quote; not saved)",
+        "opened: https://www.cbsnews.com/amp/newyork/news/democrat-tom-malinowski-republic-tom-kean-jr-square-off-in-heated-debate-in-n-j-7th-congressional-district-race (nothing on topic)",
+        "opened: https://newjerseyglobe.com/congress/malinowski-kean-fight-over-trump-pelosi-health-care-in-hard-hitting-debate/ (Sept 2020 pre-election debate; nothing on topic)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.238Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

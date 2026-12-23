@@ -96,6 +96,39 @@ class T(unittest.TestCase):
         for k in (('2021',), ('',), ('', 'https://x.gov/Bill/2021/6001'), ('2020', 'https://x.gov/Bill/2021/6001')):
             with self.assertRaisesRegex(bt.Refusal, 'which session'): go(*k)
 
+    def test_a_pdf_and_a_web_page_of_one_version_are_one_text(self):
+        V = 'https://lis.virginia.gov/cgi-bin/legp604.exe?221+ful+'; W = 'http://lawfilesext.leg.wa.gov/Biennium/2023-24/'; X = 'capitol.texas.gov/tlodocs/88R/billtext/'; M = 'legis/bills/getPDF.asp?paper=HP0644&snum=131&item='
+        for a, b in ((V + 'SB275+hil', V + 'SB275+pdf'), (W + 'Pdf/Bills/1609.pdf', W + 'Htm/Bills/1609.htm'), ('https://' + X + 'html/HB03832E.htm', 'http://' + X + 'pdf/HB03832E.PDF'),
+                     ('https://legislature.maine.gov/' + M + '1', 'https://www.mainelegislature.org/' + M + '1')): self.assertEqual(bt.one_text(a), bt.one_text(b))
+        for a, b in ((V + 'SB275+hil', V + 'SB275S1+pdf'), (W + 'Pdf/Bills/1609.pdf', W + 'Htm/Bills/1609-S.htm'), ('https://' + X + 'html/HB03832E.htm', 'https://' + X + 'pdf/HB03832F.pdf'),
+                     ('https://legislature.maine.gov/' + M + '1', 'https://www.mainelegislature.org/' + M + '2'), (W + 'a/1609.htm', W + 'b/1609.htm')): self.assertNotEqual(bt.one_text(a), bt.one_text(b))
+        self.plant(cand('/lib')); bt.get(self.s, self.ID); n = len(H.hits); c = cand('/lib'); c['texts'][0].update(state_link=BASE + '/lib.pdf', date='2020-01-01'); self.plant(c)
+        self.assertEqual(bt.get(self.s, self.ID)[1], 'held'); self.assertEqual(len(H.hits), n)
+
+    def test_one_page_for_every_version_is_not_one_text(self):   # California: the introduced text was given for the chaptered one
+        U = 'https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180SB221'
+        def d(name, date, url=U): return {'version_name': name, 'version_date': date, 'source_url': url}
+        def t(name, date, url=U): return {'type': name, 'date': date, 'state_link': url}
+        intro = d('Introduced', '2017-02-02')
+        self.assertIs(bt.held([intro], t('Introduced', '2017-02-02'), None), intro)
+        for x in (t('Chaptered', '2018-09-04'), t('Amended', '2017-02-02'), t('Introduced', '2017-03-03'), t('Chaptered', '2018-09-04', U + '#94CHP')): self.assertIsNone(bt.held([intro], x, None), x)
+        am = d('Amended', '2018-05-17', U + '#96AMD'); self.assertIs(bt.held([intro, am], t('Amended', '', U + '#96AMD'), None), am); self.assertIsNone(bt.held([am], t('Amended', '', U + '#95AMD'), None))
+        p = U.replace('billTextClient', 'billPdf') + '&version=20170SB22199INT'; self.assertTrue(bt.held([d('Introduced', '', p)], t('Introduced', '', p), None))
+        I = 'https://iga.in.gov/legislative/2023/bills/senate/158/'; self.assertIsNone(bt.held([d('Enrolled', '2023-04-05', I + '#5.ENRH')], t('Introduced', '2023-01-09', I), None))
+        self.assertEqual(bt.version_url(U, 'Comm Sub', '2018-01-02'), U + '#Comm-Sub-2018-01-02'); self.assertEqual(bt.version_url(U + '#94CHP', 'x', ''), U + '#94CHP'); self.assertEqual(bt.version_url('https://x.gov/a', 'x', ''), 'https://x.gov/a')
+
+    def test_an_older_california_version_is_never_fetched_as_that_version(self):
+        U = 'https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB13'; c = {**cand(None), 'state': 'CA'}
+        c['texts'] = [{'type': n, 'date': x, 'state_link': U, 'doc_id': i} for i, (n, x) in enumerate((('Introduced', '2023-01-02'), ('Chaptered', '2023-06-01')))]
+        self.s._t('candidates', save={'CA-SB-13': [c]}); n = len(bt.REQUESTS)
+        with self.assertRaisesRegex(bt.Stop, 'shows only the newest version'): bt.get(self.s, 'CA-SB-13-2023', version='Introduced')
+        self.assertEqual(len(bt.REQUESTS), n)
+
+    def test_two_names_for_one_address_are_said_out_loud(self):
+        a = 'https://x.gov/HB5337H.pdf'; x = {'version_name': 'Introduced', 'version_date': None, 'source_url': a}
+        self.assertIn('we hold it as "Introduced"', bt.held([x], {'type': 'Comm Sub', 'date': '', 'state_link': a}, None)['_note'])
+        y = {'version_name': '1st Engrossment', 'version_date': None, 'source_url': a}; self.assertNotIn('_note', bt.held([y], {'type': 'Engrossed', 'date': '', 'state_link': a}, None))
+
     def test_a_kentucky_draft_needs_its_listed_address(self):
         c = {'state': 'KY', 'kind': 'HB', 'number': '108', 'start': 2017, 'end': 2017, 'special': '', 'title': 'AN ACT relating to firearms, including ammunition', 'title2': None}
         u = 'https://apps.legislature.ky.gov/recorddocuments/bill/17RS/HB108/bill.pdf'; t = 'UNOFFICIAL COPY 17 RS BR 816 1 AN ACT relating to firearms, including ammunition. SECTION 1.' + FILL

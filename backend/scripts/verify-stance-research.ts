@@ -96,7 +96,8 @@ import {
   type PoliticianNames,
   type VerifiedRow,
 } from '../src/lib/researchVerifier.js';
-import { createVerificationFetchSession, htmlToText } from '../src/lib/verificationFetch.js';
+import { createVerificationFetchSession, fetchRawHtml, htmlToText } from '../src/lib/verificationFetch.js';
+import { createHeadingCheck } from '../src/lib/headingAttribution.js';
 import { createRevisorAuthorCheck } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
 import { loadHumanSavedCopies } from './lib/humanSavedCopies.js';
@@ -567,8 +568,14 @@ const { pushable, needsReResearch } = await verifyEvidence({
   ownSiteUrls,
   // Minnesota Revisor author lists: attribution by the member link (ruling 2026-11-19).
   memberLinkCheck: createRevisorAuthorCheck(),
+  // Questionnaires and interviews that name the person once, in a heading or a speaker label.
+  headingCheck: createHeadingCheck(async (url) => (await fetchRawHtml(url)).html),
   officialRecords,
 });
+
+for (const row of [...pushable, ...needsReResearch]) for (const src of row.verifiedSources) for (const sn of src.snippets) {
+  if (sn.attributedBy) console.log(`  NAMED BY HEADING (${sn.attributedBy})  ${row.stance.full_name}  ${src.url}`);
+}
 
 const failedUrls = (row: VerifiedRow) => row.failedSources.map((s) => s.url);
 

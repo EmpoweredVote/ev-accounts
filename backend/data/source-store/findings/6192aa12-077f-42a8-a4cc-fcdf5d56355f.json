@@ -892,6 +892,80 @@
         "fetched_at": "2026-12-22T20:42:40.167Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5af0231737477579dec0aeb3d8409785413130973a2a67f3a62452df19c19d17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-01-07",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2026-01-07): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "b4c64746582c2134fcedbf1a9389b5f002372a6ec455fb0559da346f42fe105d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/324",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-324-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-11-15",
+      "note": "co sponsor of US-HRES-324-2023 (cosponsor 2023-11-15): HRES 324 (118th Congress): Expressing support for the staff of this Nation's public, school, academic, and special libraries and the essential services they provide to our communities, recognizing the need for funding commensurate with the broad scope of social services and community supports provided by libraries, preserving the right of all citizens to freely access information and resources in their communities, supporting a strong union voice for library workers, and defending the civil rights of library staff.",
+      "subjects": [
+        "support for libraries and library staff",
+        "free access to information"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-324-2023.ih.htm",
+          "sha256": "7315c678b1749e6effe8875f951a18562b23d69a69cfc548d6b6cf16397d1252"
+        }
+      }
+    },
+    {
+      "id": "ede6535ce32f5c1e7a376cc2f5e22da2dbf5381923cbbd5c8cef34584f74ab2c",
+      "kind": "own-words",
+      "url": "https://budzinski.house.gov/posts/budzinski-statement-on-the-anniversary-of-the-january-6th-attack-on-the-u-s-capitol",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "“Two years ago, a violent mob attacked our nation’s capitol in an attempt to overthrow a free and fair election.",
+      "note": "From Budzinski's own House statement on the anniversary of January 6. She calls the election free and fair; it does not name Biden or the year.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -948,6 +1022,21 @@
       "found": 2,
       "at": "2026-12-22T20:42:40.167Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nikki Budzinski \"2020 election\" Biden won OR stolen OR fraud (nothing about her)",
+        "search: Nikki Budzinski January 6 anniversary OR \"election deniers\" OR \"Biden\" 2020 election statement",
+        "opened: https://budzinski.house.gov/posts/budzinski-statement-on-the-anniversary-of-the-january-6th-attack-on-the-u-s-capitol"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

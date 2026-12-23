@@ -147,6 +147,7 @@ paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, 
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
 (they are the early check); then the rest; then **local**; then candidates' remaining gaps.
+School board members: follow [reference/school-board-search.md](reference/school-board-search.md).
 
 ```bash
 npm run topic:stage5-find --prefix backend -- next --topic <key> --season draft --unit federal --size 20 --roster <abs>/stage5/roster.tsv --out <abs>/stage5/batches/federal-01.tsv
@@ -314,6 +315,12 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   motion or a citizens' petition. Take the final-passage roll call, not a news tally (Seattle CB 120369 in 2022:
   the news gave 7-2, an amendment vote; passage was 8-1). For a signature, pair the state's status page with a page
   that names the governor. If the official site refuses, stop there and say so in the entry.
+- **Which vote is the final one.** 🔴 In Colorado a chamber votes to accept the other chamber's changes (CONCUR), then
+  votes on the bill again (REPASS). REPASS is the final vote; opponents often vote Yes on CONCUR and No on REPASS
+  (HB19-1177: 43-20, then 38-25). `bill_merge.py` ranks them that way since 2026-12-22. Before that, 113 Colorado
+  gun-policy votes were on file as Yes for people who voted No. The two summary checks cannot catch this: they read
+  the same record. For a new state, read its list of motions for a passage vote that follows a concurrence, a
+  conference report or an adopted substitute.
 - **Linking votes.** A concurrence motion is not an amendment vote. On a same-day failed-then-passed roll call, take
   the later one. A cross-chamber sponsor fallback needs the printed first name to agree. Skip a vote taken before
   the topic's text existed.
@@ -845,6 +852,13 @@ Exit 1 lists who lacks an answer, an explanation or a source. A `doesnt-fit` per
 passage shows **nothing** on the profile. 🔴 **So section 7b is a required step for every `doesnt-fit` person**, not an
 extra: a topic is not finished before this exits 0. Nothing in the run order started 7b, so by 2026-12-22 only 144 of
 898 such people on gun-policy and 90 of 1,659 on voting-rights had been through it, though each had a reason on file.
+
+Add `--codes <stage5>/codes` after every write **and after every recode**. It compares the draft with the newest code
+files and names each person whose outcome or rung differs, or who is in the draft with no code file. 🔴 A recode that
+nobody writes leaves the old rung in the draft and nothing else notices: 16 gun-policy people were out of step on
+2026-12-22, some for five days. Do not compare by hand through the answer rows: a `doesnt-fit` person can have none,
+and a hand check that day missed 7 of the 16 that way. A mismatch is not proof that the code file is right: read why
+it changed before you write it.
 
 **A topic's first write, and any hand-made write package** (ranked-choice-voting, 2026-12-22: the rehearsal passed and
 the first real state still stopped four times):

@@ -1452,6 +1452,26 @@
         "fetched_at": "2026-12-22T20:50:32.860Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dd68f5c4889fcf3f98ac3c564c234f71414a5a3464729c52971a91e76d790ec2",
+      "kind": "own-words",
+      "url": "https://harder.house.gov/media/press-releases/harder-statement-inauguration-joe-biden-president",
+      "date": "2021-01-20",
+      "date_precision": "day",
+      "passage": "Biden.\"I want to Congratulate President Biden and Vice President Harris on their inauguration.",
+      "note": "His House press release after the inauguration. Only calls Biden the president; it does not say whether the election was fair. Nothing found on his Jan 6 vote or any statement on fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1517,6 +1537,22 @@
       "found": 5,
       "at": "2026-12-22T20:50:32.860Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Josh Harder January 6 2021 electoral votes statement objection",
+        "search: Josh Harder \"2020 election\" Biden won OR stolen OR fraud",
+        "(not run: the 'interview OR debate' search, for lack of time)",
+        "opened: https://harder.house.gov/media/press-releases/harder-statement-inauguration-joe-biden-president"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

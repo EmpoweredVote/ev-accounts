@@ -863,6 +863,21 @@
       "found": 4,
       "at": "2026-12-22T20:46:41.828Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Patrick Ryan \"2020 election\" Biden won OR stolen OR fraud Ulster County Executive",
+        "search: Pat Ryan congressman \"2020 election\" interview Trump lost OR \"big lie\" OR \"election denier\"",
+        "note: Pat Ryan was Ulster County Executive in Jan 2021 and entered Congress Sept 2022; no January 6 2021 vote. Search 2 (Jan 6 statement) not run separately; no pages about him on the 2020 result were opened."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.251Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

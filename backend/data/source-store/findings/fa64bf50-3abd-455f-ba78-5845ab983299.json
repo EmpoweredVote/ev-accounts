@@ -1959,7 +1959,196 @@
           "sha256": "d85659f6ea06ccb85b213c5964eba653c11603d78740fa067e23ebfd3105fe89"
         }
       }
+    },
+    {
+      "id": "15178ca9be259891ea8b17f3a16c786eece844bf684c8b26344a2e4425512767",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/2889",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2889-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-05-22",
+      "note": "co sponsor of US-HR-2889-2023 (cosponsor 2023-05-22): HR 2889 (118th Congress): Right to Read Act of 2023.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-2889-2023.introduced.txt",
+          "sha256": "4fda504f6ef0c89992993e04641bc3efc6626528a01a543ba7c31b8dff41a122"
+        }
+      }
+    },
+    {
+      "id": "0cdea110fb602d39e046214d5b68ae097c7cc8ef52ed539db0f452734e08e467",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6440-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-12-16",
+      "note": "co sponsor of US-HR-6440-2025 (cosponsor 2025-12-16): HR 6440 (119th Congress): Right to Read Act of 2025.",
+      "subjects": [
+        "school library holdings not decided to push one set of opinions",
+        "grants for school librarians"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6440-2025.introduced.txt",
+          "sha256": "688cf5283ffeec05aa867a6541ba5ded20fc37c94e6ae8eb9f3fea89ea623dd8"
+        }
+      }
+    },
+    {
+      "id": "69fcc0103e4ee85199fa0ee9e7e2fc3325b732c4810947501e4e85520ea0f90b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-01",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-01): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
+      "id": "25ece90f3ddbdf3dcf161e896b40a777ce04280215811b8e1c733d31b3b6c76d",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (objection to Arizona electors): DelBene recorded Nay, i.e. did not vote to object. Published by the House Clerk. The vote al",
+      "note": "House Clerk roll call 10 (objection to Arizona electors): DelBene recorded Nay, i.e. did not vote to object. Published by the House Clerk. The vote alone does not give her reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "67f6ef498b70ed15fc78069619ca80e5bae38c03cc6712d546693539cd618b25",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (objection to Pennsylvania electors): DelBene recorded Nay, i.e. did not vote to object.",
+      "note": "House Clerk roll call 11 (objection to Pennsylvania electors): DelBene recorded Nay, i.e. did not vote to object.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d67e5087e143cf48e3906f04628046b22926ae712b43fa454a16d84dfd79f5a2",
+      "kind": "own-words",
+      "url": "https://www.cascadepbs.org/politics/2021/01/rep-suzan-delbene-talks-capitol-attack-and-legislative-priorities",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "Just a trying, dark, disheartening time, but also one where we came together and make sure we did our duty, which was to certify the election results",
+      "note": "DelBene in a Cascade PBS (Crosscut) interview on Jan 6 day; speaks of certifying the results. Does not name the winner in the quoted words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0bb51b81f6cc64879249a1a718e694496394fefcab0bfe4ce5f7b0bea4d52da2",
+      "kind": "own-words",
+      "url": "https://newdemocratcoalition.house.gov/media-center/press-releases/new-democrat-coalition-chair-delbene-statement-on-the-anniversary-of-january-6th-attack-on-the-us-capitol",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Capitol in an attempt to subvert our democracy and forcefully overturn the results of the 2020 election.",
+      "note": "Fragment of DelBene's statement published by the New party Coalition on the first anniversary of Jan 6; refers to attempt to overturn the 2020 results. Only a clipped phrase was returned; weak.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Suzan DelBene \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Suzan DelBene January 6 2021 electoral votes statement",
+        "blocked: https://projects.propublica.org/represent/members/D000617-suzan-k-delbene/statements/116 (HTTP 403)",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://www.cascadepbs.org/politics/2021/01/rep-suzan-delbene-talks-capitol-attack-and-legislative-priorities",
+        "opened: https://newdemocratcoalition.house.gov/media-center/press-releases/new-democrat-coalition-chair-delbene-statement-on-the-anniversary-of-january-6th-attack-on-the-us-capitol",
+        "search: Suzan DelBene 2020 election free and fair Biden statement",
+        "search: DelBene January 6 2021 statement Congress certifies Biden election",
+        "opened: https://www.heraldnet.com/news/politicians-react-to-bidens-win-after-days-of-uncertainty/ - Nov 7 2020; only 'historic election with a historic outcome', does not say who won or fairness",
+        "opened: https://www.heraldnet.com/news/delegation-dems-call-for-trumps-ouster-under-25th-amendment - Jan 7 2021; about Capitol violence, nothing on the result"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

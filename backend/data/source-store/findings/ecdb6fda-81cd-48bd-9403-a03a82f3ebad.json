@@ -1699,7 +1699,72 @@
           "sha256": "cebe740ef3753656531647cd20abcb64c0acc8070cce9970006f7241f74ab52c"
         }
       }
+    },
+    {
+      "id": "07eeda4145549cb5eead70fccdedc392a37a267e3e1bf344e72f4e851a783ebc",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1603",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-1603-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-10-19",
+      "note": "co sponsor of US-HRES-1603-2026 (cosponsor 2026-10-19): HRES 1603 (119th Congress): Expressing concern about the growing problem of book banning and the proliferation of threats to freedom of expression in the United States.",
+      "subjects": [
+        "speaks against book bans",
+        "students free to read books with many viewpoints"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + govinfo bill text (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:15:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/res/US-HRES-1603-2025.ih.htm",
+          "sha256": "c69a630ffdeba727a6daeeb735ae7ea43e2c5cbf03dc7cde69f579994e627dfe"
+        }
+      }
+    },
+    {
+      "id": "c4dccf560b584204e4651f4e4a09b9d7c84cf517744e37aa83022ce5dc200c87",
+      "kind": "own-words",
+      "url": "https://schneider.house.gov/media/press-releases/schneider-statement-electoral-college-disruption-and-resolve-continue",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "continue the work to count the electoral votes, making Joe Biden our 46th President.",
+      "note": "Rep. Schneider's own press release on his office site, Jan 6 2021. Same statement says the Capitol was attacked by a mob that would deny a free and fair American election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brad Schneider \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brad Schneider \"2020 election\" interview OR debate",
+        "opened: https://schneider.house.gov/media/press-releases/schneider-statement-electoral-college-disruption-and-resolve-continue",
+        "opened: https://new.patch.com/illinois/across-il/electoral-college-count-how-ils-congressional-delegation-voted",
+        "blocked: https://clerk.house.gov/evs/2021/roll010 (503)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

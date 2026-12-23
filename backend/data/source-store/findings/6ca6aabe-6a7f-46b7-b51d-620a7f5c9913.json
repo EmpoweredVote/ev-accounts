@@ -741,5 +741,21 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Shelley Moore Capito January 6 2021 electoral votes statement objection",
+        "opened: https://www.capito.senate.gov/news/press-releases/capito-statement-on-upcoming-vote-to-certify-electoral-college",
+        "not run: separate '2020 election' Biden won/stolen search and interview/debate search"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

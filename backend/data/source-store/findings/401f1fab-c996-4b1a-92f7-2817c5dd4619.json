@@ -1479,7 +1479,141 @@
           "sha256": "156e93bcf2af2e3f4da10955b5577e43640473ac7fd5696e8c182bcf41044c74"
         }
       }
+    },
+    {
+      "id": "63f3854406a9d6a3b40caef7dade05b0279ee9cbe52ababd55aaf954bf055119",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/6056",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6056-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-11-23",
+      "note": "co sponsor of US-HR-6056-2021 (cosponsor 2021-11-23): HR 6056 (117th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T20:13:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/texts/US-HR-6056-2021.introduced.txt",
+          "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
+        }
+      }
+    },
+    {
+      "id": "b42174b53b747fe9c3e77e62f7e2045cb6ea9825953e136492ece7cb41db5990",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2022-05-16/the-nc-primary-and-the-big-lie-what-gop-candidates-are-saying-about-the-2020-election",
+      "date": "2020-12-11",
+      "date_precision": "day",
+      "passage": "Budd tweeted that \"millions of Americans do not have faith in the November election\" about a month after the November election.",
+      "note": "His tweet of Dec 11 2020 supporting the Texas lawsuit, as quoted by WFAE (published 2022-05-16).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.233Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68268039ffed48e8c6ec5de8f040f5b00e404230047fe3a2b1d2d52e41e4762a",
+      "kind": "record",
+      "url": "https://www.salisburypost.com/?p=491155",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "They opened the door for thousands of unverifiable ballots because they failed to guarantee the integrity of their votes, I cannot consent to accepting Pennsylvania’s electoral votes.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: His floor remarks objecting to Pennsylvania's electors, as printed by the Salisbury Post (published 2021-01-08). Reason he gave: Pennsylvania violated",
+      "note": "His floor remarks objecting to Pennsylvania's electors, as printed by the Salisbury Post (published 2021-01-08). Reason he gave: Pennsylvania violated its own and the U.S. Constitution; he said legislatures, not courts, set election rules.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.233Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "06d06aabccc3b5b4cf56105bd5b53faae1c2b2cf1444d1452b2f762890511f29",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2020-11-10/top-nc-republicans-arent-acknowledging-that-joe-biden-is-the-president-elect",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "And once that’s done, then we’ll move forward at that time.”Along with 37 other Republican House members, Bishop and Ted Budd from North Carolina’s 13th District signed a letter to Attorney General Bill Barr to make sure the election was \"fair.\"Budd Tweeted Monday that if “we can spend two years investigating Russian collusion conspiracy theories, we should be able to take time to count (votes).”Republican Thom Tillis won reelection to the Senate.",
+      "note": "Part of his tweet of Nov 9 2020 as quoted by WFAE; partial wording only. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.233Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.233Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ted Budd \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Ted Budd statement January 6 2021 objecting electoral votes Pennsylvania Arizona reason press release",
+        "opened: https://www.salisburypost.com/?p=491155",
+        "opened: https://www.salisburypost.com/?p=491185",
+        "opened: https://www.wfae.org/politics/2022-05-16/the-nc-primary-and-the-big-lie-what-gop-candidates-are-saying-about-the-2020-election",
+        "opened: https://www.wfae.org/politics/2020-11-10/top-nc-republicans-arent-acknowledging-that-joe-biden-is-the-president-elect",
+        "opened: https://cardinalpine.com/2024/01/05/how-7-north-carolina-republicans-helped-set-the-stage-for-jan-6/",
+        "opened: https://www.aol.com/news/ted-budd-refusal-answer-basic-000603406.html (404)",
+        "opened: https://www.yahoo.com/news/nc-members-congress-agree-donald-025942558.html (reports he did not respond; not saved)",
+        "Search reports mention a 2021 interview saying Biden won 'fair and square' and an April 2022 'tremendous constitutional concerns' remark; I did not open a page with his words, so neither is saved",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.233Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

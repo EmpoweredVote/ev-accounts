@@ -1814,6 +1814,94 @@
         "fetched_at": "2026-12-22T22:00:27.930Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3922fecbb4fb0647b419985487faf710762ad18b4a7c1e25703edbd45708c964",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-07",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-07): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
+    },
+    {
+      "id": "66138c204c490fa79494dbe101979cc3418ec0190e9a67e8012e3483b0729a16",
+      "kind": "record",
+      "url": "https://amodei.house.gov/news-releases/amodei-votes-uphold-arizonas-electoral-votes",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Accordingly, I am voting to support the Arizona Elector Certification Board.\"",
+      "act": "other",
+      "motion": "On the 2020 presidential result: His own House press release, Jan 6, 2021: vote against the Arizona objection. Reason given: state officials certified unanimously ('In this case, they",
+      "note": "His own House press release, Jan 6, 2021: vote against the Arizona objection. Reason given: state officials certified unanimously ('In this case, they agreed unanimously, to certify.'). He does not say who won or whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "26f384e28965720929fde04567122b397af5598e254896449d1f9e0093fc9cb4",
+      "kind": "own-words",
+      "url": "https://www.fernleyreporter.com/article/3031,no-voter-fraud-in-nevada-s-2nd-u-s-house-district-election-gop-rep-amodei-says",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "\"You have had some glitches here and there, but in terms of widespread fraud, I'm not seeing any of that.\"",
+      "note": "Amodei on Nevada Newsmakers, reported by The Fernley Reporter (Ray Hagar), Nov 12, 2020. He also said he did not think it improper 'to give the existing administration a chance to take a look'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8110f76e30c4d4d6e3103e28ee4be5b94d4c1594b34c15ae211de0d365142d2c",
+      "kind": "own-words",
+      "url": "https://www.kunr.org/politics-and-policy/2021-10-29/congressman-mark-amodei-talks-elections-public-lands-and-why-he-voted-against-the-jan-6-commission",
+      "date": "2021-10-29",
+      "date_precision": "day",
+      "passage": "And you know what, I'm not going to.I don't know what happened in Clark county, but quite frankly, I do know what you have to prove to do that.",
+      "note": "KUNR interview (Noah Glick), Oct 29, 2021, given when asked about calling the Nevada result a fraud; the page says he also said 'I'm just saying the perfect election, I don't think has existed in modern times.' Asked who is president, he answered 'Joe Biden' (only names the president; no statement on legitimacy). Quote is an excerpt without the question.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.240Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1844,6 +1932,34 @@
       "found": 4,
       "at": "2026-12-22T22:00:27.930Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Amodei \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Amodei January 6 2021 electoral votes statement objection",
+        "search: Mark Amodei \"2020 election\" interview OR debate",
+        "opened: https://amodei.house.gov/news-releases/amodei-votes-uphold-arizonas-electoral-votes",
+        "opened: https://www.fernleyreporter.com/article/3031,no-voter-fraud-in-nevada-s-2nd-u-s-house-district-election-gop-rep-amodei-says",
+        "opened: https://thenevadaindependent.com/article/indy-dc-download-amodei-nv-gop-electors-ploy-was-political-speech",
+        "opened: https://www.kunr.org/politics-and-policy/2021-10-29/congressman-mark-amodei-talks-elections-public-lands-and-why-he-voted-against-the-jan-6-commission",
+        "opened: https://thenevadaindependent.com/article/amodei-sympathetic-to-trump-election-tweet-but-does-not-believe-democrats-are-trying-to-steal-election",
+        "opened: https://www.pbs.org/newshour/politics/no-2-house-republican-refuses-to-say-election-wasnt-stolen (no Amodei quote on page)",
+        "blocked: https://nevadaappeal.com/news/2022/oct/07/amodei-krause-lwv-carson-agreement-city-deb-debate (HTTP 403; a search summary says he agreed in a 2022 debate that the 2020 election was fair, not confirmed from the page)",
+        "search: Mark Amodei Biden won 2020 election legitimate Texas v. Pennsylvania",
+        "search: Amodei Biden won 2020 election town hall Nevada Independent OR KUNR OR Nevada Current",
+        "search: Amodei Nevada Newsmakers 2020 election Biden fraud interview Biden president legitimate",
+        "opened: https://amodei.house.gov/e-newsletter/amodei-report-vote-uphold-arizona-electoral-votes (Jan 6, 2021 newsletter; says no winner declared, gives reasons for the Arizona vote)",
+        "opened: https://thenevadaindependent.com/article/on-the-record-congressional-incumbent-mark-amodei-on-elections-abortion-immigration-and-government-spending (April 2022; only a reporter's paraphrase that he said yes to whether Biden is the president, so not saved as his words)",
+        "opened: https://thenevadaindependent.com/article/indy-dc-download-amodei-nv-gop-electors-ploy-was-political-speech (nothing on who won)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.240Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

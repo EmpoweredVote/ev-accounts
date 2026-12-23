@@ -628,6 +628,32 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "cda977928e5dd44f2e303587f3888c75c0ace07787cfe6d76c46eac521a5c5d0",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/5",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-5-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-03-09",
+      "note": "co sponsor of US-HR-5-2023 (cosponsor 2023-03-09): HR 5 (118th Congress): Parents Bill of Rights Act.",
+      "subjects": [
+        "schools give parents a list of library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "api.congress.gov (sponsors, dates) + shared bill-text store (education-library-books Stage 5 federal)",
+        "fetched_at": "2026-12-22T23:19:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/us/read/intro/US-HR-5-2023.introduced.txt",
+          "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
+        }
+      }
     }
   ],
   "searches": [
@@ -653,6 +679,23 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Zachary Nunn \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Zach Nunn \"2020 election\" Biden legitimately elected OR stolen debate Iowa",
+        "search: Zach Nunn January 6 2021 Iowa state senator electoral college Biden statement",
+        "search: Nunn Axne debate 2022 \"2020\" election Biden won legitimately",
+        "note: results had no Nunn statement on the 2020 result; no page opened for him; search budget not used up"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

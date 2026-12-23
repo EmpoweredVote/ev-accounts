@@ -513,6 +513,26 @@
         "fetched_at": "2026-12-22T20:45:58.098Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "01a6731bf520143ec03f64fed02a0c90c907b37d2b27c6a16df919bd9b31ffbf",
+      "kind": "own-words",
+      "url": "https://indepthnh.org/?p=4352687",
+      "date": "2024-10-31",
+      "date_precision": "day",
+      "passage": "Goodlander said these are not legitimate questions, they are conspiracy theories that have been debunked and are dangerous to democracy.",
+      "note": "Goodlander in the Oct. 31, 2024 NH-02 debate, answering a question on whether the 2020 election was fair; InDepthNH (Paula Tracy). The page presents the line as her statement but the reporter's wording may be a paraphrase. A second line reads 'anyone with that doubt about who won has no business serving in Congress.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.236Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -567,6 +587,25 @@
       "found": 3,
       "at": "2026-12-22T20:45:58.098Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maggie Goodlander \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Maggie Goodlander Congress January 6 2021 election denial Biden legitimately won",
+        "search: Maggie Goodlander campaign 2024 Trump 2020 election stolen OR lost interview debate",
+        "search: Goodlander Lily Tang Williams debate 2020 election fair and secure WMUR",
+        "blocked: https://aol.com/2nd-cd-debate-big-differences-035900872.html (404)",
+        "opened: https://indepthnh.org/?p=4352687",
+        "not in Congress on Jan. 6, 2021"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.236Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

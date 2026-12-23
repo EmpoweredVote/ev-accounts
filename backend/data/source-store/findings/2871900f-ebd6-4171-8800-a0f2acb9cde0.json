@@ -334,6 +334,24 @@
       "found": 1,
       "at": "2026-12-22T20:42:53.160Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: James Moylan Guam \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Moylan Guam delegate \"2020 election\" interview OR debate Biden",
+        "search: James Moylan January 6 2021 electoral votes statement objection",
+        "search: Moylan Guam delegate asked whether Trump won 2020 election",
+        "opened: https://kuam.com/story/52165844/congressman-moylan-cosponsors-resolution-to-expunge-trump-impeachments (no body text; no 2020-result words)",
+        "note: Moylan was not in Congress on Jan 6 2021 (Guam legislature then; delegate since 2023). Nothing found on the 2020 result."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

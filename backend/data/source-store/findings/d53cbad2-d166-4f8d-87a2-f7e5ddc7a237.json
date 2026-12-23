@@ -771,7 +771,87 @@
           "sha256": "8b10d4a7b301baa3c551338ee35c1882be822579a0bb602d8f1b013a9e35a4e2"
         }
       }
+    },
+    {
+      "id": "328991b82c6b2c4b32314c77d30dd0e358fc83c8e3f84f5f6de0a198840cd784",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“However, our campaign lost a close election, and it is time to acknowledge that.",
+      "note": "Wicker's own press release on his official site, saying he would vote to accept the December 14 Electoral College result that elected Joe Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a8b5781bffe4ac17f3eb361cc0ebe60c7a33ff7eb6f118801188d44ea819f3b3",
+      "kind": "own-words",
+      "url": "https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“Congress cannot — and should not — get into the business of deciding the results of our elections.",
+      "note": "Same release; his stated reason for voting to certify. The page also cites findings that there was not enough evidence to change the outcome in any state.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b5768e214b8bf99333426cddd31881ce7a4ec229648fff3bb0443c0ffa342ab",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/7954/rep-palazzo-backs-plot-to-overturn-election-but-sen-wicker-says-not-a-good-idea/",
+      "date": "2020-12",
+      "date_precision": "month",
+      "passage": "“Nevertheless, we must respect the constitutional process and move on,” Wicker said.",
+      "note": "Wicker's statement after the December 2020 Electoral College vote, as quoted by the Mississippi Free Press. The page also quotes him saying Biden \"will be the next President of the United States\" and that he was \"disappointed\" in the outcome. It has no statement from him on whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Roger Wicker January 6 2021 electoral votes statement objection",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result",
+        "opened: https://www.wicker.senate.gov/2021/1/wicker-to-vote-to-certify-election-result (second read for wording)",
+        "blocked: https://mississippitoday.org/2020/11/25/wicker-searches-for-voter-fraud-as-mississippi-republicans-wont-acknowledge-trump-loss/",
+        "search: Roger Wicker 2020 election Biden won fair interview January 6 anniversary",
+        "search: Wicker statement Electoral College disappointed in the outcome December 2020",
+        "opened: https://www.mississippifreepress.org/7954/rep-palazzo-backs-plot-to-overturn-election-but-sen-wicker-says-not-a-good-idea/"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

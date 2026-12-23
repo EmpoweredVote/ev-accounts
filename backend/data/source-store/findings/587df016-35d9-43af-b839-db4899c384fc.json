@@ -983,6 +983,46 @@
           "sha256": "1e52fa128c54367b77290cd9e507daa4009b03924df27bb8f8562c8a553ca97b"
         }
       }
+    },
+    {
+      "id": "3035e54724d622f198b13dc62dcf21badaf2db7edb6fa11207a230a07b209d47",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "While I join many Long Islanders in wishing the results were different, Congress does not have the constitutional authority to overturn the election.",
+      "note": "Statement on his official House site about the Jan 6, 2021 joint session. Page summary also says he would not object, citing his oath and that all 50 states had certified.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "abcec1a0a549e66f911561f857f25b6faabaf4a3b56fb7d5fd757ad02ccb1f57",
+      "kind": "own-words",
+      "url": "https://www.wshu.org/news/2021-01-07/long-island-republican-rep-zeldin-maintains-objection-to-electoral-college-votes",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Because of this oath, I will not object the certification of the 2020 presidential election.",
+      "note": "His tweet, quoted by WSHU (public radio), Jan 7, 2021. Reason given: his oath to support and defend the Constitution. WSHU also quotes him: \"While I join many Long Islanders in wishing the results were different,\" and that Congress cannot overturn an election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1010,6 +1050,25 @@
       "found": 3,
       "at": "2026-12-03T00:46:01.385Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andrew Garbarino January 6 2021 electoral votes statement objection",
+        "search: Garbarino \"2020 election\" interview OR debate Biden won legitimate",
+        "opened: https://garbarino.house.gov/media/press-releases/garbarino-issues-statement-jan-6th-joint-session-congress",
+        "opened: https://www.wshu.org/news/2021-01-07/long-island-republican-rep-zeldin-maintains-objection-to-electoral-college-votes",
+        "search: Garbarino Biden won 2020 election legitimate",
+        "search: Garbarino candidate questionnaire OR interview 2022 Biden legitimately won",
+        "opened: https://www.yahoo.com/news/ny-republicans-objected-2020-election-091723204.html (Journal News, 2022-10-20; does not mention Garbarino)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.241Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -2670,7 +2670,68 @@
           "sha256": "a7f981f6b4418420fd6fee94330e016e81a1cf3a26c441f1b6aa89f0b0809829"
         }
       }
+    },
+    {
+      "id": "befc4e3d9f05703fafb163c3ab2719e6b2112ede2d0178e0ae3f2c0e5a8a73dd",
+      "kind": "own-words",
+      "url": "https://www.fcnp.com/2020/11/07/rep-beyer-issues-statement-hailing-biden-harris-victory/",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "At this time of crisis, all leaders regardless of party must come together to support the President-Elect.",
+      "note": "Beyer's statement hailing the Biden-Harris victory, published by Falls Church News-Press; he urged President Trump to accept the result and allow an orderly transition.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2111e4691efb78c226a68846f6ab78931144911c8ab0f4691cf492880f3b24d8",
+      "kind": "own-words",
+      "url": "https://www.arlnow.com/press-releases/beyer-statement-on-january-6th-anniversary/",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Two thirds of House Republicans voted against certifying the election results, including their party leaders.",
+      "note": "Beyer's own anniversary statement (ARLnow press release), on the Jan 6 attack and the effort to overturn the election result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.265Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Don Beyer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Don Beyer January 6 2021 statement electoral votes Biden certified",
+        "opened: https://www.fcnp.com/2020/11/07/rep-beyer-issues-statement-hailing-biden-harris-victory/",
+        "opened: https://www.arlnow.com/press-releases/beyer-statement-on-january-6th-anniversary/",
+        "search: Don Beyer 2020 election Biden won fair secure statement Texas v. Pennsylvania",
+        "search: Rep. Don Beyer statement certification electoral votes January 6 2021",
+        "opened: https://beyer.house.gov/news/documentquery.aspx?Page=109 (no January 2021 items)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/1707/don-beyer-jr/12/elections?s=date (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -513,5 +513,25 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Kennedy Utah \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Kennedy Utah congressman \"2020 election\" interview OR debate",
+        "search: Mike Kennedy Utah state senator January 6 2021 electoral votes statement",
+        "search: Mike Kennedy Utah congressman Biden won 2020 election asked",
+        "search (extended): Mike Kennedy Utah 3rd District candidate asked who won 2020",
+        "opened: https://www.deseret.com/politics/2026/06/20/mike-kennedy-on-charlie-kirk-pentagon-mormon-controversy-and-productivity-in-congress/ (nothing on 2020)",
+        "opened: https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/ (does not mention him)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

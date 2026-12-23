@@ -61,14 +61,15 @@ def logged(folder):
 def source_of(how):
     if re.search(r'(?i)internet archive', how): return 'archive-copy', re.search(r'(?i)internet archive snapshot \d*', how)[0]
     if re.search(r'(?i)via LegiScan getBillText', how): return 'legiscan-copy', re.search(r'LegiScan getBillText doc \d+', how)[0]
+    if how == 'bulk': return 'state-site', "the California Legislature's bulk data (pubinfo)"
     return 'state-site', 'saved by a topic run'
 
 
 def judge(item):
     """('in', row) or ('out', reason) for one file."""
     path, n = item
-    m = NAME.match(os.path.basename(path)); bid = re.sub(r'^(CO-[A-Z]+)(\d\d)(\d{4})-20\2$', r'\1\3-20\2', m[1])   # CO-HB181292-2018 is HB 1292 of 2018
-    if 'summary' in (m[2] or '').lower(): return path, 'out', 'a summary page, not the text'
+    m = NAME.match(os.path.basename(path)); bid = (n or {}).get('bid') or re.sub(r'^(CO-[A-Z]+)(\d\d)(\d{4})-20\2$', r'\1\3-20\2', m[1])   # CO-HB181292-2018 is HB 1292 of 2018
+    if m and 'summary' in (m[2] or '').lower(): return path, 'out', 'a summary page, not the text'
     bad = next((v for k, v in KNOWN_BAD.items() if bid.startswith(k)), None)
     if bad: return path, 'out', bad
     with open(path, 'rb') as f: blob = f.read()
@@ -107,6 +108,35 @@ def judge(item):
                         'c': {k: c[k] for k in ('state', 'kind', 'number', 'start', 'end', 'special', 'title', 'title2', 'legiscan_id')}}
 
 
+def voting_rights():
+    """The voting-rights readers' full texts: texts.tsv names each file's bill, version, address and sha256."""
+    p = os.path.join(R, 'bill-readers-voting-rights-2026-12-22/fulltext/texts.tsv'); out = {}
+    if not os.path.exists(p): return []
+    with open(p, errors='replace') as f: head, *rows = [l.rstrip('\n').split('\t') for l in f]
+    for r in (dict(zip(head, x)) for x in rows):
+        if r['role'] != 'bill' or not r.get('file') or not r['url'].startswith('http') or not os.path.isfile(r['file']) or '/fulltext/' not in r['file']: continue
+        v = {'intro': 'Introduced', 'billintroduced': 'Introduced', '00_IN': 'As Introduced (00_IN)'}.get(r['version'], r['version'])
+        if not re.search(r'(?i)introduc|filed|enrol|engross|chapter|amend|sub|act|reprint|passed|edition', v): v = None   # "text", "00_0000": the list's own name is used, or the file stays out
+        out[r['file']] = {'bid': r['bill'], 'version': v, 'date': '', 'url': r['url'], 'sha': r['sha256'], 'how': 'curl'}
+    return sorted(out.items())
+
+
+def california_bulk():
+    """Homelessness: XML from the Legislature's own bulk files. The file names its session, number and version; ca.json its date."""
+    d = os.path.join(R, 's3-prep-homelessness-response/stage5/bills'); p = os.path.join(d, 'ca.json'); out = []
+    if not os.path.exists(p): return []
+    with open(p) as f: rows = [x for x in json.load(f).values() if x.get('file')]
+    for x in rows:
+        q = f"{d}/raw/{x['file']}.xml"; m = re.match(r'(\d{4})\d{4}(\d)([A-Z]+)(\d+)$', x['bill'])
+        if not m or not os.path.isfile(q): continue
+        with open(q, encoding='utf-8', errors='replace') as f: t = f.read()
+        tag = lambda k: (re.search(rf'<caml:{k}\b[^>]*>([^<]+)<', t) or [0, ''])[1]
+        if (tag('SessionYear'), tag('SessionNum'), tag('MeasureType'), tag('MeasureNum'), tag('VersionNum')) != (m[1], m[2], m[3], m[4], str(x['num'])): continue
+        out.append((q, {'bid': f"CA-{m[3]}-{m[4]}-{m[1]}", 'version': x['version'], 'date': x['date'], 'sha': None, 'how': 'bulk',
+                        'url': f"https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id={x['bill']}#{x['num']}{tag('MeasureState')}"}))
+    return out
+
+
 def plan(out):
     items, skipped = [], collections.Counter()
     for d in FOLDERS:
@@ -119,11 +149,12 @@ def plan(out):
             if not n and any(k.startswith('sha:') for k in log):
                 with open(p, 'rb') as fh: n = log.get('sha:' + bt.sha(fh.read()))
             items.append((p, n))
+    items += voting_rights() + california_bulk()
     os.makedirs(out, exist_ok=True); rows, left, seen, dup = [], [], {}, 0
     with ProcessPoolExecutor(6) as ex:
         for p, v, x in ex.map(judge, items, chunksize=20):
             if v == 'out': left.append((p, x)); continue
-            k = (x['key'], bt.norm_url(x['url']), x['sha256'])
+            x['url'] = bt.version_url(x['url'], x['version'], x['date']); k = (x['key'], bt.norm_url(x['url']), x['sha256'])
             if k in seen: dup += 1; continue
             seen[k] = 1; rows.append(x)
     # one bill, one address, two files (California's address names no version): the latest version goes last, so it is the current row

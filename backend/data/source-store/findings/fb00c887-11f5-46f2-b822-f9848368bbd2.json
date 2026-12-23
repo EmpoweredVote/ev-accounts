@@ -1164,7 +1164,127 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "6561658d3d4d8b97f2f0f39ce10715d766e2066b11d9d56e23910f2f453fc711",
+      "kind": "own-words",
+      "url": "https://bentz.house.gov/media/press-releases/congressman-cliff-bentz-statement-electoral-college-certification",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Like many states in question, the Arizona legislature had in fact delegated broader authority to administer elections to other state and local agencies, and I found little evidence supporting an argument that Article II of the Constitution was violated.“As we conclude the Electoral College certification process, we can accept that Joe Biden will be the next President of the United States.",
+      "note": "Bentz's own House press release, Jan 7 2021, after he voted against Arizona's objection and for Pennsylvania's. Fragment of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "57dcc3444f28ea28d673058e3313b6d2fad3405b4453382ae91ca7d993d642b3",
+      "kind": "own-words",
+      "url": "https://bentz.house.gov/media/press-releases/congressman-cliff-bentz-statement-electoral-college-certification",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "In Pennsylvania, the Secretary of the Commonwealth and the state’s Supreme Court did not adhere to the statutes set forth by the legislature when they extended deadlines for the return of absentee ballots.",
+      "note": "His reason for the Pennsylvania objection: absentee deadline extensions violated Article II. Same release. Fragment.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2a7d5306df8b8d197b96ac446f1a4450ed0156e10f9a49624aab19d5ac7f71a9",
+      "kind": "own-words",
+      "url": "https://bentz.house.gov/media/press-releases/congressman-cliff-bentz-statement-electoral-college-certification",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Such a violation of our Constitution must be discouraged in the strongest terms possible.“I could not support objections to the certification of Electors of any other state – including Arizona.",
+      "note": "Same release; explains his vote against the Arizona objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ff3f5983d37185687a1bb812708b2d41d9f435e9ec76db1dd36acc284f1eac0e",
+      "kind": "own-words",
+      "url": "https://opb.org/article/2021/01/06/oregon-rep-cliff-bentz-electoral-college-challenge",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "The Republican from Eastern Oregon stated in a press release Thursday: “I am committed to a peaceful transfer of power, but I continue to empathize with those whose frustrations with the electoral system remain unresolved.”THANKS TO OUR SPONSOR:Become a SponsorImmediately after a pro-Trump mob stormed the U.S.",
+      "note": "OPB reporting Bentz's press release language; OPB also reports he declined on Jan 6 to say whether Biden is the rightful president-elect, then acknowledged Biden will become president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "26b1f6c36e76814c399a195d82dc0d83d1ce8e21ee90841a361c4a51b0afd69d",
+      "kind": "own-words",
+      "url": "https://lagrandeobserver.com/?p=179339",
+      "date": "2022-01-12",
+      "date_precision": "day",
+      "passage": "The election was not stolen, it was bought’ | La Grande Observer You are using an outdated browser.",
+      "note": "La Grande Observer report of Bentz at a Jan 6 2022 La Grande meet-and-greet; the reporter says he rejected the claim that voter fraud cost Trump the election and pointed to party spending advantage and Zuckerberg-funded nonprofit donations. Fragment of attributed sentence; the rest is reporter paraphrase.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Cliff Bentz January 6 2021 electoral votes statement objection",
+        "search: \"Cliff Bentz\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Cliff Bentz \"2020 election\" interview OR debate Biden legitimately elected",
+        "opened: https://bentz.house.gov/media/press-releases/congressman-cliff-bentz-statement-electoral-college-certification",
+        "opened: https://lagrandeobserver.com/?p=179339",
+        "opened: https://opb.org/article/2021/01/06/oregon-rep-cliff-bentz-electoral-college-challenge",
+        "blocked: https://ktvz.com/?p=435022 (HTTP 403)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }
