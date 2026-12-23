@@ -770,6 +770,31 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling for oil and gas",
+        "coal mining",
+        "offshore drilling",
+        "fracking",
+        "energy costs (off-subject, not saved)"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Mike Cherry\" oil gas drilling: returned only other people with the same name (a Texas lease holder, an energy executive); nothing on this official",
+        "search 2 offshore drilling / leasing Virginia: nothing naming him; general policy pages only",
+        "search 3 fracking or coal mining: nothing naming him",
+        "search 4 energy issues: returned his House member page, campaign site, Ballotpedia, voter-guide pages; only data-center and utility-rate items, nothing on drilling or mining",
+        "search 5 fossil fuels / natural gas / coal mine statement: nothing naming him",
+        "search 6 official site only: the site operator returned no pages from his site; read https://mikecherryforva.com/?p=733 (campaign newsletter) and the home page directly: only data-center electricity bills, nothing on drilling or mining",
+        "Ballotpedia: page fetch returned empty; not reviewed: https://ballotpedia.org/Mike_Cherry",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:54:03.473Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -602,6 +602,314 @@
       }
     },
     {
+      "id": "081f2fe94ce3bc3474342d0f10b34d1185bc4b3a9463851994f64e3c50d00092",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB1899",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1899-2021",
+      "act": "nay",
+      "motion": "House VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (54-Y 45-N), 2021-02-01: nay (tally 54–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for Virginia coal and coalbed methane production, one of them a year earlier than planned"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-1899-2021.comm-sub.txt",
+          "sha256": "573b587106c2cfa9e82e77a4081fb77501842b0eb4f9daf191881e8a9218e0d6"
+        }
+      }
+    },
+    {
+      "id": "6df27aa412b1d12773a1b90d4c8b81e26befe8075868729c751f763567498e0a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "House VOTE: Block Vote Passage (100-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA House, House VOTE: Block Vote Passage (100-Y 0-N), 2021-02-01: yea (tally 100–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "13ccd68647ec8a17229e73701bb53f60fa3f07f8fa0195639712b17ae0a68090",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-04",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "nay",
+      "motion": "House VOTE: Passage (64-Y 34-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (64-Y 34-N), 2020-02-04: nay (tally 64–34); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "b040a7c602545261d06bc814d351f9c76e4514244952adcdfbe5cfecb3d2b7bc",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB706",
+      "date": "2020-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-706-2020",
+      "act": "nay",
+      "motion": "House VOTE: Adoption (60-Y 37-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (60-Y 37-N), 2020-02-26: nay (tally 60–37); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-706-2020.chaptered.txt",
+          "sha256": "9cf30463914ab913ed205dcd11864d815bd73984119bc30824da972cf0bf395c"
+        }
+      }
+    },
+    {
+      "id": "4af241e74bb53ceca359954e2635dbc5871c09b6d9320868d4c4d1ed6f24338d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "nay",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2020-02-11: nay (tally 55–45); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "3717bdcaf76b8fe505976dbe7bdee34a0305ce38897fcbf441766f927b863856",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB714",
+      "date": "2020-03-07",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-714-2020",
+      "act": "nay",
+      "motion": "House VOTE: Adoption (53-Y 46-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Adoption (53-Y 46-N), 2020-03-07: nay (tally 53–46); census gate: none.",
+      "subjects": [
+        "strikes the state policy of developing coalbed methane and methane hydrate resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T21:51:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-2/VA-HB-714-2020.chaptered.txt",
+          "sha256": "38bc993dd27697fd4f7dd6eaac727c4e58a1446b8889ed26943b6825ab1f9d39"
+        }
+      }
+    },
+    {
+      "id": "fee2b83688f3530beb6e6e484f301bad5c81870e6224c7a21c297de2f52dcb2d",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB106",
+      "date": "2020-03-02",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-106-2020",
+      "act": "yea",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-03-02: yea (tally 61–39); census gate: none.",
+      "subjects": [
+        "bans fracking in wells drilled through a groundwater management area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-106-2020.chaptered.txt",
+          "sha256": "c9c60ff6cf25737df93cee21dc715ad5d665e6e029c82041d081af9ca2c095c1"
+        }
+      }
+    },
+    {
+      "id": "9bb7a9e6b3e9662d48d428925c39b8e1306f4c80dbc90ae08270bc5d13eff303",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+SB1252",
+      "date": "2021-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1252-2021",
+      "act": "nay",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2021-02-15: nay (tally 55–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for buying and producing Virginia coal, and for producing coalbed methane, as of January 1, 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-SB-1252-2021.comm-sub.txt",
+          "sha256": "130044b32b9e684bd9e10ee2a73a2014c5b63013ac596275d25686e911f54acd"
+        }
+      }
+    },
+    {
+      "id": "4bf51ff7ed2ab9891d38e17b781f6106179e36d2b45c0c4d2f52b7a3548c864e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?201+sum+SB795",
+      "date": "2020-02-24",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-795-2020",
+      "act": "nay",
+      "motion": "House VOTE: Passage (61-Y 39-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (61-Y 39-N), 2020-02-24: nay (tally 61–39); census gate: none.",
+      "subjects": [
+        "Removes oil and gas from the minerals that state seabed leases may cover",
+        "Bars leases and permits in state coastal waters for infrastructure bringing offshore oil or gas ashore",
+        "Repeals the state policy of supporting federal offshore oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-SB-795-2020.chaptered.txt",
+          "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
+        }
+      }
+    },
+    {
+      "id": "e24a9aaea0bd6217f31b0a742f10661128f1724f86d3c4028b1eac9201e5fdba",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/25504/race/18986/election/1312",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I support the use of hydraulic fracking to extract oil and natural gas resources.",
+      "note": "His answer on a voter-guide questionnaire for the 2025 House District 59 race, in the energy and environment section; he marked Agree. Same page quotes him saying environmental protection is cleaner than ever and listing an 'all in' energy policy as his first priority for the 2026 session.",
+      "subjects": [
+        "fracking allowed",
+        "oil and natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:27.797Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5bd2d14fad2a83277e049f65a83c61eefb625127709b82643c8e9a4fb5c4522e",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/25504/race/18986/election/1312",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "My 3 top priorities for the upcoming 2026 General Assembly Session are: 1. Establishing an \"all in\" energy policy for Virginia.",
+      "note": "Same voter-guide questionnaire; he names an 'all in' energy policy as his first legislative priority for the 2026 session.",
+      "subjects": [
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:27.797Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
       "kind": "record",
       "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
@@ -702,6 +1010,34 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "hydraulic fracturing",
+        "all-in energy policy",
+        "oil and natural gas extraction",
+        "offshore drilling",
+        "coal mining",
+        "environmental regulation and jobs"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 (name + oil gas drilling): returned only unrelated well and lease listings; nothing on the subject",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): returned general Virginia offshore policy pages, none naming him; nothing on the subject",
+        "search 3 (fracking or coal mining): returned unrelated Australian and UK fracking documents; nothing on the subject",
+        "search 4 (energy issues): returned unrelated federal hearing records; nothing on the subject",
+        "search 5 (fossil fuels, natural gas, coal mine statement, Virginia): returned general Virginia energy and advocacy pages, none naming him; nothing on the subject",
+        "search 6 (official site, by his common name Buddy Fowler): the site-limited search returned no pages from his own site; led to a voter-guide questionnaire page, fetched and used",
+        "sponsor list: covered by bulk bill data",
+        "https://ivoterguide.com/candidate/25504/race/18986/election/1312 (2025 general-election voter guide questionnaire for House District 59; read, one finding saved)",
+        "blocked: https://ballotpedia.org/Hyland_F._Fowler_Jr. (empty page); the Ballotpedia page under Buddy Fowler returned nothing usable by curl",
+        "not reviewed: official House member page (redirected to https://vga.virginia.gov/hm?id=H0146, not followed; the id was a guess)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:33:27.797Z",
+      "by": "source-collector"
     }
   ]
 }

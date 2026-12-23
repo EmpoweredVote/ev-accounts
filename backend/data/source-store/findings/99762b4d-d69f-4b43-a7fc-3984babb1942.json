@@ -129,6 +129,112 @@
         "fetched_at": "2026-11-13T20:45:28.163Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0594575643a0abaf499d467164f4c4d121e578f1ac2f3d3c70f4de164a40de56",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-leads-states-brief-opposing-increased-oil-and-gas-development-alaska-s",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "passage": "“Once again, this administration is breaking the law to prop up the fossil fuel industry, with no regard for the costs to our natural world,” said Attorney General Nick Brown. “The interests of oil and gas are not above the interests of the American people and our extraordinary ecology.”",
+      "note": "Statement in the attorney general's release on his leading a 14-state amicus brief against the federal oil and gas leasing program for the Arctic refuge coastal plain, arguing maximalist development there harms migratory birds and worsens climate impacts.",
+      "subjects": [
+        "opening closed refuge to drilling",
+        "Arctic refuge coastal plain leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:45.239Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fda220b2fad332c5023979ac39148e45c2248892b977a380f27599b2ef79821d",
+      "kind": "record",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-leads-states-brief-opposing-increased-oil-and-gas-development-alaska-s",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Led amicus brief supporting three lawsuits against the 2025 Coastal Plain Oil and Gas Leasing Program, Arctic National Wildlife Refuge",
+      "note": "As attorney general, led a coalition of 14 attorneys general in filing a brief supporting challenges to the federal program authorizing oil and gas development on the Arctic refuge coastal plain.",
+      "subjects": [
+        "opening closed refuge to drilling",
+        "Arctic refuge coastal plain leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:45.239Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "75d7e9e74ff1893f84af41383c9eb8a6b05f7b258392dad333fbb5896b7fcfaa",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/washington-and-california-lead-coalition-states-challenge-trump-s-fake-energy",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "passage": "“The president’s attempt to bypass important environmental protections is illegal and would cause immense harm to Washingtonians. This won’t lower prices, increase our energy supply, or make our country safer,” Attorney General Nick Brown said. “We’re back in court to hold him accountable.”",
+      "note": "Statement in the release announcing the 15-state suit against the national energy emergency order, which the release says is meant to keep the nation reliant on coal, oil and gas and which skips wind, solar and batteries.",
+      "subjects": [
+        "faster energy permits",
+        "clean energy",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:45.239Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "61280b8289c8ca8d41986527a4f819673e8d0a47bf75de5f837a044fa9aff79b",
+      "kind": "record",
+      "url": "https://www.atg.wa.gov/news/news-releases/washington-and-california-lead-coalition-states-challenge-trump-s-fake-energy",
+      "date": "2025-05-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Filed suit with 14 states challenging the January 20, 2025 national energy emergency order",
+      "note": "Washington, with California, led a multistate lawsuit challenging use of emergency permitting procedures for energy projects.",
+      "subjects": [
+        "faster energy permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:45.239Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74eb4a2cc8c3dea4587033d6348eaa7a068bfd2ea46bee4ec1872b971cd80cfa",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/wa-co-leads-coalition-opposing-federal-regulator-s-unlawful-plan-fast-track-gas",
+      "date": "2026-07-27",
+      "date_precision": "day",
+      "passage": "“This illegal rule would leave Washingtonians stuck with higher bills and more pollution,” Brown said. “It’s vital that we push back against the federal government’s attempt to reduce oversight of pipeline projects at the expense of consumers and our environment.”",
+      "note": "Statement on comments co-led with Massachusetts opposing a federal proposal to expand automatic approval of natural gas pipeline projects. About pipelines, not drilling itself.",
+      "subjects": [
+        "pipelines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:45.239Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -157,6 +263,31 @@
       ],
       "found": 6,
       "at": "2026-11-13T20:45:28.163Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "opposing more oil and gas development on closed public land",
+        "Arctic refuge coastal plain leasing",
+        "fast-tracked energy permits",
+        "gas pipelines",
+        "all-of-the-above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned the attorney general's Alaska coastal plain brief release and news coverage of it",
+        "search 2 offshore drilling or oil and gas leasing Washington: mostly a different attorney general's offshore comment letter (another state) and earlier Washington offshore releases from a prior office holder; none attributable to Nick Brown, not used",
+        "search 3 fracking or coal mining: nothing on the subject by Nick Brown; only a prior office holder's coal leasing suit",
+        "search 4 energy issues: returned the May 2025 energy emergency lawsuit release and news coverage",
+        "search 5 fossil fuels or natural gas or coal statement: returned EPA rule challenges, energy emergency suit, FERC pipeline comments",
+        "search 6 official site (atg.wa.gov) drilling oil gas energy: returned the Alaska brief release; read the attorney general's own news releases",
+        "sponsor list: covered by bulk bill data (not a legislator; statewide office)",
+        "Ballotpedia: not reviewed (allowance used on the office's own releases)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T22:58:45.239Z",
       "by": "source-collector"
     }
   ]

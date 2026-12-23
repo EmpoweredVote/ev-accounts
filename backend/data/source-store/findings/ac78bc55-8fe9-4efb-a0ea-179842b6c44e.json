@@ -48,6 +48,37 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "limits on where or how to drill or mine",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person",
+        "search 1 (name + oil gas drilling): returned only general Virginia drilling pages, nothing naming her",
+        "search 2 (name + offshore drilling / oil and gas leasing, Virginia): general offshore drilling stories, nothing naming her",
+        "search 3 (name + fracking OR coal mining): general Virginia coal and fracking pages, nothing naming her",
+        "search 4 (name + energy issues): found her profiles (House of Delegates member page for District 64, Ballotpedia, a voter-guide site, a candidate-info site); no drilling or mining statement",
+        "search 5 (name + fossil fuels OR natural gas OR coal mine statement): nothing naming her; results were about a different legislator",
+        "search 6 (her official site only): the campaign site search returned nothing; site root fetched directly",
+        "campaign site https://staceycarrollforva.com: home page read, no mention of energy, drilling, coal or fossil fuels",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: page returned empty to the fetch tool; search summary says she did not complete its candidate survey",
+        "candidate-info site https://www.branch.vote/races/2025-virginia-general-election-state-delegate-va-state-house-64/candidates/stacey-a-carroll: one energy line only, that she plans to hold utilities to their stated climate goals; a site summary, not her wording, and not about drilling or mining, so not saved",
+        "blocked: https://house.vga.virginia.gov/members/H0388 (page returned only a server-unavailable notice)",
+        "not reviewed: https://www.pbs.org/video/delegate-elect-stacey-carroll-says-profanity-led-her-to-politics-76haef (video)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:55:19.277Z",
+      "by": "source-collector"
     }
   ]
 }

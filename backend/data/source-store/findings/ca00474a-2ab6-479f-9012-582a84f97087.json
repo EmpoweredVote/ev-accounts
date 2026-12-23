@@ -45,6 +45,33 @@
       "found": 0,
       "at": "2026-11-23T21:49:39.326Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "oil and gas leasing",
+        "fossil fuels",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Search 1 (name + oil gas drilling): only unrelated oil companies and other people named Bollinger; nothing on this person",
+        "Search 2 (name + offshore drilling / oil and gas leasing Utah): only federal land-office lease sale pages; nothing on this person",
+        "Search 3 (name + fracking OR coal mining): general articles, none naming this person",
+        "Search 4 (name + energy issues): general Utah energy policy pages, none naming this person",
+        "Search 5 (name + fossil fuels / natural gas / coal mine statement Utah): general Utah fossil fuel news, none naming this person",
+        "Search 6 (their official site only): official page is https://schools.utah.gov/board/members/utah/amandabollinger.php, fetched; it confirms a first-term State Board of Education member elected 2024 for South Jordan, Riverton, Herriman area; no mention of energy, drilling or mining; site search returned nothing on the subject",
+        "Office is a State Board of Education seat, which does not touch drilling or mining, so searches 1 and 4 would have been enough",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not opened; search results showed no page on this person's energy views"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:50:34.172Z",
+      "by": "source-collector"
     }
   ]
 }

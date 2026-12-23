@@ -604,6 +604,93 @@
       }
     },
     {
+      "id": "93d9bedad1ed0fde87f7eeb360448809323050540125c214e65dc1e21cfaa4ad",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB1899",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1899-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (54-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (54-Y 45-N), 2021-02-01: yea (tally 54–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for Virginia coal and coalbed methane production, one of them a year earlier than planned"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-1899-2021.comm-sub.txt",
+          "sha256": "573b587106c2cfa9e82e77a4081fb77501842b0eb4f9daf191881e8a9218e0d6"
+        }
+      }
+    },
+    {
+      "id": "6df27aa412b1d12773a1b90d4c8b81e26befe8075868729c751f763567498e0a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+HB2293",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-2293-2021",
+      "act": "yea",
+      "motion": "House VOTE: Block Vote Passage (100-Y 0-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "VA House, House VOTE: Block Vote Passage (100-Y 0-N), 2021-02-01: yea (tally 100–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the local gas severance tax two more years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:11:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-HB-2293-2021.introduced.txt",
+          "sha256": "7e9ff5eecdcb6c9080d250715a2e3d2af14a36afcf8f6c3292c8041547710a28"
+        }
+      }
+    },
+    {
+      "id": "25c8a828fbf0646680d645884035ff6e4f18b4b214fce733a2c98a93559b825f",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?212+sum+SB1252",
+      "date": "2021-02-15",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1252-2021",
+      "act": "yea",
+      "motion": "House VOTE: Passage (55-Y 45-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House VOTE: Passage (55-Y 45-N), 2021-02-15: yea (tally 55–45); census gate: none.",
+      "subjects": [
+        "Ends state tax credits for buying and producing Virginia coal, and for producing coalbed methane, as of January 1, 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:10:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/VA-SB-1252-2021.comm-sub.txt",
+          "sha256": "130044b32b9e684bd9e10ee2a73a2014c5b63013ac596275d25686e911f54acd"
+        }
+      }
+    },
+    {
       "id": "6d226e3a6ecab7492707bcbdec1ecb24954f12720f8a7db02d5a0a1e8d474943",
       "kind": "record",
       "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
@@ -708,6 +795,40 @@
       "found": 3,
       "at": "2026-10-28T17:58:27.793Z",
       "by": "identity-va-2026-10-28"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "setbacks from homes or schools",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "severance taxes",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 'oil gas drilling': returned only other people and unrelated oil-lease pages; nothing on her",
+        "search 2 'offshore drilling OR oil and gas leasing Virginia': returned her Senate and House member pages and general Virginia offshore-drilling coverage; no statement by her",
+        "search 3 'fracking OR coal mining': nothing about her",
+        "search 4 'energy issues': returned only other people with similar names; nothing on her",
+        "search 5 'fossil fuels OR natural gas OR coal mine statement Virginia': returned her Ballotpedia and VPAP legislator pages and advocacy-group pages; no statement by her",
+        "search 6 official site drilling oil gas energy: no result from her own site; campaign site fetch returned nothing",
+        "official Senate member page https://apps.senate.virginia.gov/Senator/memberpage.php?id=S130: confirms Senate District 21 (Norfolk), House 2021-2024, Senate 2024-; no statement on the subject",
+        "blocked: https://ballotpedia.org/Angelia_Williams_Graves (empty page)",
+        "blocked: https://www.angeliaforva.com (empty page)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.vpap.org/legislators/159230 (legislation lists; bill pages covered by bulk data)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:33:43.495Z",
+      "by": "source-collector"
     }
   ]
 }

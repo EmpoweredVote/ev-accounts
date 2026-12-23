@@ -152,6 +152,49 @@
           "sha256": "90ac0d45e63edd897eea9b6bd16fd90193ad26272a71ce9ee335b3a383f74c17"
         }
       }
+    },
+    {
+      "id": "4b6ee4893a5f10f80ab2a3c50f64504d4d401e4948090e265622fc349bf42cf2",
+      "kind": "own-words",
+      "url": "https://eccwa.org/wp/wp-content/uploads/2025/09/2025_General_Victoria_Hunt.pdf",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "We need to continue investing in clean energy and moving away from fossil fuels. Beyond transitioning to more clean energy we need to work on upgrading our grid so that clean energy sources can be more effectively utilized for clean, reliable and affordable energy for our communities.",
+      "note": "Her written answer to a 2025 climate-group candidate questionnaire on cutting carbon pollution. It speaks of moving away from fossil fuels and of clean energy and grid upgrades. It does not mention drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "moving away from fossil fuels",
+        "general statement only, not about drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:28:44.813Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "83071cf022f916f3eb5cde17504c6afb6ea429a1109b150b4a6e8ab9739f33d6",
+      "kind": "own-words",
+      "url": "https://eccwa.org/wp/wp-content/uploads/2025/09/2025_General_Victoria_Hunt.pdf",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "I do not accept donations from fossil fuel companies.",
+      "note": "Her answer in the same questionnaire on campaign donations from utilities, fossil fuel companies and corporate PACs. It is about campaign money, not drilling or mining.",
+      "subjects": [
+        "fossil fuel campaign donations",
+        "general statement only, not about drilling or mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:28:44.813Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -211,6 +254,35 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:52:48.771Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "moving away from fossil fuels",
+        "fossil fuel campaign donations",
+        "grid upgrades"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 oil gas drilling: returned only unrelated oil companies and Texas county permit pages; nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned federal and other officials' statements; nothing on this person",
+        "search 3 fracking or coal mining: returned Australian state of Victoria material; nothing on this person",
+        "search 4 energy issues: returned her official House and Senate pages and a 2025 climate questionnaire; one passage saved",
+        "search 5 fossil fuels or natural gas statement Washington: returned general state gas policy pages; nothing on this person's own words",
+        "search 6 her official site on drilling oil gas energy: returned no pages from her site on drilling; nothing on the subject",
+        "her official Senate site (biography and news releases pages read): nothing on drilling or mining; committee chair for energy noted, grid and clean energy bill release only",
+        "sponsor list: covered by bulk bill data",
+        "https://ivoterguide.com/candidate/81759/race/3927/election/1247 (2024 voter guide energy questions: candidate did not answer)",
+        "https://ivoterguide.com/candidate/81759/race/23122/election/1301 (2025 voter guide: no energy answers on drilling)",
+        "Ballotpedia: page fetched, returned almost no text; nothing on the subject",
+        "blocked: https://housedemocrats.wa.gov/hunt/?p=6 (403 access denied)",
+        "blocked: https://eccwa.org/wp/wp-content/uploads/2024/09/2024_General_Victoria_Hunt.pdf (page not found)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:28:44.813Z",
       "by": "source-collector"
     }
   ]

@@ -709,6 +709,26 @@
           "sha256": "e4b8636e27eea6abe2eeee464b8cdd72a994b215097d6037daa034b53e82d4ab"
         }
       }
+    },
+    {
+      "id": "3bc7005a295694fddb51f484860c4d58decf7d968757ed220e808f5616166a04",
+      "kind": "own-words",
+      "url": "https://katrinacallsen.com/issues",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Environmental justice isn’t just about fighting climate change—it’s about making sure no community is left behind. Alongside my colleagues, we made progress with funding for clean energy infrastructure like EV charging stations and expanded sustainability measures for housing developments.",
+      "note": "Issue page of her official site; says nothing about drilling or mining, only clean energy funding. Saved because nothing closer exists. Page date is not shown; the date is the fetch date.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:32.283Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -758,6 +778,33 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "energy costs and utilities",
+        "regional greenhouse gas initiative",
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on this person; general industry pages only",
+        "search 2 offshore drilling or oil and gas leasing Virginia: nothing on this person",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: nothing on this person; a follow-up name search confirmed her as the 54th District delegate and led to her site",
+        "search 5 fossil fuels, natural gas or coal mine statement Virginia: nothing on this person",
+        "search 6 official site drilling oil gas energy: search engine returned nothing from her site; I read the site's home, issues and positions pages directly: only clean-energy and energy-cost lines, nothing on drilling or mining",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: blocked or empty page (https://ballotpedia.org/Katrina_Callsen)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:53:32.283Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -470,6 +470,32 @@
           "sha256": "3861935c2658428bcc55de737ffe1a9d4bb8b59f34707211b4149280a25acc6b"
         }
       }
+    },
+    {
+      "id": "41ed2acd1c70a0f39be08368b53665ddd7aa086c88cc3cf9757e533ebd845379",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB28",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-28-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of VA-HB-28-2024 (Open States sponsor list): HB28 (2024 Regular): Fossil fuel projects moratorium; transitioning energy workers, environmental justice protections..",
+      "subjects": [
+        "open-ended statewide moratorium on approvals for any fossil fuel exploration"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/VA-HB-28-2024.introduced.txt",
+          "sha256": "252cae1f8a7d581d39e3f3254ea2088e847a41cf02fa2dfcb7c2cd5735606f1c"
+        }
+      }
     }
   ],
   "searches": [

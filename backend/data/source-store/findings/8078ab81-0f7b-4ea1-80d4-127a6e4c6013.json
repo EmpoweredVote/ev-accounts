@@ -46,6 +46,28 @@
         "fetched_at": "2026-10-27T14:25:44.912Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7b39bbc2c49de0e94210d779efda906a4818b131ca4ea47fef76713f22cd34ef",
+      "kind": "own-words",
+      "url": "https://www.news9.com/oklahoma-elections/oklahoma-us-house-election-guide",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Tedford says he wants to “unleash American energy production.”",
+      "note": "A TV station's 2026 election guide summarises his energy answer and quotes the phrase 'unleash American energy production'. Only the quoted phrase is his; it names no specific drilling or mining step. Saved because nothing closer was found.",
+      "subjects": [
+        "more energy production",
+        "general call to produce more",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:35.742Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -109,6 +131,41 @@
       "found": 2,
       "at": "2026-10-27T14:25:44.912Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more oil, gas and coal production",
+        "no new drilling permits",
+        "lease sales",
+        "limits on drilling and mining",
+        "opening closed public land or waters",
+        "all of the above energy",
+        "pipelines and export terminals",
+        "energy independence"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "Confirmed in office: sworn in to the U.S. House for Oklahoma's 1st District on 2026-11-30 (https://tedford.house.gov/media/press-releases)",
+        "search 1 (name + oil gas drilling): returned only general oil and gas material, nothing about this person",
+        "search 2 (name + offshore drilling OR public lands leasing): returned only general offshore leasing pages, nothing about him",
+        "search 3 (name + fracking OR coal mining): returned only fracking and coal seam gas reports, nothing about him",
+        "search 4 (name + energy issues): returned energy pages about other people, nothing about him",
+        "search 5 (name + drilling permits OR lease sale OR Arctic refuge): returned Arctic refuge lease sale stories and statements by others, nothing from him",
+        "search 6 (site: his official site + drilling oil gas energy): returned other members' pages, none from his site; his own site fetched directly",
+        "official House site https://tedford.house.gov: press release list has only two swearing-in items; the Energy issue page has no text beyond an invitation to contact the office; nothing on the subject",
+        "campaign site https://marktedfordforcongress.com: one announcement page, nothing on the subject",
+        "Ballotpedia: page returned no readable text, not reviewed: https://ballotpedia.org/Mark_Tedford",
+        "https://morethanjustparks.com/congressional-public-lands-score/m/ok-mark-tedford/: a scorecard of public-lands votes; it attributes to him only two Dec 1 2026 votes on a hardrock mining permitting bill, no oil, gas or coal vote and no statements",
+        "https://www.news9.com/national-politics-oklahoma/the-newest-member-of-oklahomas-congressional-delegation-prepares-for-new-challenge: interview, he says he will ask for the Energy and Commerce committee; no drilling or mining statement",
+        "https://tulsaflyer.org/2026/06/09/government/post/mark-tedford-us-house-race/: reporter says he lists energy independence among priorities; no drilling statement",
+        "congress.gov: not searched, he took office 2026-11-30 and no sponsorships were found on other sites",
+        "blocked: https://goodparty.org/candidate/mark-tedford/us-house-of-representatives-oklahoma-1st-congressional-district (browser check page)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:47:35.742Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

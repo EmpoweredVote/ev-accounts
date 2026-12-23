@@ -170,6 +170,51 @@
         "fetched_at": "2026-11-23T21:55:14.654Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "815ba8cb0932618e42bfff18cd194d17aa15bd3c66875d09286c72c1252109f0",
+      "kind": "own-words",
+      "url": "https://www.doi.gov/node/30871",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "passage": "The approval of new leases on federal lands in Utah reiterates that coal will remain a staple of power production in our country, and an important economic driver for local communities. Not only will this coal contribute to our nation's baseload power supply, it will provide nearly 500 direct and indirect Utah jobs and help fund education. I commend the Department for ensuring our nation's federal lands are utilized in meaningful ways that contribute to our nation's energy security.",
+      "note": "Quoted in a federal Interior Department release (as a U.S. Representative at the time) welcoming new federal coal leases in Utah and praising them for jobs, power supply and school funding.",
+      "subjects": [
+        "new coal leases on federal land",
+        "coal jobs",
+        "more coal mining"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:14.668Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "50b46dad282604578788e390bca7afffe354bf17cd101d98f88060d85cc770d5",
+      "kind": "record",
+      "url": "https://www.ksl.com/article/46664139",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "H.Res. 656, resolution reaffirming state authority over hydraulic fracturing and barring a presidential moratorium on fracking on federal lands",
+      "note": "As a U.S. Representative he sponsored a resolution saying states keep regulatory authority over fracking on state and private land and that a president should not impose a moratorium on fracking on federal lands; a news story reports the House did not vote on it.",
+      "subjects": [
+        "against fracking ban",
+        "state authority over fracking",
+        "no moratorium on federal land drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:14.668Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -226,6 +271,38 @@
       ],
       "found": 1,
       "at": "2026-11-23T21:55:14.654Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking",
+        "coal leasing",
+        "oil and gas permitting",
+        "offshore leasing",
+        "state authority over drilling",
+        "coal jobs"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 (name + oil gas drilling): returned his congressional-era hearings, a 2019 news story on his fracking resolution, and statement lists; read the news story",
+        "search 2 (offshore drilling / leasing Utah): returned committee hearings and agency lease-sale pages, nothing from his state office; nothing new fetched",
+        "search 3 (fracking OR coal mining): returned the 2019 fracking resolution story and statement lists; used the story",
+        "search 4 (energy issues, campaign page): no campaign or issue page found; only third-party trackers (leads only)",
+        "search 5 (fossil fuels / natural gas / coal mine statement Utah): led to a federal agency release with his coal quote; fetched it",
+        "search 6 (his former official House site, drilling oil gas energy): nothing from that site returned; archived pages only as snippets, not fetched",
+        "Own pages: no current campaign or legislator page found by search; his former U.S. House site not reachable in results; the Salt Lake Tribune voter guide says he did not answer its questionnaire (https://www.sltrib.com/news/politics/2026/10/12/rob-bishop-faces-james-rich-2026/), which also confirms he is on the Nov. 3, 2026 ballot for House District 6",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: fetch returned an empty page",
+        "blocked: https://stateline.org/2008/09/04/delegates-speak-utah-on-energy-exploration/",
+        "blocked: https://www.pewtrusts.org/research-and-analysis/blogs/stateline/2008/09/04/delegates-speak-utah-on-energy-exploration",
+        "blocked: https://justfacts.votesmart.org/public-statement/958797/obama-administrations-hydraulic-fracturing-rule-will-marginalize-energy-development-on-federal-lands",
+        "blocked: https://votesmart.org/candidate/public-statements/50544/rob-bishop/104/oil-and-gas?p=1&s=date (404)",
+        "not reviewed: https://ontheissues.org/House/Rob_Bishop_Energy_+_Oil.htm (lead only)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:51:14.668Z",
       "by": "source-collector"
     }
   ]

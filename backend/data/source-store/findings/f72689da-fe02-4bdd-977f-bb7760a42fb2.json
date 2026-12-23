@@ -333,6 +333,28 @@
         "fetched_at": "2026-11-24T16:18:58.719Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a6849ce12552958358283a6e66697a3aceb6398a39cb5bed5c0e71cf15b2e541",
+      "kind": "own-words",
+      "url": "https://blakemoore.house.gov/media/press-releases/gov-spencer-cox-and-lt-gov-deidre-henderson-utahs-congressional-delegation-and",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "passage": "The Biden administration’s arbitrary decision to suspend oil and gas leasing and permitting on federal lands is a serious mistake that will harm the same small Utah businesses that are already hurting from the pandemic.",
+      "note": "Joint statement issued by the governor, Lt. Gov. Henderson, the congressional delegation and other state officials, posted on a congressman's site (not her own). It objects to the federal pause on oil and gas leasing and permitting on federal land and urges the President to reconsider.",
+      "subjects": [
+        "oil and gas leasing on federal land",
+        "oil and gas permitting on federal land",
+        "energy industry jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:50:26.658Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -392,6 +414,30 @@
       ],
       "found": 7,
       "at": "2026-11-24T16:18:58.719Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas leasing on federal land",
+        "oil and gas permitting on federal land",
+        "energy industry jobs"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: only unrelated Henderson companies and lease listings",
+        "search 2 offshore drilling OR oil and gas leasing Utah: federal land lease sale pages, nothing naming her",
+        "search 3 fracking OR coal mining: unrelated results, nothing on her",
+        "search 4 energy issues: unrelated officials and Hendersons, nothing on her",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Utah: one joint statement from January 2021 signed in her name, saved",
+        "search 6 site:ltgov.utah.gov drilling oil gas energy: no pages from her site returned; a direct site search of ltgov.utah.gov returned no energy content",
+        "blocked: https://ballotpedia.org/Deidre_Henderson (403)",
+        "sponsor list: covered by bulk bill data",
+        "her own office site: no drilling or mining material found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:50:26.658Z",
       "by": "source-collector"
     }
   ]

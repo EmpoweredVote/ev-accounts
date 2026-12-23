@@ -3084,6 +3084,35 @@
       }
     },
     {
+      "id": "7a4ca609a17ea52bfb01a25760d293c17c98891193cbe0328e82031db8737eca",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: yea (tally 61–37); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
+    },
+    {
       "id": "8e1441aedb986c8a854126230a3dd19763b3dbb2808134b460c02691bc1fbe16",
       "kind": "record",
       "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6208&year=2023",

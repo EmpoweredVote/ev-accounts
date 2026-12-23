@@ -814,6 +814,69 @@
       }
     },
     {
+      "id": "4a0e28933fbec144066d14a3a14d4a69c6e7b27bcd10f8260aeb8eefa7188cef",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/58042/race/18974/election/1312",
+      "date": "2025-11-04",
+      "date_precision": "year",
+      "passage": "I support the use of hydraulic fracking to extract oil and natural gas resources. Strongly Agree",
+      "note": "His answer on a voter guide questionnaire for the November 4, 2025 race: he strongly agrees with using hydraulic fracking to extract oil and natural gas. Date is the election the profile covers; answer date not shown.",
+      "subjects": [
+        "fracking allowed",
+        "oil and natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:35.403Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "453561012e7dc25246ade4e4cb47a7f28ea902cb39731b1bda7cb95f1bf19de4",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/58042/race/18974/election/1312",
+      "date": "2025-11-04",
+      "date_precision": "year",
+      "passage": "A – Stricter environmental regulations are driving our economy backwards and placing an unnecessary burden on business owners and hard working tax payers.",
+      "note": "His voter guide answer choosing the view that stricter environmental laws cost jobs and hurt the economy. General, not specific to drilling or mining; saved as related.",
+      "subjects": [
+        "environmental rules and the economy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:35.403Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0bb02dd249ceafd21bc0afc464009c96f2dfa13d76ab74fb34aec4abbc50e372",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2026/03/30/williams-virginia-doesnt-need-a-cabinet-position-on-energy-it-needs-lower-energy-rates/",
+      "date": "2026-03-30",
+      "date_precision": "day",
+      "passage": "An honest Chief Energy Officer would have to say what this administration is not positioned to say: the VCEA's mandatory retirement of reliable generation on a fixed statutory timetable, against a backdrop of exploding data center demand, is structurally incompatible with affordable electricity.",
+      "note": "Op-ed under his name in Cardinal News. Criticizes the clean-economy law's required retirement of generation on a fixed schedule and calls for it to be recalibrated. About power plants and electricity cost, not drilling or mining directly; saved as related.",
+      "subjects": [
+        "clean energy mandates",
+        "retirement of existing generation",
+        "energy costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:35.403Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
       "kind": "record",
       "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
@@ -924,6 +987,33 @@
       ],
       "found": 5,
       "at": "2026-10-30T20:48:06.923Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking",
+        "oil and natural gas extraction",
+        "environmental rules and the economy",
+        "mandatory retirement of generation under the Virginia Clean Economy Act",
+        "clean energy mandates"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only unrelated people and companies named Williams; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore policy pages, none naming him; nothing on the subject",
+        "search 3 fracking or coal mining: unrelated UK results; nothing on the subject",
+        "search 4 energy issues: unrelated people; nothing on the subject",
+        "search 5 fossil fuels, natural gas, coal mine statement Virginia: agency and advocacy pages, none naming him; nothing on the subject",
+        "search 6 official site only: returned no pages from his site; the campaign site homepage (https://wrenwilliams.com) fetched and is a short link page with no issue content; https://www.wrenwilliams.com blocked by a certificate error",
+        "extra search on his name, House district and energy found the iVoterGuide profile and a Cardinal News op-ed by him",
+        "Ballotpedia: page fetch returned no content (blocked: https://ballotpedia.org/Wren_Williams); a search summary said it had no energy information from his website",
+        "sponsor list: covered by bulk bill data",
+        "scope: sitting delegate for the 47th District, listed as a candidate in the November 4, 2025 general election on iVoterGuide; he is the author of the March 2026 op-ed signed as Del. Wren Williams"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:55:35.403Z",
       "by": "source-collector"
     }
   ]

@@ -152,6 +152,124 @@
       }
     },
     {
+      "id": "1cb4343466af8fd29a4aea2d9c70ed517f593073d8b8edfe1f0b3602011e3f81",
+      "kind": "own-words",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/the-inaugural-address/",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "The inflation crisis was caused by massive overspending and escalating energy prices, and that is why today I will also declare a national energy emergency.  We will drill, baby, drill.",
+      "note": "Inaugural address: announces a national energy emergency and says the country will drill more.",
+      "subjects": [
+        "more drilling",
+        "drill baby drill",
+        "energy emergency"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:18.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e7727558af4b1ee5f8d24c7aafe90e3c05c3aa547643018c0b88c7c358335932",
+      "kind": "own-words",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/the-inaugural-address/",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "America will be a manufacturing nation once again, and we have something that no other manufacturing nation will ever have — the largest amount of oil and gas of any country on earth — and we are going to use it.",
+      "note": "Inaugural address: says the country's oil and gas will be used.",
+      "subjects": [
+        "more drilling",
+        "use domestic oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:18.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "017340a1df389f192edbb672bfd4bfe156f8331748781da65b1a2c80589c2e98",
+      "kind": "record",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-american-energy/",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Executive Order 14154, Unleashing American Energy",
+      "note": "Executive Order 14154, Unleashing American Energy. Its policy line is: \"to encourage energy exploration and production on Federal lands and waters, including on the Outer Continental Shelf, in order to meet the needs of our citizens and solidify the United States as a global energy leader long into the future.\" It orders agencies to review and suspend or rescind actions that burden oil, natural gas and coal development, speeds permitting, and restarts reviews of LNG export applications.",
+      "subjects": [
+        "more drilling",
+        "drilling on federal lands and waters",
+        "offshore drilling",
+        "faster permits",
+        "LNG export terminals",
+        "looser drilling rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:18.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3dc57931111260f01f883ee3c002f8374c149165dbfef5f687109fa0866fc03c",
+      "kind": "record",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/01/unleashing-alaskas-extraordinary-resource-potential/",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Executive order, Unleashing Alaska's Extraordinary Resource Potential",
+      "note": "Executive order on Alaska resources. It directs the Interior Secretary to withdraw the 2021 order halting Arctic refuge oil and gas leasing, rescind lease cancellations there, start more leasing in the refuge coastal plain, and issue permits; it also sets a policy to expedite permitting and leasing and to prioritize Alaska LNG and its pipeline and export infrastructure.",
+      "subjects": [
+        "open Arctic refuge to drilling",
+        "more lease sales",
+        "faster permits",
+        "public land opened to drilling",
+        "pipelines and export terminals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:18.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9db5adb74447e094eaeec96082ea18df3681926667d6a369094eaf41ddc9c9c0",
+      "kind": "record",
+      "url": "https://www.whitehouse.gov/presidential-actions/2025/04/reinvigorating-americas-beautiful-clean-coal-industry/",
+      "date": "2025-04-08",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Executive Order 14261, Reinvigorating America's Beautiful Clean Coal Industry",
+      "note": "Executive Order 14261 on coal. It sets a policy of supporting domestic coal by removing federal regulatory barriers to coal production, and directs Interior and Agriculture to \"prioritize coal leasing and related activities\" as the primary land use for federal lands with identified coal and to expedite coal leasing.",
+      "subjects": [
+        "more coal mining",
+        "coal leasing on public land",
+        "faster coal leasing",
+        "looser rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:18.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "383a99ae46a03bc230b0ca4c8e0f43100d1c3b05396dd4861f71c5663d61213a",
       "kind": "own-words",
       "url": "https://www.presidency.ucsb.edu/documents/remarks-the-presidential-election-0",
@@ -280,6 +398,35 @@
       ],
       "found": 7,
       "at": "2026-12-02T21:52:03.224Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling",
+        "drilling on federal lands and waters",
+        "Arctic refuge leasing",
+        "faster drilling permits",
+        "coal leasing",
+        "coal mining on public land",
+        "offshore leasing",
+        "LNG export terminals and pipelines",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (1 meeting, a May 2026 interview clip about a Texas Senate race): nothing on the subject",
+        "search 1, oil gas drilling: news coverage of the January 2025 energy emergency and drilling orders; led to the official order texts",
+        "search 2, offshore drilling or public lands leasing: coverage of the Interior offshore leasing program; the Interior pages are agency statements, not saved, and the January 2025 offshore withdrawal memo page was not found (404)",
+        "search 3, fracking or coal mining: coverage of the April 2025 coal orders; led to the official coal order text",
+        "search 4, energy issues: mostly 2016 campaign material plus the White House energy page; ontheissues.org and a 2016 Ballotpedia page seen as leads only, not fetched",
+        "search 5, drilling permits or lease sale or Arctic refuge: coverage of Interior finalising Arctic refuge leasing; no direct quote from the person in it",
+        "search 6, site search of the White House site for drilling oil gas energy: the energy priorities page and presidential action pages; read the executive orders on energy, Alaska and coal and the inaugural address on whitehouse.gov",
+        "official White House site: read",
+        "not reviewed: Ballotpedia current page, congress.gov (not applicable to a president), campaign site"
+      ],
+      "found": 5,
+      "at": "2026-12-22T20:39:18.079Z",
       "by": "source-collector"
     },
     {

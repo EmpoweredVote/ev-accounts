@@ -177,6 +177,27 @@
           "sha256": "e7be4c6c9d6f2a4831b6be9e07485f6843f681d77ad03aab079fe149c5c62dfb"
         }
       }
+    },
+    {
+      "id": "116d4dc8264b51727aaa1c5c604e189732f356c35002cca6d5d1e2efcbaef902",
+      "kind": "own-words",
+      "url": "https://doughertyfordelegate.com/priorities",
+      "date": "2025-06-01",
+      "date_precision": "year",
+      "passage": "Environmental policies that increase use of renewable energies, improve air quality, bolster protections and water quality to the tributaries of the Chesapeake.",
+      "note": "Campaign priorities page lists environmental policy goals: more renewable energy, better air quality, and Chesapeake tributary protection. Nothing said about drilling or mining itself; saved as the closest item. Page is undated; year is approximate.",
+      "subjects": [
+        "moving to clean energy",
+        "renewable energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:17.660Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -234,6 +255,36 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "renewable energy",
+        "no new drilling permits",
+        "fracking",
+        "coal mining",
+        "offshore drilling"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Lindsey Dougherty\" oil gas drilling: nothing on the subject (general drilling pages, none naming her)",
+        "search 2 offshore drilling OR oil and gas leasing Virginia: nothing on the subject",
+        "search 3 fracking OR coal mining: nothing on the subject",
+        "search 4 energy issues (campaign or issue page): returned her House member page, a Ballotpedia page and campaign-finance and voter-guide pages; the campaign priorities page was read",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Virginia: nothing in her own words; one advocacy-group page lists House members without a statement",
+        "search 6 site search of her campaign site for drilling oil gas energy: returned no pages from the site; the campaign site's issues and priorities pages were fetched directly instead",
+        "campaign site https://doughertyfordelegate.com/priorities (read; one environment line, nothing on drilling or mining)",
+        "campaign site https://doughertyfordelegate.com/issues (read; empty page)",
+        "blocked: https://www.givegreen.com/candidates/lindsey-dougherty (404)",
+        "https://ballotpedia.org/Lindsey_Dougherty (fetched; no own-words energy content retrieved)",
+        "House member page https://house.vga.virginia.gov/members/H0391 (confirms she is the sitting 75th District delegate since 2026-01-14; not otherwise read)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:33:17.660Z",
+      "by": "source-collector"
     }
   ]
 }

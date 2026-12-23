@@ -743,5 +743,35 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "fossil fuels",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Mary Fosse\" oil gas drilling: nothing on the subject, only unrelated well and lease pages",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing on the subject, only state and federal leasing pages not naming her",
+        "search 3 fracking or coal mining: nothing on the subject",
+        "search 4 energy issues: only a voter guide profile that lists no energy positions, and a legislator directory listing; nothing on the subject",
+        "search 5 fossil fuels or natural gas or coal mine statement: nothing on the subject",
+        "search 6 her official House caucus site: results were a building decarbonization bill release and a 2026 session welcome post; neither covers drilling or mining",
+        "blocked: https://housedemocrats.wa.gov/fosse/2026/01/19/welcome-to-the-2026-session/ (403 on curl; fetch tool summary showed only a passing mention of federal cuts to clean energy incentives, no drilling or mining)",
+        "blocked: https://housedemocrats.wa.gov/fosse/ (403 or empty)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia and other lead sites: not reviewed, allowance used on the six required searches"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:02:22.730Z",
+      "by": "source-collector"
+    }
+  ]
 }

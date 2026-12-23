@@ -243,6 +243,38 @@
       "found": 2,
       "at": "2026-10-30T20:54:19.592Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "all of the above energy",
+        "new drilling permits",
+        "lease sales"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Madison Whittle\" oil gas drilling: returned only Texas lease listings with no connection to this person; nothing on the subject",
+        "search 2 \"Madison Whittle\" offshore drilling OR oil and gas leasing Virginia: general Virginia offshore drilling coverage, never names this person; nothing on the subject",
+        "search 3 \"Madison Whittle\" fracking OR coal mining: unrelated fracking and coal pages; nothing on the subject",
+        "search 4 \"Madison Whittle\" energy issues: general congressional energy pages; nothing on the subject",
+        "search 5 \"Madison Whittle\" fossil fuels OR natural gas OR coal mine statement Virginia: only an endorsing group's release calling him all-of-the-above on energy (not his words, so not saved) and advocacy pages that do not name him",
+        "search 6 site search of the campaign site for drilling oil gas energy: no pages from that site indexed; nothing on the subject",
+        "campaign site https://whittlefordelegate.com/issues/ (read in full): issues are economic growth, guns, agriculture, parental rights, cost of living, law enforcement; nothing on energy, drilling or mining",
+        "campaign site home page https://whittlefordelegate.com: no issue content on the subject",
+        "https://americansforprosperity.org/?p=227358: endorsement release by a third party, April 2025; describes him as supporting an all-of-the-above energy approach, does not quote him; not saved as own words",
+        "https://www.branch.vote/races/2025-virginia-general-election-state-delegate-va-state-house-49/candidates/madison-john-r-whittle: voter guide summary, mentions only farmland and agriculture regulations; nothing on the subject",
+        "blocked: https://ballotpedia.org/Madison_Redd_Whittle (fetch returned an empty page)",
+        "sponsor list: covered by bulk bill data",
+        "News search on name plus energy words: no story quoting him on drilling or mining"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:32:54.339Z",
+      "by": "source-collector"
     }
   ]
 }

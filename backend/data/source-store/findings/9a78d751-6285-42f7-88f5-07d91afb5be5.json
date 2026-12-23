@@ -22,6 +22,27 @@
         "fetched_at": "2026-11-13T20:36:11.861Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9d4b16f95b91fd7a1949513882f2d99a05471fa1dc3feb0694e6c11476d9192b",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/93206/race/34941/election/1502",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a conservative, I like to conserve things, to include energy.  I back efforts to reduce energy consumption and reduce emissions that balance costs with results.",
+      "note": "Candidate's voter-guide answer on climate and energy. Says nothing about drilling or mining for oil, gas or coal; saved only because nothing closer exists.",
+      "subjects": [
+        "energy consumption and emissions",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:58:23.381Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -50,6 +71,37 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:36:11.861Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling or mining",
+        "new drilling permits and leases",
+        "fracking",
+        "offshore drilling",
+        "moving to clean energy",
+        "energy consumption and emissions"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 oil gas drilling: only Nolan County Texas lease listings and other people named Nolan; nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: general offshore leasing coverage; nothing naming this person",
+        "search 3 fracking or coal mining (with fossil fuels, natural gas, 6th district): voter-guide and ballot profiles only; nothing on drilling or mining",
+        "search 4 energy issues (campaign or issue page): race profiles, a local news questionnaire and a debate video page; one voter-guide energy answer found",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: combined with search 3; nothing on the subject",
+        "search 6 site search of campaign site for drilling oil gas energy: returned only Nolan County Texas pages; nothing on the subject",
+        "campaign site (Alan Nolan for Washington listing): page text has no energy content",
+        "Range Media questionnaire https://www.rangemedia.co/10-questions-6th-ld-elections-2026/: topics listed contain no drilling, mining or energy question; answers are in an embedded chart",
+        "Spokesman-Review candidate page: bio notes membership of the state Energy Code Technical Advisory Group; no drilling or mining statement; race confirmed on the 2026 general-election races page",
+        "not reviewed: https://www.pbs.org/video/nolan-vs-kelso-wa-6th-district-legislature-debate-ksps-pbs-j8lowh/ (debate video)",
+        "Spokane Public Radio interview page: no energy text found",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: only a 2023 school board page found; nothing on the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:58:23.381Z",
       "by": "source-collector"
     }
   ]

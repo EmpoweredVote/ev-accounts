@@ -458,6 +458,26 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "2310a281908d673cdefa6997249344fc7504948f09be7e249f7c8933d20d37a4",
+      "kind": "own-words",
+      "url": "https://cleanenergy.org/blog/wtcs-ossoff/",
+      "date": "2020-10",
+      "date_precision": "month",
+      "passage": "I will fight for a massive investment in clean and renewable energy and transitioning away from carbon-emitting energy production.",
+      "note": "Quoted by a clean-energy advocacy group's 2020 candidate profile, which attributes it to an interview he gave to CNBC. General statement about moving to clean energy; not about drilling or mining itself. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:06.583Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -515,6 +535,36 @@
       ],
       "found": 5,
       "at": "2026-12-22T19:22:34.610Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "ending fossil fuel production",
+        "pipelines",
+        "offshore drilling",
+        "Arctic refuge leasing",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned his gas-pipeline replacement bill pages and an issues aggregator; no statement on drilling itself",
+        "search 2 offshore drilling or public lands leasing: returned other lawmakers and advocacy groups; nothing from him",
+        "search 3 fracking or coal mining: returned his opposition to a titanium strip mine near the Okefenokee refuge (not oil, gas or coal, so not saved); nothing on fracking or coal",
+        "search 4 energy issues: returned his Senate office releases on solar, hydrogen, grid and gas pipelines, plus a 2020 candidate profile",
+        "search 5 drilling permits or lease sale or Arctic refuge: returned Okefenokee refuge sale and land-deal statements; nothing on drilling permits, lease sales or the Arctic refuge from him",
+        "search 6 his official site only (site: search): returned only energy security and gas pipeline releases",
+        "his official Senate site: read https://www.ossoff.senate.gov/?p=30132 (gas pipeline grant bill); nothing on drilling or mining",
+        "the Southern Alliance for Clean Energy 2020 candidate profile: read, quotes him",
+        "not reviewed: https://www.congress.gov (sponsorship lists, not opened)",
+        "not reviewed: Ballotpedia, campaign site",
+        "blocked: https://insideclimatenews.org/news/10092020/georgia-senate-2020-climate-change-david-perdue-jon-ossoff-runoff-election (no Ossoff text came back from curl)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:42:06.583Z",
       "by": "source-collector"
     },
     {

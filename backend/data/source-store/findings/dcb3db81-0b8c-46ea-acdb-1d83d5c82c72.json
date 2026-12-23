@@ -477,6 +477,28 @@
           "sha256": "a8d8c05a68728007203d89c20fe34540232b6b15f41d15005ee5544f785ee5d9"
         }
       }
+    },
+    {
+      "id": "82093a6e1dcec4383b901213905a523018d7a06fd1b9264ef1f0c53703b3c275",
+      "kind": "own-words",
+      "url": "https://farmvilleherald.com/2025/05/tammy-mulchi-electric-bills-are-high-right-now-heres-why/",
+      "date": "2025-05-04",
+      "date_precision": "day",
+      "passage": "Compared to other forms of energy production, solar and wind-powered farms are not able to hold a candle to oil and natural gas.",
+      "note": "Op-ed column in her name in a local newspaper, about electric bills and the Virginia Clean Economy Act. She says solar and wind compare poorly with oil and natural gas as energy sources. It is about power generation, not about drilling or mining itself; saved because nothing closer was found.",
+      "subjects": [
+        "oil and natural gas compared with solar and wind",
+        "moving to clean energy",
+        "electric bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:56:10.523Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -503,6 +525,33 @@
       "found": 0,
       "at": "2026-10-28T16:32:04.236Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and natural gas compared with solar and wind",
+        "moving to clean energy",
+        "electric bills and clean energy mandate",
+        "offshore wind"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: nothing on the subject (results were other people and places)",
+        "search 2 offshore drilling or oil and gas leasing Virginia: nothing on the subject (only state gas and oil board dockets naming other people)",
+        "search 3 fracking or coal mining: nothing on the subject",
+        "search 4 energy issues: returned one op-ed in her name in a local newspaper, fetched and saved",
+        "search 5 fossil fuels, natural gas, coal mine statement Virginia: nothing on the subject",
+        "search 6 official site drilling oil gas energy: no page from her Senate site returned; nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Tammy_Mulchi (403)",
+        "blocked: https://www.tammymulchi.com (no connection)",
+        "the legislature's member directory page fetched; no subject content",
+        "The Farmville Herald op-ed page by her, May 2025, confirms she writes as a state senator"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:56:10.523Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -22,6 +22,27 @@
         "fetched_at": "2026-11-13T20:40:02.457Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5e3f1d6f59b07ffbba2e3153508a4761147834d246587d93005ea3904982ab60",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/93017/race/34937/election/1502",
+      "date": "2026-07-01",
+      "date_precision": "month",
+      "passage": "Diversified mix of nuclear power, hydropower and natural gas will supply the growing demand for electricity. Those three sources of energy have high reliability, and are renewable.",
+      "note": "Her voter guide answer on the most reliable energy source for rising electricity demand; names natural gas as part of the mix. Says nothing about drilling or mining itself. Date is approximate (2026 primary season).",
+      "subjects": [
+        "natural gas as part of electricity supply",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:58.941Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -50,6 +71,33 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:40:02.457Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "natural gas as part of electricity supply",
+        "gas tax",
+        "all of the above energy",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were about other people",
+        "search 2 (offshore drilling / oil and gas leasing Washington): nothing on the subject",
+        "search 3 (fracking or coal mining): nothing on the subject",
+        "search 4 (energy issues): found voter guide profile and a news story; the voter guide has one energy answer",
+        "search 5 (fossil fuels / natural gas / coal mine statement): nothing on the subject",
+        "search 6 (official site): no campaign or official site found; voter guide pages did not show an address",
+        "https://ivoterguide.com/candidate/93017/race/34937/election/1502 (voter guide questionnaire, read in full; confirms race and 2026 general election date)",
+        "https://www.spokanepublicradio.org/regional-news/2026-07-18/chase-aide-seeks-to-become-his-legislative-seat-mate (interview story; only gas tax, nothing on drilling or mining)",
+        "a voter guide listing shows her on the Nov 3 2026 general ballot for House District 4 Position 1; not opened",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not opened; no state legislative record (candidate only)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:57:58.941Z",
       "by": "source-collector"
     }
   ]

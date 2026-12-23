@@ -627,6 +627,35 @@
       "found": 0,
       "at": "2026-10-30T22:55:24.339Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only unrelated Durant place and lease pages, nothing on this person",
+        "search 2 offshore drilling or leasing Virginia: general offshore drilling coverage, none naming this person",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: nothing on this person",
+        "search 5 fossil fuels, natural gas, coal mine statement Virginia: advocacy and news pages, none naming this person",
+        "search 6 official site drilling oil gas energy: no pages from her own sites indexed; nothing on the subject",
+        "the Virginia Senate member page https://apps.senate.virginia.gov/Senator/memberpage.php?id=S120 fetched: nothing on the subject",
+        "blocked: https://www.taradurant.com (403)",
+        "blocked: https://ballotpedia.org/Tara_Durant (bot check, empty response)",
+        "not reviewed: https://senatortaradurant.com (no connection)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:33:13.858Z",
+      "by": "source-collector"
     }
   ]
 }

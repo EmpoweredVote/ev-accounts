@@ -521,5 +521,37 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on drilling or mining",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "search 1 'Joe Timmons oil gas drilling': returned only Texas lease records for other people with the surname; nothing on him",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned state leasing rules and federal leasing news; none name him",
+        "search 3 fracking or coal mining: returned general Washington fossil fuel advocacy pages; none name him",
+        "search 4 energy issues: returned US House member energy pages; none name him",
+        "search 5 fossil fuels, natural gas, coal mine statement Washington: returned general policy pages; none name him",
+        "search 6 official site drilling oil gas energy: the site's own search for oil, drilling and fossil returned nothing; energy and natural gas hits were budget and session updates (clean energy and climate spending only, nothing on drilling or mining)",
+        "official House member page https://housedemocrats.wa.gov/timmons/ and three news posts (2023-05-23, 2025-09-10, 2026-02-27): read, nothing on drilling or mining",
+        "campaign site: no separate issues page found",
+        "Ballotpedia https://ballotpedia.org/Joe_Timmons: fetch returned empty; blocked",
+        "Cascadia Daily News 2026-10-13 candidate story: read, covers healthcare, taxes, water rights; nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "status: sitting 42nd District House member, ran for a third term in 2026"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:02:14.298Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -582,6 +582,26 @@
           "sha256": "3e23902b1c60b9d77e61b58972c56569e14d2b042ce15d4ae903ff61db7c857a"
         }
       }
+    },
+    {
+      "id": "991687ebbd5ee0e665c3f48387e26bb932554dd96898958b78a00f89a19335d8",
+      "kind": "own-words",
+      "url": "https://philforvirginia.com/issues/",
+      "date": "2026-12-10",
+      "date_precision": "day",
+      "passage": "Build on the Virginia Clean Economy Act, which is accelerating the transition to sustainable, affordable sources of energy and propelling a fast-growing clean energy sector in Hampton Roads;",
+      "note": "Campaign issues page (date is the page's last-modified date) lists a pledge to build on the state clean economy law. It says nothing directly about drilling or mining for oil, gas or coal; saved because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:54:33.764Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -633,6 +653,35 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "pipelines and export terminals"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (oil gas drilling): returned his Ballotpedia, official House and campaign pages, and bill trackers; nothing on drilling",
+        "search 2 (offshore drilling or oil and gas leasing): nothing on him; only general Virginia offshore drilling coverage",
+        "search 3 (fracking or coal mining): nothing on him; results were about other people",
+        "search 4 (energy issues): returned his campaign issues page and energy bill listings (storage, solar permitting, utility rate review); read the issues page",
+        "search 5 (fossil fuels, natural gas, coal mine statement): nothing on him on drilling or mining",
+        "search 6 (his campaign site, drilling oil gas energy): the search tool returned no pages from the site; fetched https://philforvirginia.com/issues/ directly and it mentions clean energy only, with no drilling or mining wording",
+        "campaign site https://philforvirginia.com/issues/ read; no drilling or mining passage",
+        "iVoterGuide questionnaire pages (2023 and 2025): he left the fracking and environmental-regulation questions unanswered",
+        "Ballotpedia: no drilling, fracking or offshore wording",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:54:33.764Z",
+      "by": "source-collector"
     }
   ]
 }

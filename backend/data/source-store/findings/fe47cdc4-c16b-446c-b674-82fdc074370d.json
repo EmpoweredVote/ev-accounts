@@ -670,6 +670,27 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "d263c2451e2b1653af417a63b96c1d7dbc89e5fbc5b4333cc79194ff74ce5d22",
+      "kind": "own-words",
+      "url": "https://bonitaforva.com/issues/",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "She supports expanding clean energy initiatives that create jobs while reducing carbon emissions and works to ensure historically marginalized communities are not disproportionately impacted by pollution and environmental hazards.",
+      "note": "Campaign issues page, written in the third person under 'Environmental Justice'. Mentions clean energy and pollution only; says nothing on drilling or mining for oil, gas or coal. Page is undated; the date is the date fetched.",
+      "subjects": [
+        "moving to clean energy",
+        "pollution"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:34:45.502Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -691,6 +712,36 @@
       "found": 0,
       "at": "2026-10-28T16:31:15.028Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "clean energy",
+        "climate resiliency",
+        "no new drilling permits",
+        "offshore drilling",
+        "coal mining",
+        "fracking",
+        "oil and gas leasing"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 '\"Bonita Anthony\" oil gas drilling': returned only Texas lease records, nothing about this person",
+        "search 2 '\"Bonita Anthony\" offshore drilling OR \"oil and gas\" leasing Virginia': general Virginia offshore history, nothing naming her",
+        "search 3 '\"Bonita Anthony\" fracking OR coal mining': Australian fracking material, nothing about her",
+        "search 4 '\"Bonita Anthony\" energy issues': other people named Anthony, and a lead to her campaign issues page",
+        "search 5 '\"Bonita Anthony\" fossil fuels OR \"natural gas\" OR \"coal mine\" statement Virginia': advocacy and state energy reports, nothing naming her",
+        "search 6 official site query on drilling oil gas energy: no pages from her sites returned",
+        "campaign site issues page https://bonitaforva.com/issues/: read; only a clean-energy line under environmental justice, nothing on drilling or mining",
+        "House of Delegates member page https://hodnav.house.virginia.gov/members/H0353: confirms 92nd district seat; nothing on the subject",
+        "blocked: https://ballotpedia.org/Bonita_Anthony (empty response)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.branch.vote/races/2025-virginia-general-election-state-delegate-va-state-house-92/candidates/bonita-anthony (no energy position shown in search snippet; fetch gave no usable text)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:34:45.502Z",
+      "by": "source-collector"
     }
   ]
 }

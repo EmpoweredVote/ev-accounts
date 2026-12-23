@@ -561,6 +561,26 @@
         "fetched_at": "2026-11-13T20:36:18.222Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1c7b2f086a8cfe3592a6857b2da2d56a17883f3786f2276d4d2ebde8003f4abf",
+      "kind": "own-words",
+      "url": "https://aprilconnors.houserepublicans.wa.gov/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Our community deserves strong leadership and practical solutions. That is why I am focused on the challenges families, students and employers are facing, including the rising cost of living, K-12 education, housing affordability and reliable energy for the future.",
+      "note": "Home page statement listing reliable energy among her priorities. It does not mention drilling or mining for oil, gas or coal.",
+      "subjects": [
+        "reliable energy (general, nothing closer found)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:01:25.610Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -589,6 +609,39 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:36:18.222Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil gas coal",
+        "no new drilling permits",
+        "drilling limits and setbacks",
+        "fracking",
+        "offshore drilling and leasing",
+        "more or faster drilling",
+        "coal mining",
+        "pipelines and export terminals",
+        "all of the above energy",
+        "reliable energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances on file",
+        "search 1 (name + oil gas drilling): nothing on the subject; no result named her",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): nothing on the subject",
+        "search 3 (name + fracking or coal mining): nothing on the subject",
+        "search 4 (name + energy issues Washington): returned her legislature member page and a mailer listing her committees; nothing on drilling or mining",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Washington): nothing on the subject",
+        "search 6 (her official House caucus site, drilling oil gas energy): returned member pages and bill listings; nothing on drilling or mining",
+        "her official House member site https://aprilconnors.houserepublicans.wa.gov/: read; only general mentions of reliable and lower-cost energy, nothing on drilling or mining",
+        "https://leg.wa.gov/legislators/member/34027: member page confirms office, no statements",
+        "blocked: https://ballotpedia.org/April_Connors (empty response)",
+        "https://www.aprilconnors.com: a real estate site, not hers, not used",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:01:25.610Z",
       "by": "source-collector"
     }
   ]

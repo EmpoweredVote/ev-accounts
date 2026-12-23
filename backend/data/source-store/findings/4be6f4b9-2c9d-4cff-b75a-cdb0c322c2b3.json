@@ -1111,6 +1111,27 @@
         "fetched_at": "2026-11-13T20:46:16.551Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3bf72f9fd7a1403c9c7a9194127b31062e9124d19a2f260ab400aa6a7880a62c",
+      "kind": "own-words",
+      "url": "https://perrydozier.src.wastateleg.org/e-newsletter-visit-governor-ferguson-takes-agricultural-turn/",
+      "date": "2026-06-26",
+      "date_precision": "day",
+      "passage": "This hidden gas tax is why Washington is consistently ranked #2 or #3 in the nation for highest gas prices — a dubious distinction I would rather not have.",
+      "note": "From his newsletter. He says the state carbon allowance auction adds cost to gasoline and diesel and that Senate colleagues asked the governor to suspend the Climate Commitment Act. This is about fuel prices, not drilling or mining itself; saved because nothing closer was found.",
+      "subjects": [
+        "gas and diesel prices",
+        "state cap-and-trade program and fuel cost"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:29:23.359Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1136,6 +1157,32 @@
       ],
       "found": 4,
       "at": "2026-11-13T20:46:16.551Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "gas and diesel prices",
+        "state cap-and-trade program and fuel cost",
+        "no direct statement on drilling or mining for oil, gas or coal found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Perry Dozier\" oil gas drilling: only Texas lease pages for other people named Dozier",
+        "search 2 offshore drilling / oil and gas leasing Washington: general federal leasing pages, nothing naming him",
+        "search 3 fracking OR coal mining: unrelated Ohio and Appalachia pages, nothing on him",
+        "search 4 energy issues Washington: led to his Senate caucus site pages on the carbon program and gas prices, a 2023 podcast, a 2026 newsletter",
+        "search 5 fossil fuels / natural gas / coal mine statement Washington: same site tag pages; a fossil fuel treaty memorial surfaced but no link to him confirmed",
+        "search 6 site search of his official site for drilling oil gas energy: no pages from his site returned",
+        "his official Senate site: read the Climate Commitment Act and carbon tax tag pages, which show a 2026 newsletter on fuel prices; the gas-prices category page returned not found",
+        "blocked: https://ballotpedia.org/Perry_Dozier (fetch returned an empty page)",
+        "not reviewed: https://src.wastateleg.org/?p=12369 (2023 podcast, audio)",
+        "sponsor list: covered by bulk bill data",
+        "scope: sitting state senator for the 16th district, elected 2020; not a 2026 candidate"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:29:23.359Z",
       "by": "source-collector"
     }
   ]

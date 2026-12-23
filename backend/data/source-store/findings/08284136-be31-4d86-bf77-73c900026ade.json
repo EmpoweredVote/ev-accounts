@@ -789,6 +789,36 @@
       "found": 0,
       "at": "2026-10-30T15:13:16.257Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "gas-fired power plant",
+        "energy town hall"
+      ],
+      "places": [
+        "identity: sitting House of Delegates member for District 76 (Chesterfield), won the November 2025 general election; in scope",
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only her member page, campaign priorities page, Ballotpedia and bill trackers; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing: returned general Virginia offshore drilling coverage that does not name her; nothing on the subject",
+        "search 3 fracking or coal mining: returned unrelated fracking and mining pages that do not name her; nothing on the subject",
+        "search 4 energy issues: returned a local TV story about her November 2026 energy town hall (utility bills, reliability) with no direct quote from her on drilling or mining; her priorities page covers health care and public safety",
+        "search 5 fossil fuels or natural gas or coal mine statement: returned a paywalled newsletter item (March 2024) on a joint statement by nine legislators against a new gas-fired power plant in Chesterfield; body paywalled, so no passage could be copied; it concerns a power plant, not drilling or mining",
+        "search 6 her own site on drilling oil gas energy: the search returned no pages from her site; the campaign home page and the priorities page (404 on fetch) have no energy or drilling text",
+        "campaign site: read home page, no drilling, mining or energy text",
+        "Ballotpedia: read, nothing on drilling or mining",
+        "blocked: https://virginiapoliticalnewsletter.substack.com/p/nine-central-virginia-legislators (paywalled body)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:31:45.564Z",
+      "by": "source-collector"
     }
   ]
 }

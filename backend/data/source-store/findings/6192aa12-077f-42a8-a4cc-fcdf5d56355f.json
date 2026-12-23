@@ -851,6 +851,49 @@
       }
     },
     {
+      "id": "1e5754338d3d609b029d2899cc48696d8895d36990ec43e156cbc0eb28fdd1d8",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/elections/an-illinois-dem-helped-biden-cancel-keystone-now-shes-campaigning-on-us-energy-independence/",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "passage": "transition to clean, renewable energy like wind and solar instead of fossil fuels.",
+      "note": "A news story quotes this phrase from her 2022 campaign materials; the story's own wording is that she stressed winding down oil and gas production. The page quotes only the fragment, not a full sentence of hers. The outlet is a critical one and she did not comment to it.",
+      "subjects": [
+        "moving to clean energy",
+        "winding down oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:40.167Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "622c4af37645721c1064ec41025285c078c4cf986179177f6c4e0e30b2f80a5e",
+      "kind": "own-words",
+      "url": "https://budzinski.house.gov/posts/budzinski-continues-bipartisanship-with-vote-to-end-oil-sales-to-china-from-u-s-reserves",
+      "date": "2023-01-12",
+      "date_precision": "day",
+      "passage": "Our adversaries have no business benefiting from American energy production, especially while working families struggle with high gas prices,",
+      "note": "Her statement on a bill to stop strategic reserve oil sales to China; it supports banning oil exports to adversary nations and energy independence. It is about reserve sales and prices, not drilling itself, so saved only as the closest item found.",
+      "subjects": [
+        "energy independence",
+        "oil exports from the strategic reserve",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:40.167Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "5af0231737477579dec0aeb3d8409785413130973a2a67f3a62452df19c19d17",
       "kind": "record",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/6440",
@@ -947,6 +990,38 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "winding down oil and gas production",
+        "energy independence",
+        "oil exports from the strategic reserve",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "lease sales"
+      ],
+      "places": [
+        "In scope: sitting member for Illinois' 13th district, her official site shows current posts through Dec 2026; she was on the Nov 3 2026 ballot",
+        "On the Record (0 meetings)",
+        "search 1 \"Nikki Budzinski\" oil gas drilling: a 2022 news story about her campaign energy pledge, plus a public lands scorecard page",
+        "search 2 offshore drilling OR public lands leasing: nothing on the subject naming her",
+        "search 3 fracking OR coal mining: nothing on the subject naming her",
+        "search 4 energy issues: her official energy page (empty list), an affordability working group post (nothing on drilling), a 2023 strategic reserve release, a 2022 news story",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing naming her",
+        "search 6 official site drilling oil gas energy: returned no pages from her site; fetched her energy resource page directly, it lists no items",
+        "blocked: https://nikkiforcongress.com/?p=7170",
+        "blocked: https://ballotpedia.org/Nikki_Budzinski",
+        "not reviewed: https://www.eenews.net/articles/podesta-protege-navigates-labor-environment-divide/ (page returned almost no text)",
+        "congress.gov sponsorship records not searched separately; votes already on file"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:42:40.167Z",
+      "by": "source-collector"
     },
     {
       "topic_key": "2020-election",

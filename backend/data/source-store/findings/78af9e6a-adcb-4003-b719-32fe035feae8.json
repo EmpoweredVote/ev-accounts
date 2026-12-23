@@ -1837,6 +1837,151 @@
       }
     },
     {
+      "id": "f6514cfb3f63606f992c0ccbe52705e851f90dc8fe0f2b221dfaf975debffce1",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0144.html",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-144-2023",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2023-02-22: yea (tally 55–14); census gate: none.",
+      "subjects": [
+        "Makes underground mine infrastructure eligible for a state tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:09:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-HB-144-2023.enrolled.txt",
+          "sha256": "55a788cc55f8b162a137c09a43239b3ff78cdc7df88999bc5a706f0e0043fbad"
+        }
+      }
+    },
+    {
+      "id": "47687d5ac90baabe224c2d4584ea20365f62f139d7006e7fed66b40f1d660b5e",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0144.html",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-144-2023",
+      "act": "yea",
+      "motion": "House concurs with Senate amendment",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "UT House, House concurs with Senate amendment, 2023-03-03: yea (tally 68–2); census gate: near-unanimous.",
+      "subjects": [
+        "Makes underground mine infrastructure eligible for a state tax credit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:09:07.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-3/UT-HB-144-2023.enrolled.txt",
+          "sha256": "55a788cc55f8b162a137c09a43239b3ff78cdc7df88999bc5a706f0e0043fbad"
+        }
+      }
+    },
+    {
+      "id": "936b4477ae2275b47515b3476f10abfcebc167fb109f071eef1ba358e45f02e4",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0437.html",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-437-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-02-20: yea (tally 67–0); census gate: multi-subject.",
+      "subjects": [
+        "Creates a faster permit review track that the oil, gas and mining division may use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:21:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-HB-437-2026.enrolled.txt",
+          "sha256": "9e52bb4eedd6cc7ce69e5524d7688169bcc8d87f857bdb3337612c6e130e2004"
+        }
+      }
+    },
+    {
+      "id": "cd265da98ea8c39d505e8b7e6ee35d31d6108a6dba00c72e326cf9b2f4e7c1a3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0254.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-254-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-05: nay (tally 60–12); census gate: multi-subject.",
+      "subjects": [
+        "Faster permitting by the state environmental agency and the oil, gas and mining division"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:18:29.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SB-254-2026.enrolled.txt",
+          "sha256": "2a41c6b53bc6ab1438f3c573ac332e8adf8c33d7a7cdcfc1b9c0a8962e81098b"
+        }
+      }
+    },
+    {
+      "id": "63f316e2c4b6c154b6f31229be8b5d2e686ef88f8c20380401b474430598fb85",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/bills/static/SCR008.html",
+      "date": "2021-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-SCR-8-2021",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2021-03-05: yea (tally 55–16); census gate: none.",
+      "subjects": [
+        "Presses the federal government to hold the lease sales the law requires"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:18:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/UT-SCR-8-2021.enrolled.txt",
+          "sha256": "173a70a2ed79a5c6a44b92147b524b5bf0b6d9b01387be9f6ff3842dfcb22d10"
+        }
+      }
+    },
+    {
       "id": "192b7d7c7d7037ae829d390db0a5ba143b36a6f3726c8273a73ae4a37cfe6951",
       "kind": "record",
       "url": "https://le.utah.gov/~2022/bills/static/HB0374.html",

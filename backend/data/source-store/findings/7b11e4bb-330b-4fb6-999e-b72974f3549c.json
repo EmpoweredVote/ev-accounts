@@ -121,6 +121,27 @@
         "fetched_at": "2026-10-30T23:19:26.792Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e92f6e73a2844b0375e4d07476852d11a5a522e962904a70ed9e822540418793",
+      "kind": "own-words",
+      "url": "https://www.davisfordelegate.com/issues",
+      "date": "2025-01-01",
+      "date_precision": "year",
+      "passage": "In order to do that, we must prevent liberals from California and career lobbyists from setting Virginia’s energy policy.",
+      "note": "Campaign issues page; a general line on who should set state energy policy, with nothing on drilling or mining. Date is approximate (page undated).",
+      "subjects": [
+        "energy policy",
+        "electric and gas bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:18.308Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -166,6 +187,32 @@
       ],
       "found": 2,
       "at": "2026-10-30T23:19:26.792Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "energy policy",
+        "electric and gas bills",
+        "oil and gas drilling",
+        "fracking"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site issues page https://www.davisfordelegate.com/issues (read; energy policy and utility bills only, nothing on drilling or mining)",
+        "search 1 oil gas drilling: returned his Ballotpedia page, House member page and campaign finance reports, no statement of his own on drilling",
+        "search 2 offshore drilling or leasing: nothing on him, only general Virginia offshore drilling coverage",
+        "search 3 fracking or coal mining: nothing on him, results were about a different person with the same surname",
+        "search 4 energy issues: found his campaign issues page",
+        "search 5 fossil fuels, natural gas, coal mine statement: nothing on him, results were about a different person with the same surname",
+        "search 6 official site drilling oil gas energy: the site filter returned nothing from his site; the campaign issues page was read directly",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: page fetched, nothing on the subject",
+        "blocked or not usable: https://ivoterguide.com/candidate/75249/race/18966/election/1312 (the fracking answer is marked 'Did not answer', so not his own words)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:55:18.308Z",
       "by": "source-collector"
     }
   ]

@@ -23,6 +23,27 @@
       }
     },
     {
+      "id": "d96882e38006bea8d46097a552a2014ef40278c1f94b843a2d372c392dcf3c1b",
+      "kind": "own-words",
+      "url": "https://bridgemi.com/michigan-environment-watch/as-energy-prices-rise-senate-candidates-clash-over-clean-power-future/",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "passage": "Rogers said he supports an “all of the above” approach that prioritizes domestic energy production and meets residential and business utility needs.",
+      "note": "A news story's sentence reporting what he said, with only the phrase \"all of the above\" in his own words; Bridge Michigan wrote the rest. He backs an all-of-the-above energy approach that puts domestic production first. It does not mention drilling or mining by name.",
+      "subjects": [
+        "all of the above energy",
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:54.774Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "b4995ea444c8a4d84d40975fddbf843351b3300e3bd7861d99df32188d11844d",
       "kind": "own-words",
       "url": "https://michiganpublic.org/politics-government/2024-07-24/michigans-u-s-senate-race-meet-republican-candidate-mike-rogers",
@@ -67,6 +88,37 @@
       ],
       "found": 1,
       "at": "2026-10-30T14:59:41.460Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "all of the above energy",
+        "domestic energy production",
+        "gas prices",
+        "Great Lakes drilling",
+        "offshore lease sales",
+        "Arctic refuge leasing",
+        "coal",
+        "fracking"
+      ],
+      "places": [
+        "Scope note: this person is a former House member and the 2026 Senate nominee in Michigan (unopposed in the August 4 primary per https://www.clickondetroit.com/news/local/2026/08/05/michigan-senate-primary-sets-up-el-sayed-rogers-showdown-in-high-stakes-november-race/), not a sitting member of Congress. The mikerogers.house.gov site belongs to a different person with the same name (Alabama) and was not used.",
+        "On the Record: 0 appearances and 0 candidates",
+        "Search 1 (oil gas drilling): returned ontheissues.org leads, a 2024 E&E News story (fetched; it quotes no words of his, only campaign claims about Great Lakes drilling votes), and a votesmart statement list (blocked: https://justfacts.votesmart.org/candidate/public-statements/8751/mike-rogers/104/oil-and-gas?s=date)",
+        "Search 2 (offshore drilling OR public lands leasing): nothing on the subject; results were about federal leasing programs and did not name him",
+        "Search 3 (fracking OR coal mining): nothing on the subject; results were state fracking background and a different Mike Rogers",
+        "Search 4 (energy issues): returned a June 2026 Bridge Michigan story that quotes him on energy generally (saved), plus fact-checks on gas tax and energy tax claims (not on drilling)",
+        "Search 5 (drilling permits OR lease sale OR Arctic refuge): nothing on the subject; results never named him",
+        "Search 6 (his site only): the search tool returned no pages from the campaign site; I fetched https://www.rogersforsenate.com/ directly, whose home page mentions only lowering the cost of gas and nothing on drilling or mining; the /issues and /energy pages returned no usable text",
+        "blocked: https://www.congress.gov/bill/112th-congress/house-bill/909 (could not confirm his cosponsorship of H.R. 909 or the 2016 Interior appropriations amendment vote from an official page, so neither is saved as a record)",
+        "blocked: https://www.metrotimes.com/news/mike-rogers-calls-for-gas-tax-suspension-after-voting-for-tax-hike-and-saying-suspensions-may-not-lower-prices/",
+        "Ballotpedia page for him returned empty text; ontheissues.org used only as a lead",
+        "Bridge Michigan 2026 Senate energy story fetched and read"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:44:54.774Z",
       "by": "source-collector"
     },
     {

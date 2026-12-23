@@ -220,6 +220,39 @@
       "found": 2,
       "at": "2026-11-13T20:36:10.075Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "new drilling permits",
+        "energy production",
+        "natural gas",
+        "fossil fuels"
+      ],
+      "places": [
+        "identity: state House member for Legislative District 7, Position 1, in office since January 2025 (https://leg.wa.gov/legislators/member/35409); 2026 primary and general results not confirmed by any page I could reach (the state 2026 results page returned nothing)",
+        "On the Record: 0 appearances on file for this person",
+        "search 1 (name + oil gas drilling): returned only other people and general drilling pages; nothing on this person",
+        "search 2 (name + offshore drilling OR oil and gas leasing Washington): returned federal and state offshore leasing pages and press releases from others; nothing naming this person",
+        "search 3 (name + fracking OR coal mining): returned unrelated fracking and coal pages; nothing on this person",
+        "search 4 (name + energy issues): returned other officials' issue pages; no issue page for this person found",
+        "search 5 (name + fossil fuels OR natural gas OR coal mine statement Washington): returned state agency and legislature pages on fossil fuel policy; nothing naming this person",
+        "search 6 (official site only, drilling oil gas energy): the search tool did not return pages from the House caucus site for him; I fetched the caucus site's own search page for 'energy' and it showed only other members' energy items, none by him",
+        "his official newsletter of 2026-01-23 (https://content.govdelivery.com/accounts/WALEGHRCENGELL/bulletins/405d38e): read; covers taxes and the budget, nothing on drilling or mining",
+        "the legislature's member page https://leg.wa.gov/legislators/member/35409: fetched, only site navigation text, nothing on the subject",
+        "Ballotpedia (https://ballotpedia.org/David_Engell): fetch returned an empty page; the search snippet lists the profile under a different first name, so not relied on",
+        "Wikipedia page for him: fetched, a short stub with no energy content",
+        "sponsor list: covered by bulk bill data",
+        "no campaign site found; he does not hold a committee seat shown to touch the subject, so searches 1 and 4 were the minimum and returned nothing"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:59:31.704Z",
+      "by": "source-collector"
     }
   ]
 }

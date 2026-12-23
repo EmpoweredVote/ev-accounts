@@ -27,6 +27,36 @@
       "found": 0,
       "at": "2026-11-13T20:39:06.607Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling and mining",
+        "new drilling permits and leases",
+        "offshore drilling",
+        "fracking",
+        "energy issues",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 (name + oil gas drilling): returned only general drilling pages, nothing naming this person",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): returned only other officials' offshore drilling material, nothing on this person",
+        "search 3 (name + fracking OR coal mining): nothing naming this person",
+        "search 4 (name + energy issues): nothing naming this person",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Washington): one lead to a 2024 party-council questionnaire PDF, which returned page not found when fetched; nothing else",
+        "search 6 (official site): fetched https://electdeken.com directly and /issues; the campaign site text covers affordability, workers and families only, nothing on drilling, mining or energy",
+        "campaign site https://electdeken.com: read; nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Deken_Letinich: fetch returned an empty page, not reviewed",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-18-house-position-2/ (403)",
+        "https://ivoterguide.com/candidate/81816/race/34966/election/1502: read; lists him in the Nov 3, 2026 general election for District 18 House; energy and climate questions marked did not answer",
+        "https://thereflector.com/stories/18th-district-candidate-aims-to-improve-lives-of-working-families,360988: read; 2024 profile, nothing on energy or drilling",
+        "sponsor list: covered by bulk bill data; he holds no legislative office, so no floor votes"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:57:20.358Z",
+      "by": "source-collector"
     }
   ]
 }

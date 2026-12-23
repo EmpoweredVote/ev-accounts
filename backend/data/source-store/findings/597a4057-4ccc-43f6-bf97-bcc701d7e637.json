@@ -830,6 +830,34 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "natural gas",
+        "energy production"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 (name oil gas drilling): returned his House member listing and Ballotpedia profile confirming District 63 delegate; the rest concerned a different Scott (a U.S. House member); nothing on the subject",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): only a different Scott's offshore statements; nothing on the subject for this person",
+        "search 3 (fracking or coal mining): his profile pages only; fracking and coal hits were about other legislators; nothing on the subject",
+        "search 4 (energy issues): no campaign or issue page found; results were about other people and general state energy reports; nothing on the subject",
+        "search 5 (fossil fuels or natural gas statement, Virginia): profile pages only; a vote-tracking site lists a gas-ban preemption bill vote (a vote, covered by bulk bill data); no statements found",
+        "search 6 (official site drilling oil gas energy): no pages from his campaign site were indexed; nothing on the subject",
+        "https://www.fredericksburgfreepress.com/2025/10/02/free-press-candidate-questionnaire-phillip-scott/ (his 2025 candidate questionnaire; only comments on data centers, nothing on drilling or mining)",
+        "https://hodnav.house.virginia.gov/members/H0342 (member page; confirms the office; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Phillip_Scott_(Virginia) (fetch returned an empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:54:53.503Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -659,6 +659,35 @@
       "found": 4,
       "at": "2026-10-30T20:49:34.152Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "natural gas",
+        "Chesterfield gas plant"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned unrelated well and lease pages, nothing about this person",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore history, nothing naming this person",
+        "search 3 fracking or coal mining: unrelated pages, nothing naming this person",
+        "search 4 energy issues: unrelated pages, nothing naming this person",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: advocacy-group pages, nothing naming this person",
+        "search 6 site search of the campaign site for drilling oil gas energy: no pages of the site indexed, nothing on the subject",
+        "the campaign site https://glensturtevant.com (home page read; lists education, taxes, law enforcement, jobs, veterans; nothing on the subject); issues page https://glensturtevant.com/issues/ returned no energy text",
+        "https://ballotpedia.org/Glen_Sturtevant: not reviewed, page returned empty to the fetch tool and to curl",
+        "blocked: https://apps.senate.virginia.gov/Senator/memberpage.php?id=S99 (no usable text returned)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:55:52.667Z",
+      "by": "source-collector"
     }
   ]
 }

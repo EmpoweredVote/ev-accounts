@@ -1,6 +1,28 @@
 {
   "politician_id": "54307367-1080-4a1a-b790-c384aa3c22ca",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7c62a3c98e37d6de62cccd133197105ab4870fca5a00df152cd96d98f8d22bec",
+      "kind": "own-words",
+      "url": "https://www.votejaelynn.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We SHOULD hold big oil accountable to the harm we’ve done to our environment",
+      "note": "A line on her campaign priorities page about making oil companies answer for environmental harm. It says nothing about drilling or mining itself. Saved because nothing closer exists.",
+      "subjects": [
+        "big oil accountability",
+        "no statement on drilling or mining itself"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:51.771Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +48,38 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:40:11.375Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "big oil accountability",
+        "moving to clean energy",
+        "gas tax"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + oil gas drilling): returned only operators and wells with the surname Scott, nothing about this person",
+        "search 2 (name + offshore drilling or oil and gas leasing, Washington): general offshore drilling news, none naming this person",
+        "search 3 (name + fracking or coal mining): nothing about this person",
+        "search 4 (name + energy issues, Washington candidate): campaign coverage and voter guides; none on drilling or mining; led to the campaign site",
+        "search 5 (name + fossil fuels or natural gas or coal mine statement, Washington): nothing by this person; results were about a different legislator",
+        "search 6 (site search of the campaign site for drilling oil gas energy): the search returned nothing from that site; I fetched the campaign home, about and priorities pages directly instead",
+        "campaign site https://www.votejaelynn.com/priorities read: one line on big oil accountability, nothing on drilling or mining; home and about pages read, nothing on the subject",
+        "news stories read (https://www.opb.org/article/2026/08/13/washington-jaelynn-scott-legislator/ and the Urbanist profile): nothing on drilling or mining; the profile quotes her only on a gas tax",
+        "the local party endorsement questionnaire PDF: not reviewed: https://37dems.org/wp-content/uploads/2026/05/State-House-LD-37-Representative-Pos.-2-Jaelynn-Scott.pdf (text could not be read by my tool)",
+        "Ballotpedia: not reviewed, not searched",
+        "sponsor list: covered by bulk bill data",
+        "ballot status: a news story from 2026-08-13 reports she won the August primary with over 88 percent against one independent, so she is on the November ballot; she holds no office yet that touches the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:57:51.771Z",
       "by": "source-collector"
     }
   ]

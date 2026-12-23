@@ -1,6 +1,28 @@
 {
   "politician_id": "6b0a5417-9094-447f-8df7-d868aab762eb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2c52de9d0fb658cd07459d9b91e22823e74c600487b2905355348ddf65018a02",
+      "kind": "own-words",
+      "url": "https://voteforsythe.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "It’s imperative that we take steps today to secure a healthy environment for future generations. Between the bomb cyclone and catastrophic flooding, we’re seeing the direct impacts of climate change right now. We need policy focused on tangible large and small scale actions that can be taken at all levels.",
+      "note": "From the climate section of her campaign site home page. General call for climate action; it does not mention drilling, mining, oil, gas or coal. Saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "general climate action only"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:30:09.283Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +50,41 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:49:02.712Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "no new drilling permits",
+        "ending oil gas or coal production",
+        "limits on drilling or mining",
+        "more drilling or mining",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and spills",
+        "severance taxes",
+        "all of the above energy"
+      ],
+      "places": [
+        "status: confirmed a candidate for Washington House, District 48, Position 2, on the 2026 general-election ballot (page: https://ivoterguide.com/candidate/93151/race/35026/election/1502); outcome not shown on the page",
+        "On the Record (0 meetings; no appearances linked)",
+        "search 1 (name + oil gas drilling): nothing about this person; results were about other people and general drilling news",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): nothing about this person; only general coverage of the federal offshore leasing plan",
+        "search 3 (name + fracking OR coal mining): nothing about this person; results were Australian and other unrelated pages",
+        "search 4 (name + energy issues, campaign or issue page): found voter guides and her campaign site; a voter guide shows she left the energy questions (climate threat, most reliable energy source) unanswered",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Washington): nothing about this person; general Washington fossil-fuel pages only",
+        "search 6 (site:voteforsythe.com drilling oil gas energy): search returned no pages from her site; read her campaign site home page and Accountability page directly, which have a climate section but nothing on drilling or mining",
+        "campaign site https://voteforsythe.com (home page and /Accountability read; /issues does not exist)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Jessica_Forsythe (server would not connect)",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-48-house-position-2/ (403)",
+        "blocked: https://bluevoterguide.org/WA/candidate_Jessica_Forsythe/517045 (403)",
+        "not reviewed: https://arcwa.org/wp-content/uploads/2026/06/Jessica_Forsythe.pdf (a disability-issues survey; text could not be read from the PDF)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:30:09.283Z",
       "by": "source-collector"
     }
   ]

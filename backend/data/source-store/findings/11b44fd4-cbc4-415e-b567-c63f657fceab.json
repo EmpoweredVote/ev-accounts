@@ -600,6 +600,34 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings found)",
+        "search 1 oil gas drilling: returned only unrelated pages (a Texas lease listing); nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Virginia: nothing on this person",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: nothing on this person; a candidate-profile page said her site had no energy information as of April 2023",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing on this person",
+        "search 6 official site drilling oil gas energy: site search returned nothing from her site; the guessed official domain did not resolve",
+        "campaign site https://www.deloresfordelegate.com/issues-1: read; the issues page has no text on energy, drilling, oil, gas or coal",
+        "Ballotpedia https://ballotpedia.org/Delores_Oates: blocked, empty page from fetch and curl",
+        "House member directory https://hodnav.house.virginia.gov/members/H0377: office and phone only, nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:51:32.341Z",
+      "by": "source-collector"
     }
   ]
 }

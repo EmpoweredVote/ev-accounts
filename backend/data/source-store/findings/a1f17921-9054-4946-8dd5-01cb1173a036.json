@@ -1141,6 +1141,48 @@
           "sha256": "61e33f1e3427cb516b3e10cc6b708c4e802a795deb95ac7bd65ea9bec199ec43"
         }
       }
+    },
+    {
+      "id": "b6340fadb008eb309b03c50bd2ea46dc5e9dae5e896db9b4ffc4d04e3addd757",
+      "kind": "own-words",
+      "url": "https://thelensnola.org/2026/01/27/wind-innovation-and-clean-communities-are-smart-policy-not-security-threats/",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "passage": "Offshore wind development in the Gulf would not replace oil and gas jobs. It would build on them, using the same skills Louisiana workers already possess, while reducing harmful emissions that disproportionately impact frontline communities.",
+      "note": "Op-ed under his byline in The Lens. Says Gulf offshore wind would sit alongside existing oil and gas work and use the same workforce, ports and vessels. Nothing on whether drilling should be ended, limited or expanded.",
+      "subjects": [
+        "moving to clean energy",
+        "all of the above energy",
+        "oil and gas jobs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:26.721Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ad5bf1aad396d2564d13e5a40ed32dabd0a4fdc94a856dc7340bf2499678d060",
+      "kind": "own-words",
+      "url": "https://troycarter.house.gov/media/press-releases/rep-carter-statement-epas-plan-cancel-7-billion-solar-energy-grants",
+      "date": "2025-08-05",
+      "date_precision": "day",
+      "passage": "If we’re serious about justice—climate justice, economic justice, and environmental justice—we must deliver real solutions to the people who need them most. Cutting these grants is a betrayal. It hurts working families, our environment, and our shared future.",
+      "note": "Press release in his name objecting to the EPA plan to cancel $7 billion in Solar for All grants. About clean energy funding, not drilling or mining; saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:26.721Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1195,6 +1237,34 @@
       ],
       "found": 2,
       "at": "2026-12-22T19:21:39.847Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking and coal mining",
+        "lease sales and drilling permits",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only well and lease listings for companies named Carter; nothing on this person",
+        "search 2 offshore drilling OR public lands leasing: general offshore leasing coverage and other members; nothing on this person",
+        "search 3 fracking OR coal mining: general fracking and coal pages; nothing on this person",
+        "search 4 energy issues: found the member's own energy issues page, a solar grants statement and a news item; opened the first two",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: statements by other members; nothing from this person",
+        "search 6 official site only: returned only the member's energy issues page, which has no content beyond a contact-our-office line",
+        "https://troycarter.house.gov/issues/energy (own page, read; no views stated)",
+        "Ballotpedia: page fetch returned empty; status confirmed instead by a news story dated 2026-11-04 listing him as re-elected in the 2026 general election to LA-02",
+        "extra news search on LNG and Cancer Alley: only critics' accounts and his Lens op-ed; opened the op-ed",
+        "congress.gov: not separately reviewed; on-file votes cover the record"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:43:26.721Z",
       "by": "source-collector"
     },
     {

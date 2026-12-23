@@ -723,6 +723,50 @@
       }
     },
     {
+      "id": "443159ddc175f1c4cc055c5f50481c58e9ea0fa0daa0fc57f1143fb07618570a",
+      "kind": "own-words",
+      "url": "https://henson4va.com/priorities/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I have advocated and participated in meetings to remove the coal ash pond in my community instead of capping it in place. Additionally, I have advocated for elected officials asking them to keep the Commonwealth of Virginia in RGGI and stop the offshore pipeline from happening.",
+      "note": "Campaign priorities page, Environment section (undated, from his 2023 House race). He says he has pushed officials to stop an offshore pipeline and to keep Virginia in the regional carbon market, and pushed for coal ash removal. Nothing on drilling or mining itself.",
+      "subjects": [
+        "stop offshore pipeline",
+        "coal ash pond clean-up",
+        "regional carbon market",
+        "climate action"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:34:21.802Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "21475c066a797fa07feced20a64f166536a6297dd135ab4eeac3e410343d874f",
+      "kind": "own-words",
+      "url": "https://www.branch.vote/races/2023-virginia-general-elections-state-delegate-va-state-house-19/candidates/rozia-henson",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "an equitable transition to clean energy that is accessible and affordable for all Virginians!",
+      "note": "Quoted from his answer on a 2023 voter-guide profile page; the same profile summarizes him as wanting to stop the offshore pipeline and move to 100% clean renewable energy by 2035 (profile's wording, not his).",
+      "subjects": [
+        "moving to clean energy",
+        "stop offshore pipeline"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:34:21.802Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "e0863d252e5b819b645306d15c1f9cfeaf6c539490de1cf9122dc9eb6399e8ef",
       "kind": "record",
       "url": "https://lis.virginia.gov/bill-details/20261/HB236",
@@ -794,6 +838,34 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore pipeline",
+        "coal ash pond",
+        "clean energy transition",
+        "regional carbon market",
+        "oil and gas drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: nothing on the subject (only unrelated Texas lease pages)",
+        "search 2 offshore drilling or oil and gas leasing Virginia: nothing on the subject",
+        "search 3 fracking or coal mining: nothing on the subject",
+        "search 4 energy issues: led to a 2023 voter-guide profile (https://www.branch.vote/races/2023-virginia-general-elections-state-delegate-va-state-house-19/candidates/rozia-henson), read",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: nothing in his own words; a bill tracker lists a pipeline-permit bill co-sponsorship, left to bulk bill data",
+        "search 6 official site only: the site: search returned nothing from his domain; read the campaign site https://henson4va.com/ and https://henson4va.com/priorities/ directly",
+        "official legislature member page: not reviewed, bill pages skipped as covered by bulk data",
+        "Ballotpedia: blocked: https://ballotpedia.org/Rozia_Henson (empty page); Wikipedia confirms House District 19 member since January 2024",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:34:21.802Z",
+      "by": "source-collector"
     }
   ]
 }

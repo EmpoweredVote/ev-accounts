@@ -40,6 +40,28 @@
         "fetched_at": "2026-11-13T20:43:34.494Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "34c6e0f1cc58090eba86464eed87cf2e86cff506247ff99fdb8427edb6bdaf49",
+      "kind": "own-words",
+      "url": "https://www.officialhacksandwonks.com/the-fighting-37th-has-a-new-contender-kelabe-tewolde-eyes-house-seat/",
+      "date": "2026-06-27",
+      "date_precision": "day",
+      "passage": "I think there should be state funding that goes towards electrification, even though electrification isn't gonna be the final and only solution. And it should also go towards, like, building the infrastructure so that we can have a diverse multi-pronged approach really when it comes to energy usage in this state - so that we can, you know, decrease our reliance on fossil fuels and further our reliance on alternative energy models.",
+      "note": "Podcast interview answer on how to spend Climate Commitment Act money. He backs funding electrification and a diverse energy system to reduce use of fossil fuels. He says nothing about drilling or mining itself. Closest material found.",
+      "subjects": [
+        "moving to clean energy",
+        "reducing reliance on fossil fuels",
+        "electrification"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:31:29.003Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -69,6 +91,39 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:43:34.494Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "phasing out fossil fuels",
+        "moving to clean energy",
+        "electrification",
+        "diversified energy",
+        "no new drilling permits",
+        "fracking",
+        "coal mining",
+        "offshore drilling"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only Ethiopia oil and gas news, nothing about this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned federal leasing pages, nothing about this person",
+        "search 3 fracking or coal mining: returned Ethiopia and South Africa coal and fracking stories, nothing about this person",
+        "search 4 energy issues: returned Ethiopia energy pages, nothing about this person; follow-up search found his candidate pages",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: returned unrelated climate news and a state fossil fuel memorial bill page, nothing naming this person",
+        "search 6 official site: campaign site https://kelabeforwashington.com fetched, its only energy-word hit is a volunteer appeal, nothing on the subject; no site search operator results beyond that",
+        "campaign site https://kelabeforwashington.com: nothing on the subject",
+        "https://37dems.org/wp-content/uploads/2026/05/State-House-LD-37-Representative-Pos.-1-Kelabe-Tewolde.pdf: endorsement questionnaire read, climate answer has no drilling or mining content, saved nothing",
+        "https://www.officialhacksandwonks.com/the-fighting-37th-has-a-new-contender-kelabe-tewolde-eyes-house-seat/: podcast transcript read, one own-words passage on cutting reliance on fossil fuels saved",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-37-house-position-1/ (403)",
+        "Ballotpedia: not reviewed, no page found in search results",
+        "status: a search summary of https://washingtonstatestandard.com/2026/09/14/was-longest-serving-state-house-member-at-risk-of-ouster/ says he advanced to the November general; I could not read that page myself, and the November result was not found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:31:29.003Z",
       "by": "source-collector"
     }
   ]

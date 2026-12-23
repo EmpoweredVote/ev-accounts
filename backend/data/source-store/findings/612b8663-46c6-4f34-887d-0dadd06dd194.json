@@ -981,6 +981,27 @@
       }
     },
     {
+      "id": "72fdd895b19b2e6490a92434617ccd4f3b9a323844abf7fc5477ad0ac076ad43",
+      "kind": "own-words",
+      "url": "https://actionnetwork.org/user_files/user_files/000/086/084/original/Newsletter_1_-_My_Committee_Assignments_and_Bills.pdf",
+      "date": "2022-01",
+      "date_precision": "month",
+      "passage": "Climate change is an existential threat and our government must work together with residents to reduce our carbon footprint, including our dependence on fossil fuels.",
+      "note": "From her constituent newsletter while a House member, introducing her HB450 electric-vehicle charging-space bill. Speaks of reducing dependence on fossil fuels; says nothing about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "reducing dependence on fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:46.628Z",
+        "method": "webfetch"
+      }
+    },
+    {
       "id": "6d226e3a6ecab7492707bcbdec1ecb24954f12720f8a7db02d5a0a1e8d474943",
       "kind": "record",
       "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
@@ -1061,6 +1082,35 @@
       ],
       "found": 3,
       "at": "2026-10-30T22:43:05.084Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "reducing dependence on fossil fuels",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name, oil gas drilling): returned only other people and general drilling pages; nothing on the subject",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): general Virginia offshore drilling pages and congressional letters; none name her; nothing on the subject",
+        "search 3 (fracking or coal mining): other people and general pages; nothing on the subject",
+        "search 4 (energy issues): UK and other-politician pages; nothing on the subject",
+        "search 5 (fossil fuels, natural gas, coal mine, Virginia): led to her 2022 House newsletter with one fossil-fuel dependence sentence; otherwise nothing on drilling or mining",
+        "search 6 (official site drilling oil gas energy): no site-restricted hit; no campaign or official page on drilling found; blocked: https://elizabethbennettparker.com (redirects to a placeholder page); https://www.elizabethforvirginia.com belongs to a different person",
+        "Senate of Virginia member page https://apps.senate.virginia.gov/Senator/memberpage.php?id=S135: confirms she is a sitting state senator; nothing on the subject",
+        "blocked: https://ballotpedia.org/Elizabeth_Bennett-Parker (empty response)",
+        "news story https://www.alxnow.com/2026/08/13/bennett-parker-reflects-on-the-transition-from-house-of-delegates-to-va-senate/ : nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:55:46.628Z",
       "by": "source-collector"
     }
   ]

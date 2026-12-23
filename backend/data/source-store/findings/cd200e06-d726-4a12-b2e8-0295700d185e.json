@@ -609,6 +609,33 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "offshore drilling",
+        "fracking",
+        "natural gas",
+        "coal and energy commission"
+      ],
+      "places": [
+        "On the Record: 0 meetings found",
+        "search 1 (name + oil gas drilling): returned only unrelated people and well-database pages",
+        "search 2 (offshore drilling / oil and gas leasing Virginia): general Virginia offshore drilling coverage, nothing naming him",
+        "search 3 (fracking OR coal mining): nothing naming him",
+        "search 4 (energy issues): other people named Travis; nothing on him",
+        "search 5 (fossil fuels / natural gas / coal mine statement Virginia): leads to three governor's-office releases possibly quoting him on natural gas and abandoned mine land, but all three addresses return 404 when fetched, so no passage could be copied: blocked: https://www.governor.virginia.gov/newsroom/news-releases/2024/september/name-1033135-en.html, blocked: https://www.governor.virginia.gov/newsroom/news-releases/2024/august/name-1032124-en.html, blocked: https://www.governor.virginia.gov/newsroom/news-releases/2025/august/name-1057081-en.html",
+        "search 6 (official site): a site-limited search returned only his Senate member page, ballotpedia and campaign finance pages, nothing on drilling",
+        "Senate member page https://apps.senate.virginia.gov/Senator/memberpage.php?id=S112: read; confirms Senate member since 2021 and seat on the Virginia Commission on Coal and Energy; no statement on the subject",
+        "Ballotpedia https://ballotpedia.org/Travis_Hackworth: fetched, nothing on the subject found in the page text",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:34:28.458Z",
+      "by": "source-collector"
     }
   ]
 }

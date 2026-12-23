@@ -509,6 +509,28 @@
           "sha256": "4c8f103cb76d1212048e8e01b01206452625941ae60643e93c694bb8f15109b8"
         }
       }
+    },
+    {
+      "id": "967170a6c161f695cdcb160a866f13530c083df3199ad4e0bb2cf5ce07aea66e",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20160801120411/http://www.tomgarrettforcongress.com/Issues/",
+      "date": "2016-08",
+      "date_precision": "month",
+      "passage": "Tom supports efforts to let Americans drill, dig and produce energy. He opposes any subsidies or tax credits for oil, gas, wind, or solar companies – to include ethanol subsidies.",
+      "note": "From his 2016 congressional campaign issues page (archived copy, date of the archive snapshot). Supports letting Americans drill, dig and produce energy, and opposes subsidies or tax credits for oil and gas companies. Older, from a different office.",
+      "subjects": [
+        "more drilling and mining",
+        "no subsidies for oil and gas",
+        "energy independence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:28.567Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -548,6 +570,33 @@
       "found": 1,
       "at": "2026-10-28T17:58:27.795Z",
       "by": "identity-va-2026-10-28"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling and mining",
+        "no subsidies for oil and gas",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "energy independence"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned an old issues-aggregator page for his 2016 congressional run and general offshore-drilling background; no state-level statement",
+        "search 2 offshore drilling / leasing Virginia: only a 2018 conservation-group list naming him among federal House members then backing drilling (not fetched, a lead); nothing in his own words",
+        "search 3 fracking OR coal mining: nothing naming him",
+        "search 4 energy issues: the 2016 campaign issues page (archived copy fetched); nothing recent",
+        "search 5 fossil fuels / natural gas / coal mine statement: confirms he is the sitting House of Delegates member for the 56th District since January 2024; no statement on the subject",
+        "search 6 official site: the House member page (https://apps.house.virginia.gov/members/H0362) loaded but has no issue text; no personal site found with subject pages",
+        "campaign site 2016: https://web.archive.org/web/20160801120411/http://www.tomgarrettforcongress.com/Issues/ read",
+        "Ballotpedia: page returned empty to the fetch tool; not reviewed: https://ballotpedia.org/Thomas_Garrett",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:55:28.567Z",
+      "by": "source-collector"
     }
   ]
 }

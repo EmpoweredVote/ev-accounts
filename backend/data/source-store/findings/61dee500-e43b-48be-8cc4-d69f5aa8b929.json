@@ -81,6 +81,35 @@
       "found": 0,
       "at": "2026-11-24T16:21:07.462Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new drilling permits and leases",
+        "public land leasing",
+        "clean energy transition"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "confirmed in scope: a news voter-guide story (https://www.sltrib.com/news/politics/2026/10/12/steve-eliason-faces-ofa-matagi/) names her as a challenger in Utah House District 43 for the November 2026 general election; she did not take part in that guide's survey",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were about an unrelated Nigerian oil field and industry news",
+        "search 2 (name + offshore drilling / oil and gas leasing Utah): nothing on the subject; only federal land lease-sale notices that do not name her",
+        "search 3 (name + fracking OR coal mining): nothing on the subject; unrelated foreign coal and gas stories",
+        "search 4 (name + energy issues Utah): nothing on the subject; general state energy pages only",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Utah): nothing on the subject",
+        "search 6 (official site): no campaign or official site found; guessed addresses did not load; not reviewed: campaign site",
+        "voter-guide pages (https://www.ballotready.org/people/ofa-matagi, https://ivoterguide.com/candidate/95041/race/33775/election/1486): fetched, no fossil-fuel content; the voter guide profile shows insufficient information",
+        "news story (https://www.newsfromthestates.com/node/437459): fetched, nothing on drilling or mining",
+        "extra search on her energy and air quality views: nothing on drilling or mining; a 2022 news story quotes her on west-side pollution in a clean-energy nonprofit role, not on drilling or mining",
+        "sponsor list: covered by bulk bill data (she holds no legislative seat)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:50:14.051Z",
+      "by": "source-collector"
     }
   ]
 }

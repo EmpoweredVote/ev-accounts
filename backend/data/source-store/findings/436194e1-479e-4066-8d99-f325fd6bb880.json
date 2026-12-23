@@ -1360,6 +1360,76 @@
       }
     },
     {
+      "id": "8c2368cdb970b7e0a694f869c9b6180acf35c0303c30da8046370f8a5329c41a",
+      "kind": "own-words",
+      "url": "https://www.twinanobles.com/issues",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "T’wina is proud to have supported the Climate Commitment Act which ensures equitable climate action, a nation-leading model on emissions reduction, and accountability for large emitters in Washington State.",
+      "note": "Campaign issues page (undated). Says she supported the Climate Commitment Act and wants a transition to green energy without overburdening families. Nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "emissions limits on large emitters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:27.709Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c1d85dc50af919adb87e87308f991e1eba40eb0c8690f12794197500cb9a54e",
+      "kind": "own-words",
+      "url": "https://www.theurbanist.org/twina-nobles-2020-endorsement-questionnaire-state-senate-district-28.md",
+      "date": "2020-07-01",
+      "date_precision": "day",
+      "passage": "Equity, justice, and creating pathways for workers should be the major components of a climate package. As we transition to blue/green industries, we need to create opportunities for just transitions. This includes advocating for funding for apprenticeship programs for workers in carbon intensive industries.",
+      "note": "2020 candidate questionnaire answer on a climate package; about a worker transition, nothing on drilling or mining.",
+      "subjects": [
+        "moving to clean energy",
+        "worker transition from carbon-intensive industries"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:27.709Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42c197e7daf4cf68b61815cb6b2b44cdf5d3cff524ac9ca46aaae620db60dfd6",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=8008&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WA-SJM-8008-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-SJM-8008-2021 (Open States sponsor list): SJM8008 (2021-2022 Regular): Asking the United States Government to enter into a fossil fuel nonproliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:11:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-SJM-8008-2021.introduced.txt",
+          "sha256": "a78498c4e150d9a6a30c5910457d955967899bda8c8880f3b35b9dbb64649e6b"
+        }
+      }
+    },
+    {
       "id": "7da444e3e326e89cb57776e7a67381a0533c56d366e633f07aa6c0522c0d7aeb",
       "kind": "record",
       "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6208&year=2023",
@@ -1386,5 +1456,33 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "climate commitment act",
+        "clean fuels standard",
+        "no direct statement on drilling or mining found"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only Texas lease pages, nothing about this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned general offshore drilling news, nothing naming this person",
+        "search 3 fracking or coal mining: returned unrelated foreign pages, nothing on this person",
+        "search 4 energy issues: returned general tribal energy pages, nothing on this person; the campaign issues page was found by a later search",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: returned general Washington fossil fuel stories, nothing naming this person",
+        "search 6 official site drilling oil gas energy: site operator not honored, off-target results; the official Senate page and its own site search for energy returned nothing on the subject",
+        "official Senate page https://senatedemocrats.wa.gov/nobles/ confirms a sitting state senator for the 28th district; no drilling or mining content",
+        "campaign site https://www.twinanobles.com/issues read: climate and clean-energy transition only",
+        "The Urbanist 2020 endorsement questionnaire read: clean fuels answer",
+        "blocked: https://ballotpedia.org/T%27wina_Nobles (403)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:03:27.709Z",
+      "by": "source-collector"
+    }
+  ]
 }

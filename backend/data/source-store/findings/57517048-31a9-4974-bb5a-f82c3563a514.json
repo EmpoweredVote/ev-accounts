@@ -874,6 +874,39 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "new drilling permits",
+        "fossil fuels",
+        "natural gas",
+        "clean energy"
+      ],
+      "places": [
+        "identity confirmed: https://house.vga.virginia.gov/members/H0349 names Jackie Hope Glass as the Norfolk (part) 93rd District delegate; the page has no energy or drilling content",
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were unrelated oil-lease listings",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): nothing on the subject; results were general Virginia offshore-drilling pages that do not name her",
+        "search 3 (name + fracking OR coal mining): nothing on the subject; no results name her",
+        "search 4 (name + energy issues): nothing on the subject; returned her House pages and campaign-finance filings only",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Virginia): nothing on the subject; advocacy pages that do not name her",
+        "search 6 (official-site search for drilling oil gas energy): nothing on the subject; no pages from her own site were returned",
+        "extra search (name + campaign priorities climate energy offshore wind): found a 2022 candidate questionnaire link, but it returned HTTP 404 when fetched",
+        "blocked: https://chasingfreedomvirginia.com/hod2022-jackie-glass-89/ (404)",
+        "blocked: https://www.jackie4norfolk.com/ (campaign site did not respond)",
+        "blocked: https://ballotpedia.org/Jackie_Glass_(Virginia) (empty response, HTTP 202)",
+        "sponsor list: covered by bulk bill data",
+        "House member page read; no own words on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:52:54.376Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -724,6 +724,37 @@
       "found": 4,
       "at": "2026-10-30T23:34:30.309Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "energy production",
+        "clean energy",
+        "utility regulation"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Adele McClure\" oil gas drilling: returned only Texas lease and well listings for other people named McClure; nothing about her",
+        "search 2 offshore drilling or oil and gas leasing Virginia: returned general Virginia offshore leasing history; no page naming her",
+        "search 3 fracking or coal mining: returned unrelated academic and news items; nothing about her",
+        "search 4 energy issues: returned pages for other people; nothing about her",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: only an advocacy group page listing her among legislators; no statement of hers on the subject",
+        "search 6 site search on her campaign site for drilling oil gas energy: search engine returned no pages from the site; the site's own search for 'energy' and 'drilling' returned no results",
+        "campaign site https://adelemcclure.com (read; a one-page congressional campaign site, nothing on the subject)",
+        "https://adelemcclure.com/issues/ returned no issue text",
+        "blocked: https://ballotpedia.org/Adele_McClure (fetch returned an empty page)",
+        "third-party candidate profile summaries (lead only; mention efficiency, low-income solar, utility regulation; not fetched or cited)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:50:58.825Z",
+      "by": "source-collector"
     }
   ]
 }

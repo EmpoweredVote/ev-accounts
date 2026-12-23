@@ -58,6 +58,26 @@
           "sha256": "fbb47c123b27eae84175225b3f36034532cd7be496f4a56cb8ff2c6f3c7bbe41"
         }
       }
+    },
+    {
+      "id": "173bbccbd9cc9464b1e35cd5ef8e83c59a645e505c7f62059c9c698f6b7bd31c",
+      "kind": "own-words",
+      "url": "https://jetforva.com/priorities/",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "As delegate, he will advocate for clean energy legislation and programs that allow greater access for individuals to take advantage of energy-saving resources in their own homes.",
+      "note": "Campaign priorities page (written in the third person, in his name) says he would push clean energy legislation and home energy-saving programs. It does not mention drilling or mining for oil, gas or coal; saved only because nothing closer exists. Page date not shown; year is approximate.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:53:22.897Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -82,6 +102,34 @@
       "found": 0,
       "at": "2026-10-28T17:41:54.273Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "utility oversight and energy costs",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record: 0 meetings",
+        "search 1 (oil gas drilling): returned only general Virginia gas and oil regulation pages; nothing on this person",
+        "search 2 (offshore drilling or leasing, Virginia): returned general offshore drilling pages; nothing on this person",
+        "search 3 (fracking, coal mining, fossil fuels, natural gas): returned general pages; nothing on this person",
+        "search 4 (energy issues): found the campaign site, a news story on the 21st District race (data centers) and campaign profiles; only clean-energy and utility-oversight language",
+        "search 5 (fossil fuels, natural gas, coal mine statement): same as search 3; nothing on this person",
+        "search 6 (official site only): search tool returned nothing indexed for the campaign site; read https://jetforva.com/ and https://jetforva.com/priorities/ directly instead",
+        "the campaign site: read home page and priorities page; only clean energy and utility oversight on the subject's edges",
+        "Ballotpedia: https://ballotpedia.org/Joshua_Thomas_(Virginia) returned no usable text to curl; not reviewed",
+        "blocked: https://virginiamercury.com/2025/10/21/data-centers-dominate-house-district-21-race-between-thomas-and-gorham/ (fetch returned no text); the story is about data centers",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:53:22.897Z",
+      "by": "source-collector"
     }
   ]
 }

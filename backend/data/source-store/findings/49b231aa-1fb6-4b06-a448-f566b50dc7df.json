@@ -31,6 +31,39 @@
       "found": 0,
       "at": "2026-11-13T20:43:44.826Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "fossil fuels"
+      ],
+      "places": [
+        "On the Record (0 meetings; script returned no appearances)",
+        "search 1 \"Luc Jasmin III\" oil gas drilling: returned only unrelated Canadian drilling material, nothing on this person",
+        "search 2 offshore drilling or oil and gas leasing Washington: returned only federal leasing pages, nothing on this person",
+        "search 3 fracking or coal mining: returned only unrelated Canadian coal and shale pages, nothing on this person",
+        "search 4 energy issues: returned only unrelated Canadian energy pages, nothing on this person",
+        "search 5 fossil fuels, natural gas or coal mine statement Washington: returned state coal-plant and gas news, none naming this person",
+        "search 6 site search of the campaign site for drilling, oil, gas, energy: returned no pages from the site",
+        "campaign site https://electluc.org front page read: priorities are cost of living, housing, childcare and education, health care, seniors and rights; nothing on drilling, oil, gas, coal or energy; /issues path is a 404",
+        "Spokesman-Review candidate profile https://www.spokesman.com/stories/2026/jun/03/four-candidates-run-to-replace-democrat-timm-ormsb/ read: education and budget focus, nothing on the subject",
+        "Black Lens News announcement page: no statements on the subject",
+        "status: on the 2026 general-election ballot for the 3rd District House seat, position 2 (campaign site counts down to the Nov 3 vote; a news results page lists him in the general election)",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-3-2026-primary/ (403)",
+        "blocked: https://bluevoterguide.org/WA/candidate_Luc_Jasmin_III/757244 (403)",
+        "not reviewed: https://ivoterguide.com/candidate/93016/race/34936/election/1502 (not opened, allowance used on own pages)",
+        "Ballotpedia: not reviewed, not opened",
+        "sponsor list: covered by bulk bill data; he holds no legislative office so no record to search"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:57:36.492Z",
+      "by": "source-collector"
     }
   ]
 }
