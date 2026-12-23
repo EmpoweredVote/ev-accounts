@@ -654,6 +654,49 @@
           "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
         }
       }
+    },
+    {
+      "id": "225627af00e2e58041177055619e69e94b9abc2cecdde099614f32c7d23d37da",
+      "kind": "own-words",
+      "url": "https://nunn.house.gov/2023/05/11/rep-zach-nunn-taking-action-address-crisis-southern-border/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "To start, extending Title 42 is critical piece of the puzzle to stop the mass influx of illegal crossings.",
+      "note": "Statement in his name in a press release, as the Title 42 expulsion authority was ending; he says extending it is a key step to stop illegal crossings.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:13.392Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "51f95c22dbc616d2977af9f37ccdaa096cbd9a467f33934d0a289febfd31f049",
+      "kind": "record",
+      "url": "https://nunn.house.gov/2023/05/11/rep-zach-nunn-taking-action-address-crisis-southern-border/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "His press release says he voted for the Secure the Border Act, which it describes as adding border patrol agents, strengthening physical security, protecting unaccompanied children from trafficking and streamlining the asylum process; it passed 219 to 213.",
+      "subjects": [
+        "streamlined asylum process",
+        "border agents and physical security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:13.392Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -679,6 +722,36 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stopping asylum claims at the border",
+        "expulsion authority (Title 42)",
+        "streamlined asylum process",
+        "border wall, agents or troops",
+        "waiting in Mexico",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing"
+      ],
+      "places": [
+        "status: sitting member of Congress, Iowa 3rd District, confirmed by his official House page (https://nunn.house.gov/)",
+        "On the Record: 0 appearances on file for this person",
+        "search 1 (name + asylum): returned nothing about him; only lawyer directories and general asylum pages",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing connecting him to the policy",
+        "search 3 (name + Title 42 border): found his May 2023 press release on extending Title 42 and the Secure the Border Act; fetched and saved",
+        "search 4 (name + border bill asylum 2024): only a Congressional Record roll-call listing and general Senate border-bill analyses; nothing of his own on asylum",
+        "search 5 (name + immigration issues border): same May 2023 release, his border survey page, and a 2022 news story on his border visit; fetched",
+        "search 6 (official site only, asylum border): the site operator returned no pages from his site; fetched his official pages directly instead (press release, https://nunn.house.gov/buildbackborder survey page); no issues page for border found at https://nunn.house.gov/issues/border-security (not found)",
+        "official site: read the May 2023 border press release and the border survey page (a survey question only, no statement)",
+        "congress.gov: not fetched; the three sponsorships on file were not collected again",
+        "Ballotpedia and the other URL-pattern pages: not reviewed (allowance used on the checks above)",
+        "news story from Aug 2022 (https://iowafieldreport.com/?p=2294): read; quotes his tweet on the border visit and legal immigration, nothing on asylum, not saved"
+      ],
+      "found": 2,
+      "at": "2026-12-23T00:01:13.392Z",
+      "by": "source-collector"
     }
   ]
 }

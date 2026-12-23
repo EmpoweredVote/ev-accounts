@@ -273,6 +273,27 @@
         "fetched_at": "2026-12-22T23:30:19.085Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7eb8bc4ac1160f97b8ce203cb9696c13ccd5114611e93b4717a91451288cc35f",
+      "kind": "own-words",
+      "url": "https://www.federalregister.gov/documents/full_text/xml/2025/01/29/2025-01951.xml",
+      "date": "2025-01-20",
+      "date_precision": "day",
+      "passage": "I hereby proclaim, pursuant to sections 212(f) and 215(a) of the INA, 8 U.S.C. 1182(f) and 1185(a), that the entry into the United States, on or after the date of this order, of any alien who fails, before entering the United States, to provide Federal officials with sufficient medical information and reliable criminal history and background information as to enable fulfillment of the requirements of sections 212(a)(1)-(3) of the INA, 8 U.S.C. 1182(a)(1)-(3), is detrimental to the interests of the United States. I therefore direct that entry into the United States of such aliens be suspended and restrict their access to provisions of the INA that would permit their continued presence in the United States, including, but not limited to, section 208 of the INA, 8 U.S.C. 1158.",
+      "note": "Proclamation 10888, section 3, signed by him. Section 208 is the asylum section. The U.S. Court of Appeals for the D.C. Circuit (No. 25-5243, April 24, 2026) describes what the proclamation and its guidance cover: people who crossed the southern border outside a port of entry, \"as well as any person crossing at a designated port of entry without a visa and other required documentation\".",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "refusing asylum to people who crossed illegally"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:19:17.630Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -337,6 +358,40 @@
       ],
       "found": 6,
       "at": "2026-12-22T23:30:19.085Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stopping asylum claims at the border",
+        "refusing asylum to people who crossed illegally",
+        "waiting in Mexico",
+        "pause on asylum decisions",
+        "asylum fee",
+        "faster asylum decisions",
+        "stricter first asylum interview",
+        "2024 Senate border bill"
+      ],
+      "places": [
+        "On the Record (1 meeting, a TV clip about a Senate race; nothing on the subject)",
+        "search 1, asylum: returned coverage of the 2025 suspension of asylum at the border, the late-2025 pause on asylum decisions, and first-term asylum rules; used for leads and the 2025 pause remarks",
+        "search 2, Remain in Mexico / Migrant Protection Protocols: returned coverage of the 2025 order reinstating the program; led to the 20 Jan 2025 executive order text",
+        "search 3, Title 42: returned reports of a planned revival of the health-based expulsion authority; no statement by him fetched, nothing saved",
+        "search 4, border bill asylum 2024: returned coverage of the 2024 Senate border deal and his opposition; one news story quoting him was fetched",
+        "search 5, immigration issues border: returned news on his 2025 border orders and later claims; mostly summaries, nothing further saved",
+        "search 6, site search of the White House site for asylum border: the filter returned mostly archived pages; the archived first-term fact sheet of 29 Apr 2019 was fetched; the current White House order pages were fetched",
+        "extra search: his remarks on the length of the asylum pause, found via news; one page fetched from AOL/USA Today",
+        "Federal Register: full text of Proclamation 10888 fetched",
+        "blocked: https://www.yahoo.com/news/articles/trump-says-pause-asylum-decisions-034617346.html (429)",
+        "blocked: https://www.dawn.com/news/1958501 (403)",
+        "blocked: https://english.ahram.org.eg/News/557811.aspx (403)",
+        "not reviewed: congress.gov (he holds no seat in Congress; no sponsorships to look for)",
+        "not reviewed: Ballotpedia, and the 2024 campaign issue pages (allowance used on primary texts)",
+        "https://www.whitehouse.gov/presidential-actions/2025/01/guaranteeing-the-states-protection-against-invasion/ page text did not load; the Federal Register copy was used instead"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:19:17.630Z",
       "by": "source-collector"
     }
   ]

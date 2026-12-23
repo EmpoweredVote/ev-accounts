@@ -1151,6 +1151,112 @@
           "sha256": "f5a595d31ac7324f7d3dfe0dba77c46c7915559a69361a764351424249cc0175"
         }
       }
+    },
+    {
+      "id": "1664effdde464abc731aca31947a8f94199cddc4af79d43191dcf70715e43af5",
+      "kind": "own-words",
+      "url": "https://salazar.house.gov/media/press-releases/salazar-urges-department-homeland-security-protect-paroled-cubans-venezuelans",
+      "date": "2025-01-24",
+      "date_precision": "day",
+      "passage": "The Cuban Adjustment Act and existing asylum law guarantees protection for Cubans, Venezuelans, Nicaraguans, and Haitians who applied for asylum through the proper legal channels. The United States should offer these potential asylees due process until their cases are properly adjudicated.",
+      "note": "From a letter to DHS published on her House site. She says people who applied through legal channels should have due process until their asylum cases are decided.",
+      "subjects": [
+        "general support for the right to asylum",
+        "due process for pending asylum cases"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:48.720Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3c853dbaa2382554e1d39d995611be668edbdffc1a5138123ea1349ae10cf51e",
+      "kind": "own-words",
+      "url": "https://www.alternet.org/amp/maga-rep-delivers-rare-trump-rebuke-2674386318",
+      "date": "2025-12-10",
+      "date_precision": "day",
+      "passage": "The United States doesn't believe in collective punishment. We don't punish the innocent for the sins of the guilty. Freezing asylum, green card, and citizenship processes is not the answer. It punishes hardworking, law-abiding immigrants who followed every step of the legal process. That is unfair, un-American, and it goes against everything this country stands for.",
+      "note": "Her official statement, quoted in a news story (Alternet, quoting a WLRN report), on the administration's halt of asylum, green card and citizenship processing for applicants from some countries. She opposes the freeze.",
+      "subjects": [
+        "pausing asylum claims",
+        "general support for the right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:48.720Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ce37134e3144a3386c1a0a1031ec4eeb6d7616898fe711e6ca440dd437cd7d1",
+      "kind": "own-words",
+      "url": "https://justthenews.com/government/congress/rep-salazar-latino-voters-dont-want-open-borders",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "passage": "By ending Title 42, President Biden welcomes an influx of migrants to the U.S. that our system is not prepared to handle,",
+      "note": "Quoted in an interview with Just the News. She criticizes ending Title 42, the pandemic-era rule that turned back certain asylum seekers at the border, saying the system is not ready for the numbers expected.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:48.720Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c5b976a0a9df83a02311800f09b4cbe7631145649c40c1e5271938a82be5e816",
+      "kind": "own-words",
+      "url": "https://salazar.house.gov/media/press-releases/rep-salazar-discusses-impact-biden-administrations-immigration-policies-local",
+      "date": "2023-03-06",
+      "date_precision": "day",
+      "passage": "Neither those who are coming to apply for asylum nor the Americans who live here are being kept safe by the federal government. I am doing everything in my capacity as a Member of Congress to bring Dignity to American communities.",
+      "note": "Statement in her House release after a visit to the border at Eagle Pass, Texas. She refers to people who come to apply for asylum as owed safety, and criticizes the federal government's border handling.",
+      "subjects": [
+        "general support for the right to asylum",
+        "border agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:48.720Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88a49da65d030ed7259c2554fc114843744fe097ffd94d9de4e28671e0c12958",
+      "kind": "own-words",
+      "url": "https://salazar.house.gov/media/press-releases/salazar-celebrates-anniversary-historic-bipartisan-dignity-act",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "The Dignity Act is the only way forward Congress has on immigration. To solve our southern border and immigration crisis, Congress must come together to pass this legislation now!",
+      "note": "Her House release on the anniversary of the Dignity Act (H.R. 3599). It describes the bill as covering border security, ending catch and release, and fixing the asylum system. No detail on asylum terms in the release itself; see the bill's Title VI.",
+      "subjects": [
+        "asylum system reform",
+        "faster asylum decisions",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:01:48.720Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1180,6 +1286,38 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:46:43.578Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "pausing asylum claims",
+        "Title 42 border expulsions",
+        "faster asylum decisions",
+        "general support for the right to asylum",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "scope: in office and seeking re-election in the 2026 general election, per a WLRN story of 2026-09-18 (https://www.wlrn.org/light/immigration/2026-09-18/trump-says-he-supports-miami-congresswoman-salazar-despite-her-ad-slamming-his-immigration-policy)",
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Maria Elvira Salazar\" asylum: returned her House site releases on asylum for named groups (Venezuelan opposition leader, paroled Cubans/Venezuelans, Cuban asylum seekers), a Miami Herald editorial on a House border bill, and a news story on her statement about the freeze on asylum processing; read the paroled-nationals release and the freeze story",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing connecting her to the policy; results were hearings and policy explainers that did not name her",
+        "search 3 Title 42 border: returned a Just the News interview (read), a Newsmax interview on her campaign-era site (blocked: https://mariaelvirasalazar.com/in-the-news-rep-salazar-to-newsmax-ending-title-42-will-lead-to-historic-border-crisis/), a House site letter about Guatemala, and a 2022 floor record where she is not a speaker",
+        "search 4 border bill asylum 2024: returned Dignity Act (H.R. 3599) releases and coverage; read the June 2024 House site release and the bill text (saved copy); also the Miami Herald editorial on H.R. 29",
+        "search 5 immigration issues border: returned House site releases, coverage of her 2026 campaign ad and Trump's response; read the WLRN story; no issue page found",
+        "search 6 site:salazar.house.gov asylum border: filter only partly applied; surfaced the March 2023 Eagle Pass border visit release, which I read",
+        "her official House site (salazar.house.gov): read three press releases (2023-03-06, 2024-06-17, 2025-01-24); did not browse the full news list beyond search results",
+        "congress.gov sponsorship pages: not opened; the bill text store copy of H.R. 3599 was read, other sponsorships are already on file",
+        "blocked: https://ballotpedia.org/Maria_Elvira_Salazar (returned no readable text)",
+        "H.R. 29 (2023) border bill: no vote, sponsorship or statement in her own words found; only an editorial describing her objection"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:01:48.720Z",
       "by": "source-collector"
     }
   ]

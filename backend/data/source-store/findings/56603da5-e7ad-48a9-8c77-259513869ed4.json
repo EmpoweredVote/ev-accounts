@@ -524,7 +524,131 @@
           "sha256": "4dfd16e51104e68caa6b029f9f8b6342c4077c633de852acb5bbc54d44882c3a"
         }
       }
+    },
+    {
+      "id": "55b4d00228620b9213f125c9b8d7f0f9e6af24701cf48ea04b69bf3c326e8271",
+      "kind": "own-words",
+      "url": "https://www.banking.senate.gov/newsroom/majority/brown-statement-on-bipartisan-national-security-deal",
+      "date": "2024-02-05",
+      "date_precision": "day",
+      "passage": "We need to come together to secure the southern border and prevent fentanyl from reaching Ohio communities. This bipartisan bill is a major step forward to protect our national security, secure our border, and stop the flow of dangerous fentanyl that is devastating our state and taking far too many lives in Ohio.",
+      "note": "Statement in his name, issued by his Senate committee office, welcoming the bipartisan border bill released by Senate negotiators. It speaks of the bill as a step to secure the border and stop fentanyl; it does not mention asylum terms. Saved because no closer sentence was found.",
+      "subjects": [
+        "bipartisan border bill",
+        "border security",
+        "fentanyl"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:48.698Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b84dd54916562c672548889d82e8494af691bd84d0042bb5f76f303d4f0b694d",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/sherrod-brown-signed-a-2020-letter-calling-title-42-a-cdc-asylum-ban-but-now-wants-to-extend-it",
+      "date": "2023-05-12",
+      "date_precision": "day",
+      "passage": "\"It’s clear to me presidents of both parties have failed on this,\" Brown continued. \"And we need to send more resources to the border.\"",
+      "note": "Quoted in a Fox News story (which credits Politico for the quote) when he signed onto a proposal to extend the pandemic-era Title 42 power to turn migrants away at the border for two more years. The same story quotes him saying he does not think a comprehensive bill can pass under the pressure of events at the border. The story also reports he signed a 2020 letter calling Title 42 a 'CDC asylum ban'; that is the outlet's account, not his words.",
+      "subjects": [
+        "extending Title 42",
+        "stopping asylum claims at the border",
+        "more resources at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:48.698Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b864d4d80ab24ddc7ddab10f2f5677dfcc341693793896c7a5da355b677c4eb5",
+      "kind": "record",
+      "url": "https://www.wyden.senate.gov/news/press-releases/wyden-colleagues-demand-trump-administration-end-remain-in-mexico-policy",
+      "date": "2019-08-29",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to the Secretary of State and acting Homeland Security Secretary urging an end to the Remain in Mexico policy",
+      "note": "Listed among the senators who signed a letter to the Secretary of State and the acting Homeland Security Secretary calling on the administration to end the Remain in Mexico (Migrant Protection Protocols) policy and to let asylum seekers wait safely in the United States while their court cases are decided.",
+      "subjects": [
+        "waiting in Mexico",
+        "Remain in Mexico",
+        "right to asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:48.698Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13b1b9a24fe2abe2177dfabc59ee6287d803e2b4440ee44a0826462de486869b",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00182.xml",
+      "date": "2024-05-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4361-2024",
+      "act": "yea",
+      "motion": "Cloture on the motion to proceed to S. 4361, the border security and fentanyl emergency supplemental appropriations bill (rejected 43-50)",
+      "note": "Voted yea on the motion to end debate and move to S. 4361, a bill making emergency supplemental appropriations for border security and combating fentanyl. The motion failed to reach 60 votes.",
+      "subjects": [
+        "bipartisan border bill",
+        "border security",
+        "more resources at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:02:48.698Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "extending Title 42",
+        "bipartisan border bill",
+        "more resources at the border",
+        "asylum bar rules",
+        "border agents and technology"
+      ],
+      "places": [
+        "status: won the 3 Nov 2026 Ohio special Senate election per news results (news5cleveland / scrippsnews story); in scope",
+        "On the Record: 0 appearances for this person",
+        "search 1 \"Sherrod Brown\" asylum: returned news on Title 42, a 2019 detention-access story, a Vote Smart list and two conservative-outlet pieces on his immigration comments; one of the pieces is blocked: https://www.dailysignal.com/2026/04/30/sherrod-brown-tune-on-immigration/ (403, not reviewed)",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned a Senate release listing him among signers of an August 2019 letter against the policy (saved), plus a Columbus Dispatch piece (paywalled reader copy, not reviewed: https://www.pressreader.com/usa/the-columbus-dispatch/20190715/281552292435714)",
+        "search 3 Title 42 border: returned May 2023 news on his support for a two-year extension; read the Fox News story (it quotes him from Politico) and saved the quote; the Hill and Politico originals not fetched",
+        "search 4 border bill asylum 2024: returned his Feb 2024 statement on the bipartisan border bill (saved), a news story on Senate members backing the package, and Congressional Record pages; congress.gov blocked: https://www.congress.gov/bill/118th-congress/senate-bill/4361 (403)",
+        "search 5 immigration issues border: returned campaign-attack stories, a PolitiFact check and a 2019 border-visit story; the 2019 visit stories are about detention-center access, not asylum terms, so not saved; the Fox campaign-ad stories not reviewed",
+        "search 6 site:sherrodbrown.com asylum border: no hits on his own site; I read https://www.sherrodbrown.com/ and https://www.sherrodbrown.com/our-fight/ directly and found nothing on asylum or the border; /issues/immigration is a 404",
+        "his Senate banking-committee page: read the Feb 2024 statement on the border bill",
+        "Senate roll call votes (senate.gov XML): checked the 23 May 2024 vote on S. 4361",
+        "Ballotpedia: blocked: https://ballotpedia.org/Sherrod_Brown (403)",
+        "ontheissues.org and Vote Smart: leads only, not cited",
+        "congress.gov sponsorship pages: blocked (403); the six sponsorships already on file were not collected again"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:02:48.698Z",
+      "by": "source-collector"
+    }
+  ]
 }
