@@ -576,6 +576,111 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "94c8d6995611513eb5858b7851ed8fd3a2c2849da1aaca21f1e774e69c652135",
+      "kind": "own-words",
+      "url": "https://gabeevans.house.gov/media/press-releases/congressman-gabe-evans-introduces-immigration-reform-legislation",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "As the grandson of Mexican immigrants and a former cop and soldier, I’ve seen firsthand the importance of a secure border and a fair immigration system,",
+      "note": "Statement in his name on introducing the Dignity Act with another member. The release lists the bill's border terms: 24/7 surveillance, barriers, drones and radar, DNA testing to verify family relationships at the border, action against repeat border crossers, and a faster legal immigration system with fewer green card backlogs. It says nothing on asylum terms.",
+      "subjects": [
+        "border wall, agents or technology",
+        "more legal ways to immigrate",
+        "general border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a30f109ebd82ad6184cda3ced0e0313e9851c7396d12ee4d363ef4e578def0b1",
+      "kind": "own-words",
+      "url": "https://gabeevans.house.gov/issues/border-security-and-immigration",
+      "date": "2026-06-10",
+      "date_precision": "year",
+      "passage": "There are many aspects of the immigration system that need fixing, but my priorities are: secure the physical border, streamline the system for legal immigration, and deport illegal immigrants who commit crimes.",
+      "note": "His issue page names three priorities: a secure physical border, a faster legal immigration system, and removal of people who commit crimes. Page is undated; date is approximate. No mention of asylum.",
+      "subjects": [
+        "border wall, agents or technology",
+        "more legal ways to immigrate"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "98cd199da6bc30033e8a7fa1a4776bef2733d85d3ac08e03935f9b45c618cdf4",
+      "kind": "own-words",
+      "url": "https://gabeevans.house.gov/media/press-releases/congressman-gabe-evans-votes-strengthen-border-security-combat-cartels-protect",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "The Secure America Act equips our federal law enforcement with the personnel, technology, and operational support necessary to secure the border, dismantle cartel networks, combat human trafficking, and remove dangerous criminals from our neighborhoods.",
+      "note": "Statement in his name on voting for the Secure America Act, which the release says funds more Border Patrol agents, surveillance technology, removals and detention. No asylum terms.",
+      "subjects": [
+        "border wall, agents or technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ee5355dbc7fe57ba1d17244ea9f1b9eb0f2c5c553b38716f84c54a715ad02b7",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2025/07/colorado-congressman-defends-ice-claims-100-of-deportations-detentions-are-justified/71335/",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "passage": "Twenty-five percent of the folks are folks that have a final order of deportation. So they’ve already gone through the whole due process, immigration court system. They’ve been told by a federal judge, ‘We’ve evaluated your claim. No, sorry, not asylum. Time to leave.’",
+      "note": "Quote from a June 24, 2025 radio interview, as reported by the Colorado Times Recorder. He describes people with final deportation orders, after an immigration judge rejected their asylum claim, as having had due process. Only indirectly about asylum.",
+      "subjects": [
+        "immigration court hearing before removal",
+        "asylum denied then removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "60f38ab6d0f24f464312c829cceb63cf0b6ce1739ecf9c4013b23ff9b791003e",
+      "kind": "record",
+      "url": "https://gabeevans.house.gov/media/press-releases/congressman-gabe-evans-votes-strengthen-border-security-combat-cartels-protect",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Secure America Act, House vote on funding for CBP, ICE and DHS operations (about $70 billion)",
+      "note": "Voted for the bill, which funds more Border Patrol agents, border surveillance technology, removals and detention capacity, and 287(g) agreements. The release does not describe any asylum rule in it.",
+      "subjects": [
+        "border wall, agents or technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:28.077Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -602,6 +707,36 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims at the border",
+        "border barriers and agents",
+        "more legal ways to immigrate"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract returned no appearances)",
+        "search 1 \"Gabe Evans\" asylum: nothing about him; results were about an immigration judge with a similar surname and general asylum pages",
+        "search 2 \"Gabe Evans\" Remain in Mexico / Migrant Protection Protocols: nothing about him; only general policy pages",
+        "search 3 \"Gabe Evans\" Title 42 border: nothing about him; only 2022-2023 Title 42 coverage",
+        "search 4 \"Gabe Evans\" border bill asylum 2024: nothing about him (he took office in 2025); only 2024 border bill analyses",
+        "search 5 \"Gabe Evans\" immigration issues border: found his member-site press releases, issue page, and news coverage of his immigration stance; read the ones listed in findings",
+        "search 6 site:evans.house.gov asylum border: the member site is gabeevans.house.gov; nothing on asylum there; a July 2026 House Judiciary border bill text (sponsored by another member) came up but no link to him found",
+        "official member site https://gabeevans.house.gov: read the border security and immigration issue page and three press releases; no asylum statement",
+        "extra search on his name with asylum, credible fear, asylum seekers: only an interview quote about final removal orders after asylum was denied",
+        "National Journal story and NPR transcript read: immigration enforcement and the Dignity Act, nothing on asylum terms",
+        "CPR interview https://www.cpr.org/2025/07/22/rep-gabe-evans-dignity-act-immigration-budget-interview/: page text had no asylum or border passage in what I could read",
+        "blocked: https://ballotpedia.org/Gabe_Evans (empty response); congress.gov bill pages and a separate campaign site were not opened; the two sponsorships already on file cover his bill record"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:29:28.077Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1763,7 +1763,83 @@
           "sha256": "01657bd25a2d94179bebad1adb73e966ef3b06db8e5eb080b803058844ff40c5"
         }
       }
+    },
+    {
+      "id": "b76c078562d613143d8ec99f27ff4af3a6d77788a6e5acdcd3f3205adef36f0c",
+      "kind": "own-words",
+      "url": "https://baird.house.gov/news/documentsingle.aspx?documentid=2567",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "I was proud to vote for the Secure America Act, which provides our brave CBP and ICE agents with the funding and tools they need to carry out their mission.",
+      "note": "Statement in his name after voting for the Secure America Act, which funds ICE and CBP through fiscal year 2029. It speaks of funding for border and immigration agents; it says nothing about asylum terms.",
+      "subjects": [
+        "border agents funding",
+        "ICE and CBP funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:28.865Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cc025fa7af793b9d7b0406bc8f0d62fcb2e72a63fe7e7fad41491cd7bc5afeb8",
+      "kind": "own-words",
+      "url": "https://www.legistorm.com/stormfeed/view_rss/1784958/member/3242/title/congressman-baird-votes-no-on-amnesty-bill.html",
+      "date": "2021-03-18",
+      "date_precision": "day",
+      "passage": "After the border is secured, and only after, can Congress then begin debate on comprehensive immigration reform",
+      "note": "Quote from his press release (a mirror copy) on voting no on H.R. 6, the American Dream and Promise Act. He calls for securing the border first and says the bill would encourage more illegal crossings. It does not speak about asylum.",
+      "subjects": [
+        "border security first",
+        "illegal crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:28.865Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal pathways",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings on file)",
+        "search 1 '\"Jim Baird\" asylum': only unrelated results (mental asylums, other people), nothing on the subject",
+        "search 2 '\"Jim Baird\" Remain in Mexico / Migrant Protection Protocols': nothing naming him",
+        "search 3 '\"Jim Baird\" Title 42 border': a deleted 2022 post of his on ending Title 42, found only on a ProPublica archive page; blocked: https://projects.propublica.org/politwoops/tweet/1511004187739533319 (could not fetch, so not saved)",
+        "search 4 '\"Jim Baird\" border bill asylum 2024': nothing from him; a roll call page named only a surname, not saved",
+        "search 5 '\"Jim Baird\" immigration issues border': leads to his press releases, ontheissues.org (lead only), vote-smart pages; blocked: https://justfacts.votesmart.org/public-statement/1567886/baird-demands-border-security-in-the-wake-of-disastrous-afghanistan-withdrawal (bot wall)",
+        "search 6 'site:baird.house.gov asylum border': no pages from his site returned",
+        "his official site https://baird.house.gov/: read the home page, the issues list (including National Security), and the press release list; the site search did not filter by keyword; no asylum text found; blocked: https://baird.house.gov/search?search_api_fulltext=asylum",
+        "a press release mirror at https://www.legistorm.com/ and https://capitolreleases.com/ read for his releases; official copy of the June 2026 release read",
+        "Ballotpedia and congress.gov not separately opened; the bills already on file cover his cosponsorships",
+        "not reviewed: https://www.dailymotion.com/video/x9gpnua (video)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T00:35:28.865Z",
+      "by": "source-collector"
+    }
+  ]
 }

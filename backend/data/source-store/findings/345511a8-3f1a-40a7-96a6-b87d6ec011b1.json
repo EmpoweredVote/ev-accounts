@@ -1820,6 +1820,112 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "09172a0d5c0324c543c0c66392bfa3c9ee7baae1b30f635b681d8da8332f0ef8",
+      "kind": "own-words",
+      "url": "https://meuser.house.gov/media/videos/rep-meusers-floor-speech-southern-border",
+      "date": "2024-02-29",
+      "date_precision": "day",
+      "passage": "Joe Biden ended Remain in Mexico, halted border wall construction, loosened asylum requirements, and issued a moratorium on deportations – essentially telling the world our border was and is wide open.",
+      "note": "In a House floor speech he lists the ending of Remain in Mexico, the halt to wall construction and looser asylum requirements as reversals of earlier border policies that he faults.",
+      "subjects": [
+        "waiting in Mexico",
+        "stricter asylum standards",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:27.041Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "97aa1fec297670cf2b536e6fc69671daa0657d69481a77bfdb6d3a6801dd4073",
+      "kind": "own-words",
+      "url": "https://meuser.house.gov/media/press-releases/rep-meuser-visits-southern-border",
+      "date": "2024-01-03",
+      "date_precision": "day",
+      "passage": "As a result of their incompetence, more than 8.5 million illegal immigrants have unlawfully entered our country and an additional 1.8 million ‘got-aways’ intentionally evaded detection at the border because they would not pass the Biden Administration’s weak asylum eligibility requirements, creating an enormous national security crisis.",
+      "note": "In a release after visiting the border at Eagle Pass he describes the current asylum eligibility requirements as weak.",
+      "subjects": [
+        "stricter asylum standards"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:27.041Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e795729936c23382677305b066607e6d91309ab7caa18ac4ca06e664d466f9cf",
+      "kind": "own-words",
+      "url": "https://meuser.house.gov/media/press-releases/meuser-joins-colleagues-filing-title-42-amicus-brief",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "passage": "The Biden Administration’s decision to end Title 42 will cause an estimated surge of 18,000 illegal immigrants per day, further exacerbating an already untenable situation. The Biden Administration should be focused on equipping our Border Patrol agents with the policies and resources needed to effectively secure our border, rather than taking away one of their last remaining tools.",
+      "note": "In a release on an amicus brief he joined, he opposes ending the Title 42 border expulsion order and calls it one of the last tools for border agents.",
+      "subjects": [
+        "Title 42 border expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:27.041Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d831073ef714cab3c0e1783c0421e990105299f0844735ef94ee8cf95c0e9689",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-06-23/html/CREC-2023-06-23-pt1-PgH3130-2.htm",
+      "date": "2023-06-23",
+      "date_precision": "day",
+      "passage": "Yes, we need comprehensive immigration reform, but we need to stop the bleeding first by securing the border. We know how to do it.",
+      "note": "In a one-minute House floor speech he says border security comes first, before wider immigration reform; he also says a barrier makes the border secure. Nothing closer on asylum terms was found.",
+      "subjects": [
+        "border wall",
+        "border security first"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:27.041Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c80efde4a3cda604f45f15ad328e1d4f2bfabe322c5502da488d4d4991d2704c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "He voted yes on House passage of H.R. 2, a border bill; the bill text itself was not read for this file, so its asylum provisions are not described here.",
+      "subjects": [
+        "border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:27.041Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1843,6 +1949,37 @@
       ],
       "found": 4,
       "at": "2026-10-22T22:01:03.309Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum standards",
+        "waiting in Mexico",
+        "Title 42 border expulsions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (2 meetings, 2026-07-16 and 2026-11-17): neither mentions asylum or the border",
+        "search 1 \"Daniel Meuser\" asylum: returned only other people and general asylum explainers, nothing on him",
+        "search 2 \"Daniel Meuser\" Remain in Mexico / Migrant Protection Protocols: returned only policy explainers, nothing naming him",
+        "search 3 \"Daniel Meuser\" Title 42 border: returned his April 2022 amicus-brief release, a Fox Business clip, and his January 2024 border-visit release",
+        "search 4 \"Daniel Meuser\" border bill asylum 2024: returned his April 2024 supplemental statement and the border-visit release",
+        "search 5 \"Daniel Meuser\" immigration issues border: returned his floor speeches, video pages, and a 2023 Congressional Record one-minute speech",
+        "search 6 site:meuser.house.gov asylum border: search operator returned no pages from his site, only committee material and the Congressional Record; read his own press and video pages directly instead",
+        "official site meuser.house.gov: read four press-release and video pages; the press-release index page 1 has nothing on asylum or the border",
+        "Congressional Record 2023-06-23 H3130 (read)",
+        "House Clerk roll call 209 of 2023 (H.R. 2) (read)",
+        "Ballotpedia page for Dan Meuser: not reviewed, the page came back empty; a news search shows him as the 2026 nominee for PA-9 with a general-election win reported (unofficial)",
+        "not reviewed: https://www.foxbusiness.com/video/6304614937001 and https://foxbusiness.com/media/lawmakers-silent-title-42-reversal-blood-hands-dan-meuser (video; page text had no transcript)",
+        "blocked: https://votesmart.org/public-statement/1649712/secure-the-border-act-of-2023&speechType=14 and https://votesmart.org/public-statement/1653965/securing-the-border (404)",
+        "congress.gov sponsor pages: not separately opened; the six cosponsorships already on file were not collected again"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:32:27.041Z",
       "by": "source-collector"
     }
   ]

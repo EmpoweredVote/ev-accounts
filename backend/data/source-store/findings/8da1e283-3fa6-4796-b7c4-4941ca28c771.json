@@ -1092,7 +1092,83 @@
           "sha256": "916e9d2d02ef79710d32c7ece969d8a7ae1267db0d0d95b72f23284f418d3eda"
         }
       }
+    },
+    {
+      "id": "8d60f37c0809d8b46c94d13547fb99629e2dffd17d64d6bce600067ad90bd2b4",
+      "kind": "own-words",
+      "url": "https://yakym.house.gov/media-center/press-releases/congressman-yakym-votes-for-border-security",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "While the Biden Administration continues to falsely insist their failed and inhumane immigration \"plan” is working, House Republicans are fighting for border security. The strong border security package we passed out of the House today is full of commonsense solutions, including resuming construction of the border wall, increasing the number of Border Patrol agents, streamlining the asylum process, and strengthening protections for unaccompanied children.",
+      "note": "Statement in his name after the House vote on H.R. 2. He lists a streamlined asylum process, with the border wall and more Border Patrol agents, among the bill's solutions.",
+      "subjects": [
+        "streamlined asylum process",
+        "border wall",
+        "Border Patrol agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:26.553Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7a0f211bf73acca5e7935e679e5f4d5a2a8194cbd72c9e778f9224adeaf351fb",
+      "kind": "record",
+      "url": "https://yakym.house.gov/media-center/press-releases/congressman-yakym-votes-for-border-security",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "House passage of H.R. 2, Secure the Border Act",
+      "note": "His office states he voted for H.R. 2, a border package that his statement says includes streamlining the asylum process, finishing the wall and more Border Patrol agents.",
+      "subjects": [
+        "streamlined asylum process",
+        "border wall",
+        "Border Patrol agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:26.553Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall and agents",
+        "streamlined asylum process"
+      ],
+      "places": [
+        "On the Record (1 meeting, a 2026-12-03 House floor session; only a vote tally line, nothing on asylum)",
+        "search 1 asylum: returned only general asylum pages, none naming him",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: nothing naming him",
+        "search 3 Title 42 border: returned his own border pages (H.R. 2 vote release, a budget hearing post, a roundtable post); nothing on Title 42 itself",
+        "search 4 border bill asylum 2024: returned his releases on the Laken Riley Act and H.R. 2 plus Congressional Record pages; nothing in his own words on asylum",
+        "search 5 immigration issues border: returned his issue page and several border press releases, read the issue page and the H.R. 2 and 2025 reconciliation releases",
+        "search 6 site:yakym.house.gov asylum border: only the H.R. 2 release mentions asylum",
+        "his official House site, issue page https://yakym.house.gov/issues/securing-the-border (read)",
+        "his official House site press releases: H.R. 2 release (read), 2025 reconciliation release (read, no asylum content), Laken Riley Act release (read, mentions parole only)",
+        "Ballotpedia and congress.gov: not reviewed, allowance spent on his own pages",
+        "the four sponsorships already on file were not collected again"
+      ],
+      "found": 2,
+      "at": "2026-12-23T00:36:26.553Z",
+      "by": "source-collector"
+    }
+  ]
 }

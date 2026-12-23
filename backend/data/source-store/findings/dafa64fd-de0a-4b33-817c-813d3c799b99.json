@@ -1014,6 +1014,35 @@
       "found": 6,
       "at": "2026-12-22T23:30:19.901Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or third country",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "2024 Senate border bill",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person",
+        "search 1 '\"Mike Rogers\" asylum': returned only 2019 and earlier statements (committee site, member site, Vote Smart); nothing dated on or after 2023-07-05",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only the 2019-11-19 hearing statement, already on file; nothing newer",
+        "search 3 Title 42 border: nothing tied to this person (results were other members)",
+        "search 4 border bill asylum 2024: results were about a Michigan candidate of the same name and bill summaries; nothing from this person",
+        "search 5 immigration issues border: 2019-2021 statements only, all before the cutoff",
+        "search 6 official site only asylum border: no pages from the member site itself, only 2019 committee releases before the cutoff",
+        "the member site https://mikerogers.house.gov: home page loads but has no border or asylum text; press-release list URL returned 404 and issue pages gave nothing",
+        "Ballotpedia: https://ballotpedia.org/Mike_Rogers_(Alabama) fetched, no asylum or border text found",
+        "congress.gov: not searched separately beyond the votes and cosponsorships already on file"
+      ],
+      "found": 0,
+      "at": "2026-12-23T00:52:22.809Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -482,7 +482,61 @@
           "sha256": "81709b0a616a0a0920f1b21368a8c64a95ac957a39aff67eba46c4c010c4df3e"
         }
       }
+    },
+    {
+      "id": "fc73cd2d0006ae86ccb13e63178194040fe8c666116d21170ad2ccf54d0d9cb3",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "yea",
+      "motion": "On Motion to Concur in the Senate Amendment, One Big Beautiful Bill Act",
+      "note": "He voted Aye on the final House vote on H.R. 1. The enacted budget law carries border enforcement money and an asylum application fee; the bill text could not be retrieved by the bill-text tool, so the fee provision is from general knowledge of the law, not read here.",
+      "subjects": [
+        "asylum fee",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:33.410Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stricter asylum interview",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Vince Fong\" asylum: nothing on the subject, only his encyclopedia page and other people named Fong",
+        "search 2 \"Vince Fong\" Remain in Mexico OR Migrant Protection Protocols: nothing naming him",
+        "search 3 \"Vince Fong\" Title 42 border: nothing naming him",
+        "search 4 \"Vince Fong\" border bill asylum 2024: nothing naming him",
+        "search 5 \"Vince Fong\" immigration issues border: only an opinion column on a California news site, saying he voted against a June 2024 measure on a Biden executive action; it does not mention asylum, so not saved",
+        "search 6 site:fong.house.gov asylum border: no pages from his site returned",
+        "official site https://fong.house.gov: issues page lists no immigration or border topic; first page of press releases (search=border, filter did not apply, 22 pages) had nothing on the subject; later pages not reviewed",
+        "congress.gov bill page for H.R. 551: not opened; the introduced text was read from the saved copy and he is not in the original sponsor list (cosponsor already on file)",
+        "House Clerk roll calls 2025-23 and 2025-190: his votes found",
+        "Ballotpedia: not reviewed",
+        "his own campaign site, interviews and videos: not reviewed",
+        "NumbersUSA scorecard https://grades.numbersusa.com/gradecard/20851/119/: lead only, advocacy group's characterization, not saved"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:41:33.410Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -481,7 +481,102 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "ca5af79e7ef6185610c1d06dff8cba1ce1eb8723c25c7f71b5b84a2b74b8d65e",
+      "kind": "own-words",
+      "url": "https://barrett.house.gov/media/press-releases/barrett-helps-pass-funding-customs-and-border-security",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "passage": "“For 116 days, the historic progress we made to secure the southern border was jeopardized by a partisan refusal to fund the agencies responsible for that progress,” said Barrett. “Tonight, Congress changed that by fully funding border patrol and customs enforcement working on the front lines every day to keep our border secure, stop fentanyl from flowing into our country, and keep our communities safe.”",
+      "note": "Statement issued with his vote for the Secure America Act (S.2), which funds ICE and CBP through 2028. It speaks of border agents and funding; it does not mention asylum.",
+      "subjects": [
+        "border agents funding",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:26.440Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab0ef976497a74319eca563868f6c54e59a7dc6071ff70c9d4f56a4fa1239c54",
+      "kind": "own-words",
+      "url": "https://barrett.house.gov/media/press-releases/congressman-tom-barrett-applauds-president-trump-signing-laken-riley-act-law",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "“This bill passed with considerable bipartisan support, and it marks the first step we’ve taken to secure our border and remove criminals who are already in the country illegally.”",
+      "note": "Statement on the signing of the Laken Riley Act, which requires detention of people here illegally who are arrested for certain crimes. It is about enforcement, not asylum.",
+      "subjects": [
+        "border security",
+        "detention and removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:26.440Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88349fb8ee2f616e08ffd214a8faa9e1e7b7509dd2ac463f61018d9d17f52cbd",
+      "kind": "record",
+      "url": "https://barrett.house.gov/media/press-releases/barrett-helps-pass-funding-customs-and-border-security",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "instrument_id": "US-S-2-2026",
+      "act": "yea",
+      "motion": "Secure America Act (S.2), passed the House 214-212",
+      "note": "Voted for a bill that funds ICE ($38 billion) and Border Patrol ($26 billion) through 2028. Per his release, this was his fourth vote since February to fund border security.",
+      "subjects": [
+        "border agents funding",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:34:26.440Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border funding and agents",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record (1 meeting, 2026-07-16 House floor, about a veterans bill; nothing on the subject)",
+        "search 1 \"Tom Barrett\" asylum: returned his Dec 2025 release of a St. Johns resident from ICE custody (not an asylum matter) and unrelated people with the same name; no asylum statement",
+        "search 2 \"Remain in Mexico\" OR \"Migrant Protection Protocols\": nothing about him",
+        "search 3 \"Title 42\" border: nothing about him",
+        "search 4 border bill asylum 2024: nothing about him (he took office in January 2025)",
+        "search 5 immigration issues border: returned his own press releases on border funding and the Laken Riley Act, read both; the ontheissues page there is a different Tom Barrett",
+        "search 6 site barrett.house.gov asylum border: returned no pages from his site; nothing",
+        "his official House site: read three press releases (border funding June 2026, Laken Riley Act signing Jan 2025, ICE release Dec 2025) and the first-vote release; the priorities page had no issue text; none mention asylum",
+        "bill-text store: read US-HR-273-2025 (Return Excessive Migrants and Asylees to International Neighbors in Mexico Act of 2025); he is on its cosponsor list, already on file",
+        "blocked: https://ballotpedia.org/Tom_Barrett_(Michigan) (returned empty to my fetch)",
+        "not reviewed: congress.gov sponsorship lists (not fetched)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:34:26.440Z",
+      "by": "source-collector"
+    }
+  ]
 }

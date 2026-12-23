@@ -473,6 +473,67 @@
         "fetched_at": "2026-12-22T23:30:19.893Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7c5db8d2df93f53758a669763d5310c00bd5dfa69dad5e483508588492647472",
+      "kind": "own-words",
+      "url": "https://www.texastribune.org/2026/07/23/texas-us-mexico-border-security-immigration-voters-paxton-talarico-senate-2026/",
+      "date": "2026-07-23",
+      "date_precision": "day",
+      "passage": "We need a secure border. We need to protect our country. We need to make sure that we take care of America first.",
+      "note": "Quoted by the Texas Tribune as his summary of his immigration view; says nothing on who may ask for asylum. The story also describes his opponent's plan to hire immigration judges, not his.",
+      "subjects": [
+        "border security in general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:30.766Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa818b4dcf11522d7d79e51a03d59caef525c7f7be7a526071cabc426074623f",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/57dd7882-eabb-4152-936e-057d829225dd",
+      "date": "2026-09-29",
+      "date_precision": "day",
+      "passage": "we've got to make sure as you said that we secure the border first and if it gets unsecured then the rest of the deal is off.",
+      "note": "At a business-council forum he said any immigration deal must rest on a certified secure border, and lapse if the border becomes unsecure. Nothing on asylum terms.",
+      "subjects": [
+        "secure border before any immigration deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:30.766Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "38b6cf5ea56457b7e9875d14f03976b88e28d1d1dd1022bde2014361f429afc5",
+      "kind": "own-words",
+      "url": "https://ontherecord.empowered.vote/meetings/50a2e3a4-0cf8-4c65-8612-7fc9c51385bc",
+      "date": "2026-07-22",
+      "date_precision": "day",
+      "passage": "I will support mandatory detention and deportation for dangerous criminal illegal immigrants.",
+      "note": "Speech to law enforcement listing his Senate agenda: funding the President's security agenda, securing the border, mandatory detention and deportation of dangerous criminals. Nothing on asylum.",
+      "subjects": [
+        "detention and deportation",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:30.766Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -533,6 +594,36 @@
       ],
       "found": 9,
       "at": "2026-12-22T23:30:19.893Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "immigration judges",
+        "secure border before immigration deal"
+      ],
+      "places": [
+        "On the Record (20 meetings, all 2026; none speaks on who may ask for asylum; two saved as closest border statements)",
+        "search 1 asylum: returned only AG-era items (El Paso shelter case, 2021-2024 asylum-rule suit); nothing dated on or after 2025-05-04 in his own words on asylum",
+        "search 2 Remain in Mexico / MPP: only 2021-2022 lawsuits and releases, all before the cutoff",
+        "search 3 Title 42 border: only 2021-2023 suits and statements, all before the cutoff",
+        "search 4 border bill asylum 2024: February 2024 Senate bill coalition letter and release, before the cutoff",
+        "search 5 immigration issues border (campaign): returned 2026 Senate race coverage; Texas Tribune July 2026 story saved; Fox 4 story read, no direct quote on asylum",
+        "search 6 site:texasattorneygeneral.gov asylum border: only 2021-2025-04 releases, all before the cutoff or already on file",
+        "campaign site https://www.kenpaxton.com/issues read: border wall, deportation and secure-border lines, undated and no asylum terms, not saved",
+        "https://www.fox4news.com/election/talarico-vs-paxton-senate-race-border-stance read: reporter summary, no own words on asylum",
+        "congress.gov / Ballotpedia: not applicable as a legislative record (he holds no seat in Congress); no bills",
+        "ontheissues.org: lead only, not used"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:52:30.766Z",
       "by": "source-collector"
     }
   ]

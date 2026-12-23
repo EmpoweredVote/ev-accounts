@@ -1031,7 +1031,101 @@
           "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
         }
       }
+    },
+    {
+      "id": "289aaa544f9096cb2cc29fc9e6b91c92295940361dbe279f818a8911e9ca2b6c",
+      "kind": "own-words",
+      "url": "https://langworthy.house.gov/media/press-releases/congressman-nicholas-langworthy-votes-pass-hr-2-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“Title 42 was one of the only tools we had to turn migrants away and its repeal is going to have devastating consequences on Upstate communities who are already struggling to make ends meet and deliver services. I cannot stress this enough: we need action today and I’m urging President Biden and Senator Schumer to come to the table before it’s too late.”",
+      "note": "In his office's release on the day Title 42 expired, he calls Title 42 a main tool for turning migrants away and warns about the effects of its end on Upstate New York.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:15.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c89d64e96aa91d5df88e1b22a315d8da3dfaed650e0195b631927a16966ae2af",
+      "kind": "own-words",
+      "url": "https://langworthy.house.gov/media/press-releases/congressman-nicholas-langworthy-votes-pass-hr-2-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "“What is currently a crisis at the Southern Border is about turn into a five-alarm inferno after Title 42 expires tonight,”",
+      "note": "Quote from him in the same release, about the end of Title 42 and the southern border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "border crisis"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:15.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9c2d7f0fd4896c7b4ece8325a6a2ba9320c8f92c546123df689133bdbc50bfbb",
+      "kind": "record",
+      "url": "https://langworthy.house.gov/media/press-releases/congressman-nicholas-langworthy-votes-pass-hr-2-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "Voted for H.R. 2, the Secure the Border Act of 2023 (passed the House 219-213). His release lists its parts as restarting wall construction, technology, more Border Patrol agents, ending catch and release, and to \"Strengthen and streamline the asylum process.\"",
+      "subjects": [
+        "border wall",
+        "agents or troops",
+        "faster asylum process",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:15.418Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "ending Title 42 expulsions",
+        "faster asylum process",
+        "asylum bar for illegal crossing",
+        "border wall and agents"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (name + asylum): returned only unrelated UK asylum pages and a 19th-century minister; nothing on this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned only general pages on the policy; nothing naming this person",
+        "search 3 (Title 42 border): found his own House press release of 2023-05-11 on the Secure the Border Act vote; saved",
+        "search 4 (border bill asylum 2024): found his Laken Riley Act floor remarks (2024-03-07, about detention, not asylum) and a June 2024 news story on his northern border threat-analysis bill (no asylum content in the text); neither saved",
+        "search 5 (immigration issues border): returned only the syndicated northern border bill story; nothing on asylum terms",
+        "search 6 (his official site, asylum border): no page from his site returned; only Congressional Record and hearing pages",
+        "his official site: press release read in full; https://langworthy.house.gov/issues/immigration returned 404",
+        "congress.gov / bill text: held copy of US-HR-273-2025 read (already on file, cosponsor list names him); no other asylum sponsorships found",
+        "not reviewed: https://ballotpedia.org/Nicholas_Langworthy (fetch returned nothing)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:33:15.418Z",
+      "by": "source-collector"
+    }
+  ]
 }

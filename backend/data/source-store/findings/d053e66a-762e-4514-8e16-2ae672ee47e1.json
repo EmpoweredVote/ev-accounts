@@ -1756,7 +1756,102 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "b55de74f794c74db3ffc2b3c5f7b6868347c77311c352d41ec10eccbd8dca43b",
+      "kind": "own-words",
+      "url": "https://balderson.house.gov/media/press-releases/balderson-rescinding-title-42-creates-payday-drug-cartels-nightmare-law",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "Our border patrol officers need more - not fewer - tools at their disposal to secure the border. This reckless decision effectively creates a massive payday for drug cartels, which will exploit this nightmare scenario for law enforcement to traffick more people and drugs, including fentanyl, into the United States. Rescinding Title 42 is dangerous and demonstrates an utter disregard for the drug problems ravaging communities in Ohio and across the country.",
+      "note": "His statement criticising the decision to end Title 42, the rule used to expel migrants at the border; he describes it as a tool border officers need.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:33.760Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "066a3e246a1837305543fb6755ba45492bab2842a88c8c1bb5d80bfdc07b0d7b",
+      "kind": "own-words",
+      "url": "https://balderson.house.gov/media/press-releases/balderson-rescinding-title-42-creates-payday-drug-cartels-nightmare-law",
+      "date": "2022-04-07",
+      "date_precision": "day",
+      "passage": "On April 6, Congressman Balderson joined a group of 70 House Republicans in procedural attempts to bring the reinstatement of Title 42 to the Floor for a vote. Each attempt was blocked by House Democrats.",
+      "note": "Same press release from his office, describing his April 6, 2022 floor efforts to force a vote on bringing Title 42 back.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:33.760Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c80efde4a3cda604f45f15ad328e1d4f2bfabe322c5502da488d4d4991d2704c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "Voted yes on passage of H.R. 2, the Secure the Border Act, a border enforcement bill that also covers asylum rules.",
+      "subjects": [
+        "border security bill",
+        "asylum rules",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:40:33.760Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security bill vote"
+      ],
+      "places": [
+        "search 1 (\"Troy Balderson\" asylum): returned only mental-institution pages and his encyclopedia page; nothing on the subject",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): nothing naming him",
+        "search 3 (Title 42 border): found his own 2022 press release on ending Title 42 (saved)",
+        "search 4 (border bill asylum 2024): only Congressional Record roll-call listings; no statement of his on asylum",
+        "search 5 (immigration issues border): a issue-tracker page and a nonprofit voter-info page; the voter-info statement pages returned 404, so not reviewed: https://votesmart.org/public-statement/1438786",
+        "search 6 (his official site, asylum border): nothing from his own site was indexed; fetched his press release page directly instead",
+        "On the Record (0 meetings found for him)",
+        "his official House site: read the April 7, 2022 Title 42 press release; https://balderson.house.gov/issues/border-security returned 404; site search returned 403 (blocked: https://balderson.house.gov/search?search_api_fulltext=asylum)",
+        "House Clerk roll call 209 of 2023 (Secure the Border Act): read his vote",
+        "the nine bills already on file were not collected again",
+        "Ballotpedia and congress.gov: not separately fetched; search results gave no further own-words on asylum"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:40:33.760Z",
+      "by": "source-collector"
+    }
+  ]
 }

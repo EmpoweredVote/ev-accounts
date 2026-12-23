@@ -478,7 +478,64 @@
           "sha256": "aa263b998fe74e00ae15a152f57558cb1dde0dfcca4d3bccdfddbce201d419fa"
         }
       }
+    },
+    {
+      "id": "3eef35975957021cb445fc3ef42c98de2bf706549d961e8913e40be7447a2b4e",
+      "kind": "own-words",
+      "url": "https://shreve.house.gov/media/press-releases/congressman-shreves-statement-house-passed-budget-reconciliation",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "passage": "It provides enhanced tools for our border patrol agents, who are working to secure our southern border. And they’re making great progress!",
+      "note": "Statement in his name on House passage of the budget reconciliation bill (HR1); he says he voted to advance it and praises its added tools for border patrol agents. Nothing on asylum terms.",
+      "subjects": [
+        "border agents",
+        "border security funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:41.439Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims",
+        "border agents",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "search 1 (name + asylum): only unrelated results about mental asylums; nothing on him",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): policy explainers only; none name him",
+        "search 3 (name + Title 42 border): policy coverage only; none name him",
+        "search 4 (name + border bill asylum 2024): 2024 Senate border bill coverage; none name him (he took office in 2025)",
+        "search 5 (name + immigration issues border): other members' issue pages; none name him",
+        "search 6 (site:shreve.house.gov asylum border): no pages from his site returned",
+        "official site https://shreve.house.gov/issues: no immigration or border issue page",
+        "official site https://shreve.house.gov/media/press-releases (first page): nothing on asylum or border",
+        "official site https://shreve.house.gov/about: member bio says he is working to advance border security",
+        "official site press release on the budget reconciliation bill: one sentence on border patrol agents",
+        "official site press release on reopening the government: nothing on the subject",
+        "bill text US-HR-551-2025 via bill-text tool: he is not in the introduced cosponsor list (cosponsored later, already on file)",
+        "extra news search on his immigration and border votes: no border or asylum vote of his found",
+        "not reviewed: https://ballotpedia.org/Jefferson_Shreve (fetch returned empty)",
+        "not reviewed: https://www.congress.gov (not fetched; sponsorship already on file)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:38:41.439Z",
+      "by": "source-collector"
+    }
+  ]
 }

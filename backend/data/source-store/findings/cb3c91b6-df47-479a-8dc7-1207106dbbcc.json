@@ -614,6 +614,51 @@
           "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
         }
       }
+    },
+    {
+      "id": "4ebfcd98de4bfe27840377799d42ce8dd584db77ecb8331a0d69227dfc5d2c5c",
+      "kind": "own-words",
+      "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-zeldin-hochul-stop-incentivizing-illegal-migration-call-potus",
+      "date": "2022-08-16",
+      "date_precision": "day",
+      "passage": "The Biden Administration needs to finish construction of the border wall, end catch and release, enforce the Remain in Mexico policy, support our Customs and Border Protection officers, and stop encouraging and rewarding illegal entry.",
+      "note": "Quote attributed to him in a joint press release on another House member's site; calls for finishing the wall, ending catch and release and enforcing waiting in Mexico.",
+      "subjects": [
+        "waiting in Mexico",
+        "end catch and release",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:52.906Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90c039d5ac6aa9af3937771eacca56b98e7767ce0facd990e3e53a04c2dd353d",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to the President urging that Title 42 expulsions stay in place (co-signed)",
+      "note": "He is on the signer list of a House letter urging the President to reverse the planned end of Title 42, which lets DHS immediately expel migrants; the letter also criticizes ending Migrant Protection Protocols.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:52.906Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -643,6 +688,36 @@
       ],
       "found": 7,
       "at": "2026-12-03T00:28:37.986Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "ending catch and release",
+        "border wall",
+        "stricter asylum interview",
+        "asylum bar for illegal crossing",
+        "asylum hearing before a judge"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "Search 1 \"Lee Zeldin\" asylum: returned only broad immigration pages and aggregators, plus a joint press release; no asylum-specific statement by him",
+        "Search 2 Remain in Mexico / Migrant Protection Protocols: returned hearings and policy pages that do not name him; his Remain in Mexico words found via the 2022 joint press release from another House member's site",
+        "Search 3 Title 42 border: surfaced an April 2022 House letter he signed to keep Title 42",
+        "Search 4 border bill asylum 2024: nothing about him (results were about another person with the same first name)",
+        "Search 5 immigration issues border: returned a news interview, aggregator pages and the joint release; ontheissues.org used as a lead only",
+        "Search 6 site:epa.gov asylum border: only Tijuana River sewage and port-of-entry inspection releases; fetched one, no asylum or migrant content; his House site is archived and not reviewed",
+        "Ballotpedia fetched: no asylum content",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/110252/lee-zeldin/40/immigration",
+        "not reviewed: https://spectrumlocalnews.com/nys/central-ny/politics/2024/02/05/lee-zeldin-on-redistricting--southern-border-crisis (video interview)",
+        "Fox News interview page fetched: quote is about migrant flights, not asylum terms",
+        "Already-listed 2015-2018 cosponsorships not re-collected; no own-words or bill search done beyond that"
+      ],
+      "found": 2,
+      "at": "2026-12-23T00:39:52.906Z",
       "by": "source-collector"
     }
   ]

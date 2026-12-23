@@ -1799,7 +1799,101 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "56f94c5d49ab97c9d662f5bc5059c827d660f71766b232658e3ff05fa02d9b08",
+      "kind": "own-words",
+      "url": "https://bost.house.gov/2023/5/bost",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The president’s decision to end Title 42 is going take a crisis and make it a catastrophe. I recently visited the southern border and spoke with military veterans now serving on Border Patrol. Let me tell you, they are overworked and undermanned. They desperately want to know their representatives will back them up with the tools they need to do their jobs. That’s why I am proud to vote to finish the wall, hire more border agents and pay them better, and make our communities safer once and for all.",
+      "note": "Statement issued in his name from his official site, on the day Title 42 expulsions ended. He objects to ending Title 42 and says he voted to finish the wall and hire and pay more Border Patrol agents. No mention of asylum terms.",
+      "subjects": [
+        "Title 42 expulsions",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:16.637Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6c8a631895cbcb87ecf88908c19c5ca0c66dfda834ac16f24c95e9b7f9d56b1d",
+      "kind": "record",
+      "url": "https://bost.house.gov/2023/5/bost",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "note": "His own release says he voted for the Secure the Border Act of 2023 (H.R. 2), which per the release requires finishing the southern border wall, hiring more Border Patrol agents and ending catch and release. Vote date taken from the release, which says it was the day Title 42 ended.",
+      "subjects": [
+        "border wall, agents or troops",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:16.637Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7cd3e52dfad61e6aab52f203616b65b4a239f67f099354c8dc98a1273a47674",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed House members' letter urging the President to keep Title 42 in place",
+      "note": "He is listed among the signers of a letter urging the President to reverse the plan to rescind Title 42, which let DHS immediately expel migrants. The letter also criticizes dismantling the Migrant Protection Protocols.",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:29:16.637Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "border wall, agents",
+        "asylum bar",
+        "stricter asylum interview",
+        "pause on asylum claims"
+      ],
+      "places": [
+        "On the Record (2 House floor meetings, 2026-07-16 and 2026-11-17): nothing on the subject",
+        "search 1 '\"Mike Bost\" asylum': only press-release listings and background pages; no asylum statement by him",
+        "search 2 'Remain in Mexico / MPP': showed the two cosponsorships already on file and a 2021 letter to the homeland security secretary on ending MPP; that letter's page (https://justfacts.votesmart.org/public-statement/1565657/letter-to-hon-alejandro-mayorkas-us-secretary-of-homeland-security-) was blocked, so the letter was not read",
+        "search 3 'Title 42 border': returned his own May 2023 release (read) and an April 2022 House members' letter on Title 42 that lists him as a signer (read)",
+        "search 4 'border bill asylum 2024': floor records and news; no vote or statement by him on a 2024 border bill found",
+        "search 5 'immigration issues border': his own releases on the 2023 border bill, 2019 votes, a 2023 border trip; only the May 2023 release was on terms closest to the subject",
+        "search 6 site:bost.house.gov asylum border: returned no pages from his site; read his own site page https://bost.house.gov/2023/5/bost directly",
+        "his official site: read one release; no page on asylum found",
+        "Ballotpedia: fetch returned empty page; a search result shows he won the 2026 primary and general election",
+        "not reviewed: congress.gov (not fetched); campaign site (not fetched)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:29:16.637Z",
+      "by": "source-collector"
+    }
+  ]
 }

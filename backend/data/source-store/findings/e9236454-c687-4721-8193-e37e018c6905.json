@@ -992,6 +992,91 @@
           "sha256": "0cad3c0a6fe9c13a1572e130050fbf212b55c3fbf2900644f55659796a7abcb7"
         }
       }
+    },
+    {
+      "id": "9cf95881c8a14d4eb71027561e4acea6ce7ebe07e1ed2a57afaa98a3143e4c10",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-01-17/html/CREC-2024-01-17-pt1-PgH165-2.htm",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "The current administration has ended the Migrant Protection Protocols and the remain in Mexico policy. We are told by border security people that if we reinstate just remain in Mexico, that could end up to 70 percent of the encounters that we see coming across the border.",
+      "note": "House floor remarks (Congressional Record) as sponsor of H. Res. 957. He calls for bringing back the Remain in Mexico policy.",
+      "subjects": [
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:08.145Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "15cb4753f4f842c24a8c3b59ef041148c62aade12e5d9405fa742a72bc10a9d1",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-01-17/html/CREC-2024-01-17-pt1-PgH165-2.htm",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "They have suspended asylum cooperative agreements with other nations, such as El Salvador, Guatemala, and Honduras. They have ignored existing restraints on the abuse of parole. They have halted necessary border wall construction.",
+      "note": "In the same floor remarks he lists, among policies he faults, the suspension of agreements with other countries on asylum, limits on parole, and border wall construction.",
+      "subjects": [
+        "asylum agreements with other countries",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:08.145Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a92b79f86e18742320de019afc3992083317073b7b2bd2a6a9894e48532447f7",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-11/html/CREC-2023-05-11-pt1-PgH2258.htm",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "This package will work to physically secure our borders; protect the sovereignty of our Nation; protect the lives, livelihoods, the property of current American citizens, those that are here legally, and give hope to those from outside our country who seek to find a better life here by restoring surety and sanity to the immigration process.",
+      "note": "House floor remarks in the debate on H.R. 2, the Secure the Border Act of 2023, a bill whose asylum reforms were debated at length; he describes it as the border package and names the author of one of its measures as himself. He does not discuss asylum rules in his own remarks.",
+      "subjects": [
+        "border wall, agents or troops",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:08.145Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "26e1347a0d33413d80cb5175f2e75ff0ec549c90f494922f44f40e824b48f297",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2024-01-17/html/CREC-2024-01-17-pt1-PgH165-2.htm",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "act": "author",
+      "motion": "H. Res. 957, resolution denouncing open-border policies and urging an end to them; he called it up on the House floor and managed debate",
+      "note": "He is the author of H. Res. 957, which denounces the then-current administration's border policies, condemns the crisis at the southwest border, and urges the President to end those policies. He opened and closed the debate and asked for a recorded vote.",
+      "subjects": [
+        "waiting in Mexico",
+        "asylum agreements with other countries",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:08.145Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1018,6 +1103,37 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "asylum agreements with other countries",
+        "asylum claims and hearing delays",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border"
+      ],
+      "places": [
+        "status: in scope. Sitting House member for the 1st district of Texas; a March 2026 local news story (https://tylerpaper.com/2026/03/05/may-runoff-to-decide-democratic-opponent-for-u-s-rep-nathaniel-moran/) shows him as the incumbent facing a November opponent",
+        "On the Record: the extract tool returned 0 appearances and 0 candidates",
+        "search 1 (\"Nathaniel Moran\" asylum): returned only history of mental asylums and nothing about this person",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned general policy pages and nothing naming him; his own words on it were found instead in the Congressional Record, https://www.govinfo.gov/content/pkg/CREC-2024-01-17/html/CREC-2024-01-17-pt1-PgH165-2.htm",
+        "search 3 (Title 42 border): returned pages about other people named Moran and general Title 42 pages; nothing on him",
+        "search 4 (border bill asylum 2024): returned Congressional Record and hearing leads for his 2023-2024 border work; opened the Jan 2024 and May 2023 floor debates",
+        "search 5 (immigration issues border): returned his border-security-fund release, a lead page on a voter-guide site, and pages about another Moran; opened his release on the Border Security Investment Act",
+        "search 6 (site:moran.house.gov asylum border): the site operator did not limit results; only a navigation page from his site came back, nothing on asylum",
+        "official site https://moran.house.gov: read press release list, the Border Security issue page and the other issue pages; no asylum-specific page or statement found",
+        "House Judiciary markup text https://docs.house.gov/meetings/JU/JU00/20260721/119480/BILLS-119HR___ih-U1.pdf: read; introduced by another member, not saved",
+        "blocked: https://ballotpedia.org/Nathaniel_Moran (403)",
+        "voter-guide site page that records his positions: seen only as a search lead, not opened; original sources cited instead",
+        "congress.gov sponsorship list: not opened; the three bills already on file were not re-collected"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:42:08.145Z",
+      "by": "source-collector"
     }
   ]
 }

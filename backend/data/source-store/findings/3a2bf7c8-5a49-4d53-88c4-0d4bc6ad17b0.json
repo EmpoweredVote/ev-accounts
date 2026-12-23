@@ -1983,6 +1983,27 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "082f15fd226df870e0d47e4c27c4e8806e94684113bec34ab34bbbd6d9a6fb12",
+      "kind": "own-words",
+      "url": "https://capitolreleases.com/releases/cb7c8d17-e242-43f5-8e1d-958ad8520611",
+      "date": "2025-12-02",
+      "date_precision": "day",
+      "passage": "People fleeing violence to live in the United States deserve due process and a fair chance.",
+      "note": "Closing line of a statement issued in his name after the administration announced changes to immigration processes, mainly about refugee resettlement. It does not mention asylum at the border by name. Read on a mirror of his official release (the mirror lists the official page as its source); the same statement was reprinted by theOrcasonian.",
+      "subjects": [
+        "general support for the right to asylum",
+        "due process for people fleeing violence"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:51:48.839Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2014,6 +2035,37 @@
       ],
       "found": 6,
       "at": "2026-12-22T23:30:19.270Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "hearing before a judge",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "Title 42",
+        "general support for the right to asylum",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Rick Larsen\" asylum: only 2018 family-separation coverage and old press-release lists; nothing dated on or after 2023-07-05 on who may ask for asylum",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only a pre-2023 group letter listing him among signers and general hearings; nothing in the current window",
+        "search 3 Title 42 border: his own May 2023 statement and July 2023 one-pager, both already on file or before the cutoff; nothing newer",
+        "search 4 border bill asylum 2024: floor-record pages and Senate bill summaries; no statement of his own on the 2024 Senate bill or June 2024 order found",
+        "search 5 immigration issues border: older statements (2018-2019), 2026 ICE-oversight and DHS-funding releases about enforcement, not asylum terms",
+        "search 6 site:larsen.house.gov asylum border: only the July 2023 immigration one-pager (already on file)",
+        "extra search: his statement on the January 2025 and later administration actions turned up the 2025-12-02 statement saved here",
+        "his official site: issues page, 2018 ICE statement (too old), ICE one-pagers (PDFs gave no readable asylum text), and the House release feed; the 2025-12-02 release was read via a mirror of the official release",
+        "not reviewed: https://larsen.house.gov/news/documentsingle.aspx?DocumentID=4064 (official original of the 2025-12-02 release; the mirror page was read instead)",
+        "bill records: already on file list used; no new bill search made beyond that",
+        "Ballotpedia and campaign site: not separately opened; no further own words on asylum terms surfaced in web searches"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:51:48.839Z",
       "by": "source-collector"
     }
   ]

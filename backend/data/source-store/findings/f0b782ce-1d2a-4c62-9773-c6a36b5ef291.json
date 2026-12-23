@@ -3056,6 +3056,26 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "1d889b9f505a57c62779374d39c6bea47482ab591f9d8f9a00cc338fe3098581",
+      "kind": "own-words",
+      "url": "https://www.orlandoweekly.com/news/i-have-a-big-problem-with-people-merely-being-accused-and-deported-central-florida-dem-says-he-cant-support-laken-riley-act-38695850/",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "“I’m happy to support border security bills and Ruben is one of my closest friends up here,” said Soto, the first U.S. representative of Puerto Rican descent elected from Florida, when asked about Gallego’s comments. “We already voted for authorizing tens of thousands of new border agents in the last budget,” he said. “And we’re going to continue to work on technology to make sure that we have border awareness.",
+      "note": "Quoted by Orlando Weekly (a Florida Phoenix story carries the same remarks). Soto says he backs border security bills, points to a vote for more border agents, and says he will keep working on border technology. Nothing on who may ask for asylum; saved only because nothing closer was found.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:58.150Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3091,6 +3111,35 @@
       ],
       "found": 5,
       "at": "2026-12-22T23:30:19.994Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "stopping asylum claims",
+        "border agents and technology",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 (name + asylum): returned the already-saved 2019 Guatemala release plus older press items on TPS, family separation and military spouses; nothing dated on or after 2023-07-05 on asylum",
+        "search 2 (Remain in Mexico / MPP): returned a 2020 caucus letter and background pages; nothing from the current term",
+        "search 3 (Title 42): returned the already-saved 2022 caucus letter and 2023 coverage of the Secure the Border Act; nothing new after 2023-07-05",
+        "search 4 (border bill asylum 2024): returned the January 2025 Laken Riley Act story and congressional record pages; no own words on asylum",
+        "search 5 (immigration issues border): returned older official-site releases and the January 2025 news stories; nothing on asylum terms",
+        "search 6 (official site only, asylum border): returned no pages from the official site, only congressional record and hearing documents",
+        "official site press-release list (page 1 of 49, Aug-Dec 2026): nothing on the subject; https://soto.house.gov/issues/immigration blocked (403); https://soto.house.gov/search blocked (403)",
+        "blocked: https://floridaphoenix.com/2025/01/21/central-florida-dem-rep-darren-soto-on-why-he-cant-support-the-laken-riley-act/ (403); same quotes read in a second outlet",
+        "WUSF 2025-01-31 story read: about Venezuelan TPS and executive orders, no asylum statement from Soto",
+        "Ballotpedia, congress.gov and the other URL patterns not reviewed (allowance spent on the six searches and official-site pages)",
+        "no own words on who may ask for asylum or on what terms found on or after 2023-07-05"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:52:58.150Z",
       "by": "source-collector"
     }
   ]

@@ -1467,6 +1467,27 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "1945a32062371bfd2d5a0f0f1266c60bf8c164695751360527d7fdec47c7a223",
+      "kind": "own-words",
+      "url": "https://hoyer.house.gov/media/press-releases/hoyer-statement-passage-fy26-department-homeland-security-funding-bill",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "After passage of the bill, Speaker Johnson immediately went on to say that every Democrat is against immigration enforcement and border security. That is false. Democrats are against the lawlessness that has resulted in the death and illegal incarceration of U.S. citizens and other individuals.",
+      "note": "Statement in his name on a bill funding homeland security agencies other than CBP and ICE. He denies that his colleagues oppose border security and calls for reforms to immigration enforcement. It does not address who may ask for asylum or on what terms.",
+      "subjects": [
+        "border agents funding",
+        "immigration enforcement reform"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:51:34.590Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1500,6 +1521,35 @@
       ],
       "found": 8,
       "at": "2026-12-22T23:30:19.369Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "waiting in Mexico",
+        "Title 42",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border agents funding",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned only his 2018-2019 statements and the 2023-05-11 statement, all already on file or dated before 2023-07-05; nothing newer on asylum",
+        "search 2 (Remain in Mexico / Migrant Protection Protocols): returned only the Feb 2019 joint border-visit release already on file; nothing newer",
+        "search 3 (Title 42 border): returned only the 2023-05-11 statement already on file, dated before the cutoff",
+        "search 4 (border bill asylum 2024): returned Congressional Record pages and bill explainers with no statement by him; nothing of his own on the 2024 Senate border bill or the June 2024 order",
+        "search 5 (immigration issues border): returned 2015-2021 statements and a tracker site (lead only); nothing in the window",
+        "search 6 (official site only, asylum border): returned the same older asylum statements; nothing newer",
+        "extra search for 2025-2026 statements: found a 2026-05-01 release on homeland security funding (saved)",
+        "On the Record (1 meeting, 2026-12-03 floor, a retirement closing address): no asylum or border words",
+        "his official site home page (hoyer.house.gov): recent releases cover other topics; read the FY26 homeland security funding release in full",
+        "Ballotpedia: blocked: https://ballotpedia.org/Steny_Hoyer (fetch returned empty page); the On the Record transcript says he is retiring after 45 years, so he is a sitting member with no 2026 race",
+        "congress.gov: not reviewed, bill votes already on file and no new sponsorship found in searches"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:51:34.590Z",
       "by": "source-collector"
     }
   ]

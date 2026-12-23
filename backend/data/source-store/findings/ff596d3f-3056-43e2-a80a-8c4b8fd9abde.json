@@ -2025,7 +2025,164 @@
           "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
         }
       }
+    },
+    {
+      "id": "af05c7a1405b58f6dd888d6ce5f37b5d2b7599d5dbe29a0724346e60e897749d",
+      "kind": "record",
+      "url": "https://harris.house.gov/media/press-releases/congressman-harris-votes-yes-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "His own release says he voted yes on H.R. 2, whose listed contents include restarting wall construction, more Border Patrol agents, ending catch and release, and strengthening and streamlining the asylum process.",
+      "subjects": [
+        "stricter asylum process",
+        "border wall, agents or troops",
+        "ending catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:06.601Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3e17fa9124e0b3b5d2a6ccf2bce24b2da9ee4c346a6c2e229b6936d5e1a9f933",
+      "kind": "own-words",
+      "url": "https://harris.house.gov/media/press-releases/congressman-harris-votes-yes-secure-border-act-2023",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Since Joe Biden took office, there has been over 5 million illegal crossings along our wide-open southern border. Securing our southern border is a top legislative priority for me and one of the issues the American people sent us back to Washington to solve.",
+      "note": "Statement issued in his name after the H.R. 2 vote, on the day Title 42 ended; he urges the Senate to pass the bill.",
+      "subjects": [
+        "border wall, agents or troops",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:06.601Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "347f53b4c603b1deb92b5fedb71d828563a894bf605319d9210a100e354f3044",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2022/04/08/gop-rep-harris-extend-title-42-to-cover-fentanyl-crisis-caused-by-an-open-southern-border",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "passage": "The bottom line is if this administration was serious about taking care of the public health of the United States, it would turn back all those migrants who might have COVID. It would also close the southern border so that we can try to put an end to this fentanyl crisis we're having.",
+      "note": "Quoted by a news outlet from a TV interview; he backs turning migrants back under Title 42 and closing the southern border, and says he is cosponsoring a bill to extend Title 42 to fentanyl.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:06.601Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f892969ed9efa90ab95f36d39dbaa83ac791e02be62d509f76e60c567b75d7b6",
+      "kind": "record",
+      "url": "https://norman.house.gov/UploadedFiles/2022-04-05-grothman-letter-to-biden-re-title-42.pdf",
+      "date": "2022-04-05",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to President Biden urging that Title 42 stay in place",
+      "note": "He is a signer of a multi-member letter urging the President to keep Title 42 expulsions and criticizing the dismantling of the Migrant Protection Protocols (MPP).",
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:06.601Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1845912e3809b33371eb056e3080069fce36d1890fbd7665a821878295335ab5",
+      "kind": "own-words",
+      "url": "https://harris.house.gov/media/press-releases/congressman-andy-harris-visits-us-southern-border-speaker-johnson-and-house",
+      "date": "2024-01-03",
+      "date_precision": "day",
+      "passage": "The federal government under the Biden administration is a complete and dangerous failure at the Southern Border.",
+      "note": "Statement from his southern border visit at Eagle Pass; about border enforcement, not asylum terms.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:06.601Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "605d474ff6df26ac369324d27971318ea88454b19d12e39823e568a7561849c3",
+      "kind": "own-words",
+      "url": "https://harris.house.gov/issues/immigration",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "Securing our border is the first step to ending illegal immigration into the United States, and can be accomplished through increasing and empowering our border patrol, using advanced technology, and building physical barriers where necessary.",
+      "note": "Issue page on his official site; date is the page as read, no posting date shown.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:42:06.601Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stopping asylum claims at the border",
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "stricter asylum process",
+        "border wall, agents or troops",
+        "ending catch and release"
+      ],
+      "places": [
+        "On the Record (1 meeting, a 2026-12-03 floor tribute to a colleague; nothing on the subject; confirms the person is a sitting House member)",
+        "search 1 \"Andy Harris\" asylum: returned only unrelated pages about psychiatric asylums and other people; nothing on the subject",
+        "search 2 \"Andy Harris\" Remain in Mexico / Migrant Protection Protocols: hearing records and policy pages, none tying him to the program; nothing on the subject",
+        "search 3 \"Andy Harris\" Title 42 border: found a 2022 TV interview quoted by a news outlet, a 2022 member letter he signed, and his 2023 press release; all fetched",
+        "search 4 \"Andy Harris\" border bill asylum 2024: only his 2023 H.R. 2 vote statement; no 2024 asylum bill of his own found",
+        "search 5 \"Andy Harris\" immigration issues border: his official issue page, press releases on a 2024 border trip and H.R. 2; fetched issue page and trip release",
+        "search 6 site:harris.house.gov asylum border: returned no pages from his own site (other members' pages instead); nothing on the subject",
+        "official site https://harris.house.gov/issues/immigration, read; it says border security via patrol, technology and barriers, and visa tracking, with no asylum sentence",
+        "congress.gov sponsorship list: the already-on-file cosponsorships cover this; not re-collected",
+        "blocked: https://ballotpedia.org/Andy_Harris (curl returned no text)",
+        "https://ontheissues.org not opened (lead only)"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:42:06.601Z",
+      "by": "source-collector"
+    }
+  ]
 }

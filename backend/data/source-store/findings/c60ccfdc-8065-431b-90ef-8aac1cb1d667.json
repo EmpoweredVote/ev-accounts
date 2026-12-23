@@ -567,6 +567,71 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "0adc247061be3180d36fc3800652c93ca457f6b8afa2a8494de947cd718d3ff6",
+      "kind": "own-words",
+      "url": "https://baumgartner.house.gov/issues/immigrationborder-security",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "I strongly support securing our border and enforcing existing immigration laws to prevent drugs and unvetted migrants from entering the country illegally.",
+      "note": "Issue-page statement in his name, in general terms about border security and enforcing current immigration law. It does not mention asylum. Date is the page's last-modified date.",
+      "subjects": [
+        "enforcing existing immigration law",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:57.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5fd57d2186d8bf57c47b37115488c1e4822518742cee47d367ddbe46db741487",
+      "kind": "own-words",
+      "url": "https://www.votebaumgartner.com/post/khq-5th-district-congressional-candidates-spar-on-immigration",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "“There is no more pressing issue than the crisis on our southern border. It impacts our fight against homelessness, drug abuse, crime — and our agriculture and foreign policy. We need to enforce current immigration law and focus on policies that deter rather than encourage illegal immigration,” Baumgartner said.",
+      "note": "Campaign-site post quoting his remarks to a local TV station during his 2024 race. It speaks of enforcing current law and deterrence; it does not mention asylum.",
+      "subjects": [
+        "enforcing existing immigration law",
+        "border security",
+        "deterrence of illegal immigration"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:57.140Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d88a72b7b3e5bc2f0d15ef0af326f2b08985c9247068cb11d5fcdf01d84329cc",
+      "kind": "record",
+      "url": "https://baumgartner.house.gov/2026/06/09/baumgartner-votes-to-fund-border-security",
+      "date": "2026-06-09",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Secure America Act, House passage, funding for border and immigration enforcement agencies",
+      "note": "His office release says he voted to pass the Secure America Act, which funds CBP, ICE and related DHS operations through fiscal year 2029. The release says the vote was 214 to 212. It does not describe any asylum rules.",
+      "subjects": [
+        "border security funding",
+        "agents at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:39:57.140Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -594,6 +659,37 @@
       ],
       "found": 4,
       "at": "2026-10-22T21:10:53.041Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security funding",
+        "enforcing existing immigration law"
+      ],
+      "places": [
+        "search 1 (name + asylum): returned only unrelated people and an immigration judge with a similar surname; nothing on this member",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general pages on the program; none named him",
+        "search 3 (name + Title 42 border): returned only general Title 42 pages; none named him",
+        "search 4 (name + border bill asylum 2024): returned only Congressional Record and bill explainers; none showed him acting on asylum",
+        "search 5 (name + immigration issues border): found his House issues page, a June 2026 House release, a 2024 campaign-site post, and a third-party profile (lead only, not cited)",
+        "search 6 (site-limited official site search on asylum border): the site filter was ignored and returned other members' pages; no page on his site mentioned asylum. I read his official issues page directly instead",
+        "On the Record (1 meeting, a 2026-11-17 House floor day): nothing on the subject",
+        "his official House issues page: read, border and immigration enforcement statement only; no asylum language",
+        "campaign site post: read, immigration quote from March 2024",
+        "bill text US-HR-273-2025 (REMAIN in Mexico Act of 2025) read from saved copy; his cosponsorship is already on file so not repeated",
+        "not reviewed: congress.gov cosponsor page (fetch returned nothing usable)",
+        "Ballotpedia: not opened separately; the other pages covered his stated positions",
+        "third-party issue-profile sites: leads only, not cited"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:39:57.140Z",
       "by": "source-collector"
     }
   ]

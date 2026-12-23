@@ -1673,6 +1673,27 @@
         "fetched_at": "2026-12-22T23:30:19.780Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d349fa170b9c4b92ec893513845127cd4628148bdb66393093f21e8cf4bb2784",
+      "kind": "own-words",
+      "url": "https://gonzalez.house.gov/media/press-releases/gonzalez-cuellar-allred-release-joint-statement-after-latest-house-republican",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "passage": "In the face of that crisis, Senate Republicans rejected the opportunity to pass a bipartisan compromise that would help fix our broken immigration system, all in the name of petty politics. This crisis is directly affecting Texans and our border communities, and the time for resolutions has passed. We call on House Republicans and Speaker Johnson to bring the bipartisan compromise to the House floor for a vote.",
+      "note": "Joint statement issued in the names of Cuellar and two other House members, hosted on a co-signer's House site. It calls for a House floor vote on the Senate-negotiated bipartisan border compromise. It does not mention asylum terms directly.",
+      "subjects": [
+        "Senate border bill",
+        "support for bipartisan border deal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:52:40.594Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1740,6 +1761,35 @@
       ],
       "found": 8,
       "at": "2026-12-22T23:30:19.780Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for crossing between crossings",
+        "pausing asylum claims at the border",
+        "Senate border bill",
+        "Title 42"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 \"Henry Cuellar\" asylum: mostly 2021-2023 items (NPR 2023-02, Breitbart 2023-11, policy papers) already on file or too old for the cutoff; nothing new dated on or after 2023-07-05 on who may ask for asylum",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: 2019 office brief, 2021-2022 news; all before the cutoff",
+        "search 3 Title 42 border: 2021-2023 news and letters; all before the cutoff; the Fox 2022 story quoted him on Title 42 only, nothing on asylum",
+        "search 4 border bill asylum 2024: found the 2024-03-13 joint statement on the Senate border compromise (saved); the Texas Tribune 2024-03 story is already on file; nothing tying him to a stated view on the compromise's asylum terms",
+        "search 5 immigration issues border: 2026 news (March 2026 story quotes him on law and order and legal immigration, no asylum words); 2025 Fox story has no Cuellar words on asylum",
+        "search 6 site:cuellar.house.gov asylum border: only 2021-2022 policy papers (older than the cutoff, one already on file)",
+        "official site https://cuellar.house.gov/: opened, its search showed nothing on asylum; https://cuellar.house.gov/border returned 404",
+        "an extra search on the June 2024 order, the 2025 proclamation and related terms: no statement by him found",
+        "congress.gov, Ballotpedia and the other URL-pattern pages: not opened; the three sponsorships on file were not re-collected",
+        "https://www.aol.com/articles/cuellar-rejects-welcome-mat-border-130836314.html: blocked (404)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T00:52:40.594Z",
       "by": "source-collector"
     }
   ]

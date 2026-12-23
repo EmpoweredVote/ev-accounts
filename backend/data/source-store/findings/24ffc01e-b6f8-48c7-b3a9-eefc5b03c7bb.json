@@ -951,6 +951,138 @@
           "sha256": "44094dba604d0001ecc75230d0db8b0692ad121d75eec4eb241c5f7598237a29"
         }
       }
+    },
+    {
+      "id": "1493be20f4d281e2621ffb444eb0a4f57f389896ad8a6e7011ad28f320ad0cbe",
+      "kind": "own-words",
+      "url": "https://noticias.foxnews.com/media/u-s-lawmakers-weigh-end-title-42-bidens-border-crisis-need-something.print",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We’re going to secure the border, we’re going to finish the wall, we’re going to reinstitute Remain in Mexico and we’re going to tighten up the asylum process.",
+      "note": "Quoted by a news outlet on the day before Title 42 ended. He says the border wall should be finished, Remain in Mexico brought back, and the asylum process made tighter.",
+      "subjects": [
+        "waiting in Mexico",
+        "tightening the asylum process",
+        "border wall",
+        "Title 42 expulsions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "307dc637ddd9ece176b41cc670b20f2f0bffa810459a0d04bfb911a7a4f044eb",
+      "kind": "own-words",
+      "url": "https://noticias.foxnews.com/media/u-s-lawmakers-weigh-end-title-42-bidens-border-crisis-need-something.print",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "We need to do something to secure the border. This administration has not had the grit to do something to secure the border. More than six million illegal aliens have come into our country, and it is unacceptable that with a wink and a nod this president has welcomed them in.",
+      "note": "Reply to a news outlet asked whether Congress should codify Title 42. He does not answer that directly; he criticizes the administration's handling of the border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e22184ce40a392834b4b952c71b97b1f427f8d5a7d84a5eb68591f19ec143386",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/trip-southern-border-mark-alford-110000608.html",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "My contention is, 'the best that we can' is not good enough. We need HR 2. We need to secure the border now. On that there will be no compromise.",
+      "note": "Quoted by the Kansas City Star after a border trip with House colleagues. He backs H.R. 2 and rules out compromise. The same story says he wants a bill that limits asylum claims, restarts wall construction and limits parole for people who cross illegally; that line is the reporter's, not his.",
+      "subjects": [
+        "asylum claim limits in a border bill",
+        "border wall",
+        "parole limits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4a64907c664fd2860a4ba361300f7ed01d9e3cabc56534bf70bfe503ac06284",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/trip-southern-border-mark-alford-110000608.html",
+      "date": "2024-01-04",
+      "date_precision": "day",
+      "passage": "But it has to make our border secure. It can't move more money to hire more Border Patrol agents to process more people and become pencil pushers.",
+      "note": "Quoted by the Kansas City Star on a possible Senate border compromise. He says a deal must not simply add money for more Border Patrol agents to process more people.",
+      "subjects": [
+        "agents or troops",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ca1151463ab73f5419f6910b6a23ffc2b28d1e83a30ad1e7220a9b681e5fb04",
+      "kind": "own-words",
+      "url": "https://eldoradospringsmo.com/features/the-one-big-beautiful-bill-securing-americas-borders-for-generations/",
+      "date": "2025-08-13",
+      "date_precision": "day",
+      "passage": "It introduces fair fees for asylum applications, employment authorizations, and other processes, ensuring that American taxpayers aren’t footing the bill for endless abuse of our system. Reforms to asylum authority close loopholes that have allowed frivolous claims to overwhelm our courts.",
+      "note": "From a column under his name in a local paper, supporting the 2025 budget reconciliation law. He describes its asylum application fees and asylum-authority changes in favourable terms. The paper's publication date is used; the column was written earlier in 2025.",
+      "subjects": [
+        "asylum fee",
+        "tightening the asylum process",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "45a4615d29b8485067ecbaa7bdaca8e3a53467f944582ca55ebcd7a987f70413",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 Secure the Border Act (roll call 209)",
+      "note": "Voted yes on House passage of H.R. 2, the Secure the Border Act, a bill that also covers limits on asylum claims and a restart of border wall construction.",
+      "subjects": [
+        "asylum claim limits in a border bill",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:13.036Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -976,6 +1108,37 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "tightening the asylum process",
+        "waiting in Mexico",
+        "asylum claim limits in a border bill",
+        "asylum application fees",
+        "Title 42 expulsions",
+        "border wall",
+        "parole limits"
+      ],
+      "places": [
+        "On the Record (1 meeting, 2026-07-16 House floor: a tribute speech and a scheduling request, nothing on the subject)",
+        "search 1 \"Mark Alford\" asylum: returned only psychiatric-asylum history pages and an unrelated podcast bio; nothing on the subject",
+        "search 2 \"Mark Alford\" \"Remain in Mexico\" OR \"Migrant Protection Protocols\": returned general program pages and hearings that do not name him; his own words on it were found through search 3",
+        "search 3 \"Mark Alford\" \"Title 42\" border: returned a May 2023 news story that quotes him on Remain in Mexico and the asylum process (opened and copied)",
+        "search 4 \"Mark Alford\" border bill asylum 2024: returned Congressional Record pages and Senate bill analyses; a 2024 House floor roll call page, not tied to a specific asylum vote (not used)",
+        "search 5 \"Mark Alford\" immigration issues border: returned a January 2024 Kansas City Star story, a 2025 op-ed under his name, a radio interview write-up and an ontheissues.org page (lead only)",
+        "search 6 site:alford.house.gov asylum border: returned no pages from his site; I then opened his official site press-release list and site search directly: recent items are on other subjects, nothing on asylum; the border-security issue page address gave a 404",
+        "https://alford.house.gov/media/press-releases (official site, first page only)",
+        "https://alford.house.gov/?s=asylum (official site search, nothing on the subject)",
+        "House Clerk roll-call pages for H.R. 2 (Secure the Border Act), May 2023",
+        "the Washington Stand radio interview write-up (https://washingtonstand.com/news/congressman-border-chaos-is-ripping-apart-america-right-now): border crisis, cartels, no asylum-specific passage",
+        "ballotpedia.org/Mark_Alford: not reviewed, page returned no content to me (blocked: https://ballotpedia.org/Mark_Alford)",
+        "congress.gov sponsorship pages: not reviewed; the three cosponsorships already on file were not collected again"
+      ],
+      "found": 6,
+      "at": "2026-12-23T00:31:13.036Z",
+      "by": "source-collector"
     }
   ]
 }

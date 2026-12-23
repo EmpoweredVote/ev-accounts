@@ -1970,6 +1970,121 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "d455c6a0f10ba4057f9d1d00ccbeaf31fea5c9a5dcf73dd9517e2a43393b03b8",
+      "kind": "own-words",
+      "url": "https://budget.house.gov/press-release/smith-carter-op-ed-uphold-the-law-build-the-wall",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "passage": "Under Title 42, Border agents are able to send roughly half of the illegal immigrants they encounter back home. Unfortunately, the other half is let go free in the United States. If Title 42 were to end, 100 percent of those illegal immigrants would be released inside the United States. We cannot let that happen.",
+      "note": "Op-ed co-written with another House member, posted on the Budget Committee site. Argues against ending the Title 42 expulsion policy because everyone encountered would then be released inside the country.",
+      "subjects": [
+        "Title 42",
+        "stopping asylum claims at the border",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:49.370Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f5b220d0212c4fb04c68a287ee3b426b8277e8dfe16e816aa057f51c3f629f20",
+      "kind": "own-words",
+      "url": "https://www.theblacksheartimes.com/article/1954,carter-lauds-passage-of-strongest-border-security-bill-in-house-history",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "A nation without borders is not a nation. Biden is allowing Title 42 to expire without a plan in place to help our already overwhelmed border patrol agents. He is pouring gasoline on one of the world’s largest humanitarian crises, which is responsible for record high levels of child trafficking and illicit fentanyl poisonings",
+      "note": "Statement in his name, printed by a local newspaper, on his vote for H.R. 2 hours before Title 42 expired. The release lists the bill's aims: more border patrol agents, restarting wall construction, closing the catch and release loophole, and strengthening and streamlining the asylum process.",
+      "subjects": [
+        "Title 42",
+        "border wall",
+        "agents or troops",
+        "catch and release",
+        "faster asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:49.370Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "813e9a6b823748c0feb19d924d741561b9a71d1dc9cfb655010758c7f69507e6",
+      "kind": "record",
+      "url": "https://www.theblacksheartimes.com/article/1954,carter-lauds-passage-of-strongest-border-security-bill-in-house-history",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "passage of H.R. 2, Secure the Border Act of 2023",
+      "note": "His release says he voted in favor of H.R. 2, which per the release restarts wall construction, adds border patrol agents, closes catch and release, and changes the asylum process.",
+      "subjects": [
+        "border wall",
+        "agents or troops",
+        "catch and release",
+        "stricter asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:49.370Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90de64fb5ca9c44b6f9fa3d027f8602ead57d79f6400b06218904ef4aaf3e7c4",
+      "kind": "own-words",
+      "url": "https://allen.house.gov/UploadedFiles/MPP_Border_Letter_to_DHS_10.13.2021.pdf",
+      "date": "2021-10-13",
+      "date_precision": "day",
+      "passage": "Full implementation of MPP provides asylum-seekers the opportunity to be properly vetted while no longer blindly releasing an individual into the country, with no accountability to ensure they return for their immigration court hearing.",
+      "note": "Joint letter to the Homeland Security Secretary that he signed with other House members, opposing the end of the Migrant Protection Protocols (Remain in Mexico) and saying the policy gives asylum seekers vetting instead of release into the country. Hosted on a co-signer's site.",
+      "subjects": [
+        "waiting in Mexico",
+        "stricter asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:49.370Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6cf61bbcd17e321c7553be2b9d238133fef665e8972ba35c8481ce9e5b972469",
+      "kind": "record",
+      "url": "https://www.congress.gov/117/bills/hr6022/BILLS-117hr6022ih.htm",
+      "date": "2021-11-18",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6022-2021",
+      "act": "sponsor",
+      "note": "Build Better Borders Act of 2021: raises the civil penalty for unlawful entry from $50-$250 to $450,000 and sends the money to a fund for a border barrier and Border Patrol vehicles and equipment. Does not touch asylum rules.",
+      "subjects": [
+        "fine for illegal crossing",
+        "border wall",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:49.370Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1990,6 +2105,35 @@
       ],
       "found": 0,
       "at": "2026-12-03T00:30:34.554Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "stricter asylum process",
+        "asylum screening and vetting",
+        "border wall",
+        "border patrol agents",
+        "fine for illegal crossing",
+        "catch and release"
+      ],
+      "places": [
+        "status: sitting House member through the end of the term; he took part in the May 19 2026 statewide primary and finished third, so he is not on the November ballot for that race. Brief treats him as a sitting member, so the search was run in full.",
+        "search 1 (name + asylum): nothing on the subject; results were about psychiatric asylums and other people",
+        "search 2 (Remain in Mexico / MPP): returned a joint letter of October 13 2021 signed by him, saved; the bill co-sponsorships are already on file",
+        "search 3 (Title 42 border): returned a Budget Committee op-ed co-written by him (June 2022) and a May 2023 release on H.R. 2; both saved; a Fox News page was fetched but its text could not be read cleanly, not reviewed: https://www.foxnews.com/media/bidens-border-crisis-worst-humanitarian-crises-world-buddy-carter",
+        "search 4 (border bill asylum 2024): returned the May 2023 H.R. 2 release; nothing dated 2024 by him on asylum",
+        "search 5 (immigration issues border): returned his November 2025 House release on ICE in Atlanta (read, about interior enforcement and says the border is secure, nothing on who may ask for asylum) and news coverage; ontheissues.org treated as lead only",
+        "search 6 (his official site, asylum border): his site returned only the November 2025 release; a Texas delegation bill list naming 'Carter' on an asylum bill was checked and belongs to a different member of Congress (Texas), so it was not saved; his news list page 35 had nothing on asylum",
+        "On the Record (2 meetings, 2026-07-16 and 2026-11-17): floor remarks, nothing on the subject",
+        "congress.gov / bill text: H.R. 6022 text read from the saved copy via the bill-text tool",
+        "blocked: https://ballotpedia.org/Buddy_Carter (returned an empty page)"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:32:49.370Z",
       "by": "source-collector"
     }
   ]

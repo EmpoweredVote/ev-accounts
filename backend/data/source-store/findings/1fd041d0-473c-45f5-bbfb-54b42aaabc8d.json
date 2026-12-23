@@ -1779,7 +1779,150 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "e6e60391d83442769f2635bc15b9dacac51f565f5709fe8a349abb82b960ef9c",
+      "kind": "own-words",
+      "url": "https://rouzer.house.gov/issues/issue/?IssueID=10360",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I strongly advocate for increased border security, including a border wall, and for our legal immigration process to be respected and followed.  I oppose executive amnesty and sanctuary cities.  Securing our border is a matter of national security; our broken immigration system jeopardizes our country’s safety.",
+      "note": "Issue page on his official site (undated; current in 2026). Supports a border wall and more border security; says nothing on asylum terms.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:31.805Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ce2c088fc9cd7075f386677c0513b1f62ca81a1e4cc0a330d76d05938ae32846",
+      "kind": "own-words",
+      "url": "https://jocoreport.com/rouzer-visits-southern-border-alongside-house-republican-delegation",
+      "date": "2022-07-26",
+      "date_precision": "day",
+      "passage": "“Rather than enforcing our laws, President Biden’s open-border policies are incentivizing illegal immigration and creating a crisis that is growing worse by the day at our southern border,” said Rep. Rouzer.",
+      "note": "Statement in his name, carried by a local news site, after a Eagle Pass, Texas border visit that included a Border Patrol briefing on Remain in Mexico. The quote criticises the administration's border policies; it does not state a position on Remain in Mexico or asylum terms.",
+      "subjects": [
+        "waiting in Mexico",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:31.805Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5e52d003b665dd11fe95bc0b10c891463b4cda5ca750eb0f60c64d9d7fdb618a",
+      "kind": "own-words",
+      "url": "https://rouzer.house.gov/2018/6/rouzer-statement-immigration",
+      "date": "2018-06-19",
+      "date_precision": "day",
+      "passage": "Our nation’s immigration laws must be reformed, and loopholes in current law closed, so that we can have a secure border, deter illegal immigration, and ensure that families remain together.",
+      "note": "Official statement on family separation at the southern border, backing a House bill that week. Calls for closing loopholes in immigration law; asylum is not named.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:31.805Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa6dd0c822bb4737aa9253de4c6c0ef7ff06e719a7e055723a2e4224aa418024",
+      "kind": "own-words",
+      "url": "https://rouzer.house.gov/2019/1/rouzer-statement-potus-address-border-security",
+      "date": "2019-01-09",
+      "date_precision": "day",
+      "passage": "For these reasons, any spending deal must include funding for border security.  I applaud President Trump and his commitment to securing our borders and standing firm until it is done.",
+      "note": "Official statement after a presidential address: border security funding must be part of any spending deal. Does not address asylum.",
+      "subjects": [
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:31.805Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8b51bde0dd8c28102c2a23831d5ea0e79ef2ef629fb907ece26edef87cedc04c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2, Secure the Border Act",
+      "note": "Voted yes on passage. The engrossed bill text includes: a change to the credible fear interview standard (more likely than not); added authority to deny asylum under the safe-third-country rule; return to the contiguous country of arriving non-citizens pending their hearings, whether or not at a port of entry; resuming border wall construction; and limits on funding to process people arriving between ports of entry.",
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for passing through another country",
+        "border wall, agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:31:31.805Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or third country",
+        "stopping asylum claims at the border",
+        "border wall, agents or troops",
+        "faster asylum decisions",
+        "legal ways or appointments",
+        "general support for the right to asylum"
+      ],
+      "places": [
+        "web search 1 (name + asylum): returned a 2015 refugee-bill release on his own site and unrelated pages; nothing from him on asylum terms",
+        "web search 2 (name + Remain in Mexico / Migrant Protection Protocols): returned only general pages and hearings; none named him",
+        "web search 3 (name + Title 42 border): returned other members' pages and Congressional Record items; none named him",
+        "web search 4 (name + border bill asylum 2024): returned a copy of a 2022 asylum-bill release (page now gone), his border-barrier bill coverage and the 2024 floor text of a House border bill; none gave his own words on asylum terms",
+        "web search 5 (name + immigration issues border): returned his own 2018 and 2019 statements, his issue page lead, and 2022 border-visit coverage; opened them",
+        "web search 6 (site: his official site + asylum border): site filter was ignored and returned other members' pages; I read his official immigration issue page directly instead",
+        "On the Record: 0 appearances for this person, nothing to read",
+        "his official site: read the immigration issue page, the 2018 and 2019 statements; its keyword search returned the same unfiltered list of recent news, so no asylum-specific release was reachable",
+        "https://rouzer.house.gov/issues/issue/?IssueID=10360",
+        "congress.gov bill pages: the six sponsorships on file were not re-collected; House clerk roll-call records checked for the 2023 border bill",
+        "bill text: H.R. 2 (118th) engrossed text read via the repo bill-text tool",
+        "blocked: https://ballotpedia.org/David_Rouzer (returned a challenge page, no content)",
+        "blocked: https://www.americantowns.com/news/rouzer-introduces-legislation-to-deter-asylum-abuse-and-restore-the-rule-of-law-31467118-hallsboro-nc.html (page removed; archive lookup also refused), so his 2022 asylum-bill release text was not read",
+        "blocked: https://jocoreport.com/rouzer-legislation-empowers-states-to-secure-southern-border-amid-barrier-disputes/ (page not found)",
+        "Congressional Record roll-call pages from searches were vote lists only, with no floor remarks by him",
+        "ontheissues.org and votesmart: leads only, not cited"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:31:31.805Z",
+      "by": "source-collector"
+    }
+  ]
 }

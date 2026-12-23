@@ -536,7 +536,152 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "c3a1b1f56b70d833f614d06f28f65bd73163c2175b42b738135d85b178dacfba",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr4765ih/html/BILLS-119hr4765ih.htm",
+      "date": "2025-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4765-2025",
+      "act": "sponsor",
+      "note": "Moore introduced the Securing Our Border Act. It redirects unspent IRS enforcement money to border wall construction, inspection technology and Border Patrol bonuses. Section 6 amends INA 235(b)(2)(C) so that people arriving from a contiguous country must either be returned to that country or a safe third country while their immigration proceeding is pending, or be detained for further consideration of an asylum application, including a credible fear determination.",
+      "subjects": [
+        "waiting outside the country while case is decided",
+        "return to Mexico or safe third country",
+        "border wall",
+        "border agents funding",
+        "detention during asylum review"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fcac2945a408f036b6aad6a58acae2e090e16fdaaf64293f47fef6cd1e218104",
+      "kind": "own-words",
+      "url": "https://timmoore.house.gov/media/press-releases/congressman-tim-moore-introduces-legislation-redirect-unspent-irs-funds-border",
+      "date": "2025-07-25",
+      "date_precision": "day",
+      "passage": "Our southern border was left wide open under the previous administration, and Americans paid the price with more drugs and more crime in our communities,",
+      "note": "From his release on the Securing Our Border Act. The same release lists, in his office's words, that the bill would \"Explicitly end Biden's 'catch and release' policy by requiring that aliens arriving from contiguous territories are returned to such territory or a safe third country, pending completion of immigration proceedings.\"",
+      "subjects": [
+        "waiting outside the country while case is decided",
+        "border wall",
+        "border agents funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f8f2ef1925df5b481720e84e0dc8d5942de9da82f89d8c737024ed38b21c4062",
+      "kind": "own-words",
+      "url": "https://timmoore.house.gov/media/press-releases/moore-votes-pass-laken-riley-act",
+      "date": "2025-01-22",
+      "date_precision": "day",
+      "passage": "This law sends a clear message: if you harm innocent people or our law enforcement, you will face real consequences.",
+      "note": "His statement after the House sent the Laken Riley Act to the President. It is about enforcement against noncitizens who harm people; it does not mention asylum.",
+      "subjects": [
+        "general border enforcement"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "93b93ab0955ec54c1e16992bd6b9fe73c29fe5c5b2d504ce0e2df91516e122e7",
+      "kind": "own-words",
+      "url": "https://timmoore.house.gov/media/press-releases/congressman-tim-moore-votes-pass-secure-america-act",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "The Secure America Act helps lock in that progress by providing long term funding for CBP and ICE through the remainder of President Trump's term.",
+      "note": "His statement on voting for the Secure America Act (about $22 billion for CBP and $38 billion for ICE through FY2029, including detention, removal and 287(g) support). The release does not mention asylum.",
+      "subjects": [
+        "border agents funding",
+        "immigration enforcement funding",
+        "detention and removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e7e863f08c485e4e7237f74d528b2a24b926f7cda4b3ecbceed0c97de008b445",
+      "kind": "record",
+      "url": "https://timmoore.house.gov/media/press-releases/congressman-tim-moore-votes-pass-secure-america-act",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Secure America Act, funding for CBP and ICE through fiscal year 2029",
+      "note": "His office says he voted to pass the Secure America Act, which funds Border Patrol, immigration detention, transport and removal and sends the bill to the President. No asylum terms are described.",
+      "subjects": [
+        "border agents funding",
+        "immigration enforcement funding",
+        "detention and removal"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:42.598Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "return to contiguous territory or safe third country",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims",
+        "border wall",
+        "border agents funding",
+        "detention during asylum review"
+      ],
+      "places": [
+        "On the Record (1 House floor day, 2026-11-17): a tribute to a constituent and procedural floor talk only, nothing on the subject",
+        "Search 1, asylum: returned only pages on mental asylums and unrelated people; nothing on this person",
+        "Search 2, Remain in Mexico / Migrant Protection Protocols: general policy pages, nothing naming this person",
+        "Search 3, Title 42 border: pages about other members with the surname Moore; nothing on this person",
+        "Search 4, border bill asylum 2024: he was not in Congress in 2024; it led to his official-site releases on the Laken Riley Act and the Securing Our Border Act, which I opened",
+        "Search 5, immigration issues border: led to his official-site releases (opened) and older news on his state-legislature border visit and sheriff-cooperation bill (not reviewed in full; before his House service)",
+        "Search 6, official site only (timmoore.house.gov) asylum border: returned only the Secure America Act release (opened), nothing mentioning asylum",
+        "His official House site: read three press releases (Laken Riley Act, Securing Our Border Act, Secure America Act); none uses the word asylum in his own words",
+        "congress.gov: blocked (403) to curl; bill texts taken from the repo bill-text tool (H.R. 4765 and H.R. 273)",
+        "Ballotpedia: blocked/empty response, not reviewed: https://ballotpedia.org/Tim_Moore_(North_Carolina)",
+        "ontheissues.org: empty page, not reviewed: https://ontheissues.org/NC/Tim_Moore_Immigration.htm",
+        "Official site confirms he is the sitting member for NC-14 (Washington office, Longworth building); 2026 ballot status not separately confirmed"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:41:42.598Z",
+      "by": "source-collector"
+    }
+  ]
 }

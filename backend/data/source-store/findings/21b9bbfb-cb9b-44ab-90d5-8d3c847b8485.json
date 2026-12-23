@@ -1750,7 +1750,143 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "fc32b0befe1d740212afbeda0ddf6bb47b8a120cf8575fc2a35d0cd13625c6bc",
+      "kind": "own-words",
+      "url": "https://politifact.com/factchecks/2023/jul/27/virginia-foxx/foxx-gives-inaccurate-explanation-of-us-asylum-pro/",
+      "date": "2023-07-17",
+      "date_precision": "day",
+      "passage": "No, no, no, no. They apply for asylum in the country where they are, and then they try to come into the United States. They don’t come into the United States first, and then apply for asylum. No. We’re not going to support breaking the law,",
+      "note": "Said in a House Rules Committee hearing, quoted by a fact-check outlet. She said asylum seekers should apply in the country where they are before coming to the U.S. Her office later said she meant migrants who skip seeking asylum in another country on the way.",
+      "subjects": [
+        "asylum bar for passing through another country",
+        "applying for asylum before entering"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:35.176Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f63c7b578c194fe133c6bc85a2ba682682867a6e0e31d1a5abf5f1090166e7c",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/2024/06/08/biden-owns-border-catastrophe-had-authority-to-secure-it-foxx/",
+      "date": "2024-06-08",
+      "date_precision": "day",
+      "passage": "We should return to President Trump’s border policies immediately to solve this border catastrophe,",
+      "note": "Quoted in a news story after the June 2024 executive order limiting asylum at the border. She called for going back to the earlier border policies.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "return to earlier border policies"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:35.176Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0a5b7d617aa69a2610bc207263587f150211aa938c54bb90ac1bbd50d3674569",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/2024/06/08/biden-owns-border-catastrophe-had-authority-to-secure-it-foxx/",
+      "date": "2024-06-08",
+      "date_precision": "day",
+      "passage": "Clearly, this is not a ‘crackdown’ as the administration wants people to believe. As I have shared with you previously, there have been more than 60 instances in which the administration has undermined America’s border security.",
+      "note": "From her weekly letter to constituents, quoted in a news story. The story says she listed ending construction of the border wall, ending Remain in Mexico, and ending Title 42 expulsions as examples.",
+      "subjects": [
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "border wall",
+        "criticism of 2024 asylum order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:35.176Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b248901cfa116a15f093d3a37e87d609ea25b950ad2bd06632d73d02bd68e15d",
+      "kind": "own-words",
+      "url": "https://allen.house.gov/UploadedFiles/MPP_Border_Letter_to_DHS_10.13.2021.pdf",
+      "date": "2021-10-13",
+      "date_precision": "day",
+      "passage": "We strongly urge you to uphold the decisions of the court by implementing MPP and performing your duty to secure our border.",
+      "note": "Closing line of a letter to the Homeland Security Secretary that she co-signed. It objects to ending the Remain in Mexico policy, saying it let asylum seekers be vetted and stopped release into the country.",
+      "subjects": [
+        "waiting in Mexico",
+        "stricter asylum screening"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:35.176Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c80efde4a3cda604f45f15ad328e1d4f2bfabe322c5502da488d4d4991d2704c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "She voted yes on passage of the Secure the Border Act, a border bill that the House passed on this date. I did not read its asylum provisions in this search.",
+      "subjects": [
+        "border bill passage",
+        "asylum limits at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:30:35.176Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum seekers applying in another country first",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "asylum limits at the border",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (1 meeting, 2026-11-17 House floor one-minute speech about a university chaplain; nothing on the subject)",
+        "search 1 \"Virginia Foxx\" asylum: returned a 2023 fact-check of her committee remark on asylum, a 2024 news story quoting her, and hearing records; opened the fact-check and the news story",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: returned an October 2021 letter to the Homeland Security Secretary that she co-signed; opened the letter PDF and found her name among signers",
+        "search 3 Title 42 border: returned the June 2024 news story quoting her and unrelated letters from other members; opened the story",
+        "search 4 border bill asylum 2024: returned her House site PDF listing border bills, a 2024 grant bill story and Congressional Record pages; opened the PDF (her own page); no asylum bill of hers found beyond the file's cosponsorships",
+        "search 5 immigration issues border: returned ontheissues.org and Votesmart (leads only, not cited), her bills PDF and the same news story; nothing new beyond what is saved",
+        "search 6 site:foxx.house.gov asylum border: returned no pages from her site; a direct try of her site search returned nothing (not reviewed: her press release list beyond the PDF)",
+        "congress.gov: not reviewed (bill list already on file); House clerk roll call 209 of 2023 read for the Secure the Border Act vote",
+        "Ballotpedia: not reviewed",
+        "campaign site: not reviewed"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:30:35.176Z",
+      "by": "source-collector"
+    }
+  ]
 }

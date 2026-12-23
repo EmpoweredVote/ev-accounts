@@ -1807,6 +1807,97 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "c17cd6a41592d18af50b381b2a9d5d4df7eea0063147a64a24b740d27afae54c",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/bulkdata/BILLS/116/1/hr/BILLS-116hr4030ih.xml",
+      "date": "2019-07-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4030-2019",
+      "act": "author",
+      "note": "He introduced the Asylum Abuse Reduction Act. People seeking asylum who arrive at a land port of entry without a visa or entry papers would not be admitted and would be told to schedule an asylum hearing at a U.S. embassy or consulate in Canada or Mexico. They could enter only after an asylum officer abroad interviews them and finds past persecution or likely torture. It also bars asylum for those who passed through a third country on the way, sets up a pilot for releasing people to supervising organizations, and requires arrest-warrant judges.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum screening abroad before entry",
+        "asylum bar for passing through another country"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:27.900Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3340fb473ecf7e5464230ebed8cc890500d5691a4ff69fb4e0141e41c2972821",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/bulkdata/BILLS/118/1/hr/BILLS-118hr469ih.xml",
+      "date": "2023-01-24",
+      "date_precision": "day",
+      "instrument_id": "US-HR-469-2023",
+      "act": "author",
+      "note": "He introduced the 2023 version of the Asylum Abuse Reduction Act. People seeking asylum at a land port of entry without entry papers may not be admitted or paroled and are told to seek a hearing at a U.S. embassy or consulate in Canada or Mexico. An asylum officer there must interview them and find persecution, credible fear or likely torture before they may enter. It also bars asylum for anyone arriving at the southern land border after passing through another country, with exceptions for those denied protection there, trafficking victims, and transit through non-treaty countries.",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum screening abroad before entry",
+        "asylum bar for passing through another country",
+        "no parole for asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:27.900Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1227a5415be9ec09a4e9cd948ca68b1849994452978e51a3572bc86591e515c4",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2, Secure the Border Act of 2023",
+      "note": "He voted yes on House passage of the Secure the Border Act, a border bill that passed 219 to 213.",
+      "subjects": [
+        "border security bill",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:27.900Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "20ba10f24785b34a93b32bb5ef9ddf55313cecf02e8d04e4c6107b5c012b37f1",
+      "kind": "own-words",
+      "url": "https://newson6.com/story/6663cb96ef923306f2a1213e/oklahoma-delegates-react-to-president-bidens-executive-order-on-border-crossings-by-asylum-seekers",
+      "date": "2024-06-07",
+      "date_precision": "day",
+      "passage": "This action was nothing more than smoke & mirrors, scoring political points with the American people before the election rather than providing a solution.",
+      "note": "News On 6 quotes his social media post reacting to the June 2024 executive order restricting asylum claims between official crossings. He called it political and not a solution; he did not say what he would do instead. Date is the story's publication date.",
+      "subjects": [
+        "stopping asylum claims at the border",
+        "asylum between official crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:27.900Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1860,6 +1951,41 @@
       "found": 3,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum screening abroad before entry",
+        "asylum bar for passing through another country",
+        "Remain in Mexico",
+        "Title 42",
+        "stopping asylum claims between official crossings",
+        "border wall"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 '\"Kevin Hern\" asylum': returned only a Wikipedia page and unrelated pages on psychiatric asylums; nothing on the subject",
+        "search 2 'Remain in Mexico / Migrant Protection Protocols': nothing naming him",
+        "search 3 'Title 42 border': nothing naming him",
+        "search 4 'border bill asylum 2024': led to a vote tracker listing his Asylum Abuse Reduction Act and a House passage vote on H.R. 2; used to find the records saved",
+        "search 5 'immigration issues border': returned a third-party issues aggregator (2018 campaign wall and enforcement statements only, no asylum entries), a vote tracker, and hearings not naming him",
+        "search 6 'site:hern.house.gov asylum border': returned no pages from his site, only House hearing and Record pages",
+        "blocked: https://hern.house.gov (former House site; address does not resolve)",
+        "blocked: https://hern.senate.gov (403)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/469/cosponsors (403)",
+        "the campaign site https://hernforsenate.com/ read: border wall funding vote and a sanctuary campus bill, nothing on asylum",
+        "https://ballotpedia.org/Kevin_Hern: page came back empty, not reviewed",
+        "https://en.wikipedia.org/wiki/Kevin_Hern read: confirms office history; one 2021 visa vote, nothing on asylum",
+        "https://www.news9.com/oklahoma-politics/oklahoma-kevin-hern-promise-tracker read: general border security priority only, nothing on asylum",
+        "https://newson6.com story of June 2024 read: quotes him on the June 2024 executive order limiting asylum between official crossings",
+        "bills read in saved text: US-HR-4030-2019 and US-HR-469-2023; House Clerk roll call 209 of 2023 read",
+        "status: won the 2026 general election and sworn in as a U.S. senator on 2026-11-30 (news9 article)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:38:27.900Z",
+      "by": "source-collector"
     }
   ]
 }

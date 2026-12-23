@@ -1430,7 +1430,96 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "b72fb8df10309876981e2ae414fe81d188f7605ed60eac489ebf579efd721c69",
+      "kind": "own-words",
+      "url": "https://huizenga.house.gov/news/documentsingle.aspx?DocumentID=404050",
+      "date": "2025-01-30",
+      "date_precision": "day",
+      "passage": "Since day one, President Trump has been delivering on his promise to secure our border. Just hours after his inauguration, he ordered the following: declaring a national emergency at the Southern Border, resuming building the wall, restarting “Remain in Mexico”, ending catch & release, surging resources to our border law enforcement, shutting down the CBP One app, and designating the cartels as Foreign Terrorist Organizations.",
+      "note": "In his weekly column he lists the President's first-day border orders, including restarting Remain in Mexico, ending catch and release and shutting down the CBP One app, and introduces them with the line that under the President 'we are finally getting solutions'.",
+      "subjects": [
+        "waiting in Mexico",
+        "stopping asylum claims",
+        "CBP One appointments",
+        "border wall",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:44.487Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3beda866e2eeee6a120887acf8fcba1891b637e624ba89d79dd1cf711009bc85",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/2023209",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, H.R. 2 (Secure the Border Act of 2023)",
+      "note": "Voted yea on passage. Title I of the bill raises the credible fear screening standard to 'more likely than not' (Sec. 102), limits asylum applications to people who arrive at a port of entry (Sec. 103), sets an application fee of at least $50 (Sec. 106), widens the safe-third-country rule (Sec. 101), and requires return to the contiguous country of people arriving by land while their case is pending (in the later detention and return section). He also voted nay on the motion to recommit (roll call 208).",
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "asylum bar for crossing between official crossings",
+        "passing through another country",
+        "waiting in Mexico",
+        "border wall",
+        "agents or troops"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:36:44.487Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "asylum fee",
+        "waiting in Mexico",
+        "asylum bar for crossing between official crossings",
+        "stopping asylum claims",
+        "CBP One appointments",
+        "border wall",
+        "agents or troops",
+        "faster asylum decisions",
+        "right to asylum"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Bill Huizenga\" asylum: returned a 2018 radio interview mention, a vote on a Syrian refugee bill, an employer asylum-fee amendment, and a 2026 bill on removal of convicted citizens; none gave own words on who may ask for asylum",
+        "search 2 \"Remain in Mexico\" OR \"Migrant Protection Protocols\": returned hearings and other members' bills; nothing naming him",
+        "search 3 \"Title 42\" border: returned other members' statements and floor records; nothing naming him",
+        "search 4 border bill asylum 2024: returned Senate package analyses and a House floor record of an April 2024 missed vote; nothing of his own words",
+        "search 5 immigration issues border: returned old issue-tracker and vote-tracker pages (2010 campaign page, 2016 and 2021 votes) and a Vote Smart lead; Vote Smart pages returned 404 when fetched",
+        "search 6 official site asylum border: returned no pages from his own site; I read his site's press list pages 1, 8 and the issues page directly instead",
+        "his official site: read the news list, the Homeland Security issue page (nothing on border or asylum), a January 2025 weekly column on the border, and a sanctuary-ordinance letter (immigration enforcement, not asylum)",
+        "House Clerk roll call 209 of 2023 (H.R. 2 passage), read",
+        "H.R. 2 (2023) text via the bill-text tool, read",
+        "blocked: https://ballotpedia.org/Bill_Huizenga (returned an empty page)",
+        "blocked: https://votesmart.org/public-statement/1353901/huizenga-statement-on-the-humanitarian-crisis-along-our-nations-southern-border (404)",
+        "blocked: https://votesmart.org/public-statement/910281/huizenga-votes-to-address-southern-border-crisis-restore-border-integrity (404)",
+        "not reviewed: https://www.npr.org/2018/06/21/622160435/trump-alters-policy-families-crossing-border-illegally-wont-be-separated (page text did not show his name when fetched)",
+        "the House site shows a farewell address on 2026-12-15 for the 119th Congress; he is a sitting member through this term"
+      ],
+      "found": 2,
+      "at": "2026-12-23T00:36:44.487Z",
+      "by": "source-collector"
+    }
+  ]
 }

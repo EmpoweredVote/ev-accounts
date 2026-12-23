@@ -1897,6 +1897,92 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "3f7be717986be27a26e5b37a8952feaab7cdcd7cd25fd6acd166f6d1a60d1d96",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-leads-bipartisan-congressional-delegation-trip-southern-border",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "passage": "\"Even as we were standing on the border, flows of men, women, and children were pouring into the United States to claim asylum, many fraudulently.  Smugglers and gang members throughout Mexico and Central America are abusing our broken immigration laws to enrich themselves.",
+      "note": "Statement in his name after a southern border trip: says many people claiming asylum at the border do so fraudulently and that immigration laws are being abused by smugglers.",
+      "subjects": [
+        "asylum fraud",
+        "asylum claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.138Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1c39b1f9067b26993a2672d18b49692a4002af91406a220cff79de1fc09ee387",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-leads-bipartisan-congressional-delegation-trip-southern-border",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "passage": "\"Criminals are using our own laws and regulations against us,\" said Reschenthaler.  \"The unaccompanied minor and family unit migrant crisis is overwhelming CBP and ICE resources, causing gaping holes in the security of our border, and creating ample opportunity for drug dealers and human traffickers to take advantage of this situation.",
+      "note": "Says the arrival of families and unaccompanied minors overwhelms border agencies, and that Congress must act. Also criticises 'catch and release' and the shortage of detention beds, agents and immigration judges.",
+      "subjects": [
+        "catch and release",
+        "immigration judges and detention capacity",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.138Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8cee34327b575fe7dd1632291bfaf145506ea2b0c2ad8c775e6cd4ec148405a2",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-applauds-house-passage-of-the-secure-the-border-act",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The Secure the Border Act is the most comprehensive immigration package passed through a chamber of Congress in modern history. This historic legislation tackles the border crisis through commonsense measures to protect Americans and uphold the rule of law.",
+      "note": "Statement in his name praising House passage of H.R. 2. The release lists what the bill does, including restarting the border wall, more Border Patrol agents, ending catch and release, and 'Strengthen and streamline the asylum process'.",
+      "subjects": [
+        "stricter asylum process",
+        "border wall",
+        "border agents",
+        "catch and release"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.138Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b390489edaa46aa1e1376221a5f9c1be0796af591372b10447d1dec72278fa7",
+      "kind": "own-words",
+      "url": "https://reschenthaler.house.gov/media/press-releases/reschenthaler-house-republicans-number-one-priority-is-border-security",
+      "date": "2024-01-17",
+      "date_precision": "day",
+      "passage": "Our number one priority is border security. Maria, we've got over 300 Americans every single day dying of fentanyl overdoses. In 2023, we had more illegal immigrants enter the country than we had births within the United States. This is a crisis that cannot be overstated.",
+      "note": "Excerpt of a TV interview, posted on his official site, calling border security the top priority; mentions drugs and the number of people entering. Nothing on asylum terms.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:33:48.138Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1926,6 +2012,36 @@
       ],
       "found": 0,
       "at": "2026-10-22T21:46:10.260Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum claims at the border",
+        "asylum fraud",
+        "waiting in Mexico",
+        "Title 42 expulsions",
+        "stricter asylum process",
+        "border wall, agents or troops",
+        "catch and release",
+        "immigration judges and detention capacity"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 (name + asylum): returned nothing about this person, only general asylum pages",
+        "search 2 (name + Remain in Mexico / Migrant Protection Protocols): nothing naming this person",
+        "search 3 (name + Title 42 border): nothing naming this person",
+        "search 4 (name + border bill asylum 2024): returned his May 2023 statement on H.R. 2; no 2024 statement on asylum found",
+        "search 5 (name + immigration issues border): returned his official immigration issues page, a 2019 border-trip release, a Jan 2024 interview release, and two TV clips",
+        "search 6 (official site, asylum border): returned the 2019 border-trip release and the immigration issues page",
+        "his official site: immigration issues page (read; general, no asylum terms), three press releases (read)",
+        "not reviewed: https://foxbusiness.com/video/6353813365112 (video, no transcript on page)",
+        "not reviewed: https://www.foxbusiness.com/video/6348820069112 (video)",
+        "congress.gov, Ballotpedia and the URL-pattern list: not opened separately; bill sponsorships already on file"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:33:48.138Z",
       "by": "source-collector"
     }
   ]

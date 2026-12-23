@@ -507,7 +507,97 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "60d0b99392d3987947298bc527e8de480a9a9cafafdc7ff160fb796e50dc9c10",
+      "kind": "own-words",
+      "url": "https://wied.house.gov/media/press-releases/rep-wied-statement-passage-violence-against-women-illegal-aliens-act",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "I am proud to have been a co-sponsor of the Violence Against Women by Illegal Aliens Act, and I applaud Congresswoman Mace for spearheading this effort. We have witnessed far too many instances of illegal aliens committing heinous sexual offenses, a direct consequence of President Biden's open border policies. It is time to put an end to this, protect American women, and secure our border.",
+      "note": "Statement issued in his name on a bill about illegal immigrants and sex offenses. It says nothing on who may ask for asylum; it ties the issue to border policy and calls for securing the border.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:12.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1ccef6f51714b20fb99a154f8a6538fcb8aa031207242cba6f0469b7222c3a34",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/tony-wied-f31cdc/the-border-is-completely-overrun-022162/",
+      "date": "2024-11-03",
+      "date_precision": "day",
+      "passage": "The border is completely overrun.",
+      "note": "Short quote from a local TV interview (Action 2 News) as transcribed on a quote-aggregator page. He also links border crossings to crime, cartels, drugs and fentanyl and backs the effort to secure the border. Nothing on asylum terms.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:12.535Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b9dac16d90153282961c8e3dc429662b6995962e87b1ae40dcd25f457ac913ca",
+      "kind": "own-words",
+      "url": "https://politiquote.gigafact.org/quotes/tony-wied-f31cdc/we-now-have-a-secure-border-d7abdb/",
+      "date": "2026-07-24",
+      "date_precision": "day",
+      "passage": "We now have a secure border.",
+      "note": "Short quote from a morning radio/TV appearance as transcribed on a quote-aggregator page. Says the border is now secure; nothing on asylum terms.",
+      "subjects": [
+        "border security general"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:12.535Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border security general"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 \"Tony Wied\" asylum: nothing about him, only general asylum pages",
+        "search 2 \"Tony Wied\" Remain in Mexico or Migrant Protection Protocols: nothing about him",
+        "search 3 \"Tony Wied\" Title 42 border: nothing about him",
+        "search 4 \"Tony Wied\" border bill asylum 2024: nothing about him (he took office in 2025)",
+        "search 5 \"Tony Wied\" immigration issues border: found two short video quotes on the border, saved",
+        "search 6 site:wied.house.gov asylum border: no pages from his site returned",
+        "official site https://wied.house.gov: issues menu has no immigration or border page; press release list checked, one border-related statement saved; on-site search returned nothing on asylum",
+        "congress.gov member page: blocked: https://www.congress.gov/member/tony-wied/W000829 (HTTP 403); the two cosponsorships already on file were not collected again",
+        "Ballotpedia https://ballotpedia.org/Tony_Wied: fetched, nothing on asylum or border in the text returned",
+        "news search on name plus Laken Riley Act: found only his own release, no asylum statement",
+        "not reviewed: https://www.youtube.com/watch?v=zHEJSTdCmoo and https://www.youtube.com/watch?v=wXj4di-fFuI (videos; quotes read from the quote-aggregator transcript pages)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:32:12.535Z",
+      "by": "source-collector"
+    }
+  ]
 }

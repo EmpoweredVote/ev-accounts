@@ -1660,6 +1660,72 @@
           "sha256": "9b1b95bc183255a875ed2db019b6c57a17a35231328f7a98f0d6467ff01e3062"
         }
       }
+    },
+    {
+      "id": "5bbe5773ecbd1e6f7c70f3edd68a1d3e1d8f60c0315fba80ecc28982995b0537",
+      "kind": "own-words",
+      "url": "https://smith4nj.com/smith-pushes-to-block-bidens-outrageous-decision-to-cancel-title-42-immigration-policy-implemented-by-trump/",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "passage": "Instead of working to secure our border, President Biden has inexplicably decided to cancel Title 42, which has proven to be an effective policy to help law enforcement officials vet and process the record number of illegal border crossings effectively and efficiently,” said Smith.",
+      "note": "Campaign-site release quoting him against ending Title 42, which let officials expel people who crossed the border.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping claims at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.247Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78ce9911f5ad6d8f55d90081e3f505a41d6061d4cd796897feadec589886b3cc",
+      "kind": "own-words",
+      "url": "https://smith4nj.com/smith-pushes-to-block-bidens-outrageous-decision-to-cancel-title-42-immigration-policy-implemented-by-trump/",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "passage": "Smith also recently joined 77 House colleagues in sending a letter to Secretary of Homeland Security, Alejandro Mayorkas, urging for the continuation of Title 42 to help mitigate the serious risks posed by the unprecedented surge in illegal border crossings.",
+      "note": "Release states he signed a House letter asking DHS to keep Title 42 in place. The same release says he cosponsored H.R. 7359 to extend Title 42 over fentanyl, and that he has voted nearly 90 times for border barriers.",
+      "subjects": [
+        "Title 42 expulsions",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.247Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8f702a2e2f88ce69149aeb21d71d0dfc548e82e268a1b99f182201ba17f31508",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act (H.R. 2)",
+      "note": "Voted yes on House passage of H.R. 2, which, per news coverage, limits asylum to ports of entry, requires waiting in Mexico, and funds a border wall. Bill text not read by me.",
+      "subjects": [
+        "asylum bar for crossing between crossings",
+        "waiting in Mexico",
+        "border wall"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:38:26.247Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1713,6 +1779,37 @@
       ],
       "found": 2,
       "at": "2026-12-03T00:47:14.344Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "Title 42 expulsions",
+        "waiting in Mexico",
+        "asylum limited to ports of entry",
+        "border wall",
+        "stopping claims at the border",
+        "fentanyl at the border"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (\"Christopher H. Smith\" asylum): only general asylum-law pages and a 1990s House debate excerpt; nothing from this person on current asylum policy",
+        "search 2 (Remain in Mexico / MPP): general policy pages and hearings; none tied to him by name; his H.R. 8382 cosponsorship is already on file",
+        "search 3 (Title 42 border): found his campaign-site release of 2022-04-25 on ending Title 42, fetched and saved",
+        "search 4 (border bill asylum 2024): House floor text and analyses; nothing of his own on asylum in 2024",
+        "search 5 (immigration issues border): a news column co-signed by another member named Smith (not this person, not used), a Vote Smart page blocked by a bot check, and a News12 story with a short quote from him on migrant buses",
+        "search 6 (site: his official site, asylum border): the site operator returned only other members' sites; a follow-up search surfaced his official news archive",
+        "blocked: https://justfacts.votesmart.org/public-statement/486098/issue-position-border-security",
+        "his official site https://chrissmith.house.gov: news RSS feed read (recent items on trafficking, religious freedom, other topics; nothing on asylum); site search page returned nothing readable; older press-release pages not individually opened",
+        "campaign site https://smith4nj.com: Title 42 release read",
+        "House Clerk roll-call record for the 2023-05-11 Secure the Border Act vote: read",
+        "congress.gov: not fetched; sponsorships on file already",
+        "Ballotpedia: not reviewed (allowance used on primary sources)",
+        "not reviewed: https://newjersey.news12.com/njs-federal-lawmakers-call-for-more-to-be-done-to-handle-migrant-crisis-as-buses-arrive-in-state (quote is about the migrant buses, not asylum terms)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:38:26.247Z",
       "by": "source-collector"
     }
   ]

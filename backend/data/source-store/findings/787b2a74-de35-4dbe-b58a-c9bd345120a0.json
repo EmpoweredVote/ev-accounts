@@ -1124,7 +1124,130 @@
           "sha256": "fcf721a95bf23cc2f8dd30491131f5a82545aeb3604c670a1d1fb3777a18807e"
         }
       }
+    },
+    {
+      "id": "4f225578a65b62f4e33f1709ece4de4ac8c6dd91527c826db18cadeb67b34cba",
+      "kind": "own-words",
+      "url": "https://mikejohnson.house.gov/media/press-releases/johnson-introduces-bills-strengthen-border-security",
+      "date": "2021-02-03",
+      "date_precision": "day",
+      "passage": "These bills will help make our southern border less porous and help ensure that our asylum system is reserved for those truly seeking refuge in America from violence or persecution.",
+      "note": "Statement in his name on introducing the Asylum Reform and Border Protection Act; says the bill is meant to keep asylum for people truly fleeing persecution. The release says it would let DHS remove asylum seekers to safe third countries, such as Mexico, and end asylum status for people who return home.",
+      "subjects": [
+        "asylum reform bill",
+        "safe third country removal",
+        "asylum for those truly fleeing persecution"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:30.081Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78cf37a58ddd84b5e38c001d507e78d08251034417469dc12ea8b1f9380b7e38",
+      "kind": "own-words",
+      "url": "https://mikejohnson.house.gov/media/press-releases/johnson-collins-reintroduce-sweeping-legislation-address-abuse-immigration-laws",
+      "date": "2019-06-21",
+      "date_precision": "day",
+      "passage": "H.R. 3360 requires aliens to demonstrate a credible fear of persecution that is more probable than not, in order to curtail fraud and help ensure only legitimate claims are approved.",
+      "note": "Release from his office describing his H.R. 3360: a higher bar at the first credible-fear screening, to cut fraud. The same release says the bill also lets asylum seekers be sent to safe third countries.",
+      "subjects": [
+        "stricter asylum interview",
+        "credible fear standard",
+        "safe third country removal",
+        "asylum fraud"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:30.081Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ba110096491dc13ffb7a938b5cf76dda94f4bb74b7f89c6d459d2a0e3c65961a",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/news/mike-johnson-us-border-migrants-remain-in-mexico/",
+      "date": "2024-01-03",
+      "date_precision": "day",
+      "passage": "On his first day in office, President Biden came in and issued executive orders that began this chaos. Remain in Mexico is one of them.",
+      "note": "Quoted by CBS News in an interview in Eagle Pass, Texas, as he urged the President to bring back the Remain in Mexico policy, under which asylum seekers wait in Mexico for their court dates. Same story quotes him saying the administration could end catch and release.",
+      "subjects": [
+        "waiting in Mexico",
+        "Remain in Mexico",
+        "catch and release",
+        "border executive action"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:30.081Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "11c6a162ff1c7e9d1557b595b45814b21e6687ccb818658a36531596b4398dea",
+      "kind": "own-words",
+      "url": "https://www.npr.org/2024/02/04/1226427234/senate-border-deal-reached",
+      "date": "2024-02-04",
+      "date_precision": "day",
+      "passage": "I've seen enough. This bill is even worse than we expected, and won't come close to ending the border catastrophe the President has created. As the lead Democrat negotiator proclaimed: Under this legislation, 'the border never closes.' If this bill reaches the House, it will be dead on arrival,",
+      "note": "His post on X, quoted by NPR, rejecting the Senate border bill, which had asylum changes and a power to shut down asylum processing at set crossing numbers. He objects that the border never closes under it.",
+      "subjects": [
+        "Senate border bill 2024",
+        "stopping asylum claims at the border",
+        "border shutdown"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:35:30.081Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "safe third country removal",
+        "asylum fraud",
+        "Title 42",
+        "stopping asylum claims at the border",
+        "border never closes",
+        "Senate border bill 2024"
+      ],
+      "places": [
+        "On the Record (2 House floor meetings, Nov 17 and Dec 3 2026): procedural floor days, no asylum or border words in the transcripts",
+        "search 1 \"Mike Johnson\" asylum: returned a Vote Smart statements page, news topic pages and a House Speaker site; led to the 2019 asylum-loophole release",
+        "search 2 \"Remain in Mexico\" OR \"Migrant Protection Protocols\": returned a CBS News story of Jan 2024 quoting him; used",
+        "search 3 \"Title 42\" border: returned mostly other members' pages, 2022 Congressional Record items and Speaker-era news; nothing fetched in his own words on Title 42",
+        "search 4 border bill asylum 2024: returned NPR and other coverage of the Senate border bill; used the NPR story quoting his post on X",
+        "search 5 immigration issues border: returned Jan 2024 border-trip coverage (Texas Tribune, CBS, others); nothing closer than the CBS quote",
+        "search 6 site:mikejohnson.house.gov asylum border: returned his Feb 2021 press release on the Asylum Reform and Border Protection Act; used",
+        "his official House site: read the Feb 3 2021 release and the June 21 2019 release on H.R. 3360",
+        "blocked: https://ballotpedia.org/Mike_Johnson_(Louisiana) (403)",
+        "blocked: https://m.washingtontimes.com/news/2024/jan/30/mike-johnson-says-senate-deal-not-enough-to-secure/ (bot challenge page)",
+        "not reviewed: congress.gov (sponsorships already on file, not re-collected)",
+        "campaign site: the 2019 asylum-loopholes release page now returns not-found; nothing read",
+        "https://votesmart.org/candidate/public-statements/156097/mike-johnson/40/immigration: fetched, no asylum text extracted"
+      ],
+      "found": 4,
+      "at": "2026-12-23T00:35:30.081Z",
+      "by": "source-collector"
+    }
+  ]
 }

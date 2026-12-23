@@ -1172,6 +1172,120 @@
           "sha256": "22781b35627777853e8ee6136c75894743e6e516ea80e4dabd8d373b75db5b81"
         }
       }
+    },
+    {
+      "id": "f46e44209988040f92f5f7cf0a3beee480fa4bba811495d555f6fd29ebc698d5",
+      "kind": "own-words",
+      "url": "https://finstad.house.gov/2023/05/11/2023-5-finstad-votes-to-secure-the-border-combat-illegal-immigration/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "With the Title 42 expulsion authority expiring today, President Biden and his administration are without a plan to stop the flow of illegal immigrants coming across our southern border, allowing the cartels to smuggle fentanyl into our communities.",
+      "note": "Statement in his name on the day the House passed H.R. 2. He points to the end of Title 42 expulsions as leaving no plan to stop crossings.",
+      "subjects": [
+        "Title 42 expulsions",
+        "stopping crossings at the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:00.127Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8522ab8498623e222217fa691fdd6ad213fade6d864d9dd1ebd5d1946cb77872",
+      "kind": "own-words",
+      "url": "https://finstad.house.gov/2023/05/11/2023-5-finstad-votes-to-secure-the-border-combat-illegal-immigration/",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "The Secure the Border Act provides real, common-sense solutions to secure our border by resuming construction of the southern border wall, modernizing border security technology, alleviating staffing shortages for the Customs and Border Patrol, and supporting local law enforcement agencies to enhance border security. I am proud to join my House Republican colleagues in voting to pass this legislation today.",
+      "note": "His own description of what H.R. 2 does: wall, technology, border agent staffing, local law enforcement. He does not mention the bill's asylum provisions.",
+      "subjects": [
+        "border wall",
+        "border agents",
+        "border technology"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:00.127Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9083df98d487233e18206dd32a61ad7e1f8c4a021ec0918b586da0c15ff1617e",
+      "kind": "own-words",
+      "url": "https://finstadforcongress.com/issues/",
+      "date": "2026-01-01",
+      "date_precision": "year",
+      "passage": "Brad secured the largest border security investment in history through H.R. 1 to complete the border wall, increase immigration enforcement resources, and hire new border patrol agents. He is also a co-sponsor of the Deporting Fraudsters Act and supports legislation requiring ICE to detain illegal immigrants charged with crimes resulting in death or serious injury.",
+      "note": "Campaign issues page (third-person text, written for his campaign) describing his border record: funding for the wall, enforcement and border patrol hiring, and detention of people charged with serious crimes. Nothing on who may ask for asylum. The page date is approximate; it was read in December 2026.",
+      "subjects": [
+        "border wall",
+        "border agents",
+        "immigration detention"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:00.127Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c80efde4a3cda604f45f15ad328e1d4f2bfabe322c5502da488d4d4991d2704c",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2023/roll209.xml",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2-2023",
+      "act": "yea",
+      "motion": "On Passage, Secure the Border Act",
+      "note": "Voted yea on passage of H.R. 2, the Secure the Border Act. The bill's first title is on asylum reform and border protection.",
+      "subjects": [
+        "asylum bar for illegal crossing",
+        "stopping asylum claims at the border",
+        "border wall",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:00.127Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "670d8d603220889be525bdbc0da51a2937e7596c0ee569196149f8f4eb93eb94",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2024/roll143.xml",
+      "date": "2024-04-19",
+      "date_precision": "day",
+      "instrument_id": "US-HR-3602-2023",
+      "act": "yea",
+      "motion": "Suspension vote on H.R. 3602, End the Border Catastrophe Act",
+      "note": "Voted yea on the End the Border Catastrophe Act under suspension of the rules. The bill text includes a border security division (wall, technology) and a Division B title on asylum reform and border protection (including asylum fees and rules for asylum eligibility).",
+      "subjects": [
+        "asylum rules",
+        "border wall",
+        "border agents"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:41:00.127Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1196,6 +1310,40 @@
       ],
       "found": 0,
       "at": "2026-10-30T15:00:22.800Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or screening",
+        "stricter asylum interview",
+        "waiting in Mexico",
+        "asylum bar for illegal crossing or transit",
+        "pausing asylum claims at the border",
+        "Title 42 expulsions",
+        "border wall",
+        "border agents"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 \"Brad Finstad\" asylum: nothing on asylum; returned his official pages, a January 2026 TV interview on immigration enforcement, and general profile pages",
+        "search 2 \"Brad Finstad\" Remain in Mexico or Migrant Protection Protocols: nothing naming him; only general program explainers",
+        "search 3 \"Brad Finstad\" Title 42 border: found his May 2023 statement on H.R. 2 that mentions Title 42 expiring",
+        "search 4 \"Brad Finstad\" border bill asylum 2024: found the same 2023 statement and a April 2024 House floor record of H.R. 3602; no own words on asylum",
+        "search 5 \"Brad Finstad\" immigration issues border: found his campaign issues page, official press releases and a January 2026 TV interview; no asylum passage",
+        "search 6 site:finstad.house.gov asylum border: only the 2023 H.R. 2 statement from his site; no asylum page",
+        "his official site (finstad.house.gov), read the May 2023 border statement",
+        "the campaign site https://finstadforcongress.com/issues/, read the border section",
+        "KTTC interview January 2026 (https://www.kttc.com/2026/01/15/kttc-one-on-one-rep-finstad-responds-ice-operations-fraud-investigations-minnesota/): read, about ICE enforcement and the southern border generally, nothing on asylum terms, not saved",
+        "House Clerk roll calls 2023 roll 209 and 2024 roll 143: both read, his votes recorded",
+        "Congressional Record 19 April 2024 H.R. 3602 debate page: read the bill text and procedure; the page itself does not show his vote",
+        "Ballotpedia: page fetched but nothing usable on asylum came back",
+        "congress.gov: not opened; the two sponsorships already on file were not collected again",
+        "ontheissues.org: appeared only as a lead, not cited"
+      ],
+      "found": 5,
+      "at": "2026-12-23T00:41:00.127Z",
       "by": "source-collector"
     }
   ]

@@ -306,7 +306,103 @@
           "sha256": "fa64b30276f079be603abe6dc55be4def2676e30b6b50b26758ec5e607347e46"
         }
       }
+    },
+    {
+      "id": "1af611177b6cd0b4fdc1e348ff87081cf4ea3756346847f835dcdf3148e8fc83",
+      "kind": "own-words",
+      "url": "https://alternet.org/sheehy-trump-gop/",
+      "date": "2025-10-14",
+      "date_precision": "day",
+      "passage": "you can't just pave over that because a lot of people come under asylum, claim asylum, which are not actually asylum seekers.",
+      "note": "In a CNN interview quoted by a news site, he said many people who claim asylum are not real asylum seekers. He was arguing about health funding for non-citizens during the shutdown.",
+      "subjects": [
+        "meritless asylum claims",
+        "general view of who qualifies for asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:44.134Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "56b8974827915f8f0f6fce71d2f57c7173be94ac56e66fa337eb4587c4a4b261",
+      "kind": "record",
+      "url": "https://www.wnd.com/2026/12/straightforward-senators-bill-would-lock-trump-immigration-rule/",
+      "date": "2026-12-03",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Safeguarding Asylum Act, cosponsor (no bill number found)",
+      "note": "A news story (syndicated from the Daily Signal) reports he is a cosponsor, with Sens. Budd and Cotton, of a bill requiring immigration judges to deny weak asylum claims without a full hearing, putting the administration's guidance into law. Passage text is not his own words.",
+      "subjects": [
+        "denying weak asylum claims without a hearing",
+        "faster asylum decisions"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:44.134Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c26e530e06b187e8162a03b0358d23bcd72ac78be73091a9d3bb0e0e5b047a9b",
+      "kind": "own-words",
+      "url": "https://www.washingtonexaminer.com/?p=3057731",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "What’s happening at the southern border is an absolute crisis, and it gets worse each day under the Biden administration and with career politicians like Jon Tester who talk a tough game about border security but aren’t getting the job done.",
+      "note": "A news story quotes his campaign issue statement on the border, which also calls for finishing the wall. It names no asylum terms. Saved only because no closer own words were reachable.",
+      "subjects": [
+        "border wall",
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T00:32:44.134Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum hearing or summary denial by judges",
+        "meritless asylum claims",
+        "waiting in Mexico",
+        "stopping asylum claims at the border",
+        "asylum bar for illegal crossing",
+        "border wall",
+        "2024 bipartisan border bill"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "search 1 '\"Tim Sheehy\" asylum': returned a CNN interview story, a joint release on the Safeguarding Asylum Act, and partisan 2024 border bill pages",
+        "search 2 Remain in Mexico / Migrant Protection Protocols: only a bill tracker listing him as cosponsor of the Senate MPP bill (already on file); no own words found",
+        "search 3 Title 42 border: nothing from him on Title 42; returned his April 2025 release on low border crossings (no asylum content) and secondary pages",
+        "search 4 border bill asylum 2024: returned 2024 pages on his opposition to the bipartisan border bill; the quote is only in opposing-campaign pages, which I could not open (jontester.com returned 526; the state party page returned 404)",
+        "search 5 immigration issues border: returned his Senate press releases, a 2024 news story quoting his border statements, and ontheissues.org (a lead only)",
+        "search 6 site:sheehy.senate.gov asylum border: no pages from his site surfaced; his site's own search for asylum returned no results",
+        "official Senate site: read the press release list and two releases (Laken Riley Act, March 2025 border crossings statement); nothing on asylum terms in them",
+        "blocked: https://www.forth.news/lists/ussen-budd/Chf7gGxBq6HX6iscz9RKT (security checkpoint) - the joint release with his reported rationale",
+        "blocked: https://www.dailysignal.com/?p=266784 (403/JS wall); read the same story via a syndicated copy at wnd.com",
+        "not reviewed: https://ballotpedia.org/Tim_Sheehy",
+        "not reviewed: congress.gov (Safeguarding Asylum Act has no bill number I could find, so no bill text pulled)",
+        "campaign site: not separately reviewed; the 2024 campaign issue statement was read through a news story"
+      ],
+      "found": 3,
+      "at": "2026-12-23T00:32:44.134Z",
+      "by": "source-collector"
+    }
+  ]
 }
