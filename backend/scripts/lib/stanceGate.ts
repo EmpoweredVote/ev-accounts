@@ -221,6 +221,9 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // stray "H 12" is never read as a bill.
   /(?<![A-Za-z]\.)\bH\.?\s?\d{4}\b/,
   /\bBan of (?:19|20)\d{2}\b/,
+  // A case on the U.S. Supreme Court's original docket (2020-election, 2026-12-22: the brief 126 House members signed),
+  // as the Court prints it on the filing: "No. 155, Original". ", Original" is required: a bare "No. 155" is anything.
+  /\bNo\.\s?\d{1,3}, Original\b/,
   /\bR-\d{1,4}-\d{2}\b/,
   // Philadelphia (2026-10-28). Matched by LOOKBEHIND so only the six digits are extracted: the city
   // prints the same bill as "Bill #250568" (phlcouncil.com) and "Bill No. 250568" (Legistar), and

@@ -222,6 +222,9 @@ for r in rows:
             ev.append({'full_name': r['full_name'], 'topic_key': r['topic_key'], 'source_url': u, 'snippet': snip, 'snippet_index': idx})
         out.append(r); continue
     fs = json.load(open(f'{FIND}/{pid}.json'))['findings'] if pid and os.path.exists(f'{FIND}/{pid}.json') else []
+    # This topic's findings only (a finding with no topic_keys is kept). Without it, roll_lines cited each House member's
+    # voting-rights roll calls on their 2020-election row: 173 rows of federal-01 (2026-12-22).
+    fs = [f for f in fs if not f.get('topic_keys') or r['topic_key'] in f['topic_keys']]
     sur = _surname(ro.get(pid, {}).get('full_name') or r['full_name'])
     # Split a quote that holds an ellipsis into its exact parts ("a ... b" -> "a" ... "b"); log each change.
     def _split(m):
