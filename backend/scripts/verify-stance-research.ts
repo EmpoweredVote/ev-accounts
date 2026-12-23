@@ -87,6 +87,7 @@ import { parseStancesCsv, parseEvidenceCsv } from '../src/lib/stanceResearchCsv.
 import {
   verifyEvidence,
   createPageFetcher,
+  warmCongressPages,
   aliasesFrom,
   lastNameOf,
   normTopic,
@@ -559,6 +560,7 @@ const officialArg = process.argv.indexOf('--official-records');
 const officialPath = officialArg !== -1 ? process.argv[officialArg + 1] : join(DIR, 'official-records.json');
 if (officialArg !== -1 && (!officialPath || !existsSync(officialPath))) { console.error(`ERROR: --official-records file not found: ${officialPath}`); process.exit(2); }
 const officialRecords = existsSync(officialPath) ? await readOfficialRecords(officialPath) : null;
+await warmCongressPages(evidenceRows.map((e) => e.source_url), fetcher);
 const { pushable, needsReResearch } = await verifyEvidence({
   stanceRows,
   evidenceRows,
