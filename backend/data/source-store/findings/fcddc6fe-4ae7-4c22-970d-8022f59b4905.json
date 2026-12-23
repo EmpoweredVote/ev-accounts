@@ -21,6 +21,27 @@
         "fetched_at": "2026-10-27T16:41:47.293Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a4f2eb99678137656060d826bc4e7c0495bad3a7f1fc362424270202bb6e1fe3",
+      "kind": "own-words",
+      "url": "https://baileyforindiana.com/#:~:text=As%20Porter%20County%20Clerk%2C%20she%20has%20spent",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As Porter County Clerk, she has spent two terms keeping records accurate, elections secure, and essential services running the way working families expect.",
+      "note": "Campaign site copy issued in her name (third person, undated, read 2026-10-27). A general claim about her record on secure elections as county clerk. It names no ID rule, citizenship check or ballot law.",
+      "subjects": [
+        "election security (general)",
+        "election administration record as county clerk"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector-rerun",
+        "fetched_at": "2026-10-27T16:41:47.293Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -103,6 +124,21 @@
       "found": 0,
       "at": "2026-10-31T20:37:48.528Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Porter County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission sheriff"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

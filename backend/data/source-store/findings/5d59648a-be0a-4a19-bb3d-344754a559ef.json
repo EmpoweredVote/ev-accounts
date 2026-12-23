@@ -229,6 +229,27 @@
         "fetched_at": "2026-12-23T13:48:20.046Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9797c64ef64023744669ef544e5ce5427538cddfe79676afa8647f6dc1ada8ce",
+      "kind": "own-words",
+      "url": "https://www.michigannewssource.com/?p=61121",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "The burdensome, unnecessary requirements in the SAVE Act will have the same effect",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Only speaks against the SAVE Act",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -307,6 +328,31 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.046Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jocelyn Benson\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Jocelyn Benson\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Jocelyn Benson\" voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://michigan.gov/sos/resources/news/2025/02/24/statement-of-secretary-benson-opposing-the-save-act",
+        "https://michigan.gov/sos/resources/news/2025/02/27/its-a-trick-secretary-benson-calls-on-congress-to-stop-the-save-act",
+        "https://content.govdelivery.com/accounts/MISOS/bulletins/3db5ff6",
+        "https://www.michigan.gov/sos/resources/news/2021/06/02/statement-from-secretary-of-state-jocelyn-benson-on-voter-suppression-bills-passing-out-of-the-mich",
+        "https://www.michigan.gov/sos/resources/news/2021/05/26/benson-nessel-denounce-effort-to-restrict-voting-rights-and-burden-election-officials",
+        "https://www.michigan.gov/sos/resources/news/2026/03/03/statement-on-proposed-michigan-house-legislation-to-prevent-eligible-citizens-from-voting",
+        "https://wdet.org/?p=201777",
+        "https://votebeat.org/michigan/2025/02/27/election-security-act-voter-registration-proof-of-citizenship-jocelyn-benson"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

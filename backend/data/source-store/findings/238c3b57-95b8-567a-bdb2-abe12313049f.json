@@ -1,0 +1,42 @@
+{
+  "politician_id": "238c3b57-95b8-567a-bdb2-abe12313049f",
+  "findings": [
+    {
+      "id": "fe215a4db53542daa706faa57620ba4cbbfdcb6d9bdc49689316dac6794f8449",
+      "kind": "own-words",
+      "url": "https://indianacitizen.org/election-security-amended-hb-1264-passes-committee-but-sparks-a-spirited-response-both-for-and-against/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I don’t see why our voter registration office can’t require the same thing",
+      "note": "About proof of address; bill has no rung",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Cass County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners council sheriff"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

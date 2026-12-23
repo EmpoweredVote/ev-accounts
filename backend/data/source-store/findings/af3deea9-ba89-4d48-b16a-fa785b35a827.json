@@ -1476,6 +1476,27 @@
         "fetched_at": "2026-12-23T08:23:22.267Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b058d867accbf64e839d6c7c7674619f0a6fb20c3930704ac3dfd06a3fe572af",
+      "kind": "own-words",
+      "url": "https://capitolreleases.com/releases/6e1155af-7679-4f9b-a5ea-8350d2a1cd1a",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "It creates problems and adds expense for Americans who do not have passports to prove citizenship",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Opposes SAVE America Act only; names no right standard",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1540,6 +1561,25 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.267Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Lizzie Fletcher \"voter ID\" OR \"photo ID\"",
+        "search: Lizzie Fletcher \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Lizzie Fletcher voter ID would support sworn statement utility bill interview questionnaire",
+        "https://capitolreleases.com/releases/a5379709-1cda-4b33-bf93-23388e1a8772",
+        "https://capitolreleases.com/releases/6e1155af-7679-4f9b-a5ea-8350d2a1cd1a"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

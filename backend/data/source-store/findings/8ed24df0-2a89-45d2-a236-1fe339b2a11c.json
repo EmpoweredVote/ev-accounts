@@ -1009,6 +1009,28 @@
           "sha256": "42003683e0c8072e4da265ac804bd255bf7fcc2a348b28f7749d89371f4f89d9"
         }
       }
+    },
+    {
+      "id": "97b8614a0b70b51551f79c17e027930d95b02966a297bb07cb3eb72f13de523f",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB1428/id/587467",
+      "date": "2017-02-17",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1428-2017",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Virginia House Bill 1428 on February 17, 2017. A person asking for a mail ballot must send a copy of an accepted ID with the application. Only two named groups of voters are exempt, and there is no sworn statement to use instead. The bill says: \"shall submit with his application a copy of one of the forms of identification specified in subsection B of § 24.2-643\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

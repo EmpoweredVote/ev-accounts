@@ -254,6 +254,26 @@
         "fetched_at": "2026-12-23T13:48:20.057Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d5a6a7667cca07f5cc2cb2c710aca6c2c326c57114baa2c073f52b849f0736d8",
+      "kind": "own-words",
+      "url": "https://wislawjournal.com/2018/05/02/kaul-calls-schimels-voter-id-remarks-incredible-admission/",
+      "date": "2018-05-02",
+      "date_precision": "day",
+      "passage": "incredible admission by our attorney general",
+      "note": "Quoted words only criticise Schimel's remarks",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -372,6 +392,31 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.057Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Josh Kaul\" Wisconsin Attorney General \"voter ID\" OR \"photo ID\"",
+        "search: \"Josh Kaul\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Josh Kaul\" Wisconsin voter ID sworn statement utility bill interview",
+        "https://m.washingtontimes.com/news/2018/may/2/kaul-calls-schimels-voter-id-remarks-incredible-ad/",
+        "https://wislawjournal.com/2018/05/02/kaul-calls-schimels-voter-id-remarks-incredible-admission/",
+        "https://wpr.org/federal-lawsuit-challenges-wisconsin-student-voter-id-law",
+        "https://www.doj.state.wi.us/node/8491",
+        "https://urbanmilwaukee.com/?p=598156",
+        "https://docs.house.gov/meetings/HA/HA08/20210506/112572/HHRG-117-HA08-Bio-KaulJ-20210506.pdf",
+        "https://www.wispolitics.com/2022/wisdems-on-these-issues-democratic-attorney-general-josh-kaul/?pdf=267336",
+        "https://www.pbs.org/video/2026-candidate-statement-josh-kaul-ju4q6r/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

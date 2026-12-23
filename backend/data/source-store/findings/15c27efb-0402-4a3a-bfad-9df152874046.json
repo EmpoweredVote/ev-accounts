@@ -402,6 +402,50 @@
           "sha256": "2853d3ac64e5c2112e170d5464387a104d3310ac357faaabb38b7300f09bd584"
         }
       }
+    },
+    {
+      "id": "0805ddaeb7f0fe386c43fbdf030fb9a3289ff04c0fed28ecac47f9c6b9b71845",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/S377/2015",
+      "date": "2015-04-15",
+      "date_precision": "day",
+      "instrument_id": "MA-S-377-2015",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S377 (2015). The bill lets people register and vote on election day if they show proof of where they live. A utility bill or bank statement is accepted in place of photo ID. The bill says: \"other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bill H553 (2015).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "87571d3a19ef96b9c435cf200914d959d74e74c39865b7271a529a47f50f4224",
+      "kind": "record",
+      "url": "https://legiscan.com/MA/bill/H553/2015",
+      "date": "2015-01-20",
+      "date_precision": "day",
+      "instrument_id": "MA-H-553-2015",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Massachusetts bill S377 (2015). The bill lets people register and vote on election day if they show proof of where they live. A utility bill or bank statement is accepted in place of photo ID. The bill says: \"other documentation demonstrating the name and address where the applicant maintains residence and seeks to register including, but not limited to, a copy of a current utility bill, bank statement\". Joined as a sponsor of Massachusetts bill H553 (2015).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -1875,6 +1875,53 @@
           "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
         }
       }
+    },
+    {
+      "id": "39ee2e9374fae1990d123116f1888ebc1688ee970383957c1a8d7eefe5ee00eb",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5208/2023",
+      "date": "2023-04-10",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5208-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (58-40).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aa6010fdba2089b2c9b21c3a7519ab15f810f514906a34813c07b995df5142b8",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5079/2019",
+      "date": "2019-03-05",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5079-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "Voted Yes (95-3). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1905,6 +1952,71 @@
       "found": 2,
       "at": "2026-11-13T20:48:36.674Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Washington legislature candidate voter guide voter ID question Vote411 2024",
+        "search: Washington state legislator voter ID bill photo ID at polls testimony",
+        "search: Washington state Republican legislators SAVE Act proof of citizenship vote statement",
+        "search: Washington mail ballot ID number driver's license signature verification legislator bill",
+        "search: Washington Secretary of State candidate Q&A voter ID Hobbs Whitaker",
+        "search: Jim Walsh voter ID bill Washington House Republican",
+        "search: Washington State Standard voter ID proof of citizenship legislators 2025",
+        "search: Washington senator newsletter election integrity voter ID Republican caucus",
+        "search: Washington legislative candidate questionnaire election security voter identification Spokesman-Review",
+        "search: Washington legislative district debate voter ID candidates",
+        "search: Washington Democrats oppose voter ID SAVE America Act state senator statement",
+        "search: Washington initiative voter ID citizenship verification 2026 legislators Heywood",
+        "search: Washington House Democrats package bills voting rights election integrity 2026 Ferguson signs",
+        "search: voter ID Washington state representative Republican Dufault Dye Stokesbary Low Abbarno",
+        "search: Washington state senators Republicans Braun Fortunato McCune citizenship verification",
+        "search: Washington State Legislature hearing HB 1585 SB 5409 voter citizenship bill testimony",
+        "search: housedemocrats.wa.gov Ferguson signs election bills into law proof of citizenship",
+        "search: Washington legislators voter ID bill hearing senators quoted",
+        "search: Washington state SAVE Act proof of citizenship Washington legislators statement",
+        "search: Washington Senate State Government Elections Committee voter ID bill Republicans Braun Gildon Walsh",
+        "search: Washington mail ballot ID number driver's license signature bill legislature",
+        "search: Washington initiative voter ID Let's Go Washington Heywood legislature",
+        "search: Washington State Standard voter ID proof of citizenship lawmakers",
+        "search: Washington House State Government & Tribal Relations voter ID bill testimony",
+        "search: Washington Republicans introduce photo ID to vote bill 2025 press release",
+        "search: Trump executive order proof of citizenship Washington vote-by-mail lawmakers react",
+        "search: Washington legislature floor debate voter ID amendment senate journal",
+        "search: Washington Senate Republicans voter ID SB Short Wagoner Holy MacEwen",
+        "search: Washington Democrats oppose SAVE America Act Washington lawmakers",
+        "search: Washington HB 1585 proof of citizenship Rep. Marshall hearing",
+        "search: Washington Initiative IL26-126 proof of citizenship Walsh legislature",
+        "search: Washington Republican lawmakers voter ID Walsh bill introduced House",
+        "search: Spokesman-Review SAVE America Act Washington Republican lawmakers",
+        "search: Washington state legislators voter ID bill Republican senator statement",
+        "search: Washington House Republicans voter ID proof of citizenship press release",
+        "search: SAVE Act Washington state lawmakers letter Congress vote by mail",
+        "search: Washington Senate Republicans voter ID mail ballots driver's license number signature op-ed",
+        "search: Washington secretary of state Hobbs Republican legislators photo ID ballot initiative voter ID",
+        "search: Jeff Wilson OR Drew Stokesbary OR Jim Walsh voter ID Washington",
+        "search: Washington Democrats legislators oppose SAVE America Act statement",
+        "search: Washington legislature hearing voter ID bill testimony State Government Elections committee",
+        "search: Washington Republican caucus newsletter election integrity voter ID Schoesler Braun Short",
+        "search: Washington state Trump executive order elections proof of citizenship lawsuit legislators",
+        "search: Washington voter ID 2026 session bill Abbarno Dufault Low Dye Orcutt",
+        "search: Washington legislators voter ID Spokane Yakima Tri-Cities lawmaker says ID to vote",
+        "search: Dufault amendment voting rights act voters don't have to show ID Center Square",
+        "search: Washington legislator op-ed voter ID or proof of citizenship 2025",
+        "search: Washington Senate bill voter registration citizenship verification Republican amendment floor debate 2026",
+        "search: Sharlett Mena Riccelli Hobbs no gaps voting system SAVE Act response",
+        "search: Walsh initiative IL26-126 signatures Republican legislators quoted",
+        "search: Washington House passes election bills floor debate Republicans voter ID Stokesbary Couture Ybarra Schmick"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

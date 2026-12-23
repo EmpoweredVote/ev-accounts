@@ -961,6 +961,28 @@
           "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
         }
       }
+    },
+    {
+      "id": "30ae08b5831a525a910ebcbf91b3a8906e7c6d121d058f8c113d8cbe6570a8fc",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2023RS/bills/hb/hb1216f.pdf",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1216-2023",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 1216 (2023). Voters at the polls must show a government photo ID and sign to match it. A voter without it gets a provisional ballot, and the bill does not say that ballot goes uncounted unless ID is shown later. The bill says: \"PRESENT A CURRENT GOVERNMENT–ISSUED PHOTO IDENTIFICATION THAT INCLUDES A SIGNATURE ... THE ELECTION JUDGE SHALL REFER A VOTER FOR PROVISIONAL BALLOT VOTING\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

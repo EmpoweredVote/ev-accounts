@@ -1984,6 +1984,26 @@
         "fetched_at": "2026-12-23T08:23:22.270Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "52f283a1ab0dd35e87d307bee65b6bf938b16b35b956c8777c193059dca65a7a",
+      "kind": "own-words",
+      "url": "https://nevadaappeal.com/news/2007/mar/29/panel-votes-for-id-requirement-at-polling-place",
+      "date": "2007-03-29",
+      "date_precision": "day",
+      "passage": "In some ways 'Voter ID' does nothing more than disenfranchise eligible voters",
+      "note": "Spoke and voted in a Nevada Senate committee in March 2007 against a bill to require photo ID at the polls. Their words: \"In some ways 'Voter ID' does nothing more than disenfranchise eligible voters\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2048,6 +2068,30 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.270Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Steven Horsford \"voter ID\" OR \"photo ID\"",
+        "search: Steven Horsford \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Steven Horsford voter ID would support instead sworn statement utility bill interview",
+        "https://susielee.house.gov/media/in-the-news/kolo-horsford-lee-vote-against-save-act",
+        "https://nevadaappeal.com/news/2007/mar/29/panel-votes-for-id-requirement-at-polling-place",
+        "https://thenevadaglobe.com/?p=98090",
+        "https://ontheissues.org/house/Steven_Horsford_Government_Reform.htm",
+        "https://horsford.house.gov/media/press-releases/congressman-steven-horsford-votes-to-defend-voting-rights",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://thenevadaindependent.com/article/indy-dc-download-the-house-passed-sweeping-election-reform-legislation-sparking-2020-political-saber-rattling"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

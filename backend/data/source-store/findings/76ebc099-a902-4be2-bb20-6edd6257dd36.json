@@ -1,0 +1,67 @@
+{
+  "politician_id": "76ebc099-a902-4be2-bb20-6edd6257dd36",
+  "findings": [
+    {
+      "id": "6fa2d2f908716af0dec9d3ccdffa4868b8a1d9bc85853b989f3cd21895d06563",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB5669/id/741849",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5669-2018",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (64-45).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "edaff24decfce54e306b9e04b304137352e047005a82f8ca1449d5ca81546367",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/SB0303/id/1110086",
+      "date": "2021-10-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-303-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (56-51).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Wayne County Michigan \"proof of citizenship\" OR \"SAVE Act\" OR \"voter ID\" commission clerk Garrett Evans",
+        "search: Wayne County Commission resolution oppose proof of citizenship \"Michigan SAVE Act\" commissioners vote Kinloch Baydoun"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

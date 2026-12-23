@@ -13636,6 +13636,23 @@ def two_chambers_finds_a_namesakes_vote_and_not_a_real_move(t):
 
 
 @check
+def two_chambers_against_the_store_finds_a_motion_taken_for_the_final_vote(t):
+    """2026-12-23: a motion of the same day was read as the final vote on an Arizona measure, and four explanations gave the wrong side.
+    The store already held the final vote. Two bills, two days or two people are no contradiction."""
+    v = lambda act, bill='AZ-HCR-1-2026', d='2026-06-12', motion='recorded vote': {'id': act * 4, 'act': act, 'date': d, 'instrument_id': bill, 'note': 'Voted.', 'motion': motion}
+    def go(new, filed, who='p'):
+        for n, w, xs in (('new', 'p', new), ('filed', who, filed)):
+            shutil.rmtree(f'{t}/{n}', ignore_errors=True); os.makedirs(f'{t}/{n}'); open(f'{t}/{n}/{w}.json', 'w').write(json.dumps({'findings': xs}))
+        r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'two_chambers.py'), '--findings', f'{t}/new', '--against', f'{t}/filed'], capture_output=True, text=True); return r.returncode, r.stdout + r.stderr
+    c, o = go([v('yea')], [v('nay', motion='Third Reading')]); assert c == 1 and 'OPPOSITE p AZ-HCR-1-2026 2026-06-12' in o and 'Third Reading' in o, o
+    c, o = go([v('yea')], [v('yea')]); assert c == 0 and '1 votes compared' in o, o
+    for filed in ([v('nay', bill='AZ-HCR-2-2026')], [v('nay', d='2026-06-13')], [v('sponsor')]): c, o = go([v('yea')], filed); assert c == 0 and '0 votes compared' in o, o
+    c, o = go([v('yea')], [v('nay')], who='q'); assert c == 0, o
+    # both votes of the day are on file: the store knows of the motion too, so the new one is not a contradiction
+    c, o = go([v('yea')], [v('nay'), v('yea')]); assert c == 0, o
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)

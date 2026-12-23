@@ -700,6 +700,28 @@
         "fetched_at": "2026-12-23T16:16:35.624Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0d1108707d5f8d408d23e3e9ae07cc3b40d622824d3dd6b362aab2b53b4461bc",
+      "kind": "record",
+      "url": "https://legiscan.com/AZ/rollcall/HB2492/id/1175320",
+      "date": "2022-03-23",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2492-2022",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Arizona House Bill 2492 on March 23, 2022. The bill requires proof of citizenship to register, and officials must reject a state application that comes without it. People who use the federal form without proof face a records check and limits on how and in which elections they can vote. The bill says: \"any application for registration shall be accompanied by satisfactory evidence of citizenship as prescribed in section 16-166, subsection F, and the county recorder or other officer in charge of elections shall reject any application for registration that is not accompanied by satisfact",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

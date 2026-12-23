@@ -1908,6 +1908,26 @@
         "fetched_at": "2026-12-23T03:26:29.084Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0d2096370b939487f649c466bcefd6beb30a0691ead19cbc4e607095849b4873",
+      "kind": "own-words",
+      "url": "https://www.bennet.senate.gov/2011/06/29/press-releases-id-b032ca02-6ad9-825f-588f-32a07b369b70",
+      "date": "2011-06-29",
+      "date_precision": "day",
+      "passage": "These measures have the potential to block millions of eligible American voters without addressing any problem commensurate with this kind of restriction on voting rights",
+      "note": "Signed a June 2011 letter from U.S. senators asking the Justice Department to review new state laws that require photo ID to vote. The letter says: \"These measures have the potential to block millions of eligible American voters without addressing any problem commensurate with this kind of restriction on voting rights\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1952,6 +1972,31 @@
       "found": 5,
       "at": "2026-12-23T03:26:29.084Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Ron Wyden\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Ron Wyden\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Ron Wyden\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://www.opb.org/article/2026/03/14/read-wyden-warn-voter-suppression/",
+        "https://www.wyden.senate.gov/news/press-releases/wyden-sounds-alarm-on-harmful-impacts-of-save-act-trumps-anti-voter-executive-order-in-native-communities",
+        "https://www.yahoo.com/news/articles/particularly-horrendous-truly-god-awful-141500196.html",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-17/html/CREC-2026-03-17-pt1-PgS1066-5.htm",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+        "https://www.merkley.senate.gov/?p=24576",
+        "https://www.wyden.senate.gov/news/press-releases/wyden-reintroduces-bill-to-allow-all-americans-to-vote-at-home",
+        "https://www.merkley.senate.gov/?p=21959"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

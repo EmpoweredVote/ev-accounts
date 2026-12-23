@@ -171,6 +171,28 @@
         "fetched_at": "2026-12-22T22:53:08.508Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "060fe24d036c7e873d10e74e1500659d926d079030f451d611d9fde80ebd489b",
+      "kind": "record",
+      "url": "https://legiscan.com/VA/rollcall/HB972/id/1635626",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-972-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (62-35).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -245,6 +267,81 @@
       "found": 1,
       "at": "2026-12-22T22:53:08.508Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Virginia League of Women Voters candidate questionnaire voter ID House of Delegates 2025",
+        "search: Virginia delegate candidate voter ID photo ID polls says interview 2025 election",
+        "search: Virginia General Assembly Republicans voter ID bill 2026 delegate statement",
+        "search: Virginia legislators SAVE Act proof of citizenship statement Democrats Republicans General Assembly",
+        "search: Virginia Mercury voter ID bill committee Senate Privileges and Elections 2026",
+        "search: Virginia Public Media voter guide candidates House of Delegates election integrity voter ID",
+        "search: Virginia state senate candidate debate voter ID 2023 election integrity",
+        "search: Wren Williams delegate voter ID election integrity",
+        "search: Tara Durant OR Timmy French OR Luther Cifers senator voter ID",
+        "search: Virginia Democrats delegate op-ed voter ID suppression proof of citizenship SAVE America Act",
+        "search: Virginia Beacon OR Cardinal News candidate Q&A voter ID House of Delegates 2025",
+        "search: Virginia Republican Caucus voter ID photo identification Delegate Phillip Scott OR Chris Runion OR Delores Oates",
+        "search: ivoterguide Virginia House of Delegates 2025 candidate photo ID questionnaire",
+        "search: Virginia House Privileges and Elections subcommittee photo ID bill delegate patron 2026 affirmation statement in lieu of identification",
+        "search: Karen Keys-Gamarra candidate questionnaire voter ID",
+        "search: Virginia Senate Republicans SB544 photo ID free voter ID cards senator floor speech 2026 Peake",
+        "search: Virginia redistricting referendum 2026 delegate statement voter ID mail ballot ID number",
+        "search: WHRO 2025 House of Delegates candidate responses voter ID election security Hampton Roads",
+        "search: Delegate Wren Williams OR Tammy Mulchi OR Tim Griffin Republican caucus election integrity voter ID Virginia 2026 session",
+        "search: Virginia delegates newsletter voter ID Richmond roundup 2026",
+        "search: Virginia General Assembly voter ID bill delegates debate 2026 House floor photo ID",
+        "search: Virginia Senate voter ID bill committee vote senators quoted Elections Privileges",
+        "search: Virginia Mercury voter ID bill Republicans Democrats Wren Williams Tara Durant",
+        "search: Virginia proof of citizenship voter registration bill General Assembly delegate said",
+        "search: Virginia SAVE Act Virginia legislators react Democrats Republicans General Assembly",
+        "search: Virginia absentee ballot ID number bill House Privileges and Elections subcommittee testimony",
+        "search: Virginia constitutional amendment voting rights 2026 voter ID Republicans amendment photo ID delegate",
+        "search: Virginia Public Access Project OR Cardinal News voter ID bill killed subcommittee delegates",
+        "search: Virginia voters without ID sign statement affirmation bill Youngkin Spanberger voter ID",
+        "search: lis.virginia.gov voter identification HB 2026 session photo identification polling place",
+        "search: Virginia Republican caucus press release voter ID election integrity bills delegates senators",
+        "search: Virginia Scope OR Richmond Times-Dispatch voter ID bill senators voter ID Virginia 2025 2026",
+        "search: Virginia Senate Privileges and Elections SB 544 photo ID January 2026 senator said",
+        "search: Subcommittee rejects proposed photo ID overhaul after public opposition Virginia Griffin",
+        "search: Virginia delegate statement SAVE America Act citizenship voter registration",
+        "search: Virginia Mercury January 2026 voting access bills Democrats block GOP early voting limits photo ID",
+        "search: Virginia 2026 session HB 1213 SB 526 Social Security last four digits affirmation statement Republican sponsor",
+        "search: Virginia Republican delegates senators voter ID bill statement 2026 General Assembly",
+        "search: Virginia Senate Democrats photo ID voting press release Bennett-Parker OR Rouse OR Pekarsky",
+        "search: Virginia House Republican Caucus voter ID press release Wren Williams OR Durant OR French",
+        "search: SAVE Act proof of citizenship Virginia state legislators letter oppose OR support",
+        "search: Virginia affidavit instead of photo ID voters bill 2026 delegate quoted",
+        "search: Virginia Mercury voter ID bill Democrats Republicans delegate said photo ID",
+        "search: Virginia legislator op-ed voter ID election integrity citizenship verification",
+        "search: Virginia mail ballot ID number driver's license last four social security bill delegate",
+        "search: Virginia Senate Republican Caucus voter ID Diggs OR Craig OR Cifers OR Downey",
+        "search: Virginia Democrats voting rights act photo ID delegate newsletter Hernandez OR Srinivasan OR Jones",
+        "search: Virginia redistricting referendum voter ID Republicans statement Walker OR Runion OR Oates",
+        "search: Virginia Senate vote voter ID repeal 2025 2026 subcommittee quoted senator",
+        "search: House GOP pushes strict proof of citizenship requirement Virginia 2026 delegate",
+        "search: Virginia lawmakers assert state elections are safe and secure July 2026",
+        "search: Virginia voter ID constitutional amendment OR bill 2027 session prefile",
+        "search: Virginia Spanberger veto OR sign election bills voter ID Republicans react",
+        "search: Delegate Wren Williams voter ID OR citizenship voting bill",
+        "search: Virginia Freedom Caucus proof of citizenship voter registration 2026 Hackworth OR Durant OR Cifers",
+        "search: Virginia Senate Privileges and Elections 2026 photo ID bill Republican senator quoted",
+        "search: Durant OR Hackworth OR Cifers Virginia senator voter ID proof of citizenship 2026",
+        "search: Virginia House Privileges and Elections January 2026 photo ID bill delegate said committee vote",
+        "search: Virginia delegate newsletter election integrity voter ID Anderson OR Ballard OR Cherry OR Wachsmann OR Zehr",
+        "search: Virginia Republican caucus statement SAVE America Act state legislators letter",
+        "https://www.whro.org/2026-03-04/valley-republicans-hold-virtual-town-hall-opposing-redistricting"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

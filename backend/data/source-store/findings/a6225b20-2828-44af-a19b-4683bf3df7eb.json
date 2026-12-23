@@ -87,7 +87,73 @@
           "sha256": "d4763d3c5c7652511df3c1503696d76f4026267e7dd305c8de16b8ca847aae55"
         }
       }
+    },
+    {
+      "id": "19c43b9d9c9c3f8f4d31cecf0ade45ec00c737fab2844abe74de7074940d1fe2",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0313.html",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-313-2022",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (56-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d617d723ad117668cdc27b5519582a6b34d5445368ec583296861068d1e9a2be",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0036.html",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-36-2020",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (73-0). Nearly every member voted Yes.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Provo Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council OR mayor"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

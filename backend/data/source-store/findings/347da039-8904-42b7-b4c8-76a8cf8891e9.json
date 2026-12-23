@@ -1,0 +1,46 @@
+{
+  "politician_id": "347da039-8904-42b7-b4c8-76a8cf8891e9",
+  "findings": [
+    {
+      "id": "2f1530d8d121c0fe0d1622890ab034689d5c1f386bcc28e70dfaadef47a71b52",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/california-bill-blocking-local-voter-id-laws-passes-senate-5658620",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "It’s a government ID that we all use for everything else we do every day, all day long",
+      "note": "Defends voter ID; no photo or hold rule stated",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Orange County California supervisors voter ID OR proof of citizenship OR SAVE Act Barnes Spitzer Wagner Janet Nguyen Foley",
+        "search: Orange County supervisors Wagner OR Foley OR Chaffee OR Sarmiento voter ID vote board of supervisors",
+        "https://bos3.oc.gov/pr-bos-investigate-on-voter-rolls",
+        "https://m.washingtontimes.com/news/2025/sep/24/california-county-decides-time-remove-pets-voter-rolls/",
+        "https://m.washingtontimes.com/news/2025/sep/24/california-county-cross-check-voter-rolls-pet-license-databases/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

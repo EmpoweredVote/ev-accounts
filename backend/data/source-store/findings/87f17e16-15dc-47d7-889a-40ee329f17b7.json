@@ -1024,6 +1024,27 @@
         "fetched_at": "2026-12-23T13:48:20.056Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a83884b740d8c80afdfdb1c6282202d39606784bfacc83348f6ef0302a7f9b71",
+      "kind": "own-words",
+      "url": "https://lynnwoodtimes.com/?p=51260",
+      "date": "2026-05-10",
+      "date_precision": "day",
+      "passage": "All it does is cost Americans the ability to access the ballot box",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Opposes SAVE Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1073,6 +1094,31 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.056Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Steve Hobbs\" Secretary of State \"voter ID\" OR \"photo ID\"",
+        "search: \"Steve Hobbs\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement",
+        "search: \"Steve Hobbs\" Washington voter ID sworn statement utility bill interview",
+        "https://sos.wa.gov/node/13727",
+        "https://www.knkx.org/government/2026-03-26/washington-secretary-of-state-opposes-republican-bill-to-overhaul-voting",
+        "https://www.spokesman.com/stories/2026/mar/19/save-act-would-cost-wa-millions-to-run-elections-s",
+        "https://lynnwoodtimes.com/2026/02/11/hobbs-save-america-act",
+        "https://www.fox13seattle.com/news/wa-save-america-act-impacts-voters",
+        "https://www.sos.wa.gov/node/13706",
+        "https://www.peninsuladailynews.com/?p=263122",
+        "https://www.cantwell.senate.gov/download/02242026-senate-dems-presser_transcript&download=1"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

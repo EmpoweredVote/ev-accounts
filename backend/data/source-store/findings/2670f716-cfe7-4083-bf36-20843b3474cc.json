@@ -44,6 +44,28 @@
         "fetched_at": "2026-10-27T18:34:42.789Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5f0629e8b19b5fa79c977300c060bbe46e22e54294e921dd14ba7eed4603372d",
+      "kind": "own-words",
+      "url": "https://barbregnitzforcongress.com/#:~:text=Ensure%20100%25%20election%20integrity%20through%20transparency%2C%20accountability",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Ensure 100% election integrity through transparency, accountability, and secure voting procedures. Support same-day, in-person voting using verifiable, watermarked paper ballots. Limit mail-in ballots to rare, verified exceptions to protect against fraud and maintain confidence in election results.",
+      "note": "Three bullet points under the heading \"Make Americans' Votes Count Again\" on her campaign issues list. The page is undated; the date is the year of the 2026 campaign. Ballotpedia reproduces the same text. Says nothing about ID at the polls or proof of citizenship.",
+      "subjects": [
+        "election integrity",
+        "mail-in ballot limits",
+        "in-person voting with paper ballots"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector-rerun",
+        "fetched_at": "2026-10-27T18:34:42.789Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -96,6 +118,21 @@
       "found": 1,
       "at": "2026-10-27T18:34:42.789Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Porter County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commission sheriff"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

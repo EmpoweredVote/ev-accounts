@@ -286,6 +286,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "986eb8500cfd2f743f364eb1640ad7cdaff7e6b7d8a032879a0f93c73929c034",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2023/05/04/nevada-democrats-dismiss-voter-id-unconstitutional-despite-majority-voters-supporting-it",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "this attorney general will not abide by an unconstitutional act like voter ID here in this state",
+      "note": "As Nevada attorney general, rejected voter ID in May 2023. Their words: \"this attorney general will not abide by an unconstitutional act like voter ID here in this state\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -317,6 +337,31 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.050Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Aaron Ford Nevada \"voter ID\" OR \"photo ID\"",
+        "search: Aaron Ford Nevada \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: Aaron Ford Nevada voter ID would support sworn statement utility bill interview questionnaire",
+        "https://ag.nv.gov/News/PR/2025/Attorney_General_Ford_Opposes_Bill_That_Would_Create_Substantial_Barriers_to_Voting",
+        "https://ag.nv.gov/News/PR/2025/Attorney_General_Aaron_Ford,_SoS_Francisco_Aguilar_Announce_Multistate_Lawsuit_Against_Trump_Administration_Over_Executive_Overreach_in_Elections/",
+        "https://ag.nv.gov/News/PR/2026/Attorney_General_Ford_and_Secretary_of_State_Aguilar%C2%A0Secure_Major_Victory_Against_Unlawful_Federal_Election_Order/",
+        "https://lasvegassun.com/news/2025/may/05/nevada-ag-aaron-ford-joins-opposition-to-trumps-ti/",
+        "https://thenevadaglobe.com/articles/ag-ford-claims-voter-id-unconstitutional/amp",
+        "https://www.breitbart.com/politics/2023/05/04/nevada-democrats-dismiss-voter-id-unconstitutional-despite-majority-voters-supporting-it",
+        "https://www.prismnews.com/local/nye-nv/nye-county-warns-save-acts-proof-of-citizenship-rule-could-confuse-rural-voters",
+        "https://thenevadaindependent.com/article/voted-id-passed-in-nevada-what-other-election-changes-might-be-in-store-ahead-of-the-legislature"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

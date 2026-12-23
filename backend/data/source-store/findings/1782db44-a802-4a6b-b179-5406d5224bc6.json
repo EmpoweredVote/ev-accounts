@@ -78,7 +78,67 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "32322c7eb75db815577ccf804ed5205afdf936e55d8155c66fad8b08bc64e985",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0124/",
+      "date": "2023-02-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-124-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (59-11).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "88642afda82f36fa4c787c1347dd849a62a17e50adbfc0db8376da4af4074fe3",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0137/",
+      "date": "2023-03-21",
+      "date_precision": "day",
+      "instrument_id": "ID-H-137-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (33-36).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Boise Idaho voter ID OR proof of citizenship OR SAVE Act city council OR mayor McLean"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

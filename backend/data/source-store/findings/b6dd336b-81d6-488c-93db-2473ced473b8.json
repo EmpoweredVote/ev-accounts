@@ -689,6 +689,28 @@
         "fetched_at": "2026-12-23T16:16:35.630Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2ad6bda1eee85530c14a60a3679f5c99ca0391072272a89b14e2de8fcc6f723f",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/rollcall/HJR94/id/1167340",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-94-2022",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Missouri House Bill 1878 on March 10, 2022. The bill requires photo ID to vote. A voter who has none may sign a sworn statement on a provisional ballot envelope, and that ballot can count if the signature matches the one on file, even if no ID is ever shown. The bill says: \"by presenting a form of personal photo identification to election officials ... No person shall be entitled to receive a provisional ballot until such person has completed a provisional ballot affidavit on the provisional ballot envelope. ... The election authority verifies the identity of the individual by compar",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -485,6 +485,26 @@
         "fetched_at": "2026-12-23T13:48:20.051Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "53b2047f9b632738ea5ee3e27185e770286671d88f24e712938de6c2757254b6",
+      "kind": "own-words",
+      "url": "https://wtop.com/national/2026/06/dewine-vetoes-bill-requiring-photo-id-for-mail-voting-in-ohio/",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Photo ID is a common sense, commonplace requirement in everyday life and the most trustworthy means of ensuring that a person is who they say they are",
+      "note": "Backed Ohio House Bill 472 in July 2026, after the governor vetoed it. The bill requires photo ID from people who vote by mail as well as in person. Their words: \"Photo ID is a common sense, commonplace requirement in everyday life and the most trustworthy means of ensuring that a person is who they say they are\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -519,6 +539,29 @@
       "found": 1,
       "at": "2026-12-23T13:48:20.051Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Robert Sprague\" Ohio Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\"",
+        "https://www.spragueforohio.com/election-security",
+        "https://www.dailysignal.com/2026/08/03/ohio-secretary-of-state-priorities/",
+        "https://www.wcpo.com/news/state/state-ohio/ohio-sec-of-state-candidates-split-on-mail-in-voter-id-bill-dewine-is-considering-a-veto-on",
+        "https://www.news5cleveland.com/news/politics/ohio-politics/ohio-sec-of-state-candidates-split-on-mail-in-voter-id-bill-dewine-considering-veto-on",
+        "https://www.newsfromthestates.com/article/ohio-treasurer-looking-play-musical-chairs-statewide-office-spreads-false-election-hysteria",
+        "https://thenerdstash.com/quit-trying-to-fix-a-problem-that-doesnt-exist-ohio-candidate-robert-spragues-citizenship-verification-pledge-divides-voters/",
+        "https://www.hometownstations.com/news/sprague-discusses-2026-secretary-of-state-bid-during-lima-visit/article_5eb1ed7d-b25b-4826-8fdd-598eaa8e3f19.html",
+        "https://dailysignal.com/2026/09/01/voter-registration-ohio-midterms"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

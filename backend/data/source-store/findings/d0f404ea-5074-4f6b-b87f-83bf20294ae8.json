@@ -22,6 +22,28 @@
         "fetched_at": "2026-12-23T08:23:22.274Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2e1b8f9f919b22235e8ea2f53bdaf7cec20f8025483f5df2e20db5222bb9fb4c",
+      "kind": "record",
+      "url": "https://legiscan.com/WI/rollcall/SB204/id/1095442",
+      "date": "2021-06-09",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-204-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (18-14).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -37,6 +59,23 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.274Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Dane County Wisconsin \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" board OR Melissa Agard OR Scott McDonell OR sheriff",
+        "search: Dane County Board resolution suspend voter ID 2017 supervisors vote",
+        "https://countyofdane.com/PressDetail/8885"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -2746,6 +2746,50 @@
         "fetched_at": "2026-12-23T08:23:22.254Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "81b0ca089de0d065592ff226daeea2b29d7e280ed215279896cc66114185306e",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1059/2021",
+      "date": "2021-02-15",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1059-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. House Bill 1059 (2021). In any state that asks for ID, voters in federal elections could sign a sworn statement instead of showing any document, and would get a regular ballot. The bill does not itself require photo ID. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury, attesting to the individual’s identification\". Joined as a sponsor of U.S. House Bill 1748 (2013).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cff91ea986fd9b6f949b732e21b394cbdbaf7744f626057c785ab59d140d1d1d",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1748/2013",
+      "date": "2013-04-25",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1748-2013",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. House Bill 1059 (2021). In any state that asks for ID, voters in federal elections could sign a sworn statement instead of showing any document, and would get a regular ballot. The bill does not itself require photo ID. The bill says: \"the State shall permit the individual to meet the requirement ... by presenting the appropriate State or local election official with a sworn written statement, signed by the individual under penalty of perjury, attesting to the individual’s identification\". Joined as a sponsor of U.S. House Bill 1748 (2013).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

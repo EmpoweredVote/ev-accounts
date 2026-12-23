@@ -955,6 +955,28 @@
           "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
         }
       }
+    },
+    {
+      "id": "63fd4f17e067d29916e1e802796d5bb1efa6957df9aba0d6ba0f68409d4db34d",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/SB0010/id/1480028",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-10-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Indiana Senate Bill 10 on February 4, 2025. The bill reprints what counts as proof of identification, keeps the rule that it must show a photograph, and takes school-issued cards off the list. It does not say what happens to a voter who has no photo ID. It asks for citizenship papers only from voters whom a records check flags. The bill says: \"The document shows a photograph of the individual to whom the document was issued ... The term does not include a document issued by an educational institution.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

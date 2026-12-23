@@ -2520,6 +2520,28 @@
         "fetched_at": "2026-12-23T08:23:22.255Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "56c8cbab90e7265a5ac5cc7ee5e399d5d322a29029f81be00bfc39b089c5d71a",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB2854/2017",
+      "date": "2017-06-08",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2854-2017",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of U.S. House Bill 2854 (2017). In any state that asks for ID, voters could give a sworn written statement of who they are instead, and then vote a regular ballot. The bill accepts other proof and does not itself require photo ID. The bill says: \"the State shall permit the individual to meet the requirement ... with a sworn written statement, signed by the individual under penalty of perjury\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

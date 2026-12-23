@@ -211,6 +211,26 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "18aa9cf54ab7f5bdd9ffaf3bd0e09060a88f1ca581ba3a2eb2a81779d7e1bc39",
+      "kind": "own-words",
+      "url": "https://www.nbcmiami.com/news/local/lawsuits-filed-as-desantis-signs-elections-bill/3789654/",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "passage": "This bill protects and expands integrity in our voter registration process by requiring the verification of U.S. citizenship when you're doing your voter registration",
+      "note": "As governor, signed Florida House Bill 991 on April 1, 2026, and praised its citizenship rule. New voters whose citizenship is not in state records must show papers such as a passport or birth certificate. Their words: \"This bill protects and expands integrity in our voter registration process by requiring the verification of U.S. citizenship when you're doing your voter registration\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -229,6 +249,31 @@
       "found": 5,
       "at": "2026-12-23T13:48:20.040Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Ron DeSantis \"voter ID\" OR \"photo ID\"",
+        "search: Ron DeSantis \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: Ron DeSantis voter ID would support sworn statement utility bill interview",
+        "https://www.wlrn.org/light/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://www.aol.com/articles/senate-weighs-trump-backed-save-195036411.html",
+        "https://www.denvergazette.com/?p=545781",
+        "https://www.aol.com/news/florida-gov-desantis-signs-landmark-210003926.html",
+        "https://www.news4jax.com/news/local/2026/03/13/gov-desantis-holds-news-conference-in-jacksonville/",
+        "https://flgov.com/2022/04/25/governor-ron-desantis-signs-bill-to-strengthen-floridas-election-integrity",
+        "https://www.dailywire.com/news/desantis-democrats-oppose-voter-id-because-they-want-there-to-be-illegal-votes",
+        "https://www.washingtontimes.com/news/2021/may/6/florida-gov-desantis-signs-new-election-law-restri"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

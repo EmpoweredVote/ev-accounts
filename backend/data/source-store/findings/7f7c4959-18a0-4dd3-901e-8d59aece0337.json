@@ -847,6 +847,27 @@
           "sha256": "af54ba0d6638ceee7a210128ad4b715b58d43f37c19b356f8f95a01367a9caaf"
         }
       }
+    },
+    {
+      "id": "7fc510f6d5dd4ccd5b8daed807599d839ff8c427b1d14d8d065840d5737678c5",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/41379",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "It does nothing to protect our elections. Rather, it undermines our democracy by creating more barriers to voting",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Named co-chair in joint statement against the SAVE Act",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -872,6 +893,89 @@
       "found": 5,
       "at": "2026-12-03T23:41:32.369Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Minnesota candidate questionnaire voter ID photo ID League of Women Voters Vote411 legislature",
+        "search: Minnesota legislators voter ID constitutional amendment statement Democrats DFL photo ID",
+        "search: Minnesota SAVE Act proof of citizenship state senator representative statement",
+        "search: Minnesota Reformer voter ID bill hearing House Elections Committee Zack Stephenson",
+        "search: Minnesota Senate Elections Committee Mary Kunesh Ron Latz voter ID absentee ID number",
+        "search: MPR News Minnesota candidates debate voter ID 2024 legislature",
+        "search: Minnesota Star Tribune candidate questionnaire voter ID state House 2024",
+        "search: Minnesota DFL legislator newsletter voter ID elections bill proof of citizenship",
+        "search: Minnesota House Democrats press release elections bill voting ID same-day registration proof of residence",
+        "search: Minnesota SAVE America Act Minnesota legislators letter Secretary of State Simon",
+        "search: Minnesota 2022 voter guide candidates photo ID question state senate House answers",
+        "search: Minnesota Republicans voter ID bill 2025 House floor debate DFL response",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE America Act Minnesota",
+        "search: Minnesota DFL Senate Elections Committee letter congressional delegation S. 1383 H.R. 7296 vote no",
+        "search: Mike Freiberg Kansas proof of citizenship Minnesota SAVE Minnesota Act HF 5045",
+        "search: Minnesota Senate Republicans SAVE Act letter Thune signers state senators representatives",
+        "search: Minnesota Session Daily elections bill absentee ballot ID number driver's license number amendment DFL representative said",
+        "search: Minnesota Star Tribune critics see new hurdles to voting SAVE Act married women legislators",
+        "search: Minnesota photo ID constitutional amendment 2012 legislators quoted voter ID",
+        "search: Minnesota House DFL SAVE Act proof of citizenship legislators say",
+        "search: Minnesota Legislature voter ID bill 2025 hearing House Elections Committee testimony",
+        "search: Minnesota Senate floor debate voter ID bill Democrats Republicans Kiffmeyer Latz",
+        "search: Minnesota absentee ballot ID number bill legislators Simon Stephenson Mohamed",
+        "search: Minnesota 2011 voter ID bill Dayton veto Democrats Senate vote Marty Latz Dibble",
+        "search: Minnesota Reformer voter ID proof of citizenship Minnesota lawmakers",
+        "search: Minnesota Star Tribune SAVE America Act Minnesota election law DFL lawmakers voter registration citizenship",
+        "search: Minnesota Senate Elections Committee voter ID bill Mohamed Hemmingsen-Jaeger Putnam",
+        "search: house.mn.gov session daily voter ID amendment photo ID elections bill",
+        "search: MinnPost voter ID Minnesota Legislature Democrats said Republican bill identification polling place",
+        "search: Minnesota Public Radio MPR News voter ID legislature 2024 2025 2026 proof of citizenship bill",
+        "search: Inclusive Democracy Caucus Boldon Frazier statement SAVE Act Minnesota",
+        "search: Minnesota lawmakers shelve voter ID and expanded access Freiberg Kiffmeyer Latz",
+        "search: Minnesota Senate 2021 voter ID vote 34-32 Democrats Senators said Newman Kiffmeyer Hoffman Dibble Marty",
+        "search: Minnesota House Elections Finance Government Operations committee absentee ballot voter verification bill stalls Session Daily",
+        "search: Minnesota DFL legislators voter ID constitutional amendment statement",
+        "search: Minnesota Senate DFL press release SAVE Act proof of citizenship voting",
+        "search: Minnesota state representative op-ed voter ID photo ID polls",
+        "search: Minnesota Secretary of State Simon legislators letter SAVE America Act",
+        "search: Minnesota House DFL caucus statement Trump executive order elections proof of citizenship",
+        "search: Minnesota legislature bill ID number absentee ballot driver's license number requirement hearing testimony",
+        "search: Minnesota Democrats lawsuit amicus brief proof of citizenship election order",
+        "search: Minnesota legislator newsletter voter ID vouching same-day registration",
+        "search: Sen. Mary Kunesh OR Sen. Ron Latz OR Sen. John Marty voter ID",
+        "search: Rep. Mike Freiberg OR Rep. Emma Greenman OR Rep. Zack Stephenson elections bill voter ID citizenship",
+        "search: Minnesota Reformer voter ID legislature 2025 2026 DFL lawmakers say",
+        "search: Minnesota legislators sign letter oppose SAVE Act Congress state lawmakers",
+        "search: Inclusive Democracy Caucus Boldon Frazier Greenman SAVE Act statement Minnesota",
+        "search: Minnesota DFL elections committee letter congressional delegation S. 1383 voter ID 2012 amendment",
+        "search: Minnesota Senate elections committee Democrats oppose voter ID amendment 2026 hearing",
+        "search: Minnesota House passes elections bill amendments voter ID citizenship Democrats rejected Session Daily",
+        "https://www.house.mn.gov/members/profile/news/15548/41379",
+        "https://www.house.mn.gov/members/profile/news/15548/41381",
+        "https://www.house.mn.gov/members/profile/news/15548/40457",
+        "https://www.house.mn.gov/members/profile/news/15552/40456",
+        "https://www.house.mn.gov/members/profile/news/15548/39836",
+        "https://www.house.mn.gov/members/profile/news/15548/41531",
+        "https://www.house.mn.gov/members/Profile/News/15548/41381",
+        "https://www.startribune.com/minnesota-critics-see-new-hurdles-to-voting-in-us-house-measure/601328822",
+        "https://www.cbsnews.com/minnesota/news/minnesota-save-act-steve-simon-tom-emmer",
+        "https://spokesman-recorder.com/2026/04/21/save-america-act-voter-suppression-black-minnesotans/",
+        "https://www.house.mn.gov/members/profile/news/15398/41208",
+        "https://www.house.mn.gov/members/profile/news/15548/40347",
+        "https://www.house.mn.gov/members/profile/news/15548/40840",
+        "https://www.house.mn.gov/members/Profile/News/15548/41176",
+        "https://www.house.mn.gov/members/profile/news/15552/41175",
+        "https://www.house.mn.gov/members/profile/news/15552/40831",
+        "https://www.house.mn.gov/members/Profile/News/15552/41533",
+        "https://www.house.mn.gov/members/Profile/News/15576/41417",
+        "https://www.house.mn.gov/Caucus/View/DFL/40820"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

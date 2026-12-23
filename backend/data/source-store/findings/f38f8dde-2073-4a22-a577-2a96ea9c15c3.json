@@ -1044,6 +1044,50 @@
         "fetched_at": "2026-12-22T20:45:54.913Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4e36c80454526d50b78e737d8e7655bc71254906d6a2dc067b655cd7f0d0895d",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S824&votesToView=all",
+      "date": "2018-12-06",
+      "date_precision": "day",
+      "instrument_id": "NC-S-824-2018",
+      "act": "yea",
+      "motion": "act",
+      "note": "Voted Yes on the final Senate vote (Motion 9 To Concur, 25-7).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b1727ec5d6f88a26695bdf79745fab6f74890bbcd6d406b57dd62ec15a9405fe",
+      "kind": "record",
+      "url": "http://www.ncleg.net/gascripts/BillLookUp/BillLookUp.pl?Session=2017&BillID=S824&votesToView=all",
+      "date": "2018-12-18",
+      "date_precision": "day",
+      "instrument_id": "NC-S-824-2018",
+      "act": "nay",
+      "motion": "act",
+      "note": "Voted No on overriding the governor's veto (Motion 11 Veto Override, 33-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1147,6 +1191,26 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.231Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Don Davis\" congressman \"voter ID\" OR \"photo ID\"",
+        "search: \"Don Davis\" congressman \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Don Davis\" congressman voter ID would support sworn statement OR utility bill OR interview OR questionnaire",
+        "https://www.newsweek.com/the-13-democrats-who-backed-voter-id-at-elections-12233445",
+        "https://dondavis.house.gov/about/votes-and-legislation",
+        "https://www.yahoo.com/news/four-democrats-join-republicans-pass-160238331.html"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

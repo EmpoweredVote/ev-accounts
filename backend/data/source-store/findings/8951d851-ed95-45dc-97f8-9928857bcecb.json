@@ -277,6 +277,26 @@
         "fetched_at": "2026-12-22T23:50:45.206Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b6b78210e2fc6cb05d75be847ce61e0520233a3452d00c583e77bb46e5357159",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/rfk-jr-railed-against-racially-rancid-voter-id-laws-resurfaced-writings-interviews",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "That means if you require a driver’s license, you’re getting rid of 20% of the Black voters in this country",
+      "note": "Spoke against laws that make voters show a driver's license, in an interview before the 2008 election. Their words: \"That means if you require a driver’s license, you’re getting rid of 20% of the Black voters in this country\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -387,6 +407,28 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.206Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Robert F. Kennedy\" HHS Secretary \"voter ID\" OR \"photo ID\"",
+        "search: \"Robert F. Kennedy Jr.\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement",
+        "search: \"Robert F. Kennedy Jr.\" voter ID support sworn statement OR utility bill interview",
+        "https://www.foxnews.com/politics/rfk-jr-railed-against-racially-rancid-voter-id-laws-resurfaced-writings-interviews",
+        "https://www.politifact.com/factchecks/2024/may/14/donald-trump/fact-check-rfk-jrs-positions-on-voter-id-the-nra-a",
+        "https://www.yahoo.com/news/fact-check-trump-claims-rfk-101128165.html",
+        "https://www.pbs.org/newshour/politics/debunking-some-of-rfk-jr-s-contradictory-statements",
+        "https://ballotpedia.org/Robert_F._Kennedy_Jr._presidential_campaign,_2024"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

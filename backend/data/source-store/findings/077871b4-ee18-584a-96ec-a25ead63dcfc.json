@@ -1,6 +1,27 @@
 {
   "politician_id": "077871b4-ee18-584a-96ec-a25ead63dcfc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1b690f8cd803a691a98c5481ea282487306b80ab32d4b10ed54b7e0a2cd11bbb",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/house-committee-tightens-rules-for-vote-by-mail-applications-backs-off-greater-restrictions",
+      "date": "2023-02-15",
+      "date_precision": "day",
+      "passage": "It is time to require that all voters provide proof of identification, whether they vote in person or by absentee mail",
+      "note": "As a county clerk, backed Indiana House Bill 1334 in February 2023, which asks for an ID number or a copy of an ID to vote by mail. Their words: \"It is time to require that all voters provide proof of identification, whether they vote in person or by absentee mail\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -23,6 +44,21 @@
       "found": 0,
       "at": "2026-12-23T16:47:37.018Z",
       "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: St. Joseph County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commissioner sheriff"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

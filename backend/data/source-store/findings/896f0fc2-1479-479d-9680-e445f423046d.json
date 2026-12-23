@@ -1,6 +1,27 @@
 {
   "politician_id": "896f0fc2-1479-479d-9680-e445f423046d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f57f779a53e2d4d27444987d053690ae15390f7931af8eeb4eae050841b18ed2",
+      "kind": "own-words",
+      "url": "https://ictnews.org/?p=120780",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "South Dakota is not the only state that requires a photo ID, there are 11",
+      "note": "Describes the law and its legal effect; no own view",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +49,21 @@
       "found": 0,
       "at": "2026-11-17T22:57:10.723Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Chris Nelson South Dakota Public Utilities Commissioner \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -2056,6 +2056,28 @@
           "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
         }
       }
+    },
+    {
+      "id": "d650885b34e4c0b4e75880e0d3669004909b2e4a5f0565f13a58210926064651",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2017RS/bills/hb/hb0539f.pdf",
+      "date": "2017-01-30",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-539-2017",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 539 (2017). New applicants must submit proof of citizenship, such as a birth certificate or passport, and are not registered to vote until they do. The bill says: \"THE APPLICANT MAY NOT BE REGISTERED UNTIL THE APPLICANT SUBMITS SATISFACTORY PROOF OF CITIZENSHIP.\"",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

@@ -591,6 +591,28 @@
         "fetched_at": "2026-12-23T22:05:03.392Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "94976a4a360db974ad7a41a66667e54fde82865de3fc10dfdab6a68c2a528d32",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/82nd2023/Bills/SB/SB230.pdf",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-230-2023",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Nevada Senate Bill 230 (2023). A person voting in person must show photo ID. Without it they get a provisional ballot, which is not counted unless they bring the ID by the Friday after election day. The bill says: \"Shows the name, signature and a recognizable photograph of the person to whom the document or identity card is issued ... proof of identity must be provided to the county or city clerk not later than 5 p.m. on the Friday following election day and that failure to do so will result in the provisional ballot not being counted\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

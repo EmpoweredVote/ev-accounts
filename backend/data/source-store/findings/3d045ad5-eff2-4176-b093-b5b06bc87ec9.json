@@ -110,6 +110,28 @@
         "fetched_at": "2026-11-04T14:14:55.220Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2ad6bda1eee85530c14a60a3679f5c99ca0391072272a89b14e2de8fcc6f723f",
+      "kind": "record",
+      "url": "https://legiscan.com/MO/rollcall/HJR94/id/1167340",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-94-2022",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Missouri HJR 94 on March 10, 2022. The amendment says voters must be required to show government-issued photo ID. It leaves any exception for people without ID to a later law, so it does not say their ballots go uncounted. The proposal says: \"shall be required by general law to identify himself or herself ... shall include valid government- issued photo identification\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

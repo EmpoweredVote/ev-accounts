@@ -122,6 +122,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "01106a35f088aa40c70374fd5cdf7e41420422762e38927444f36ec6764ef163",
+      "kind": "own-words",
+      "url": "https://www.wyomingpublicmedia.org/politics-government/2025-03-21/gordon-lets-proof-of-voter-residency-bill-become-law-without-his-signature",
+      "date": "2025-03-21",
+      "date_precision": "day",
+      "passage": "because it is laudable to continuously improve our standards for identification, I am thrilled that this legislation now gives the Secretary of State the authority he was trying to usurp",
+      "note": "Talks of residency, vagueness and authority; names no proof he wants",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -142,6 +162,31 @@
       "found": 5,
       "at": "2026-12-23T13:48:20.058Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mark Gordon\" Wyoming \"voter ID\" OR \"photo ID\"",
+        "search: \"Mark Gordon\" Wyoming \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Mark Gordon\" Wyoming voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://content.govdelivery.com/accounts/WYGOV/bulletins/3d8146f",
+        "https://www.wyomingpublicmedia.org/politics-government/2025-03-21/gordon-lets-proof-of-voter-residency-bill-become-law-without-his-signature",
+        "https://wyofile.com/governor-allows-proof-of-voter-residency-citizenship-requirement-to-become-law-without-signature/",
+        "https://www.foxnews.com/politics/wyoming-governor-signs-bill-requiring-voter-id-at-polls",
+        "https://cowboystatedaily.com/2021/04/07/legislators-celebrates-gordon-signing-voter-id-bill-into-law/",
+        "https://www.wyomingpublicmedia.org/politics-government/2024-04-15/gov-gordon-rejects-secretary-grays-proposed-voter-rules",
+        "https://www.yahoo.com/news/gordon-lets-far-reaching-election-015000371.html",
+        "https://thefederalist.com/2025/03/04/wyoming-gov-mark-gordon-refuses-to-say-if-hell-sign-a-bill-requiring-proof-of-citizenship-for-elections/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

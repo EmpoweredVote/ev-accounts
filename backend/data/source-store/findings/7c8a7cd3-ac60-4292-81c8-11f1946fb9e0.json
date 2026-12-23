@@ -92,6 +92,50 @@
           "sha256": "29c3c905eadc72bf48ca38dd1c01f5ea7582fa8733684688d6d5ce79a216b9db"
         }
       }
+    },
+    {
+      "id": "779e8c8b737657a08449b665774ad79b998dbe8eb9f4ee2120ce7c70e2b3f7ba",
+      "kind": "record",
+      "url": "https://legiscan.com/WI/rollcall/SJR2/id/1471408",
+      "date": "2025-01-14",
+      "date_precision": "day",
+      "instrument_id": "WI-SJR-2-2025",
+      "act": "yea",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Wisconsin SJR 2 on January 14, 2025. The amendment says no one may cast a ballot without showing photo ID, and a provisional ballot is not counted until the voter shows photo ID later. It gives no sworn statement as another way to vote. The proposal says: \"No qualified elector may cast a ballot in any election unless the elector presents valid photographic identification ... A provisional ballot may not be counted unless the elector presents valid photographic identification at a later time and place\". Joined as a sponsor of Wisconsin AJR 1 (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "50ea1ce2583d5ccc6b0824c3ac8d9d169f9a727a7edabd8e0058d9d64dc6379c",
+      "kind": "record",
+      "url": "https://legiscan.com/WI/bill/AJR1/2025",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "instrument_id": "WI-AJR-1-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Wisconsin SJR 2 on January 14, 2025. The amendment says no one may cast a ballot without showing photo ID, and a provisional ballot is not counted until the voter shows photo ID later. It gives no sworn statement as another way to vote. The proposal says: \"No qualified elector may cast a ballot in any election unless the elector presents valid photographic identification ... A provisional ballot may not be counted unless the elector presents valid photographic identification at a later time and place\". Joined as a sponsor of Wisconsin AJR 1 (2025).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

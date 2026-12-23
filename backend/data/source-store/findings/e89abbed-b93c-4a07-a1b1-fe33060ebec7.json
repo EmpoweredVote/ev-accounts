@@ -628,6 +628,26 @@
         "fetched_at": "2026-12-22T23:50:45.257Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b2f8b6b752c5322829285ef2e70c854e085ea24cd23b56d2a769bf3a769282e6",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/fetterman-statement-on-voting-against-debate-on-the-save-america-act/",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "passage": "Senator Fetterman fully supports photo identification to vote",
+      "note": "Backed requiring photo ID to vote in a March 17, 2026 statement on a federal elections bill. The statement from the senator's office says: \"Senator Fetterman fully supports photo identification to vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -725,6 +745,31 @@
       "found": 3,
       "at": "2026-12-22T23:50:45.257Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"John Fetterman\" \"voter ID\" OR \"photo ID\"",
+        "search: \"John Fetterman\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"John Fetterman\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://www.fetterman.senate.gov/fetterman-statement-on-voting-against-debate-on-the-save-america-act/",
+        "https://www.foxbusiness.com/media/fetterman-details-why-he-cant-support-save-act-in-its-current-state-says-voter-id-not-unreasonable",
+        "https://www.foxnews.com/politics/fetterman-slams-democrats-jim-crow-2-0-voter-id-rhetoric-party-unity-fractures",
+        "https://www.realclearpolitics.com/legislation/video/sen-john-fetterman-voter-id-is-not-radical-absolutely-not-jim-crow-2026-02-08",
+        "https://www.aol.com/articles/pennsylvania-sen-fetterman-breaks-party-190227837.html",
+        "https://www.foxnews.com/politics/fetterman-opposes-voter-id-laws-because-people-color-less-likely-have-id",
+        "https://cbsnews.com/amp/pittsburgh/news/fetterman-voter-id-criticism",
+        "https://www.mychesco.com/a/news/government/fetterman-breaks-with-party-on-voter-id-debate/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

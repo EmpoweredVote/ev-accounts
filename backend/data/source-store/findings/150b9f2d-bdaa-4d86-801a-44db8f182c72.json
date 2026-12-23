@@ -40,6 +40,26 @@
         "fetched_at": "2026-12-23T16:47:37.024Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f4389a503c48574e3aafe63d77310adf723e24be76be2cfe182a53926ac64484",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51438571",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "you're good to go",
+      "note": "Explains how licenses satisfy the bill; support is only paraphrased.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -63,6 +83,23 @@
       "found": 2,
       "at": "2026-12-23T16:47:37.024Z",
       "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Davis County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commission clerk McKenzie sheriff",
+        "https://www.yahoo.com/news/utah-county-clerks-oppose-bill-225845236.html",
+        "https://www.ncsl.org/resources/details/election-conversations-brian-mckenzie-davis-county-utah"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

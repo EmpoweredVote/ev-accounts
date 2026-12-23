@@ -1,0 +1,44 @@
+{
+  "politician_id": "2568b40c-a517-4eaa-b0da-eb946f9b6df9",
+  "findings": [
+    {
+      "id": "b29bc4df45fd30008563f38adef3de6c7d1afd7ca564ed57c5e425e31f0732ef",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2006/roll459.xml",
+      "date": "2006-09-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4844-2005",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (228-196).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Las Vegas Nevada city council OR mayor Berkley \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

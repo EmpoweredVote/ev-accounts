@@ -1,0 +1,45 @@
+{
+  "politician_id": "6335d905-a265-4c67-8f72-97b55edf18b5",
+  "findings": [
+    {
+      "id": "0778e72ddac53770cd34396d11bf6665d967495fdc252d9a54c52f8cdef07d41",
+      "kind": "own-words",
+      "url": "https://clerkandrecorder.elpasoco.com/?p=11703",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "passage": "El Paso County will continue to implement Colorado law with the utmost integrity",
+      "note": "Will carry out state law; says current rules are fine",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: El Paso County Colorado \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners OR clerk Schleiker OR sheriff Roybal",
+        "https://www.axios.com/local/colorado-springs/2026/03/31/save-act-impact-measured-el-paso-county",
+        "https://clerkandrecorder.elpasoco.com/?p=11703",
+        "https://clerkandrecorder.elpasoco.com/?p=3378"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

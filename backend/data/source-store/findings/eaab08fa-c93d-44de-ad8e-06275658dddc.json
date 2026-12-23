@@ -1016,6 +1016,26 @@
         "fetched_at": "2026-12-22T23:50:45.216Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c4d149709440375f797dea8d33849ce904d20144e26b72141a137f0821bcda4e",
+      "kind": "own-words",
+      "url": "https://www.coons.senate.gov/news/press-releases/statement-from-senator-coons-on-decision-on-pennsylvanias-controversial-voter-id-law/",
+      "date": "2012-10-02",
+      "date_precision": "day",
+      "passage": "In the sprint to enforce Pennsylvania’s tough new voter ID law, far too many qualified, long-time voters were being denied their right to vote",
+      "note": "Criticized Pennsylvania's voter ID law in October 2012. That law required photo ID. Their words: \"In the sprint to enforce Pennsylvania’s tough new voter ID law, far too many qualified, long-time voters were being denied their right to vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1088,6 +1108,30 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.216Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Chris Coons\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Chris Coons\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Chris Coons\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://www.republicanleader.senate.gov/newsroom/research/the-moment-of-truth-do-democrats-support-voter-id-or-not",
+        "https://www.republicanleader.senate.gov/?p=11871",
+        "https://www.coons.senate.gov/news/press-releases/statement-from-senator-coons-on-decision-on-pennsylvanias-controversial-voter-id-law/",
+        "https://www.coons.senate.gov/?p=23573",
+        "https://www.coons.senate.gov/?p=23731",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+        "https://www.padilla.senate.gov/?p=86462"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

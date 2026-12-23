@@ -185,6 +185,26 @@
         "fetched_at": "2026-12-23T13:48:20.038Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "94fe3d02700d9bbc79fb82afd206a27620189e34a5d691484f1631556b91578a",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/nation-world/nation/gop-mega-act-could-disenfranchise-millions-of-voters-colorado-dems-say/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "continue to try to disenfranchise Americans and intimidate states. They will fail, and Americans will have their voices heard",
+      "note": "Statement against the MEGA Act; no proof standard named",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -235,6 +255,26 @@
       "found": 7,
       "at": "2026-12-23T13:48:20.038Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Jena Griswold\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Jena Griswold\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Jena Griswold\" voter ID would support instead sworn statement utility bill interview",
+        "https://coloradosos.gov/pubs/newsRoom/pressReleases/2025/PR20250331SAVEAct.html",
+        "https://coloradosos.gov/pubs/newsRoom/pressReleases/2025/PR20250410SAVEAct.html",
+        "https://sos.mn.gov/media/zzia53yr/033125-secretaries-of-state-letter-on-the-save-act.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

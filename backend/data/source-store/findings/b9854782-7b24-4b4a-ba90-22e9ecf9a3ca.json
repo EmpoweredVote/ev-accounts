@@ -60,6 +60,26 @@
         "fetched_at": "2026-12-23T13:48:20.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d578c865e744f9e4fa823959a813bf6faf9b954f7fee40c4abc191dd4e84873d",
+      "kind": "own-words",
+      "url": "https://sos.nebraska.gov/sites/default/files/doc/news-releases/Secretary%20of%20State%20sending%20voter%20ID%20reminder%20letters.pdf",
+      "date": "2024-02-29",
+      "date_precision": "day",
+      "passage": "We want the implementation of the new voter ID law to be successful",
+      "note": "Carrying out the law, no view of own",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -82,6 +102,30 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.048Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Bob Evnen\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Bob Evnen\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Bob Evnen\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://www.wowt.com/2023/06/13/evnen-focuses-voter-id-rollout-ahead-2024-primary/",
+        "https://sos.nebraska.gov/sites/default/files/doc/news-releases/Secretary%20Evnen%20on%20passage%20of%20LB%20514.pdf",
+        "https://sos.nebraska.gov/sites/default/files/doc/news-releases/Secretary%20of%20State%20sending%20voter%20ID%20reminder%20letters.pdf",
+        "https://sos.nebraska.gov/sites/default/files/doc/news-releases/Secretary%20of%20State%20Joins%20Request%20to%20Enhance%20Federal%20System%20for%20Detecting%20Noncitizen%20Voters.pdf",
+        "https://www.yahoo.com/news/nebraska-lawmaker-pushes-overhaul-elections-024227032.html",
+        "https://sos.nebraska.gov/voter-id",
+        "https://sos.nebraska.gov/node/429"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

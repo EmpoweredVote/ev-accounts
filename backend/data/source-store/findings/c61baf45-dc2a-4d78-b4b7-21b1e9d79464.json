@@ -2268,6 +2268,31 @@
         "fetched_at": "2026-12-23T08:23:22.266Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6a3df46c3ef7eaab8629a03908b57428fb1cfb92842fba6ee3ecc3f305d8a208",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/HB1/id/1021367",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (220-210).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2325,6 +2350,27 @@
       "found": 6,
       "at": "2026-12-23T08:23:22.266Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Ayanna Pressley \"voter ID\" OR \"photo ID\"",
+        "search: Ayanna Pressley \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Ayanna Pressley voter ID would support sworn statement utility bill interview questionnaire",
+        "https://bdc2020-php8.o0bc.com/news/politics/2026/02/13/massachusetts-politicians-decry-save-america-act-voter-id",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-02-11/html/CREC-2026-02-11-pt1-PgH2138.htm",
+        "https://pressley.house.gov/2026/07/22/with-voting-rights-under-attack-by-trump-pressley-welch-reintroduce-bill-to-expand-right-to-vote-and-end-felony-disenfranchisement/",
+        "https://pressley.house.gov/2019/12/06/rep-pressley-votes-protect-sacred-right-ballot"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

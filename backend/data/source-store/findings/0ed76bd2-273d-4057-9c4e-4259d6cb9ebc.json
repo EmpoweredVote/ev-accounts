@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-23T13:48:20.044Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c613d6da76696480add4d56f5846de27dedda06dd570ab5f182cc30b34026471",
+      "kind": "own-words",
+      "url": "https://louisianaradionetwork.com/2026/06/11/46903/",
+      "date": "2026-06-11",
+      "date_precision": "day",
+      "passage": "You could just sign an affidavit swearing who you were, and then you could go ahead and vote and your vote would count",
+      "note": "Explains old and new law; no clear own view.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -56,6 +76,31 @@
       "found": 0,
       "at": "2026-12-23T19:15:00Z",
       "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Nancy Landry \"voter ID\" OR \"photo ID\"",
+        "search: Nancy Landry \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Nancy Landry voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://lailluminator.com/2026/06/10/louisiana-voter-id/",
+        "https://www.sos.la.gov/OurOffice/PublishedDocuments/06.08.26BillSigning.pdf",
+        "https://www.sos.la.gov/OurOffice/PublishedDocuments/03.09.26LegislativePackage2026.pdf",
+        "https://louisianaradionetwork.com/2026/06/11/46903/",
+        "https://www.kedm.org/louisiana-news/2026-06-12/new-voter-id-rules-coming-to-louisiana",
+        "https://www.wbrz.com/videos/secretary-of-state-trio-of-bills-considered-during-2026-session-will-strengthen-election-security",
+        "https://www.newsfromthestates.com/node/411730",
+        "https://www.sos.la.gov/OurOffice/PublishedDocuments/PDF-Final Letter to POTUS.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

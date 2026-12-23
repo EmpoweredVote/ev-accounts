@@ -1911,6 +1911,26 @@
         "fetched_at": "2026-12-23T08:23:22.260Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0ca9d2a5a61522d431e8acc0d76beac1bea3abbca0cb6ecedebbb62479e09407",
+      "kind": "own-words",
+      "url": "https://castro.house.gov/media-center/press-releases/castro-statement-texas-voter-id-law-ruling-0",
+      "date": "2017-08-23",
+      "date_precision": "day",
+      "passage": "a federal court has found Texas' voter ID law to be discriminatory and in violation of the Voting Rights Act",
+      "note": "Welcomed the August 2017 court ruling against Texas's voter ID law. That law required photo ID. Their words: \"a federal court has found Texas' voter ID law to be discriminatory and in violation of the Voting Rights Act\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1962,6 +1982,30 @@
       "found": 5,
       "at": "2026-12-23T08:23:22.260Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Joaquin Castro\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Joaquin Castro\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Joaquin Castro\" voter ID would support instead sworn statement utility bill interview",
+        "https://castro.house.gov/media-center/press-releases/castro-statement-texas-voter-id-law-ruling",
+        "https://castro.house.gov/media-center/press-releases/castro-statement-texas-voter-id-law-ruling-0",
+        "https://votesmart.org/public-statement/1178773/castro-statement-on-texas-voter-id-law-ruling",
+        "https://castro.house.gov/news/videos/watch/all-in-with-chris-hayes-congressman-castro-discusses-supreme-court-ruling-on-the-voting-rights-act",
+        "https://docs.house.gov/meetings/JU/JU10/20210422/112481/HMTG-117-JU10-Wstate-CastroJ-20210422-U1.pdf",
+        "https://castro.house.gov/media-center/press-releases/statement-from-congressman-castro-on-gov-abbotts-restricting-texans-right-to-vote-",
+        "https://www.kut.org/politics/2021-07-13/joaquin-castro-broke-quorum-in-2003-now-hes-helping-texas-dems-derail-controversial-voting-bills"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

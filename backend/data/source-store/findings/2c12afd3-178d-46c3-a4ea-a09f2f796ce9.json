@@ -2398,6 +2398,26 @@
         "fetched_at": "2026-12-23T08:23:22.256Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5b8c7391a198c298cfb4ddd478ffa15af5170760aed40740426a4d092ef87c81",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/congresswoman-alma-adams-responds-enactment-north-carolinas-voter-id",
+      "date": "2018-12-19",
+      "date_precision": "day",
+      "passage": "Instead of focusing on Voter ID requirements, which are proven to be unnecessary",
+      "note": "Called voter ID requirements unnecessary in a December 2018 statement on North Carolina's voter ID law. Their words: \"Instead of focusing on Voter ID requirements, which are proven to be unnecessary\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2502,6 +2522,27 @@
       "found": 8,
       "at": "2026-12-23T08:23:22.256Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Alma Adams\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Alma Adams\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Alma Adams\" voter ID would support sworn statement OR utility bill OR interview OR questionnaire",
+        "https://adams.house.gov/media-center/press-releases/congresswoman-alma-adams-responds-enactment-north-carolinas-voter-id",
+        "https://adams.house.gov/media-center/press-releases/adams-calls-nc-state-board-elections-protect-voters-privacy-and",
+        "https://justfacts.votesmart.org/candidate/public-statements/5935/alma-adams/12/elections",
+        "https://adams.house.gov/media-center/press-releases/adams-joins-house-democrats-passing-historic-voting-rights-anti"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

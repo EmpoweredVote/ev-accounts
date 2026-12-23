@@ -1,0 +1,75 @@
+{
+  "politician_id": "18afb4e1-8de0-46ac-b465-4a0a77d5d8b8",
+  "findings": [
+    {
+      "id": "d28a10c1135ff4ee885c7acfbdb2f8864f908444db2445b6dc955bbff27b1733",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-276",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-276-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (30-5).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0c7abc09456539bc31727debb3e2a52faf51acdf7982344ead6a24d79a54b70b",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-250",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-250-2021",
+      "act": "yea",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted Yes (20-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Jefferson County Colorado \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commissioners OR clerk Amanda Gonzalez OR sheriff",
+        "search: Jefferson County commissioners letter Hickenlooper SAVE America Act NDAA Kerr Zenzinger Dahlkemper",
+        "https://www.jeffco.us/DocumentCenter/View/58911",
+        "https://www.jeffco.us/DocumentCenter/View/58912"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

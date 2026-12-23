@@ -1265,6 +1265,26 @@
           "sha256": "34c33a2fa987079bbe8100f3c3a195c48b4a504f4ae468168ff028d971b2bc4c"
         }
       }
+    },
+    {
+      "id": "13faf3137044fa0c770f2bed44ec1339460c789b606ced2afd34e0d211d14288",
+      "kind": "own-words",
+      "url": "https://www.johnlocke.org/?p=75815",
+      "date": "2013-09-09",
+      "date_precision": "day",
+      "passage": "so that voter ID does not erode our society",
+      "note": "Spoke in September 2013 against North Carolina's new law requiring photo ID to vote. Their words: \"so that voter ID does not erode our society\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1313,6 +1333,25 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.233Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Valerie Foushee\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Valerie Foushee\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Valerie Foushee\" voter ID would support sworn statement OR utility bill OR interview OR questionnaire",
+        "https://foushee.house.gov/issues/voting-rights",
+        "https://www.johnlocke.org/?p=75815"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

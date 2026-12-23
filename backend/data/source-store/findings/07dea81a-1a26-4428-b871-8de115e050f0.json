@@ -1,6 +1,30 @@
 {
   "politician_id": "07dea81a-1a26-4428-b871-8de115e050f0",
-  "findings": [],
+  "findings": [
+    {
+      "id": "661ca0c902ff6b2e0c8377ed45ffa8ceb60cec1dfafb78b0438bb3e285219759",
+      "kind": "record",
+      "url": "https://legiscan.com/ME/rollcall/LD1365/id/1345556",
+      "date": "2023-06-20",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1365-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "against_bill": true,
+      "note": "Voted Yes on ACC MAJ OUGHT NOT TO PASS REP (80-65).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -57,6 +81,21 @@
       "found": 0,
       "at": "2026-12-23T19:15:00Z",
       "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Joseph Perry Maine State Treasurer \"voter ID\" OR \"photo ID\" OR \"proof of citizenship\" OR \"SAVE Act\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

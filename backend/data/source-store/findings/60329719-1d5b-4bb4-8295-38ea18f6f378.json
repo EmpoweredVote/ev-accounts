@@ -471,6 +471,26 @@
         "fetched_at": "2026-12-23T08:23:22.258Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "064b6979b77cca11d71292ad61107d96a7b502eac8bfa7a502babb00b4e27cf7",
+      "kind": "own-words",
+      "url": "https://oag.maryland.gov/News/pages/attorney-general-brown-secures-major-victory%2c-court-strikes-down-provisions-of-trump%e2%80%99s-march-2025-elections-executive-order.aspx",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "passage": "Today’s ruling blocks those unlawful policies that would have stripped millions of Marylanders of the right to vote",
+      "note": "Against executive order's proof-of-citizenship rules; no preferred proof",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -541,6 +561,31 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.045Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Anthony G. Brown Maryland attorney general \"voter ID\" OR \"photo ID\"",
+        "search: Anthony G. Brown Maryland attorney general \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Anthony G. Brown Maryland voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://oag.maryland.gov/News/Pages/Attorney-General-Brown-Urges-Senate-to-Reject-SAVE-America-Act-.aspx",
+        "https://oag.maryland.gov/News/Pages/Attorney-General-Brown-Joins-Multistate-Lawsuit-Against-Trump-Administration-Over-Unlawful-Sweeping-Voting-Restrictions-.aspx",
+        "https://oag.maryland.gov/News/Pages/Attorney-General-Brown-Challenges-Unlawful-Executive-Order-Attempting-to-Exert-Federal-Control-Over-Elections-.aspx",
+        "https://oag.maryland.gov/News/pages/attorney-general-brown-secures-major-victory%2c-court-strikes-down-provisions-of-trump%e2%80%99s-march-2025-elections-executive-order.aspx",
+        "https://www.marylandattorneygeneral.gov/press/2025/050525b.pdf",
+        "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1B6gvV4lW3J9GyXpIugNCzPTN7Naz4ZRD.pdf",
+        "https://mgaleg.maryland.gov/cmte_testimony/2025/wam/1jH_rZCixr-pfF4KiWrt4kBIgdq82mhE9.pdf",
+        "https://mgaleg.maryland.gov/cmte_testimony/2024/eee/11-8TYKHXzf0Kk_HoilkNye7nbgzW5qo4.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

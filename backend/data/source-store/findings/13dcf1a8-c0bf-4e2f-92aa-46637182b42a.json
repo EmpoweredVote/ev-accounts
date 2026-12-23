@@ -768,6 +768,27 @@
       "found": 1,
       "at": "2026-12-22T23:50:45.256Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Maxine Dexter\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Maxine Dexter\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Maxine Dexter\" voter ID would support OR instead OR \"sworn statement\" OR \"utility bill\" interview OR questionnaire",
+        "https://dexter.house.gov/media/press-releases/dexter-forces-vote-expose-gop-attacks-womens-access-ballot-box-legislative",
+        "https://capitolreleases.com/releases/39d872c1-612d-4788-be1d-8630a6452bd9",
+        "https://democraticwomenscaucus.house.gov/media/press-releases/democratic-womens-caucus-demands-speaker-johnson-scrap-save-act-legislation",
+        "https://www.govinfo.gov/content/pkg/CREC-2025-04-10/html/CREC-2025-04-10-pt1-PgH1569-2.htm"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

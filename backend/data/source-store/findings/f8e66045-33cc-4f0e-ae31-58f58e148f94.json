@@ -80,6 +80,26 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ec3b1ff9026c672386a8fff2ff33d954dca74a270b01beec87d8bce57a469622",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2025/may/05/nevada-ag-aaron-ford-joins-opposition-to-trumps-ti/",
+      "date": "2025-05-05",
+      "date_precision": "day",
+      "passage": "And I expect it to pass overwhelmingly again in 2026",
+      "note": "As governor, backed Nevada's voter ID ballot measure in 2025. It requires photo ID at the polls and an ID number on mail ballots. Their words: \"And I expect it to pass overwhelmingly again in 2026\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -100,6 +120,31 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.050Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Joe Lombardo \"voter ID\" OR \"photo ID\"",
+        "search: Joe Lombardo \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: Joe Lombardo voter ID would support sworn statement utility bill interview questionnaire",
+        "https://thenevadaindependent.com/article/lombardo-vetoes-voter-id-bill-pitched-as-compromise-with-legislative-democrats",
+        "https://news.ballotpedia.org/2025/06/16/nevada-gov-lombardo-vetoes-bills-to-require-voter-id-and-open-primaries-to-unaffiliated-voters/",
+        "https://www.yahoo.com/news/nevada-gop-governor-vetoes-voter-010844606.html",
+        "https://www.denvergazette.com/?p=410384",
+        "https://www.reviewjournal.com/news/politics-and-government/nevada/2023-legislature/lombardo-targets-mail-ballots-wants-voter-id-2752232/amp",
+        "https://www.fox5vegas.com/2026/10/01/lombardo-urges-use-federal-save-system-ahead-midterms/",
+        "https://news3lv.com/news/local/nevada-gov-lombardo-urges-use-of-dhs-save-system-to-verify-voter-eligibility",
+        "https://thenevadaindependent.com/article/democrats-lombardo-voter-id-proposal-dead-on-arrival"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

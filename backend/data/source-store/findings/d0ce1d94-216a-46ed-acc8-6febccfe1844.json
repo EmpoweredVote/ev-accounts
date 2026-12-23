@@ -850,6 +850,26 @@
         "fetched_at": "2026-12-23T08:23:22.253Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8be5cfc067f0f4317403178ff4114dd1a7624d2d55f359edee7f439e4d57db77",
+      "kind": "own-words",
+      "url": "https://www.texasattorneygeneral.gov/es/news/releases/procurador-general-ken-paxton-envia-una-carta-al-senado-de-ee-uu-instando-la-aprobacion-de-la-ley",
+      "date": "2024-07-15",
+      "date_precision": "day",
+      "passage": "que requeriría que los votantes proporcionen prueba de ciudadanía, evitando así la privación efectiva del derecho al voto de los ciudadanos",
+      "note": "As Texas attorney general, urged the U.S. Senate in July 2024 to pass the SAVE Act. The Spanish version of the release says the act would require voters to give proof of citizenship. Their words: \"que requeriría que los votantes proporcionen prueba de ciudadanía, evitando así la privación efectiva del derecho al voto de los ciudadanos\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1049,6 +1069,31 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.253Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Ken Paxton \"voter ID\" OR \"photo ID\"",
+        "search: Ken Paxton \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Ken Paxton voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-successfully-defends-texass-voter-id-requirement-mail-ballots-and-vote",
+        "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-announces-final-victory-texas-voter-id-case",
+        "https://texasattorneygeneral.gov/news/releases/ag-paxton-applauds-5th-circuit-decision-upholding-texas-voter-id-law",
+        "https://www.texasattorneygeneral.gov/news/releases/ag-paxton-applauds-chairman-phil-kings-efforts-preserve-voter-id",
+        "https://texasattorneygeneral.gov/news/releases/ag-paxton-texas-will-appeal-todays-voter-id-ruling",
+        "https://www.texasattorneygeneral.gov/es/news/releases/procurador-general-ken-paxton-envia-una-carta-al-senado-de-ee-uu-instando-la-aprobacion-de-la-ley",
+        "https://texasscorecard.com/federal/paxton-exhorts-us-senate-to-pass-proof-of-citizenship-for-voter-registration-measure/",
+        "https://www.fox4news.com/news/paxton-drop-senate-race-save-america-act-passes"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

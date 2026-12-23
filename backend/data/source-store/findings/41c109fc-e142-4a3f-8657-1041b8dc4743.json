@@ -1,6 +1,27 @@
 {
   "politician_id": "41c109fc-e142-4a3f-8657-1041b8dc4743",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4df7ffa164416f462d481a56ab80f57607848cfe5bfa75d3a1df454fda805028",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/69754/race/19889/election/1232",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "People should be able to vote without photo identification. Disagree",
+      "note": "Answered in a 2024 candidate survey. The survey asks whether people agree or disagree with a statement. The statement and the answer: \"People should be able to vote without photo identification. Disagree\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -31,6 +52,23 @@
       "found": 0,
       "at": "2026-11-19T03:13:25.356Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Ken Montera University of Colorado Regent voter ID OR photo ID OR proof of citizenship OR SAVE Act",
+        "https://ivoterguide.com/candidate/69754/race/19889/election/1232",
+        "https://ballotpedia.org/Ken_Montera"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

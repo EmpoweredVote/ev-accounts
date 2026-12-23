@@ -1174,6 +1174,31 @@
           "sha256": "b9c9f7615e549c96098ab71bd8cb99030da9208f17f4ac8c077d26ec86b0bc0b"
         }
       }
+    },
+    {
+      "id": "1abc00a6b5363c5dd5257f2a059d8ef724b315d8683a85f4fac3fca7f01d4196",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/991/Vote/SenateVote_h00991e1004.PDF",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "FL-H-991-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (27-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1207,6 +1232,101 @@
       "found": 3,
       "at": "2026-11-15T02:16:39.798Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Florida Vote411 voter guide candidate voter ID photo identification answer legislature",
+        "search: Florida legislators SAVE Act proof of citizenship statement Florida Representative Senator",
+        "search: Florida proof of citizenship voter registration bill 2026 House Senate sponsor said",
+        "search: Florida vote-by-mail ID number requirement legislators quoted Carlos Guillermo Smith Jason Pizzo",
+        "search: Florida candidate questionnaire voter ID state house candidate 2024 Tampa Bay Times voter guide",
+        "search: Florida Democratic legislators SAVE America Act statement voters married women name change Florida",
+        "search: Florida Senate Ethics and Elections committee citizenship verification voter rolls Ileana Garcia Danny Burgess",
+        "search: Florida House elections bill noncitizen voting proof citizenship Rep. Alex Rizo OR Dean Black OR Jennifer Canady OR Linda Chaney",
+        "search: Florida Amendment noncitizen voting constitution Amendment 1 legislators quoted voter ID",
+        "search: Florida candidate forum debate voter ID mail ballots Florida House District candidates interview",
+        "search: Florida driver license number last four social security mail ballot request law legislators Gayle Harrell Tom Leek Debbie Mayfield",
+        "search: Florida lawmakers petition initiative signature citizenship verification HB 1205 OR HB 1381 OR SB 7050 voter",
+        "search: Florida House debate HB 991 poll tax by paperwork Democrats Rep. quoted student ID",
+        "search: Florida Senate floor vote SB 1334 Grall Driskell Osgood Book Davis debate citizenship voters",
+        "search: clickorlando 2026 voters guide Florida House district voter registration citizen-only voting candidate answer",
+        "search: news4jax voters guide 2026 Florida Senate OR House district candidates election integrity voter ID answer",
+        "search: Florida lawmaker op-ed SAVE America Act proof of citizenship state Rep. Senator Florida",
+        "search: Florida Democratic caucus press release HB 991 signed DeSantis Driskell Daley Tendrich Skidmore voter suppression",
+        "search: Florida Politics Persons-Mulicka Trabulsy Rizo Gossett-Seidman citizenship verification bill committee debate",
+        "search: Florida 2024 election bill HB 1381 election integrity voter ID mail ballots House debate Rep. quoted",
+        "search: Florida HB 1205 2025 elections bill proof of citizenship voter registration legislators said",
+        "search: Florida SB 7050 2023 voter ID mail ballot Senate debate Sen. Ileana Garcia Jason Pizzo",
+        "search: Florida HB 1205 2025 elections bill House floor debate Rep. Dems Republicans citizenship ID",
+        "search: Florida SB 7050 2023 election law voter ID mail ballot request driver's license number lawmakers",
+        "search: Florida legislature proof of citizenship constitutional amendment ballot measure voting citizens only 2026 lawmakers",
+        "search: Florida House bill proof of citizenship register to vote 2026 session Rep. Dean Black Rep. Jennifer Canady Sam Garrison",
+        "search: Florida SAVE Act Florida Democrats Carlos Guillermo Smith Fentrice Driskell proof of citizenship voter registration",
+        "search: Florida Senate Ethics and Elections committee voter citizenship verification bill Sen. Jennifer Bradley Danny Burgess testimony",
+        "search: Florida SB 7050 2023 Rep. Jackie Toledo OR Sen. Danny Burgess vote-by-mail ID bill",
+        "search: Florida voter ID law 2022 SB 524 election bill lawmakers debate photo ID polls",
+        "search: Florida student ID voting bill photo identification polling place Florida House 2025 2026 Rep. quoted",
+        "search: Florida Phoenix elections bill citizenship verification voter rolls House passes Democrats Republicans say",
+        "search: Florida Senate floor HB 991 Grall citizenship Sen. Tracie Davis Rosalind Osgood Lauren Book Shevrin Jones said",
+        "search: poll tax by paperwork Florida House HB 991 Rep. Driskell Dana Trabulsy debate",
+        "search: Florida HB 1381 2025 proof of citizenship Rep. Dean Black Jenna Persons-Mulicka committee Democrats Daryl Campbell Allison Tant",
+        "search: Florida Phoenix 2026 Senate passes citizenship election bill Sen. Grall Carlos Guillermo Smith Gaetz debate",
+        "search: Florida House Select Committee OR State Affairs committee HB 991 citizenship verification hearing representatives asked sponsor married women names",
+        "search: Florida lawmakers bills voter ID mail ballots driver license number last four digits 2021 SB 90 debate senators Ileana Garcia Ana Maria Rodriguez",
+        "search: Florida DeSantis signs HB 991 proof of citizenship statement legislators Persons-Mulicka Grall press release",
+        "search: Florida Democratic Caucus statement HB 991 voter suppression citizenship student ID Rep. Fentrice Driskell Senate Democratic Leader Lauren Book",
+        "search: Florida Senate Republican statement SAVE America Act proof of citizenship voter ID",
+        "search: Florida legislators op-ed voter ID photo ID polls Florida lawmaker column",
+        "search: Florida proof of citizenship voter registration bill 2026 sponsor quoted",
+        "search: Florida Democrats letter SAVE Act Smith Driskell Book voter ID",
+        "search: Florida mail ballot ID number driver license last four digits legislator press release",
+        "search: Florida HB 1205 citizenship verification voter registration House press release",
+        "search: Florida Senate Hooper Brodeur Grall Burgess elections bill citizenship statement",
+        "search: flsenate.gov newsroom elections voter citizenship ID senator",
+        "search: Florida Democratic Caucus statement voter suppression SAVE America Act",
+        "search: Florida lawmakers Daniels Chaney Black Trumbull voter ID citizenship post",
+        "search: Florida legislator newsletter constituents elections integrity citizenship 2026",
+        "search: Florida House elections bill 2026 passed noncitizen voting lawmakers said",
+        "search: Trabulsy voter citizenship bill statement House",
+        "search: Carlos Guillermo Smith HB 991 poll tax Senate floor debate",
+        "search: Florida Senate debate SB 1334 Osgood Davis Book Jones citizenship",
+        "search: Florida House debate HB 991 Driskell Tendrich Tant Campbell student ID",
+        "search: lawsuit Florida HB 991 NVRA plaintiffs legislators declaration amicus",
+        "search: Florida Senate Democrats statement DeSantis signs HB 991 Book",
+        "search: Florida lawmaker voter ID mail ballots 2025 bill Florida Phoenix",
+        "search: David Borrero SAVE Act Florida save our democratic elections",
+        "https://www.axios.com/local/tampa-bay/2026/03/02/florida-moves-to-pass-its-own-save-america-act",
+        "https://www.wlrn.org/light/government-politics/2026-04-01/desantis-signs-bill-requiring-proof-of-citizenship-to-register-to-vote-voting-rights-group-sue",
+        "https://floridaphoenix.com/2026/03/12/florida-legislature-approves-bill-requiring-voters-to-provide-proof-of-citizenship/",
+        "https://www.wlrn.org/light/government-politics/2026-02-05/bill-requiring-new-fl-voters-to-prove-u-s-citizenship-clears-first-committee",
+        "https://floridaphoenix.com/2026/02/04/bill-requiring-new-fl-voters-to-prove-u-s-citizenship-clears-first-committee/",
+        "https://www.wlrn.org/government-politics/2026-02-19/election-bills-to-require-stricter-voter-registration-checks-in-florida-near-final-votes",
+        "https://floridadems.org/2026/02/the-florida-democratic-party-sounds-alarm-on-attacks-on-the-freedom-to-vote-moving-through-the-legislature/",
+        "https://www.wlrn.org/light/government-politics/2026-02-26/florida-house-passes-sweeping-voter-eligibility-changes",
+        "https://www.wtxl.com/news/capitol-news/gop-lawmakers-in-florida-push-for-voter-verification-changes-ahead-of-midterms",
+        "https://www.flsenate.gov/Session/Bill/2026/1334",
+        "https://www.flsenate.gov/Session/Bill/2026/991?pref=full",
+        "https://flsenate.gov/Session/Bill/2026/991/Amendment/903278/HTML",
+        "https://flsenate.gov/Session/Bill/2026/991/Amendment/868392/HTML",
+        "https://flsenate.gov/Session/Bill/2026/991/Amendment/452560/HTML",
+        "https://flsenate.gov/Session/Bill/2026/991/Amendment/712166/HTML",
+        "https://flsenate.gov/Session/Bill/2026/991/Amendment/927464/HTML",
+        "https://flsenate.gov/Session/Bill/2026/991/Amendment/870132/HTML",
+        "https://flsenate.gov/Session/Bill/2026/1334/Amendment/607550/HTML",
+        "https://flsenate.gov/Session/Bill/2026/1334/Amendment/307400/HTML",
+        "https://flsenate.gov/Session/Bill/2026/1334/Amendment/865386/HTML",
+        "https://www.flsenate.gov/Session/Bill/2026/1334/Amendment/643154/PDF"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

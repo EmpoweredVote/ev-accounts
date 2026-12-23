@@ -45,6 +45,26 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f7dd690b83eeabdf15584acdbeb0b4add142660060fe7411b5c5d95b16b48d03",
+      "kind": "own-words",
+      "url": "https://arkansasag.gov/news-release/griffin-lauds-unanimous-state-supreme-court-win-upholding-state-election-laws/",
+      "date": "2024-05-16",
+      "date_precision": "day",
+      "passage": "Today’s unanimous decision is a total victory for Arkansas voters and the security of our elections moving forward",
+      "note": "Celebrates court defence of state laws; no ID kind or view stated.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -65,6 +85,29 @@
       "found": 0,
       "at": "2026-12-23T13:48:20.036Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Tim Griffin\" Arkansas attorney general \"voter ID\" OR \"photo ID\"",
+        "search: \"Tim Griffin\" Arkansas \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Tim Griffin\" Arkansas voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://arkansasag.gov/news-release/griffin-lauds-unanimous-state-supreme-court-win-upholding-state-election-laws/",
+        "https://arkansasag.gov/news-release/attorney-general-griffin-joins-26-state-coalition-supporting-virginias-right-to-remove-non-citizens-from-voting-rolls",
+        "https://arkansasag.gov/wp-content/uploads/2024-10-29-Virginia-NonCitizen-Voting-Amicus-FINAL.pdf",
+        "https://arkansasag.gov/news-release/attorney-general-griffin-praises-appeals-court-decision-in-voting-rights-act-case/",
+        "https://arkansasag.gov/news-release/attorney-general-griffin-addresses-election-related-charges-filed-by-his-office/",
+        "https://arkansasag.gov/news-release/ag-griffin-praises-win-in-absentee-ballot-integrity-suit/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

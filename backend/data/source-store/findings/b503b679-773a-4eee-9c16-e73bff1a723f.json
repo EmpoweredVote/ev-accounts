@@ -82,6 +82,26 @@
         "fetched_at": "2026-12-23T13:48:20.057Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ec709748b8214203a8dfc9b7e9a9817541719057f902cc40cdf5f5a2342c64c6",
+      "kind": "own-words",
+      "url": "https://sos.wyo.gov/Media/2026/SoS_Release_2026-03-26.pdf",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "passage": "we write today in complete and total support of the Safeguard American Voter Eligibility (SAVE) America Act",
+      "note": "As the state's top elections official, signed a March 2026 letter urging the U.S. Senate to pass the SAVE America Act, which requires proof of citizenship to register to vote. The letter says: \"we write today in complete and total support of the Safeguard American Voter Eligibility (SAVE) America Act\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -121,6 +141,31 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.057Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Chuck Gray\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Chuck Gray\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Chuck Gray\" Wyoming voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://sos.wyo.gov/Media/2026/SoS_Release_2026-03-17.pdf",
+        "https://sos.wyo.gov/Media/2026/SoS_Release_2026-03-26.pdf",
+        "https://sos.wyo.gov/Media/2026/SoS_Release_2026-02-12.pdf",
+        "https://sos.wyo.gov/Media/2025/SoS_Release_2025-04-10.pdf",
+        "https://sos.wyo.gov/Media/2025/SoS_Release1_2025-04-01.pdf",
+        "https://sos.wyo.gov/Media/2026/SoS_Release_2026-01-22.pdf",
+        "https://wyofile.com/gray-hopes-to-revisit-what-failed-in-2025-presents-new-slate-of-election-reform-bills/",
+        "https://cowboystatedaily.com/2025/04/14/wyoming-delegation-chuck-gray-say-opposition-to-save-act-is-radical-left-hype"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

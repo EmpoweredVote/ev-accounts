@@ -60,7 +60,68 @@
           "sha256": "9ed9fdb70ffb56147b272c6b241d7e0177bad7775d5a058683ffd46c4191521c"
         }
       }
+    },
+    {
+      "id": "9a1ccef826867c46701ffce5a3f5c5ec7b476da87a947846fcb56379dd4e5788",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5208/2023",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5208-2023",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (27-18).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9f696fbf4e8bb2c32a66d0b89482f5e3f3e0c56a360316134d421695769d5575",
+      "kind": "record",
+      "url": "https://legiscan.com/WA/bill/SB5079/2019",
+      "date": "2019-02-06",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5079-2019",
+      "act": "yea",
+      "motion": "recorded vote",
+      "note": "Voted Yes (34-13).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Kitsap County Washington \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" auditor Paul Andrews OR commissioner OR sheriff",
+        "search: Paul Andrews Kitsap County auditor proof of citizenship initiative SAVE Act"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }

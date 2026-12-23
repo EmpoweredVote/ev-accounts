@@ -988,6 +988,28 @@
           "sha256": "69aa83c64a4b2d032d6711bb50951e34a8021499dc558d10f84ce37bc0b8ce7d"
         }
       }
+    },
+    {
+      "id": "1382c1d07e34dbdfc1c51be4ab81c0687b037b0b5cce9aabe18948b690925f45",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0091f.pdf",
+      "date": "2024-10-30",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-91-2025",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maryland House Bill 91 (2025). Voters at the polls must show photo ID; a utility bill only counts beside a photo ID that is not government-issued. A voter without ID gets a provisional ballot, and the bill does not say that ballot goes uncounted if ID is never shown. The bill says: \"REQUIRING THE VOTER TO PRESENT: ... A VALID GOVERNMENT–ISSUED PHOTO IDENTIFICATION; OR (II) 1. A VALID NONGOVERNMENT–ISSUED PHOTO IDENTIFICATION; AND 2. A CURRENT UTILITY BILL ... THE ELECTION JUDGE SHALL REFER THE INDIVIDUAL FOR A PROVISIONAL BALLOT\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

@@ -749,6 +749,50 @@
         "fetched_at": "2026-12-23T08:23:22.231Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0a517313644c94bca1bf10222149d2954be14d36fa7eadaee97b0abf78bd0129",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/rollcall/HB4765/id/1683988",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4765-2025",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (58-46).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4b7760afa3c08135c99c9028199e965db9af86bf08d212b3afcad1fb54eb0c7a",
+      "kind": "record",
+      "url": "https://legiscan.com/MI/bill/HB5581/2019",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5581-2020",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -806,6 +850,75 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.231Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Vote411 Michigan legislature candidate voter ID questionnaire",
+        "search: Michigan state senator statement SAVE Act proof of citizenship voter registration",
+        "search: Michigan Senate Democrats statement photo ID voting proof of citizenship ballot proposal",
+        "search: Michigan House Republicans voter ID bill Matt Hall proof of citizenship",
+        "search: Aric Nesbitt voter ID photo ID Michigan",
+        "search: Mallory McMorrow SAVE Act voter ID Senate campaign",
+        "search: Michigan legislative candidates voter guide \"voter ID\" League of Women Voters 2024",
+        "search: Michigan lawmakers debate proof of citizenship constitutional amendment Promote the Vote photo ID",
+        "search: Michigan state representative op-ed voter ID absentee ballot",
+        "search: Michigan Senate Republicans Jonathan Lindsey Rick Outman Ed McBroom voter ID citizenship",
+        "search: Michigan Senate hearing election bills affidavit voter ID testimony Sen. Brinks Camilleri Chang",
+        "search: Michigan legislators letter SAVE America Act Congress oppose",
+        "search: Michigan House Democrats Koleszar Wooden Arbit Rheingans proof of citizenship poll tax statement",
+        "search: Michigan Advance Democrats voter suppression oppose voter ID ballot proposal Brinks Singh McMorrow Senate",
+        "search: Michigan HB 4765 Woolford House vote Democrats floor speech Pohutsky Morgan Tsernoglou",
+        "search: Michigan state senate candidate 2026 voter ID questionnaire answer Bridge Michigan Detroit Free Press",
+        "search: Michigan Democrats Senate voter ID Proposal 2026 ballot Brinks statement citizenship amendment",
+        "search: senatedems.com voter ID proof of citizenship amendment Michigan senator statement",
+        "search: Michigan Proposal 2 2022 voter ID Michigan senator said photo ID absentee",
+        "search: Michigan Senate Republicans proof of citizenship voter ballot initiative Nesbitt Protect MI Vote",
+        "search: Michigan SAVE Act Michigan lawmakers react Benson proof of citizenship",
+        "search: Michigan House bill photo ID voters Democrats Republicans hearing testimony Elections Committee",
+        "search: Michigan Senate Elections Committee voter ID bill Polehanki Rick Outman",
+        "search: Michigan absentee ballot ID number driver's license bill Senate Bill Huizenga McBroom",
+        "search: Michigan Republicans petition voter ID proof of citizenship constitutional amendment 2026 ballot Damoose Hoskins",
+        "search: Michigan House Speaker Matt Hall voter ID proof of citizenship bills vote",
+        "search: Michigan Legislature journal voter ID affidavit photo identification Senate Journal",
+        "search: Michigan Democrats oppose voter ID proof of citizenship bills Michigan Advance",
+        "search: Michigan Bridge voter ID bills legislature quotes lawmakers affidavit",
+        "search: Michigan state representatives sign letter SAVE Act Congress proof of citizenship",
+        "search: Michigan Senate Democrats Brinks Moss Camilleri statement voter ID ballot proposal Americans for Citizen Voting",
+        "search: Michigan House passes HB 4765 Woolford proof of citizenship floor debate Democrats Wooden Koleszar",
+        "search: Ruth Johnson voter ID Michigan Senate Bill photo ID statement",
+        "search: Michigan Senate Bill 120 Lindsey voting without identification hearing",
+        "search: Michigan Democrats House Election Integrity Committee Michigan Election Security Act proof of citizenship",
+        "search: Michigan Democratic senators statement SAVE Act proof of citizenship voter ID",
+        "search: Michigan Senate Republicans Nesbitt Huizenga voter ID photo ID press release",
+        "search: Michigan House Republicans proof of citizenship voter registration bill Proposal 2 ballot petition quoted",
+        "search: Michigan legislators letter SAVE America Act Congress opposed signed",
+        "search: Michigan lawmakers op-ed voter ID affidavit absentee ballot ID number",
+        "search: Michigan Senate Democrats Brinks Moss McMorrow SAVE Act voters disenfranchise statement",
+        "search: Michigan Republican lawmakers citizenship verification voter rolls ballot initiative Americans for Citizen Voting Michigan",
+        "search: Michigan Legislature photo ID affidavit voters without ID Benson Democrats Republicans quote",
+        "search: senatedems.com SAVE Act Michigan senator statement proof of citizenship",
+        "search: gophouse Michigan House Republicans election integrity citizenship voter ID Hall Matt Hall",
+        "search: Michigan state representative newsletter SAVE Act married women name change proof of citizenship",
+        "search: Michigan state senator Rick Outman Jonathan Lindsey McBroom Damoose election bills citizenship voter ID",
+        "search: Sen. Jeff Irwin SAVE Act disenfranchise local voters",
+        "search: Michigan House Democrats poll tax proof of citizenship Koleszar Wooden Tsernoglou Arbit statement HJR B",
+        "search: Michigan House leaders White House ad SAVE Act Hall Michigan Advance",
+        "search: Michigan House Resolution 244 urging Congress SAVE Act sponsor",
+        "search: Michigan House passes HB 4765 proof of citizenship voter ID April 2026 Woolford vote Democrats said",
+        "search: Michigan Senate Democrats Mallory McMorrow Sam Singh Stephanie Chang statement voting rights proof of citizenship amendment",
+        "search: Michigan Republicans promote voter ID amendment noncitizen voter registration video August 2026 state senator representative",
+        "search: \"Michigan Election Security Act\" Wooden representative bills"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

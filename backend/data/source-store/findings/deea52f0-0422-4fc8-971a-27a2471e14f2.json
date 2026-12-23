@@ -1,0 +1,50 @@
+{
+  "politician_id": "deea52f0-0422-4fc8-971a-27a2471e14f2",
+  "findings": [
+    {
+      "id": "62f7e12bc7267d55603cb6d9fdaa6307e5aaf57d5cc797e272048fb57bf6da70",
+      "kind": "record",
+      "url": "https://oag.ca.gov/system/files/attachments/press-docs/Complaint_2.pdf",
+      "date": "2023-10-05",
+      "date_precision": "day",
+      "instrument_id": "CA-MEASURE-A-2024",
+      "act": "yea",
+      "motion": "act",
+      "note": "Voted Yes on the City Council (Ayes: Van Der Mark, Strickland, McKeon, and Burns) to approve new Charter Sections 702 and 705 for the March 5, 2024 ballot. Official minutes, printed as an exhibit in this court filing.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Huntington Beach California voter ID city council charter amendment Measure A",
+        "search: Huntington Beach council voter ID Gruel OR \"Van Der Mark\" OR \"Pat Burns\" OR \"Casey McKeon\" OR \"Chad Williams\" OR \"Butch Twining\" OR \"Don Kennedy\" statement",
+        "search: Huntington Beach city council voter ID 2025 2026 Supreme Court petition council vote SAVE America Act resolution",
+        "https://www.courthousenews.com/huntington-beach-city-council-votes-to-add-voter-id-charter-amendment-to-march-ballot/",
+        "https://voiceofoc.org/2024/03/leon-huntington-beach-voted-yes-on-voter-id-requirements-at-the-polls-potential-impacts-for-its-people",
+        "https://kfiam640.iheart.com/content/2025-09-04-huntington-beach-plans-voter-id-law-for-2026-elections",
+        "https://abc7.com/post/huntington-beach-measure-a-orange-county-oc/14393353/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

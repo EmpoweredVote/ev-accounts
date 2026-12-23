@@ -121,6 +121,27 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a57a6e04fde400ca1ce30e575bc7532757b749de62925653f563ba5d402d62e5",
+      "kind": "own-words",
+      "url": "https://www.nbcchicago.com/news/local/heres-how-the-save-act-could-radically-change-voting-in-illinois/3903777/?amp=1",
+      "date": "2026-02-25",
+      "date_precision": "day",
+      "passage": "The SAVE Act isn't about stopping fraud — it's about stopping voters",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Own post against the SAVE Act only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -146,6 +167,30 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.042Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"JB Pritzker\" \"voter ID\" OR \"photo ID\"",
+        "search: \"JB Pritzker\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"JB Pritzker\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://www.yahoo.com/news/pritzker-pushes-back-trump-election-233404814.html",
+        "https://capitolfax.com/2025/03/26/pritzker-we-will-not-blindly-follow-illegal-orders",
+        "https://www.yahoo.com/news/illinois-not-require-proof-citizenship-133659018.html",
+        "https://www.yahoo.com/news/illinois-defy-trump-voter-order-202713862.html",
+        "https://capitolnewsillinois.com/news/doj-demands-sensitive-illinois-voter-registration-data-after-state-responds/",
+        "https://capitolfax.com/2021/06/23/illinois-new-election-law-is-an-electoral-dichotomy-with-whats-going-on-in-gop-states",
+        "https://www.nbcchicago.com/news/local/heres-how-the-save-act-could-radically-change-voting-in-illinois/3903777/?amp=1"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

@@ -585,6 +585,28 @@
           "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
         }
       }
+    },
+    {
+      "id": "f3d9a0913e3ac692bffc65c9dd8ea8355be0fb94b58aae4159f377f1557012da",
+      "kind": "record",
+      "url": "https://legiscan.com/KY/bill/HB923/2026",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-923-2026",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Sponsored Kentucky House Bill 923 (2026). The county clerk must confirm each new applicant's citizenship with the Social Security Administration, and registers the applicant if that check verifies citizenship. A government record showing citizenship becomes a condition of registering. The bill says: \"Verify with the United States Social Security Administration that the applicant is a citizen of the United States ... If the applicant is verified as a United States citizen\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

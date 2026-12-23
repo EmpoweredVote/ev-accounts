@@ -170,6 +170,27 @@
         "fetched_at": "2026-12-23T13:48:20.037Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f988a1e8e5b5d6cfb8f96e596c93713926e86b6e31f6a900ac5cab349bd37084",
+      "kind": "own-words",
+      "url": "https://townhall.com/news/scott-mcclallen/2026/02/22/gavin-newsom-bernie-sanders-say-they-dont-know-how-to-get-birth-certificate-n2671711",
+      "date": "2026-02-22",
+      "date_precision": "day",
+      "passage": "I have no clue where mine is",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Complains about SAVE Act birth certificate demand only",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -222,6 +243,31 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.037Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Gavin Newsom\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Gavin Newsom\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: \"Gavin Newsom\" voter ID would support instead sworn statement utility bill interview",
+        "https://www.newsweek.com/gavin-newsom-bans-california-requiring-id-vote-1961685",
+        "https://www.democracydocket.com/news-alerts/california-gover",
+        "https://sr32.senate.ca.gov/sites/sr32.senate.ca.gov/files/SB-1174%20Veto%20Letter.pdf",
+        "https://abcnews4.com/news/lowcountry-and-state-politics/we-are-turning-the-clock-back-rep-clyburn-says-of-save-act-on-gavin-newsoms-podcast",
+        "https://townhall.com/news/scott-mcclallen/2026/02/22/gavin-newsom-bernie-sanders-say-they-dont-know-how-to-get-birth-certificate-n2671711",
+        "https://www.foxnews.com/politics/california-voter-id-initiative-clears-signature-threshold-setting-up-november-showdown-newsom",
+        "https://dailybruin.com/2026/11/10/heres-what-to-know-about-some-of-gov-newsoms-final-bills-in-office/",
+        "https://laist.com/news/politics/huntington-beach-voter-id-law-newsom"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

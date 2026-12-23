@@ -2211,6 +2211,31 @@
         "fetched_at": "2026-12-23T08:23:22.261Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "95bbdc06201145f5c099b011f6358958e968c2f1ee67a2c288874a947e611be5",
+      "kind": "record",
+      "url": "https://legiscan.com/US/bill/HB1/2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1-2021",
+      "act": "sponsor",
+      "motion": "sponsor list",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Listed as a co-sponsor of the bill.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2329,6 +2354,25 @@
       "found": 4,
       "at": "2026-12-23T08:23:22.261Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Brad Sherman\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Brad Sherman\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR press release",
+        "search: \"Brad Sherman\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://sherman.house.gov/media-center/press-releases/sherman-colleagues-to-introduce-the-john-r-lewis-voting-rights",
+        "https://votesmart.org/candidate/public-statements/142/brad-sherman/12/elections"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

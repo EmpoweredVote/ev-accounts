@@ -1,0 +1,43 @@
+{
+  "politician_id": "9ad1c15a-020c-52d5-8e5b-91e7e2a1a944",
+  "findings": [
+    {
+      "id": "897e1cdcbe2ea12abdaad9530a1127dad123ef775a54e62d94adc7c038d82e78",
+      "kind": "own-words",
+      "url": "https://theindianalawyer.com/articles/complaint-filed-over-voter-registration-practices-in-tippecanoe-county",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "help him understand the identity requirements",
+      "note": "Short quote on explaining existing requirements, no view",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Tippecanoe County Indiana \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" council commissioner sheriff",
+        "https://indianacapitalchronicle.com/2023/01/09/county-violated-voter-registration-laws-indiana-election-leaders-rule/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

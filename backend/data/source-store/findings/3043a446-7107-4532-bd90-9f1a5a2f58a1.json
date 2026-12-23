@@ -60,6 +60,28 @@
         "fetched_at": "2026-12-23T13:48:20.053Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0d52bc5e3d9e189bb821bee9f86bb6fa7242c3a57f41f1664d9cf6e0781543f4",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/sess124_2021-2022/bills/108.htm",
+      "date": "2022-05-13",
+      "date_precision": "day",
+      "instrument_id": "SC-S-108-2022",
+      "act": "signed",
+      "motion": "act",
+      "note": "Signed the bill as governor on May 13, 2022.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -84,6 +106,28 @@
       "found": 3,
       "at": "2026-12-23T13:48:20.053Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Henry McMaster\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Henry McMaster\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Henry McMaster\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://wlos.com/news/local/gov-mcmaster-signs-law-early-voting-south-carolina-june-primaries-may-13-2022",
+        "https://www.audacy.com/989word/news/local/gov-mcmaster-signs-election-integrity-bill-into-law",
+        "https://www.wrdw.com/2022/05/13/gov-mcmaster-signs-election-reform-bill/",
+        "https://www.live5news.com/2022/05/13/gov-mcmaster-signs-election-reform-bill/",
+        "https://www.fitsnews.com/?p=545204"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

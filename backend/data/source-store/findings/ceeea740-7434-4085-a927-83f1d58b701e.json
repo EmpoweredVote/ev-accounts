@@ -764,6 +764,28 @@
           "sha256": "e157741e3f53aef2743d73dad7ce843c59fdfaa296ea7b9e288bc03985ce47ab"
         }
       }
+    },
+    {
+      "id": "ce9f49b06ef40878c05a945fc2ca939e2b4c558f08b17008c722ecb9ee0e9c6b",
+      "kind": "record",
+      "url": "https://legiscan.com/FL/bill/H0831/2025",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "FL-H-831-2025",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Joined as a sponsor of Florida House Bill 831 (2025). New registrants who use a driver license or state ID number must have it checked against state records that show they are a citizen. Most others must show a document such as a passport, birth certificate or naturalization papers before they first vote. The bill says: \"and is classified as that of a United States citizen in ... United states birth certificate, accompanied by an\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

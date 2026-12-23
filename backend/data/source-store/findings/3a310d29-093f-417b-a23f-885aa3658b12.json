@@ -563,6 +563,50 @@
           "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
         }
       }
+    },
+    {
+      "id": "d9975af5ac84ea09b0004a3edc6cc01bfb38e1a3c2898711eca09ad7aed58c4f",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB106/2021/X1",
+      "date": "2021-07-08",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-106-S1-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Sponsored Texas House Bill 106 (special session) (2021). A voter could vote with two papers that have no photo, such as a utility bill and a bank statement, without signing a declaration. Photo ID would no longer be required, because other proof is accepted. The bill says: \"two forms of identification listed under Section 63.0101(b), including one form that contains the voter ... a copy of a current utility bill\". Sponsored Texas House Bill 230 (2021).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ffeb9920931b1a949fcf5c77513c676aaf1862b1248739f1ec89be6bd0f1d162",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/HB230/2021",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-230-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Sponsored Texas House Bill 106 (special session) (2021). A voter could vote with two papers that have no photo, such as a utility bill and a bank statement, without signing a declaration. Photo ID would no longer be required, because other proof is accepted. The bill says: \"two forms of identification listed under Section 63.0101(b), including one form that contains the voter ... a copy of a current utility bill\". Sponsored Texas House Bill 230 (2021).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

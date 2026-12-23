@@ -175,9 +175,9 @@
       }
     },
     {
-      "id": "9370965111be57f988e36fca3437998fd46ea914829cfb0fd75a15c36aca99e3",
+      "id": "fcdbd8784e922f9c85c540daddafa8ff5404e0b76109c3795b7bb75bcc4077da",
       "kind": "record",
-      "url": "https://www.legis.ga.gov/legislation/ (SB 67 detail page and API return 401/script only; not bypassed). History from Senate Journal 2021 index pages 201, 790, 821, 844-846, 851; House Journal 2021 index pages 1172, 1173, 1262; 2022 Senate Journal index \"No action in 2022\".",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20212022/198450",
       "date": "2021",
       "date_precision": "year",
       "instrument_id": "GA-SB-67-2021",
@@ -197,9 +197,9 @@
       }
     },
     {
-      "id": "718f079c52684f8bcd8dd463d136c7e4d21ac20935cb22e9d6866e9b2812ea6e",
+      "id": "831c9f1fce9542480a124fc85540cce0e5a3f14a8fa49affe2d1a81eda6bc894",
       "kind": "record",
-      "url": "https://legis.ga.gov/legislation/60009 (the page shell loads; the detail API behind it answers 401 and was not bypassed). History from Senate Journal 2021 index pp. 867, 1053, 1145, 1270, 1272, 1313, 1322, 1323, 1344, 1345 and House Journal 2021 index pp. 2130, 2297, 2304.",
+      "url": "https://legis.ga.gov/legislation/60009",
       "date": "2021",
       "date_precision": "year",
       "instrument_id": "GA-SB-241-2021",
@@ -859,6 +859,28 @@
         "fetched_by": "signed-papers",
         "fetched_at": "2026-12-23T08:23:22.224Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "e171cf6e0fe2c409034b001d03da8354d66b89d51f71c8f0ada32af0b3c44131",
+      "kind": "record",
+      "url": "https://legiscan.com/GA/bill/SB175/2021",
+      "date": "2021-02-11",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-175-2021",
+      "act": "sponsor",
+      "motion": "LegiScan record, read from our copy on disk",
+      "note": "Voted for Georgia Senate Bill 67 on February 23, 2021. To get a mail ballot, a voter must give a driver's license or ID card number, or a copy of an accepted ID, with the application. Only military and overseas voters are exempt, and a voter who leaves it out may fix the problem but has no sworn statement to use instead. The bill says: \"the application shall also provide either: (i) The elector's date of birth and the elector's Georgia driver's license number or the elector's personal identification card number ... A photocopy of one of the forms of identification specified in subsection (a) o",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-22T23:59:00Z",
+        "method": "curl"
       }
     }
   ],

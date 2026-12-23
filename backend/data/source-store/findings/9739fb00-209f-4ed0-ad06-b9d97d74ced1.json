@@ -180,6 +180,27 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cd6e09484093005ee8ca7541c465e8b5c708668a4166c2fb1d2537ed0fcb1852",
+      "kind": "own-words",
+      "url": "https://www.wcpo.com/news/state/state-ohio/ohio-gov-mike-dewine-vetoes-bill-requiring-photo-id-to-mail-in-vote",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "passage": "House Bill 472 would not discourage fraud, would not add any real security, and would create an additional and significant burden for Ohioans who vote by mail.",
+      "instrument_id": "OH-HB-472-2026",
+      "note": "From the governor's full veto message on House Bill 472, printed by a news site.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -214,6 +235,31 @@
       "found": 1,
       "at": "2026-12-23T15:53:40.844Z",
       "by": "stage5-head"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Mike DeWine\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Mike DeWine\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Mike DeWine\" voter ID would support instead sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://wtop.com/national/2026/06/dewine-vetoes-bill-requiring-photo-id-for-mail-voting-in-ohio/",
+        "https://www.scrippsnews.com/politics/elections/dewine-vetoes-bill-requiring-photo-id-for-mail-voting-in-ohio",
+        "https://news.ballotpedia.org/2026/07/06/ohio-governor-vetoes-bill-requiring-photo-id-for-absentee-voting/",
+        "https://abc6onyourside.com/news/local/gov-dewine-signs-bills-into-law-issues-vetoes-for-hb-173-hb-472",
+        "https://news.yahoo.com/gov-mike-dewine-signs-photo-220103008.html",
+        "https://abc6onyourside.com/news/local/bipartisan-elections-official-agree-ohio-doesnt-need-photo-id-for-voting-12-20-2022-mike-dewine-aaron-ockerman-elections-bill-seitz",
+        "https://www.jurist.org/news/2023/01/ohio-governor-signs-law-requiring-photo-id-for-in-person-voting",
+        "https://www.dailysignal.com/2026/03/25/save-america-act-thrusts-ohio-lawmakers-into-the-news/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

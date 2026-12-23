@@ -352,6 +352,28 @@
         "fetched_at": "2026-12-23T13:48:20.043Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dd58c16e63df1fe1336864f0811c54a806ad58ad670e8e9b0b13dd7deefbfcf3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li/b2025_26/measures/hb2437/",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KS-HB-2437-2025",
+      "act": "vetoed",
+      "motion": "act",
+      "note": "Vetoed the bill as governor; lawmakers then overrode the veto.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -437,6 +459,31 @@
       "found": 0,
       "at": "2026-12-23T19:15:00Z",
       "by": "border-security statewide own-words search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Laura Kelly\" Kansas governor \"voter ID\" OR \"photo ID\"",
+        "search: \"Laura Kelly\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Laura Kelly\" Kansas voter ID would support instead sworn statement utility bill interview questionnaire",
+        "https://sos.ks.gov/publications/sessionlaws/2026/Messages-24-HB-2587.html",
+        "https://news.ballotpedia.org/2026/04/29/kansas-legislators-override-veto-on-citizenship-checks-for-voter-list-maintenance-enact-three-other-election-bills-in-2026-session/",
+        "https://www.yahoo.com/news/laura-kelly-vetoes-two-election-222921796.html",
+        "https://www.aol.com/laura-kelly-vetoes-two-election-222921986.html",
+        "https://news.yahoo.com/kansas-gov-kelly-vetoes-gop-194218608.html",
+        "https://www.ntd.com/gop-lawmakers-overturn-save-kansas-act-veto_1138645.html",
+        "https://governor.kansas.gov/?p=43008",
+        "https://www.kctv5.com/2026/03/30/election-battles-brew-kansas-new-laws-court-fights-voting-rights-clash/?outputType=amp"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

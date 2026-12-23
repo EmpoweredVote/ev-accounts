@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-23T16:47:37.024Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c29d74db20103c8a4680dea9ac49a7e372db75c29055857978cd960f01b29761",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/utah-legislature-approves-bill-require-024719633.html",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "It's a lot easier to get a hold of somebody's last four (digits) of their state ID than it is to be able to forge their signature",
+      "note": "Criticises one bill provision; does not say signature alone is enough.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -35,6 +55,25 @@
       "found": 1,
       "at": "2026-12-23T16:47:37.024Z",
       "by": "source-collector + script (loc/)"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Weber County Utah \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" commission clerk Ricky Hatch",
+        "https://www.ksl.com/article/weber-county-citizenship-review-verifies-996-of-voters-finds-three-noncitizens/51617445",
+        "https://www.yahoo.com/news/utah-legislature-approves-bill-require-024719633.html",
+        "https://standard.net/news/2025/mar/05/utah-bill-to-require-voter-id-changes-again",
+        "https://www.yahoo.com/news/did-utah-vote-mail-reform-030000641.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

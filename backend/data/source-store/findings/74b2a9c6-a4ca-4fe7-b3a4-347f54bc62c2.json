@@ -2472,6 +2472,26 @@
         "fetched_at": "2026-12-23T08:23:22.260Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0fbd62cec28ff670d1da627b39fbb8853f71073cb4694c62985513b7a19e7f8d",
+      "kind": "own-words",
+      "url": "https://adamsmith.house.gov/news/press-releases/smith-statement-pennsylvania-voter-id-ruling",
+      "date": "2012",
+      "date_precision": "year",
+      "passage": "allowing individuals to present a signed affidavit confirming their identity, in place of photo identification",
+      "note": "Backed a 2012 federal bill that would let voters sign a sworn statement in place of showing photo ID. Their words: \"allowing individuals to present a signed affidavit confirming their identity, in place of photo identification\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2501,6 +2521,31 @@
       "found": 4,
       "at": "2026-12-23T08:23:22.260Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Adam Smith Washington congressman \"voter ID\" OR \"photo ID\"",
+        "search: Adam Smith Washington congressman \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: Adam Smith Washington congressman voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://adamsmith.house.gov/news/press-releases/smith-criticizes-voter-id-measure",
+        "https://adamsmith.house.gov/news/press-releases/smith-statement-pennsylvania-voter-id-ruling",
+        "https://adamsmith.house.gov/news/press-releases/representative-smith-votes-against-bill-disenfranchise-married-women-deployed",
+        "https://federalwaymirror.com/?p=68219",
+        "https://www.kentreporter.com/news/save-act-could-disenfranchise-millions-of-voters/",
+        "https://www.auburn-reporter.com/?p=64226",
+        "https://www.spokesman.com/stories/2026/feb/11/house-republicans-pass-save-america-act-to-require/",
+        "https://adamsmith.house.gov/news/press-releases/rep-smith-statement-passage-hr-1-historic-voting-rights-anti-corruption-and"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

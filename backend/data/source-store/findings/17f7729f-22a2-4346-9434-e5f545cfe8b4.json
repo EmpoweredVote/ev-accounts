@@ -478,6 +478,49 @@
         "fetched_at": "2026-12-22T20:44:09.908Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "66b4e90e0c13ce9e510a4e0996c58d848d214ac393891df2da736c0e01bbbb88",
+      "kind": "record",
+      "url": "https://legiscan.com/US/rollcall/SB1383/id/1671671",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "US-S-1383-2026",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No on On the Cloture Motion S.Amdt. 4732 to S.Amdt. 4420 to S. 1383 (No short title on file) RC# (53-47).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f61515fc11393b148beb9907b712fefef90ee799cbe80379fb555c8a4f372fdb",
+      "kind": "own-words",
+      "url": "https://www.alsobrooks.senate.gov/?p=11244",
+      "date": "2026-03-20",
+      "date_precision": "day",
+      "passage": "You don’t save America by silencing the voices of Americans",
+      "instrument_id": "US-S-1383-2026",
+      "note": "Floor speech against SAVE Act; no proof standard stated.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -588,6 +631,28 @@
       "found": 0,
       "at": "2026-12-22T23:50:45.226Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: Angela Alsobrooks \"voter ID\" OR \"photo ID\"",
+        "search: Angela Alsobrooks \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement press release",
+        "search: Angela Alsobrooks voter ID would support sworn statement utility bill interview questionnaire",
+        "https://www.alsobrooks.senate.gov/?p=11244",
+        "https://www.alsobrooks.senate.gov/news/in-the-news/afro-sen-angela-alsobrooks-joins-leaders-from-the-black-womens-roundtable-to-champion-voting-rights/",
+        "https://www.govinfo.gov/content/pkg/CREC-2026-03-19/html/CREC-2026-03-19-pt1-PgS1314.htm",
+        "https://www.alsobrooks.senate.gov/news/press-releases/alsobrooks-introduces-bill-to-combat-modern-day-voter-suppression-and-intimidation",
+        "https://naacp.org/sites/default/files/documents/Maryland-Senate-guide-2024.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

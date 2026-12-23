@@ -847,6 +847,28 @@
           "sha256": "628ffd39eaa501988ef881024519796c9a80765cf388f1c475d8bfebbb7711c7"
         }
       }
+    },
+    {
+      "id": "2b25dce9b9432af75407408840590a40b8a4a397e2f51e0ea1b973a496405ae4",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0061&item=1&snum=132",
+      "date": "2025-01-08",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-38-2025",
+      "act": "sponsor",
+      "motion": "official vote or sponsor list",
+      "note": "Joined as a sponsor of Maine LD 38 (2025). The bill requires photo ID to vote in person and offers a free photo ID card to people who have none. It does not say that a voter who comes without photo ID is turned away or that the ballot is not counted. The bill says: \"A voter who wishes to vote must ... present proof of identity in the form of a photograph identification document\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T08:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": []

@@ -40,6 +40,26 @@
         "fetched_at": "2026-12-23T13:48:20.057Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "69472b729c04cfa40a508b3973246239c54ab9f4daa61b12b133b959918fa630",
+      "kind": "own-words",
+      "url": "https://www.newsandsentinel.com/news/local-news/2026/03/west-virginia-secretary-of-state-warner-preparing-for-2026-primary-watching-save-america-act/",
+      "date": "2026-03",
+      "date_precision": "month",
+      "passage": "I think the policy is good, but the devil is in the details",
+      "note": "As West Virginia's top elections official, called the SAVE America Act good policy in March 2026, but raised concerns about carrying it out. The act requires proof of citizenship to register to vote. Their words: \"I think the policy is good, but the devil is in the details\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -62,6 +82,27 @@
       "found": 2,
       "at": "2026-12-23T13:48:20.057Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Kris Warner\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Kris Warner\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Kris Warner\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://sos.wv.gov/article/secretary-state-kris-warner-applauds-legislature-west-virginias-photo-id-vote-legislation",
+        "https://sos.wv.gov/article/warner-applauds-legislature-passing-election-integrity-legislation-including-voter-photo-id",
+        "https://www.newsandsentinel.com/news/local-news/2026/03/west-virginia-secretary-of-state-warner-preparing-for-2026-primary-watching-save-america-act/",
+        "https://wvpublic.org/story/government/w-va-voters-now-required-to-show-photo-ids/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

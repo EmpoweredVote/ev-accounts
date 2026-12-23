@@ -2150,6 +2150,26 @@
         "fetched_at": "2026-12-23T08:23:22.257Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b6b25f50d2561fe8bb3fe24b97960f7def8fc6eedc23fb14e51d688d0b922387",
+      "kind": "own-words",
+      "url": "https://www.ricklarsen.org/2023/03/12/i-say-voting-you-say-rights/",
+      "date": "2023-03-12",
+      "date_precision": "day",
+      "passage": "The America Votes Act will make it easier for folks to register to vote and cast their ballot because it will remove burdensome voter ID laws that disproportionately affect marginalized communities",
+      "note": "Reintroduced a federal bill in March 2023 that would let voters sign a sworn statement in place of showing the ID a state requires. Their words: \"The America Votes Act will make it easier for folks to register to vote and cast their ballot because it will remove burdensome voter ID laws that disproportionately affect marginalized communities\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -2258,6 +2278,31 @@
       "found": 3,
       "at": "2026-12-23T08:23:22.257Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Rick Larsen\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Rick Larsen\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Rick Larsen\" voter ID would support sworn statement OR \"utility bill\" OR interview OR questionnaire",
+        "https://larsen.house.gov/press-release/larsen-veasey-bill-fights-voter-discrimination",
+        "https://larsen.house.gov/press-release/larsen-bill-will-combat-voter-suppression-providing-better-option-voter-id-laws",
+        "https://larsen.house.gov/press-release/larsen-bill-fights-discrimination-resulting-voter-id-laws",
+        "https://veasey.house.gov/media-center/press-releases/veasey-larsen-reintroduce-bill-to-fight-discriminatory-voter-id-laws",
+        "https://www.ricklarsen.org/2023/03/12/i-say-voting-you-say-rights/",
+        "https://www.ricklarsen.org/2019/02/13/democratic-process-people/",
+        "https://www.spokesman.com/stories/2026/feb/11/house-republicans-pass-save-america-act-to-require/",
+        "https://www.npr.org/transcripts/161414286"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

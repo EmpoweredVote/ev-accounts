@@ -211,6 +211,26 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a1f09b90b164163eab3626771e7ddbfb878e1fa72bef0ac27540679abace7c4b",
+      "kind": "own-words",
+      "url": "https://wvpublic.org/story/government/w-va-voters-now-required-to-show-photo-ids/",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "No photo ID, no vote",
+      "note": "As governor, signed West Virginia House Bill 3016 in April 2025, which requires photo ID to vote. Their words: \"No photo ID, no vote\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T13:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -246,6 +266,28 @@
       "found": 7,
       "at": "2026-12-23T13:48:20.057Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by person"
+      ],
+      "places": [
+        "search: \"Patrick Morrisey\" \"voter ID\" OR \"photo ID\"",
+        "search: \"Patrick Morrisey\" \"proof of citizenship\" OR \"SAVE Act\" OR \"SAVE America Act\" statement OR \"press release\"",
+        "search: \"Patrick Morrisey\" voter ID would support instead sworn statement utility bill interview OR questionnaire",
+        "https://governor.wv.gov/article/governor-patrick-morrisey-signs-voter-id-bill-law",
+        "https://www.yahoo.com/news/morrisey-signs-bill-requiring-photo-035900935.html",
+        "https://www.yahoo.com/news/voter-id-bill-signed-law-133400874.html",
+        "https://woay.com/?p=123659",
+        "https://www.wcbcradio.com/archives/archiv/morrisey-signs-voter-id-bill-into-law"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

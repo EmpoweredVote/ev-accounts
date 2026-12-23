@@ -728,6 +728,50 @@
           "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
         }
       }
+    },
+    {
+      "id": "0da3e17cf42858840b09ca1a8a42190c9705998a558e206726162222f9d714f5",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1334/id/1291245",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1334-2023",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (36-12).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c943943a6ba715d5f07b884e896f5cc6449d5b3c2ffe03217455abcbd3834b9",
+      "kind": "record",
+      "url": "https://legiscan.com/IN/rollcall/HB1485/id/1038008",
+      "date": "2021-03-25",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1485-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (42-8).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -822,6 +866,92 @@
       "found": 0,
       "at": "2026-12-23T16:16:35.626Z",
       "by": "leg-trial"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by state"
+      ],
+      "places": [
+        "search: Indiana Vote411 voter guide candidate answers voter ID General Assembly",
+        "search: Indiana House Democrats voter ID proof of citizenship SAVE Act statement representative",
+        "search: Indiana legislator candidate questionnaire voter ID Indiana Capital Chronicle",
+        "search: Indiana Senate Democrats Greg Taylor Fady Qaddoura voter ID citizenship verification bill statement",
+        "search: Indiana mail ballot ID number bill testimony Rep. Carey Hamilton OR Matt Pierce OR Ed Delaney",
+        "search: Indiana candidate debate voter ID election integrity Indiana House candidate interview",
+        "search: Indiana Republican legislators SAVE Act proof of citizenship register to vote Indiana lawmakers",
+        "search: Indiana Citizenship verification voter registration bill 2025 House Elections Committee Wait Lawson Bennett",
+        "search: Indiana House Democratic Caucus news release voter ID absentee ballot",
+        "search: Indiana Senate candidate forum voter ID 2024 Yoder Pol Ellington Fiechter",
+        "search: Indiana Citizen lawmakers voter ID early voting ID bill Senate Elections Committee 2026",
+        "search: League of Women Voters Indiana legislators voter ID candidate responses Indiana Voter Guide",
+        "search: HB 1680 Indiana proof of citizenship Democrats Pierce Hamilton Porter Pryor Summers floor vote",
+        "search: Indiana SB 10 student ID not valid voter ID senators vote",
+        "search: Indiana 2024 HB 1264 House debate Democrats Moed Dvorak Klinker Pack Summers citizenship",
+        "search: Ballotpedia Candidate Connection Indiana House voter ID photo ID candidate survey 2024",
+        "search: Indiana Democrats lawsuit voter citizenship crosscheck naturalized voters lawmaker quoted 2026",
+        "search: Indiana House Republican candidate website election integrity voter ID Cole Novak Dant Chesser",
+        "search: Indiana House Bill 1264 proof of citizenship voter registration legislators debate",
+        "search: Indiana Senate Bill 10 2025 voter ID mail ballot Democrats said floor debate",
+        "search: Indiana mail-in ballot ID number bill Rep. Carey Hamilton Matt Pierce testimony",
+        "search: Indiana Senate Democrats voter ID bill Qaddoura Taylor Yoder",
+        "search: Indiana Capital Chronicle voter ID citizenship bill House committee Wait Lawson",
+        "search: Indiana SAVE Act legislators Garcia Wilburn Hatcher",
+        "search: Indiana 2024 HB 1264 citizenship verification Senate vote Democrats opposed",
+        "search: Indiana voter ID law 2005 Randolph Summers",
+        "search: Indiana student ID voting bill Gore",
+        "search: iga.in.gov voter ID absentee ballot bill Wesco",
+        "search: Indiana Democrats proof of citizenship voting bill House Democrats",
+        "search: Indiana Senate Elections Committee citizenship bill 2026",
+        "search: Indiana HB 1680 2025 proof of citizenship House vote",
+        "search: Hamilton amendment HB 1264 election security floor",
+        "search: Indiana 2026 session elections bill Pol Pierce",
+        "search: indianahousedemocrats.org voter ID student ID",
+        "search: indianasenatedemocrats.org election bill voter ID citizenship",
+        "search: Indiana House passes student ID ban SB 10 floor debate",
+        "search: Indiana Democratic legislators voter ID mail ballots bill statement caucus",
+        "search: Indiana House Democrats press release proof of citizenship voter registration HB 1264",
+        "search: Indiana Senate Democrats SAVE Act statement Qaddoura OR Yoder OR Taylor OR Randolph",
+        "search: Indiana lawmakers op-ed voter ID absentee ballot citizenship verification",
+        "search: Indiana Republican legislators Morales Wait Fiechter Bennett voter ID citizenship bill quote",
+        "search: Indiana legislators letter SAVE America Act Congress signed state lawmakers",
+        "search: Indiana General Assembly 2025 election bill citizenship check voter rolls Carey Hamilton Matt Pierce",
+        "search: Indiana Capital Chronicle voter ID ballots bill lawmakers said",
+        "search: Indiana mail ballot ID number driver's license absentee application law legislators",
+        "search: indianahousedemocrats.org voting ID election bill",
+        "search: Indiana Senate Democrats newsletter election law photo ID voters",
+        "search: Indiana 2026 session bill proof of citizenship vote Democrats oppose House committee testimony",
+        "search: Indiana House Democrat Carey Hamilton OR Ragen Hatcher OR Victoria Garcia Wilburn proof of citizenship voter registration bill said",
+        "search: indems.org press release student ID voting SB 10 Democrats statement",
+        "search: Indiana Senate Democrats Greg Taylor election bill SB 10 student ID voting floor speech",
+        "search: Indiana naturalized citizens lawsuit proof of citizenship voter registration lawmakers react Democrats",
+        "search: Indiana Senate committee HB 1679 HB 1680 proof of citizenship amendment removed lawmakers",
+        "search: Indiana state representative candidate voter ID questionnaire Indiana Citizen voter guide 2026",
+        "search: Indiana House Republicans press release Wesco Wait election integrity citizenship voter ID Rep. quote",
+        "search: Indiana Citizen Election security bill clears Indiana House Democrats concerns",
+        "https://indianasenatedemocrats.org/newsroom/page/48/",
+        "https://indianasenatedemocrats.org/newsroom/page/16/",
+        "https://www.ipm.org/2023-04-04/indiana-senate-backs-gop-bill-tightening-mail-voter-rules",
+        "https://indianacapitalchronicle.com/2025/01/28/elections-bill-would-strike-down-student-ids-as-voting-option/",
+        "https://www.ipm.org/2025-02-06/senate-republicans-advance-bill-to-ban-use-of-student-ids-when-voting",
+        "https://www.wfyi.org/news/articles/student-ids-banned-as-voter-identification-under-bill-headed-for-indiana-senate-floor",
+        "https://www.ipm.org/news/2026-02-16/republicans-revive-push-to-shorten-indianas-early-voting-period",
+        "https://www.ipm.org/2024-03-21/candidates-for-local-state-office-meet-at-bloomington-youth-voter-forum",
+        "https://indianacapitalchronicle.com/2025/04/08/senate-sends-vote-center-study-student-id-voting-ban-income-tax-cuts-to-governor/",
+        "https://www.wfyi.org/news/articles/senate-republicans-advance-bill-to-ban-use-of-student-ids-when-voting",
+        "https://boltsmag.org/indiana-banning-student-id-for-voting/",
+        "https://indianacapitalchronicle.com/2024/02/13/controversial-elections-security-bill-could-see-changes/",
+        "https://www.wfyi.org/news/articles/supporters-say-bill-headed-to-governor-enhances-election-security-critics-say-it-invites-lawsuits",
+        "https://www.wfyi.org/news/articles/officials-advocates-flag-privacy-voter-suppression-concerns-for-election-security-bill",
+        "https://www.ibj.com/articles/indiana-senate-backs-gop-bill-tightening-mail-voter-rules",
+        "https://indianacapitalchronicle.com/2023/03/07/mail-in-voter-id-bill-faces-barrage-of-criticism-vote-delayed-with-changes-expected/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
     }
   ]
 }

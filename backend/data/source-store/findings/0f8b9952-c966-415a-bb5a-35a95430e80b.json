@@ -549,6 +549,28 @@
           "sha256": "fc8d2069f0bc71c238211bfd8d4bf641392d5d4cab54bbd69ca2295de3628142"
         }
       }
+    },
+    {
+      "id": "d16c1edfce45210faede50c72369af2c758f7d6fd46a32003485a51d713c7b0f",
+      "kind": "record",
+      "url": "https://legiscan.com/TX/bill/SB16/2025",
+      "date": "2025-03-11",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-16-2025",
+      "act": "sponsor",
+      "motion": "listed as a co-sponsor",
+      "note": "Joined as a sponsor of Texas Senate Bill 16 (2025). The bill requires everyone registering to vote to prove citizenship, with papers such as a passport or birth certificate or through a government record that confirms it. People whose citizenship is not proved may vote only in races for Congress. The bill says: \"A person desiring to register to vote shall submit to the registrar a copy of one of the following documents: (1) a United States passport or passport card issued to the person\".",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 revision 7",
+        "fetched_at": "2026-12-23T18:30:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

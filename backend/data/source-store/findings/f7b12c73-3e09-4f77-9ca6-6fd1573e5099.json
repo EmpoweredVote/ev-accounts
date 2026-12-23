@@ -1,0 +1,45 @@
+{
+  "politician_id": "f7b12c73-3e09-4f77-9ca6-6fd1573e5099",
+  "findings": [
+    {
+      "id": "ecd6220d1e11c00aba447bb4f09a8300d47f9a8a7b251c92d7dfd32c31f5f693",
+      "kind": "own-words",
+      "url": "https://lookout.co/?p=219916",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This is really going to have negative consequences on people’s ability to vote.",
+      "instrument_id": "US-HR-22-2025",
+      "note": "Quoted in a news story on HR 22, a federal bill to require proof of citizenship to register to vote, and a presidential order on elections.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 6",
+        "fetched_at": "2026-12-23T15:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Santa Cruz County California \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" supervisors OR sheriff Clark OR Rosell OR Tricia Webber",
+        "search: Santa Cruz County supervisors oppose SAVE America Act voter ID Manu Koenig OR Felipe Hernandez OR Justin Cummings OR Kimberly De Serpa",
+        "https://lookout.co/?p=219916"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
+}

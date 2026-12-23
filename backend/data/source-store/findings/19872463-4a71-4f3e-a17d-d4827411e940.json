@@ -29,7 +29,72 @@
           "sha256": "8599bf5e56d8378a456fd36d933e5a05733e1a059d642ddb6883c809f6226568"
         }
       }
+    },
+    {
+      "id": "ed216aaaea954cdc00a69c44d28fb7adcb39a31aeb982c1d73bbc2eeddd2ce93",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/rollcall/SB106/id/1119628",
+      "date": "2021-12-15",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-106-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "note": "Voted No (113-87).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6c3c76bcc58c19a297030bb9a3b224516c52815a34e2fc4be1242c592c43b025",
+      "kind": "record",
+      "url": "https://legiscan.com/PA/rollcall/HB1300/id/1100204",
+      "date": "2021-06-22",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1300-2021",
+      "act": "nay",
+      "motion": "recorded vote",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "Voted No (110-91).",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "voting-rights Stage 5 step 11",
+        "fetched_at": "2026-12-23T21:00:00Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "search by place"
+      ],
+      "places": [
+        "search: Philadelphia \"voter ID\" OR \"proof of citizenship\" OR \"SAVE Act\" city council mayor Parker commissioners",
+        "search: Philadelphia City Commissioners Bluestein Deeley Sabir SAVE America Act voter ID statement",
+        "search: Philadelphia City Council resolution SAVE Act OR \"voter ID\" Krasner OR Parker OR Brooks OR Landau"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:00:00Z",
+      "by": "voting-rights Stage 5 web search of 2026-12-22"
+    }
+  ]
 }
