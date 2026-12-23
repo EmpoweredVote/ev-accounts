@@ -94,6 +94,13 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   Also, _(2026-12-23; four of four on each)_: the letter of eleven Michigan senators to Congress of 2021-01-04, which asks for an investigation and says "We do not seek to overturn the
   will of the people"; and the Pennsylvania Senate leaders' letter of the same day, which claims broken rules. The Tennessee legislators' letter to their members of Congress of
   2021-01-05 is not read: only one sentence of it is published, and it gives no word on who won.
+  Also, _(2026-12-23; four of four on each)_: the Georgia House majority leader's letter to the Secretary of State of 2020-12-04, with more than 100 signers, which complains of
+  "significant failures in counties across our state" and asks for two changes before the January 2021 runoffs; the statement of three Cherokee County, Georgia, legislators of
+  2020-12-11, which asks to test voting machines; and the statement of 16 Georgia senators and senators-elect of 2020-12-08 applauding the Texas suit, which claims "misconduct, fraud, and
+  irregularities" in the state's vote. None says who won or that the winner is in doubt.
+  Also, _(2026-12-23; four of four on each)_: the Georgia House majority leader's letter to the Secretary of State of 2020-12-04, with more than 100 signers, which complains of
+  "significant failures in counties across our state" and asks for two changes before the January 2021 runoffs; and the statement of three Cherokee County, Georgia, legislators of
+  2020-12-11, which asks to test voting machines. Neither says who won.
 
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a

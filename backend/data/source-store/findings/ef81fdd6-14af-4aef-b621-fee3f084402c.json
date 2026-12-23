@@ -498,6 +498,26 @@
           "sha256": "224d785ad79f4e8da2380928614cc4e2eb49e1e5d71270e023b7f39c48148f4b"
         }
       }
+    },
+    {
+      "id": "2e519b2a5f91ba4172ed8b1706c36074ae30b7a6290c9724f01ff899684d587f",
+      "kind": "own-words",
+      "url": "https://sairadraper.com/news/draper-paper-20240904",
+      "date": "2024-09-04",
+      "date_precision": "day",
+      "passage": "Georgia would not be in this position– with MAGA taking over the SEB and driving us toward chaos– if “mainstream” Republicans hadn’t rolled with the Big Lie when it was politically expedient for them to do so. The GOP pointed to the lack of confidence in our elections as justification for multiple major election overhauls since 2020",
+      "note": "Own newsletter. SEB is the State Election Board.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.302Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -568,6 +588,19 @@
       ],
       "found": 8,
       "at": "2026-11-12T01:42:02.205Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://sairadraper.com/news/draper-paper-20240904"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.302Z",
       "by": "source-collector"
     }
   ]

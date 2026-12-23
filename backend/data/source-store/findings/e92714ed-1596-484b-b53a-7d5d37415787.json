@@ -683,6 +683,28 @@
           "sha256": "33402b8273846f9ac8459fbfca2e415b2a73429235b3a3de9447b30d8cc21d90"
         }
       }
+    },
+    {
+      "id": "a475ae120e757574c8250b04e4d20c81a48545f9b9bd17853353ecff26671263",
+      "kind": "record",
+      "url": "https://senatepress.net/senators-applaud-state-of-texas-election-challenge.html",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "We applaud the State of Texas for recognizing that the failure of the State of Georgia to follow its own election laws has violated the Equal Protection Act of the U.S. Constitution. This systemic failure to follow the law has allowed misconduct, fraud, and irregularities throughout the voting process of this state. These failures and other fraudulent activities were brought to light at the hearing held in the Georgia State Senate Judiciary Subcommittee last week. We urge the U.S. Supreme Court to accept this very important case submitted last night by the State of Texas.",
+      "act": "signed",
+      "motion": "Signed: joint statement of 16 Georgia state senators and senators-elect applauding the Texas lawsuit, December 8, 2020",
+      "note": "Joint statement of 16 state senators and senators-elect, each named in it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -748,6 +770,19 @@
       ],
       "found": 1,
       "at": "2026-11-12T01:42:01.928Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://senatepress.net/senators-applaud-state-of-texas-election-challenge.html"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.301Z",
       "by": "source-collector"
     }
   ]

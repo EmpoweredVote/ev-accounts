@@ -726,6 +726,66 @@
           "sha256": "f2ed99a146f9625a18ee734cf69f540e9786652ded095c1405a78fcaf679dad3"
         }
       }
+    },
+    {
+      "id": "6f5cdcf1fc31e18831173927a83f7b6dc1f333ce4a45b84636c67ecda9186747",
+      "kind": "own-words",
+      "url": "https://senatepress.net/sen-larry-walker-attends-senate-government-oversight-committee-hearing.html",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "“Over the course of the past few weeks, I, like the rest of my colleagues, have been listening intently to the concerns of Georgians everywhere regarding election improprieties and voting irregularities,” said Sen. Walker. “We want you to know that we hear your voices and we do not take these claims lightly.",
+      "note": "Statement after a Senate committee hearing on how the election was run.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "19221a95989e91bc3aa283e46d3f86b0f452fa9b29ffd11c2d03978fed6060cc",
+      "kind": "own-words",
+      "url": "https://senatepress.net/sen-larry-walker-attends-senate-government-oversight-committee-hearing.html",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "In trying to unpack the current circumstances, I believe we are doing our due diligence to address any possible mishaps to ensure greater confidence in our system for future elections.”",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "90e52c0f4be514c84d1b578003b089d6a579be70ac8641042c5c8da9a63dfa7b",
+      "kind": "own-words",
+      "url": "https://senatepress.net/update-from-the-capitol-week-4.html",
+      "date": "2021-02-08",
+      "date_precision": "day",
+      "passage": "the Senate has also been working to introduce legislation that addresses concerns generated from the November election, namely related to election irregularities and the potential for fraud. To combat that, I introduced my own piece of legislation – Senate Bill 67.",
+      "note": "Own weekly column. The bill asks for proof of identity with requests for mail ballots.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -794,6 +854,20 @@
       ],
       "found": 1,
       "at": "2026-11-12T01:42:02.085Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://senatepress.net/sen-larry-walker-attends-senate-government-oversight-committee-hearing.html",
+        "opened by script: https://senatepress.net/update-from-the-capitol-week-4.html"
+      ],
+      "found": 3,
+      "at": "2026-12-23T22:39:12.301Z",
       "by": "source-collector"
     }
   ]

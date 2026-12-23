@@ -516,6 +516,28 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "dc2c261982496e2416f747dceaeb95befc428d36403ef437c9108488faeffa80",
+      "kind": "record",
+      "url": "https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "Multiple news outlets reported significant failures in counties across our state before, during, and after Election Day. These counties were rural, suburban, and metro-area and represented all demographics and areas of our state. This is unacceptable.",
+      "act": "signed",
+      "motion": "Signed: letter of the Georgia House majority leader and more than 100 members and members-elect to the Secretary of State on election rules, December 4, 2020",
+      "note": "From the same signed letter. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.297Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -577,6 +599,19 @@
       ],
       "found": 1,
       "at": "2026-11-12T01:42:01.957Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-23T22:39:12.297Z",
       "by": "source-collector"
     }
   ]

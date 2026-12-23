@@ -568,6 +568,48 @@
           "sha256": "90c182ed9bd280acb624f2009ebb844e2df54ebfa24337ea00a67163d7314c29"
         }
       }
+    },
+    {
+      "id": "dc2c261982496e2416f747dceaeb95befc428d36403ef437c9108488faeffa80",
+      "kind": "record",
+      "url": "https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "Multiple news outlets reported significant failures in counties across our state before, during, and after Election Day. These counties were rural, suburban, and metro-area and represented all demographics and areas of our state. This is unacceptable.",
+      "act": "signed",
+      "motion": "Signed: letter of the Georgia House majority leader and more than 100 members and members-elect to the Secretary of State on election rules, December 4, 2020",
+      "note": "From the same signed letter. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.297Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6e588b4175ca972ef3a53c696d21148ecf4528c535cd41a924c3d744b00bf21d",
+      "kind": "own-words",
+      "url": "https://house-press.com/reps-david-knight-karen-mathiak-highlight-spalding-county-election-failures-continue-to-call-for-local-elections-officials-to-step-down/",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "“We want an investigation of the complaints regarding the chain of custody of ballots for the Nov. 3 election, including how ballots were secured when being moved from polling locations to the elections office. The board needs to report how many ballots were delivered to the polls, how many were used and how many were returned, and they should provide details on the security measures in place for such ballots, if these ballots were numbered and if there were signatures for the delivered ballots to each polling site. We must take these necessary steps to restore the integrity of our elections.”",
+      "note": "Said about how one county ran the election of November 3, 2020; the release tags the words before and after as this member's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.297Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -634,6 +676,20 @@
       ],
       "found": 3,
       "at": "2026-11-12T01:42:02.059Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://house-press.com/wp-content/uploads/2020/12/House-Republican-Caucus-Correspondence.pdf",
+        "opened by script: https://house-press.com/reps-david-knight-karen-mathiak-highlight-spalding-county-election-failures-continue-to-call-for-local-elections-officials-to-step-down/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T22:39:12.297Z",
       "by": "source-collector"
     }
   ]

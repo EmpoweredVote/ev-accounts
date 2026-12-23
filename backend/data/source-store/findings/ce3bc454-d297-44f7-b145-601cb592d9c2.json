@@ -489,6 +489,26 @@
           "sha256": "d2f68a9d3292076122458317e8730be6b722fbaa28afd6881c88b0af5ff1be6c"
         }
       }
+    },
+    {
+      "id": "6dcf20c1dcdf8e490f49c44cffd3dc19908ae6e1705c7de9a415e9277cf588ac",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2021/06/07/lawsuit-challenges-local-democrats-state-house-election-in-echo-of-trump-claims/",
+      "date": "2021-06-07",
+      "date_precision": "day",
+      "passage": "“because the GOP is continuing to message, to fundraise, to hoodwink its base into thinking the 2020 election was stolen.”",
+      "note": "On why a losing candidate's lawsuit over a 2020 state House race went on.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T22:39:12.301Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -556,6 +576,19 @@
       ],
       "found": 2,
       "at": "2026-11-12T01:42:02.054Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the press offices of both chambers"
+      ],
+      "places": [
+        "opened by script: https://roughdraftatlanta.com/2021/06/07/lawsuit-challenges-local-democrats-state-house-election-in-echo-of-trump-claims/"
+      ],
+      "found": 1,
+      "at": "2026-12-23T22:39:12.301Z",
       "by": "source-collector"
     }
   ]
