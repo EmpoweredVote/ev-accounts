@@ -499,6 +499,29 @@ def archive_fallback_when_live_page_is_refused(t):
 
 
 @check
+def evidence_cites_only_this_topics_roll_calls(t):
+    """build_evidence.py cited every stored House roll call of a seated person, whatever its topic: 173 rows of the
+    2020-election federal batch got voting-rights votes as sources (2026-12-22). Only this topic's votes are cited."""
+    import hashlib as _h
+    B = f'{t}/b'; os.makedirs(f'{B}/pages'); os.makedirs(f'{t}/store/findings'); os.makedirs(f'{t}/store/instruments/us')
+    json.dump([{'politician_id': 'p1', 'full_name': 'Ann Poe'}], open(f'{B}/politicians.json', 'w'))
+    open(f'{t}/r.tsv', 'w').write('politician_id\tfull_name\tlevel\tstate\np1\tAnn Poe\tfederal\tIL\n')
+    fs = []
+    for n, topic in ((1, 'tp'), (2, 'other')):
+        u = f'https://clerk.house.gov/evs/2025/roll{n}.xml'
+        json.dump({'urls': [u], 'votes': [{'members': [{'politician_id': 'p1', 'name': 'Poe'}]}]}, open(f'{t}/store/instruments/us/US-HB{n}-2025.json', 'w'))
+        fs.append({'id': f'f{n}', 'kind': 'record', 'act': 'yea', 'instrument_id': f'US-HB{n}-2025', 'url': u, 'topic_keys': [topic]})
+        open(f'{B}/pages/{_h.sha1(u.encode()).hexdigest()}.xml', 'w').write(f'<rollcall-num>{n}</rollcall-num><legis-num>H R {n}</legis-num><vote-question>On Passage</vote-question>'
+            '<recorded-vote><legislator name-id="P1" state="IL">Poe</legislator><vote>Yea</vote></recorded-vote>')
+    json.dump({'politician_id': 'p1', 'findings': fs}, open(f'{t}/store/findings/p1.json', 'w'))
+    write_csv(f'{B}/research.csv', [{'full_name': 'Ann Poe', 'topic_key': 'tp', 'value': '1', 'reasoning': 'Voted for it.', 'evidence_type': 'record', 'blank_reason': '', 'source_url_1': ''}])
+    run('build_evidence.py', B, f'{t}/r.tsv', f'{t}/store/findings')
+    out = open(f'{B}/research.csv').read()
+    assert 'roll1.xml' in out, 'this topic\'s own roll call must be cited: ' + out
+    assert 'roll2.xml' not in out, 'another topic\'s roll call must not be cited: ' + out
+
+
+@check
 def evidence_bill_anchor_reads_a_zero_padded_number(t):
     """Maryland md-01 (2026-11-18): a sponsorship cited on the bill's own page (mgaleg .../Details/hb0083) got only the
     sponsor-list window; the page heads itself "Legislation - HB0083", which the anchor missed, and the gate held 89
