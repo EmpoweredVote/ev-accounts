@@ -2897,6 +2897,26 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "d5de2a903e6c90ce06db7c486e8acf7a1c8499fe3910bf91ae0b81133b1a431c",
+      "kind": "own-words",
+      "url": "https://www.independent.com/2020/11/07/carbajal-celebrates-biden-victory/",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "“We sorely need steady and compassionate leadership, and today American voters delivered by electing Joe Biden to the Presidency,” Carbajal stated via press release.",
+      "note": "Part of Carbajal's statement as printed by the Santa Barbara Independent, Nov 7 2020. He says voters elected Biden. This is a clipped part of a longer sentence. No objection vote found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2952,6 +2972,28 @@
       "found": 2,
       "at": "2026-12-22T23:30:19.344Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Salud Carbajal 2020 election Biden won OR stolen OR fraud",
+        "search: Salud Carbajal January 6 2021 electoral votes statement objection",
+        "search: Salud Carbajal 2020 election interview OR debate",
+        "opened: https://www.independent.com/2020/11/07/carbajal-celebrates-biden-victory/",
+        "blocked (HTTP 403): https://www.edhat.com/news/sbs-man-in-washington/",
+        "search: Salud Carbajal statement January 6 2021 certification electoral votes free and fair election",
+        "search: Salud Carbajal Biden election free and fair OR legitimate",
+        "search: Carbajal statement Capitol January 6 2021 Joint Session electoral college",
+        "blocked: https://www.edhat.com/news/sbs-man-in-washington/ (403)",
+        "blocked: https://justfacts.votesmart.org/candidate/public-statements/81569/salud-carbajal/12/elections?s=date (403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

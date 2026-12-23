@@ -500,6 +500,35 @@
           "sha256": "c36a6142b49fd127c03021102f0c28bfb0076861b64c60955c44efa292b30e2c"
         }
       }
+    },
+    {
+      "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "yea",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: yea (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
     }
   ],
   "searches": [
@@ -548,6 +577,37 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "new permits and leases",
+        "energy production",
+        "pipelines"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 '\"Howard Otto Wachsmann\" oil gas drilling': returned only general drilling material, nothing on this person",
+        "search 2 offshore drilling / oil and gas leasing Virginia: returned only general Virginia offshore history, nothing on this person",
+        "search 3 fracking OR coal mining: returned only general material, nothing on this person",
+        "search 4 energy issues: returned only general energy documents, nothing on this person",
+        "search 5 fossil fuels / natural gas / coal mine statement Virginia: returned only general Virginia energy advocacy material, nothing attributed to him",
+        "search 6 site-restricted search of his campaign site: returned no pages from the site; nothing on the subject",
+        "campaign site https://www.ottowachsmann.com and its issues page https://www.ottowachsmann.com/issues: read, nothing on drilling or mining (only a rural broadband item mentioning electric co-ops)",
+        "official House member page https://hodnav.house.virginia.gov/members/H0347: read, contact details only, nothing on the subject",
+        "blocked: https://ballotpedia.org/H._Otto_Wachsmann_Jr. (empty response)",
+        "blocked: https://www.thetidewaternews.com/?p=286937 (403)",
+        "sponsor list: covered by bulk bill data",
+        "extra news search on energy bills and votes: nothing on drilling or mining"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:52:36.386Z",
+      "by": "source-collector"
     }
   ]
 }

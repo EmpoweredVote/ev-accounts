@@ -711,6 +711,46 @@
         "fetched_at": "2026-12-23T00:34:43.181Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5869ea6a7d793dc4577395d62bb347fdced02e4a8ac4270fbc30413bc10ec3e9",
+      "kind": "own-words",
+      "url": "https://kvoe.com/?p=144540",
+      "date": "2020-12-12",
+      "date_precision": "day",
+      "passage": "Following the Supreme Court’s announcement of its decision, Schmidt stated “the Court’s decision means it is time to put this election behind us.”",
+      "note": "KVOE (Emporia, KS) quoting Kansas Attorney General Schmidt after the Supreme Court declined the Texas case on the 2020 result. It does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.223Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0ef97cf7876791787834fbfa1b125dbdd42abe923f22198a62e9b41bf7bd6979",
+      "kind": "own-words",
+      "url": "https://sunflowerstatejournal.com/schmidt-supports-lawsuit-challenging-election-results/",
+      "date": "2020-12-09",
+      "date_precision": "day",
+      "passage": "“Everyone would benefit from clarity about what the U.S. Constitution requires of states as they administer federal elections.”",
+      "note": "Sunflower State Journal quoting Schmidt, then Kansas Attorney General, as he backed the Texas lawsuit on the 2020 result (that suit asked the Court to throw out the results in four states). It does not say who won or whether fraud happened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.223Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -744,6 +784,35 @@
       "found": 7,
       "at": "2026-12-23T00:34:43.181Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Derek Schmidt January 6 2021 electoral votes statement objection Kansas attorney general 2020 election",
+        "search: Derek Schmidt \"2020 election\" Biden won legitimately OR fraud interview Kansas congressman (nothing about him)",
+        "search: Kansas Attorney General Derek Schmidt 2020 election Biden won statement fraud governor campaign 2022",
+        "search: Derek Schmidt Kansas AG Texas v. Pennsylvania amicus brief December 2020 (nothing useful)",
+        "search: Schmidt \"time to put this election behind us\" Supreme Court Texas lawsuit",
+        "opened: https://schmidt.house.gov/media/press-releases/schmidt-congress-certify-presidential-election (about the 2024 election, not used)",
+        "opened: https://sunflowerstatejournal.com/schmidt-supports-lawsuit-challenging-election-results/",
+        "opened: https://patch.com/kansas/across-ks/derek-schmidt-embraces-integrity-kansas-elections-audio-clip-gop-forum (Kansas elections in general, not the 2020 result; not used)",
+        "opened: https://kvoe.com/?p=144540",
+        "blocked: https://www2.ljworld.com/... (redirect to content.ljworld.com, not followed)",
+        "blocked: https://www.snopes.com/news/2020/11/14/biden-win-senators-congress/ (HTTP 402)",
+        "the signed Texas v. Pennsylvania brief itself was not opened",
+        "search: Derek Schmidt governor debate Biden won 2020 election legitimately",
+        "search: Derek Schmidt Biden 2020 election result Texas lawsuit explained",
+        "opened: https://flatlandkc.org/news-issues/kelly-schmidt-paint-competing-visions-of-kansas-in-gubernatorial-debate/",
+        "opened: https://www2.ljworld.com/news/state-government/2020/dec/09/kansas-attorney-general-joins-republican-effort-to-subvert-presidential-election/",
+        "opened: https://hayspost.com/posts/fbc85b32-17fc-4f4c-acd4-45c1882d20e5 (article body missing)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.223Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

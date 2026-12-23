@@ -1098,6 +1098,23 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.851Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gil Cisneros \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Gil Cisneros January 6 2021 electoral votes statement",
+        "search: Rep. Gil Cisneros 2021 statement Biden Harris inauguration OR certify OR insurrection",
+        "https://cisneros.house.gov/media/press-releases/rep-cisneros-statement-lies-and-misinformation-about-us-elections-trumps (opened; dated July 2026, about the SAVE Act; does not mention the 2020 result)",
+        "https://cisneros.house.gov/media/press-releases/rep-cisneros-statement-vote-certify-2024-election (opened; Jan 2025; about 2024; does not mention the 2020 result)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

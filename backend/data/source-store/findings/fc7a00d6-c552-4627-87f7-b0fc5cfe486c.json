@@ -1288,6 +1288,23 @@
       "found": 7,
       "at": "2026-12-22T23:30:20.034Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Robert Menendez Jr. \"2020 election\" Biden won OR stolen OR fraud (results were about Sen. Bob Menendez, a different person)",
+        "search: Rob Menendez January 6 2021 statement electoral count; 2020 election result Biden won",
+        "search: Rob Menendez Congress \"2020 election\" Biden OR \"election deniers\" statement",
+        "search: Rep. Rob Menendez statement January 6 anniversary",
+        "opened: https://insidernj.com/press-release/menendez-statement-on-the-second-anniversary-of-the-january-6th-insurrection (it is Sen. Bob Menendez, a different person; NOT saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.238Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

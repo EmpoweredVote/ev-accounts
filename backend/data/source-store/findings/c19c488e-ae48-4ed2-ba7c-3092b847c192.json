@@ -1462,6 +1462,46 @@
           "sha256": "053213c01e6827d9c5374000f35c0092a6abc4654903c5e1bcf132245b6f5893"
         }
       }
+    },
+    {
+      "id": "e6c3d5362f9bdd6c555fcc99c95fe4ead40fa1d11ea63d446f022d9184695c04",
+      "kind": "own-words",
+      "url": "https://www.whitehouse.senate.gov/news/release/whitehouse-congratulates-president-elect-biden-and-vice-president-elect-harris/",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "But the people have spoken and, by a resounding margin of more than four million votes, have set a new course for history.",
+      "note": "Whitehouse's Senate press release, Nov 9 2020, congratulating Joe Biden on his election as the 46th President.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.088Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "34360fb2ee839f66f61c5dd004cff8dfe8f670a01e6b0baecc716f936f095c57",
+      "kind": "own-words",
+      "url": "https://www.whitehouse.senate.gov/news/release/whitehouse-congratulates-president-elect-biden-and-vice-president-elect-harris/",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "But the people have spoken and, by a resounding margin of more than four million votes, have set a new course for history. The democratic process worked, and we intend to see through a peaceful transition to the new administration.”",
+      "note": "More of the same source: Whitehouse's Senate press release, Nov 9 2020, congratulating Joe Biden on his election as the 46th President.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.088Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1496,6 +1536,40 @@
       ],
       "found": 5,
       "at": "2026-12-22T23:30:19.862Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sheldon Whitehouse January 6 2021 electoral votes statement",
+        "search: Sheldon Whitehouse 2020 election Biden won stolen lie statement",
+        "opened: https://www.whitehouse.senate.gov/news/release/whitehouse-statement-on-insurrection-colleagues-role (no statement on result)",
+        "opened: https://www.whitehouse.senate.gov/news/release/whitehouse-congratulates-president-elect-biden-and-vice-president-elect-harris/",
+        "opened: https://www.whitehouse.senate.gov/news/release/whitehouse-statement-on-trumps-election-lies/ (2026, not about 2020)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.258Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sheldon Whitehouse January 6 2021 electoral votes statement",
+        "search: Sheldon Whitehouse 2020 election Biden won stolen lie statement",
+        "opened: https://www.whitehouse.senate.gov/news/release/whitehouse-statement-on-insurrection-colleagues-role (no statement on result)",
+        "opened: https://www.whitehouse.senate.gov/news/release/whitehouse-congratulates-president-elect-biden-and-vice-president-elect-harris/",
+        "opened: https://www.whitehouse.senate.gov/news/release/whitehouse-statement-on-trumps-election-lies/ (2026, not about 2020)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.088Z",
       "by": "source-collector"
     }
   ]

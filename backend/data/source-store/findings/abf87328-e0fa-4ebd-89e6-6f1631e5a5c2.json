@@ -1527,6 +1527,23 @@
       "found": 3,
       "at": "2026-12-22T23:30:19.750Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chrissy Houlahan January 6 2021 electoral votes statement objection",
+        "search: Chrissy Houlahan \"2020 election\" Biden won OR stolen OR fraud statement",
+        "search: houlahan.house.gov Houlahan statement certification electoral college January 2021 Pennsylvania objection",
+        "blocked: https://penncapital-star.com/commentary/reconciliation-and-unity-opinion/ (HTTP 403; a possible op-ed by her, not read, no workaround tried)",
+        "note: the 'interview OR debate' search was not run"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

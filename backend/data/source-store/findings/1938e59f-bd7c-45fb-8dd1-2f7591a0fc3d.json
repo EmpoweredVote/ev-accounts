@@ -607,6 +607,23 @@
       "found": 2,
       "at": "2026-12-23T00:30:01.119Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: David Taylor Ohio congressman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: David Taylor Ohio 2nd district candidate \"2020 election\" interview OR debate Biden legitimately won",
+        "search: \"David Taylor\" Ohio Congress \"2020\" election Trump \"stolen\" OR \"rigged\" OR \"legitimate\" Taylor says",
+        "search: David Taylor Ohio 2nd district candidate questionnaire OR forum \"2020\" Biden election Trump won",
+        "no pages opened; search results had nothing on the 2020 result from Taylor. Not a candidate or office-holder in 2020 (took office Jan 2025), so no Jan 6 2021 statement"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.253Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

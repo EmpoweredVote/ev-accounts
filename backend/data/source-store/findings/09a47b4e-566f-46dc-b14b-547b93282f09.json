@@ -452,6 +452,26 @@
           "sha256": "c221ecee1b05b1b64d6b3e786eeee279961b6b41355e9e6c044042e95fb81192"
         }
       }
+    },
+    {
+      "id": "a342086ba2b969b7513fa85e709908fb76fa1ac8995638db08c21b5b674b8c3d",
+      "kind": "own-words",
+      "url": "https://mannion.house.gov/media/press-releases/statement-representative-john-w-mannion-ny-22-january-6th-and-certifying-2024",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "The truth and facts of January 6th are well established, and this history mustn’t be warped by the powers of misinformation.Today, a joint session of Congress will uphold its constitutional duty to certify the results of a free and fair election.",
+      "note": "Mannion's office statement on January 6 and certifying the 2024 election. It does not say who won in 2020 or whether it was fair; it mentions 'fake elector schemes' as part of a dark chapter. Weak, indirect evidence only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -513,6 +533,58 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.017Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and old-well clean-up",
+        "moving to clean energy",
+        "energy permitting reform"
+      ],
+      "places": [
+        "In scope: a news report says he declared victory in the November 2026 NY-22 general election (cnycentral.com); the member is from the Syracuse area, not New York City",
+        "On the Record: 0 meetings on file for this politician",
+        "Search 1 (name + oil gas drilling): nothing about him; results were an Australian drilling firm and unrelated pages",
+        "Search 2 (name + offshore drilling OR public lands leasing): nothing about him; only general leasing news",
+        "Search 3 (name + fracking OR coal mining): nothing about him; results were other people and places",
+        "Search 4 (name + energy issues): found his House energy issues page (blocked), a utility-bill survey page, a March 2026 WRVO town hall story and a permitting-bill press item",
+        "Search 5 (name + statement drilling permits OR lease sale OR Arctic refuge): nothing about him; only group and Senate statements on Arctic refuge sales",
+        "Search 6 (site search of his official site for drilling oil gas energy): returned no pages from his site, only other members' sites",
+        "blocked: https://mannion.house.gov/issues/energy (403 to both the fetch tool and curl; the home page loaded but showed no drilling text)",
+        "blocked: https://ballotpedia.org/John_Mannion (empty response)",
+        "campaign site https://www.johnmannion.com: no usable text returned",
+        "https://wrvo.org/2026-03-11/energy-prices-election-security-big-topics-at-mannion-town-hall-meeting: read; his direct quotes are on utility rates and elections; the line on oil and gas versus solar and wind is the reporter's paraphrase, so not saved",
+        "https://www.quiverquant.com/news/Press+Release%3A+Rep.+John+Mannion+Cited+in+Letter+Backing+Permitting+Bill+Vote: read; a third-party copy of an advocacy letter about a permitting bill vote, with no drilling content, so not saved",
+        "congress.gov bill pages: not searched separately; sponsorship on file already covers H.R. 7977"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:46:08.617Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Mannion \"2020 election\" Biden won OR stolen OR fraud (nothing about him)",
+        "search: John Mannion January 6 2021 electoral votes statement; Biden won 2024 campaign",
+        "search: John Mannion state senator Syracuse January 6 OR stolen election OR Biden won",
+        "search: Mannion OR Riley OR Gillen statement Trump election speech July 2026",
+        "opened: https://mannion.house.gov/media/press-releases/statement-representative-john-w-mannion-ny-22-january-6th-and-certifying-2024",
+        "note: he was not in Congress on January 6, 2021 (state senator from Dec 2020); no 2020 result statement found, no debate or questionnaire found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

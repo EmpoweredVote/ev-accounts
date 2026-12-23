@@ -352,6 +352,46 @@
         "fetched_at": "2026-12-22T23:30:20.072Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c28371b1d44bf0a1dcfbb762f8e23207a8bf8a24d3f50bc5a8f9c32c6f962549",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/statement-congresswoman-amata",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The election is over, along with any meaningful election challenges.",
+      "note": "Statement on her official House site after the electoral count. No reason for any objection given; she does not describe fairness or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8e972bfe6aed2ba1d98f5f04cd047065e483a37cb9494f2dd27d10a67c654080",
+      "kind": "own-words",
+      "url": "https://radewagen.house.gov/media-center/press-releases/statement-congresswoman-amata",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The transition to President-elect Biden will take place on schedule January 20th.",
+      "note": "Same official statement; calls Biden President-elect and says the transition goes ahead.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.209Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -463,6 +503,25 @@
       "found": 3,
       "at": "2026-12-22T23:30:20.072Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Aumua Amata Radewagen \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Amata Radewagen January 6 2021 electoral votes statement objection",
+        "opened: https://radewagen.house.gov/media-center/press-releases/statement-congresswoman-amata",
+        "opened: https://samoanews.com/local-news/congresswoman-amata-acknowledges-biden-transition-rebukes-chaos",
+        "search: Amata Radewagen 2020 election Biden electoral votes statement objection",
+        "search: Radewagen American Samoa delegate Biden president-elect 2020 election certified statement",
+        "no new page opened: results were the already-read press release or non-statements"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

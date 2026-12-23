@@ -704,6 +704,35 @@
         "fetched_at": "2026-12-22T23:30:19.904Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "605f41b28f22898a0a1cb44b0c9c0e74b2cabacfa588d5129c5c21b159e3a519",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "nay",
+      "motion": "Read 3rd time RV#351",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#351, 2023-04-20: nay (tally 95–52); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
     }
   ],
   "searches": [
@@ -768,6 +797,51 @@
       "found": 3,
       "at": "2026-12-22T23:30:19.904Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking and coal mining",
+        "drilling permits and lease sales",
+        "energy issues"
+      ],
+      "places": [
+        "status: lost the 2026-05-26 primary runoff",
+        "lost the 2026-05-26 primary runoff for Texas' 33rd District, per https://news.ballotpedia.org/2026/05/27/colin-allred-d-defeated-incumbent-julie-johnson-d-in-the-democratic-primary-runoff-for-texas-33rd-congressional-district-on-may-26-2026/ (fetched); she is not on the general-election ballot",
+        "On the Record: 0 appearances on file",
+        "search 1 (name oil gas drilling): returned other people named Johnson, nothing on her",
+        "search 2 (offshore drilling OR public lands leasing): nothing about her, only general leasing policy pages",
+        "search 3 (fracking OR coal mining): nothing about her",
+        "search 4 (energy issues): found her member site vote list and no energy issue page; not on the subject",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): nothing about her",
+        "search 6 (her official site, drilling oil gas energy): no pages from her site returned",
+        "her official site: https://juliejohnson.house.gov/about/votes-and-legislation read, no drilling or oil and gas text; blocked: https://juliejohnson.house.gov/search (403)",
+        "Ballotpedia: profile fetch returned empty; the news page on the runoff result was read",
+        "stopped after confirming she lost the primary runoff, as the brief directs"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:48:36.678Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Julie Johnson Texas \"2020 election\" Biden won OR stolen OR fraud (results about other people)",
+        "search: Julie Johnson congresswoman January 6 anniversary statement 2020 election Big Lie",
+        "search: Julie Johnson congresswoman \"2020 election\" Trump lost interview OR debate Dallas",
+        "opened: https://juliejohnson.house.gov/issues/democracy (nothing on 2020 result)",
+        "blocked: https://voterguide.dallasnews.com/2024-primary/candidates/3733 (host not found); a 2024 voter-guide question on whether 2020 was stolen was seen only in a search snippet, her answer not read"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.262Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

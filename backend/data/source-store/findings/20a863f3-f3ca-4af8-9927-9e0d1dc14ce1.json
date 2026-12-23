@@ -545,6 +545,26 @@
           "sha256": "aab21de6e0d4552bcd02420259aab685a4daee4cff4f26bb1d1a86699b1cb9b9"
         }
       }
+    },
+    {
+      "id": "361942367ba7345dd8435197d124bbee8da2f29f84829a1df0d3aab06ec8dec7",
+      "kind": "own-words",
+      "url": "https://russetperry.com/protecting-environment-2",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Russet is committed to making Virginia a leader on environmental issues by creating good-paying clean energy jobs, reducing our greenhouse gas emissions, supporting clean air and water, and preserving our open spaces.",
+      "note": "Campaign site environment page. Mentions clean energy jobs and cutting emissions; says nothing about drilling or mining itself. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:44.695Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -597,6 +617,35 @@
       "found": 1,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on drilling or mining",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only unrelated well and lease listings, nothing about this person",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general offshore history pages, nothing naming this person",
+        "search 3 fracking or coal mining: unrelated pages, nothing naming this person",
+        "search 4 energy issues: pages about other people named Perry, nothing on this person",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: surfaced the campaign site environment page (read); no fossil-fuel statement",
+        "search 6 site search of the campaign site: returned no pages from the site; read the campaign site environment page directly (SD-31 state senate site)",
+        "campaign site https://russetperry.com/protecting-environment-2: read; clean energy jobs and emissions only, nothing on drilling or mining",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia and other URL-pattern pages: not fetched, searches gave no leads on the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:55:44.695Z",
+      "by": "source-collector"
     }
   ]
 }

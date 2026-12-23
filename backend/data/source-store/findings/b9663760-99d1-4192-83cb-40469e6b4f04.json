@@ -1,0 +1,54 @@
+{
+  "politician_id": "b9663760-99d1-4192-83cb-40469e6b4f04",
+  "findings": [
+    {
+      "id": "4425a64bb588a421f0094d8cfca64580e208f1a8a50117df39b88b7911141071",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/1182235.pdf",
+      "date": "2024-09-17",
+      "date_precision": "day",
+      "instrument_id": "UT-CANYONS-600-06-2024",
+      "act": "yea",
+      "motion": "Motion to approve the consent agenda",
+      "gate_by_topic": {
+        "education-library-books": "consent"
+      },
+      "note": "Canyons School District Board of Education, Motion to approve the consent agenda, 2024-09-17: yea (tally 5–0); census gate: consent.",
+      "subjects": [
+        "school library books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:21:07.292Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/pmn1182235.txt",
+          "sha256": "8833a0fc2dd92d7fcca798edf7bfe133f9d51821fd167c98ae6d128ebb6db950"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.utah.gov/pmn/files/1182235.pdf",
+        "search: \"Canyons School District\" board vote library book appeal removed titles"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:25:25.343Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

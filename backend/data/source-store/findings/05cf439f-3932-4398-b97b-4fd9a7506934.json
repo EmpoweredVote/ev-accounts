@@ -2163,6 +2163,46 @@
         "fetched_at": "2026-12-22T23:30:19.011Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a905c24168769df6f6d573fdf5dd336913bfb979c2fead4386afccb975e0901a",
+      "kind": "own-words",
+      "url": "https://casten.house.gov/media/press-releases/casten-calls-impeachment-following-president-trumps-attempted-coup",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Yet for weeks, the President and his allies in Congress knowingly peddled disinformation and refused to accept the results of a legitimate election—even after 61 defeats in court.",
+      "note": "Clipped phrase from a longer sentence (page tool would not give the whole sentence). Own House press release, Jan 7, 2021, after the electoral count; calls the election legitimate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "12aee1264da35abfb15f8f9fc4e46d7590043a2eff0300427974b044fc60ffbb",
+      "kind": "own-words",
+      "url": "https://casten.house.gov/media/press-releases/casten-votes-article-impeachment-charging-trump-incitement-insurrection-us",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "overturn the results of an election he undisputedly lost.",
+      "note": "Clipped phrase from his House press release on the impeachment vote, Jan 13, 2021. Says Trump lost.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2252,6 +2292,22 @@
       "found": 5,
       "at": "2026-12-22T23:30:19.011Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sean Casten \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Sean Casten \"2020 election\" interview OR debate Trump stolen OR legitimate",
+        "opened: https://casten.house.gov/media/press-releases/casten-calls-impeachment-following-president-trumps-attempted-coup",
+        "opened: https://casten.house.gov/media/press-releases/casten-votes-article-impeachment-charging-trump-incitement-insurrection-us"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

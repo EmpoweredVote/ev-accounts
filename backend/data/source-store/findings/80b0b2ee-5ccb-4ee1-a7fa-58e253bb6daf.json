@@ -1229,6 +1229,54 @@
         "fetched_at": "2026-12-22T23:30:19.562Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1da5e7f980dff2f577d19c94103b4c37b33c6fcf03237e5a345b8e5805a46da6",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll145.xml",
+      "date": "2025-05-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Passage (Roll 145), One Big Beautiful Bill Act, House version",
+      "note": "Voted no on the House version of the budget reconciliation bill H.R. 1, which, per a public-lands scorecard's description, mandated Arctic Refuge and National Petroleum Reserve-Alaska lease sales and a four-million-acre coal leasing mandate.",
+      "subjects": [
+        "required lease sales",
+        "coal leasing mandate",
+        "opening Arctic refuge to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.627Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ad3366f663bcb7656a598842c3a34c437bb9950f7f3092e6b1902eaa358f6737",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2025/roll190.xml",
+      "date": "2025-07-03",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1-2025",
+      "act": "nay",
+      "motion": "On Motion to Concur in the Senate Amendment (Roll 190), One Big Beautiful Bill Act, final passage",
+      "note": "Voted no on final passage of H.R. 1, which, per a public-lands scorecard's description, required quarterly oil and gas lease sales on public lands, set a minimum share of nominated acreage to be offered, and cut royalty rates for drilling on federal land.",
+      "subjects": [
+        "required lease sales",
+        "lower royalty rates for drilling",
+        "more drilling on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:09.627Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1265,6 +1313,53 @@
       "found": 7,
       "at": "2026-12-22T23:30:19.562Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "required oil and gas lease sales",
+        "coal leasing mandate",
+        "Arctic refuge and Western Arctic drilling",
+        "lower royalty rates for drilling",
+        "power plant closures",
+        "clean energy and energy bills"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 oil gas drilling: no page of hers; only a public-lands scorecard listing her votes",
+        "search 2 offshore drilling or public lands leasing: nothing naming her",
+        "search 3 fracking or coal mining: nothing naming her beyond the same scorecard",
+        "search 4 energy issues: led to her official energy page and a press release on power plant closures, plus energy bill relief and solar items",
+        "search 5 drilling permits, lease sale, Arctic refuge: nothing naming her",
+        "search 6 official site only: the site operator returned no pages from her site",
+        "blocked: https://scholten.house.gov/issues/energy (403 to curl and fetch)",
+        "not reviewed: https://scholten.house.gov/issues/environment (403 on her site)",
+        "official press release on the Power Plant Reliability Act (H.R. 3632) read via summary only; it speaks of power plants in general, nothing on drilling or mining, so not saved",
+        "House Clerk roll call pages for H.R. 1 (Rolls 145 and 190) fetched and checked",
+        "More Than Just Parks scorecard page read; used only as a lead to roll calls",
+        "congress.gov and Ballotpedia not separately opened; allowance used on the above"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:44:09.627Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Hillary Scholten \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Hillary Scholten January 6 2021 electoral votes statement election certification",
+        "search: Hillary Scholten says 2020 election Biden legitimately won Congress candidate interview 2022 Meijer",
+        "search: Hillary Scholten election Jan. 6 Scholten says Trump lost 2020",
+        "no page opened; no result held her own words on the result. She was not in Congress in January 2021 (a 2020 candidate)."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.228Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

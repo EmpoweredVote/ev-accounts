@@ -852,6 +852,142 @@
           "sha256": "5137ccb8d16a5684b3fe1cb4ba74e162e76a1f7b6793a95bc01ca964a2f98a44"
         }
       }
+    },
+    {
+      "id": "8f0db28c57abf6e1098dbd66ea2a1512d38e1b422036cf10363bcdc088e37bbd",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "nay",
+      "motion": "Third Reading RCS#201",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#201, 2025-04-24: nay (tally 81–29); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
+    },
+    {
+      "id": "f7bfefa5ffdedc856f2d9e15171054162739bbc3322fbfd12c0c30c293820558",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/1119/ByCategory",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1119-2026",
+      "act": "nay",
+      "motion": "Third Reading RCS#473",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#473, 2026-02-11: nay (tally 84–28); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:55.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1119-2026",
+          "sha256": "e157741e3f53aef2743d73dad7ce843c59fdfaa296ea7b9e288bc03985ce47ab"
+        }
+      }
+    },
+    {
+      "id": "80fae16e9083a3725bb201f6cf4978812aa4ed1f8852e7b7393ce1cb11f83bad",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/6037/ByCategory",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-H-6037-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-28, sponsor list on file",
+      "note": "prime sponsor of FL-H-6037-2025 (introduced 2025-02-28, sponsor list on file): H 6037 (2025 Florida Regular Session): Objections to Instructional Materials.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:21.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/FL-H6037-2025",
+          "sha256": "4696d2ce928fb17a80813eb0f9411c5c525227576ac30e9c8d04acfe6fee9086"
+        }
+      }
+    },
+    {
+      "id": "f6163399d572a14b4016a443f0fc8457b8f6cc4ce60b4d4d2595ff8b7afac38e",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2026/6031/ByCategory",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-H-6031-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-01-09, sponsor list on file",
+      "note": "prime sponsor of FL-H-6031-2026 (introduced 2026-01-09, sponsor list on file): H 6031 (2026 Florida Regular Session): Objections to Instructional Materials.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:25.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/FL-H6031-2026",
+          "sha256": "21b0b620beb1a8bc25d9148f9abd063cc1e4eeca7c3c1528120a0e08313701bd"
+        }
+      }
+    },
+    {
+      "id": "f741d0e85c5ebdd81f187d9968c37439ed425ddd29af0143a45fd231e81d1570",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2024/1355/ByCategory",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1355-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-05, sponsor list on file",
+      "note": "co sponsor of FL-HB-1355-2024 (introduced 2024-01-05, sponsor list on file): HB 1355 (2024 Florida Regular Session): Education.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/FL-HB-1355-2024.txt",
+          "sha256": "603a3cf4e88f6afd2998c2e1cc072c372605226e763a9436966f5067084cc832"
+        }
+      }
     }
   ],
   "searches": []

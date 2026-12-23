@@ -523,6 +523,32 @@
         "fetched_at": "2026-11-12T21:23:45.977Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8fb5cade885d521a286c9568fec90ecbb1a73351b8b5813d3447cd832cc393b8",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/BillContent.aspx?bill=HB95&year=2025&code=R&style=new",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-95-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-12-02, sponsor list on file",
+      "note": "co sponsor of MO-HB-95-2025 (introduced 2024-12-02, sponsor list on file): HB 95 (2025 Missouri Regular Session): Bans publicly funded libraries from banning books.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:01:14.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/MO-HB95-2025",
+          "sha256": "7ac3d940e7f1faf7ad897ca51175e471bcd497cbfbddd3503ed09e3da1c6c42b"
+        }
+      }
     }
   ],
   "searches": [

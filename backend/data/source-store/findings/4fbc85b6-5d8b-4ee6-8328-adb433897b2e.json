@@ -1467,6 +1467,46 @@
         "fetched_at": "2026-12-22T23:30:19.324Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "01b631f9229e5b1804258ded7f705cc1dc2fb962edb2de2d4847c57e84fc90b2",
+      "kind": "own-words",
+      "url": "https://oversight.house.gov/release/hice-comer-commend-gsa-administrator-for-adhering-to-the-law-amid-threats-of-violence",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "I will end by echoing Ranking Member Hice’s concerns; concerns shared by my constituents: that widespread voting irregularities and even reports of outright fraud may have disenfranchised their votes.",
+      "note": "Comer's own remarks at a House Oversight subcommittee hearing on the presidential transition, published on the House Oversight Committee site. He raises irregularities and fraud reports and calls for hearings; he does not say who won. A January 2021 statement by him on the Electoral College vote exists on his site but the page could not be opened, so it is not quoted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ac83771004bf0db601831d16f613d35ad5d3abcc55e2d813e7478459cc3fe1af",
+      "kind": "own-words",
+      "url": "https://www.nbcnews.com/politics/congress/james-comer-hunter-joe-biden-investigation-senate-governor-rcna102212",
+      "date": "2023-08-31",
+      "date_precision": "day",
+      "passage": "And I voted to certify that election.",
+      "note": "Comer in an NBC News interview, 31 Aug 2023, describing his own vote to certify the 2020 election. He does not say in this passage whether the election was fair or had problems.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1537,6 +1577,29 @@
       "found": 0,
       "at": "2026-12-23T00:51:48.216Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: James Comer \"2020 election\" Biden won OR stolen OR fraud",
+        "search: James Comer January 6 2021 electoral votes statement objection",
+        "search: Comer statement Electoral College vote 12th Amendment January 2021",
+        "search: James Comer \"2020 election\" interview OR debate Biden legitimately elected",
+        "blocked: https://comer.house.gov/2021/1/statement-from-congressman-james-comer-on-electoral-college-vote (404, could not open, so not quoted)",
+        "opened: https://comer.house.gov/press-release?page=36 (no article text)",
+        "opened: https://comer.house.gov/category/press-releases/ (only 2026 items)",
+        "opened: https://oversight.house.gov/release/hice-comer-commend-gsa-administrator-for-adhering-to-the-law-amid-threats-of-violence",
+        "search: James Comer 2020 election Biden won legitimately interview",
+        "opened: https://comer.house.gov/2021/1/statement-from-congressman-james-comer-on-electoral-college-vote (404, not found)",
+        "opened: https://www.nbcnews.com/politics/congress/james-comer-hunter-joe-biden-investigation-senate-governor-rcna102212"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.224Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

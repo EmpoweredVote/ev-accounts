@@ -296,6 +296,32 @@
           "sha256": "45f644da0739f2bb8eec70bf22c61ca221337fd70366f5ed85ac57b7ff925cdb"
         }
       }
+    },
+    {
+      "id": "837367eeeca54ed5ffe0fde0de0f3cbc52277acca3e54f9566cdc56c3515e693",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3284&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3284-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-12-08, sponsor list on file",
+      "note": "prime sponsor of SC-H-3284-2023 (introduced 2022-12-08, sponsor list on file): H 3284 (2023-2024 South Carolina Regular Session): Public School Library Materials.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:12.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/SC-H3284-2023",
+          "sha256": "cf213e16b2211866ea7d8c98ea2b10134c5408e90535b58ff68b4abc3f755d96"
+        }
+      }
     }
   ],
   "searches": [

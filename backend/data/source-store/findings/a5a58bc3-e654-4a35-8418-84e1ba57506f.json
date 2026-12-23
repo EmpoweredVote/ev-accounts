@@ -558,7 +558,151 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "53ccff2ee859adc3d3524bae5b96f5baaef1b723b1dfe2a1ac307fc048f822a8",
+      "kind": "own-words",
+      "url": "https://www.cfpublic.org/2020-11-07/florida-lawmakers-react-to-biden-harris-win",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Randy Fine; Democratic State Reps Shevrin Jones and Anna Eskamani; Democratic State Senator Janet Cruz and Democratic Congresswoman Val Demings.Randy Fine said the election is over when states certify their results.\"I think the odds are good that that Joe Biden will ultimately win,\" said Fine.\"And I want to be clear, if he does, I hope that every Republican will not do what many Democrats have done for four years and say, \"not my president\"; he will be my president.",
+      "note": "Fine, then a Florida state representative, on a Central Florida Public Media panel, speaking about the presidential result while it was still being finalized. Also said 'He will be my president. He will be all of our presidents.' and cautioned people to let the process finish.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "840884a40ef0259b3c7a2d65cf4afd7bf37d16d543d5f417f6c69d5306b32cd4",
+      "kind": "own-words",
+      "url": "https://www.cfpublic.org/2020-11-07/florida-lawmakers-react-to-biden-harris-win",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "he will be my president. He will be all of our presidents.",
+      "note": "Same panel. Words that call Joe Biden the president-elect/president; he does not here say whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "994047fb67f0e966723b0fe2db5151bb73ed06053e0331000209bd7e498ba613",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-02-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#506",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#506, 2022-02-10: yea (tally 78–40); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "9cae8673f0d9dc64f1e730c33a904813f5cd38b33f7517f748f546b452eb8e1d",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#868",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#868, 2022-03-10: yea (tally 79–41); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "85b9025b5e362335b5a8e32629446af54222c0a6a37fd667f24be1223492abf4",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-10, sponsor list on file",
+      "note": "co sponsor of FL-HB-1467-2022 (introduced 2022-01-10, sponsor list on file): HB 1467 (2022 Florida Regular Session): K-12 Education.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Randy Fine \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Randy Fine \"2020 election\" interview OR debate",
+        "page opened: https://www.cfpublic.org/2020-11-07/florida-lawmakers-react-to-biden-harris-win",
+        "Nothing found after November 2020 on the 2020 result.",
+        "search: Randy Fine 2020 election Biden legitimately won fraud",
+        "search: Randy Fine Biden stole or rigged or won 2020 election Florida congressman candidate debate",
+        "no new page opened; results were only snippets or the already-read cfpublic page"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

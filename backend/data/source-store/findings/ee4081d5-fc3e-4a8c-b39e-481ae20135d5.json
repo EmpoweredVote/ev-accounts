@@ -2451,7 +2451,86 @@
           "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
         }
       }
+    },
+    {
+      "id": "4db988a2dc8af57459433c7df0c9b06a162a0855af2435ad467eec3335d7a59c",
+      "kind": "own-words",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "And the president to this day continues to perpetrate the lie that somehow he won this election by a landslide.",
+      "note": "McGovern, as Rules Committee chair, in a hearing aired by CNN (rush transcript). In the same hearing he asked Jim Jordan whether Joe Biden won fair and square. No Jan 6 objection by him found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b13e3865087af6e3d4e1e18fb6e175f47b7343a38f9c30b0921e802d8f897819",
+      "kind": "own-words",
+      "url": "https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "People came here, Mr. Jordan, because they believed the lie that the president and many people in this chamber perpetrated, that this election was not run in a fair and square fashion. And the president to this day continues to perpetrate the lie that somehow he won this election by a landslide.",
+      "note": "More of the same source: McGovern, as Rules Committee chair, in a hearing aired by CNN (rush transcript). In the same hearing he asked Jim Jordan whether Joe Biden won fair and square. No Jan 6 objection by him found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jim McGovern \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jim McGovern January 6 2021 electoral votes statement objection",
+        "search: Jim McGovern Rules Committee statement 2020 presidential election Biden won",
+        "opened: https://www.thenation.com/?p=235104 (this is about his Jan 2017 objection to Alabama electors over the 2016 election, not 2020; not saved)",
+        "opened: https://www.nbcnews.com/video/rep-mcgovern-pushes-rep-jordan-to-acknowledge-biden-won-a-fair-election-99340357800 (reporter summary only, not saved)",
+        "opened: https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+        "not run: search 3 (interview/debate)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jim McGovern \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jim McGovern January 6 2021 electoral votes statement objection",
+        "search: Jim McGovern Rules Committee statement 2020 presidential election Biden won",
+        "opened: https://www.thenation.com/?p=235104 (this is about his Jan 2017 objection to Alabama electors over the 2016 election, not 2020; not saved)",
+        "opened: https://www.nbcnews.com/video/rep-mcgovern-pushes-rep-jordan-to-acknowledge-biden-won-a-fair-election-99340357800 (reporter summary only, not saved)",
+        "opened: https://transcripts.cnn.com/show/cnr/date/2021-01-12/segment/06",
+        "not run: search 3 (interview/debate)"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.097Z",
+      "by": "source-collector"
+    }
+  ]
 }

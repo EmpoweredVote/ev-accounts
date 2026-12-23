@@ -733,6 +733,88 @@
         "fetched_at": "2026-12-23T00:30:21.080Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7f3b9cdd8c86f7fa450ff4ff1d5e6d450dda8f59b09a53ddabd14db845955f4d",
+      "kind": "own-words",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "\"Accordingly, we intend to vote on January 6 to reject the electors from disputed states as not ‘regularly given' and ‘lawfully certified' (the statutory requisite), unless and until that emergency 10-day audit is completed.",
+      "note": "Joint statement signed by Hagerty and other senators, published by Sen. Cruz's office. They gave unresolved fraud allegations and a call for an emergency 10-day audit as reasons. Hagerty later did not object (see places).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bbd647734406550abca3a353687722f3cc31c19bb1c825867613d600dbecec10",
+      "kind": "own-words",
+      "url": "https://www.timesfreepress.com/news/2021/jan/06/us-sen-hagerty-defends-planned-objection/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“I have a very hard time putting a rubber stamp on what happened in this election,” the freshman lawmaker told Cleveland-based Mix 104.1 WCLE host Steve Hartline on Tuesday in an interview.",
+      "note": "Hagerty in a Jan 5 2021 radio interview (Mix 104.1), reported by the Chattanooga Times Free Press, defending his planned objection. The article says he blamed party' use of the pandemic.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "83fc8904cb05ef28f03e77ecb9ee5f4fe33839740320dea4ac58c4ff6749dcd2",
+      "kind": "own-words",
+      "url": "https://www.hagerty.senate.gov/press-releases/2021/03/10/icymi-hagerty-joins-mornings-with-maria-to-discuss-h-r-1-protecting-election-integrity",
+      "date": "2021-03-10",
+      "date_precision": "day",
+      "passage": "That’s what this aims to do: to put the right incentives in place, to clean up what happened in 2020, and restore confidence in the American electoral system… What we’ve got to do though… is draw a clear focus on the fact that there were severe issues that arose in 2020.",
+      "note": "Hagerty on Fox Business, partial transcript on his Senate website; says laws were changed and the Constitution was violated in several states.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b2c5f0a558113c7dc546766b7916e2cf373166cc6537e78535b098c98997a157",
+      "kind": "record",
+      "url": "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+      "date": "2021-01-02",
+      "date_precision": "day",
+      "passage": "Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "act": "signed",
+      "motion": "Signed a joint statement on the 2020 result",
+      "note": "Signed a joint statement on the 2020 result. It says: Once completed, individual states would evaluate the Commission's findings and could convene a special legislative session to certify a change in their vote, if needed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -764,6 +846,31 @@
       "found": 10,
       "at": "2026-12-23T00:30:21.080Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bill Hagerty January 6 2021 electoral votes statement objection",
+        "search: Hagerty \"2020 election\" Biden won OR stolen OR fraud interview",
+        "search: Hagerty explains why he did not object Electoral College January 6",
+        "opened: https://www.blackburn.senate.gov/index.php/2021/1/blackburn-hagerty-and-colleagues-will-vote-to-oppose-electoral-college-results (blocked: 403)",
+        "opened: https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville",
+        "opened: https://www.timesfreepress.com/news/2021/jan/06/us-sen-hagerty-defends-planned-objection/ (paywalled, partial)",
+        "opened: https://www.timesfreepress.com/news/2023/feb/18/jan-6-testimony-hagerty-in-sync-blackburn-vote-tfp/ (paywalled; reporter text, not his words)",
+        "opened: https://www.timesfreepress.com/news/2021/jan/07/how-tennessee-and-georgius-senators-and-congr/ (paywalled; reporter says he voted twice against challenges on Jan 6-7 2021; no quote)",
+        "opened: https://www.hagerty.senate.gov/press-releases/2021/03/10/icymi-hagerty-joins-mornings-with-maria-to-discuss-h-r-1-protecting-election-integrity",
+        "opened: https://www.hagerty.senate.gov/press-releases/2021/06/08/hagerty-statement-on-bipartisan-senate-rules-and-homeland-security-committees-joint-report-on-january-6/ (no election content)",
+        "opened: https://www.npr.org/sections/congress-electoral-college-tally-live-updates/2021/01/06/954251826/some-republican-senators-begin-to-walk-back-objections-to-election-results (timed out)",
+        "Change of plan: signed the January 2 2021 joint statement to object, then, per the paywalled Jan 7 2021 report, voted against the challenges. No statement by him explaining the change found.",
+        "https://www.cruz.senate.gov/newsroom/press-releases/joint-statement-from-senators-cruz-johnson-lankford-daines-kennedy-blackburn-braun-senators-elect-lummis-marshall-hagerty-tuberville"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.259Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

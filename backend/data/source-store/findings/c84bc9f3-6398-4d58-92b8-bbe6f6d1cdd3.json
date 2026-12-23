@@ -1055,6 +1055,23 @@
       "found": 7,
       "at": "2026-12-23T00:01:53.525Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Juan Ciscomani \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Juan Ciscomani 2022 debate OR interview Biden legitimately won 2020 election",
+        "search: Ciscomani Biden 2020 election results accept legitimate",
+        "not opened: no search result named him on this topic",
+        "not run: January 6 2021 search (he held no federal office then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

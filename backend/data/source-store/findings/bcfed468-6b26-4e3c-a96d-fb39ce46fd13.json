@@ -654,6 +654,39 @@
       "found": 5,
       "at": "2026-11-13T20:50:28.609Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "new drilling permits",
+        "setback from homes",
+        "faster drilling permits",
+        "opening closed public land or waters",
+        "natural gas",
+        "energy production"
+      ],
+      "places": [
+        "scope: sitting state House member for the 39th district (Wikipedia page fetched); won the 2026 general election per a news search summary; the campaign site now says he is running for county assessor in 2027",
+        "On the Record: 0 appearances, 0 candidate meetings",
+        "search 1 \"Sam Low\" oil gas drilling: nothing on the subject, only unrelated oil-lease records",
+        "search 2 \"Sam Low\" offshore drilling OR \"oil and gas\" leasing Washington: nothing on the subject, only federal leasing-plan pages that do not name him",
+        "search 3 \"Sam Low\" fracking OR coal mining: nothing on the subject",
+        "search 4 \"Sam Low\" energy issues Washington: nothing on the subject, only other officials' energy pages",
+        "search 5 \"Sam Low\" fossil fuels OR natural gas OR coal mine statement Washington: nothing on the subject",
+        "search 6 official site drilling oil gas energy: site search at https://houserepublicans.wa.gov returned no page of his on drilling or mining (only an unrelated nuclear-energy bill tag); his member page at that site was a 404 at the paths tried",
+        "campaign site https://electsamlow.com: read, now a 2027 county assessor page, nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Sam_Low: not reviewed, fetch returned no usable text",
+        "one extra news search on natural gas ban / energy costs with his name: nothing quoting him",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:01:03.900Z",
+      "by": "source-collector"
     }
   ]
 }

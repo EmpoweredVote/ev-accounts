@@ -1454,6 +1454,68 @@
         "fetched_at": "2026-12-23T00:39:35.087Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "072ad8adeae58227cc491621d3a458f13bbc1df33616f196df5a4860152d67f6",
+      "kind": "record",
+      "url": "https://www.ksl.com/article/50078126/curtis-says-he-has-faith-in-americas-election-system-will-vote-to-certify-bidens-win",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Trump remained in office after the Senate acquitted him on the charges.Curtis continued that he does \"not use one standard for my party and a different one for the other\" and that he will instead move on from the election and \"work with my colleagues on solutions for Utahns.\"\"As I have said many times before: I have faith in America's election system and those who work tirelessly to ensure our elections are secure,\" he concluded.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Statement the day before the Jan 6, 2021 joint session, when Curtis (then a Representative) said he would vote to certify the results. Reason he gave:",
+      "note": "Statement the day before the Jan 6, 2021 joint session, when Curtis (then a Representative) said he would vote to certify the results. Reason he gave: Congress's role is limited ('The Constitution grants Congress the specific authority to count electoral votes'). Published by KSL, quoting his statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5618ee876cf02e3e981d5145a2937901c8c859ffa1b202189b595accfd7c7b8f",
+      "kind": "own-words",
+      "url": "https://www.kuer.org/politics-government/2020-11-11/heres-what-utahs-members-of-congress-have-said-about-the-presidential-election-results",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "John Curtis President Trump should be entitled to every legal opportunity to make his case but until a judicial decision determines wrongdoing, Joe Biden should be acknowledged as the President-Elect.",
+      "note": "Curtis's own post of Nov. 9, 2020 as reported by KUER. Acknowledges Biden as president-elect conditional on no court finding of wrongdoing; says nothing on whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "681a1281fe8908fb1a61001b36779441c7a4cd3d96a01a54aac4f766c1b07d15",
+      "kind": "own-words",
+      "url": "https://www.standard.net/news/government/2021/jan/05/utah-rep-john-curtis-speaks-out-against-gop-attempt-to-challenge-electoral-votes/",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“I have seen no evidence of wrongdoing within Utah and have no plans to object to Utah’s Electoral College certificates,” Curtis continued.",
+      "note": "Curtis statement before the Jan. 6, 2021 count, as reported by the Standard-Examiner. Speaks only of Utah, with his reason for certifying. Page also quotes: \"I plan to respect each state’s decision, certify the election,\". He does not name a winner in these words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1490,6 +1552,25 @@
       "found": 6,
       "at": "2026-12-23T00:39:35.087Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Curtis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Senator John Curtis Biden legitimately won 2020 election interview OR debate",
+        "search: John Curtis Senate campaign 2024 asked who won 2020 election",
+        "opened: https://www.ksl.com/article/50078126/curtis-says-he-has-faith-in-americas-election-system-will-vote-to-certify-bidens-win",
+        "search: John Curtis Senate Utah Biden legitimately won 2020 election interview",
+        "opened: https://www.kuer.org/politics-government/2020-11-11/heres-what-utahs-members-of-congress-have-said-about-the-presidential-election-results",
+        "opened: https://www.standard.net/news/government/2021/jan/05/utah-rep-john-curtis-speaks-out-against-gop-attempt-to-challenge-electoral-votes/"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1176,6 +1176,22 @@
       "found": 6,
       "at": "2026-12-22T23:30:19.281Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jennifer McClellan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jennifer McClellan January 6 2021 state senator statement insurrection election Biden",
+        "search: Jennifer McClellan \"2020 election\" interview OR debate Biden legitimately won",
+        "no page about her opened; nothing found in results"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

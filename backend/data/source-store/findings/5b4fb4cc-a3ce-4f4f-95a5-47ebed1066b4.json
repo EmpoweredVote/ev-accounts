@@ -1,0 +1,55 @@
+{
+  "politician_id": "5b4fb4cc-a3ce-4f4f-95a5-47ebed1066b4",
+  "findings": [
+    {
+      "id": "02e636656a20bddbff1c1d8f314c66fc2c4fea235519aadfc66329ea772affb7",
+      "kind": "own-words",
+      "url": "https://www.kpbs.org/news/politics/2024/10/07/san-diego-unified-school-district-board-races",
+      "date": "2024-10-07",
+      "date_precision": "day",
+      "passage": "“Now, as divisive agendas threaten our schools, I’m here to continue standing firm for our values,” she said in a campaign announcement video. “I oppose banning books that reflect our students’ history, and I stand with our LGBTQ youth.”",
+      "note": "KPBS election guide quoting her campaign announcement video, reelection to District A. Only the words in quotation marks are the person's own. Source type: news report with direct quote.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T22:35:26.098Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave2-G/kpbs-2024.html",
+          "sha256": "e64c5a7b2ea6e7ca7aa898d059ff0b6f1b9976e89f3903539bb92c9c836060e0"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.kpbs.org/news/politics/2024/10/07/san-diego-unified-school-district-board-races",
+        "search: \"San Diego Unified\" school board resolution freedom to read OR book bans",
+        "search: San Diego Unified board member Barrera OR Petterson OR Hazan OR Bazzo \"book bans\"",
+        "search: \"San Diego Unified\" trustee \"book banning\" OR \"banned books\" statement",
+        "search: Richard Barrera 2026 superintendent \"book bans\"",
+        "search: CalMatters Barrera Shaw interview library books",
+        "search: \"Barrera\" \"Shaw\" debate \"banning books\"",
+        "search: \"Barrera\" \"terrifying\" Shaw parents books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:42:48.418Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

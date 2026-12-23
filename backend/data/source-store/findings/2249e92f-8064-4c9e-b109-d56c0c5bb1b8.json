@@ -277,7 +277,127 @@
           "sha256": "ff165061cfaa60b0eb1cb12bb6f22d503b9ddb7f42bc13d8b18c366a1bbc72b3"
         }
       }
+    },
+    {
+      "id": "322e328fedd95fd07990706f9c186d443c27885d86e8fa0972c6589adf8b70b7",
+      "kind": "own-words",
+      "url": "https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Was it anywhere near enough to change the result, no",
+      "note": "Moreno's Nov 2020 tweet, later deleted, as quoted in this news article (reprinted in the Anchorage Daily News). Only this fragment of the tweet was copied, so it is the less complete of his two statements from that time. He is saying that whatever problems there were were not enough to change the result. An earlier view that he later changed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c4465b4f1e718b32aacafb524ed21c22c8be5a67f43ae0fc44fd36d8f6bbcf07",
+      "kind": "own-words",
+      "url": "https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "Just generally, the election was stolen,” Moreno said in an interview with The Washington Post.",
+      "note": "Moreno's words in an interview with The Washington Post, quoted in this news article. The interview date is not given. The article is dated Jan 5-6 2022. This is his later view, after the Nov 2020 tweet.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e6841943ec091b71db9007ee4103af12e7d2ed776dbf0352c6ac18e2bf9fe43c",
+      "kind": "own-words",
+      "url": "https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "That doesn’t mean that the results are overturned,” Moreno said.",
+      "note": "Same Washington Post interview, quoted in the same article. He says the stolen-election view does not mean the results should be overturned.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "45ec0aa56818e2503d4e2aed07410ffe85b2020e3d8f2814431968d9efcae94c",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/moreno-won-t-trump-lost-123029317.html",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "President Trump says the election was stolen, and he's right.\"The primary pitted Moreno against more establishment Republican candidates such as Matt Dolan.",
+      "note": "Line from Moreno's January 2024 digital campaign ad, quoted in this CNN article on Yahoo.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b5f61ef8c9c0920a5dc32f29ae744365e6842281617b6fcedccbe9c1998a69a0",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/moreno-won-t-trump-lost-123029317.html",
+      "date": "2024-03-24",
+      "date_precision": "day",
+      "passage": "The people in Ohio, what they care about is when they go to McDonald's, they can't afford French fries.\"Pressed to say yes or no if it was stolen, he didn't answer directly, and entered the office of Senate Republican Leader Mitch McConnell.AdvertisementAdvertisement AdvertisementAdvertisement \"This is not the topic I think people think about,\" he said.In January, Moreno's campaign released a digital ad in which Moreno looked directly into the camera and said, \"President Trump says the election was stolen, and he's right.\"The primary pitted Moreno against more establishment Republican candidates such as Matt Dolan.",
+      "note": "REFUSAL to answer. Moreno's reply to a CNN reporter pressing him on whether the election was stolen, in the week before Mar 24 2024. He did not say who won. Reported by CNN on Yahoo.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bernie Moreno \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Moreno \"the election was stolen\" OR \"unchanged\" Senate candidate Ohio 2020 election Biden statement",
+        "search: Bernie Moreno Washington Post \"the election was stolen\" \"no question about that\" 2020 tweet",
+        "blocked: https://krdo.com/news/2024/03/24/moreno-wont-say-if-trump-lost-the-2020-election-or-if-it-was-stolen/ (403)",
+        "blocked: https://www.aol.com/news/moreno-won-t-trump-lost-123029687.html (404)",
+        "opened: https://www.yahoo.com/news/moreno-won-t-trump-lost-123029317.html",
+        "opened: https://adn.com/nation-world/2022/01/05/how-gop-became-party-of-trumps-false-claims"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.252Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

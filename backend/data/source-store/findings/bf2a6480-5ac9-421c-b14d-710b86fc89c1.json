@@ -1,6 +1,72 @@
 {
   "politician_id": "bf2a6480-5ac9-421c-b14d-710b86fc89c1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9684cdd39cad6d375f7ae675f8aae73314023c6957b0d073fcd8667ac639531f",
+      "kind": "own-words",
+      "url": "https://charlie4va.com/more-on-charlie/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Corporations are plowing through natural areas and seizing private land to build pipelines to feed gas power plants, locking us into decades of dependence on fossil fuels when we know there are clean affordable alternatives.",
+      "note": "Campaign site biography page. Criticizes gas pipeline building and long-term reliance on fossil fuels, and points to clean alternatives. Nothing on drilling or mining itself.",
+      "subjects": [
+        "pipelines",
+        "moving to clean energy",
+        "fossil fuel dependence"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:40.088Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1294cb7cca006d55c48e02ddab46ca82704c679f4fdcc79fb39c1c5024cfbd4f",
+      "kind": "own-words",
+      "url": "https://charlie4va.com/more-on-charlie/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As a founding board member of the Interfaith Alliance for Climate Justice, I fought corporate polluters — from cleaning up coal ash sites to opposing massive gas pipeline proposals — and stood up to Dominion Energy to protect air, water and the health of our communities.",
+      "note": "Campaign site biography page. Describes past work on coal ash clean-up and opposing gas pipeline proposals. Not about drilling or mining directly.",
+      "subjects": [
+        "pipelines",
+        "coal ash clean-up",
+        "pollution"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:40.088Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "89c76d6cca863fbedcbc4d5b1c3b793200f175e5bb39228cb8a9469371b8bc11",
+      "kind": "own-words",
+      "url": "https://charlie4va.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Close the loopholes and firm up the Virginia Clean Economy Act",
+      "note": "Campaign site home page, under Environmental Protection. Lists tightening the Virginia Clean Economy Act as a goal; a nearby item calls for stronger oversight of energy and utility monopolies. Nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "utility oversight"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:51:40.088Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -52,6 +118,38 @@
       ],
       "found": 0,
       "at": "2026-10-31T17:22:57.122Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "pipelines",
+        "clean energy",
+        "fossil fuel dependence",
+        "utility oversight"
+      ],
+      "places": [
+        "status check: sitting House of Delegates member for District 77 (known as Charlie Schmidt), won the January 2026 special election per Ballotpedia search result; in scope",
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): returned only general state oil and gas pages; nothing on him",
+        "search 2 (offshore drilling / oil and gas leasing): returned general offshore drilling pages; nothing on him",
+        "search 3 (fracking / coal mining): returned general state coal and fracking pages; nothing on him",
+        "search 4 (energy issues): returned his Ballotpedia page and an iVoterGuide page (energy questions unanswered); led to the campaign site",
+        "search 5 (fossil fuels / natural gas / coal mine statement): returned general state energy reports and advocacy pages; nothing on him",
+        "search 6 (site search of his campaign site for drilling oil gas energy): returned no pages from the site; read the site directly instead",
+        "campaign site https://charlie4va.com/ (home page, issues list) and https://charlie4va.com/more-on-charlie/",
+        "official House member page https://hodnav.house.virginia.gov/members/H0402: page did not render usable text; not reviewed",
+        "Ballotpedia https://ballotpedia.org/Charlie_Schmidt: fetch returned an empty page; not reviewed beyond search summary",
+        "localcandidates.org profile and Virginia Mercury nomination brief: fetched, no energy text extracted; not used",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 3,
+      "at": "2026-12-22T22:51:40.088Z",
       "by": "source-collector"
     }
   ]

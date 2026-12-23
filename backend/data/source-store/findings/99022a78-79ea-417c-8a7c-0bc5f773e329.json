@@ -1726,6 +1726,71 @@
         "fetched_at": "2026-12-23T00:38:26.247Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "38acd08e9871e0f7ab0a1f3b65a8da2b70af6fd35dafcd31f83d41ce0eafe65e",
+      "kind": "own-words",
+      "url": "https://patch.com/new-jersey/middletown-nj/chris-smith-fights-trump-atlantic-ocean-oil-drilling",
+      "date": "2018-12-26",
+      "date_precision": "day",
+      "passage": "“I am unalterably opposed to oil and gas drilling and exploration off New Jersey’s coastline, the first step of which is seismic airgun blasting,” Smith has said.",
+      "note": "Quoted by Patch (published 2018-12-26; the quote itself is undated). He says he is opposed to oil and gas drilling and exploration off the New Jersey coast.",
+      "subjects": [
+        "no offshore drilling off New Jersey",
+        "coast kept closed to drilling",
+        "seismic airgun testing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:32.537Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "73225b9789ac09881420b26cb57842f0015624c9e12e62b6f569654212e8e360",
+      "kind": "own-words",
+      "url": "https://patch.com/new-jersey/middletown-nj/chris-smith-fights-trump-atlantic-ocean-oil-drilling",
+      "date": "2018-12-26",
+      "date_precision": "day",
+      "passage": "“But I remain concerned about — and opposed to — opening any waters off the East Coast for exploration, including seismic airgun blasting. Not here, not ever.”",
+      "note": "Quoted by Patch (published 2018-12-26; the quote itself is undated). He says he opposes opening any East Coast waters to oil and gas exploration.",
+      "subjects": [
+        "no offshore drilling off the East Coast",
+        "coast kept closed to drilling",
+        "seismic airgun testing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:32.537Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4ae4024dbd9ad356203e3876fa118401c871c6b04f9ee8e72d08fb973f626bf8",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/philly/health/environment/could-n-j-offshore-drill-plan-be-dead-local-congressmen-are-optimistic-20180228.html",
+      "date": "2018-02-28",
+      "date_precision": "day",
+      "passage": "\"The Secretary heard our concerns,\" Rep. Chris Smith, also a Republican representing Shore communities, said on social media. \"The meeting was encouraging.  If the proposal for New Jersey is not already off the table, it will soon be.\"",
+      "note": "Quoted by the Philadelphia Inquirer after a meeting with the Interior Secretary. He says the plan for drilling off New Jersey should be dropped from the offshore leasing plan.",
+      "subjects": [
+        "no offshore drilling off New Jersey",
+        "coast kept closed to drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T21:33:32.537Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1811,6 +1876,53 @@
       "found": 3,
       "at": "2026-12-23T00:38:26.247Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling off New Jersey",
+        "seismic airgun testing for oil and gas",
+        "no drilling or exploration off the East Coast",
+        "public lands oil and gas leasing",
+        "coal leasing",
+        "fracking",
+        "offshore wind (related, not drilling)"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 'Christopher H. Smith oil gas drilling': returned only other people named Smith (energy officials, editors); nothing on this member",
+        "search 2 offshore drilling OR public lands leasing: returned his office's news list pages, a vote-tracking scorecard, a vote-tracking statements list, and 2018 coverage of his opposition to drilling off New Jersey",
+        "search 3 fracking OR coal mining: nothing on fracking in his words; a scorecard lists his coal and mining votes (already on file as roll calls)",
+        "search 4 energy issues: his office's releases on offshore wind and a 2018 offshore-drilling item; no issue page text on drilling found",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing in his own words; only scorecard listings of votes already on file",
+        "search 6 official site only: the site: operator returned no pages from his site; fetched https://chrissmith.house.gov/issues and one news list page (https://chrissmith.house.gov/news/documentquery.aspx?Page=209) but the fetched text showed no drilling items",
+        "blocked: https://ballotpedia.org/Chris_Smith_(New_Jersey) (returned empty content)",
+        "not reviewed: https://votesmart.org/candidate/public-statements/26952/chris-smith/104/oil-and-gas (statement list page, too noisy to read; titles seen only in search results)",
+        "not reviewed: https://newjersey.news12.com/rep-smith-nj-most-likely-to-be-excluded-from-offshore-drilling-plan-37608547 (page text not readable)",
+        "Scope: sitting member of the House for New Jersey; confirmed by news pages naming him in that office"
+      ],
+      "found": 3,
+      "at": "2026-12-22T21:33:32.537Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Christopher H. Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chris Smith New Jersey congressman January 6 2021 electoral votes statement objection",
+        "search: Christopher H. Smith \"2020 election\" interview OR debate",
+        "opened: https://patch.com/new-jersey/middletown-nj/parting-van-drew-rep-smith-votes-confirm-biden-win (opened twice)",
+        "opened: https://chrissmith.house.gov/news/documentquery.aspx?Page=119 (wrong dates, nothing)",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (no Smith statement in the part read; only NJ objection signer is Van Drew)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.237Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

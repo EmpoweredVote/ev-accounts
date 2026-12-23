@@ -634,6 +634,68 @@
           "sha256": "7ff0feb91c41094e3997342aab9a8654cb17f9285a698074580558c7d7e9c3e5"
         }
       }
+    },
+    {
+      "id": "9e56b6987b0887e3fb179ecf29a45b1c0c7b0b06f86734814561d587225ffa49",
+      "kind": "own-words",
+      "url": "https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-storming-of-u-s-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“I am returning to the Senate tonight so we can complete the counting of the electoral votes, and so that the next duly elected President and Vice President, Joe Biden and Kamala Harris, can take office on January 20th as the voters in this country decided.”",
+      "note": "Her official Senate statement; she says she is returning to complete the electoral count so the duly elected President and Vice President can take office as voters decided.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0b83c8cc5d82e5faaa4d305a20c3b4b4f8e9c29756e42deb48ae62dba3887925",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": ") Vote Number: 1 Vote Date: January 6, 2021, 09:58 PM Required For Majority: 1/2 Vote Result: Objection Not Sustained",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Senate roll call on the objection to Arizona's electors; page lists her as Nay (voted against the objection). Published by the Senate.",
+      "note": "Senate roll call on the objection to Arizona's electors; page lists her as Nay (voted against the objection). Published by the Senate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "968bbb2382bd51de648c3bbca58aafcb52b15ea4a7d1be070133cf0dadc836ea",
+      "kind": "own-words",
+      "url": "https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-storming-of-u-s-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "For too long, some political leaders, especially the President, have used their power and position to fuel distrust in our elections with no evidence and no purpose other than to advance their own personal political power. It’s despicable and runs counter to our oath of office, to protect the United States from all enemies foreign and domestic.",
+      "note": "More of the same source: Her official Senate statement; she says she is returning to complete the electoral count so the duly elected President and Vice President can take office as voters decided.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.064Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -691,6 +753,42 @@
       ],
       "found": 2,
       "at": "2026-12-22T23:30:19.734Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tina Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tina Smith January 6 2021 electoral votes statement objection",
+        "search: Tina Smith \"2020 election\" interview OR debate",
+        "opened: https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-storming-of-u-s-capitol",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm",
+        "blocked: https://minnesotareformer.com/?p=10813 (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.269Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tina Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tina Smith January 6 2021 electoral votes statement objection",
+        "search: Tina Smith \"2020 election\" interview OR debate",
+        "opened: https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-storming-of-u-s-capitol",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00001.htm",
+        "blocked: https://minnesotareformer.com/?p=10813 (403)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.064Z",
       "by": "source-collector"
     }
   ]

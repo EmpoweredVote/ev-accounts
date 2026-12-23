@@ -1522,6 +1522,66 @@
         "fetched_at": "2026-12-23T00:01:35.430Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b5aa5fbcc0758b9820a2595b2ef05cc5fcdca263728cfa05e8f7bf117210e3b2",
+      "kind": "own-words",
+      "url": "https://www.turnto23.com/news/politics/rep-david-valadao-issues-statement-on-electoral-college-vote",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "David Valadao (@RepDavidValadao) January 6, 2021 \"The role of Congress as defined by the Constitution is to count the votes certified by the states.",
+      "note": "Valadao's own statement on Jan 6 2021, published by 23ABC. He was absent (COVID) and gave this as his reason for not supporting objections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3487bb59894de83aa1671cfd6f7ea9f17b971a8ce4c123dbe08682fe26a78cad",
+      "kind": "own-words",
+      "url": "https://www.turnto23.com/news/politics/rep-david-valadao-issues-statement-on-electoral-college-vote",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "It is not the role of Congress to choose who the states certify.",
+      "note": "Same statement, 23ABC.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f6726fe95e7838126da8425275f8bd0e5d3905ec451c04fe3b94221b43ebf32d",
+      "kind": "own-words",
+      "url": "https://abc7.com/congress-capitol-building-california-name/9444612/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Elaine Chao, other staff resign amid DC, Capitol Hill protestsRepresentative-elect David Valadao (R-Hanford) and Michelle Steel (R-Seal Beach) both missed the vote due to testing positive for COVID-19.Valadao wrote on Twitter that if he had been present for the vote, he would have also gone with the majority to confirm Biden as the new president",
+      "note": "ABC7's wording of Valadao's post that he would have voted to confirm; a reporter's paraphrase, so a lead only. Primary words are in the 23ABC statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1554,6 +1614,23 @@
       "found": 5,
       "at": "2026-12-23T00:01:35.430Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: David Valadao \"2020 election\" Biden won OR stolen OR fraud",
+        "search: David Valadao January 6 2021 electoral votes statement objection",
+        "search: David Valadao \"2020 election\" interview OR debate",
+        "opened: https://www.turnto23.com/news/politics/rep-david-valadao-issues-statement-on-electoral-college-vote",
+        "opened: https://abc7.com/congress-capitol-building-california-name/9444612/"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -879,6 +879,32 @@
           "sha256": "206e29b217e1ff21d4562f9e0aa3af02127246a2692b1b254ce1a3c7d89f110e"
         }
       }
+    },
+    {
+      "id": "47ef2f960a319e5968d81c0f9f69d59fa5d8a6be2feadb159dc028c8ebfb1189",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280085256",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-123-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-10, sponsor list on file",
+      "note": "co sponsor of ME-LD-123-2023 (introduced 2023-01-10, sponsor list on file): LD 123 (2023-2024 Maine Regular Session): An Act to Eliminate the Educational Purposes Exception to the Prohibition on the Dissemination of Obscene Matter to Minors.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:58.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ME-LD123-2023",
+          "sha256": "c7e84dacc845fe2e788379cb03efa5c730d2c874ebbfebbd4863d792accef156"
+        }
+      }
     }
   ],
   "searches": []

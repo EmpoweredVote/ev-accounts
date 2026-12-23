@@ -1857,6 +1857,48 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "0a791f8a21fa3978db69259cedba2792292c1062eea0c126f02acc2ad8590ef4",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House roll call 10, January 6, 2021 (failed 121-303). Page lists Meeks as Nay. Published by the Clerk of the House. The page does not state the object",
+      "note": "House roll call 10, January 6, 2021 (failed 121-303). Page lists Meeks as Nay. Published by the Clerk of the House. The page does not state the objection's subject (believed to be Arizona) and no reason from Meeks was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b00ddb7d6ceab4841225d7ab5d4d3586b44f46ea00c6642019d1fcffa53c9288",
+      "kind": "own-words",
+      "url": "https://www.queensdems.com/news/chairman-meeks-democratic-leaders-hold-rally-to-demand-votes-be-counted",
+      "date": "2020-11-05",
+      "date_precision": "day",
+      "passage": "“We’ve known well in advance that the results of this election will take time as we count every ballot, including the ones that have been mailed in.",
+      "note": "Meeks at a Queens rally on vote counting, as published by Queens party. It does not say who won; only that all votes must be counted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1890,6 +1932,57 @@
       "found": 9,
       "at": "2026-12-22T23:30:19.783Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling",
+        "Arctic drilling",
+        "fracking",
+        "coal mining",
+        "public land leasing",
+        "pipelines and gas supply",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "search 1 oil gas drilling: only third-party listings (Vote Smart statement index, hearings); no Meeks page with his own words on drilling; the Vote Smart statement pages returned 404 when fetched",
+        "search 2 offshore drilling or public lands leasing: results were other members' letters and advocacy releases; none named Meeks",
+        "search 3 fracking or coal mining: nothing by Meeks; only an advocacy scorecard on public-lands votes (not his words)",
+        "search 4 energy issues: his House site press releases and old archived issue pages; nothing on drilling or mining in them",
+        "search 5 drilling permits, lease sale, Arctic refuge: other members' statements only; nothing from Meeks",
+        "search 6 site search of his official site: returned no pages from his site on the subject",
+        "his official site (https://meeks.house.gov/taxonomy/term/50 environment listing, July 2025 statement on the 2025 budget law): read; nothing on drilling or mining in the text",
+        "https://meeks.house.gov/issue/energy: fetched, nothing on the subject",
+        "blocked: https://votesmart.org/candidate/public-statements/4360/gregory-meeks/104/oil-and-gas (404 on fetch; a search summary mentioned a 2015 Arctic drilling letter and a 2016 letter on drilling off Long Island, but I could not open either, so neither is saved)",
+        "https://www.longisland.com/news/02-09-18/rep-zeldin-bipartisan-ny-delegation-underscore-opposition-to-drilling-off-long-island-coast.html: fetched; page does not name Meeks in the text I could read",
+        "blocked: https://ballotpedia.org/Gregory_Meeks (403)",
+        "blocked: https://www.congress.gov/member/gregory-meeks/M001137 (403); his votes and sponsorships are already on file"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:50:56.622Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gregory Meeks \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Gregory Meeks January 6 2021 electoral votes statement objection Arizona Pennsylvania",
+        "search: Gregory Meeks \"2020 election\" interview OR floor remarks Trump lost OR legitimately Biden",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://www.queensdems.com/news/chairman-meeks-democratic-leaders-hold-rally-to-demand-votes-be-counted",
+        "opened: https://meeks.house.gov/media/press-releases/rep-gregory-w-meeks-statement-president-joseph-r-biden-jr (nothing on 2020 result)",
+        "note: no reason given by him for the January 6 vote was found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

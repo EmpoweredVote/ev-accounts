@@ -2711,7 +2711,87 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "71513a6236453a1558cc44872eaa2fbf8619b30f9e5672808b3fcdba65ec80bb",
+      "kind": "own-words",
+      "url": "https://democrats-judiciary.house.gov/media-center/press-releases/chairman-nadler-statement-on-trump-phone-call-pressuring-ga-secretary-of-state-to-change-election-results",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "–Today, House Judiciary Committee Chairman Jerrold Nadler (D-NY) issued the following statement in response to President Donald Trump's phone call with Georgia Secretary of State Brad Raffensperger urging him to \"find\" votes to overturn his defeat: \"President Trump lost the 2020 presidential election.",
+      "note": "Statement by Nadler as Judiciary chairman, published by House Judiciary Committee party.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4c233860d8fb2be0a33c6dab1903dd6c2fd663bf14bdb4bb2c2bcbaeb697c3b",
+      "kind": "own-words",
+      "url": "https://democrats-judiciary.house.gov/media-center/press-releases/chairman-nadler-statement-on-ag-barr-authorizing-doj-probe-of-election-fraud-without-credible-evidence",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "As the memo appears to concede, there is no evidence whatsoever of widespread voter fraud.",
+      "note": "Nadler statement on the Attorney General's memo; calls Biden President-Elect. Published by House Judiciary Committee party.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d8e34cb9f179cd2600d1665704b357a35af35ff4bc6c7c1e31d97a5f217582e0",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House roll call 10, January 6, 2021 (failed 121-303). Page lists Nadler as Nay. Published by the Clerk of the House.",
+      "note": "House roll call 10, January 6, 2021 (failed 121-303). Page lists Nadler as Nay. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jerrold Nadler \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://democrats-judiciary.house.gov/media-center/press-releases/chairman-nadler-statement-on-ag-barr-authorizing-doj-probe-of-election-fraud-without-credible-evidence",
+        "opened: https://democrats-judiciary.house.gov/media-center/press-releases/chairman-nadler-statement-on-trump-phone-call-pressuring-ga-secretary-of-state-to-change-election-results",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "not run: searches 2 and 3 (enough found)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -1403,6 +1403,27 @@
         "fetched_at": "2026-11-13T20:41:10.155Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3cc82e4d972a08733b435164f4be89bd0aa2a8d04f392d238656fefd283c42e9",
+      "kind": "own-words",
+      "url": "https://senatedemocrats.wa.gov/bateman/2026/06/12/public-comment-open-now-on-pse-rates/",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "passage": "I think we all share the goal of moving to a cleaner energy system that’s better for our environment and less reliant on fossil fuels, with more reliability to keep the power on during winter storms or high demand during a heat wave.",
+      "note": "Newsletter post on a utility rate case; states a goal of a cleaner energy system less reliant on fossil fuels. Says nothing about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "less reliance on fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:28:15.394Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1428,6 +1449,33 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:41:10.155Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "less reliance on fossil fuels",
+        "no new drilling permits",
+        "offshore drilling ban",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing",
+        "search 1 (name + oil gas drilling): nothing about this person, only unrelated oil company pages",
+        "search 2 (offshore drilling / oil and gas leasing Washington): nothing about this person, only federal and state background on offshore drilling",
+        "search 3 (fracking OR coal mining): nothing about this person",
+        "search 4 (energy issues): nothing about this person",
+        "search 5 (fossil fuels / natural gas / coal mine statement Washington): returned her Senate site constituent letters; nothing on drilling or mining",
+        "search 6 (her Senate site, drilling oil gas energy): nothing on drilling; site's own post search for drilling, oil gas and natural gas returned no posts; fossil returned one post on utility rates",
+        "her official Senate site https://senatedemocrats.wa.gov/bateman/ read: June 2026 utility rate post is the only relevant item",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not reviewed, allowance spent on own-words searches; no drilling or mining content found elsewhere"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:28:15.394Z",
       "by": "source-collector"
     }
   ]

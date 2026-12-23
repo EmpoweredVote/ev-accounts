@@ -639,6 +639,51 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.778Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking",
+        "coal mining",
+        "Arctic refuge lease sale",
+        "drilling permits",
+        "energy production",
+        "moving to clean energy"
+      ],
+      "places": [
+        "search 1 (name + oil gas drilling): returned only her late father's committee statements, none by her",
+        "search 2 (offshore drilling OR public lands leasing): returned only her late father's statements and other members' releases, none by her",
+        "search 3 (fracking OR coal mining): her own pages on hard-rock mining (Hermosa, a mining-permit bill); fracking and coal items were her late father's; none by her on oil, gas or coal",
+        "search 4 (energy issues): news and advocacy-group pages on her environmental stance and a caucus launch; no sentence from her on drilling or mining for oil, gas or coal",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): one news story (Common Dreams, June 2026) mentions a video by her on an Arctic refuge lease sale, quoting only the fragment 'calling the shots'; no full sentence on the drilling itself, so not saved",
+        "search 6 (official site, drilling oil gas energy): the search tool returned no pages from her site; I read her official press-release list, its energy/environment tag page and four releases directly",
+        "On the Record (2 House floor days, 2026-11-17 and 2026-12-03): remarks are tributes, nothing on the subject",
+        "her official site https://grijalva.house.gov: read; releases on Hermosa mine, a mining-permit bill, a mining provision of the BAAJA bill, and an environmental justice bill are about copper/hard-rock mining or general environment, not oil, gas or coal",
+        "E&E News profile https://www.eenews.net/articles/adelita-grijalva-maps-out-her-green-agenda/: read via summary; no quote from her on oil, gas or coal drilling",
+        "Ballotpedia: not reviewed (searches returned nothing pointing to it and allowance used on her own pages)",
+        "congress.gov sponsorships: not re-collected; the votes and co-sponsorships are already on file"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:41:09.602Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adelita Grijalva \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Adelita Grijalva 2020 election Trump Biden January 6 statement Pima County Supervisor",
+        "note: she was a Pima County supervisor in 2021, not in Congress; no page opened because no search lead was her own words. A separate interview/debate search was not run."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

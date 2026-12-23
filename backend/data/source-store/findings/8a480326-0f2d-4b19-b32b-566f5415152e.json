@@ -1,0 +1,78 @@
+{
+  "politician_id": "8a480326-0f2d-4b19-b32b-566f5415152e",
+  "findings": [
+    {
+      "id": "e3cefb84dd5557d6b61dfbcf51decf066fa5db078d751765dadfa79fbd40e7d2",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140904",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "passage": "That means they should have access to… books! And not just books that a parent signed off that they could read, but a wide variety of books:",
+      "note": "Crystal Weston, letter in support of SB 1098, own position. Source type: other.",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:16.907Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-t-weston.txt",
+          "sha256": "ee4360cd46baaf20be18460465925b53ccc88ac14d163cdde2db728ccabdf18b"
+        }
+      }
+    },
+    {
+      "id": "21af623432fa700758b5f445e6840893eeb9b6e2547480b0352f6019cfea785c",
+      "kind": "own-words",
+      "url": "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/116594",
+      "date": "2024-03-04",
+      "date_precision": "day",
+      "passage": "I stand united with those who support SB 1583",
+      "note": "Crystal Weston, letter in support of SB 1583 (similar bill in 2024), own position. Source type: other.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:48.034Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-t-weston24.txt",
+          "sha256": "3adcb9d171bbc8fa2185f9dc1304d538ea056534712892c40399462aec783617"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://apps.oregonlegislature.gov/liz/2025R1/Downloads/PublicTestimonyDocument/140904",
+        "https://apps.oregonlegislature.gov/liz/2024R1/Downloads/PublicTestimonyDocument/116594",
+        "search: county voters' pamphlets May 2021, 2023, 2025 (keyword search: librar, book, ban, censor, curriculum, parent)",
+        "search: web searches for candidate questionnaires and board members on library books",
+        "search: \"Tigard-Tualatin school board candidates 2023 book challenges library\"",
+        "search: Washington County voters pamphlet May 2025 (keyword search)",
+        "search: Oregon Legislature testimony lists for SB 1583 (2024) and SB 1098 (2025), matched against roster names"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:31:21.878Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

@@ -1078,6 +1078,46 @@
         "fetched_at": "2026-12-23T00:34:19.377Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0092353124b38cb43236c8119824e099264ff7941f65cd5607c3559a636af0d4",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2022-10-20/indianas-9th-district-a-conversation-with-republican-erin-houchin",
+      "date": "2022-10-20",
+      "date_precision": "day",
+      "passage": "EH: I think there were some irregularities.",
+      "note": "Answer to the question 'Looking at the 2020 election, do you believe Joe Biden is the rightfully elected president?' in a WFIU/WTIU interview, Oct 20, 2022. She did not say yes or no directly.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3a6813b4f9b878bc25f3ac10c9586aabd56417ffffe92687cb550dfb8cfac6ac",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2022-10-20/indianas-9th-district-a-conversation-with-republican-erin-houchin",
+      "date": "2022-10-20",
+      "date_precision": "day",
+      "passage": "But we did have that election certified.",
+      "note": "Same interview, her next words. She added that she does not think we should re-litigate the past (quote: 'I don't think that we should re-litigate the past.'). Also said officials changed election laws during COVID in ways she considered unconstitutional (paraphrase from tool; exact words not captured).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1110,6 +1150,26 @@
       "found": 7,
       "at": "2026-12-23T00:34:19.377Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Erin Houchin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Erin Houchin January 6 2021 electoral votes statement objection (she was not in Congress then; nothing found)",
+        "search: Erin Houchin \"2020 election\" interview OR debate",
+        "opened: https://www.ipm.org/2022-10-20/indianas-9th-district-a-conversation-with-republican-erin-houchin",
+        "search: Erin Houchin 2020 election Biden legitimately won questionnaire",
+        "search: Erin Houchin Biden won 2020 election asked whether Biden legitimately won",
+        "search: Houchin Indiana 9th district candidate 2020 election results certified",
+        "search: Erin Houchin 2020 election irregularities Biden president Houchin says Biden won"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

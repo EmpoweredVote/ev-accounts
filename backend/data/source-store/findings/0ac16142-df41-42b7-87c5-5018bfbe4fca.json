@@ -1398,6 +1398,32 @@
         "fetched_at": "2026-11-14T02:37:30.378Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e7c47d3a46349c74d4092bc6ae4cbdb57a6ca2d920f0b90e4bd3790309b85b14",
+      "kind": "record",
+      "url": "https://capitol.tn.gov/Bills/114/Bill/SB1112.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1112-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-05, sponsor list on file",
+      "note": "prime sponsor of TN-SB-1112-2025 (introduced 2025-02-05, sponsor list on file): SB 1112 (2025-2026 Tennessee Regular Session): AN ACT to amend Tennessee Code Annotated, Title 49, relative to school materials.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Current Version); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/TN-SB-1112-2025.txt",
+          "sha256": "a9ace26eaee2d28fe65e23a69b3421901d00ef91fbcff09d137ef5bc61368f2d"
+        }
+      }
     }
   ],
   "searches": [

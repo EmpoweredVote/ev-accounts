@@ -3066,7 +3066,126 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "39047c57ea7e102be32a8aaaf85d8c7ec154f6bff316ed1aed43fe3a1e1f6ce9",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The Clerk read the objection as follows: Objection to Counting the Electoral Votes of the State of Arizona We, a Member of the House of Representatives and a United States Senator, object to the counting of the electoral votes of the State of Arizona on the ground that they were not, under all of the known circumstances, regularly given.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Written objection to Arizona's electoral votes that Gosar filed with a Senator, as read in the joint session. Congressional Record, GPO.",
+      "note": "Written objection to Arizona's electoral votes that Gosar filed with a Senator, as read in the joint session. Congressional Record, GPO.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9084618a51dab306a5d96ed7d36c87be02f9a058e5ffd973e4ea593bda305d19",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I am not asking these electors never be counted; it is just that they need to be certified the proper way.",
+      "note": "Gosar's House floor speech in support of the objection. Congressional Record, GPO. He gave as the reason that a forensic audit was refused and that he saw evidence of fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5894bd63b2bce7ac649b610a6bada5d347f12b98ec2cf15091909298460f3fe8",
+      "kind": "own-words",
+      "url": "https://cronkitenews.azpbs.org/2021/01/09/arizona-lawmakers-split-on-party-lines-over-challenges-to-electoral-votes/",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "passage": "Paul Gosar, R-Prescott: “My ask to you the speaker, to the vice president, is simple: Do not count these electors until and unless the secretary of state allows a forensic audit of the election – a request she has denied repeatedly.”",
+      "note": "Gosar's floor remark on January 6 2021 as quoted by Cronkite News (Arizona PBS). The reason he gave was the secretary of state's refusal of an audit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9fdad063614a62850bea7a37efb57e7c08ee3238f46761b9536b7bff244f82cf",
+      "kind": "own-words",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Until a full, complete electoral forensic audit is allowed by the secretary of state, the electors currently certified will not be counted. It will then fall on the State of Arizona to decide are its electors in the game or not. Anything less is an abdication of our constitutional Republic and our ethos: one man, one vote. We ask: Why? What is there to hide? Shouldn't the lawful victor of an election be proud, open, and transparent about an election audit? I would. Instead, we are met with denials, cover-ups, and contempt of subpoenas. There is too much evidence of fraud, demonstrated by statistical anomalies that experts have determined cannot happen in the absence of fraud, to accept such a slate. I am not asking these electors never be counted; it is just that they need to be certified the proper way.",
+      "note": "His own House speech; the page names him as the speaker.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Paul Gosar January 6 2021 electoral votes objection Arizona statement reason",
+        "search: Paul Gosar 2020 election stolen interview OR op-ed OR press release Biden",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+        "opened: https://cronkitenews.azpbs.org/2021/01/09/arizona-lawmakers-split-on-party-lines-over-challenges-to-electoral-votes/",
+        "opened: https://www.newsweek.com/paul-gosar-calls-arizona-audit-good-start-wants-trump-biden-rematch-years-end-1632733?amp=1",
+        "not run: separate interview/debate search"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.209Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Paul Gosar January 6 2021 electoral votes objection Arizona statement reason",
+        "search: Paul Gosar 2020 election stolen interview OR op-ed OR press release Biden",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm",
+        "opened: https://cronkitenews.azpbs.org/2021/01/09/arizona-lawmakers-split-on-party-lines-over-challenges-to-electoral-votes/",
+        "opened: https://www.newsweek.com/paul-gosar-calls-arizona-audit-good-start-wants-trump-biden-rematch-years-end-1632733?amp=1",
+        "not run: separate interview/debate search"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.055Z",
+      "by": "source-collector"
+    }
+  ]
 }

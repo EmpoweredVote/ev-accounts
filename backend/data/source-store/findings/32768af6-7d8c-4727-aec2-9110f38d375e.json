@@ -116,6 +116,50 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.250Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking and coal mining",
+        "lease sales and drilling permits",
+        "Arctic refuge",
+        "all of the above energy"
+      ],
+      "places": [
+        "confirmed in office: https://www.hud.gov/aboutus/leadership/scott-turner names him Secretary of Housing and Urban Development, confirmed Feb 5 2025; the page says nothing on the subject",
+        "On the Record: 0 appearances",
+        "search 1 (oil gas drilling): nothing on the subject; results were bios and testimony, no drilling statements",
+        "search 2 (offshore drilling OR public lands leasing): nothing on the subject; results were about Interior leasing programs and never mention him",
+        "search 3 (fracking OR coal mining): nothing on the subject; results were about other people named Turner",
+        "search 4 (energy issues): only HUD building energy code rollback for new construction, which is not drilling or mining; a news story at https://justthenews.com/politics-policy/energy/trump-admin-lower-housing-costs-removing-biden-era-green-energy-mandates-hud quotes him only on construction costs",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): nothing on the subject; no result mentions him",
+        "search 6 (official site, hud.gov): nothing on the subject; only a joint task force with Interior on federal land for housing, which is not drilling",
+        "Ballotpedia: https://ballotpedia.org/Scott_Turner fetch returned empty content, not reviewed",
+        "his office does not directly set drilling or mining policy"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:40:02.787Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Turner HUD \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Turner confirmation hearing \"2020\" election Biden won Senate Banking",
+        "search: Scott Turner Trump 2020 election \"stolen\" OR \"rigged\" OR \"fraud\" (returned a different Turner)",
+        "search: Scott Turner HUD January 6 2021 electoral votes statement; 2020 election interview OR debate",
+        "no page opened: no result carried his words on the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -880,6 +880,26 @@
         "fetched_at": "2026-12-22T23:30:19.213Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bb72137208c01a6bd4314b0836cb9586a356f13e07e07bd6e528b679dc366d2c",
+      "kind": "own-words",
+      "url": "https://www.wizmnews.com/2020/12/02/la-crosse-gop-chair-feehan-confirms-hes-part-of-wi-election-lawsuit-van-ordens-name-was-used-on-without-permission/",
+      "date": "2020-12-01",
+      "date_precision": "day",
+      "passage": "“I am not involved in the lawsuit seeking to overturn the election in Wisconsin,” Van Orden wrote on Twitter.",
+      "note": "Van Orden's own post on Twitter, as reported by WIZM radio (La Crosse). He says he was not part of a federal suit that listed him as a plaintiff. This is about the suit only; it does not say what he believes about the result. Other pages that call him a fraud claimant were party or news summaries and are not evidence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.203Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -912,6 +932,30 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.213Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Derrick Van Orden \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Derrick Van Orden January 6 2021 electoral votes statement objection",
+        "search: Derrick Van Orden \"2020 election\" interview OR debate",
+        "search: Van Orden says Biden won OR legitimately OR stolen 2023 OR 2024",
+        "search: Van Orden voter fraud 2020 Ron Kind concede Daily Beast",
+        "opened: https://www.washingtonexaminer.com/?p=159194 (no direct quotes on result)",
+        "opened: https://www.yahoo.com/news/van-orden-declines-answer-questions-040100954.html (only quote: 'This doesn't come up' about Jan 6 hearings; reporter says he declined to answer questions about Jan 6)",
+        "opened: https://www.wispolitics.com/?p=112759 (party press release, no quotes from him)",
+        "opened: https://wpr.org/wisconsin-us-reps-tiffany-fitzgerald-object-some-biden-electors (does not mention him)",
+        "search: Derrick Van Orden Sidney Powell lawsuit Kind 2020 election new election complaint",
+        "opened: https://www.wizmnews.com/2020/12/02/la-crosse-gop-chair-feehan-confirms-hes-part-of-wi-election-lawsuit-van-ordens-name-was-used-on-without-permission/",
+        "opened: https://www.yahoo.com/news/van-orden-declines-answer-questions-040100954.html (about Jan. 6 whereabouts, not the result; not saved)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.203Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

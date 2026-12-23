@@ -1442,6 +1442,25 @@
       "found": 0,
       "at": "2026-12-23T00:52:18.063Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Frank Lucas Oklahoma \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Frank Lucas January 6 2021 electoral votes statement objection",
+        "search: Rep. Frank Lucas statement joint session electoral ballots reason",
+        "blocked (404): https://lucas.house.gov/posts/lucas-statement-on-electoral-college-count",
+        "blocked (404): https://poncacitynow.com/lucas-statement-on-electoral-college-count",
+        "blocked (403): https://pressreader.com/usa/the-oklahoman/20210108/281522228720708",
+        "opened: https://www.publicradiotulsa.org/local-regional/2022-01-07/a-year-after-jan-6-insurrection-election-lies-and-misinformation-persist-for-some-in-the-oklahoma-gop (reporter's account only; lead that he voted to object to Arizona and Pennsylvania results; no Lucas quote, not saved as evidence)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.255Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

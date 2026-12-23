@@ -237,6 +237,47 @@
           "sha256": "b159cf84d01678b6af7ca6c26ff63352f18bf7b38a608c217b511935658c5ca0"
         }
       }
+    },
+    {
+      "id": "76582eb381959dbbfe05ed6fa81dcb8496e7006a71099b6e57f84db632581559",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/delegate-elect-mitchell-cornett-on-rising-energy-costs-and-the-cost-of-living-q3mymz",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "The big driver has been just the Clean Economy Act, in my opinion, has been one issue because, you know, we just weren't really prepared. And, you know, solar and wind is a big push for this, you know, to meet the requirements there.",
+      "note": "Interview on a public TV news program. He ties high electricity costs in southwest Virginia to the state's Clean Economy Act and its solar and wind requirements. He says nothing about drilling or mining for oil, gas or coal.",
+      "subjects": [
+        "moving to clean energy",
+        "energy costs (nothing closer on drilling or mining found)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:57.975Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "176b873cfe3e0fe65a91907aed4ec9871803960dc3f4bc1787d1dbc36d53fb57",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2025/06/11/two-republicans-seek-the-nod-from-their-party-in-the-race-to-fill-del-jed-arnolds-seat/",
+      "date": "2025-06-11",
+      "date_precision": "day",
+      "passage": "The high Appalachian Power rates are a major concern to the voters in the 46th District. People and businesses are struggling to make ends meet due to having the highest electricity rates in the state. We must hold Appalachian Power accountable and fight back against the high rates and use every possible option to lower rates including the possibility of bringing in competition.",
+      "note": "His written answer in a news outlet's candidate Q&A. It is about electricity rates and the utility. He says nothing about drilling or mining for oil, gas or coal.",
+      "subjects": [
+        "electricity rates (nothing closer on drilling or mining found)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:32:57.975Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -288,6 +329,40 @@
       ],
       "found": 3,
       "at": "2026-10-30T20:50:06.490Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "phase out oil gas coal",
+        "setback from homes",
+        "no fracking",
+        "offshore drilling",
+        "more drilling or faster permits",
+        "open closed public land",
+        "pipelines and export terminals",
+        "severance taxes",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned only Texas lease listings and unrelated people; nothing on the subject",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general Virginia offshore news, nothing naming him",
+        "search 3 fracking or coal mining: unrelated results; nothing on the subject",
+        "search 4 energy issues: returned an Oklahoma politician with a similar name only; a follow-up search found his January 2026 TV interview and a June 2025 news Q&A",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: led to the January 2026 public TV interview (opened)",
+        "search 6 official site only: no matching pages; the House member page (https://house.vga.virginia.gov/members/H0390) was opened and has only offices, district and committees, nothing on the subject",
+        "campaign site: none found",
+        "Ballotpedia: blocked: https://ballotpedia.org/Mitchell_Cornett (fetch returned an empty page)",
+        "sponsor list: covered by bulk bill data",
+        "ivoterguide profile: not reviewed: https://ivoterguide.com/candidate/87775/race/18973/election/1312 (search summary says he left the energy questionnaire unanswered)",
+        "podcast interview: not reviewed: https://www.buzzsprout.com/2123532/episodes/17818635-delegate-nominee-mitchell-cornett-interview-91 (audio)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:32:57.975Z",
       "by": "source-collector"
     }
   ]

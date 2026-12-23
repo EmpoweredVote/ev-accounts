@@ -27,6 +27,26 @@
           "sha256": "390e0e3fecc31a2ad930f5a61191a305c1df54d00c743fc4c0684ac9b8778fb3"
         }
       }
+    },
+    {
+      "id": "0b38ebfe5b30fa6a9c696469792840676c8e831e11e9d0febbe4e8f07963721d",
+      "kind": "own-words",
+      "url": "https://blair.house.gov/media/press-releases/us-congressman-everton-blair-introduces-the-sun-act-to-transform-highway-corridors-into-clean-energy-and-high-speed-broadband-hubs",
+      "date": "2026-10-13",
+      "date_precision": "day",
+      "passage": "We need innovative, but practical solutions that lower costs for working families while building a cleaner, more resilient future. The SUN Act meets this moment.",
+      "note": "House press release quoting him on his SUN Act, which would allow clean energy, EV charging and grid use of highway medians. It says nothing about drilling or mining for oil, gas or coal; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:42:08.104Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -83,6 +103,52 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.176Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas, coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "moving to clean energy"
+      ],
+      "places": [
+        "In scope: a Wikipedia page and the member's House site name him as the sitting U.S. Representative for Georgia's 13th district since the 2026 special election",
+        "On the Record (0 appearances, extraction script returned no sources)",
+        "search 1 'oil gas drilling': returned only unrelated Blair-named oil leases and companies; nothing on the person",
+        "search 2 'offshore drilling OR public lands leasing': returned general offshore leasing news; nothing naming him",
+        "search 3 'fracking OR coal mining': returned unrelated pages; nothing on the person",
+        "search 4 'energy issues': returned other people named Blair; nothing on the person",
+        "search 5 'statement drilling permits OR lease sale OR Arctic refuge': returned statements by other members; nothing naming him",
+        "search 6 official-site search for drilling oil gas energy: returned other members' sites, no pages from his own site",
+        "official House site, issues/energy page: https://blair.house.gov/issues/energy has no content beyond an invitation to contact the office",
+        "official House site, press release list (119th Congress, read in full): nothing on drilling or mining; one clean-energy bill release (SUN Act) saved as tagged side material",
+        "campaign site https://evertonblair.com/issues lists a Climate section; the climate page itself did not load with content (shows the home page)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Everton_Blair (fetch returned empty)",
+        "congress.gov sponsorships: not reviewed, no drilling or mining bill found through the member site's releases"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:42:08.104Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Everton Blair \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Everton Blair Jr. Georgia 2020 election Trump stolen candidate congress Georgia 13th",
+        "search: Everton Blair Jr. Trump \"2020 election\" interview OR debate OR questionnaire",
+        "No pages opened: no result mentioned him on this topic."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

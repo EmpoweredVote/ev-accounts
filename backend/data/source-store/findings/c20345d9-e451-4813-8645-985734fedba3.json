@@ -1025,6 +1025,69 @@
         "fetched_at": "2026-12-22T23:30:19.865Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "77c32e3b4e04628108ee06c0747472416c5a8351b6b28211837dc4e26fc3d326",
+      "kind": "own-words",
+      "url": "https://deluzio.house.gov/media/press-releases/deluzio-thompson-introduce-orphan-well-grant-flexibility-act",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "passage": "We should be putting federal dollars to work to plug abandoned oil and gas wells faster.",
+      "note": "From his release on a bill with a Pennsylvania colleague to give states flexibility in plugging orphaned oil and gas wells. About clean-up of old wells, not about new drilling.",
+      "subjects": [
+        "old-well clean-up",
+        "orphan wells",
+        "methane"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:28.710Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ae1983a300396216bdb60a8cb9aa0b7ec615d907f28d01ddaa1bd1c0b70b46d0",
+      "kind": "own-words",
+      "url": "https://deluzio.house.gov/media/press-releases/reps-deluzio-reschenthaler-and-joyce-introduce-legislation-relocate-department",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "As we power America, we need to stay focused on lowering energy costs, creating solid jobs, growing our energy independence and resilience, and using innovative technologies to protect our air and water.",
+      "note": "From his release on a bill with two Pennsylvania colleagues to move the Energy Department's Office of Fossil Energy and Carbon Management to Pittsburgh. Only general energy language; nothing on whether drilling should grow or shrink.",
+      "subjects": [
+        "all of the above energy",
+        "fossil energy office location"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:47:28.710Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0c361bace5dee6099ec0ba248e852b2c483deed5dc6f34373bfafbe8af3a3caa",
+      "kind": "own-words",
+      "url": "https://deluzio.house.gov/media/press-releases/rep-deluzio-statement-trump-indictment-charges-subvert-will-voters-2020",
+      "date": "2023-08-02",
+      "date_precision": "day",
+      "passage": "Deluzio Statement to Trump Indictment on Charges to Subvert the Will of the Voters in the 2020 Election August 2, 2023 Press Release CARNEGIE, PA — Following the news of former President Donald Trump’s third indictment, this one for his efforts to overthrow the United States government following his defeat in the 2020 election, former voting rights attorney and Congressman Chris Deluzio (D, PA-17) released the following statement: “I’ll lay it out as clearly as I can: Donald Trump tried to overthrow our government and our Constitution.",
+      "note": "A clipped excerpt from the opening sentence of his House press release on an indictment; it refers to the former President's defeat but does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1059,6 +1122,56 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.865Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "old-well clean-up",
+        "orphan wells",
+        "methane",
+        "pipelines and exports",
+        "moving to clean energy",
+        "fossil energy office location",
+        "abandoned coal mine clean-up",
+        "no new drilling permits",
+        "fracking",
+        "offshore drilling",
+        "Arctic refuge"
+      ],
+      "places": [
+        "On the Record (1 meeting, a July 2026 House floor day): nothing on the subject",
+        "search 1 (name + oil gas drilling): returned nothing about this person",
+        "search 2 (offshore drilling / public lands leasing): returned nothing about this person",
+        "search 3 (fracking / coal mining): no fracking statement; led to a 2023 opinion piece on abandoned coal mine clean-up (not fetched, not reviewed: https://penncapital-star.com/energy-environment/mining-our-manners-its-time-for-pa-to-clean-up-its-abandoned-mines/)",
+        "search 4 (energy issues): returned his official-site releases on utilities, solar, hydrogen, orphan wells, and a fossil energy office move",
+        "search 5 (drilling permits / lease sale / Arctic refuge): returned nothing about this person",
+        "search 6 (official site, drilling oil gas energy): found two orphan well releases and one fossil energy office release, all read",
+        "official site https://deluzio.house.gov: three releases read; no statement found on ending, limiting or expanding drilling or mining",
+        "not reviewed: Ballotpedia and congress.gov (not opened within this search)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:47:28.710Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chris Deluzio \"2020 election\" Biden won OR stolen OR fraud (nothing about him)",
+        "search: Chris Deluzio January 6 2021 electoral votes statement OR \"2020 election\" interview OR debate",
+        "opened: https://deluzio.house.gov/media/press-releases/rep-deluzio-statement-trump-indictment-charges-subvert-will-voters-2020",
+        "note: he was not in Congress in January 2021; no statement from then found",
+        "search: Chris Deluzio 2020 election Biden won fair Texas v. Pennsylvania",
+        "search: Deluzio 2020 election Biden won campaign Pennsylvania",
+        "search: Rep. Deluzio statement January 6 anniversary 2020 election"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

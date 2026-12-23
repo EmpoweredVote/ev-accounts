@@ -878,6 +878,66 @@
           "sha256": "b7690ba99952e803e7b003f5e7316967279ebfbe9a14853277e8a610ed0fa1cb"
         }
       }
+    },
+    {
+      "id": "8b17c6fc375a08b0164c7e667cba38e5136eb26af143815299e79113d10ded3c",
+      "kind": "own-words",
+      "url": "https://www.wwltv.com/article/news/politics/national-politics/bill-cassidy-i-voted-for-president-trump-but-joe-biden-won/289-00aa8464-76bb-4a32-9b93-865b1f7db119",
+      "date": "2020-11-23",
+      "date_precision": "day",
+      "passage": "Bill Cassidy: I voted for President Trump but Joe Biden Won | wwltv.com Skip Navigation Share on Facebook Share on SMS Share on Email Navigation News Back Local Mornings Near Me Health Money Nation World Politics Investigations Entertainment Features Latest News Stories Former Lower 9th Ward school to become NOPD training hub Power restored to more than 1,000 customers in St.",
+      "note": "Cassidy's own post of Nov. 23, 2020, quoted by WWL-TV. Same post: \"With Michigan certifying its results, Joe Biden has over 270 electoral college votes.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.081Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1755b1053c06b9e70c589d65b0bba36becb0a8b6ac81015e2225c2403ee0133c",
+      "kind": "own-words",
+      "url": "https://www.wafb.com/2021/01/04/sens-cassidy-kennedy-split-wednesday-vote-certify-biden-victory/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "Courts have repeatedly struck down President Trump’s lawsuits based on unsubstantiated claims of fraud.“The 2020 election is over,” Cassidy said in a joint statement.",
+      "note": "Cassidy in a joint statement with other senators, quoted by WAFB. Next words per the article: all challenges through recounts and appeals have been exhausted. This is his stated reason for not objecting on Jan. 6; the quote is clipped because that is all the page excerpt gave.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.081Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d1fcb65d2fff4b0e3f7947d6cd70d4f79b914bd20cbd41c6b23bfee77b085528",
+      "kind": "own-words",
+      "url": "https://www.wafb.com/2021/01/04/sens-cassidy-kennedy-split-wednesday-vote-certify-biden-victory/",
+      "date": "2021-01-04",
+      "date_precision": "day",
+      "passage": "“The 2020 election is over,” Cassidy said in a joint statement. “All challenges through recounts and appeals have been exhausted. At this point, further attempts to cast doubt on the legitimacy of the 2020 presidential election are contrary to the clearly expressed will of the American people and only serve to undermine Americans’ confidence in the already determined election results.”",
+      "note": "More of the same source: Cassidy in a joint statement with other senators, quoted by WAFB. Next words per the article: all challenges through recounts and appeals have been exhausted. This is his stated reason for not objecting on Jan. 6; the quote is clipped because that is all the page excerpt gave.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.081Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -907,6 +967,44 @@
       ],
       "found": 0,
       "at": "2026-12-22T23:30:19.989Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bill Cassidy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Bill Cassidy January 6 2021 electoral votes statement objection",
+        "search: Bill Cassidy \"2020 election\" interview OR debate Biden won legitimately",
+        "opened: https://www.wwltv.com/article/news/politics/national-politics/bill-cassidy-i-voted-for-president-trump-but-joe-biden-won/289-00aa8464-76bb-4a32-9b93-865b1f7db119",
+        "opened: https://www.wafb.com/2021/01/04/sens-cassidy-kennedy-split-wednesday-vote-certify-biden-victory/",
+        "opened: https://politicalwire.com/2020/11/23/cassidy-says-biden-won-the-election/",
+        "blocked: https://www.washingtontimes.com/news/2021/sep/19/sen-bill-cassidy-gop-must-build-positive-agenda-av/ (403)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.225Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Bill Cassidy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Bill Cassidy January 6 2021 electoral votes statement objection",
+        "search: Bill Cassidy \"2020 election\" interview OR debate Biden won legitimately",
+        "opened: https://www.wwltv.com/article/news/politics/national-politics/bill-cassidy-i-voted-for-president-trump-but-joe-biden-won/289-00aa8464-76bb-4a32-9b93-865b1f7db119",
+        "opened: https://www.wafb.com/2021/01/04/sens-cassidy-kennedy-split-wednesday-vote-certify-biden-victory/",
+        "opened: https://politicalwire.com/2020/11/23/cassidy-says-biden-won-the-election/",
+        "blocked: https://www.washingtontimes.com/news/2021/sep/19/sen-bill-cassidy-gop-must-build-positive-agenda-av/ (403)"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.081Z",
       "by": "source-collector"
     }
   ]

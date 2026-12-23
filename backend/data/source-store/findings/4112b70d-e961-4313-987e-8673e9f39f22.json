@@ -1853,6 +1853,88 @@
         "fetched_at": "2026-12-23T00:51:48.976Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "47ee7c27c9e54289f402fa46a9345f0662a5246a2c52a538bc6d20727be91e8e",
+      "kind": "own-words",
+      "url": "https://spokesman.com/stories/2021/jan/05/mcmorris-rodgers-fulcher-say-they-will-contest-ele",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“It is the state legislative branch that has the sole responsibility for setting the parameters on elections.”",
+      "note": "Fulcher quoted in The Spokesman-Review, giving his reason for objecting to the electoral results of three states (Pennsylvania, Arizona, Georgia): voting changes made without state legislatures. He did not say Biden did not win in this quote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aad1e88e067dc791041b246d7481bdb1d6c9ef27f4e99252e3eb7ab55252c6fb",
+      "kind": "own-words",
+      "url": "https://spokesman.com/stories/2021/jan/05/mcmorris-rodgers-fulcher-say-they-will-contest-ele",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“I intend on objecting to the electoral results of those three states,” said Fulcher, who represents North Idaho.",
+      "note": "Same Spokesman-Review report: his stated plan to object, before the Jan 6 count.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f1bd0c2d77554c5f1f9625c385c40861828b3d716d5a4c4e89bec1c23f6ba9c8",
+      "kind": "own-words",
+      "url": "https://bonnersferryherald.com/news/2024/jan/18/while-town-hall-was-civil-fulchers-credit-is-not",
+      "date": "2024-01-18",
+      "date_precision": "day",
+      "passage": "Fulcher’s reply: “I didn’t vote to certify the presidential election of 2020 because some states said they did not follow their own rules.”When he opened up the floor for questions, I identified myself and repeated what I had told him before the meeting began.",
+      "note": "Fulcher's reply at a Sandpoint town hall, as quoted in an opinion column by Clarice McKenney in the Bonner Ferry Herald. Shows the reason he still gave in 2024. Third-party report of his spoken words; does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3421d30e1400dedb24826dc4fbec697d3cab1463e2b31b31952febe61bc6022b",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "act": "signed",
+      "motion": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155",
+      "note": "Signed a brief to the U.S. Supreme Court in Texas v. Pennsylvania, No. 22O155. It says: This brief amicus curiae presents the concern of amici as Members of Congress, shared by untold millions of their constituents, that the unconstitutional irregularities involved in the 2020 presidential election cast doubt upon its outcome and the integrity of the American system of elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1938,6 +2020,36 @@
       "found": 1,
       "at": "2026-12-23T00:51:48.976Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Russ Fulcher \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Russ Fulcher January 6 2021 electoral votes statement objection",
+        "search: Russ Fulcher \"2020 election\" interview OR debate",
+        "search: Fulcher objects Arizona Pennsylvania electors reason",
+        "search: Fulcher bypassed state legislatures video object",
+        "search: Russ Fulcher 2020 election 2022-2024 town hall",
+        "opened: https://fulcher.house.gov/2021/1/fox-friends-first-congressman-fulcher-discusses-electoral-college-objections (title/date only, no text)",
+        "opened: https://fulcher.house.gov/?p=4819 (same, no text)",
+        "opened: https://fulcher.house.gov/?p=4818 (Jan 4 2021 statement title only, no text)",
+        "opened: https://fulcher.house.gov/2020/12/10/id-8edfbe76-5c20-4bc4-9ecf-1404e8ad7dc6/ (title only)",
+        "blocked: https://m.washingtontimes.com/news/2021/jan/5/idaho-us-rep-fulcher-says-hell-object-to-electoral/ (403)",
+        "blocked: https://cdapress.com/news/2021/jan/05/idaho-us-rep-fulcher-says-hell-object-electoral-vo/ (403)",
+        "blocked: https://lmtribune.com/opinion/commentary-on-challenging-bidens-election-fulcher-stood-alone-13555dd7 (403)",
+        "opened: https://spokesman.com/stories/2021/jan/05/mcmorris-rodgers-fulcher-say-they-will-contest-ele",
+        "opened: https://www.eastidahonews.com/2021/01/rep-russ-fulcher-says-he-will-object-biden-electoral-college-certification/",
+        "opened: https://www.kivitv.com/news/political/inside-the-statehouse/fulcher-says-he-will-object-biden-electoral-college-certification",
+        "opened: https://bonnersferryherald.com/news/2024/jan/18/while-town-hall-was-civil-fulchers-credit-is-not",
+        "https://www.supremecourt.gov/DocketPDF/22/22O155/163550/20201211132250339_Texas%20v.%20Pennsylvania%20Amicus%20Brief%20of%20126%20Representatives%20--%20corrected.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

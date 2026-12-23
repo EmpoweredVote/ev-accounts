@@ -882,6 +882,48 @@
           "sha256": "6cebd6caaafc23b77d69b9d333a3f409ad1adc77ec5a83cb61c211252b575182"
         }
       }
+    },
+    {
+      "id": "2eeb5a5ba7417f8f52020b102e800a27094f0491e4972dae48ae74d62cc71d12",
+      "kind": "own-words",
+      "url": "https://peterabbarno.houserepublicans.wa.gov/2023/02/23/email-update-from-rep-peter-abbarno-dead-bills-zacks-law-update-helping-veterans-energy-diversity-survey-results/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "passage": "A diverse energy portfolio is about security and reliability for residential and commercial users.",
+      "note": "From his email newsletter, about his hydrogen tax-incentive bill (HB 1729). Says a mix of energy sources matters for reliability. Not about drilling or mining; saved only because nothing closer exists.",
+      "subjects": [
+        "diverse energy portfolio",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:00:45.092Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dda11e92091804043f4077a6b353c8de4b712e92dd6121e7c28fe831b529dc2f",
+      "kind": "own-words",
+      "url": "https://peterabbarno.houserepublicans.wa.gov/2024/03/06/natural-gas-ban-update-from-reps-peter-abbarno-and-mary-dye/",
+      "date": "2024-03-06",
+      "date_precision": "day",
+      "passage": "We believe consumers deserve affordable, reliable energy choices.",
+      "note": "Joint caucus statement with another representative on HB 1589, which limits natural gas in new buildings. About gas use in buildings, not drilling or mining; saved only because nothing closer exists.",
+      "subjects": [
+        "natural gas use in buildings",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:00:45.092Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -912,6 +954,31 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:47:08.371Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "natural gas use in buildings (not drilling)",
+        "diverse energy portfolio",
+        "no drilling or mining statement found"
+      ],
+      "places": [
+        "On the Record: 0 meetings on file",
+        "search 1 (name + oil gas drilling): returned nothing about this person",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): returned nothing about this person",
+        "search 3 (name + fracking OR coal mining): returned nothing about this person",
+        "search 4 (name + energy issues): returned nothing about this person",
+        "search 5 (name + fossil fuels / natural gas / coal statement Washington): returned nothing about this person",
+        "search 6 (site-restricted to the campaign site): returned nothing; the campaign site only redirects to a landing page; the member site's own search found no page on drilling or mining, only natural gas use and energy pages",
+        "the House caucus member site peterabbarno.houserepublicans.wa.gov: read home page and searched it for drilling, natural gas, oil, energy; opened four pages",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not reviewed, https://ballotpedia.org/Peter_Abbarno returned an empty page",
+        "scope: sitting state representative, no primary loss found; no statement found on drilling or mining for oil, gas or coal"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:00:45.092Z",
       "by": "source-collector"
     }
   ]

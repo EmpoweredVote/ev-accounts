@@ -149,6 +149,26 @@
         "fetched_at": "2026-12-22T23:30:19.741Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "216e9ec7b208c5035a3d49aaeee611b2e0c8d74260d2562c59d79f9599295ede",
+      "kind": "own-words",
+      "url": "https://wjla.com/news/nation-world/senator-darline-graham-embraces-president-trumps-talking-points-2020-election-save-america-act-fraud-as-primary-runoff-ends",
+      "date": "2026-08-24",
+      "date_precision": "day",
+      "passage": "Asked during a Monday press conference whether Trump lost the 2020 election—he did but insists he won—Graham answered with one of the president’s classic claims. “I think our election system is broken,” she said. “That’s why it’s so important that we get the SAVE America Act passed.”",
+      "note": "Her quoted answer at a press conference when asked whether Trump lost the 2020 election. The first sentence is the reporter's; only the words in quote marks are hers.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:29:29.385Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -208,6 +228,52 @@
       ],
       "found": 2,
       "at": "2026-12-22T23:30:19.741Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil gas coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling and leasing",
+        "opening closed public land or waters",
+        "pipelines, exports, methane, severance taxes, clean energy, all-of-the-above energy"
+      ],
+      "places": [
+        "On the Record: 0 meetings for this person",
+        "search 1 (name + oil gas drilling): returned only lease records for other people named Graham; nothing on this person",
+        "search 2 (name + offshore drilling or public lands leasing): returned general leasing-program news; no page names her",
+        "search 3 (name + fracking or coal mining): returned unrelated fracking and coal pages; nothing on this person",
+        "search 4 (name + energy issues): returned her late brother's energy record and local news on her Senate work and affordability; nothing from her on drilling or mining",
+        "search 5 (name + statement on drilling permits, lease sale, Arctic refuge): returned statements by other lawmakers and groups; none by her",
+        "search 6 (her official site, drilling oil gas energy): the search returned no pages from her site, only her late brother's older site",
+        "official Senate site https://www.dgraham.senate.gov/ read: a short biography and a press release list; nothing on drilling or mining. Her only energy-related release (2026-10-01) is about data centers and electricity costs, a ratepayer bill, with no oil, gas or coal content, so not saved",
+        "Senate press release list https://www.dgraham.senate.gov/press-releases: first page read; no drilling or mining items; later pages not read",
+        "her Fox News opinion piece and her farewell address coverage (ABC News 4): read; no energy, drilling or coal content",
+        "status: appointed to the Senate on 2026-07-13, sworn in 2026-07-14, term ends 2027-01-03; search summaries said she lost the November general election, not confirmed by me on a primary source",
+        "not reviewed: Ballotpedia (https://ballotpedia.org/Darline_Graham), the fetch returned no page content",
+        "blocked: congress.gov search (HTTP 403), so sponsorships and co-sponsorships were not checked"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:47:53.348Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Darline Graham \"2020 election\" won OR stolen OR fraud",
+        "search: Darline Graham interview asked who won 2020 election",
+        "opened: https://wjla.com/news/nation-world/senator-darline-graham-embraces-president-trumps-talking-points-2020-election-save-america-act-fraud-as-primary-runoff-ends",
+        "opened: https://mediaite.com/media/tv/darline-graham-refuses-to-say-whether-she-wouldve-certified-2020-election-like-her-brother (page did not load for us)"
+      ],
+      "found": 1,
+      "at": "2026-12-23T03:29:29.385Z",
       "by": "source-collector"
     }
   ]

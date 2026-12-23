@@ -2187,6 +2187,46 @@
           "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
         }
       }
+    },
+    {
+      "id": "4c1b19ab0339c8d37748f4c816e76d983cd38b2dd90130a00abb51d1dbe832d6",
+      "kind": "own-words",
+      "url": "https://davis.house.gov/media/press-releases/statement-rep-danny-k-davis-january-6-2021",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "the official counting of the Electoral College ballots so we can swear in our new President, Joe Biden and Vice President,Kamala Harris, on January 20, 2021.",
+      "note": "Rep. Davis's own press release, Jan 6 2021 (part of a longer sentence). Calls Joe Biden 'our new President' to be sworn in; says nothing about fairness or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2501934fa065a394c8bb28356ad49ed6df11b0e13d82a2c47a32818081c2742e",
+      "kind": "own-words",
+      "url": "https://davis.house.gov/media/press-releases/rep-davis-statement-capitol-events",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "so we can swear in our new President, Joe Biden and Vice President, Kamala Harris, on January 20, 2021.",
+      "note": "Davis's own press release of 6 Jan 2021 on his House website. It only calls Biden the incoming president, with a wish to finish the Electoral College count. It says nothing on whether the election was fair. The quote is the end of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2222,6 +2262,28 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.042Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Danny K. Davis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Danny K. Davis \"2020 election\" interview OR debate",
+        "opened: https://davis.house.gov/media/press-releases/statement-rep-danny-k-davis-january-6-2021",
+        "opened: https://new.patch.com/illinois/across-il/electoral-college-count-how-ils-congressional-delegation-voted",
+        "blocked: https://clerk.house.gov/evs/2021/roll010 (503)",
+        "note: no separate Jan 6 objection-vote search run for this person beyond the above; no later-year statements found",
+        "search: Danny Davis 2020 election Biden won fair statement Texas v. Pennsylvania",
+        "search: Rep. Danny K. Davis statement certification electoral votes Biden free and fair or legitimate 2021",
+        "opened: https://davis.house.gov/media/press-releases/additional-statement-rep-danny-k-davis-january-6-2021 (nothing on who won or fairness)",
+        "opened: https://davis.house.gov/media/press-releases/rep-davis-statement-capitol-events"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

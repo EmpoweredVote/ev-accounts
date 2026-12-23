@@ -523,6 +523,22 @@
       "found": 3,
       "at": "2026-12-22T23:30:19.754Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Robert Bresnahan 2020 election Biden won OR stolen OR fraud",
+        "search: Rob Bresnahan Pennsylvania congressman 2020 election Biden legitimate interview debate",
+        "search: Bresnahan Lackawanna congressional candidate 2024 asked whether Biden legitimately won 2020",
+        "no page opened; no result named him; January 6 statement search not run (he was not in office then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.258Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

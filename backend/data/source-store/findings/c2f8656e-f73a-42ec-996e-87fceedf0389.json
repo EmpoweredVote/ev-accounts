@@ -426,6 +426,26 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "e9ec9d13e4fd8017b184263fca339e79fa888e49960396215c004dc634099cd1",
+      "kind": "own-words",
+      "url": "https://whitesides.house.gov/issues/energy/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "He views renewable, green energy as not just good for the planet, but as a vital component of the nation’s economic and technological future.",
+      "note": "Energy issue page on the member's official site, written in the third person. It speaks only about renewable energy and lower costs; it says nothing about drilling or mining for oil, gas or coal. Saved as a fallback.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:41:25.273Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -484,6 +504,53 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.871Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "energy costs",
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "lease sales",
+        "drilling permits"
+      ],
+      "places": [
+        "search 1 (name + oil gas drilling): returned only an unrelated Texas oilman; nothing on this person",
+        "search 2 (offshore drilling OR public lands leasing): general offshore leasing news and advocacy pages, none naming this person",
+        "search 3 (fracking OR coal mining): general fracking pages, none naming this person",
+        "search 4 (energy issues): mostly a Harvard chemist with the same name (different person, not used); nothing on this member of Congress",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): other lawmakers' and advocacy group statements, none from this person",
+        "search 6 (official site drilling oil gas energy): surfaced the member's own Energy issue page, which was read",
+        "an extra search on the name with CA-27 and oil/offshore terms found only other California members' statements",
+        "On the Record (0 appearances, 0 candidates)",
+        "official site: https://whitesides.house.gov/issues/energy/ read; it covers clean energy and energy costs only, no drilling or mining sentence; site search page showed nothing on drilling",
+        "blocked: https://ballotpedia.org/George_Whitesides (403)",
+        "blocked: https://www.congress.gov/member/george-whitesides/W000835 (bot check); votes and the cosponsorship already on file were not re-collected"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:41:25.273Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: George Whitesides \"2020 election\" Biden won OR stolen OR fraud (nothing about him)",
+        "search: George Whitesides January 6 2021 election Biden legitimate interview debate (nothing from him)",
+        "search: Whitesides NASA Virgin Galactic candidate Congress Biden 2020 election (leads only)",
+        "https://spectrumlocalnews.com/us/snplus/politics/2024/10/30/whitesides-looks-to-unseat-garcia-in-california-s-27th-congressional-district (opened; nothing about the 2020 result)",
+        "https://www.pressreader.com/usa/los-angeles-times/20201121/281492163863506 (blocked 403; this was for Gallagher, not Whitesides)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -682,6 +682,26 @@
       "found": 5,
       "at": "2026-12-23T00:41:42.598Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tim Moore Congressman North Carolina \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Tim Moore\" Congress 2024 campaign \"2020 election\" interview OR debate",
+        "search: Tim Moore speaker election Pennsylvania Trump trip 2020 statement",
+        "search: Tim Moore Trump endorsement News & Observer 2020 election results",
+        "opened: https://www.aol.com/tim-moore-candidate-us-house-141041545.html",
+        "blocked/404: https://www.aol.com/news/nc-house-speaker-moore-may-194643287.html",
+        "opened: https://www.wunc.org/news/2022-05-16/nc-primary-big-lie-gop-candidates-saying-2020-election-jan-6-carolina (no Moore quote)",
+        "note: search ran Jan 6 statement query only via the general queries; no Jan 6 2021 federal vote exists (he was a state legislator then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.233Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

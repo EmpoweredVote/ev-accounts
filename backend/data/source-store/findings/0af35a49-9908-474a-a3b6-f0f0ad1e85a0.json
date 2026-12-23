@@ -2649,6 +2649,46 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "870b342b733ae80fd6f139ed633732bdee97e66224fe2eafe2a09cd2743745e9",
+      "kind": "own-words",
+      "url": "https://takano.house.gov/newsroom/press-releases/rep-mark-takano-our-democracy-will-prevail",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“While the violent events that unfolded at the Capitol today delayed the certification of the Electoral College votes, Congress will not be deterred – we will carry out our Constitutional duty and certify that Joe Biden will be the 46th President of the United States.",
+      "note": "Statement on Rep. Mark Takano's official House site, issued on the day of the electoral vote count. It says Congress will certify Joe Biden as president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a01bdc2c3d58713e5cefefdd1d522ebe91a24ea10e0c380e9d8a6e74c81cc2f6",
+      "kind": "own-words",
+      "url": "https://takano.house.gov/newsroom/press-releases/rep-takano-statement-on-the-one-year-anniversary-of-the-january-6-insurrection",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "“As Congress was carrying out its Constitutional duty of certifying President Joe Biden and Vice President Kamala Harris’ historic victory, violent insurgents provoked by then-President Donald Trump and members of the Republican Party who believed in the big lie, stormed the U.S. Capitol with the intent of preventing the certification and causing terror.",
+      "note": "One-year anniversary statement on Rep. Mark Takano's official House site. He calls the Biden-Harris result a victory and refers to the fraud claim as the \"big lie\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2757,6 +2797,28 @@
       "found": 5,
       "at": "2026-12-22T23:30:19.022Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark Takano \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark Takano January 6 2021 electoral votes statement objection",
+        "opened: https://takano.house.gov/newsroom/press-releases/rep-mark-takano-our-democracy-will-prevail",
+        "opened: https://takano.house.gov/newsroom/press-releases/rep-takano-statement-on-the-one-year-anniversary-of-the-january-6-insurrection",
+        "opened: https://takano.house.gov/imo/media/doc/resolution_condemning_president_trumps_calls_to_terminate_usconstitution.pdf (unreadable PDF; December 2022 resolution text not read)",
+        "blocked: https://clerk.house.gov roll-call pages (HTTP 503); his January 2021 objection votes were not confirmed",
+        "not run: 'interview OR debate' search, which is the third required search, was not run for him",
+        "search: Mark Takano Texas v. Pennsylvania amicus brief 2020 election (no link to him found)",
+        "search: Takano statement Biden Harris election victory November 2020",
+        "search: takano.house.gov Takano statement election of President-elect Biden November 2020"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

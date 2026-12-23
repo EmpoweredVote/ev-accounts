@@ -1,0 +1,52 @@
+{
+  "politician_id": "5cf1f2d8-0604-452a-a994-1d88a8cb0de6",
+  "findings": [
+    {
+      "id": "7d82828634ec281a49a65a73d38607b4346a3b852a84ed8ee89c4b6040564c77",
+      "kind": "own-words",
+      "url": "https://multco.us/file/multnomah_county_voters%27_pamphlet_may_2025.pdf/download",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "As public education faces political attacks—from curriculum censorship to federal disinvestment—I remain committed to ensuring David Douglas is a place where every student is seen, supported, and celebrated.",
+      "note": "Stephanie D. Stephens, candidate statement in the county voters pamphlet, May 2025. Source type: voter guide.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:24:20.373Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/west/or-mult2025-cols.txt",
+          "sha256": "90fbae3f5a1f1fe640b86fa53c409d3da362ec4fbdb881afbe872a74b062573a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://multco.us/file/multnomah_county_voters%27_pamphlet_may_2025.pdf/download",
+        "search: county voters' pamphlets May 2021, 2023, 2025 (keyword search: librar, book, ban, censor, curriculum, parent)",
+        "search: web searches for candidate questionnaires and board members on library books",
+        "search: \"David Douglas OR Parkrose OR Reynolds OR Centennial school board candidates 2025 library books challenge\"",
+        "search: Multnomah County voters pamphlet May 2023 and May 2025 (keyword search)",
+        "search: Oregon Legislature testimony lists for SB 1583 (2024) and SB 1098 (2025), matched against roster names"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:31:21.878Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

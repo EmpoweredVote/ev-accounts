@@ -790,6 +790,34 @@
           "sha256": "3243a76da2b60edc66d013a33ec42ec3a90429c95317177eacd70e4d0463e69a"
         }
       }
+    },
+    {
+      "id": "dec7533c32b9b1a30605d275294ff7eb404c0202ea4c4906123f6553c650d391",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary/?BillNumber=4003&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HJM-4003-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of WA-HJM-4003-2025 (Open States sponsor list): HJM4003 (2025-2026 Regular): Concerning the United States government joining the global community in formally developing a fossil fuel non-proliferation treaty..",
+      "subjects": [
+        "end new coal, oil and gas production",
+        "phase out existing fossil fuel production",
+        "fossil fuel non-proliferation treaty"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T03:12:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-4/WA-HJM-4003-2025.introduced.txt",
+          "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
+        }
+      }
     }
   ],
   "searches": [
@@ -818,6 +846,38 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:36:39.776Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "pipelines and export terminals",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only general drilling pages, none naming her",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): returned federal offshore leasing pages, none naming her",
+        "search 3 (name + fracking OR coal mining): returned general fracking and coal pages, none naming her",
+        "search 4 (name + energy issues): returned a voter guide listing and a bill tracker page, no energy statement from her",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Washington): returned coal plant news about other officials and a state energy council contact list, no statement from her",
+        "search 6 (official site only, drilling oil gas energy): no page from her site on the subject",
+        "official House member page https://housedemocrats.wa.gov/donaghy/ read via fetch tool: confirms 44th District representative, no energy, drilling or fossil fuel content; news and biography pages blocked: https://housedemocrats.wa.gov/donaghy/news/",
+        "blocked: https://ballotpedia.org/Brandy_Donaghy (403); search snippets show she filed for re-election in the August 4, 2026 primary and is listed on the 2026 general election voter guide",
+        "no separate campaign site found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:59:36.778Z",
       "by": "source-collector"
     }
   ]

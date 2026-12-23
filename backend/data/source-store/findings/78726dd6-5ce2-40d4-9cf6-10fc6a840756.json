@@ -1484,7 +1484,70 @@
           "sha256": "bf869704cf0160cb34d73f3765259a9b2f5b1d482d6da7cda6fefbc4ef8d9fde"
         }
       }
+    },
+    {
+      "id": "7a4ca609a17ea52bfb01a25760d293c17c98891193cbe0328e82031db8737eca",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5145-2019",
+      "act": "yea",
+      "motion": "House Final Passage as Amended by the House (#14)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "WA House, House Final Passage as Amended by the House (#14), 2019-04-17: yea (tally 61–37); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T22:20:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-versions/WA-SB-5145-2019.chaptered.txt",
+          "sha256": "6da86d621ac1b170d4af723ab296663a3a0b940b31c9fd04176195398828d79e"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "phase out oil, gas or coal production",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "more drilling or faster permits",
+        "clean energy transition",
+        "natural gas"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 \"Dave Paul\" oil gas drilling: only other people with similar names, nothing on this official",
+        "search 2 offshore drilling / oil and gas leasing Washington: general state and federal offshore-leasing pages, none naming him",
+        "search 3 fracking OR coal mining: nothing about him",
+        "search 4 energy issues: his House member pages, newsletters and a 2025 review on clean electricity and building efficiency; nothing on drilling or mining",
+        "search 5 fossil fuels OR natural gas OR coal mine statement: general state fossil fuel pages, none naming him",
+        "search 6 official site drilling oil gas energy: only a climate and clean-energy letter on his page; nothing on drilling",
+        "blocked: https://housedemocrats.wa.gov/paul/?p=42 (403 to curl)",
+        "his member site page ?p=90 (2019 clean energy letter): fetched through a summarising tool only, the passage could not be copied word for word; it mentions coal-fired electricity phase-out, which is not about drilling or mining, so not saved",
+        "Ballotpedia: blocked to curl, fetch returned empty; nothing on the subject",
+        "Wikipedia page: no energy statements on drilling",
+        "a 2024 news story on the 10th District House race: does not quote him on energy",
+        "status check: a news story of August 4, 2026 shows him leading the primary for 10th District House Position 2 and advancing; sitting member, so in scope",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:30:10.497Z",
+      "by": "source-collector"
+    }
+  ]
 }

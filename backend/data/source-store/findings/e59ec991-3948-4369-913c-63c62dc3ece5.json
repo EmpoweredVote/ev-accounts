@@ -1303,6 +1303,89 @@
         "fetched_at": "2026-12-22T23:30:19.948Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c82bfb8c45b99ac1fdf9ee5aa8683e72a4a2e26cbf39b305dfd7c53ae84a992e",
+      "kind": "own-words",
+      "url": "https://ivey.house.gov/issues/energy",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Energy independence and production are vital for job creation, economic growth, and national security. But offshore oil drilling and massive increases in coal mining pose serious risks for our environment, economy, and future.",
+      "note": "From his official energy issue page (undated, written during the 119th Congress). He says energy production matters for jobs and security, and names offshore oil drilling and large increases in coal mining as serious risks.",
+      "subjects": [
+        "offshore drilling",
+        "coal mining increase",
+        "energy independence and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:27.607Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "40962db53b9d723fd9ee25fe9d3deb0cc4d906addcd9d046151eb5af3cbac690",
+      "kind": "own-words",
+      "url": "https://ivey.house.gov/issues/energy",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Transitioning our economy to clean energy will create good-paying American jobs while guaranteeing we are responsible stewards of the natural environment.",
+      "note": "From his official energy issue page. He calls for moving the economy to clean energy; about the transition, not drilling or mining directly.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:27.607Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "082bd7f959d53d74a5f606d129cc291f32a1ed8e5bd6fe6bb570f407539e968d",
+      "kind": "own-words",
+      "url": "https://ivey.house.gov/issues/energy",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Natural gas, electricity, and gasoline prices are all expected to rise as a result of H.R. 1’s backwards investments in fossil fuels at a time when we need more renewable energy production than ever before.",
+      "note": "From his official energy issue page. He criticises H.R. 1's fossil-fuel provisions and says more renewable production is needed; mainly about prices and clean energy.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel investment in H.R. 1"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:27.607Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d5b7cb70e94c96cc46349f7e678865a035c27c445e1cb3b513879f47da4c32ea",
+      "kind": "own-words",
+      "url": "https://jewishinsider.com/2021/12/glenn-ivey-gavels-in/",
+      "date": "2021-12-03",
+      "date_precision": "day",
+      "passage": "“One of the big problems we’ve got right now is leaders in Congress — in the House, the Senate — [and] governors sort of cowering from the responsibility of standing up to the folks who were spouting lies,” said Ivey, referring to claims that “‘the election was stolen,’ [and] the ‘stop the steal’ stuff. I mean, that’s all false.”",
+      "note": "Interview in Jewish Insider; he was a congressional candidate then (not yet in Congress, so no Jan 2021 vote). He calls claims the election was stolen false.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.203Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1359,6 +1442,61 @@
       "found": 7,
       "at": "2026-12-22T23:30:19.948Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling",
+        "coal mining increase",
+        "clean energy transition",
+        "all of the above energy",
+        "energy independence and production",
+        "no new drilling permits",
+        "fracking",
+        "lease sales",
+        "Arctic refuge"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Search 1 'Glenn Ivey oil gas drilling': returned only a third-party issue-summary page (a lead, a 2022 campaign spokesperson quote relayed by a news outlet, not fetched at source) and unrelated pages",
+        "Search 2 offshore drilling or public lands leasing: nothing naming him",
+        "Search 3 fracking or coal mining: nothing about him (results were about Australia)",
+        "Search 4 energy issues: returned his official energy issue page, which I read",
+        "Search 5 drilling permits, lease sale, Arctic refuge: nothing naming him",
+        "Search 6 site search of his official site: returned no pages from his site; I opened his energy page directly instead",
+        "his official House site, energy issue page https://ivey.house.gov/issues/energy (read in full)",
+        "scope check: Maryland State Board of Elections results and a news story show he won the June 2026 primary and is on the November 2026 ballot",
+        "https://ontheissues.org/House/Glenn_Ivey_Energy_+_Oil.htm read as a lead only; the original is a paywalled 2022 news story, not saved",
+        "Ballotpedia, congress.gov bill pages and a separate news search: not run beyond the searches above; the House bill on file (US-HR-7977-2026) was not re-collected"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:43:27.607Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Glenn Ivey \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Glenn Ivey January 6 2021 electoral votes statement objection",
+        "search: Glenn Ivey \"2020 election\" interview OR debate",
+        "search: Glenn Ivey Trump stolen election OR election denier",
+        "blocked: https://www.marylandmatters.org/?p=73139 (403)",
+        "opened: https://centermaryland.org/2022/glenn-ivey-enters-the-house-determined-to-prevent-democracy-from-crumbling (nothing on 2020 result)",
+        "opened: https://ivey.house.gov/media/in-the-news/congressman-ivey-trump-biden-and-house-dems (nothing on 2020 result)",
+        "search: Glenn Ivey 2020 election Biden won fair statement January 6",
+        "search: Glenn Ivey candidate Jan 6 Trump lost election stolen",
+        "blocked: https://democrats-homeland.house.gov/download/ivey-opening-statement-oia-051123&download=1 (HTTP 410)",
+        "opened: https://ivey.house.gov/media/press-releases/congressman-glenn-ivey-provides-statement-final-hearing-task-force-attempted - Dec 2024, nothing on the 2020 result",
+        "opened: https://jewishinsider.com/2021/12/glenn-ivey-gavels-in/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.203Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

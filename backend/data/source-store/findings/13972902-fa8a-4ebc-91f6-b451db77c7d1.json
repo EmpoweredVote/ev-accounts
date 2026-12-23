@@ -2457,6 +2457,112 @@
           "sha256": "b2600ffd9f5c7126dcbfa77850596672b90a5941e5831cbda9b3623d0c97f815"
         }
       }
+    },
+    {
+      "id": "e8f4dffc443c058c816a76a7e76f06f0f9bc7370237270267c42e592c3cff6f0",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "While we wholeheartedly support your push for American energy independence and expanded domestic oil and gas production, the EGTTR is critical to advanced weapons development, flight testing, and joint exercises essential to maintaining America's military superiority.",
+      "note": "Joint letter to the President, signed with seven other Florida House members including Donalds, posted on a co-signer's site. It backs more domestic oil and gas production but asks that lease blocks in the Eastern Gulf military test range be withdrawn from the December 2025 Gulf lease sale.",
+      "subjects": [
+        "expanded domestic oil and gas production",
+        "Eastern Gulf lease blocks withdrawn",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5033d99560c1d5df6cff53da760c8159deb8b8a75d938ff235b8e646d2659ca9",
+      "kind": "own-words",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "Therefore, potential oil exploration activities in these limited areas are incompatible with military operations and recreational uses.",
+      "note": "Same joint letter: says oil exploration in the named Eastern Gulf blocks does not fit with military use and recreation.",
+      "subjects": [
+        "Eastern Gulf lease blocks withdrawn",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "52a18a8688448aa7582d3ea6a2434133691c91b321da801c9f8868030fdb311c",
+      "kind": "record",
+      "url": "https://patronis.house.gov/media/press-releases/congressman-patronis-florida-members-raise-concerns-over-gulf-of-america-oil-drilling",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Co-signed letter to the President asking that Eastern Gulf Test and Training Range blocks be withdrawn from Gulf Lease Sale 1",
+      "note": "Donalds is one of eight Florida House members who signed the letter requesting the withdrawal of part of the Eastern Gulf from the lease sale.",
+      "subjects": [
+        "Eastern Gulf lease blocks withdrawn",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4dce4e38db81d588e31c5561405be11829aa573ed796f8a29ef9b2b5e2168f45",
+      "kind": "own-words",
+      "url": "https://www.fox13news.com/news/election-2026-where-byron-donalds-stands-data-centers-schools-home-insurance-medicaid",
+      "date": "2026-10-30",
+      "date_precision": "day",
+      "passage": "\"That's nuclear power and natural gas. That's how you get cheap energy that people can afford,\" he said.",
+      "note": "In a TV interview as a governor nominee, quoted saying Florida's energy strategy should center on nuclear power and natural gas. About energy supply, not drilling itself.",
+      "subjects": [
+        "natural gas and nuclear power",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:00:25.896Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9acf0a7115ddc93a0fb03aa5596df10477571f2bfecfb85a11fc25350c78d525",
+      "kind": "own-words",
+      "url": "https://digital-release.thehill.com/homenews/campaign/4930960-byron-donalds-cnn-2020-election/amp",
+      "date": "2024-10-13",
+      "date_precision": "day",
+      "passage": "“If you look at what happened in Pennsylvania, Arizona and other jurisdictions in 2020, they did not follow election procedures passed by the state legislature.",
+      "note": "Donalds on CNN State of the Union, as reported by The Hill (Oct 13, 2024), giving his reason about Pennsylvania and Arizona in 2020. Clipped; no fraud word and no statement of who won. His Jan 2021 objection vote and reason are only in search snippets; no page opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2510,6 +2616,53 @@
       "found": 7,
       "at": "2026-12-22T19:29:12.290Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "Eastern Gulf lease blocks withdrawn",
+        "expanded domestic oil and gas production",
+        "offshore drilling off Florida",
+        "all of the above energy",
+        "natural gas and nuclear power"
+      ],
+      "places": [
+        "On the Record: 0 meetings found",
+        "Scope: still a member of Congress; news pages from Oct-Dec 2026 describe him as the governor-elect after the November 2026 general election",
+        "Search 1 (oil gas drilling): returned news on Florida offshore drilling, a fact-check of his campaign ad, and a public-lands scorecard; used the fact-check page, others were leads",
+        "Search 2 (offshore drilling / public lands leasing): returned Florida delegation letter coverage; the E&E News page was paywalled so no passage copied; Axios and NPR pages returned no readable text: blocked: https://www.axios.com/local/tampa-bay/2025/12/01/florida-leaders-pushback-trump-oil-drilling",
+        "Search 3 (fracking / coal mining): no direct statement of his on fracking or coal mining found; only secondhand items",
+        "Search 4 (energy issues): returned campaign coverage; the FOX 13 interview page was read and one energy passage saved",
+        "Search 5 (drilling permits / lease sale / Arctic refuge): nothing from him; results were other groups' statements",
+        "Search 6 (his official site only): search returned no pages from his own site; fetched his House site news search for drilling and issues page, which showed nothing on the subject",
+        "Ballotpedia and congress.gov: not fetched separately; votes and co-sponsorships already on file",
+        "March 2025 'Not off of Florida's coast' remark: seen only in a page summary, not in the page's own text, so not saved"
+      ],
+      "found": 4,
+      "at": "2026-12-22T22:00:25.896Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Byron Donalds \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Byron Donalds January 6 2021 electoral votes statement objection",
+        "opened: https://digital-release.thehill.com/homenews/campaign/4930960-byron-donalds-cnn-2020-election/amp",
+        "blocked: https://www.marconews.com/story/news/government/2020/12/31/donalds-first-act-congress-objecting-counting-votes/4103597001/ (402)",
+        "blocked: https://www.fox4now.com/news/local-news/byron-donalds-to-object-certification-of-electoral-votes (404)",
+        "blocked: https://www.floridaphoenix.com/2021/01/07/capitol-incursion-didnt-deter-these-fl-republicans-from-voting-against-certification-of-biden-harris-election/ (403)",
+        "blocked: https://floridapolitics.com/archives/405392-three-florida-members-of-congress-signal-they-wont-certify-joe-biden-win (402)",
+        "blocked: House clerk roll call pages (503)",
+        "search: Byron Donalds objection electoral votes January 6 2021 reason statement Biden won"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

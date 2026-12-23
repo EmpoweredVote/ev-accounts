@@ -619,6 +619,26 @@
         "fetched_at": "2026-12-22T23:30:19.537Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "21dad75b15e384059375acea2824397583315ce68753a9af71b0550965e37ee9",
+      "kind": "own-words",
+      "url": "https://www.sanjoseinside.com/news/silicon-valley-leaders-celebrate-biden-harris-victory/",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "“President-elect Biden will provide the leadership and character to bring our country together and move forward—but whether we are willing to come together depends on each of us as much as it depends on them.",
+      "note": "Liccardo's statement as printed by San Jose Inside, Nov 9 2020. It only calls Biden president-elect and does not address fairness or fraud. Plain note: words that only name Biden as the incoming president.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -676,6 +696,23 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.537Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sam Liccardo 2020 election Biden won OR stolen OR fraud",
+        "search: Sam Liccardo January 6 2021 electoral votes statement objection (he was San Jose mayor then, not in Congress)",
+        "search: Sam Liccardo 2020 election interview OR debate (only 2024 race results)",
+        "opened: https://www.sanjoseinside.com/news/silicon-valley-leaders-celebrate-biden-harris-victory/",
+        "blocked (HTTP 403): https://localnewsmatters.org/2021/01/07/bay-area-state-leaders-condemn-trump-after-violent-protests-at-u-s-capitol/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

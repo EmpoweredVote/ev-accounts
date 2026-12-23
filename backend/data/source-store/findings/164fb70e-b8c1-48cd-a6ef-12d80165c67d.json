@@ -1758,6 +1758,66 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "b99c5270e6b25627f74a327779da849dea171f31236e79d4ca7b4fa3ef655c29",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/2021/1/congressman-andy-barr-open-letter-to-constituents-of-the-sixth-congressional-district-of-kentucky-on-voting-to-certify-the-electoral-college-results-in-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Instead, Congress must count those electoral votes that have in fact been cast by those electors designated to do so under state law.",
+      "note": "Barr's open letter on his House website explaining his vote against the objections. Letter also says: \"I am deeply concerned about the abuses and irregularities that occurred in the 2020 elections...\" It does not name a winner or say the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aecea4a734caf175829e188d1b40a5014457a0c8876dd03f43622bf5630d2250",
+      "kind": "own-words",
+      "url": "https://barr.house.gov/2020/11/statement-from-congressman-andy-barr-on-preserving-election-integrity",
+      "date": "2020-11-09",
+      "date_precision": "day",
+      "passage": "We must ensure that all legal votes are counted and that any reports of irregularities are fully investigated.",
+      "note": "Barr's House website statement, Nov. 9, 2020. Also: \"The mainstream media does not decide when an election is over.\" It does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "19a339334380f5dcf50320c4b07febf641688b6112a43dfb8c4891fb18a6dbe5",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/rep-andy-barr-says-voters-dont-care-about-2020-election-jan-sixth-slams-massive-disconnect-dc.print",
+      "date": "2022-08-21",
+      "date_precision": "day",
+      "passage": "\"These seats belong to the American people, and there is a massive, massive disconnect between the priorities of politicians in Washington and the concerns of the American people.\"\"Not once have any of my constituents--Republican or Democrat--talked about the 2020 election, January 6th, the committee in Washington, or any of these issues,\" He continued.",
+      "note": "Fox News, Aug. 21, 2022 (Meet the Press appearance as described there): Barr sidesteps the question by saying voters do not raise it; no answer on who won. Quote is a fragment as returned.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1810,6 +1870,28 @@
       "found": 4,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Andy Barr January 6 2021 electoral votes statement objection",
+        "search: Andy Barr \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Andy Barr \"2020 election\" interview OR debate Senate Kentucky Biden legitimately won",
+        "opened: https://barr.house.gov/2021/1/congressman-andy-barr-open-letter-to-constituents-of-the-sixth-congressional-district-of-kentucky-on-voting-to-certify-the-electoral-college-results-in-congress",
+        "opened: https://barr.house.gov/2020/11/statement-from-congressman-andy-barr-on-preserving-election-integrity",
+        "opened: https://www.foxnews.com/politics/rep-andy-barr-says-voters-dont-care-about-2020-election-jan-sixth-slams-massive-disconnect-dc.print",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgH76-4.htm (not on objection list)",
+        "search: Andy Barr Senate debate Biden won 2020 election legitimate",
+        "search: Andy Barr Kentucky Senate primary 2026 asked did Biden win 2020 election answer",
+        "opened: https://gazette.com/?p=1062036 (no Barr statement on 2020)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.224Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1250,6 +1250,91 @@
         "fetched_at": "2026-12-22T23:30:19.189Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7fba89530eff0319a7cc4e9e95130ccbd2bbdb38b9e2d0b59dfca2f5193b27ba",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/media/press-releases/news-sherrod-brown-greg-casar-introduce-american-energy-worker-opportunity-act",
+      "date": "2024-09-12",
+      "date_precision": "day",
+      "passage": "We have a responsibility to protect our planet from the climate crisis — while also protecting America’s fossil fuel workers from being left behind in the transition to a clean energy economy. We don’t have to choose between the planet and workers. We can do right by fossil fuel workers and their families, while also accelerating our fight against the climate crisis.",
+      "note": "His quoted statement on introducing a bill with wage, health, training and hiring help for fossil fuel workers moving to clean energy jobs. It speaks of the transition, not of drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel worker transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a237ac9e65f57a5aefdfdd1b243e66523ead6128697be71168907ce3c64a20d3",
+      "kind": "own-words",
+      "url": "https://casar.house.gov/issues/climate",
+      "date": "2025-08-20",
+      "date_precision": "year",
+      "passage": "I’m a proud co-sponsor of the Green New Deal and similar legislation to create good union jobs in clean energy and protect communities harmed by pollution and natural disasters. I’ve also introduced the American Energy Worker Opportunity Act to make sure energy and fossil fuel workers aren’t left behind as we move towards a clean energy economy.",
+      "note": "From the climate page of his official site: he names the Green New Deal and the worker transition bill. Nothing here on drilling or mining itself. The page was read in late 2026; its exact writing date is unknown.",
+      "subjects": [
+        "moving to clean energy",
+        "fossil fuel worker transition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "02041a99a7072de4b220616bff6a6e4fdc1b3774242c54793787c58828c20d7f",
+      "kind": "own-words",
+      "url": "https://doggett.house.gov/media/press-releases/texas-congressmembers-urge-epa-hold-texas-railroad-commission-accountable",
+      "date": "2024-06-17",
+      "date_precision": "day",
+      "passage": "The Texas Railroad Commission has repeatedly catered to the powerful and the polluters over public health and the people. It’s hard to believe the Environmental Protection Agency would even consider giving additional oversight authority to a state agency bought and sold by fossil fuel corporations.",
+      "note": "His quoted statement in a joint release by seven Texas House members about a letter to the EPA, which questions handing the state oil and gas regulator authority over carbon storage wells. It is about oversight of the regulator and wells, not about whether to drill.",
+      "subjects": [
+        "oversight of the state oil and gas regulator",
+        "wells near communities"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "759616f20ca140dd6b11890522681cf92f065905c383e44b4e7f6b75fc1b3048",
+      "kind": "record",
+      "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-rep-grijalva-urge-biden-administration-to-better-consider-health-environmental-and-climate-impacts-in-deepwater-oil-export-project-approvals",
+      "date": "2024-08-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Co-signed letter to the Maritime Administration on deepwater oil export ports",
+      "note": "Named as a co-signer of a letter asking the Maritime Administration to pause licensing of new and pending deepwater oil export ports (Blue Marlin, Bluewater, Gulflink) and to reopen the decision on the approved SPOT terminal, citing climate, health and justice impacts.",
+      "subjects": [
+        "pipelines and export terminals",
+        "pause on oil export terminal licenses"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:48:10.293Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1287,6 +1372,56 @@
       "found": 10,
       "at": "2026-12-22T23:30:19.189Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil and gas production",
+        "limits on drilling",
+        "more drilling",
+        "opening public land or waters",
+        "pipelines and export terminals",
+        "old-well clean-up and wells near communities",
+        "moving to clean energy",
+        "fossil fuel worker transition"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "search 1 (oil gas drilling): returned a 2024 letter to the EPA about the Texas oil regulator, the worker transition bill, and a hearing roster; no sentence from him on drilling itself",
+        "search 2 (offshore drilling or public lands leasing): returned only a public-lands vote scorecard and general stories; nothing quoting him on offshore drilling or leasing",
+        "search 3 (fracking or coal mining): returned the worker transition bill release and the public-lands scorecard; he is not listed on the nationwide fracking ban bill; nothing from him on fracking",
+        "search 4 (energy issues): returned his grid-connection and utility-cost pages, nothing on drilling or mining",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned nothing naming him",
+        "search 6 (official site only): the site operator returned no pages from his own site; I opened his own climate issues page and a worker-bill release directly instead",
+        "official House site climate page (https://casar.house.gov/issues/climate): read, saved a finding",
+        "official House site press release on the worker transition bill: read, saved a finding",
+        "extra search on deepwater oil export ports: led to a Senate release listing him as a letter co-signer, read, saved a record",
+        "Texas Railroad Commission letter release on a colleague's site: read, saved a finding",
+        "a campaign press site quoting a news story about him and offshore terminals: opposing-side source with none of his own words, not saved",
+        "congress.gov and Ballotpedia: not opened; the votes and sponsorships on file were not re-collected"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:48:10.293Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Casar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Greg Casar January 6 2021 electoral votes statement objection",
+        "search: Greg Casar \"2020 election\" interview OR debate",
+        "search: Casar Austin council 2021 Jan. 6 Capitol Trump election statement",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (not a member then)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

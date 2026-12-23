@@ -1891,6 +1891,88 @@
         "fetched_at": "2026-12-22T23:30:19.859Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c3fc84d522f1103f5595786c82485d0fd46e007f2e5d1a103cc1e059a2aa3e94",
+      "kind": "own-words",
+      "url": "https://democrats-cha.house.gov/media/press-releases/ranking-member-morelle-opening-remarks-election-markup",
+      "date": "2023-11-30",
+      "date_precision": "day",
+      "passage": "“Indeed, the record of this Committee, as I indicated, and the hours and hours that we spent: There is no evidence of significant voter fraud in 2020.",
+      "note": "Morelle's opening remarks as ranking member, published by Committee on House Administration party. In the same remarks: 'And all indicated that Joe Biden won the 2020 election.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "492a827921265313e687331df37cb73093981cd7de4cc216c42ef8693cbfc371",
+      "kind": "own-words",
+      "url": "https://democrats-cha.house.gov/media/press-releases/morelles-statement-speaker-johnsons-inability-say-president-biden-won-2020",
+      "date": "2024-10-06",
+      "date_precision": "day",
+      "passage": "Joe Morelle (NY-25), the top Democrat of the Committee on House Administration, issued this statement following Speaker Johnson’s refusal to acknowledge that President Biden won the 2020 election during an interview on This Week with George Stephanopoulos:“Speaker Johnson continues to repeat the lies of a disgraced former President.",
+      "note": "Morelle's statement criticizing the Speaker for not saying Biden won; published by Committee on House Administration party.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6a41fde598ce9d2ba6e169146e963bacef8f0d16fd015733bcc890228c415957",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House roll call 10, January 6, 2021 (failed 121-303). Page lists Morelle as Nay. Published by the Clerk of the House.",
+      "note": "House roll call 10, January 6, 2021 (failed 121-303). Page lists Morelle as Nay. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e01000beedc42c0c006bd38d92be2d3bcc9ed61de37d7c3ab4f788e64018e35",
+      "kind": "own-words",
+      "url": "https://democrats-cha.house.gov/media/press-releases/ranking-member-morelle-opening-remarks-election-markup",
+      "date": "2023-11-30",
+      "date_precision": "day",
+      "passage": "“I urge my colleagues to heed Mr. Buck’s call to restore their party’s credibility with the American public by ceasing the baseless insinuations and the constant undermining of the results of the 2020 election—knowing full well they lack any evidence of any kind of malfeasance or fraud across the country. “Indeed, the record of this Committee, as I indicated, and the hours and hours that we spent: There is no evidence of significant voter fraud in 2020. “Every witness called before us had the opportunity to present that evidence, did not do it. And all indicated that Joe Biden won the 2020 election. So this is a record that we built together and we should heed it.",
+      "note": "More of the same source: Morelle's opening remarks as ranking member, published by Committee on House Administration party. In the same remarks: 'And all indicated that Joe Biden won the 2020 election.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.087Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1924,6 +2006,42 @@
       ],
       "found": 3,
       "at": "2026-12-22T23:30:19.859Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joseph Morelle \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://democrats-cha.house.gov/media/press-releases/ranking-member-morelle-opening-remarks-election-markup",
+        "opened: https://democrats-cha.house.gov/media/press-releases/morelles-statement-speaker-johnsons-inability-say-president-biden-won-2020",
+        "opened: https://democrats-cha.house.gov/media/press-releases/extreme-maga-republicans-deny-election-results-2020-committee-vote",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "not run: searches 2 and 3 (enough found)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joseph Morelle \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://democrats-cha.house.gov/media/press-releases/ranking-member-morelle-opening-remarks-election-markup",
+        "opened: https://democrats-cha.house.gov/media/press-releases/morelles-statement-speaker-johnsons-inability-say-president-biden-won-2020",
+        "opened: https://democrats-cha.house.gov/media/press-releases/extreme-maga-republicans-deny-election-results-2020-committee-vote",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "not run: searches 2 and 3 (enough found)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.087Z",
       "by": "source-collector"
     }
   ]

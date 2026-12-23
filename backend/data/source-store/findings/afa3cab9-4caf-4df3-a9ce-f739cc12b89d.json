@@ -2531,6 +2531,26 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "de05661ecd2ab042ff1f0d4d951f61d73eeb3542046760576963481d72389f41",
+      "kind": "own-words",
+      "url": "https://laprensa.org/sd-congressman-juan-vargas-says-he-supports-impeaching-president-trump",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "passage": "“The last time around I was there, too, when President Trump was elected, it took us 30 minutes,” Vargas said, “even though this was a man that many of us despise, we followed the law,” Vargas continued.",
+      "note": "La Prensa San Diego reports Vargas's words at a press conference about the 2017 count of electoral votes versus the 2021 count. It does not say who won in 2020 or whether the election was fair. Weak evidence; nothing found on his own statement about the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.211Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2565,6 +2585,24 @@
       "found": 8,
       "at": "2026-12-22T23:30:19.776Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Juan Vargas January 6 2021 electoral votes statement objection",
+        "search: Juan Vargas \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Juan Vargas congressman statement certify electoral college Biden Trump lies election San Diego January 2021",
+        "search: vargas.house.gov Vargas statement Capitol attack certification Electoral College Biden 2021",
+        "blocked (403): https://justfacts.votesmart.org/candidate/public-statements/29100/juan-vargas/12/elections?s=date",
+        "opened: https://laprensa.org/sd-congressman-juan-vargas-says-he-supports-impeaching-president-trump"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.211Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

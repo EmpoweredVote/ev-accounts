@@ -30,6 +30,40 @@
       "found": 0,
       "at": "2026-11-13T20:47:21.975Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on drilling or mining",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only unrelated drilling coverage; nothing on her",
+        "search 2 (name + offshore drilling / leasing, Washington): returned general offshore leasing coverage; nothing naming her",
+        "search 3 (name + fracking or coal mining): returned unrelated fracking and coal coverage; nothing naming her",
+        "search 4 (name + energy issues): returned voter-guide profiles of her and unrelated officials' energy pages; no energy statement by her",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement): returned general Washington fossil fuel coverage; nothing naming her",
+        "search 6 (site search of her campaign site for drilling, oil, gas, energy): returned nothing from her site",
+        "campaign site https://www.reneeforhouse.com: read home page text; about, endorsements and child care; nothing on drilling, mining or energy",
+        "https://ivoterguide.com/candidate/93075/race/34982/election/1502: profile for the Nov 3, 2026 general election for State Rep., Dist. 26 Pos. 2; energy questions marked did not answer",
+        "blocked: https://ballotpedia.org/Renee_Hernandez_Greenfield (empty response)",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-26-2-2026-primary/ (403)",
+        "not reviewed: https://arcwa.org/wp-content/uploads/2026/07/Renee_Hernandez_Greenfield.pdf (disability-advocacy survey PDF, could not extract text)",
+        "gig harbor letter to the editor supporting her: fetched, nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "scope: a candidate for state House, district 26, position 2; a voter-guide page lists her in the Nov 3, 2026 general; no certified primary result found. Holds no office touching the subject."
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:57:37.909Z",
+      "by": "source-collector"
     }
   ]
 }

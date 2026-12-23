@@ -483,6 +483,116 @@
         "fetched_at": "2026-12-22T19:31:10.513Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0b12d7d4eb2193d83c0830d8e18a1a1cb0c87709b3200af35e7d6b6c6132db6f",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB13",
+      "date": "2025-05-31",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-13-2025",
+      "act": "nay",
+      "motion": "adopts conference committee report RV#4115",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, adopts conference committee report RV#4115, 2025-05-31: nay (tally 81–48); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-SB13-2025",
+          "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
+        }
+      }
+    },
+    {
+      "id": "caae066ea25de43e314f47d75a1b01375edc181dfc4e0e0c9ed34c569b7a83ff",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB900",
+      "date": "2023-04-20",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-900-2023",
+      "act": "yea",
+      "motion": "Read 3rd time RV#351",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "TX House, Read 3rd time RV#351, 2023-04-20: yea (tally 95–52); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/TX-HB900-2023",
+          "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
+        }
+      }
+    },
+    {
+      "id": "6743b021c44897d07c936dbc59c83e39d305cc2985f23c343198c905fdcfdc27",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB4354",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-4354-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-03-11, sponsor list on file",
+      "note": "prime sponsor of TX-HB-4354-2025 (introduced 2025-03-11, sponsor list on file): HB 4354 (2025-2026 Texas Regular Session): Relating to access to certain public school library materials.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:33.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB4354-2025",
+          "sha256": "e8366c7be415677213e40a419f21fa236f6adc69ea7101c4f3f0d2143cdf6119"
+        }
+      }
+    },
+    {
+      "id": "d5277afbfd4cad884d89f5c013278f067c4b0ba2761a9871163ffe40c39145c6",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88&Bill=HB917",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-917-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2022-12-08, sponsor list on file",
+      "note": "prime sponsor of TX-HB-917-2023 (introduced 2022-12-08, sponsor list on file): HB 917 (2023-2024 Texas Regular Session): Relating to access to certain public school library materials.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:24.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/TX-HB917-2023",
+          "sha256": "91f4d9f9f16a19d3b8c3323002d001b1da95c41c3f6e6e864e8e0ce123ee9f74"
+        }
+      }
     }
   ],
   "searches": [

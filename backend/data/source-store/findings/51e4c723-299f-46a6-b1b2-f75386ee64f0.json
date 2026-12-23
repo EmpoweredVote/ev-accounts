@@ -1718,7 +1718,69 @@
           "sha256": "9d47371b09c8c71f9924d0e789b06d57ae01ef0b5618820c91abe3accb80be63"
         }
       }
+    },
+    {
+      "id": "310fa0a7a4a893fc54e06de285e12d194cf6e8d29dac40aff0367b48b1e43af4",
+      "kind": "own-words",
+      "url": "https://sarajacobs.house.gov/news/press-releases/statement-from-congresswoman-sara-jacobs-on-the-attack-on-the-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "So let us be unyieldingly clear: Joe Biden and Kamala Harris won the election on November 3 and will be sworn in as President and Vice President on January 20.",
+      "note": "Jacobs's own press release on January 6 2021, from her House site. She says Biden and Harris won. This is the first part of a longer sentence. No objection vote found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "18f413ceabd08f66f5127715a7fe49d48631366ed09333690e35a005b1b7f5a9",
+      "kind": "own-words",
+      "url": "https://sarajacobs.house.gov/news/press-releases/remarks-from-congresswoman-jacobs-on-impeachment-vote",
+      "date": "2021-01-13",
+      "date_precision": "day",
+      "passage": "A violent mob threatened our lives in this chamber, and almost succeeded, incited by the President of the United States, who broadcast lies about the outcome of the election.",
+      "note": "Jacobs' floor remarks on impeachment, published on her House site. This is a clipped phrase from a longer sentence, so it is a partial quote. It calls the President's statements about the outcome lies. It does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sara Jacobs 2020 election Biden won OR stolen OR fraud",
+        "search: Sara Jacobs January 6 2021 electoral votes statement objection",
+        "search: Sara Jacobs 2020 election interview OR debate",
+        "opened: https://sarajacobs.house.gov/news/press-releases/statement-from-congresswoman-sara-jacobs-on-the-attack-on-the-capitol",
+        "search: Sara Jacobs 2020 election Biden won fair statement electoral college certification",
+        "search: Sara Jacobs January 6 2021 statement Capitol electoral Biden free and fair",
+        "opened: https://sarajacobs.house.gov/news/press-releases/statement-from-congresswoman-jacobs-on-the-inauguration-of-president-joe-biden-and-vice-president-kamala-harris (no clear words on the result)",
+        "opened: https://sarajacobs.house.gov/news/press-releases/remarks-from-congresswoman-jacobs-on-anniversary-of-january-6 (nothing on the result)",
+        "opened: https://sarajacobs.house.gov/news/press-releases/remarks-from-congresswoman-jacobs-on-impeachment-vote"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

@@ -1091,6 +1091,68 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "a00238b6d70390b53a41b6c2958da0b5eaf39c7754338c1cfd7ea087004b6d87",
+      "kind": "record",
+      "url": "https://roy.house.gov/media/press-releases/roy-and-colleagues-joint-statement-effort-overturn-election-results",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "The elections held in at least six battleground states raise profound questions, and it is a legal, constitutional, and moral imperative that they be answered.But only the states have authority to appoint electors, in accordance with state law.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Joint statement of seven House members including Massie (listed as a signer), published on Rep. Chip Roy's site, on why they would not object to elect",
+      "note": "Joint statement of seven House members including Massie (listed as a signer), published on Rep. Chip Roy's site, on why they would not object to electors: Congress's job is to count what the states send. It does not say who won or whether fraud occurred.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bc8470efcac865d8af61657000dcfe90c4cc5d259a44dc8e6824caa6a8ff08de",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/thomas-massie-trump-2649765750/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Do it Mike, this is a time for extreme courage!\"But Massie pointed out that simply wasn't true.\"No majority of any state's legislature has asked us to reject their electors,\" Massie tweeted.No majority of any state's legislature has asked us to reject their electors.",
+      "note": "Massie's own post on Jan. 6, 2021, as reproduced by Raw Story (a news site). Gives a reason for not rejecting electors; says nothing on who won or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab10d3d984aedfdb3259e941060204418e8692331beff998bb77f05e270def13",
+      "kind": "own-words",
+      "url": "https://twitchy.com/greg-3534/2021/01/05/rep-thomas-massie-issues-some-hard-truths-to-republicans-ahead-of-tomorrows-electoral-college-count/",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Thomas Massie issued up these “hard truths,” tweeting that it’s “simple math” and Biden “will still be declared the winner by Congress” on January 6: Some hard truths that few want to acknowledge publicly: (1) If every Republican votes to disallow every Biden elector on January 6th, Biden will still be declared the winner by Congress.",
+      "note": "Massie's own post of 5 Jan 2021, as quoted on the Twitchy site. It predicts the count; it does not say whether the election was fair or had problems. The page has no Massie statement on fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.224Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1136,6 +1198,27 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.312Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Thomas Massie \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Thomas Massie January 6 2021 electoral votes statement objection",
+        "search: Thomas Massie \"2020 election\" interview OR debate Biden won legitimately",
+        "opened: https://roy.house.gov/media/press-releases/roy-and-colleagues-joint-statement-effort-overturn-election-results",
+        "opened: https://www.rawstory.com/thomas-massie-trump-2649765750/",
+        "opened: https://www.newsweek.com/massie-republicans-won-elections-fraud-trump-save-act-12130916 (no 2020 quotes)",
+        "blocked: https://www.mediaite.com/politics/massie-warns-gop-challenge-could-end-partys-ability-to-win-the-presidency-delegitimizing-the-only-path-to-victory (403)",
+        "search: Thomas Massie Biden won 2020 election fair statement",
+        "opened: https://twitchy.com/greg-3534/2021/01/05/rep-thomas-massie-issues-some-hard-truths-to-republicans-ahead-of-tomorrows-electoral-college-count/"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.224Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

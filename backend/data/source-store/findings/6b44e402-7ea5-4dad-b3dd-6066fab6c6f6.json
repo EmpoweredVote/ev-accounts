@@ -21,6 +21,71 @@
         "fetched_at": "2026-12-22T23:30:19.458Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f8a7e8bbb4ceb5e9d98f2a14861a8482fa87e90fa437e751ce5adccad47be86c",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The government must encourage investment in sustainable energy, and encourage ethical management of coal power plants.",
+      "note": "Campaign issues page, energy section headline. Calls for investment in sustainable energy and for managing coal power plants ethically. Says nothing directly about drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "coal power plants managed cleanly"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.336Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e8a179ab7509b4eb3d1102307b7be395b9b2c675511917b83ca00452ab7c94ca",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Coal powered plants are an essential part of America's energy portfolio, but must be managed in the cleanest possible manner with real costs accruing to companies and those managing the plants and production themselves.",
+      "note": "Campaign issues page. Describes coal power plants as an essential part of the energy mix, to be run as cleanly as possible, with the costs falling on the companies running plants and production. Closest the page comes to the subject; it is about plants, not about mining or drilling.",
+      "subjects": [
+        "coal power plants managed cleanly",
+        "keep coal in the energy mix",
+        "polluters pay costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.336Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42b91d2763da05d2f7de4566d3bd04a1670563aaa96cb2624912231c5eacbb59",
+      "kind": "own-words",
+      "url": "https://www.fettyandersonforsenate.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Southern West Virginians are in a decade-long water crisis and our Senators voted to send our coal severance tax funds out of state instead of sending it to Southern WV to fix the water. We will target WV cleanup funds on ready-to-go projects created by our communities. We will hold polluters accountable for harm and damages they have created.",
+      "note": "Campaign issues page. Says coal severance tax funds should go to Southern West Virginia water fixes and cleanup projects, and that polluters should be held accountable.",
+      "subjects": [
+        "severance taxes",
+        "coal severance tax funds and cleanup",
+        "polluter accountability"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:49:47.336Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -84,6 +149,52 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.458Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "coal power plants managed cleanly",
+        "sustainable energy investment",
+        "polluter accountability",
+        "coal severance tax funds and cleanup",
+        "moving to clean energy"
+      ],
+      "places": [
+        "scope note: she is not a sitting member of Congress; she was the 2026 nominee for U.S. Senate from West Virginia (won the May 2026 primary, on the November ballot), so there is no legislative record to search",
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing about her",
+        "search 2 offshore drilling or public lands leasing: nothing about her",
+        "search 3 fracking or coal mining: nothing about her",
+        "search 4 energy issues: nothing about her in results; her campaign issues page found separately and read at https://www.fettyandersonforsenate.com/issues",
+        "search 5 statement on drilling permits, lease sale, Arctic refuge: nothing about her",
+        "search 6 own-site search: the search tool returned no pages from her site; fetched the campaign site directly instead",
+        "campaign site issues page (read; energy section found, nothing on drilling or mining limits)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Fetty_Anderson (empty response)",
+        "ivoterguide candidate page: energy question marked as not answered",
+        "jejunemagazine profile: nothing on drilling or mining; mentions abandoned mine funds",
+        "congress.gov: not applicable, she holds no federal office",
+        "not reviewed: https://www.wvmetronewstv.com/2026-west-virginia-u-s-senate-candidate-interviews-metronews-talkline/videos/rachelfa (video)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:49:47.336Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rachel Fetty Anderson \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rachel Fetty Anderson West Virginia Senate candidate interview election integrity 2020",
+        "search: \"Rachel Fetty Anderson\" Biden OR \"2020 election\" OR \"January 6\" OR \"election\"",
+        "not run: January 6 statement search (she held no federal office)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

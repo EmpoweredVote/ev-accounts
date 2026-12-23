@@ -2827,7 +2827,46 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "e1845256a60fb179bc51cdd31a1ca47769c30969250dfb0433f78aba588c42e0",
+      "kind": "record",
+      "url": "https://kstp.com/politics/biden-certification-process-how-minnesota-representatives-voted/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Dean Phillips (DFL) – voted against the certification objection 4th District – Rep. Betty McCollum (DFL) – voted against the certification objection 5th District – Rep.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Vote against objecting to electors, as listed by KSTP (a news outlet, not an official roll call). Her own 2021-01-04 House press release says she woul",
+      "note": "Vote against objecting to electors, as listed by KSTP (a news outlet, not an official roll call). Her own 2021-01-04 House press release says she would vote to certify because Biden and Harris were elected democratically and legally; I could only paraphrase it (sentence too long to copy), so it is not saved as a quote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.229Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Betty McCollum January 6 2021 electoral votes statement 2020 election Biden won",
+        "opened: https://mccollum.house.gov/media/press-releases/mccollum-statement-electoral-college-confirmation-congress",
+        "opened: https://kstp.com/politics/biden-certification-process-how-minnesota-representatives-voted/",
+        "not run: the other two required searches"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.229Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

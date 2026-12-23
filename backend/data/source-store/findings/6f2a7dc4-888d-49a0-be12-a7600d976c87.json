@@ -599,6 +599,38 @@
       "found": 1,
       "at": "2026-11-13T20:48:31.631Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy production",
+        "fossil fuels",
+        "natural gas",
+        "gas prices"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (name + oil gas drilling): returned only unrelated Texas well and operator pages, nothing about this person",
+        "search 2 (name + offshore drilling / oil and gas leasing Washington): returned his official member pages and general offshore drilling news from 2017-2018 that does not mention him; nothing on the subject",
+        "search 3 (name + fracking OR coal mining): nothing about this person",
+        "search 4 (name + energy issues): nothing about this person; results were other people",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Washington): returned his member page, Ballotpedia, and bills on fossil fuels that do not quote him; nothing on the subject",
+        "search 6 (official site only, drilling oil gas energy): the site operator returned only state law pages on oil and gas permits, no page by him; nothing on the subject",
+        "extra search (name + gas prices, energy, refinery, climate): nothing about this person",
+        "official legislature member page https://leg.wa.gov/legislators/member/34029 read: confirms he is the sitting 35th District representative; no energy content",
+        "blocked: https://ballotpedia.org/Travis_Couture (empty page)",
+        "blocked: https://washingtonstatestandard.com/tag/rep-travis-couture/ (403)",
+        "blocked: https://www.travisforwa.com (no connection); https://housegop.wa.gov/travis-couture (no connection); https://src.wastateleg.org/couture/ (404)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:02:41.772Z",
+      "by": "source-collector"
     }
   ]
 }

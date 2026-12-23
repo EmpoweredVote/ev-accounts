@@ -812,6 +812,61 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "6d226e3a6ecab7492707bcbdec1ecb24954f12720f8a7db02d5a0a1e8d474943",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "nay",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: nay (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "5799fb1be5c90a174ba81e27350f3eb313f86523e495df9dfdb03c458c5aa377",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2136",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2136-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-10, sponsor list on file",
+      "note": "co sponsor of VA-HB-2136-2023 (introduced 2023-01-10, sponsor list on file): HB 2136 (2023 Virginia Regular Session): Public school libraries; removal or restriction of access to printed or audiovisual material.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/VA-HB2136-2023",
+          "sha256": "ca127ca59bcdb09480d208e23f08e4917e1b39bf4cdb4cb375f77f7596ba896a"
+        }
+      }
     }
   ],
   "searches": [
@@ -863,6 +918,38 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "no new drilling permits",
+        "natural gas",
+        "fossil fuels",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings; script found no appearances)",
+        "search 1 \"Irene Shin\" oil gas drilling: nothing on this person",
+        "search 2 offshore drilling / oil and gas leasing Virginia: general Virginia offshore news, nothing naming her",
+        "search 3 fracking OR coal mining: nothing on this person",
+        "search 4 energy issues: other people with the surname, nothing on her",
+        "search 5 fossil fuels / natural gas / coal mine statement Virginia: only a tag page of a news site, with no statement by her on the subject",
+        "search 6 her own site: returned third-party profiles (Ballotpedia, voter guides, vote trackers), not her own pages",
+        "blocked: https://ireneforva.com/issues (403 to curl; the fetch tool gave only a summary, which mentions a renewable energy standard and nothing on drilling or mining, so no passage copied)",
+        "blocked: https://www.ireneforva.com (403)",
+        "blocked: https://ballotpedia.org/Irene_Shin (empty response)",
+        "https://ivoterguide.com/candidate/58933/race/18935/election/1312: fetched, the fracking question is marked as not answered by her",
+        "https://appvoices.org/tag/del-irene-shin: a tag page with no statement by her on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:52:28.692Z",
+      "by": "source-collector"
     }
   ]
 }

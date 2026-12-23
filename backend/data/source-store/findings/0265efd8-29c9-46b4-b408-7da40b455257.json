@@ -884,5 +884,34 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "energy issues",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: nothing on the subject; results were general drilling news, none naming her",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing on the subject; results were about other officials and agencies",
+        "search 3 fracking or coal mining: nothing on the subject; no results naming her",
+        "search 4 energy issues: returned her House member page, Ballotpedia, House caucus site pages and a 2026 mailer; nothing on drilling or mining; only general energy bills (fusion siting, utility power purchases) and household energy assistance, not read in full",
+        "search 5 fossil fuels or natural gas or coal mine statement: nothing on the subject; no results naming her",
+        "search 6 her official House member site drilling oil gas energy: nothing on the subject; site returned no pages",
+        "her official House member about page https://housedemocrats.wa.gov/rule/about/: read via fetch summary, nothing on the subject",
+        "blocked: https://ballotpedia.org/Alicia_Rule (fetch returned empty; curl returned nothing)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:59:06.390Z",
+      "by": "source-collector"
+    }
+  ]
 }

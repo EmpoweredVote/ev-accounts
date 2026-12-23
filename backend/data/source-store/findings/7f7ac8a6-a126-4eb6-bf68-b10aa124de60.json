@@ -1559,6 +1559,32 @@
         "fetched_at": "2026-12-03T23:58:10.439Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "56d9b15efcb317514accb1fdbf239915fcaf1f4f5ae7c0fccfdad1161d2ed31a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4413&ssn=0&y=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4413-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2020-03-16, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of MN-SF-4413-2020 (introduced 2020-03-16, sponsor list on file, which does not name a lead sponsor): SF 4413 (2019-2020 Minnesota Regular Session): Obscenity laws for public schools exemption removal; civil cause of action creation.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-SF-4413-2020.txt",
+          "sha256": "b20ff6d2ec6d5e20c3694dc6c16b3b1e39496dbb4c0035006a38c5c5f534143f"
+        }
+      }
     }
   ],
   "searches": [

@@ -700,6 +700,26 @@
         "fetched_at": "2026-12-22T23:30:19.114Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6ff7f29350eb54975f1fafb5448dc157948cbd9be98fbf94f1dfca80c4f2d27b",
+      "kind": "own-words",
+      "url": "https://dexter.house.gov/media/press-releases/dexter-democracy-not-guaranteed-it-requires-hard-work-and-vigilant-care",
+      "date": "2025-01-07",
+      "date_precision": "day",
+      "passage": "“Four years ago, a violent mob stormed our nation’s Capitol in an attempt to stop the certification of a free and fair election.",
+      "note": "Dexter's own House press release on the fourth anniversary of Jan 6 2021; fragment of a sentence about the mob at the Capitol. Calls the certified election free and fair without naming Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -732,6 +752,22 @@
       "found": 3,
       "at": "2026-12-22T23:30:19.114Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Maxine Dexter\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Maxine Dexter January 6 2021 Capitol statement election Biden won",
+        "opened: https://dexter.house.gov/media/press-releases/dexter-democracy-not-guaranteed-it-requires-hard-work-and-vigilant-care",
+        "not in Congress in Jan 2021; no 2021 statement found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

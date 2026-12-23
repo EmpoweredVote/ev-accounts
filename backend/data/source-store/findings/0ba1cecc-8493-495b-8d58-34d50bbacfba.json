@@ -676,6 +676,46 @@
           "sha256": "0dbffc202f29722abc6d62ef6a9852f89d8b4041330c3048c2b7015b333c5987"
         }
       }
+    },
+    {
+      "id": "b43bd24044eeea1a6bdc03a77db68d13c3021b237dfff6db80ed18076b2d9a35",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/katie-britt-we-have-to-get-to-the-bottom-of-what-happened-in-2020-presidential-election",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "passage": "“You know, I have said from the beginning we have to get to the bottom of 2020 so people have that confidence,” Britt added.",
+      "note": "Britt on Alabama Public Television 'Capitol Journal' as a Senate candidate, reported by Yellowhammer News. She said election fraud and abuse had been 'rampant for years'. She does not say who won in the passages read.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0433088d8c91c915ff789ab6958b10e0c826381297381863477d8ef7bf96aa39",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/katie-britt-we-need-a-forensic-audit-of-2020-election",
+      "date": "2021-08-25",
+      "date_precision": "day",
+      "passage": "And, so, I believe we need a forensic audit.",
+      "note": "Britt on Talk 93.1 'News and Views', 24 Aug 2021, reported by Yellowhammer News. The page did not show her using the word fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -706,6 +746,30 @@
       "found": 6,
       "at": "2026-10-30T15:12:51.764Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Katie Britt \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Katie Britt January 6 2021 electoral votes statement objection (she was not in Congress then)",
+        "search: Katie Britt \"I believe that there was fraud\" 2020 election AL.com",
+        "opened: https://yellowhammernews.com/katie-britt-we-have-to-get-to-the-bottom-of-what-happened-in-2020-presidential-election",
+        "opened: https://yellowhammernews.com/katie-britt-we-need-a-forensic-audit-of-2020-election",
+        "not opened: AL.com article with 'I believe that there was fraud' (found only as a secondhand report; not saved)",
+        "search: Katie Britt Biden legitimately won 2020 election asked",
+        "search: Katie Britt fraud 2020 election Senate campaign Biden won interview Mo Brooks",
+        "search: al.com Katie Britt I believe that there was fraud forensic audit 2020 election",
+        "opened: https://www.npr.org/transcripts/1100828779 (timed out)",
+        "opened: https://www.nhpr.org/2022-05-23/republican-candidates-in-alabama-primary-are-embracing-big-lie-to-align-with-trump (only reporter summary)",
+        "opened: https://www.britt.senate.gov/?p=9034 (nothing on 2020)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

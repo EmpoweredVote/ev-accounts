@@ -3394,6 +3394,26 @@
           "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
         }
       }
+    },
+    {
+      "id": "c345c17d6d65cdd89bf826b861a7f0e81757b24e01e721623ee1514a43047336",
+      "kind": "own-words",
+      "url": "https://schakowsky.house.gov/media/press-releases/schakowsky-statement-attack-us-capitol",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Capitol:\"Yesterday, an armed mob, at the behest of President Donald Trump, stormed the Capitol with guns, homemade bombs, and chemical weapons while the entire Congress gathered to certify the election results.",
+      "note": "Her own press release on the Capitol attack. Weak: only refers to certifying the results; says nothing about who won or fairness.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3427,6 +3447,24 @@
       "found": 8,
       "at": "2026-12-22T23:30:20.067Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jan Schakowsky \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jan Schakowsky January 6 2021 electoral votes statement objection",
+        "search: Jan Schakowsky \"2020 election\" interview OR debate",
+        "opened: https://schakowsky.house.gov/media/press-releases/schakowsky-statement-attack-us-capitol",
+        "opened: https://new.patch.com/illinois/across-il/electoral-college-count-how-ils-congressional-delegation-voted",
+        "blocked: https://clerk.house.gov/evs/2021/roll010 (503)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

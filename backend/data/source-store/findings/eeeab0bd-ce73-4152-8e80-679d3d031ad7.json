@@ -1640,6 +1640,21 @@
       "found": 6,
       "at": "2026-12-22T23:30:19.979Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maxwell Frost \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Maxwell Frost January 6 2021 Trump lost 2020 election statement Biden won",
+        "opened: https://www.yahoo.com/news/maxwell-frost-picture-perfect-response-175522493.html"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

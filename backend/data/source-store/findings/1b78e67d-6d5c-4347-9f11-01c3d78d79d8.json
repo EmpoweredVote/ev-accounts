@@ -364,6 +364,58 @@
         "fetched_at": "2026-11-14T17:56:29.584Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cf06b668072f5a0486b4683eff6f4a586ebfb5af2e8038cc7c813b58fd4dcda3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3728&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3728-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-18, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of SC-H-3728-2023 (introduced 2023-01-18, sponsor list on file, which does not name a lead sponsor): H 3728 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/SC-H3728-2023",
+          "sha256": "bc0808604eb667acd63bcfb4f27eba2dcf8d482f3e1629da27577d1e8b250ca6"
+        }
+      }
+    },
+    {
+      "id": "0288c7fb89d858cf9d4bf504d40bddfe867c6009c956b3ec06720d8fafe63279",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3304&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3304-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-12-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of SC-H-3304-2023 (introduced 2022-12-08, sponsor list on file, which does not name a lead sponsor): H 3304 (2023-2024 South Carolina Regular Session): Transparency and Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-H-3304-2023.txt",
+          "sha256": "48fbac93c849532bf9fdc71687238d9857d6f6a263250af5cf2687dbb3667c2e"
+        }
+      }
     }
   ],
   "searches": [

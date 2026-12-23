@@ -734,6 +734,32 @@
           "sha256": "35f7ec5cad284f87e2e0c6ff2f2522f9f56055e1c881b5ce6dce22eba13b356b"
         }
       }
+    },
+    {
+      "id": "1cf335a2e09844c91fab9d08e82b970490cb68c13013f5690f71768fc3e216c2",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/24265",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1163-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-26, sponsor list on file",
+      "note": "co sponsor of SD-HB-1163-2023 (introduced 2023-01-26, sponsor list on file): HB 1163 (2023 South Dakota Regular Session): prohibit the dissemination of obscene material to minors in a public school or public library.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:54.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/SD-HB1163-2023",
+          "sha256": "56ed6ce31cabe9e1603cb2a054f4d0b22592e226091a2811933568eab42c962d"
+        }
+      }
     }
   ],
   "searches": []

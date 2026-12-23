@@ -2004,6 +2004,86 @@
         "fetched_at": "2026-12-23T00:51:48.839Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4d5451a60949936adc2c4b58ba384d2d1d5393aac22bd60e4850bd1958e0bd81",
+      "kind": "own-words",
+      "url": "https://www.ricklarsen.org/2026/07/30/trumps-version-vs-reality/",
+      "date": "2026-07-30",
+      "date_precision": "day",
+      "passage": "The truth, however, is simple: Donald Trump lost the 2020 election.",
+      "note": "Post on Larsen's own website, dated July 30, 2026. He states who lost the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d7f8bd174ccb2cd2950c55b3364fe24102395833f5e2e30d4c7fcb3861fa129c",
+      "kind": "own-words",
+      "url": "https://www.ricklarsen.org/2026/07/30/trumps-version-vs-reality/",
+      "date": "2026-07-30",
+      "date_precision": "day",
+      "passage": "There was no evidence of widespread fraud that changed the outcome of the election.",
+      "note": "Same July 30, 2026 post on Larsen's website. He says fraud did not change the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f63b2e0859ff5068e469f8bb6bc4d4be8ac5270daf05f4d9394eee52e3a0b4c",
+      "kind": "own-words",
+      "url": "https://www.ricklarsen.org/2026/07/30/trumps-version-vs-reality/",
+      "date": "2026-07-30",
+      "date_precision": "day",
+      "passage": "More than 60 courts rejected challenges to the outcome of the 2020 election.",
+      "note": "Same July 30, 2026 post on Larsen's website. He cites the court rulings.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2d82b2ec787e55540c46129c09f3f4abea47eb4caa52207e1ddd8cb507a7dadf",
+      "kind": "own-words",
+      "url": "https://www.ricklarsen.org/2026/07/30/trumps-version-vs-reality/",
+      "date": "2026-07-30",
+      "date_precision": "day",
+      "passage": "Instead, he continued spreading lies about American elections. The truth, however, is simple: Donald Trump lost the 2020 election. America's elections are secure, transparent, and run by state and local officials from both parties. After the 2020 election, the CIA, the Department of Justice, the Department of Homeland Security, and other agencies investigated the vote and found no evidence of foreign interference. More than 60 courts rejected challenges to the outcome of the 2020 election. Republican and Democratic election officials alike confirmed the results. There was no evidence of widespread fraud that changed the outcome of the election. Case closed.",
+      "note": "More of the same source: Post on Larsen's own website, dated July 30, 2026. He states who lost the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.080Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2066,6 +2146,38 @@
       ],
       "found": 1,
       "at": "2026-12-23T00:51:48.839Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rick Larsen \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.ricklarsen.org/2026/07/30/trumps-version-vs-reality/",
+        "opened: https://capitolreleases.com/releases/ddb2fca3-68af-470f-833d-4a4994afd1ea (timed out, not read)",
+        "no Jan 6 2021 statement found; no separate search run for it"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rick Larsen \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.ricklarsen.org/2026/07/30/trumps-version-vs-reality/",
+        "opened: https://capitolreleases.com/releases/ddb2fca3-68af-470f-833d-4a4994afd1ea (timed out, not read)",
+        "no Jan 6 2021 statement found; no separate search run for it"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.080Z",
       "by": "source-collector"
     }
   ]

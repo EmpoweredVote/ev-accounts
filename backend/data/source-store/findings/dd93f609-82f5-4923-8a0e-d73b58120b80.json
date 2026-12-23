@@ -2001,6 +2001,90 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "162b4e8ea7eac0d519e6dbce4840382723d334091b9a4cea527220b7a22e484f",
+      "kind": "own-words",
+      "url": "https://beatty.house.gov/media-center/press-releases/beatty-bats-down-republicans-desperate-effort-to-overturn-2020-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The reality is that President-elect Joe Biden won fair and square, as Trump's own officials have conceded and every court of law has concluded over and over again.\"",
+      "note": "Beatty's own press release on Jan 6 2021, published by her House office. She says Biden won fair and square. The sentence continues: 'as Trump's own officials have conceded and every court of law has concluded over and over again.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5716bdd8655200173df1fa3976f0ce6df977607551cdcb4f10ba2732844363b7",
+      "kind": "own-words",
+      "url": "https://beatty.house.gov/media-center/press-releases/beatty-bats-down-republicans-desperate-effort-to-overturn-2020-election",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Congresswoman Joyce Beatty (OH-03) issued the following statement in advance of the meeting of the Electoral College for the 2020 Presidential Election:\"I will vote to certify the Electoral College results because doing otherwise is bowing to Trump's demands, living with your head in the sand or, even worse, taking far-flung conspiracy theories—from the darkest corners of the Internet—as fact.",
+      "note": "Beatty's stated reason for voting to certify, in the same press release. The sentence continues past this quote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9beae4edbadde861f35664f746400b6fafb81690989f5000e561c79aebc99894",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan 6 2021, first objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "note": "House Clerk roll call, Jan 6 2021, first objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8bc287dbe702f98df15ce2999eae40d4ccabcda5aa92c6d6c0c0b5b04e9cde55",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan 7 2021, second objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "note": "House Clerk roll call, Jan 7 2021, second objection vote. Beatty voted Nay. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2032,6 +2116,22 @@
       "found": 3,
       "at": "2026-12-22T23:30:19.910Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joyce Beatty \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://beatty.house.gov/media-center/press-releases/beatty-bats-down-republicans-desperate-effort-to-overturn-2020-election (twice)",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.253Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

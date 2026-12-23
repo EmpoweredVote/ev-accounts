@@ -1153,6 +1153,52 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.413Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public land leasing",
+        "fracking",
+        "coal mining",
+        "Arctic refuge and lease sales",
+        "drilling permits",
+        "energy issues page"
+      ],
+      "places": [
+        "scope: sitting member for Illinois's 1st District per https://jonathanjackson.house.gov/about; no page found saying he lost or withdrew; the 2026 primary result was not found, so ballot status is unconfirmed",
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name, oil gas drilling): returned a public-lands scorecard, a league scorecard page and his official site; no statement of his on drilling; pages not usable as his own words",
+        "search 2 (offshore drilling or public lands leasing): nothing about him, only general news on leasing plans",
+        "search 3 (fracking or coal mining): nothing about him; unrelated Illinois state-level fracking stories",
+        "search 4 (energy issues): nothing about him; stories about other Illinois energy officials",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing from him; results were about other people named Jackson and other lawmakers",
+        "search 6 (official site only, drilling oil gas energy): the site: search returned no pages from his site; own site fetched directly instead",
+        "official site: about page, press release list pages 0-2 and issues page fetched; nothing on drilling, oil, gas or coal; about page lists membership in a sustainable energy and environment caucus, not a statement on drilling",
+        "congress.gov: not opened; the cosponsorships on file were already known, and the text of US-HR-7977-2026 (Energy Bills Relief Act) was read from our saved copy",
+        "Ballotpedia: page returned empty to my fetch, not reviewed: https://ballotpedia.org/Jonathan_Jackson_(Illinois)",
+        "https://ivoterguide.com/candidate/71387/race/1342/election/959: 2022 questionnaire shows he did not answer the fracking question or the energy-versus-jobs question; no words of his, so nothing saved"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:42:34.890Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jonathan Jackson Illinois congressman \"2020 election\" Trump Biden won",
+        "search: Rep. Jonathan Jackson Trump \"2020\" election denied OR \"free and fair\" OR \"January 6\" statement",
+        "opened: https://jonathanjackson.house.gov/media/press-releases/we-must-protect-right-vote (no mention of the 2020 election)",
+        "blocked: https://projects.propublica.org/politwoops/tweet/1346607503887527937 (403, not relevant to Jackson)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

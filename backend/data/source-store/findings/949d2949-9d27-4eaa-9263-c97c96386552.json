@@ -1,0 +1,53 @@
+{
+  "politician_id": "949d2949-9d27-4eaa-9263-c97c96386552",
+  "findings": [
+    {
+      "id": "f1f123eb1ae04e99b9e5583477be307d8e77c8f477064fb184808b852957db16",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/jenny-graham-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Progressive Mass 2025 municipal questionnaire. The text is the group's question; the candidate's answer is the final word YES. Source type: questionnaire.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:34:45.552Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-B/pm-jenny-graham.txt",
+          "sha256": "ccf4a92716c93b6c6749f816951ceb9a6d5f775ad9bb78dcda3cd9fc61402a89"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.progressivemass.com/jenny-graham-2025-questionnaire",
+        "search: \"Medford School Committee\" book challenge OR book ban",
+        "search: Medford ... policy IJL vote 2024 2025",
+        "search: Medford school committee 2026 library policy vote",
+        "search: Medford school committee candidate book bans",
+        "search: medford-transcripts ... 2023 forum book banning"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:49:45.280Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

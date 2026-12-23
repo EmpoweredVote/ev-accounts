@@ -531,6 +531,57 @@
       "found": 2,
       "at": "2026-12-22T19:22:16.462Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "faster drilling permits",
+        "public land or refuge opened to leasing",
+        "required lease sales",
+        "fracking",
+        "coal mining",
+        "pipelines and export terminals",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (0 meetings; script found no appearances or name matches)",
+        "search 1 '\"Brad Knott\" oil gas drilling': returned only Texas lease records and industry publications, nothing about this person",
+        "search 2 '\"Brad Knott\" offshore drilling OR \"public lands\" leasing': returned general offshore leasing program coverage, no mention of him",
+        "search 3 '\"Brad Knott\" fracking OR coal mining': returned Australian fracking reports, nothing about him",
+        "search 4 '\"Brad Knott\" energy issues': returned general energy commentary and other people, nothing about him",
+        "search 5 '\"Brad Knott\" statement drilling permits OR \"lease sale\" OR \"Arctic refuge\"': returned Arctic refuge lease sale coverage from other sources, nothing quoting him",
+        "search 6 'site:knott.house.gov drilling oil gas energy': search returned pages from other members' sites only",
+        "his official House site, https://knott.house.gov/issues/energy: page names him as Congressman; the energy issue page holds only a one-line header and no text on drilling or mining",
+        "his official House site, https://knott.house.gov/media/press-releases pages 1-2: no release on drilling, oil, gas or coal in the listings; later pages not reviewed",
+        "extra search on resource management plan resolutions: coverage of the September 2025 votes found, no statement by him",
+        "blocked: https://www.congress.gov/member/brad-knott/K000402 (403)",
+        "Ballotpedia: page fetched, no text on drilling, oil, gas or coal found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:51:05.915Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brad Knott \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brad Knott January 6 2021 electoral votes statement objection",
+        "search: Brad Knott \"2020 election\" interview OR debate",
+        "search: Brad Knott Trump won OR Biden won OR stolen NC-13 candidate questionnaire",
+        "search: Brad Knott asked whether Trump won 2020 election",
+        "Search results only (iVoterGuide, Ballotpedia, Wikipedia, Fox News listed); none opened. He was a federal prosecutor in 2020-21, not in office. Nothing found.",
+        "search: Brad Knott North Carolina Biden 2020 election legitimate OR won OR stolen Trump candidate asked",
+        "search: Brad Knott candidate questionnaire OR interview 2020 election results Biden president NC-13"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.203Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

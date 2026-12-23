@@ -1634,6 +1634,24 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.821Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Donald Norcross \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Donald Norcross January 6 2021 electoral votes statement objection",
+        "search: Donald Norcross \"2020 election\" interview OR debate",
+        "opened: https://patch.com/new-jersey/gloucestertownship/democracy-prevailed-electoral-college-vote-norcross-says",
+        "blocked: https://norcross.house.gov/2021/1/norcross-votes-impeach-president-trump (404)",
+        "blocked: https://norcross.house.gov/2022/9/rep-norcross-votes-to-protect-integrity-of-presidential-elections (404)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.237Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

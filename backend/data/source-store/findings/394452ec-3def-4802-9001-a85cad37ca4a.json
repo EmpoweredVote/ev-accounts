@@ -598,6 +598,22 @@
       "found": 3,
       "at": "2026-12-23T00:32:12.535Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tony Wied \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tony Wied congressman Wisconsin asked whether Biden won 2020 election",
+        "search: \"Tony Wied\" 2020 election Trump won OR lost OR certified OR \"election integrity\" Green Bay",
+        "not run: January 6 statement search and interview/debate search as worded (he was not in Congress in 2021)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

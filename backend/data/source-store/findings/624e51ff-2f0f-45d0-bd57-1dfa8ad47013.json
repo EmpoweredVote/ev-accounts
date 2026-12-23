@@ -761,6 +761,86 @@
           "sha256": "b7690ba99952e803e7b003f5e7316967279ebfbe9a14853277e8a610ed0fa1cb"
         }
       }
+    },
+    {
+      "id": "5e11d4ac058e24a48389a6d93980892140ed7b6af42586926b593ae66463a1f0",
+      "kind": "own-words",
+      "url": "https://www.rounds.senate.gov/newsroom/press-releases/rounds-statement-on-the-formal-count-of-the-electoral-college-votes-by-congress",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Ultimately, the Constitution, not political expediency, will guide my decision making.",
+      "note": "Rounds's own Senate press release the day before the count; he said he had not joined those for or against an objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a311b64bf9c5d6fd71528c8ba19e6820aa300fd7d0a3fe74187c44ebf9b5299e",
+      "kind": "own-words",
+      "url": "https://www.rounds.senate.gov/newsroom/press-releases/rounds-statement-following-the-formal-count-of-the-electoral-college-votes-by-congress",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "In fact, they presented no new facts whatsoever.",
+      "note": "Rounds's own Senate press release after the count, about the objectors' presentations; he gave a Constitution-based reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d5bf61759ff9bbc9a8ba375266cdc2cba14213f602cfdb13b7d1ac4b4cec11c",
+      "kind": "own-words",
+      "url": "https://www.rounds.senate.gov/newsroom/press-releases/rounds-statement-following-the-formal-count-of-the-electoral-college-votes-by-congress",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“As I said previously, my decision was based on the Constitution, not political expediency.",
+      "note": "Same Rounds press release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0fa854e41b525211419736c3bc0c34bc8eab9c4c702d59104eec88869e9b3bc6",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/republican-sen-mike-rounds-rejects-195224639.html",
+      "date": "2022-01-09",
+      "date_precision": "day",
+      "passage": "\"While there were some irregularities, there were none of the irregularities which would have risen to the point where they would have changed the vote outcome in a single state.\"He emphasized: \"The election was fair — as fair as we've seen. We simply did not win the election as Republicans for the presidency",
+      "note": "Rounds on ABC's This Week, as reported on Yahoo News.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.259Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -795,6 +875,25 @@
       "found": 6,
       "at": "2026-12-22T23:30:20.116Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mike Rounds \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mike Rounds January 6 2021 electoral votes statement objection",
+        "search: Mike Rounds \"2020 election\" interview OR debate",
+        "opened: https://www.rounds.senate.gov/newsroom/press-releases/rounds-statement-following-the-formal-count-of-the-electoral-college-votes-by-congress",
+        "opened: https://www.rounds.senate.gov/newsroom/press-releases/rounds-statement-on-the-formal-count-of-the-electoral-college-votes-by-congress",
+        "opened: https://www.rollingstone.com/politics/politics-news/senator-mike-rounds-election-was-fair-1281785/ (redirected, not followed)",
+        "opened: https://www.yahoo.com/news/republican-sen-mike-rounds-rejects-195224639.html"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.259Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -3056,5 +3056,26 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Mark DeSaulnier \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Mark DeSaulnier January 6 2021 electoral votes statement objection",
+        "search: Mark DeSaulnier statement Biden elected president November 2020 election results",
+        "opened: https://desaulnier.house.gov/media-center/press-releases/statement-congressman-mark-desaulnier-attack-us-capitol-and-25th (7 Jan 2021, no sentence on the 2020 result)",
+        "opened: https://desaulnier.house.gov/sites/evo-subsites/desaulnier-evo.house.gov/files/PPT%20-%20Voting%20in%20Contra%20Costa%20Town%20Hall%20-%2022.02.14.pdf (unreadable PDF)",
+        "blocked: https://localnewsmatters.org/2026/10/26/mark-desaulnier-opposes-doj-ballot-demand/ (HTTP 403)",
+        "blocked: https://clerk.house.gov roll-call pages (HTTP 503); his January 2021 objection votes were not confirmed",
+        "not run: 'interview OR debate' search, which is the third required search, was not run for him"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

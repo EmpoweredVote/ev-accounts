@@ -597,6 +597,61 @@
           "sha256": "58b3888457e3a1dfcb75aeacff11050be174d470c2cef048699e19bef500e6aa"
         }
       }
+    },
+    {
+      "id": "6d226e3a6ecab7492707bcbdec1ecb24954f12720f8a7db02d5a0a1e8d474943",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "nay",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: nay (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "5799fb1be5c90a174ba81e27350f3eb313f86523e495df9dfdb03c458c5aa377",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB2136",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2136-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-10, sponsor list on file",
+      "note": "co sponsor of VA-HB-2136-2023 (introduced 2023-01-10, sponsor list on file): HB 2136 (2023 Virginia Regular Session): Public school libraries; removal or restriction of access to printed or audiovisual material.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/VA-HB2136-2023",
+          "sha256": "ca127ca59bcdb09480d208e23f08e4917e1b39bf4cdb4cb375f77f7596ba896a"
+        }
+      }
     }
   ],
   "searches": [
@@ -633,6 +688,53 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.661Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "pipelines and export terminals",
+        "methane and old-well clean-up",
+        "severance taxes",
+        "clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "search 1 (name + oil gas drilling): returned only unrelated people with similar names; nothing on the subject",
+        "search 2 (name + offshore drilling or public lands leasing): returned general offshore leasing coverage that never names him; nothing on the subject",
+        "search 3 (name + fracking or coal mining): returned unrelated fracking and coal pages from India and Australia; nothing on the subject",
+        "search 4 (name + energy issues): returned unrelated energy policy pages that never name him; nothing on the subject",
+        "search 5 (name + drilling permits, lease sale, Arctic refuge): returned Arctic refuge lease-sale coverage from advocacy groups that never names him; nothing on the subject",
+        "search 6 (his official site, drilling oil gas energy): the search returned no pages from his site; I then read his official issues list, energy page and press-release search by hand; energy page lists only a doctoral-talent bill (2026-11-17) and a data-center energy measurement bill (2026-06-26), neither on drilling or mining",
+        "On the Record (1 House floor day, 2026-11-17): floor speeches on federal worker pay and FAA; nothing on the subject",
+        "his official site press release of 2026-12-01 on a permitting reform bill: about power lines and data centers, not oil, gas or coal drilling, so not saved",
+        "Ballotpedia: fetch returned no usable text; not reviewed: https://ballotpedia.org/Suhas_Subramanyam",
+        "blocked: https://www.congress.gov/member/suhas-subramanyam/S001222"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:48:56.023Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Suhas Subramanyam \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Suhas Subramanyam January 6 2021 delegate statement election certified Trump",
+        "search: Suhas Subramanyam \"2020 election\" interview OR debate Trump lost Biden won",
+        "no page about him opened; nothing found in results"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

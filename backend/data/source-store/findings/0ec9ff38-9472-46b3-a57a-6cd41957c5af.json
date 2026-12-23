@@ -22,6 +22,27 @@
         "fetched_at": "2026-11-13T20:43:22.221Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0e5ba70b4a5c48f06589f7b04523ce96d510da4a1e2e347874bb9e7e115f3d64",
+      "kind": "own-words",
+      "url": "https://www.votekristaperez.org/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "This means investments in sustainable infrastructure that creates green union jobs, immediate action that reduces carbon emissions and water waste, and protecting the natural spaces across District 29, and creating more of them.",
+      "note": "Campaign issues page, environment section. Calls for investment in sustainable infrastructure and cutting carbon emissions. It does not mention drilling or mining for oil, gas or coal.",
+      "subjects": [
+        "moving to clean energy",
+        "reducing carbon emissions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:28:23.710Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -50,6 +71,30 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:43:22.221Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "reducing carbon emissions"
+      ],
+      "places": [
+        "scope: on the 2026 general-election ballot for State House, District 29, Position 1 (https://www.ballotready.org/people/krista-perez-491556fb-df46-442d-bab0-6077b0995ed3 and https://ivoterguide.com/candidate/93076/race/34987/election/1502)",
+        "On the Record (0 appearances, 0 sources)",
+        "search 1 oil gas drilling: nothing about this person (unrelated Texas lease records)",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing about this person (results about a different member of Congress)",
+        "search 3 fracking or coal mining: nothing about this person",
+        "search 4 energy issues: found her voter guide and ballot pages, no drilling or mining statement",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: nothing about this person",
+        "search 6 campaign site (energy, drilling, oil, gas): read https://www.votekristaperez.org/issues, only a general environment paragraph and one clean-energy jobs line, nothing on drilling or mining",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-29-house-position-1/",
+        "Ballotpedia: only a 2025 city-council page found, nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:28:23.710Z",
       "by": "source-collector"
     }
   ]

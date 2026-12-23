@@ -1,0 +1,48 @@
+{
+  "state": "va",
+  "name": "Virginia",
+  "verified": "2026-12-22",
+  "source": "fossil-fuels Season 3 Stage 5, Virginia set-up, 2026-12-22: the vote labels in the Open States data on disk and the saved bill texts",
+  "chambers": {
+    "lower": "House",
+    "upper": "Senate"
+  },
+  "seats": [
+    100,
+    40
+  ],
+  "sessions": "One session a year; even years are the long session. Even-year bills can be carried over to the next year. Special sessions reuse the regular session's bill numbers and titles (2021 special 1, 2022 special 1): name the session when you fetch a text.",
+  "bill_data": [
+    "Open States bulk files (LegiScan-layout folders)."
+  ],
+  "votes": {
+    "mode": "legiscan-plan",
+    "official_hosts": [
+      "lis.virginia.gov"
+    ],
+    "floor_rule": "Count a vote on the bill itself: passage, or \"Engrossment refused\" (the House votes the bill down at second reading). \"Passing by indefinitely\", \"laying on the table\", \"stricken\", \"left in\" and \"continued to\" are votes to STOP a bill: a Yes there never supports it. \"Constitutional reading dispensed\", \"pass by for the day\", reconsideration and amendment votes are procedure.",
+    "gaps": [
+      "Some votes carry the chamber \"Legislature\" (L) in the data: read the label, or the tally's size (100 or 40), for the chamber.",
+      "Many House roll calls have no yes and no count in the label.",
+      "No member names are on file for the 2019 House floor votes checked (HB 1635, HB 2555).",
+      "House tallies in the data are one Yes short of the label on several 2020 and 2021 votes: use the label's tally."
+    ]
+  },
+  "texts": {
+    "hosts": [
+      "lis.virginia.gov"
+    ],
+    "marks": "Saved texts of some versions carry no change marks (\"NOT KNOWN\"): open the original before saying a bill changes nothing."
+  },
+  "quirks": [
+    "A legislator with two periods of service can have two Open States ids; the map must hold both (CA_0784, CA_0785)."
+  ],
+  "reader_access": {
+    "lis.virginia.gov": "open"
+  },
+  "search_note": "Virginia sponsorships and House and Senate floor votes on this topic come from the bulk bill data (listed above): skip the legislature's sponsor lists and vote pages (lis.virginia.gov), and add the place \"sponsor list: covered by bulk bill data\". Spend the search on their own words (statements, campaign pages, newsletters, floor remarks, interviews, questionnaires). If any page returns 403, an empty page or a bot check, record it as blocked and move on: do not retry it with a different user agent, headers or tool.",
+  "bill_table_note": "- Virginia bill text marks changes to existing law (struck words struck through, new words in italics); some saved versions carry no marks.\n- Read what each vote was on. \"Passing by indefinitely\", \"laying on the table\", \"stricken\", \"left in\" and \"continued to\" stop a bill: a Yes there never supports it. \"Constitutional reading dispensed\", \"pass by for the day\", reconsideration and amendment votes are procedure.\n- When passage was reconsidered, only the last passage vote stands.\n- The bulk data's \"Introduced\" link can point at the enrolled text (addresses ending in ER): check the version line before saying what a sponsor signed.",
+  "fill_quotes": {
+    "label_strips": []
+  }
+}

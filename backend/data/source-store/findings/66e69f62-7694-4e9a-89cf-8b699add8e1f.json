@@ -1520,6 +1520,25 @@
       "found": 2,
       "at": "2026-12-22T23:30:19.416Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Lucy McBath \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Lucy McBath January 6 2021 electoral votes statement objection",
+        "opened: https://mcbath.house.gov/2021/1/rep-lucy-mcbath-on-the-certification-of-the-2020-presidential-election (title/date only, statement body not on the page text)",
+        "opened: https://mcbath.house.gov/2021/1/mcbath-statement-on-protecting-our-democracy (about Jan 11 2021 statement; body could not be quoted)",
+        "opened: https://mcbath.house.gov/2026/1/former-special-counsel-jack-smith-powerful-evidence-that-georgia-election-fraud-claims-were-false (no McBath quote)",
+        "opened: https://www.ajc.com/politics/trump-renews-stolen-election-claim-with-support-from-georgia-republicans/3HVVJBFCDJBADCRK2BR26ZCDKY-2 (404)",
+        "not run: interview/debate search (third required search) for this person"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.219Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

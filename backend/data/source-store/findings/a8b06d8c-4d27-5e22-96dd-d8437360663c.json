@@ -1,0 +1,85 @@
+{
+  "politician_id": "a8b06d8c-4d27-5e22-96dd-d8437360663c",
+  "findings": [
+    {
+      "id": "f1052fe39cf47152527a4a0a0e9764e73dc25c4843ac56dc574cc00dede8c2ed",
+      "kind": "own-words",
+      "url": "https://katytimes.com/stories/school-board-approves-expansion-of-book-policy-prohibiting-gender-fluidity-in-library-books,85027",
+      "date": "2024-08-30",
+      "date_precision": "day",
+      "passage": "“The discussion creates headlines and paints Katy ISD in a negative way,” she said. “I am done talking about library books,” she said",
+      "note": "At the vote on the library policy change; she abstained. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:25:38.073Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/katy_times85.txt",
+          "sha256": "0c015915ac00dbf50adf6faf0ef78921942b04fcd37f522af624871e442b6173"
+        }
+      }
+    },
+    {
+      "id": "73ed50080683a7f21e3935ff34427362700f5fb8d8e65434b3e72778f2b72959",
+      "kind": "record",
+      "url": "https://docs.google.com/document/d/13VseX7-AeDOQmTBRUReZJ7idJ-HsTAeqnDxMmYE-y30/export?format=txt",
+      "date": "2023-07-31",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Library policy limiting elementary library materials (consent agenda item 8.9)",
+      "gate_by_topic": {
+        "education-library-books": "consent"
+      },
+      "note": "Library policy limiting elementary library materials with sexual or nude depictions: adds that Fox and Champagne voted for it. Tally: not given. Text on the page: Rebecca Fox voted for the district’s new, hyper-restrictive book policy in July, but also acknowledged its flaws Known from a third-party guide; not checked against the minutes. Third-party guide (secondhand); meeting date from earlier results. Confirm against minutes. Census gate: consent.",
+      "subjects": [
+        "school library books",
+        "sexual content in school library books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:45.550Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/guide24.txt",
+          "sha256": "fa6ca237b4fa7bd0f7d8111ea1341e0d913c71b95c79d13c0fae6f629d383a8e"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://katytimes.com/stories/school-board-approves-expansion-of-book-policy-prohibiting-gender-fluidity-in-library-books,85027",
+        "https://docs.google.com/document/d/13VseX7-AeDOQmTBRUReZJ7idJ-HsTAeqnDxMmYE-y30/export?format=txt",
+        "search: Katy ISD July 31 2023 EFB (LOCAL) minutes",
+        "search: Katy ISD EFB(LOCAL) policy text",
+        "search: Katy ISD July 31 2023 trustee vote",
+        "search: Katy ISD trustees 2025 2026 library books vote SB 13",
+        "search: Katy ISD board 2025 2026 trustee library books said vote policy",
+        "search: Katy ISD March 2026 library titles pulled for review",
+        "search: Katy ISD trustee Taylor OR Davidson OR Shipley OR Cross library books 2026"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:28:59.321Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

@@ -54,6 +54,49 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.482Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling or mining",
+        "offshore drilling and public lands leasing",
+        "fracking",
+        "energy issues",
+        "drilling permits and lease sales",
+        "Arctic refuge"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 oil gas drilling: only Texas lease listings for other people named Strauss; nothing on this person",
+        "search 2 offshore drilling or public lands leasing: only general policy pages, none name this person",
+        "search 3 fracking or coal mining: nothing on this person",
+        "search 4 energy issues: results about this person cover only his shadow-senator role and statehood work; no energy page",
+        "search 5 drilling permits, lease sale, Arctic refuge: only advocacy and agency pages, none name this person",
+        "search 6 official site query: the search tool returned nothing from the site; fetched https://paulstrauss.org/ directly, its home, about and news pages, and its site search for drilling, oil and gas, energy and climate: nothing on the subject",
+        "Wikipedia page for this person: read, nothing on the subject",
+        "blocked: https://www.congress.gov (returned 403); the post is a non-voting shadow senator position for the District with no bill sponsorship or votes, so no bill record exists to search",
+        "Ballotpedia and the URL-pattern list not fetched separately; the post holds no authority over drilling or mining and nothing on the subject surfaced elsewhere"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:41:55.183Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Paul Strauss shadow senator \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Paul Strauss shadow senator January 6 2021 electoral votes statement Biden",
+        "search: Paul Strauss shadow senator DC stolen OR Big Lie OR insurrection OR Biden statement 2021",
+        "no page opened with his own words on the result; interview search not run separately"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

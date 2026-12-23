@@ -1535,6 +1535,21 @@
       "found": 5,
       "at": "2026-12-22T23:30:19.969Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: James Clyburn \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jim Clyburn January 6 2021 statement electoral votes Biden free and fair OR legitimate OR Big Lie",
+        "opened: https://clyburn.house.gov/congressman-clyburn-statement-marking-the-one-year-anniversary-of-the-january-6-insurrection/ (Jan 6 2022 statement; about the attack, does not state a view on the result, so not saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.258Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

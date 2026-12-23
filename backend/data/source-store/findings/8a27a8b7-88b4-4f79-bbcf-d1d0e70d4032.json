@@ -2539,6 +2539,26 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "66dd378220c2adaccf1927963588e80ac21a9f6d3b7b38105d6b486513206ca5",
+      "kind": "own-words",
+      "url": "https://www.schiff.senate.gov/news/press-releases/statement-senator-schiff-on-five-years-since-the-january-6th-insurrection/",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "A violent mob incited by President Trump ransacked the Capitol to stop the certification of a free and fair election.",
+      "note": "Schiff's statement on the fifth anniversary of January 6, published on his Senate site. It calls the election free and fair; the page does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.210Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2575,6 +2595,24 @@
       "found": 5,
       "at": "2026-12-22T23:30:19.592Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adam Schiff January 6 2021 electoral votes statement Biden won election",
+        "search: Adam Schiff \"2020 election\" Trump lost Biden won fair interview",
+        "opened: https://www.schiff.senate.gov/news/press-releases/statement-senator-schiff-on-five-years-since-the-january-6th-insurrection/",
+        "opened: https://www.schiff.senate.gov/news/press-releases/statement-senator-schiff-on-fourth-anniversary-of-the-january-6th-insurrection/ (about 2024 certification, nothing on 2020 winner)",
+        "blocked: https://kcrw.com/news/shows/press-play-with-madeleine-brand/politics-coronavirus-hollywood-shoots-la-environment-risk/adam-schiff-trump-biden-georgia (429)",
+        "blocked: https://www.kcrw.com/shows/press-play-with-madeleine-brand/stories/adam-schiff-trump-biden-georgia (429)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -527,6 +527,27 @@
         "fetched_at": "2026-12-22T23:30:19.586Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5de4dc49c57aa3b5f436feb07e69dbff60588ce6fb7812e4cdfac6ec77f81c0a",
+      "kind": "own-words",
+      "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-joins-health-experts-condemning-trump-administrations",
+      "date": "2025-09-12",
+      "date_precision": "day",
+      "passage": "Letting fossil fuel companies dump more toxic pollution into our air that accelerate climate disasters, fuel deadly heat waves, and worsen chronic disease.",
+      "note": "From the transcript of her remarks at a health experts event on the proposal to repeal the greenhouse gas Endangerment Finding. It is about pollution from fossil fuel companies, not about drilling or mining itself. Saved only because nothing closer was found.",
+      "subjects": [
+        "pollution from fossil fuel companies",
+        "climate rules rollback"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:58.325Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -560,6 +581,52 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.586Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil, gas or coal production",
+        "offshore and public-land leasing",
+        "fracking",
+        "coal mining",
+        "pollution from fossil fuel companies",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances, 0 sources for this person",
+        "web search 1 (oil gas drilling): returned only Texas well and lease listings, nothing about this person",
+        "web search 2 (offshore drilling or public lands leasing): returned general federal leasing news, nothing naming this person",
+        "web search 3 (fracking or coal mining): returned unrelated fracking and coal pages, nothing about this person",
+        "web search 4 (energy issues): returned other people named Kelly, nothing about this person",
+        "web search 5 (drilling permits, lease sale, Arctic refuge): returned Arctic refuge lease sale statements by others, none by this person",
+        "web search 6 (site: her official site, drilling oil gas energy): the search index returned no pages from her site; I read her site directly instead",
+        "her official site https://morrison.house.gov: read the home page, the issues page, the environment issues page and two press releases; the only fossil-fuel wording is one line in a Sept 2025 speech about pollution; the Boundary Waters releases are about copper mining, not oil, gas or coal; the site's own search page returned nothing usable",
+        "extra web search on her name plus fossil fuels, oil and gas, clean energy: surfaced her environment page and press releases already read, plus state-era pages from before Congress",
+        "blocked: https://ballotpedia.org/Kelly_Morrison (empty response)",
+        "congress.gov not fetched; the sponsorships and votes are already on file",
+        "confirmed in scope: her House site names her as the U.S. Representative for Minnesota's 3rd District"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:44:58.325Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kelly Morrison \"2020 election\" interview OR debate",
+        "search: Kelly Morrison Minnesota January 6 2021 electoral votes OR \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kelly Morrison congresswoman statement January 6 anniversary 2020 election",
+        "No page opened; nothing found by her on the 2020 result (she was a state legislator in 2021, not in Congress)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.229Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

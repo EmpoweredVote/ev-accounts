@@ -22,6 +22,27 @@
         "fetched_at": "2026-11-13T20:42:21.029Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "aed6252439218af096e018a4e49dec2a3685cae5a044463c299e62165ae61ac1",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/93213/race/34956/election/1502",
+      "date": "2026-08-04",
+      "date_precision": "year",
+      "passage": "The only way we will be able to power AI and all the technological advancements that are coming will be through the use of nuclear energy. Small modular reactors will be critical for data centers to keep us at the forefront as a Nation.",
+      "note": "Voter-guide questionnaire answer on the most reliable energy source for rising electricity demand. He names nuclear power and says nothing about oil, gas or coal drilling or mining. Saved only because nothing closer exists.",
+      "subjects": [
+        "nuclear power",
+        "energy source for growing electricity demand"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:56:43.620Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -49,6 +70,37 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:42:21.029Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "nuclear power",
+        "moving to clean energy",
+        "drilling",
+        "mining",
+        "offshore drilling",
+        "fracking",
+        "coal",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances found",
+        "search 1 (oil gas drilling): returned only other people named Thompson, nothing on this candidate",
+        "search 2 (offshore drilling or oil and gas leasing, Washington): nothing on this candidate, only general Washington offshore-leasing news",
+        "search 3 (fracking or coal mining): nothing on this candidate",
+        "search 4 (energy issues, run twice): found a voter-guide questionnaire with two energy answers (saved) and a state voter guide that carries no energy statement from him",
+        "search 5 (fossil fuels, natural gas, coal mine statement, Washington): nothing on this candidate",
+        "search 6 (official site): no campaign or official site found; a search for one turned up none, so nothing to search by site",
+        "status: on the 2026 general-election ballot for state House, District 13, Position 2, per https://ivoterguide.com/candidate/93213/race/34956/election/1502",
+        "https://ivoterguide.com/candidate/93213/race/34956/election/1502 (candidate questionnaire, read)",
+        "https://washingtonstatestandard.com/voter-guides/contests/washington-state-house-district-13-2026-primary/ (voter guide, from search summary only; taxes and affordability, nothing on drilling or mining; not fetched)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Washington_House_of_Representatives_elections,_2026 (curl returned no text); no personal Ballotpedia page found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:56:43.620Z",
       "by": "source-collector"
     }
   ]

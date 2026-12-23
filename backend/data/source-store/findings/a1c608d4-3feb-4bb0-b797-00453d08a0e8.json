@@ -1931,6 +1931,70 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "62b34670169a4fe04da19af26456ad5514f41cb80086e9f8835deec53fc54049",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, 11:08 PM on Jan 6 2021, the first vote on an objection to electors. The page does not name the state or give a description. Suo",
+      "note": "House Clerk roll call, 11:08 PM on Jan 6 2021, the first vote on an objection to electors. The page does not name the state or give a description. Suozzi voted Nay. No reason given on this page. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6951164e8858be20857585ff3f18554fd2e67d4df21e07741418fc2dffea8cdd",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, 3:08 AM on Jan 7 2021, the second vote on an objection to electors. The page does not name the state or give a description. Suo",
+      "note": "House Clerk roll call, 3:08 AM on Jan 7 2021, the second vote on an objection to electors. The page does not name the state or give a description. Suozzi voted Nay. No reason given on this page. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d5ddb6034995b38f8fbefcd2274c731a1c47dbf5db4d71c36c279aaf3cf203be",
+      "kind": "own-words",
+      "url": "https://suozzi.house.gov/media/press-releases/suozzi-january-6-insurrection-was-attack-our-democracy",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "But their efforts were unsuccessful – the Capitol Police and our collective value for the rule of law stopped the insurrectionists and allowed the Congress to certify Joe Biden as the 46th President of the United States.",
+      "note": "Suozzi's own press release on the first anniversary of Jan 6. It only describes Congress certifying Biden. It does not say whether the election was fair. Published by his House office. The quote is the end of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.252Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1967,6 +2031,28 @@
       "found": 9,
       "at": "2026-12-22T23:30:19.708Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Thomas Suozzi \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Tom Suozzi January 6 2021 electoral votes statement objection",
+        "search: Tom Suozzi \"2020 election\" interview OR debate Biden legitimately won Santos Trump stolen",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://suozzi.house.gov/media/press-releases/suozzi-january-6-insurrection-was-attack-our-democracy",
+        "search: Suozzi 2020 election free and fair Biden won",
+        "search: Suozzi January 6 2021 statement objection electors",
+        "search: Suozzi Biden won OR legitimately won 2023 OR 2024 interview",
+        "opened: https://suozziforcongress.com/wp-content/uploads/2024/01/Suozzi-Policy-Paper-—-Protecting-Democracy-no-gfx.pdf (PDF text could not be read)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.252Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

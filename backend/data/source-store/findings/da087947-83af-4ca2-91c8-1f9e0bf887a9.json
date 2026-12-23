@@ -591,6 +591,69 @@
         "fetched_at": "2026-12-22T23:30:19.899Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f922d09c8d4bad86aeb52744aae3ab691c9a86993476536c1a163a38c10ffa8b",
+      "kind": "own-words",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-no-hr-26",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "I agreed with former Governor Larry Hogan when he signed a law to ban fracking in Maryland, not only to protect our environment but also to support our vital outdoor tourism industries in Western Maryland and many other communities.",
+      "note": "Statement in her name explaining her 'no' vote on H.R. 26; she says she agreed with Maryland's ban on fracking and cites water, air and health harms from fracking.",
+      "subjects": [
+        "no fracking",
+        "fracking ban kept"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.229Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d2114d6a40b45399e58ed090bc410dc42f2c67324ea2e5debc8ea5b6d21955e1",
+      "kind": "record",
+      "url": "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-no-hr-26",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "instrument_id": "US-HR-26-2025",
+      "act": "nay",
+      "note": "Voted no on H.R. 26 (Protecting American Energy Production Act), as stated in her own release; she tied the vote to keeping Maryland's fracking ban.",
+      "subjects": [
+        "no fracking",
+        "fracking ban kept"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.229Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "afd9a4ac688e8e7e22d026cca82465a6268ade0816d13374a44bf706d009e183",
+      "kind": "own-words",
+      "url": "https://www.aprilmcclaindelaneyforcongress.com/on-the-issues/addressing-the-climate-crisis-and-environmental-stewardship/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "In Congress, April will both work for a low carbon future and be an unwavering champion for protecting our natural world, including by protecting the Clean Air and Clean Water Acts.",
+      "note": "Campaign issue page on climate; speaks of a low carbon future and clean energy, not of drilling or mining itself. Saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:43:15.229Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -648,6 +711,51 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.899Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "fracking ban kept",
+        "no fracking",
+        "limits on drilling",
+        "moving to clean energy",
+        "energy bills",
+        "public lands leasing",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor day on 2026-11-17; nothing on the subject)",
+        "search 1 oil gas drilling: returned a public-lands vote scorecard and her H.R. 26 press release; no own words on drilling beyond that",
+        "search 2 offshore drilling OR public lands leasing: nothing naming her",
+        "search 3 fracking OR coal mining: returned her H.R. 26 release (own words on fracking) and a vote scorecard",
+        "search 4 energy issues: returned her House site energy releases, a utility cost release and the campaign climate page",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing naming her",
+        "search 6 official site only: no pages from her site returned for those words; opened her site's press releases found via search 4 instead",
+        "https://mcclaindelaney.house.gov/media/press-releases/congresswoman-april-mcclain-delaney-releases-statement-voting-no-hr-26 (her own page, read)",
+        "https://www.aprilmcclaindelaneyforcongress.com/on-the-issues/addressing-the-climate-crisis-and-environmental-stewardship/ (campaign site, read)",
+        "Ballotpedia, congress.gov and the other URL-pattern pages: not reviewed, allowance used on the above"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:43:15.229Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: April McClain Delaney \"2020 election\" Biden won OR stolen OR fraud",
+        "search: April McClain Delaney January 6 2021 electoral votes statement",
+        "search: April McClain Delaney \"2020 election\" interview OR debate",
+        "search: April McClain Delaney Trump election 2020 stolen OR lost OR legitimate",
+        "no page opened; she was not in Congress in 2021; nothing found"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.226Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

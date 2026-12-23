@@ -670,6 +670,113 @@
           "sha256": "4a9aa7f8303e736d6c6eb53818f3ff150542530ebfa2d0878bd1e9afb7ba9e67"
         }
       }
+    },
+    {
+      "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "yea",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: yea (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "f70cc393245ae5ba677f582d2854c27bc6890c58eb75b63e217085fdab3eebbc",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20251/HB2400",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-2400-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-08, sponsor list on file",
+      "note": "prime sponsor of VA-HB-2400-2025 (introduced 2025-01-08, sponsor list on file): HB 2400 (2025 Virginia Regular Session): Public elementary and secondary school libraries; model policies for review of print, etc.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:28:04.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/VA-HB2400-2025",
+          "sha256": "d0afd4351b4a4d9f2bd30b5010ab30973c261b2bbc8b63c6348f53ad71424e30"
+        }
+      }
+    },
+    {
+      "id": "8db5402bfc2c17452e97a0beca80830f18e8da05728c4f0c2a15ed0be83d1a2e",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB1206",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1206-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2024-01-10, sponsor list on file",
+      "note": "prime sponsor of VA-HB-1206-2024 (introduced 2024-01-10, sponsor list on file): HB 1206 (2024 Virginia Regular Session): Obscene materials; modifies restrictions on purchase, distribution, exhibition, or loan.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Prefiled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:27.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1206-2024",
+          "sha256": "d36d8c8d7c0f0dd2b7dab0e26c3783d8ac7ec739920484d944414a3012baca06"
+        }
+      }
+    },
+    {
+      "id": "34ccf91c8472b7dd8753ba913315b8f8bf1066a7c152a2a58ad61899819fc8eb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of VA-HB-1379-2023 (introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor): HB 1379 (2023 Virginia Regular Session): Public elementary and secondary school libraries; catalog of printed and audiovisual materials, etc.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
     }
   ],
   "searches": [
@@ -723,6 +830,34 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "natural gas",
+        "energy production"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "search 1 (name oil gas drilling): returned his House member listing and Ballotpedia profile confirming District 63 delegate; the rest concerned a different Scott (a U.S. House member); nothing on the subject",
+        "search 2 (offshore drilling or oil and gas leasing, Virginia): only a different Scott's offshore statements; nothing on the subject for this person",
+        "search 3 (fracking or coal mining): his profile pages only; fracking and coal hits were about other legislators; nothing on the subject",
+        "search 4 (energy issues): no campaign or issue page found; results were about other people and general state energy reports; nothing on the subject",
+        "search 5 (fossil fuels or natural gas statement, Virginia): profile pages only; a vote-tracking site lists a gas-ban preemption bill vote (a vote, covered by bulk bill data); no statements found",
+        "search 6 (official site drilling oil gas energy): no pages from his campaign site were indexed; nothing on the subject",
+        "https://www.fredericksburgfreepress.com/2025/10/02/free-press-candidate-questionnaire-phillip-scott/ (his 2025 candidate questionnaire; only comments on data centers, nothing on drilling or mining)",
+        "https://hodnav.house.virginia.gov/members/H0342 (member page; confirms the office; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Phillip_Scott_(Virginia) (fetch returned an empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:54:53.503Z",
+      "by": "source-collector"
     }
   ]
 }

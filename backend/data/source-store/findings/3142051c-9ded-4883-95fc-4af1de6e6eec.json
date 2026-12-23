@@ -1209,6 +1209,21 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.238Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brittany Pettersen '2020 election' Biden won OR stolen OR fraud",
+        "search: Brittany Pettersen January 6 2021 statement certification 2020 election results",
+        "opened: https://pubt.io/view/88E631EEC494231C2AE53C782546749DF7866AEA (Jan 2026 anniversary statement; no sentence on 2020 result found)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

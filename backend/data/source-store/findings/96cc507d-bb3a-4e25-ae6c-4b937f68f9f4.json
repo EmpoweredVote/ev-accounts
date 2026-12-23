@@ -1056,6 +1056,50 @@
         "fetched_at": "2026-12-22T23:30:19.656Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "80ce56c63915ecbb605008f0eff5d7087b7709a2f0246b8ae0676e34d0418440",
+      "kind": "own-words",
+      "url": "https://laurellee.house.gov/issues/energy",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I support oil exploration, but we need to do so without threatening Florida’s natural resources, such as our beaches and nearshore coastal waters, which draws millions of tourists each year.",
+      "note": "From her official energy issues page (page itself is undated; wording refers to the last two years of federal policy). She backs oil exploration but not where it would threaten Florida's beaches and nearshore waters. The page also says she wants to remove policies burdening the energy industry and to increase domestic production while promoting conservation and renewables.",
+      "subjects": [
+        "oil exploration with limits on coast",
+        "keep Florida coast closed to leasing",
+        "domestic energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:46.164Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2d0ffa9021f9eae83c1b771422fec0d7453af52cf2ff7c32e12fc632cc507a69",
+      "kind": "record",
+      "url": "https://bilirakis.house.gov/sites/evo-subsites/bilirakis.house.gov/files/evo-media-document/florida-delegation-letter-opposing-offshore-drilling-2025.pdf",
+      "date": "2025-12-04",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Florida delegation letter to the President urging him to keep the offshore oil and gas leasing moratorium off Florida's coasts",
+      "note": "Letter from Florida's congressional delegation opposing any expansion of offshore oil and gas drilling off Florida's coasts and urging the President to uphold the 2020 moratorium through 2032, in response to the Interior Department's proposed five-year leasing plan. A colleague's release lists her among the signers; the PDF text copy read did not show the signature pages.",
+      "subjects": [
+        "keep Florida coast closed to leasing",
+        "offshore drilling off Florida"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:46.164Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1135,6 +1179,47 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.656Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil exploration with limits on coast",
+        "offshore drilling off Florida",
+        "keep Florida coast closed to leasing",
+        "domestic energy production",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): returned only well and lease listings, nothing about this person",
+        "search 2 (offshore drilling OR public lands leasing): general leasing-program pages, nothing naming her",
+        "search 3 (fracking OR coal mining): nothing about this person",
+        "search 4 (energy issues): her own House press releases on energy hearings and an energy emergency bill; read two hearing releases, neither says anything on drilling itself",
+        "search 5 (drilling permits, lease sale, Arctic refuge): nothing naming her",
+        "search 6 (site: her official site): no pages from her site returned; read her official energy issues page directly at https://laurellee.house.gov/issues/energy",
+        "extra search: Florida delegation letter on offshore drilling; read the letter PDF and a Florida colleague's release listing signers, and a colleague's release on H.R. 6068 (already on file)",
+        "Ballotpedia and congress.gov: not reviewed, allowance used on her own pages and the delegation letter"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:02:46.164Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Laurel Lee \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Laurel Lee secretary of state Florida 2020 election smooth OR secure statement",
+        "search: Laurel Lee congresswoman \"2020 election\" interview OR debate certify Biden legitimate",
+        "blocked: https://dos.fl.gov/communications/press-releases/2020/ (HTTP 403)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.218Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

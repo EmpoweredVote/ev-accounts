@@ -1126,6 +1126,23 @@
       "found": 3,
       "at": "2026-12-23T00:33:15.418Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nicholas Langworthy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nicholas Langworthy January 6 2021 electoral votes statement objection",
+        "search: Nick Langworthy \"2020 election\" interview OR debate \"Biden\" legitimate OR rigged OR fraud",
+        "search: Langworthy New York chairman Trump election lawsuit 2020",
+        "opened: https://www.cityandstateny.com/articles/politics/new-york-state/what-nys-gop-members-congress-are-saying-about-trumps-election-loss (says only that he had made no public statement; not his words)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.244Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

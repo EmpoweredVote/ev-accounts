@@ -1486,6 +1486,24 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.651Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kim Schrier \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kim Schrier January 6 2021 electoral votes statement certify Biden",
+        "search: Kim Schrier 2020 election interview OR debate OR town hall",
+        "search: schrier.house.gov statement January 2021 Capitol certify election Biden",
+        "opened: https://spokesman.com/stories/2021/feb/07/one-month-later-northwest-lawmakers-reflect-on-hor",
+        "opened: https://www.yahoo.com/news/northwest-lawmakers-reflect-capitol-riot-030400138.html"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

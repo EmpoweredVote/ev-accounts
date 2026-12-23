@@ -1834,6 +1834,46 @@
         "fetched_at": "2026-12-22T23:30:19.493Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ec8a7dbbaaf7dc1b5b2d3742ce751db003e7b3cabc5af67a4448bed64e22a872",
+      "kind": "own-words",
+      "url": "https://horsford.house.gov/media/press-releases/congressman-steven-horsford-s-statement-on-congressional-certification-of-the-2020-election",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The 2020 elections were safe, secure, and fair.\"This certification was not the formality it has been in years past.",
+      "note": "His own House press release after certification, Jan 7, 2021. Also says 'President-elect Joe Biden and Vice President-elect Kamala Harris won decisively last November' (excerpt of a longer sentence).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "57ea342ed1fbfce98db5e4ccf1f36c85bd65dfef299291fcfd2126f4257300c7",
+      "kind": "own-words",
+      "url": "https://horsford.house.gov/media/press-releases/congressman-horsford-issues-statement-mark-one-year-january-6-insurrection",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "For weeks before the Capitol was attacked, Donald Trump and his collaborators spread lies about the 2020 election and tried to undermine faith in the election results.",
+      "note": "His own House press release on the first anniversary of Jan 6.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1868,6 +1908,23 @@
       "found": 8,
       "at": "2026-12-22T23:30:19.493Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Steven Horsford \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Steven Horsford January 6 2021 electoral votes statement objection",
+        "search: Steven Horsford \"2020 election\" interview OR debate",
+        "opened: https://horsford.house.gov/media/press-releases/congressman-steven-horsford-s-statement-on-congressional-certification-of-the-2020-election",
+        "opened: https://horsford.house.gov/media/press-releases/congressman-horsford-issues-statement-mark-one-year-january-6-insurrection"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.241Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

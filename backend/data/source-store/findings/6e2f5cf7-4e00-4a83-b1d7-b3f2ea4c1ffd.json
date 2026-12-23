@@ -1389,6 +1389,48 @@
         "fetched_at": "2026-12-22T23:30:19.475Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8fa5d115d4cabc7927cd8f91f74c685e7be70f4570887c3751c41f198179a369",
+      "kind": "own-words",
+      "url": "https://mfume.house.gov/media/press-releases/congressman-mfume-questions-epa-administrator-on-letter-supporting-community-efforts-to-curb-coal-pollution-in-curtis-bay-and-other-south-baltimore-communities",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "passage": "There is no dispute that large sums of coal dust flies from uncovered railroad cars and the coal dust comes to rest in our waterways, as well as on cars and in the lungs of human beings. My constituents, who live next to and around the Curtis Bay terminal, live with this contamination and struggle to breathe clean air. The Curtis Bay neighborhood suffers from high levels of coal dust pollution transported through their community. We cannot idly sit by and let this grave case of environmental injustice continue unabated,",
+      "note": "Quote in his official press release, about coal dust from rail cars carrying coal to the Curtis Bay export terminal. It is about covering coal cars, not about mining or drilling. Saved only because nothing closer was found.",
+      "subjects": [
+        "coal export terminal pollution",
+        "coal dust from rail cars",
+        "not about drilling or mining itself"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:44:04.201Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "389079f58280d523508a579a52a27bcc0dc8e139b6f16d85f7d7497c0391e910",
+      "kind": "own-words",
+      "url": "https://mfume.house.gov/media/press-releases/congressman-kweisi-mfumes-statement-anniversary-insurrection-us-capitol",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "Capitol Home Media Press Releases January 6, 2022 Press ReleaseWASHINGTON– Congressman Kweisi Mfume (MD-07) issued the following statement on the one year anniversary of the January 6 insurrection:\"One year ago our country's most significant symbol of democracy was desecrated by a violent and manic mob that was inspired Donald Trump.",
+      "note": "Mfume's own one-year-anniversary statement (text as the page has it). About the Capitol attack; it does NOT say who won or whether the election was fair. Weak lead only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.227Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1422,6 +1464,57 @@
       "found": 3,
       "at": "2026-12-22T23:30:19.475Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill",
+        "more or faster drilling",
+        "opening closed land or waters",
+        "coal transport and export terminal pollution",
+        "moving to clean energy",
+        "energy prices"
+      ],
+      "places": [
+        "On the Record (0 meetings; the script found no appearances)",
+        "search 1 \"Kweisi Mfume\" oil gas drilling: only hearing transcripts and a third-party votes summary; no statement of his on drilling",
+        "search 2 \"Kweisi Mfume\" offshore drilling OR public lands leasing: nothing naming him; other members' releases only",
+        "search 3 \"Kweisi Mfume\" fracking OR coal mining: nothing on fracking or mining; found his 2024 coal-dust release (coal rail transport at the Curtis Bay terminal)",
+        "search 4 \"Kweisi Mfume\" energy issues: his energy issue page, a 2026 data-center electricity cost bill and utility rate letters; nothing on drilling or mining",
+        "search 5 \"Kweisi Mfume\" statement drilling permits OR lease sale OR Arctic refuge: nothing naming him",
+        "search 6 official site query on drilling oil gas energy: the site operator returned unrelated pages; read his official energy issue page directly instead (https://mfume.house.gov/issues/energy): only grant and funding releases, nothing on drilling or mining",
+        "official site press release on coal dust (https://mfume.house.gov/media/press-releases/congressman-mfume-questions-epa-administrator-on-letter-supporting-community-efforts-to-curb-coal-pollution-in-curtis-bay-and-other-south-baltimore-communities): read",
+        "official site press release on Power for the People Act (https://mfume.house.gov/media/press-releases/reps-mfume-tonko-introduce-power-for-the-people-act-to-shield-consumers-from-rising-energy-costs): read; about data center electricity costs, not drilling",
+        "ontheissues.org energy page: lead only; shows renewable-energy votes and a survey answer, nothing on drilling",
+        "Ballotpedia: fetched, no usable text on the subject",
+        "one more news search on fossil fuel / oil and gas / drill statements: an older offshore-leasing letter surfaced from before he returned to Congress, so it is not his and was not saved",
+        "congress.gov bill pages: not opened; the votes and cosponsorships already on file were not collected again",
+        "He is a sitting member of the House from Maryland, so in scope"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:44:04.201Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kweisi Mfume \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kweisi Mfume January 6 2021 electoral votes statement objection",
+        "search: Kweisi Mfume \"2020 election\" interview OR debate",
+        "opened: https://mfume.house.gov/media/press-releases/congressman-kweisi-mfumes-statement-anniversary-insurrection-us-capitol",
+        "opened: https://mfume.house.gov/media/press-releases/rep-mfume-releases-statement-ahead-his-vote-invoke-25th-amendment",
+        "opened: https://www.wypr.org/show/midday/2021-01-07/the-us-capitol-assault-rep-kweisi-mfume-responds (intro only, no Mfume words)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.227Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

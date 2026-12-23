@@ -537,6 +537,25 @@
       "found": 1,
       "at": "2026-12-23T00:41:33.410Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Vince Fong '2020 election' Biden won OR stolen OR fraud",
+        "search: Vince Fong Congress candidate Biden legitimately elected 2020 asked Trump",
+        "search: Vince Fong assemblyman Trump 2020 election candidate forum",
+        "search: Fong Assembly Leader statement January 6 2021",
+        "search (extended): Vince Fong '2020 election' Boudreaux debate OR interview OR questionnaire",
+        "opened: https://fong.house.gov/media/press-releases/statement-rep-vince-fong-inauguration-president-trump-and-vice-president-vance (no mention of 2020 election)",
+        "opened: https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/ (no Fong quote; says he did not respond)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -755,6 +755,68 @@
         "fetched_at": "2026-12-22T23:30:19.264Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "baf6d3fecd183e57b28328ad92e13ecf8be77ee554c1440f8518926dd456e61d",
+      "kind": "record",
+      "url": "https://sauconsource.com/2021/01/15/which-state-representatives-wanted-pa-s-electoral-votes-rejected/",
+      "date": "2020-12-04",
+      "date_precision": "day",
+      "passage": "4 letter titled “Re: 2020 Election Review,” Rep. Ryan Mackenzie (R-134) and Rep. Craig Staats (R-145), among others, argued that protections against voter fraud included in the 2019 update to Pennsylvania’s Election Code were “undermined” in 2020 by Gov.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Local news site (Saucon Source) reporting that, as a state representative, Mackenzie signed a Dec 4 2020 letter urging Pennsylvania's congressional de",
+      "note": "Local news site (Saucon Source) reporting that, as a state representative, Mackenzie signed a Dec 4 2020 letter urging Pennsylvania's congressional delegation to block the state's electoral votes. The letter itself was not opened; this is a news description of a signed act. His later own words were not found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7744d7f2340eb69344ae550b2005563fb44ace3b6976d1a0af37b0f2dc63c6f3",
+      "kind": "own-words",
+      "url": "https://armchairlehighvalley.substack.com/p/ryan-mackenzie-touts-his-conservative",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "passage": "Joe Biden won the election.",
+      "note": "Mackenzie's answer, quoted by Armchair Lehigh Valley (Substack, Katherine Reinhard), when asked whether Biden won and why he signed the amicus brief in Texas v. Pennsylvania. Per the page he also said state officials changed election rules mid-process and that this did not mean party should be silent on the issue. He did not say whether problems changed who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bd3a05b84945d06385623dfedfb3d40595912f489e2596ffb8a15b865fb3c10f",
+      "kind": "own-words",
+      "url": "https://armchairlehighvalley.substack.com/p/ryan-mackenzie-touts-his-conservative",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "passage": "“What I saw in the 2020 election was that Gov. Tom Wolf and the Democrat and liberal, very liberal, state Supreme Court changed the rules of the election in the middle of that process …,” he said.“I threw the challenge flag. Ultimately, it went to court and it was not accepted. So the judges – or the referees in the analogy – did not agree with our challenge on the field. And the game ended. Joe Biden won the election. But that doesn't mean that we have to be silent on this issue.”",
+      "note": "More of the same source: Mackenzie's answer, quoted by Armchair Lehigh Valley (Substack, Katherine Reinhard), when asked whether Biden won and why he signed the amicus brief in Texas v. Pennsylvania. Per the page he also said state officials changed election rules mid-process and that this did not mean party should be silent on the issue. He did not say whether problems changed who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.070Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -842,6 +904,44 @@
       ],
       "found": 2,
       "at": "2026-12-22T23:30:19.264Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ryan Mackenzie 2020 election Biden won OR stolen OR fraud",
+        "search: Ryan Mackenzie Pennsylvania congressman 2020 election Biden legitimate interview debate",
+        "search: Mackenzie Lehigh Valley Biden 2020 election legitimately won asked congressional candidate 2024",
+        "opened: https://sauconsource.com/2021/01/15/which-state-representatives-wanted-pa-s-electoral-votes-rejected/",
+        "opened: https://www.lehighvalleypublicmedia.org/elections/2021-12-27/gop-lawmakers-arent-giving-up-claims-over-2020-election-results (did not mention him)",
+        "search: Ryan Mackenzie 2024 candidate 2020 election Biden won legitimately",
+        "opened: https://armchairlehighvalley.substack.com/p/ryan-mackenzie-touts-his-conservative"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.258Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Ryan Mackenzie 2020 election Biden won OR stolen OR fraud",
+        "search: Ryan Mackenzie Pennsylvania congressman 2020 election Biden legitimate interview debate",
+        "search: Mackenzie Lehigh Valley Biden 2020 election legitimately won asked congressional candidate 2024",
+        "opened: https://sauconsource.com/2021/01/15/which-state-representatives-wanted-pa-s-electoral-votes-rejected/",
+        "opened: https://www.lehighvalleypublicmedia.org/elections/2021-12-27/gop-lawmakers-arent-giving-up-claims-over-2020-election-results (did not mention him)",
+        "search: Ryan Mackenzie 2024 candidate 2020 election Biden won legitimately",
+        "opened: https://armchairlehighvalley.substack.com/p/ryan-mackenzie-touts-his-conservative"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.070Z",
       "by": "source-collector"
     }
   ]

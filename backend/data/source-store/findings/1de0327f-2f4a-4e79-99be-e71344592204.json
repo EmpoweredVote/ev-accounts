@@ -55,6 +55,53 @@
       "found": 0,
       "at": "2026-12-22T19:23:55.071Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking and coal mining",
+        "drilling permits and lease sales",
+        "Arctic refuge",
+        "energy exports and pipelines (lead only)"
+      ],
+      "places": [
+        "On the Record (0 meetings; no appearances found)",
+        "Search 1 (name + oil gas drilling): nothing on the subject; no result mentioned him",
+        "Search 2 (name + offshore drilling OR public lands leasing): nothing on the subject; only Interior leasing pages that do not name him",
+        "Search 3 (name + fracking OR coal mining): nothing on the subject",
+        "Search 4 (name + energy issues): nothing on drilling; only a Senate record of his 2025 confirmation as Trade Representative",
+        "Search 5 (name + drilling permits OR lease sale OR Arctic refuge): nothing on the subject; only coverage of Arctic refuge lease sales that does not name him",
+        "Search 6 (ustr.gov drilling oil gas energy): letters from members of Congress addressed to him about energy exports and tariffs (their words, not his); no USTR page on drilling or mining",
+        "https://ustr.gov/about-us/biographies-key-officials (his official biography, read: confirmed Trade Representative Feb 27 2025; trade office, no drilling or mining role)",
+        "blocked: https://mexicobusiness.news/energy/news/ustr-nominee-concerned-over-mexicos-energy-policy (502 error; hearing remark on Mexico's state-owned energy firms, about trade, not drilling)",
+        "https://www.cortezmasto.senate.gov/wp-content/uploads/2026/04/Letter-to-Greer-re-Oil-and-Gas.pdf (a senator's letter to him, not his words; not saved)",
+        "Congress bill pages: he is not a legislator, so no sponsorships or votes",
+        "Ballotpedia and campaign site: not applicable, he is an appointed official not on a ballot"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:38:42.619Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Jamieson Greer\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Jamieson Greer\" January 6 2021 electoral votes statement objection",
+        "search: \"Jamieson Greer\" \"2020 election\" interview OR hearing Biden",
+        "search: Jamieson Greer confirmation hearing Senate Finance 2025 asked Biden won 2020 election",
+        "search: Jamieson Greer Lighthizer chief of staff 2020 election (extended)",
+        "no page opened: no result named Greer in connection with the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

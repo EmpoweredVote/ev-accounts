@@ -1952,6 +1952,66 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "201e2fb673c0bfdf1330a6ffca5b1727c458f62ed7366205afd9e4c5f113c7de",
+      "kind": "own-words",
+      "url": "https://larson.house.gov/media-center/press-releases/larson-trump-demonstrates-hes-unfit-finish-14-remaining-days",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We remain firm to finish our Constitutional Duty to certify the electoral college results and the Presidency of Joe Biden.",
+      "note": "Larson House press release, Jan 6 2021; says Congress would finish certifying these results, and that Trump 'still claims he won the election in a landslide' 'without any evidence found by any state'. Fragments only; page excerpt limit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4634cffa5326ea9a42c068eae41c6a4b27b881e55ec1d4577cb09a00b47ae9e2",
+      "kind": "own-words",
+      "url": "https://larson.house.gov/media-center/press-releases/larson-statement-one-year-anniversary-january-6th-insurrection-united",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "\"It is startling to think 71% of Republicans believe the Big Lie that our 2020 election was ‘stolen.'\"",
+      "note": "Larson House press release, Jan 6 2022, calling the stolen-election claim the Big Lie.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "64173f44a01318c5fca639312e95c88c8cc8b7e544b42c9112b7d243f3d65d09",
+      "kind": "own-words",
+      "url": "https://larson.house.gov/media-center/press-releases/larson-votes-protect-free-and-fair-elections",
+      "date": "2022-09-21",
+      "date_precision": "day",
+      "passage": "As the Big Lie regarding the 2020 election continues, this legislation could not be timelier, and I am proud to support it today.",
+      "note": "Larson's own press release on his House site, 21 Sep 2022, on voting for the Presidential Election Reform Act. He calls claims about the 2020 election a 'Big Lie'. The part of the release I could copy does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.215Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1985,6 +2045,24 @@
       "found": 6,
       "at": "2026-12-22T23:30:19.724Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John B. Larson \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://larson.house.gov/media-center/press-releases/larson-trump-demonstrates-hes-unfit-finish-14-remaining-days",
+        "opened: https://larson.house.gov/media-center/press-releases/larson-statement-one-year-anniversary-january-6th-insurrection-united",
+        "opened: https://www.ctpublic.org/news/2025-01-06/jan-6-riot-attack-trump-congress-ct-delegation-house-senate (paraphrase only, not used)",
+        "search: John Larson 2020 election free and fair Biden won",
+        "opened: https://larson.house.gov/media-center/press-releases/larson-votes-protect-free-and-fair-elections"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

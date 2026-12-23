@@ -918,6 +918,121 @@
         "fetched_at": "2026-12-23T00:41:25.815Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5363370fa02bc3bf13c9fbdfa80c7f9136be4d4a4547f2e1c77efaa175f00136",
+      "kind": "own-words",
+      "url": "https://transcripts.cnn.com/show/ctmo/date/2024-06-18/segment/04",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "And I think that - I think that Trump was robbed.",
+      "note": "McGuire on CNN This Morning (CNN transcript), a 2024 interview as a candidate. He also said \"I would say changing the rules in the middle of the game is cheating.\" The page's snippet did not show the question, so the quote is read as about 2020. Check this against the full transcript before use.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.634Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "13fa79477b66a29af61cb3ab049d194e20118fb486781f341c66f3e3ceccafe4",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/2024/10/18/mcguire-and-witt-offer-contrasting-views-in-first-and-likely-only-5th-district-debate/",
+      "date": "2024-10-18",
+      "date_precision": "day",
+      "passage": "But, he said, “there is nothing wrong with challenging irregularities until you’re satisfied.”",
+      "note": "McGuire at the October 17, 2024 debate, as quoted by Cardinal News. The same article says he would accept results \"if it's fair\" (reporter's paraphrase). It is a conditional answer, not a statement of who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.634Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e438e922ffb15df9422789e2cf0948e289abfa3ec69ea8f9cbb836ae57b49498",
+      "kind": "own-words",
+      "url": "https://transcripts.cnn.com/show/ctmo/date/2024-06-18/segment/04",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "passage": "you acknowledge the election was not stolen, right? MCGUIRE: I would say it was - I would say changing the rules in the middle of the game is cheating. And I think that - I think that Trump was robbed.",
+      "note": "The interviewer (Raju) asks the question; the answer is his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:40:53.634Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54c0486227d95a87e49142d67ff4f6eb0a94ecec0408e4164343d2bce45a06f3",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "yea",
+      "motion": "VOTE: Passage (51-Y 45-N)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "VA House, VOTE: Passage (51-Y 45-N), 2023-01-26: yea (tally 51–45); census gate: none.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
+    },
+    {
+      "id": "34ccf91c8472b7dd8753ba913315b8f8bf1066a7c152a2a58ad61899819fc8eb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?231+sum+HB1379",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-1379-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of VA-HB-1379-2023 (introduced 2022-11-04, sponsor list on file, which does not name a lead sponsor): HB 1379 (2023 Virginia Regular Session): Public elementary and secondary school libraries; catalog of printed and audiovisual materials, etc.",
+      "subjects": [
+        "parent may refuse a school library book for their own child only"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Engrossed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:48.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/VA-HB1379-2023",
+          "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
+        }
+      }
     }
   ],
   "searches": [
@@ -972,6 +1087,42 @@
       ],
       "found": 3,
       "at": "2026-12-23T00:41:25.815Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John McGuire \"2020 election\" Biden won OR stolen OR fraud Virginia",
+        "search: John McGuire \"2020 election\" interview OR debate Virginia senator",
+        "opened: https://transcripts.cnn.com/show/ctmo/date/2024-06-18/segment/04",
+        "opened: https://cardinalnews.org/2024/10/18/mcguire-and-witt-offer-contrasting-views-in-first-and-likely-only-5th-district-debate/",
+        "blocked: https://virginiamercury.com/2024/10/17/witt-and-mcguire-square-off-in-sole-5th-district-debate/",
+        "no January 6 2021 statement of his found"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.265Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John McGuire \"2020 election\" Biden won OR stolen OR fraud Virginia",
+        "search: John McGuire \"2020 election\" interview OR debate Virginia senator",
+        "opened: https://transcripts.cnn.com/show/ctmo/date/2024-06-18/segment/04",
+        "opened: https://cardinalnews.org/2024/10/18/mcguire-and-witt-offer-contrasting-views-in-first-and-likely-only-5th-district-debate/",
+        "blocked: https://virginiamercury.com/2024/10/17/witt-and-mcguire-square-off-in-sole-5th-district-debate/",
+        "no January 6 2021 statement of his found"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:40:53.634Z",
       "by": "source-collector"
     }
   ]

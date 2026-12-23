@@ -2510,6 +2510,46 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "e38628d74d45371ea2dc48f290304b28703255a70d3541951a60f49d0d16c831",
+      "kind": "own-words",
+      "url": "https://scottpeters.house.gov/in-the-news/rep-scott-peters-on-us-capitol-riot-the-presidency-is-not-a-job-for-a-feckless-reality-tv-narcissist",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "As a result of all of these votes and this process, Joe Biden has won the election.",
+      "note": "Peters's own San Diego Union-Tribune op-ed, posted on his House site, written around Jan 5-6 2021. He says Biden won, and gives the reason: millions voted and local registrars counted the votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "53c1862209e5abe89b8b34dfa507ae2994976ab99822e448208fdc86b774b897",
+      "kind": "own-words",
+      "url": "https://scottpeters.house.gov/in-the-news/rep-scott-peters-on-us-capitol-riot-the-presidency-is-not-a-job-for-a-feckless-reality-tv-narcissist",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "Yet still, the president and too many of his allies claim fraud, without evidence and without shame, and with disregard for the grave consequences their claims have brought to bear.",
+      "note": "Same op-ed. Peters says fraud claims have no evidence. Quote is the first part of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2542,6 +2582,24 @@
       "found": 6,
       "at": "2026-12-22T23:30:19.274Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Peters 2020 election Biden won OR stolen OR fraud",
+        "search: Scott Peters January 6 2021 electoral votes statement objection",
+        "opened: https://scottpeters.com/in-the-news/congressman-scott-peters-statement-on-the-2020-election/ (no usable words returned)",
+        "opened: https://scottpeters.house.gov/in-the-news/rep-scott-peters-on-us-capitol-riot-the-presidency-is-not-a-job-for-a-feckless-reality-tv-narcissist",
+        "blocked (HTTP 404): https://scottpeters.com/in-the-news/https-www-sandiegouniontribune-com-2024-11-15-opinion-my-side-lost-the-national-election-but-i-still-trust-the-results-heres-why/",
+        "note: required search (3) interview OR debate not run for this person"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

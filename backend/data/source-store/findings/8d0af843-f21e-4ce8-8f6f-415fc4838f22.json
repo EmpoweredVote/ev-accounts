@@ -1411,6 +1411,113 @@
         "fetched_at": "2026-10-31T20:35:13.868Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "577320df659019a61ffeb3dd25a29345b752e41e7ab3f38b9803c3a07aefa35a",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/senate/12",
+      "date": "2023-02-28",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-12-2023",
+      "act": "yea",
+      "motion": "Third reading",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "IN Senate, Third reading, 2023-02-28: yea (tally 37–12); census gate: none.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (committee version 02.COMS, the one voted on); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:59.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/d8850273909f0ce417a0b583143a358ab96410e4.txt",
+          "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
+        }
+      }
+    },
+    {
+      "id": "ec5e6126a3e0d39d33b7383c79e6c2cae481e492bf0dc56b76958b74a4669769",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2021/bills/senate/288",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-288-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2021-01-11, sponsor list on file",
+      "note": "co sponsor of IN-SB-288-2021 (introduced 2021-01-11, sponsor list on file): SB 288 (2021 Indiana Regular Session): Material harmful to minors.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:37:12.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/f681831d09888b32b3f246ef2eca7528073cf292.txt",
+          "sha256": "8f48cd81c613ab0dcc4dbbdb3e5cf67b2d424de88cfc1bc83ce4844aab371369"
+        }
+      }
+    },
+    {
+      "id": "1102762038d94b879812bba50c2f1db19684386f87b053fc9689fa2a935843e8",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2023/bills/senate/12",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-12-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-09, sponsor list on file",
+      "note": "co sponsor of IN-SB-12-2023 (introduced 2023-01-09, sponsor list on file): SB 12 (2023 Indiana Regular Session): Material harmful to minors.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (committee version 02.COMS, the one voted on); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:57:59.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/d8850273909f0ce417a0b583143a358ab96410e4.txt",
+          "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
+        }
+      }
+    },
+    {
+      "id": "1f6b62a95115fd7f5d4d07c1de86815b348525f122eb79446ff05805cb04085b",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2022/bills/senate/17",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "IN-SB-17-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2022-01-04, sponsor list on file",
+      "note": "co sponsor of IN-SB-17-2022 (introduced 2022-01-04, sponsor list on file): SB 17 (2022 Indiana Regular Session): Material harmful to minors.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:37:12.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw2/in/e6687a6b15260db8a2c5aa07e34429250fe3cdc3.txt",
+          "sha256": "75a26bc4849ab457a7183b26e17f11e0aa75bd0f8605ca21aef0a71ccf9571c3"
+        }
+      }
     }
   ],
   "searches": [

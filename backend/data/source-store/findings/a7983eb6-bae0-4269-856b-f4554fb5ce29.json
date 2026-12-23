@@ -703,6 +703,46 @@
         "fetched_at": "2026-12-22T23:30:19.731Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5a65b610c4b139d239cfa803c9823ab19a6811aa3bbf7b19987c55e259729325",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/",
+      "date": "2024-06-10",
+      "date_precision": "day",
+      "passage": "“I don’t think it’s the job of Congress to overturn what a state says their vote totals are.”[READ: Here’s Celeste Maloy and Utah GOP primary challenger Colby Jenkins views on wars in Ukraine and Israel]That stance echoes statements she made in an interview with The Salt Lake Tribune during last year’s special election.",
+      "note": "Said at a June 10, 2024 debate, reported by the Salt Lake Tribune. She said she would not challenge state-certified results. The same article reports that in a 2023 Tribune interview, asked who won in 2020, she answered 'Joe Biden' (reporter's account of her answer). Date is the article date.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f3c9827e7ac8ae1fa83414d69eb8c590600313f0527e52e49c9c2a3f5e3cbfb6",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/",
+      "date": "2024-06-10",
+      "date_precision": "day",
+      "passage": "Burgess Owens in voting not to certify the results.“States certify their own elections,” Maloy said Monday, affirming that she would not challenge election results.",
+      "note": "Her words at the same debate, as quoted by the Salt Lake Tribune, tied to her saying she would not challenge election results.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -762,6 +802,25 @@
       "found": 3,
       "at": "2026-12-22T23:30:19.731Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Celeste Maloy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Celeste Maloy January 6 2021 electoral votes statement objection (she was not in Congress then; nothing found)",
+        "search: Celeste Maloy \"2020 election\" interview OR debate",
+        "search: Celeste Maloy 2020 election Biden legitimately/won/certify",
+        "search (extended): Celeste Maloy says Biden won 2020 election OR Trump won OR stolen",
+        "opened: https://www.ksl.com/article/50766214/celeste-maloy-kathleen-riebe-square-off-on-debate-stage-ahead-of-2nd-district-election (paraphrase only, no direct quote on winner)",
+        "opened: https://www.sltrib.com/news/politics/2024/06/10/this-utah-gop-congressional/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "politician_id": "33b02734-5916-415b-a018-952a5423ce44",
+  "findings": [
+    {
+      "id": "87a2b0135ea7215884b3b95525839933b1b61ac91d647a1d56f234096b6c2995",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/13VseX7-AeDOQmTBRUReZJ7idJ-HsTAeqnDxMmYE-y30/export?format=txt",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "“Please stop responding and reacting to political dog whistles,” she continued. “Books and bathrooms are not what you should fear most. Lack of educators will create challenges we cannot afford.”",
+      "note": "Comment to the board about books (undated in the guide). Source type: voter guide. Date is the guide period, not the comment date.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:45.550Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/guide24.txt",
+          "sha256": "fa6ca237b4fa7bd0f7d8111ea1341e0d913c71b95c79d13c0fae6f629d383a8e"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://docs.google.com/document/d/13VseX7-AeDOQmTBRUReZJ7idJ-HsTAeqnDxMmYE-y30/export?format=txt",
+        "search: Frisco ISD trustees 2025 2026 library books vote SB 13",
+        "search: Frisco ISD 2025 candidates Q&A library books",
+        "search: Frisco ISD vote library books reconsideration trustees 2024 2025"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

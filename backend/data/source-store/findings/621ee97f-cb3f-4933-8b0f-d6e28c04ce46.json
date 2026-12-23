@@ -79,6 +79,34 @@
       "found": 0,
       "at": "2026-11-24T16:21:23.777Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new leases and permits",
+        "mining dust and air quality",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Liz Oates\" oil gas drilling: nothing on the subject (results about other people)",
+        "search 2 \"Liz Oates\" offshore drilling OR oil and gas leasing Utah: nothing on the subject (federal lease-sale pages, none name her)",
+        "search 3 \"Liz Oates\" fracking OR coal mining: nothing on the subject",
+        "search 4 \"Liz Oates\" energy issues: found a news candidate questionnaire story and the campaign site; neither addresses oil, gas or coal production",
+        "search 5 \"Liz Oates\" fossil fuels OR natural gas OR coal mine statement Utah: nothing on the subject",
+        "search 6 site search of the campaign site for drilling oil gas energy: no indexed hits; campaign site home page read directly (https://www.lizforutah.com/), it covers air, water, Great Salt Lake and a data center, nothing on drilling or mining for fossil fuels",
+        "https://www.sltrib.com/news/politics/2026/10/12/anthony-loubet-faces-liz-oates/ read: candidate for Utah House District 27; answers do not address oil, gas, coal or drilling",
+        "https://www.ballotready.org/people/liz-oates read: candidate for Utah House District 27 on the Nov 3, 2026 ballot; nothing on the subject",
+        "blocked: https://ballotpedia.org/Liz_Oates (empty page)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:49:28.998Z",
+      "by": "source-collector"
     }
   ]
 }

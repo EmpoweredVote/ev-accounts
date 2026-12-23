@@ -666,6 +666,53 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "447686c25871a71d07ab64d9441ba815f5d54dd351c873731ccaf14a6af5ed68",
+      "kind": "own-words",
+      "url": "https://martyforus.com/issues/",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Protecting our environment is not just about preserving nature—it’s about securing a sustainable future. I will work to combat climate change, protect our natural resources, and promote clean energy solutions that benefit both our environment and our economy.",
+      "note": "Environment and Climate section of his campaign issues page. Mentions clean energy and climate change; says nothing about drilling or mining for oil, gas or coal. Saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "climate change"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:52:17.634Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e0863d252e5b819b645306d15c1f9cfeaf6c539490de1cf9122dc9eb6399e8ef",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB236",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "VA-HB-236-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2026-01-08, sponsor list on file",
+      "note": "co sponsor of VA-HB-236-2026 (introduced 2026-01-08, sponsor list on file): HB 236 (2026 Virginia Regular Session): Local, regional, and school library material; establishment of model policies.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/VA-HB-236-2026.txt",
+          "sha256": "8b14a323f6548b720d0e6ccdcc2acd9eea31f3dd99ad7f1062475aa40ddb9947"
+        }
+      }
     }
   ],
   "searches": [
@@ -691,6 +738,35 @@
       "found": 0,
       "at": "2026-10-28T16:26:03.104Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "climate change",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): returned only unrelated people with the same name; nothing on the subject",
+        "search 2 (offshore drilling / oil and gas leasing, Virginia): nothing naming him; general Virginia offshore background only",
+        "search 3 (fracking / coal mining): nothing naming him",
+        "search 4 (energy issues): confirmed he is the sitting House of Delegates member for District 29 and won the Nov 2025 general election; campaign issue-page wording on clean energy found",
+        "search 5 (fossil fuels / natural gas statement): nothing naming him",
+        "search 6 (site search of his campaign site for drilling, oil, gas, energy): search engine returned no pages from the site; read the campaign home page and issues page directly, no drilling or mining content",
+        "campaign site https://martyforus.com/issues/ (read; Environment & Climate section only)",
+        "official House member page https://house.vga.virginia.gov/members/H0374 (returned only script code, no readable text)",
+        "Ballotpedia https://ballotpedia.org/Marty_Martinez_(Virginia) (fetch returned an empty page; status taken from search result)",
+        "ivoterguide candidate page (a stated view on environmental rules left unanswered; nothing on drilling)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:52:17.634Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -21,6 +21,71 @@
         "fetched_at": "2026-10-30T15:01:44.691Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f9e46360dc6fa14a27601a005460fb3de065545549785fd51e7b5de48a9d3895",
+      "kind": "own-words",
+      "url": "https://home.treasury.gov/news/press-releases/sb0532",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "passage": "This Administration has opened hundreds of millions of acres to oil and gas production. We’ve approved 6,000 new drilling permits. Withdrawn from restrictive global agreements. And slashed trillions in regulatory costs.",
+      "note": "In remarks to the Petroleum Club of Houston, he describes the administration's opening of acreage and drilling permit approvals as accomplishments.",
+      "subjects": [
+        "opening public land to drilling",
+        "faster drilling permits",
+        "looser drilling rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:57.943Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5bc9a36846c4ece36584bf6532b4b94c1e85d081dee3f62b710f09bfa056df71",
+      "kind": "own-words",
+      "url": "https://home.treasury.gov/news/press-releases/sb0532",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "passage": "And we expect natural gas production to continue reaching record highs this year and next as President Trump delivers on his promise to “Drill, baby, drill!”—and now “Build, baby, build!” by reducing the federal approval timeline for new energy and construction projects from years to months.",
+      "note": "Same Houston speech: he backs the President's drilling promise and shorter federal approval times for energy projects.",
+      "subjects": [
+        "calls to drill more",
+        "faster drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:57.943Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b038950e441c9c240f964382b42610c2fd5306792957f17be5f77f94af0cd2e0",
+      "kind": "own-words",
+      "url": "https://home.treasury.gov/news/press-releases/sb0532",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "passage": "Of course, both states were endowed with a bounty of energy resources. But one chose to develop those resources while the other chose to restrict them. If California is a lesson in the costs of constraint, then Texas is a reminder that prosperity follows production.",
+      "note": "Same speech: he contrasts California's restrictions on oil production, including its phase-out, with Texas developing its resources.",
+      "subjects": [
+        "against phasing out oil production",
+        "calls to drill more",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:39:57.943Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -78,6 +143,52 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.720Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "more drilling",
+        "faster drilling permits",
+        "opening public land to drilling",
+        "energy dominance",
+        "all of the above energy",
+        "oil and gas production targets"
+      ],
+      "places": [
+        "Confirmed in office: Secretary of the Treasury, per the Treasury page https://home.treasury.gov/news/press-releases/sb0532 (federal appointee, no ballot status needed)",
+        "On the Record: 0 appearances",
+        "search 1 oil gas drilling: returned the Treasury Houston speech (read), coverage of it, and a 2025 story on fossil fuels for developing nations",
+        "search 2 offshore drilling or public lands leasing: returned mostly Interior Department leasing releases; the only Bessent item was the Houston speech",
+        "search 3 fracking or coal mining: nothing by him on fracking or coal mining; coverage was of the administration generally",
+        "search 4 energy issues: returned the Houston speech, news items on power costs, oil prices and clean energy tax credits; no issue page",
+        "search 5 statement on drilling permits, lease sale or Arctic refuge: nothing by him; results were about the refuge sale generally",
+        "search 6 Treasury site only: returned the Houston speech and an accomplishments page; speech read in full on the official site",
+        "Official site: https://home.treasury.gov/news/press-releases/sb0532 read",
+        "not reviewed: https://benzinga.com/markets/equities/25/04/44971113/scott-bessent-backs-fossil-fuels-for-developing-nations-treasury-secretary-slams-renewables-only (page returned no article text)",
+        "Newsquawk page on the 3-3-3 energy target: only a headline summary, not his own words, not saved",
+        "Congress.gov and Ballotpedia: not searched separately; he is an executive official with no sponsorships or votes"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:39:57.943Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Scott Bessent \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Scott Bessent asked who won 2020 election Biden confirmation hearing",
+        "search: Scott Bessent \"2020 election\" interview OR debate",
+        "search: Scott Bessent January 6 2021 electoral votes statement objection",
+        "no page opened: no result carried his words on the 2020 result"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

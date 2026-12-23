@@ -1081,6 +1081,32 @@
         "fetched_at": "2026-11-11T04:10:20.886Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cae9c0187ef62bca1bab268abb1b3b16d6b5ac78ae7712ef428d526ee55bcb4b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80803?SessionId=128",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-SB-1287-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-30, sponsor list on file",
+      "note": "co sponsor of AZ-SB-1287-2024 (introduced 2024-01-30, sponsor list on file): SB 1287 (2024 Arizona Regular Session): sexually explicit materials; government; prohibition.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:52.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/AZ-SB1287-2024",
+          "sha256": "a2e6d725e90e16dc454674a6220986d9eed272d702a010c799a9a956c7d53c39"
+        }
+      }
     }
   ],
   "searches": [

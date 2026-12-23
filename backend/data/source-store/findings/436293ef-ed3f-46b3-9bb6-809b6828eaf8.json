@@ -849,6 +849,139 @@
           "sha256": "5d07342f8e8e5ba7bc51e9017cbfb71daec8523a0f6e209a6927a5b704ab23ab"
         }
       }
+    },
+    {
+      "id": "3e42f1baf7a54610261cae8df99773178e9a68899b9673856578b1968ed2b8dd",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb5.html",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-5-2023",
+      "act": "yea",
+      "motion": "Third Reading RCS# 275",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "KY House, Third Reading RCS# 275, 2023-03-15: yea (tally 80–18); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Chaptered); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/KY-SB5-2023",
+          "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
+        }
+      }
+    },
+    {
+      "id": "c0229e2e2cbe3693da53492e6c586867011355be8b715a438f818cae212dfd34",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb653.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-653-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-02-18, sponsor list on file",
+      "note": "prime sponsor of KY-HB-653-2025 (introduced 2025-02-18, sponsor list on file): HB 653 (2025 Kentucky Regular Session): AN ACT relating to education and declaring an emergency.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:15.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/KY-HB653-2025",
+          "sha256": "6e7e212c22a14085bb0dd0725b99786f8656e2095771a37fcd852392b681599c"
+        }
+      }
+    },
+    {
+      "id": "2ff08fc357d283a01a1dc906bd15af8b20b0a81d0266b67faf5899979a1be929",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb207.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-207-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-10, sponsor list on file",
+      "note": "prime sponsor of KY-HB-207-2025 (introduced 2025-01-10, sponsor list on file): HB 207 (2025 Kentucky Regular Session): AN ACT relating to materials, programs, or events alleged to be harmful to minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:13.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/KY-HB207-2025",
+          "sha256": "29f591860ccf04d045a6f1ec59cb8f48487d28224839170454047755f4875c53"
+        }
+      }
+    },
+    {
+      "id": "21e3aef24a89c9b4cc5d5878dfb558ac949580edaec7e50cf9a3bd6066745ce5",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb862.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-862-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-03-03, sponsor list on file",
+      "note": "prime sponsor of KY-HB-862-2026 (introduced 2026-03-03, sponsor list on file): HB 862 (2026 Kentucky Regular Session): AN ACT relating to materials, programs, or events alleged to be harmful to minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:17.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/KY-HB862-2026",
+          "sha256": "7e584a5465a546c1d1ffbb8228d4555a7ee1ed753070d8034b5d4f584f3940d1"
+        }
+      }
+    },
+    {
+      "id": "b8d5c84bbbf4a67642657c2dc6bea024e113eb159fdf5106bbda0b85fe758957",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb191.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-191-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of KY-HB-191-2024 (introduced 2024-01-08, sponsor list on file, which does not name a lead sponsor): HB 191 (2024 Kentucky Regular Session): AN ACT relating to materials, programs, or events alleged to be harmful to minors.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:22.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/KY-HB191-2024",
+          "sha256": "88751ce73efca085facddd47cc8e6f732e15506f5ce0b42e965409ab6b6b6d44"
+        }
+      }
     }
   ],
   "searches": [

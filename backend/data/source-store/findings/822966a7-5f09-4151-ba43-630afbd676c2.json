@@ -2253,6 +2253,26 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "0c05420ee249a81ff7817cc2b5208a73efffcd3d2735f7a6792c6341b6ebd4c1",
+      "kind": "own-words",
+      "url": "https://aguilar.house.gov/?p=181",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "He has worked to illegally overturn the results of the 2020 election and his incitement of domestic terrorists who stormed the Capitol was a seditious, insurrectionist act.",
+      "note": "Aguilar's House office statement calling for the 25th Amendment or impeachment. It says this of Trump; it does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.213Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2311,6 +2331,25 @@
       "found": 6,
       "at": "2026-12-22T23:30:19.566Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pete Aguilar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pete Aguilar January 6 2021 electoral votes statement objection",
+        "search: Pete Aguilar \"2020 election\" interview OR debate",
+        "search: Pete Aguilar Caucus Vice Chair January 6 2021 certify Biden floor remarks",
+        "opened: https://aguilar.house.gov/?p=181",
+        "opened: https://aguilar.house.gov/2021/01/13/following-attack-us-capitol-aguilar-votes-impeach-trump/",
+        "lead only, not opened: KVCR pre-election interview 2020-11-02"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.213Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1499,6 +1499,26 @@
         "fetched_at": "2026-12-22T23:30:19.374Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "3e29c966d62fe65ca63001efba530467429a9f1286e180477782ebdb3183c58e",
+      "kind": "own-words",
+      "url": "https://salinas.house.gov/media/press-releases/rep-andrea-salinas-statement-anniversary-january-6th-attack-capitol",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "Capitol.“Five years ago, Donald Trump incited a violent insurrection to stop the peaceful transition of executive power and falsely declare himself the winner of the 2020 presidential election.",
+      "note": "Salinas's own House press release, Jan 6 2026. Fragment of the opening sentence; she says Donald Trump incited an insurrection to stop the peaceful transition of power and falsely declare himself the winner. Implies Biden won; published by her office.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.256Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1532,6 +1552,24 @@
       "found": 8,
       "at": "2026-12-22T23:30:19.374Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Andrea Salinas\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Andrea Salinas January 6 2021 electoral votes statement",
+        "opened: https://salinas.house.gov/media/press-releases/rep-andrea-salinas-statement-anniversary-january-6th-attack-capitol",
+        "not in Congress in Jan 2021; no 2021 statement found",
+        "search: Andrea Salinas 2020 election Biden won fair secure",
+        "opened: https://salinas.house.gov/media/press-releases/salinas-statement-certification-2024-election (2025-01-06; only refers to an attempt to overturn the results of the 2020 election; does not say who won or whether it was fair, so nothing saved)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.256Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

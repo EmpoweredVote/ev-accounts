@@ -1556,6 +1556,26 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "eda70d7a668ce2c8d51d8e503ec3f9a255d2b2e2f51fc92e484115a0c6183983",
+      "kind": "own-words",
+      "url": "https://crawford.house.gov/media/in-the-news/3-state-delegates-in-dc-accept-vote-of-electors",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "As I have already done, I recognize Vice President Biden as the president-elect,\" Hill said in a written statement.",
+      "note": "Hill's written statement quoted in the Arkansas party-Gazette (reposted on Crawford's House site), after the Electoral College vote. One secondary list claimed Hill objected on Jan. 6; not verified from a primary page, so not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.208Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1590,6 +1610,22 @@
       "found": 2,
       "at": "2026-12-22T23:30:20.077Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: French Hill Arkansas January 6 2021 electoral votes statement objection",
+        "search: French Hill \"2020 election\" Biden won legitimately interview",
+        "search: French Hill Arkansas statement electoral college certification January 2021",
+        "opened: https://crawford.house.gov/media/in-the-news/3-state-delegates-in-dc-accept-vote-of-electors"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.208Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1720,7 +1720,132 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "12846f32c081347fad9d481a986d453dd01ea8d2f2f378610621338b43c1acfd",
+      "kind": "own-words",
+      "url": "https://roy.house.gov/media/press-releases/roy-and-colleagues-joint-statement-effort-overturn-election-results",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "Absent such action, there is not a constitutional role for Congress to change the outcome of any state's vote.The text of the Constitution is clear. States select electors. Congress does not.",
+      "note": "Joint statement with six House colleagues on Roy's house.gov site: Congress counts electors states send and cannot disqualify them; also says the people cannot trust a system that does not guarantee only legal votes. Reason for his vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b5e2f2f13e3aad1787a9925fabfd41bc76fe4cac85d57f7379eb204e81d5f123",
+      "kind": "own-words",
+      "url": "https://roy.house.gov/media/press-releases/rep-roy-objects-seating-members-congress-states-contested-election-results",
+      "date": "2021-01-03",
+      "date_precision": "day",
+      "passage": "If the electors for the office of the president were not in question, neither would be the election certificates of my colleagues present here today.Free, fair, and credible elections are the bedrock of any legitimate, representative government.",
+      "note": "Roy's own house.gov release on objecting to seating House members from six states because colleagues alleged fraud in those states' elections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "22a8da212cdfe30822a95169b68be90d11e47fd0301635d7d9a38839630c2b88",
+      "kind": "own-words",
+      "url": "https://ksat.com/news/texas/2021/01/07/texas-republican-chip-roy-says-he-voted-to-certify-biden-as-president-even-if-it-signs-my-political-death-warrant",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "I can tell you that I was not going to and I will not be voting to reject the electors.",
+      "note": "Roy as quoted by KSAT; also 'The president should never have spun up certain Americans to believe something that simply cannot be'. Does not itself say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b9e0766a9b5c1702ec62459da5a5466331fe2bafcfd4fe79654b1394614f9807",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call: Roy voted Nay on the Arizona objection.",
+      "note": "House Clerk roll call: Roy voted Nay on the Arizona objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b9a1bba219512562b0e22e3244f73a8e01e18c3d48e39e2e785dcdd42c45e826",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call: Roy voted Nay on the Pennsylvania objection.",
+      "note": "House Clerk roll call: Roy voted Nay on the Pennsylvania objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Chip Roy \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Chip Roy January 6 2021 electoral votes statement objection reason",
+        "search: Chip Roy \"2020 election\" interview OR debate",
+        "opened: https://roy.house.gov/media/press-releases/roy-and-colleagues-joint-statement-effort-overturn-election-results",
+        "opened: https://roy.house.gov/media/press-releases/rep-roy-objects-seating-members-congress-states-contested-election-results",
+        "opened: https://ksat.com/news/texas/2021/01/07/texas-republican-chip-roy-says-he-voted-to-certify-biden-as-president-even-if-it-signs-my-political-death-warrant",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

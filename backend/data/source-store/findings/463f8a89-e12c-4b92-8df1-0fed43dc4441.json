@@ -1014,7 +1014,89 @@
           "sha256": "413af80a1714b27f73f46a2a87b00f6661971511ccf370a43a6e0effd186df53"
         }
       }
+    },
+    {
+      "id": "2709cff6ffac69e9eaa878329f4305c17e7c4025ac321c2855495d6035d4ffc4",
+      "kind": "own-words",
+      "url": "https://www.wnycstudios.org/podcasts/bl/segments/call-your-senator-sen-gillibrand-transition-covid-relief",
+      "date": "2020-11-24",
+      "date_precision": "day",
+      "passage": "He's been acting like a child and unwilling to understand, and to actually acknowledge that the election is over and Joe Biden won.",
+      "note": "Gillibrand on the Brian Lehrer Show (WNYC), about Trump. Rush transcript; audio is authoritative.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "030e4efbbcf2ad7c788870b94ec1a2cb479efdc91713cfc6a45a09c269dd065a",
+      "kind": "own-words",
+      "url": "https://www.gillibrand.senate.gov/news/press/release/gillibrand-addresses-violent-insurrection-at-us-capitol",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "The actions of this mob did not change the outcome of that election.",
+      "note": "Gillibrand's Senate office statement on the Capitol attack and certification of electoral votes.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "adce981a1d825129eba32c2be791e1eb0cc427eec4a9de66473764cf5344bc5e",
+      "kind": "own-words",
+      "url": "https://www.gillibrand.senate.gov/news/press/release/gillibrand-statement-on-storming-of-us-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Make no mistake—this disgraceful violence will not stop the inauguration of Joe Biden on January 20.”",
+      "note": "Senator's own press release on January 6, 2021. Only says Biden's inauguration will go ahead; it does not say whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.242Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Kirsten Gillibrand \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.wnycstudios.org/podcasts/bl/segments/call-your-senator-sen-gillibrand-transition-covid-relief",
+        "opened: https://www.gillibrand.senate.gov/news/press/release/gillibrand-addresses-violent-insurrection-at-us-capitol",
+        "opened: https://votesmart.org/public-statement/1493417/cnn-the-lead-with-jake-tapper-transcript-interview-with-senator-kirsten-gillibrand (404, not usable)",
+        "not run: searches 2 and 3; her own January 6 vote not located",
+        "search: Kirsten Gillibrand 2020 election legitimate Biden won statement January 6 anniversary",
+        "search: Gillibrand free and fair 2020 election Biden won Senate floor January 6 2021",
+        "opened: https://www.gillibrand.senate.gov/news/press/release/gillibrand-statement-on-storming-of-us-capitol",
+        "opened: https://www.gillibrand.senate.gov/?p=6424 (a Sept 2020 speech, not relevant)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.242Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

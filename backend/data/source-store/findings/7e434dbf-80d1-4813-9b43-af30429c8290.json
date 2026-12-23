@@ -346,6 +346,106 @@
         "fetched_at": "2026-12-22T23:30:19.556Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d5aea583f806f045331b145c8eb1a67e8bc09861ac4dabda359a7c940e197294",
+      "kind": "own-words",
+      "url": "https://wvmetronews.com/2020/11/11/justice-does-not-recognize-biden-as-president-elect/",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "“As far as acknowledging that the election is over, I do not do that,” Justice said Wednesday’s coronavirus briefing.",
+      "note": "Justice at a Nov 11 2020 state briefing, as quoted by WV MetroNews. Declined to acknowledge Biden as winner then.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6eeb81aefef1bf31be37ac5f874978487369b06494a3c550e1908aad26968e0c",
+      "kind": "own-words",
+      "url": "https://wvmetronews.com/2020/11/11/justice-does-not-recognize-biden-as-president-elect/",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "“When we get to that conclusion, if Joe Biden is truly our elected president, I will support him with all of my soul,” the governor said.",
+      "note": "Same briefing and article; conditional statement about supporting Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "05f3e1901d442ebc5dc1efbb96a2ba252087b2ce1b9a4cc1b90a54d4d2c5bc4a",
+      "kind": "own-words",
+      "url": "https://www.nbcphiladelphia.com/news/business/money-report/wv-gov-jim-justice-acknowledges-biden-presidency-but-says-us-is-not-ready-to-move-away-from-coal-and-gas/2643536",
+      "date": "2020-12-22",
+      "date_precision": "day",
+      "passage": "\"If our new president is President Biden, I'll work just as hard with him, too.\"",
+      "note": "Justice to CNBC, published Dec 22 2020 (republished by NBC10 Philadelphia). Words only refer to Biden as a possible new president; the article also reports him saying on Dec 2 that Biden looks like the next president (reporter's summary).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa33c5ef53206ab1d81b3bcb18a6d1190a41e2c07cb673e6d5ef2e4c3f16b216",
+      "kind": "own-words",
+      "url": "https://wvmetronews.com/2022/05/08/metronews-decision-2022-absolutely-i-stand-by-it-looking-back-on-the-2020-election-fraud-claims/",
+      "date": "2020-11-11",
+      "date_precision": "day",
+      "passage": "(File) “When we get to that conclusion, if Joe Biden is truly our elected president, I will support him with all of my soul.”",
+      "note": "Justice, then governor, at a Nov. 2020 briefing as quoted by WV MetroNews. The page does not date this quote itself; the date is from other reports. Conditional, not a statement that Biden won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e8e4fd59d47fbeeb29ed147568e4eef5df9a38b11b41e5b22c8e814dfbf84525",
+      "kind": "own-words",
+      "url": "https://www.clickondetroit.com/news/politics/2024/05/12/election-deniers-west-virginia-voters-must-pick-from-gop-candidates-who-still-dispute-2020-election/",
+      "date": "2024-05-12",
+      "date_precision": "day",
+      "passage": "Justice, asked during a news briefing this past week whether he thinks Biden won legitimately, took a defiant tone even as he hedged: “What does it matter? I mean, what in the world does it matter?\"",
+      "note": "AP story published May 12, 2024. Justice's reply when asked whether Biden won legitimately; the AP says he \"took a defiant tone even as he hedged\". Counts as a non-answer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.268Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -400,6 +500,30 @@
       "found": 5,
       "at": "2026-12-22T23:30:19.556Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jim Justice \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jim Justice Senate \"2020 election\" interview OR debate Biden legitimately won OR stolen 2024",
+        "opened: https://wvmetronews.com/2022/05/08/metronews-decision-2022-absolutely-i-stand-by-it-looking-back-on-the-2020-election-fraud-claims/",
+        "opened: https://wvmetronews.com/2020/11/11/justice-does-not-recognize-biden-as-president-elect/",
+        "opened: https://www.nbcphiladelphia.com/news/business/money-report/wv-gov-jim-justice-acknowledges-biden-presidency-but-says-us-is-not-ready-to-move-away-from-coal-and-gas/2643536",
+        "blocked: https://www.newsandsentinel.com/news/local-news/2020/12/justice-praises-trump-acknowledges-biden-presidency/ (403)",
+        "not run: January 6 statement search (he was Governor then)",
+        "search: Jim Justice Biden won 2020 election legitimate fraud Senate statement",
+        "search: Jim Justice Senate Biden 2020 election legitimate 2024",
+        "opened: https://www.newsandsentinel.com/news/local-news/2020/12/justice-praises-trump-acknowledges-biden-presidency/ (blocked 403)",
+        "opened: https://www.clickondetroit.com/news/politics/2024/05/12/election-deniers-west-virginia-voters-must-pick-from-gop-candidates-who-still-dispute-2020-election/",
+        "blocked: https://www.newsandsentinel.com/news/local-news/2023/12/doubling-down-west-virginia-secretary-of-state-mac-warner-accuses-cia-of-stealing-2020-election-for-biden (403)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.268Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

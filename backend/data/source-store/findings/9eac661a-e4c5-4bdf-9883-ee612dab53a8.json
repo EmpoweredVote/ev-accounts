@@ -94,6 +94,33 @@
       "found": 0,
       "at": "2026-11-24T16:18:52.454Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "coal mining",
+        "fracking",
+        "new leases and permits",
+        "offshore drilling",
+        "energy policy"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 (name + oil gas drilling): only unrelated operators and a different person; nothing on the subject",
+        "search 2 (offshore drilling / leasing Utah): federal lease-sale pages only; nothing naming her",
+        "search 3 (fracking OR coal mining): unrelated people and regions; nothing on the subject",
+        "search 4 (energy issues, run twice): her State Auditor profile and news on audit budgets; nothing on the subject",
+        "search 5 (fossil fuels / natural gas / coal mine statement Utah): general Utah energy pieces; nothing attributed to her",
+        "search 6 (official site drilling oil gas energy): site operator ignored, no pages from her site on the subject",
+        "her official State Auditor page https://auditor.utah.gov/about-us/meet-auditor-tina-cannon read: no mention of the subject; she is the Utah State Auditor (sworn in January 2025), an office that does not touch drilling or mining policy",
+        "Ballotpedia page fetched: nothing on the subject",
+        "sponsor list: covered by bulk bill data (not a legislator)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:27:16.159Z",
+      "by": "source-collector"
     }
   ]
 }

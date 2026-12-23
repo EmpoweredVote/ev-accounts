@@ -856,6 +856,58 @@
           "sha256": "d814ae14dfcc4c45223cdbba60030204499773c3386b2eafc65e75acd3f7ac1a"
         }
       }
+    },
+    {
+      "id": "04def5d26d0de7a4e0efd78ae591fc1bfa38b9c1daf23766f3afeda6b89108bc",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb615",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-615-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-11-07, sponsor list on file",
+      "note": "prime sponsor of WI-SB-615-2023 (introduced 2023-11-07, sponsor list on file): SB 615 (2023-2024 Wisconsin Regular Session): Prohibiting certain restrictions by state agencies and local governmental units on access to books and other media and prohibiting public funding for a library, school, or institution of higher learning that has certain restrictions on access to books and other media.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:27.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/WI-SB615-2023",
+          "sha256": "58d3608f5b2b54756f0b5957f7f1a52f2bbf1e32d57415d2804e327fce22ec4d"
+        }
+      }
+    },
+    {
+      "id": "71593f2f78aef8213b5d609f43bb994ec5a0ae35fcb9b4c4cda73b967d0876b2",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab657",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-657-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-11-09, sponsor list on file",
+      "note": "co sponsor of WI-AB-657-2023 (introduced 2023-11-09, sponsor list on file): AB 657 (2023-2024 Wisconsin Regular Session): Prohibiting certain restrictions by state agencies and local governmental units on access to books and other media and prohibiting public funding for a library, school, or institution of higher learning that has certain restrictions on access to books and other media.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (as introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T19:00:36.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/sponsor/raw/WI-AB657-2023",
+          "sha256": "38a7a8f11ddadf2b83a0d3a1b70ceee4511bf55c4fc7d29f9504060ec276c819"
+        }
+      }
     }
   ],
   "searches": [

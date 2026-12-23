@@ -1,0 +1,80 @@
+{
+  "politician_id": "643448b9-804f-58d5-9bc8-aa5c3576d3c1",
+  "findings": [
+    {
+      "id": "c75c3d2d7e3898f1fc0e2be076597eb2c4eaea033aba4281946aa8a94f75bbc9",
+      "kind": "own-words",
+      "url": "https://laist.com/news/education/chino-school-board-considers-removing-sexually-obscene-content-from-schools",
+      "date": "2023-10-19",
+      "date_precision": "day",
+      "passage": "“If the previous system was working, then why should we still have those trash in our public system?” he said to his colleagues.",
+      "note": "James Na and Sonja Shaw at the meeting where the book-removal policy was introduced (LAist prints the name as 'James Ma'; Shaw's words are reported, not quoted, except where marked). Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:21:47.809Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/mixed/chino_laist_consider.txt",
+          "sha256": "55566f59431a1eafe2bbca75d1040cfb1bf408f850a4dae53b8b0efeb35d0bdb"
+        }
+      }
+    },
+    {
+      "id": "c841fd05093ce6647224284be10b30fccd9bf4b501154b85375fd887eb2ad3c4",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/news/chino-valley-unified-approves-new-screening-process-for-sexually-explicit-books-5543424",
+      "date": "2023-11-16",
+      "date_precision": "day",
+      "passage": "“This should be done throughout California,” he said. “This is our children. ... We have a responsibility to provide a good, positive learning environment.”",
+      "note": "James Na on the policy he voted for. Reporter's words beside the quote: Trustee James Na, who supported the revision, called it a “common sense” policy. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:21:49.687Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/mixed/chino_cainsider.txt",
+          "sha256": "e9fba9b6627dce74fc11ad8e3ffe552b49dae96b5f3878632e9101b5d0b8b735"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://laist.com/news/education/chino-school-board-considers-removing-sexually-obscene-content-from-schools",
+        "https://californiainsider.com/news/chino-valley-unified-approves-new-screening-process-for-sexually-explicit-books-5543424",
+        "search: Chino Valley school board library books vote Sonja Shaw said 2025 2026 books removed",
+        "search: \"Chino Valley\" school board 2025 2026 library books vote Cervantes OR Cruz OR Na",
+        "search: Chino Valley Unified book hearing 2024 OR 2025 board votes to remove book",
+        "search: Chino Valley school board candidates 2024 OR 2026 questionnaire library books",
+        "search: Chino Valley 2025 Shaw OR Cruz OR Na library books court ruling",
+        "search: Chino Valley 2026 complaint book removals",
+        "search: Sonja Shaw superintendent 2026 books libraries quote"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:24:20.029Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

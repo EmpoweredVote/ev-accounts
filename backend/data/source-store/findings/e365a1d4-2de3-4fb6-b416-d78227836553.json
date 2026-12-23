@@ -1452,6 +1452,108 @@
         "fetched_at": "2026-12-23T00:41:51.336Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dbe204178aa2f5b0c847c5e62894600d9bd40c1838015662fb855a899de9f61f",
+      "kind": "own-words",
+      "url": "https://blakemoore.house.gov/media/press-releases/congressman-moore-statement-electoral-college-certification-vote",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "I believe that the Constitution does not give Congress the right to disenfranchise the states and thereby overthrow the electoral college—a long-time goal of Democrats.",
+      "note": "His own House office statement explaining why he did not vote to agree to the objections. He also wrote he 'could not in good conscience endorse federal intervention in state-certified elections.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "084575d6ba7010b5ed823291c7a44f37ae9e0c6bb521bb7b28f43b42ee7809fc",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Moore (UT) voted Nay; roll call 11 (Pennsylvania, 2021-01-07): Nay. Page lists three members named Moore; the UT o",
+      "note": "House Clerk roll call 10 (Arizona): Moore (UT) voted Nay; roll call 11 (Pennsylvania, 2021-01-07): Nay. Page lists three members named Moore; the UT one is him.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "56c18cf680810cc72cc2fbdf0870b4b1b2a1253d6bb24f83f8ac7a5ee1134cf5",
+      "kind": "own-words",
+      "url": "https://www.kpcw.org/local-news/2020-12-28/district-1-congressman-blake-moore-talks-with-kpcw-about-the-election-and-covid-relief",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "passage": "Utah has done a good job and should communicate our best practices It’s not saying that we have a rigged election but there are ways to improve going forward.”Moore believes current legislative practices won’t solve America’s biggest issues because federal bills are too large and try to solve too many issues.",
+      "note": "Moore, quoted in a KPCW (radio) interview report, says the election was not rigged and that there are ways to improve. He does not, in the quoted words, say who won or whether problems changed the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5930d36ffe84a7774e5e1779c884054f1307672d0591088d9c47f1917910b868",
+      "kind": "own-words",
+      "url": "https://blakemoore.house.gov/media/press-releases/congressman-moore-statement-electoral-college-certification-vote",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Our union functions and thrives because the people’s votes are fairly counted, and we were dismayed by reports of fraudulent activity during the 2020 presidential election. Every abuse must be thoroughly investigated, and I will support legislation to safeguard our elections so that all Americans can trust the security of our democracy.",
+      "note": "More of the same source: His own House office statement explaining why he did not vote to agree to the objections. He also wrote he 'could not in good conscience endorse federal intervention in state-certified elections.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a2546a6a11de1fa675c3010ac6004262960c3466a99bcc487cc443ebc237548f",
+      "kind": "own-words",
+      "url": "https://blakemoore.house.gov/media/press-releases/congressman-moore-statement-electoral-college-certification-vote",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "A majority of Utahns wish the election would have gone his way. However, I could not in good conscience endorse federal intervention in state-certified elections. It is up to states to implement their own laws and cast their own electoral votes, and it is up to the judiciary to determine if the states acted constitutionally in changing their election systems. As I stated in August, I have been concerned that many states rushed to implement mail-in balloting systems during the pandemic.",
+      "note": "More of the same source: His own House office statement explaining why he did not vote to agree to the objections. He also wrote he 'could not in good conscience endorse federal intervention in state-certified elections.'",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.091Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1485,6 +1587,44 @@
       ],
       "found": 9,
       "at": "2026-12-23T00:41:51.336Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Blake Moore January 6 2021 electoral votes statement vote",
+        "opened: https://blakemoore.house.gov/media/press-releases/congressman-moore-statement-electoral-college-certification-vote",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: full-name \"2020 election\" searches and interview/debate search",
+        "search: Blake Moore Utah 2020 election Biden won fair statement",
+        "opened: https://www.kpcw.org/local-news/2020-12-28/district-1-congressman-blake-moore-talks-with-kpcw-about-the-election-and-covid-relief"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Blake Moore January 6 2021 electoral votes statement vote",
+        "opened: https://blakemoore.house.gov/media/press-releases/congressman-moore-statement-electoral-college-certification-vote",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: full-name \"2020 election\" searches and interview/debate search",
+        "search: Blake Moore Utah 2020 election Biden won fair statement",
+        "opened: https://www.kpcw.org/local-news/2020-12-28/district-1-congressman-blake-moore-talks-with-kpcw-about-the-election-and-covid-relief"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.091Z",
       "by": "source-collector"
     }
   ]

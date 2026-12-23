@@ -975,6 +975,46 @@
         "fetched_at": "2026-12-22T23:30:19.159Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a119b3eb9dae4a5ca3a6e132ba690e73292bd4f940b78d5961ad0b198df3f62c",
+      "kind": "own-words",
+      "url": "https://www.rawstory.com/joe-budd-florida",
+      "date": "2022-10-07",
+      "date_precision": "day",
+      "passage": "We should not be rewarding inflammatory rhetoric and dangerous disinformation and giving platforms to legitimize them in any way, and so at the end of the day, I’m just not going to debate anybody who thinks Donald Trump won the election",
+      "note": "Raw Story, Oct 2022: Moskowitz explaining why he refused to debate his opponent in the House race. Implies he does not accept that Trump won; he does not say Biden won in these words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68dd186f25a907e7e8f67e4e25342faa39fcb4a41bbbbe9378f04b0820ae8d39",
+      "kind": "own-words",
+      "url": "https://moskowitz.house.gov/posts/2024-presidential-election-certification-vote",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "January 6, 2021, was one of the darkest days in modern American history, because many people allowed partisanship to eclipse their commitment to democracy.",
+      "note": "Moskowitz's own House press release about certifying the 2024 result. It also says 'Democracy means respecting the results, even when you lose.' It is about 2024, not a statement on who won in 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.217Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1007,6 +1047,29 @@
       "found": 2,
       "at": "2026-12-22T23:30:19.159Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jared Moskowitz \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jared Moskowitz January 6 2021 electoral votes statement objection",
+        "search: Jared Moskowitz \"2020 election\" interview OR debate",
+        "opened: https://moskowitz.house.gov/posts/2024-presidential-election-certification-vote",
+        "opened: https://www.rawstory.com/joe-budd-florida",
+        "opened: https://www.wlrn.org/news/2021-01-07/heres-how-south-florida-representatives-voted-on-decertifying-electoral-college-results (he is not listed)",
+        "search: Moskowitz Biden won free and fair 2020",
+        "search: Moskowitz January 6 2021 statement certification",
+        "search: Moskowitz 'Trump lost' 2020 interview",
+        "search: Moskowitz January 6 2021 first week Congress Biden election legitimate",
+        "no new page opened; searches returned only the 2024 certification release already read"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.217Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

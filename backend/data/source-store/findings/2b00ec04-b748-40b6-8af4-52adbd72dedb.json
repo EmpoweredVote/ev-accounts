@@ -1,0 +1,87 @@
+{
+  "politician_id": "2b00ec04-b748-40b6-8af4-52adbd72dedb",
+  "findings": [
+    {
+      "id": "ce67578f9f76e809c257453bb97b2b258097814955261f95ff9611ec5d982581",
+      "kind": "record",
+      "url": "https://www.amplify-usa.com/product-page/davis-school-board-votes-to-retain-explicit-books",
+      "date": "2025-03-18",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Motion to keep Twisted and The Hate U Give on appeal",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Appeal vote on retaining 'Twisted' and 'The Hate U Give', as reported by an advocacy page; it names who voted to retain (Mercer, Stevens, Barber, Price) and who voted to uphold removal (Gerrard, Powell, Hogan). A second (unsaved, refused) summary site describes the outcome differently. Treat as needing official confirmation. Tally: 4-3 (motion to retain, per page). Text on the page: Email to thank them for voting to uphold the review committee's decision to remove the books: Known from an advocacy page only; not checked against the minutes. vote: yes = retain, no = remove. Emails on the page identify members. Census gate: none.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:45.944Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/amplify.txt",
+          "sha256": "edbcc93a6c32211a417b45c06e8e69a00472b4ef2ceefde575037d0deabe4702"
+        }
+      }
+    },
+    {
+      "id": "1f6e7bc81c15d41d77d7d974c64e951bff2caeaf5c966e104034e535ece31b6c",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/1469941.pdf",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "instrument_id": "UT-DAVIS-FIGHT-CLUB-2026",
+      "act": "yea",
+      "motion": "Motion to approve consent items 2 to 6",
+      "gate_by_topic": {
+        "education-library-books": "consent"
+      },
+      "note": "Davis School District Board of Education, Motion to approve consent items 2 to 6, 2026-04-07: yea (tally 7–0); census gate: consent.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:17:08.747Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/pmn1469941.txt",
+          "sha256": "5b6eb40af0baf5f0e426cfcb515f8124da671ae57f5103f12e41fdc96083ccc6"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.amplify-usa.com/product-page/davis-school-board-votes-to-retain-explicit-books",
+        "https://www.utah.gov/pmn/files/1469941.pdf",
+        "search: Davis School District board meeting March 18 2025 minutes Hate U Give Twisted appeal vote",
+        "search: Davis minutes March 18, 2025 utah.gov/pmn Twisted",
+        "search: Davis board 2025 Twisted Hate U Give appeal vote",
+        "search: \"Davis School District\" board vote appeal library book committee decision"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:28:59.321Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

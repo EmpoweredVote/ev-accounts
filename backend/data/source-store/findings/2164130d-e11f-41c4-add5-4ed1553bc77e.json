@@ -22,6 +22,28 @@
         "fetched_at": "2026-12-22T23:30:19.173Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "78239a5b62f91096bd2cae377b1020201d70608d2bf2973fec6bba253b71d015",
+      "kind": "own-words",
+      "url": "http://web.archive.org/web/20100728090322/http://www.linda2010.com/issues/energy-and-environment/",
+      "date": "2010-07-28",
+      "date_precision": "day",
+      "passage": "I support environmentally responsible domestic oil exploration offshore, but I believe states should decide whether to allow drilling in their waters.",
+      "note": "From her 2010 Senate campaign issues page (archived copy dated 2010-07-28, so the date is the capture date). She backs offshore oil exploration done responsibly and leaves the decision on drilling in a state's waters to that state. Also on the page: she supports expanding renewables, nuclear and natural gas, and opposes cap-and-trade.",
+      "subjects": [
+        "offshore drilling with state say",
+        "more domestic oil exploration",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:40:03.298Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -106,6 +128,48 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.173Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore drilling with state say",
+        "more domestic oil exploration",
+        "Alaska exploration and production",
+        "all of the above energy",
+        "moving to clean energy"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 \"Linda McMahon\" oil gas drilling: returned only a third-party page compiling her 2010 Senate campaign positions; the original campaign page was then fetched from the web archive",
+        "search 2 offshore drilling OR public lands leasing: nothing naming her; results were about Interior leasing programs",
+        "search 3 fracking OR coal mining: nothing naming her",
+        "search 4 energy issues: again the 2010 campaign compilation page and unrelated hearings; nothing from her current office",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: nothing naming her",
+        "search 6 official site (ed.gov) drilling oil gas energy: the site filter returned no ed.gov pages and nothing naming her; her current office (Secretary of Education) does not touch the subject",
+        "her 2010 campaign site, archived energy and environment page (read in full for the subject)",
+        "not reviewed: congress.gov, Ballotpedia (not fetched; the office held now has no role on the subject)",
+        "ontheissues.org used as a lead only"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:40:03.298Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Linda McMahon \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Linda McMahon January 6 2021 electoral votes statement objection",
+        "search: Linda McMahon \"2020 election\" interview OR debate",
+        "search: Linda McMahon Biden legitimately OR won OR stolen confirmation hearing 2025"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

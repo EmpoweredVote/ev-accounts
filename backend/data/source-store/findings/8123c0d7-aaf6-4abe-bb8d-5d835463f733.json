@@ -569,6 +569,28 @@
         "fetched_at": "2026-10-30T23:18:10.395Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "632c73c6c9441b91b2828031308c8cddc3c11966818b32bfeb1b79472488023b",
+      "kind": "own-words",
+      "url": "https://virginiahouse.gop/2026/01/19/house-republicans-roll-out-affordability-done-right-agenda-to-lower-costs-for-virginians/",
+      "date": "2026-01-19",
+      "date_precision": "day",
+      "passage": "“Power bills are out of control in Virginia, and it’s not hard to see why,” said Del. Tim Griffin, R-Bedford. “The Virginia Clean Economy Act put Virginians on the hook for billions of dollars in mandates and subsidies for energy sources that only produce power intermittently, while forcing the closure of power plants that can run 24/7.",
+      "note": "Quoted in a House caucus news release on an affordability package. He speaks about electric power bills and the clean-energy law, not about drilling or mining. He also says his legislation would suspend these requirements when prices spike or reliability is threatened. Saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "power plant closures",
+        "electric bills"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:34:00.825Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -617,6 +639,36 @@
       ],
       "found": 6,
       "at": "2026-10-30T23:18:10.395Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "fossil fuels",
+        "moving to clean energy",
+        "electric power plant closures"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name, oil gas drilling): nothing on the subject; results were general Virginia gas and oil law pages",
+        "search 2 (offshore drilling / oil and gas leasing, Virginia): nothing on the subject; only general offshore-ban stories that do not name him",
+        "search 3 (fracking or coal mining): nothing on the subject",
+        "search 4 (energy issues): only a caucus release on electric power costs; a campaign-issue listing showed no answer from him on fracking",
+        "search 5 (fossil fuels, natural gas, coal statement): nothing on drilling or mining; other results were different people with similar names",
+        "search 6 (House caucus site, drilling oil gas energy): only the same electric power costs release",
+        "official House member page https://house.vga.virginia.gov/members/H0364: confirms the office and lists his campaign site; nothing on the subject",
+        "campaign site https://www.griffinforvirginia.com/: opened; page text had nothing on drilling, mining or energy",
+        "https://ivoterguide.com/candidate/75833/race/18980/election/1312: voter guide shows he did not answer the fracking question",
+        "https://ballotpedia.org/Tim_Griffin_(Virginia): returned an empty response to my fetch, so not reviewed",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:34:00.825Z",
       "by": "source-collector"
     }
   ]

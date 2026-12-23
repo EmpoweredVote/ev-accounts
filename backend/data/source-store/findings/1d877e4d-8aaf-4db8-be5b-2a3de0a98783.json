@@ -924,7 +924,64 @@
           "sha256": "053213c01e6827d9c5374000f35c0092a6abc4654903c5e1bcf132245b6f5893"
         }
       }
+    },
+    {
+      "id": "bce7c34d98e887ea4c91416ae94e309cca1f51436a324bb0e37b14f8270eece0",
+      "kind": "own-words",
+      "url": "https://www.shaheen.senate.gov/news/press/icymi-following-violent-insurrection-at-us-capitol-shaheen-urges-group-of-republican-lawmakers-to-end-meritless-partisan-efforts-sowing-discord-in-america",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "But for the sake of our great country and America's standing in the world, I ask my colleagues today to fully endorse the results of the free and fair election and set aside this partisan attempt to subvert the will of the people.",
+      "note": "Shaheen's Senate floor remarks on Jan. 6, 2021, published on her Senate site Jan. 7, 2021. Urging colleagues to endorse the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.236Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bb73d06126977f519807d44eafe3ce6fb01f85e47901ac84ee6b5d977bbf2e4a",
+      "kind": "own-words",
+      "url": "https://www.shaheen.senate.gov/news/press/shaheen-statement-on-congress-certification-of-presidential-election-results",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“This was an insurrection spurred by President Trump and his enablers in Congress, who for months have perpetuated unfounded lies in an attempt to overturn the will of the American people.",
+      "note": "Shaheen's statement on her Senate site after certification. It is about the Jan. 6 attack, not who won; kept as context.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.236Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeanne Shaheen January 6 2021 electoral votes statement objection",
+        "opened: https://www.shaheen.senate.gov/news/press/shaheen-statement-on-congress-certification-of-presidential-election-results",
+        "opened: https://www.shaheen.senate.gov/news/press/icymi-following-violent-insurrection-at-us-capitol-shaheen-urges-group-of-republican-lawmakers-to-end-meritless-partisan-efforts-sowing-discord-in-america",
+        "not run: required searches 1 and 3; Senate roll call not opened"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.236Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

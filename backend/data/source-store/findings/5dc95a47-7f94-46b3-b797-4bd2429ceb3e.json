@@ -1035,6 +1035,47 @@
         "fetched_at": "2026-12-22T23:30:19.372Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a148caa6f8603916abf7418986bd0597ca80f7ca2148bb85be82ca58a9e00f3f",
+      "kind": "own-words",
+      "url": "https://sykes.house.gov/issues/energy",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Congresswoman Sykes also understands the importance of domestic clean energy production, such as solar, wind, hydro, geothermal, and biomass which play a critical role in creating a sustainable future for our energy needs while reducing costs.",
+      "note": "Issue page on her official site. It names solar, wind, hydro, geothermal and biomass as the domestic energy sources it stresses; it does not mention drilling or mining for oil, gas or coal. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy",
+        "clean energy only, nothing on drilling itself"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:43.837Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d11c13d94720d1ede24d3704d502856f7a1e9374041458adc2e558b00e07c391",
+      "kind": "own-words",
+      "url": "https://sykes.house.gov/media/press-releases/statement-from-rep-sykes-on-the-fifth-anniversary-of-the-january-6th-insurrection",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "A mob, fueled by lies and misinformation, attacked the United States Capitol in an attempt to overturn the results of a free and fair election and disrupt the peaceful transfer of power guaranteed by our Constitution.",
+      "note": "Sykes's own fifth-anniversary statement on Jan 6, published by her House office. It calls the election free and fair. The page does not name 2020, so it is implied. The quote is a clipped phrase of a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.253Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1126,6 +1167,55 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.372Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas, coal",
+        "no new drilling permits or leases",
+        "limits on where drilling happens",
+        "more or faster drilling",
+        "opening closed public land or waters",
+        "moving to clean energy",
+        "all of the above energy"
+      ],
+      "places": [
+        "On the Record (1 meeting, a House floor day on 2026-11-17; her only remarks were a school team tribute, nothing on the subject)",
+        "search 1 oil gas drilling: returned only unrelated people, nothing on her",
+        "search 2 offshore drilling or public lands leasing: nothing naming her",
+        "search 3 fracking or coal mining: nothing naming her",
+        "search 4 energy issues: returned her official energy issue page (read)",
+        "search 5 drilling permits, lease sale, Arctic refuge: statements by others, none from her",
+        "search 6 official site drilling oil gas energy: the search engine returned other members' pages; fetched https://sykes.house.gov/issues/energy directly instead",
+        "official site https://sykes.house.gov/issues/energy: read; clean energy language only, no drilling or mining language",
+        "official site site search for drilling: page did not return usable results",
+        "Ballotpedia https://ballotpedia.org/Emilia_Sykes: fetched, no drilling, coal or fracking text found",
+        "congress.gov: not opened; the saved votes and one cosponsorship are already on file",
+        "news search on her votes on land management plan resolutions: no statement from her found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:46:43.837Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Emilia Sykes \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Emilia Sykes January 6 2021 electoral votes statement objection",
+        "search: \"Emilia Sykes\" Biden won 2020 election Ohio House minority leader statement",
+        "opened: https://sykes.house.gov/media/press-releases/statement-from-rep-sykes-on-the-fifth-anniversary-of-the-january-6th-insurrection",
+        "opened: https://sykes.house.gov/media/press-releases/rep-sykes-votes-to-certify-2024-presidential-election",
+        "opened: https://www.ohiohouse.gov/news/democrat/leader-sykes-statement-on-biden-inauguration-democrats-taking-control-of-congress-105075",
+        "In 2021 Sykes was in the Ohio House, not Congress, so there was no electoral vote objection vote for her. No Nov 2020 to Jan 2021 statement on the result found"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.253Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1876,7 +1876,70 @@
           "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
         }
       }
+    },
+    {
+      "id": "9d4325c3708ba79fb6e0e9b0b2f685d3d0b8980a8fb95a507585edc389a250d4",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "John Cornyn (R)Yes\"I would say that subject to any other litigation that could occur between now and Jan.",
+      "note": "Her whole answer in a Texas survey asking whether she accepted Biden's victory, as printed by ABC13. Very short; it is the answer, not a sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "60c8cf823164679ddf6c5db6ec04e7d154599b50039229c3be1eb51e50aa2978",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona objection): she voted Nay. Roll call 11 (Pennsylvania, 2021-01-07): also Nay. Her Jan 6 2021 press release exists pe",
+      "note": "House Clerk roll call 10 (Arizona objection): she voted Nay. Roll call 11 (Pennsylvania, 2021-01-07): also Nay. Her Jan 6 2021 press release exists per search lead but I could not open its text.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.264Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Veronica Escobar January 6 2021 electoral votes statement certification Biden",
+        "search: Rep. Veronica Escobar \"2020 election\" Biden won legitimately statement",
+        "search: Congresswoman Escobar Statement on Failed Coup Attempt and Certification",
+        "opened: https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+        "opened (no statement on page): https://escobar.house.gov/news/documentquery.aspx?Page=49",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: separate full-name interview/debate search"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

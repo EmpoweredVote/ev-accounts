@@ -1384,7 +1384,126 @@
           "sha256": "053213c01e6827d9c5374000f35c0092a6abc4654903c5e1bcf132245b6f5893"
         }
       }
+    },
+    {
+      "id": "f1722bbb55c212ab568d3a109a1f5593786fc4a30d1bd894972a671b7d639bd4",
+      "kind": "own-words",
+      "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-statement-on-ag-barr-republican-efforts-to-discredit-2020-election-results",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "And they have shown and will continue to confirm that former Vice President Biden is, in fact, our president-elect.",
+      "note": "Blumenthal Senate press release, Nov 10 2020; also 'throwing gasoline on the fires of false claims of fraud' and calls the litigation 'frivolous and baseless though it is'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ccb6ad8849c49928f4feb232efa204013d1d52fc8806392b9860526fd6f7bf7d",
+      "kind": "own-words",
+      "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-speaks-on-the-senate-floor-to-condemn-violence-at-the-us-capitol",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "And the political stunt that brought us here today offers no great solace that it will.",
+      "note": "Blumenthal Senate floor speech as posted on his site; he credits election officials who 'stood firm for the integrity of that voting system' and calls the objection effort a political stunt. No objection by him found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "81477d665cb5e801bb252ce71f9c5e7b07ce59b33a0d49b228a86efef9024d74",
+      "kind": "own-words",
+      "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-statement-on-ag-barr-republican-efforts-to-discredit-2020-election-results",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "He is throwing gasoline on the fires of false claims of fraud, fueling doubts and undermining faith in the integrity of our election process. There are no facts or evidence that justify investigation. He knows it. But he is giving a patina of credibility to baseless and destructive accusations.",
+      "note": "More of the same source: Blumenthal Senate press release, Nov 10 2020; also 'throwing gasoline on the fires of false claims of fraud' and calls the litigation 'frivolous and baseless though it is'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b36b26706c7b2a1ae208bbcc66228b70dd42d7a518e4276142506a8734262797",
+      "kind": "own-words",
+      "url": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-statement-on-ag-barr-republican-efforts-to-discredit-2020-election-results",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "“This kind of scaremongering is no substitute for the truth. The fact is, the votes have been counted, and some are being counted. And they have shown and will continue to confirm that former Vice President Biden is, in fact, our president-elect. But in the meantime, the litigation challenging the integrity of our election process will continue, frivolous and baseless though it is, and now apparently given more credibility by the Attorney General of the United States, regretfully and unfortunately.”",
+      "note": "More of the same source: Blumenthal Senate press release, Nov 10 2020; also 'throwing gasoline on the fires of false claims of fraud' and calls the litigation 'frivolous and baseless though it is'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.097Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Richard Blumenthal \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Richard Blumenthal January 6 2021 electoral votes statement objection",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-statement-on-ag-barr-republican-efforts-to-discredit-2020-election-results",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-speaks-on-the-senate-floor-to-condemn-violence-at-the-us-capitol",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-statement-on-the-election-of-joe-biden-and-kamala-harris",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/icymi-video-trump-judicial-nominees-refuse-to-answer-blumenthals-question-who-won-the-2020-election",
+        "unchecked lead: Vote Smart lists an 'Objection to Counting of Pennsylvania Electoral Votes' under his name; not opened, likely a mis-listing"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Richard Blumenthal \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Richard Blumenthal January 6 2021 electoral votes statement objection",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-statement-on-ag-barr-republican-efforts-to-discredit-2020-election-results",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-speaks-on-the-senate-floor-to-condemn-violence-at-the-us-capitol",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-statement-on-the-election-of-joe-biden-and-kamala-harris",
+        "opened: https://www.blumenthal.senate.gov/newsroom/press/release/icymi-video-trump-judicial-nominees-refuse-to-answer-blumenthals-question-who-won-the-2020-election",
+        "unchecked lead: Vote Smart lists an 'Objection to Counting of Pennsylvania Electoral Votes' under his name; not opened, likely a mis-listing"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.097Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -513,6 +513,28 @@
         "fetched_at": "2026-11-13T20:48:26.474Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9a11cfa6022d1a203b5adc1f0061ac3db3c2da34e6b064d745d327aec6ec1e7c",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/WALEGHRCBARNARD/bulletins/415730c",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "We need energy policies that keep the lights on, support family-wage jobs, strengthen our economy, and position our state to lead in the technologies that will define the next generation.",
+      "note": "Closing line of her own legislative newsletter after describing nuclear and grid-reliability work. It does not mention oil, gas or coal drilling or mining; saved only because nothing closer was found.",
+      "subjects": [
+        "energy reliability",
+        "advanced nuclear energy",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:00:45.679Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -542,6 +564,37 @@
       ],
       "found": 1,
       "at": "2026-11-13T20:48:26.474Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "all of the above energy",
+        "nuclear energy",
+        "no new drilling permits",
+        "fracking",
+        "coal mining",
+        "offshore drilling",
+        "oil and gas leasing"
+      ],
+      "places": [
+        "On the Record (0 appearances linked to this person)",
+        "search 1 oil gas drilling: no result named her; other people with similar names only",
+        "search 2 offshore drilling or oil and gas leasing Washington: nothing on the subject; federal and state agency pages only",
+        "search 3 fracking or coal mining: nothing on the subject; other people with similar names only",
+        "search 4 energy issues: found her nuclear caucus work, a state energy-literacy council profile, and her own newsletter; no drilling or mining content",
+        "search 5 fossil fuels or natural gas or coal mine statement Washington: nothing on the subject from her; other officials' bills only",
+        "search 6 site search of the House caucus site for drilling oil gas energy: no result from that site, nothing on the subject",
+        "official member page https://houserepublicans.wa.gov/barnard/: 404",
+        "her own newsletter bulletin of 2026-05-01 (https://content.govdelivery.com/accounts/WALEGHRCBARNARD/bulletins/415730c): read in full, energy reliability and nuclear only, no oil, gas or coal",
+        "blocked: https://ballotpedia.org/Stephanie_Barnard (403)",
+        "sponsor list: covered by bulk bill data",
+        "status: sitting House member for district 8; ballot listings show her as a 2026 candidate, no 2026 result seen"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:00:45.679Z",
       "by": "source-collector"
     }
   ]

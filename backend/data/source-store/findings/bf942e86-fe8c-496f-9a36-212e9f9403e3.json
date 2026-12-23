@@ -2021,6 +2021,88 @@
         "fetched_at": "2026-12-22T23:30:20.062Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c09e601a5e98feafae96bfd56308a01c1eb48f3bd60b522a501cf3d81ad9d5d2",
+      "kind": "own-words",
+      "url": "https://dean.house.gov/2023/1/congresswoman-dean-remembers-the",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "Capitol on January 6, 2021, Congresswoman Madeleine Dean (PA-04) released the following statement: \"Two years ago today, on what should have been an important ministerial day to fulfill a hallmark of democracy — the certification of a presidential election, leading to the peaceful transfer of power — our Capitol was attacked by a deadly attempt to overthrow our constitutional order, spurred by antidemocratic lies of a “stolen” election.",
+      "note": "Her own House press release, Jan. 6, 2023, saying Jan. 6, 2021 should have been that day; the release also calls the attack spurred by lies of a 'stolen' election (page tool summary). Does not name Biden.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bf53ceeff2532cd9f0670589c781886bf1e3b0c4be573a4e7bc7b2bc10b8d250",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan. 7, 2021 (Pennsylvania objection). Dean voted Nay.",
+      "note": "House Clerk roll call, Jan. 7, 2021 (Pennsylvania objection). Dean voted Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4d0c2bd9fb9f34ad6dd438b0ffe08faad907b6f8e8f4895f73f2edad0c4e004d",
+      "kind": "own-words",
+      "url": "https://dean.house.gov/2022/1/rep-madeleine-dean-i-had-hoped-the-tragedy-of-jan-6-would-bring-us-together-i-was-wrong",
+      "date": "2022-01-02",
+      "date_precision": "day",
+      "passage": "We must renounce the peddling of false claims of a stolen election, and we must take steps to prevent all campaigns of misinformation and lies.",
+      "note": "Dean's op-ed in the Philadelphia Inquirer, posted on her House site. The page also has her phrases 'certifying Joe Biden's win in the presidential election' and 'the false Pennsylvania challenge to the state's vote count in favor of Biden'. Quote read in excerpt form.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1b99ca938cead63199fc1df883140aa8c66d8702c577a1c089b4e8117cf5ef86",
+      "kind": "own-words",
+      "url": "https://dean.house.gov/2022/1/rep-madeleine-dean-i-had-hoped-the-tragedy-of-jan-6-would-bring-us-together-i-was-wrong",
+      "date": "2022-01-02",
+      "date_precision": "day",
+      "passage": "6, I was with many other lawmakers and press in the Gallery of the Capitol, as we counted the electoral votes, certifying Joe Biden’s win in the presidential election.",
+      "note": "Phrase from the same Dean op-ed (Philadelphia Inquirer, on dean.house.gov); she calls it Biden's win. Partial sentence only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2082,6 +2164,30 @@
       "found": 3,
       "at": "2026-12-22T23:30:20.062Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Madeleine Dean January 6 2021 electoral votes statement objection Pennsylvania Biden",
+        "search: Madeleine Dean \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Madeleine Dean press release January 6 certify electoral votes dean.house.gov",
+        "search: Madeleine Dean \"2020 election\" interview OR debate",
+        "blocked: https://www.pressreader.com/usa/the-times-herald-norristown-pa/20201216/281552293452275 (403)",
+        "opened: https://dean.house.gov/2023/1/congresswoman-dean-remembers-the",
+        "opened: https://dean.house.gov/2025/1/rep-dean-remembers-january-6-2021 (nothing on 2020 result)",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "search: Madeleine Dean 2020 election Biden won fair secure statement",
+        "search: Madeleine Dean stolen election lie Biden won January 6 anniversary 2022",
+        "opened: https://dean.house.gov/2025/1/rep-dean-remembers-january-6-2021 (about 2024 certification, nothing on 2020 result)",
+        "opened: https://dean.house.gov/2022/1/rep-madeleine-dean-i-had-hoped-the-tragedy-of-jan-6-would-bring-us-together-i-was-wrong"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

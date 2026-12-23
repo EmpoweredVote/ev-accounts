@@ -1,6 +1,47 @@
 {
   "politician_id": "98b35591-cae2-4428-8a5c-c527e8f9c2d1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "debcd8e04e52d475c8183b53e7d9ece6f24913b9f9ee47425c21aa112c86d61b",
+      "kind": "own-words",
+      "url": "https://www.joemygod.com/2026/05/susie-wiles-youll-find-out-trump-did-win-in-2020/",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "passage": "“I think we are going to find out he actually did win,” she told gathered guests.",
+      "note": "Remark at Independent Women's Forum gala, 7 May 2026, as reported by the Daily Mail and republished by Joe.My.God.; secondhand report, no transcript seen. Quote is a fragment; it was said about states Trump lost in 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "acc183a385c2b7245490279f81cc767b0331161a47072166090ee7a81fc7826e",
+      "kind": "own-words",
+      "url": "https://www.alternet.org/rigged-election-trump-campaign/",
+      "date": "2024-07-10",
+      "date_precision": "day",
+      "passage": "'I’m not sure,' she said, repeating the phrase three times,\" he continued.Alberta added that, according to Wiles, Trump \"thinks he knows” the true outcome of the election.",
+      "note": "REFUSAL-type answer: reported by Alternet from Tim Alberta's Atlantic interview (10 Jul 2024); asked whether the 2020 election was stolen she said 'I'm not sure' three times. Secondhand; original not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -60,6 +101,51 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.664Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public lands leasing",
+        "fracking and coal mining",
+        "energy issues",
+        "drilling permits, lease sales, Arctic refuge"
+      ],
+      "places": [
+        "On the Record: 0 appearances found for this person",
+        "search 1 (oil gas drilling): nothing on the subject; results were unrelated Kansas well records and general drilling coverage",
+        "search 2 (offshore drilling OR public lands leasing): nothing on the subject; results were general offshore leasing program coverage that never names her",
+        "search 3 (fracking OR coal mining): nothing on the subject; results were unrelated fracking and coal articles",
+        "search 4 (energy issues): nothing on the subject; results were other officials' energy pages",
+        "search 5 (drilling permits OR lease sale OR Arctic refuge): nothing on the subject; results were Arctic refuge lease sale coverage that never names her",
+        "search 6 (official site): searched whitehouse.gov via a site-style query, nothing naming her on drilling; fetched https://www.whitehouse.gov/administration/ and it does not name her or any statement by her on energy",
+        "Not an elected official and holds no office that sets drilling or mining rules (staff post); no vote, sponsorship or bill record applies, so congress.gov and Ballotpedia not searched; a direct page confirming her office was not found in my fetches"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:40:19.386Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Susan Wiles \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Susie Wiles \"he actually did win\" 2020 states interview",
+        "search: Susie Wiles Alberta interview 2020 election stolen \"I'm not sure\"",
+        "opened: https://www.alternet.org/susie-wiles-2020-election-conspiracy-theory/",
+        "opened: https://www.joemygod.com/2026/05/susie-wiles-youll-find-out-trump-did-win-in-2020/",
+        "opened: https://www.aol.com/susie-wiles-appears-reveal-she-025737534.html",
+        "opened: https://www.alternet.org/amp/rigged-election-trump-campaign-2668724941",
+        "opened: https://www.alternet.org/rigged-election-trump-campaign/",
+        "not found: original Atlantic piece, Daily Mail original, or transcripts"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

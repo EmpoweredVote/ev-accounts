@@ -1589,6 +1589,108 @@
         "fetched_at": "2026-12-23T00:32:47.322Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a280093cb3f4ec4ed197ec2cfb54d32ed7445de7fae16d9249bc2edfeaec4eff",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/node/2679",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The people I represent do not believe the presidential election was constitutional and cannot accept the Electoral College decision; therefore, I cannot in good conscience support certification.",
+      "note": "Hyde-Smith's own statement on opposing certification, published by her Senate office. Also on the page: \"I cannot in good conscience support certification.\" and \"I, along with my constituents, are alarmed with the erosion of integrity of the electoral process.\" The reason she gives is constituents' doubts. The page names no winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "35bc52e8c9e2c290e16c506290e2056892b10c31fd52197aeb743a14f0d521ae",
+      "kind": "record",
+      "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00002.htm",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Shall the Objection Submitted by the Gentleman from Pennsylvania, Mr. Perry, and the Senator from Missouri, Mr. Hawley, Be Sustained?",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Senate roll call listing Hyde-Smith as Yea on the Pennsylvania objection (7 Yea, 92 Nay). Published by senate.gov.",
+      "note": "Senate roll call listing Hyde-Smith as Yea on the Pennsylvania objection (7 Yea, 92 Nay). Published by senate.gov.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4857fd21aa62435ea7f097da8c4e8c91d7498dd65e4410b13c4b0e08090796a5",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/node/2555",
+      "date": "2020-11-06",
+      "date_precision": "day",
+      "passage": "today released the following statement on the 2020 election: “Americans should have confidence in our voting system and that all ballots have been submitted correctly and legally.",
+      "note": "Joint statement of Mississippi's party senators and House members including Hyde-Smith, published on her Senate site, calling for investigation of irregularity allegations. Names no winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6f2d734935c56ed45a03a4d0e58302a334b26f35b2913733dfa12fbbe3ce9135",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/node/2761",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "“President Biden is going to be President Biden,” she said.",
+      "note": "Hyde-Smith, per a WAPT-TV report posted on her Senate site: words that only call Biden the president (no statement on fairness). Same page: \"He's going to be sworn in Jan. 20,\" and she said she objected \"Because I am representing my state and the people that sent me to D.C.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d806c5e529148493821a8ce23dd33b31ce2807a2295981873150de57e5ec516",
+      "kind": "own-words",
+      "url": "https://magnoliatribune.com/?p=73139",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“The people I represent do not believe the presidential election was constitutional and cannot accept the Electoral College decision; therefore, I cannot in good conscience support certification,” Hyde-Smith said, in part, in a statement released after her vote.",
+      "note": "Part of the same Hyde-Smith statement, as quoted by the Magnolia Tribune.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.230Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1654,6 +1756,30 @@
       "found": 10,
       "at": "2026-12-23T00:32:47.322Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Cindy Hyde-Smith January 6 2021 electoral votes statement objection",
+        "search: Cindy Hyde-Smith \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Cindy Hyde-Smith 2024 OR 2023 OR 2022 asked whether Biden legitimately won",
+        "opened: https://www.hydesmith.senate.gov/node/2679",
+        "opened: https://www.hydesmith.senate.gov/node/2555",
+        "opened: https://www.hydesmith.senate.gov/node/2761",
+        "opened: https://www.mississippifreepress.org/8121/were-just-glad-its-over-hyde-smith-to-attend-biden-inauguration-after-voting-for-coup/",
+        "opened: https://www.senate.gov/legislative/LIS/roll_call_votes/vote1171/vote_117_1_00002.htm",
+        "search: Cindy Hyde-Smith 2020 election Biden won fraud statement electoral votes objection reason",
+        "opened: https://magnoliatribune.com/?p=73139",
+        "opened: https://www.govinfo.gov/content/pkg/CREC-2021-01-06/html/CREC-2021-01-06-pt1-PgS38.htm (no remarks by her; only the roll call)",
+        "blocked: https://mississippitoday.org/2021/01/06/sen-cindy-hyde-smith-supports-losing-effort-to-overturn-biden-presidential-victory/ (403)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.230Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

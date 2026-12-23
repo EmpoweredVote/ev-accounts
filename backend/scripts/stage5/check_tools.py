@@ -8491,13 +8491,13 @@ def sponsor_cover_writes_only_triaged_fill_bills(t):
     json.dump(bills, open(f'{t}/bills.json', 'w')); json.dump([3], open(f'{t}/core.json', 'w'))
     base = [f'{t}/bills.json', '--state', 'XX', '--roster', f'{t}/roster.tsv', '--core', f'{t}/core.json', '--ds', f'{t}/ds']
     run('sponsor_cover.py', *base, '--candidates', f'{t}/cand.json')
-    assert [c['bill_id'] for c in json.load(open(f'{t}/cand.json'))] == [1, 2], 'resolutions and core bills are not candidates'
+    assert [c['bill_id'] for c in json.load(open(f'{t}/cand.json'))] == [1, 2, 4], 'a sponsored resolution or memorial is a candidate; a core bill is not'
     json.dump({'1': 'fill'}, open(f'{t}/tri.json', 'w'))
     p = run('sponsor_cover.py', *base, '--triage', f'{t}/tri.json', '--write', f'{t}/new.json', ok=False)
     assert p.returncode != 0 and 'not triaged' in p.stderr and not os.path.exists(f'{t}/new.json'), 'an untriaged candidate must stop the write'
-    json.dump({'1': 'fill', '2': 'skip'}, open(f'{t}/tri.json', 'w'))
+    json.dump({'1': 'fill', '2': 'skip', '4': 'fill'}, open(f'{t}/tri.json', 'w'))
     run('sponsor_cover.py', *base, '--triage', f'{t}/tri.json', '--write', f'{t}/new.json')
-    assert json.load(open(f'{t}/new.json')) == [1, 3]
+    assert json.load(open(f'{t}/new.json')) == [1, 3, 4]
 
 
 @check
@@ -13366,6 +13366,21 @@ def check_tools_side_by_side_runs_every_check_and_keeps_each_verdict(t):
     def go(jobs, *x): p = subprocess.run([sys.executable, '-I', me, '--jobs', jobs, *x], capture_output=True, text=True, env={**env, 'CHECK_TOOLS_ONLY': 'leave_out_'}); return p.returncode, sorted(re.findall(r'(?m)^(?:ok  |FAIL) \w+$', p.stdout)), p.stdout.splitlines()[-1]
     a, b = go('1'), go('3'); assert a[0] == b[0] == 0 and a[1] == b[1] and len(a[1]) >= 6 and 'side by side' in b[2] and 'side by side' not in a[2], (a, b)
     a, b = go('1', '--tools', f'{t}/empty'), go('3', '--tools', f'{t}/empty'); assert a[0] == b[0] == 1 and a[1] == b[1] and sum(x.startswith('FAIL') for x in b[1]) >= 5 and a[2].split()[0] == b[2].split()[0], (a, b)
+
+
+@check
+def two_chambers_finds_a_namesakes_vote_and_not_a_real_move(t):
+    """2026-12-22: House votes of a namesake sat under a Kansas senator, and two readers of one summary found it, not a tool."""
+    v = lambda i, d, note, act='yea': {'id': i * 8, 'act': act, 'date': d, 'instrument_id': 'KS-SB-1-2023', 'note': note}
+    def go(xs, *extra):
+        shutil.rmtree(f'{t}/f', ignore_errors=True); os.makedirs(f'{t}/f'); open(f'{t}/f/p.json', 'w').write(json.dumps({'findings': xs}))
+        r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'two_chambers.py'), '--findings', f'{t}/f', *extra], capture_output=True, text=True); return r.returncode, r.stdout
+    S, H = v('a', '2023-04-05', 'KS Senate, report adopted'), v('b', '2023-04-05', 'KS House, report adopted')
+    c, o = go([S, H]); assert c == 1 and 'SAME DAY p' in o and '1 people in both chambers' in o, o
+    moved = v('b', '2023-03-20', 'KS House, passed'); c, o = go([S, moved]); assert c == 0 and '2 votes read' in o, o
+    c, o = go([S, moved], '--days', '30'); assert c == 0 and 'near    p' in o, o
+    c, o = go([S, v('b', '2023-04-05', 'MO House, passed')]); assert c == 0, o
+    c, o = go([S, v('b', '2023-04-05', 'Roll call lists the name')]); assert c == 0 and '1 votes with no chamber' in o, o
 
 
 @check

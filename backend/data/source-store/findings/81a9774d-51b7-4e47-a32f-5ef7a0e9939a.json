@@ -557,6 +557,109 @@
           "sha256": "b98e39df9d1aa50e3463fc90aab2db69468c4963386f787aa67026eb7e716e55"
         }
       }
+    },
+    {
+      "id": "c5da639af63b8c15d1b045d7dfe70335e3730a2238f4455b0d915ff7cc909a6e",
+      "kind": "own-words",
+      "url": "https://hurd.house.gov/media/press-releases/hurd-introduced-productive-public-lands-act",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "“This bill would force the Bureau of Land Management to reissue nine Biden-era Resource Management Plans (RMPs) which locked up access to viable lands throughout Colorado and the West. A reissuance of these RMPs will put us on a path to energy dominance allowing for a more secure and prosperous United States.”",
+      "note": "In his office's release introducing H.R. 1997, Hurd says the bill would make the Bureau of Land Management reissue nine earlier land-use plans that he says closed off access to usable land, and ties that to more energy production. The release also quotes the Western Caucus chair saying the bill will open land to drilling and mining; those words are not Hurd's.",
+      "subjects": [
+        "reopening public land to drilling and mining",
+        "energy production on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:48.972Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4717fb33928ffb9d3975387035783f5e51ef9e24da515078f5ccffe8d974e32d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1997",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1997-2025",
+      "act": "sponsor",
+      "note": "Hurd introduced H.R. 1997, the Productive Public Lands Act. It directs the Bureau of Land Management to reissue nine earlier resource management plans for Colorado and other Western states, replacing the 2024 and 2025 plans with the earlier ones. His release describes the aim as unlocking resource development on public land.",
+      "subjects": [
+        "reopening public land to drilling and mining",
+        "energy production on public land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:02:48.972Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "23f6843aee6cf73b064d6ec3ce91554bfbc7fbd6a4448276ed604cd3ead96a34",
+      "kind": "own-words",
+      "url": "https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859",
+      "date": "2024-04-06",
+      "date_precision": "day",
+      "passage": "I think- I have not seen evidence of fraud on a scale that would in my view change the results of the election.",
+      "note": "Interview answer as a candidate for CO-3, published by Real Vail (Erik Maulbetsch). Asked 'Do you think that Trump won the election in 2020?' he answered 'I do not.' and then 'So you don't think he won?' 'No. I do not.' Quoted in the same article; he adds he has seen no fraud on a scale to change the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "091668a1b3b281ecdfaebfe96def2f00ed83f03896707aeb88e5b4462f432593",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/04/colorado-congressional-candidate-hurd-says-trump-did-not-win-2020-election/61100/",
+      "date": "2024-04-05",
+      "date_precision": "day",
+      "passage": "I think- I have not seen evidence of fraud on a scale that would in my view change the results of the election.",
+      "note": "Hurd's answer at a Collbran campaign event, reported by the Colorado Times Recorder (Erik Maulbetsch). Asked whether Trump won in 2020, he answered \"I do not.\" and, asked again, \"No. I do not.\" The outlet corrected an earlier transcript from \"maybe change\" to \"in my view change\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab00a2db106ae5adc53e6782db2e3cfc8e60c70b7b327060791ad628f2b41aa7",
+      "kind": "own-words",
+      "url": "https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859",
+      "date": "2024-04-06",
+      "date_precision": "day",
+      "passage": "Do you think that Trump won the election in 2020? Hurd: I do not. I think- I have not seen evidence of fraud on a scale that would in my view change the results of the election. Event attendee: So you don’t think he won? Hurd: No. I do not.",
+      "note": "An attendee asks; the answers are his.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.079Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -588,6 +691,79 @@
       ],
       "found": 1,
       "at": "2026-12-22T19:25:51.639Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "reopening public land to drilling and mining",
+        "energy production on public land",
+        "permitting reform",
+        "all-of-the-above energy",
+        "natural gas heating rules",
+        "pipelines"
+      ],
+      "places": [
+        "status check: won the 2026-06-30 primary for Colorado's 3rd District (news results from CBS Colorado and the Colorado Sun); still a sitting member",
+        "On the Record (3 House floor meetings, 2026-07-16, 2026-11-17, 2026-12-03): nothing on the subject",
+        "search 1 'Jeff Hurd oil gas drilling': returned mostly unrelated operators named Hurd; one trade-press item on his public-lands bill",
+        "search 2 'Jeff Hurd offshore drilling OR public lands leasing': nothing by him; listed him only as a committee attendee at a 2026 budget hearing",
+        "search 3 'Jeff Hurd fracking OR coal mining': nothing on him",
+        "search 4 'Jeff Hurd energy issues': found his official-site op-ed on home heating, a Denver energy roundtable story, an advocacy-group Q&A and profile",
+        "search 5 'Jeff Hurd statement drilling permits OR lease sale OR Arctic refuge': nothing by him",
+        "search 6 site search of his official site for drilling oil gas energy: the index returned no pages from his site; found his Productive Public Lands Act press release through a separate search and read it",
+        "his official site (https://hurd.house.gov): read the Productive Public Lands Act press release and the home-heating op-ed (op-ed left out: about gas heating rules, no date confirmed)",
+        "https://kiowacountypress.net/content/representative-hurd-emphasizes-need-consistent-predictable-energy-policies-denver: read; his quotes are about regulatory predictability, nothing on drilling or mining itself",
+        "bill text of H.R. 3421 from our saved copy: already on file as a sponsorship; it withdraws a Delta County area from oil and gas leasing",
+        "blocked: https://cresenergy.com/?p=361597",
+        "blocked: https://thebusinessdownload.com/rep-jeff-hurd-paints-picture-of-colorados-role-in-american-energy-dominance",
+        "https://www.newsfromthestates.com/article/rep-hurd-emphasizes-need-consistent-predictable-energy-policies-denver-roundtable: blocked (403); read the same story at the Kiowa County Press address",
+        "Ballotpedia: page fetched but returned no usable text on the subject",
+        "https://www.coloradopolitics.com/2024/05/21/jeff-hurd-for-congress-fight-for-american-energy-independence/: page held only a headline and a caption, no text"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:02:48.972Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Hurd \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Hurd January 6 2021 electoral votes statement (nothing found; not in Congress then)",
+        "opened: https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859 (twice)",
+        "search: Jeff Hurd 2020 election Biden legitimately won candidate questionnaire debate",
+        "search: Jeff Hurd Colorado 3rd District 2020 election Biden won Hurd says Trump lost",
+        "search: Jeff Hurd congressman January 6 anniversary OR certification OR Trump lost 2020",
+        "opened: https://www.coloradopolitics.com/2021/01/06/colorado-reacts-electoral-college-melee-in-d-c-rattles-rockies-delegation/ (Hurd not in it)",
+        "opened: https://coloradotimesrecorder.com/2024/04/colorado-congressional-candidate-hurd-says-trump-did-not-win-2020-election/61100/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.215Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jeff Hurd \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jeff Hurd January 6 2021 electoral votes statement (nothing found; not in Congress then)",
+        "opened: https://realvail.com/cd3-candidate-hurd-states-obvious-fact-that-trump-lost-2020-election/a18859 (twice)",
+        "search: Jeff Hurd 2020 election Biden legitimately won candidate questionnaire debate",
+        "search: Jeff Hurd Colorado 3rd District 2020 election Biden won Hurd says Trump lost",
+        "search: Jeff Hurd congressman January 6 anniversary OR certification OR Trump lost 2020",
+        "opened: https://www.coloradopolitics.com/2021/01/06/colorado-reacts-electoral-college-melee-in-d-c-rattles-rockies-delegation/ (Hurd not in it)",
+        "opened: https://coloradotimesrecorder.com/2024/04/colorado-congressional-candidate-hurd-says-trump-did-not-win-2020-election/61100/"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.079Z",
       "by": "source-collector"
     }
   ]

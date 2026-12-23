@@ -1272,6 +1272,64 @@
           "sha256": "c1bc98525afb5fb86fc45c81bddb971554affba97bfbacaab5b7a5ed754bbaeb"
         }
       }
+    },
+    {
+      "id": "7e75756fa7444169df04a0d968a2582e36914d7e1a3422dc520b579b4e6fe321",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-063",
+      "date": "2025-02-19",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-63-2025",
+      "act": "nay",
+      "motion": "Third Reading Bill",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CO Senate, Third Reading Bill, 2025-02-19: nay (tally 22–12); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version rer); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:51.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/CO-SB063-rer.pdf",
+          "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
+        }
+      }
+    },
+    {
+      "id": "d796bec0926ed437fca2b805f9a122b67148c10b86ecdf6d35ec33c22461dce0",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-063",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-63-2025",
+      "act": "nay",
+      "motion": "House Amendments Repass",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "CO Senate, House Amendments Repass, 2025-04-16: nay (tally 21–11); census gate: none.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (voted version rer); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:50:51.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/ver/CO-SB063-rer.pdf",
+          "sha256": "fa0dec66c7ee513116b2d7499bdddc16a4cd5100b547a5513b2dc237dfdea774"
+        }
+      }
     }
   ],
   "searches": [

@@ -1872,6 +1872,66 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "d46ea5545f4ef7d68a672280e4b1894566eb2a7a7fc34a79baca57b9439e6664",
+      "kind": "own-words",
+      "url": "https://delauro.house.gov/media-center/press-releases/delauro-statement-trump-instigated-coup-attempt",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "In two weeks, President-elect Biden will take office and begin the work of healing our nation.\"I stand ready for Congress to reconvene and complete our work counting the Electoral College votes and formalizing President-elect Biden's victory.",
+      "note": "DeLauro House press release, Jan 6 2021; she says Congress should 'reconvene and complete our work counting the Electoral College votes' and calls the day 'an attempt to overturn the results of the election'. Fragments only.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ebf868ba06bace10535f26c98f81b6ca6f43f74544f1f3a99e2a829d1b5992a3",
+      "kind": "own-words",
+      "url": "https://delauro.house.gov/media-center/press-releases/delauro-statement-election-president-elect-joe-biden-and-vice-president",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "– Congresswoman Rosa DeLauro (CT-03) issued this statement on the election of Joe Biden and Kamala Harris:\"Today the American people won. Democracy won.\"By showing up in record numbers to vote for Joe Biden and Kamala Harris, Americans sent a clear message that they want leaders that will build a better tomorrow, foster unity, and fight for working families and our most vulnerable.",
+      "note": "DeLauro House press release on the election of President-Elect Biden, Nov 7 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "faa0807b5d0f35a16f0108320c02d9774f7fc87acc9f5919d4d9e9f8ef04eb30",
+      "kind": "own-words",
+      "url": "https://delauro.house.gov/media-center/press-releases/delauro-marks-two-year-anniversary-january-6-attack-capitol",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "However, spurred on by the Big Lie, thousands of violent insurrectionists stormed the Capitol in an effort to overthrow our democratic process.",
+      "note": "DeLauro's own press release on her House site, 6 Jan 2023. The same release says Congress returned and finished 'certifying the election of President Joe Biden' (only this fragment could be copied). It calls the claims about the election a 'Big Lie' and says Biden's election was certified.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.216Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1897,6 +1957,24 @@
       "found": 3,
       "at": "2026-10-30T23:44:46.346Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rosa DeLauro \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://delauro.house.gov/media-center/press-releases/delauro-statement-election-president-elect-joe-biden-and-vice-president",
+        "opened: https://delauro.house.gov/media-center/press-releases/delauro-statement-trump-instigated-coup-attempt",
+        "opened: https://www.ctpublic.org/news/2025-01-06/jan-6-riot-attack-trump-congress-ct-delegation-house-senate (nothing on 2020 result)",
+        "search: Rosa DeLauro January 6 2021 electoral votes Biden won",
+        "opened: https://delauro.house.gov/media-center/press-releases/delauro-marks-two-year-anniversary-january-6-attack-capitol"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.216Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -546,6 +546,46 @@
         "fetched_at": "2026-12-23T00:34:26.440Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e663ee67e27cb54a5fbd27ccb809e026b278ae76a113fe0a5f870bbfab1f6ac9",
+      "kind": "own-words",
+      "url": "https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "passage": "Saying anything else is harmful to our country, our politics, and our very democracy.\"An email to Barrett's campaign last week was not returned, but according to an article in the Detroit Free Press published Tuesday morning, Barrett isn't sure whether the 2020 election was fair.“It's an unknowable thing. How many people mailed in absentee ballots that were ineligible to participate in the election?\"",
+      "note": "Michigan congressional candidate Tom Barrett (MI-7, not the Milwaukee mayor), answering a WXYZ Detroit question on the 2020 election. He does not say whether he accepts Biden's win. WXYZ attributes the quote to a Detroit Free Press report; the page itself shows no clear date, so the date is approximate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d4efd5538854c516934f9416305edbd75d20163b84bae3bd07ce838dcbb1fb7c",
+      "kind": "own-words",
+      "url": "https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "passage": "“It's an unknowable thing. How many people mailed in absentee ballots that were ineligible to participate in the election?\" he said to the Free Press. \"We can't know for sure what effect that had. That's why we have to stop it before it happens.\"",
+      "note": "More of the same source: Michigan congressional candidate Tom Barrett (MI-7, not the Milwaukee mayor), answering a WXYZ Detroit question on the 2020 election. He does not say whether he accepts Biden's win. WXYZ attributes the quote to a Detroit Free Press report; the page itself shows no clear date, so the date is approximate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.076Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -576,6 +616,44 @@
       ],
       "found": 3,
       "at": "2026-12-23T00:34:26.440Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Barrett \"2020 election\" Biden won OR stolen OR fraud (results mostly the Milwaukee mayor Tom Barrett, a different person; set aside)",
+        "search: Tom Barrett January 6 2021 electoral votes statement objection (nothing for the Michigan Tom Barrett)",
+        "search: Tom Barrett \"2020 election\" interview OR debate",
+        "search: Tom Barrett Michigan congressman 2020 election Biden legitimately won OR stolen",
+        "search: Rep. Tom Barrett Michigan 7th District asked whether Biden won 2020 election legitimately",
+        "opened: https://en.wikipedia.org/wiki/Tom_Barrett_(Michigan_politician) (used only to find the original source)",
+        "opened: https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.269Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Tom Barrett \"2020 election\" Biden won OR stolen OR fraud (results mostly the Milwaukee mayor Tom Barrett, a different person; set aside)",
+        "search: Tom Barrett January 6 2021 electoral votes statement objection (nothing for the Michigan Tom Barrett)",
+        "search: Tom Barrett \"2020 election\" interview OR debate",
+        "search: Tom Barrett Michigan congressman 2020 election Biden legitimately won OR stolen",
+        "search: Rep. Tom Barrett Michigan 7th District asked whether Biden won 2020 election legitimately",
+        "opened: https://en.wikipedia.org/wiki/Tom_Barrett_(Michigan_politician) (used only to find the original source)",
+        "opened: https://www.wxyz.com/news/democracy-2022/will-michigan-candidates-accept-the-results-of-the-2022-election-heres-what-they-said"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.076Z",
       "by": "source-collector"
     }
   ]

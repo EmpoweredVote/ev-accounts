@@ -1036,6 +1036,58 @@
         "fetched_at": "2026-12-03T23:56:13.528Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1fd01524e67f9cc8a1fdd0476416c3717884b7a2f6a59c37da0745a60b254885",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF5343&ssn=0&y=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-5343-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-04-08, sponsor list on file",
+      "note": "co sponsor of MN-SF-5343-2024 (introduced 2024-04-08, sponsor list on file): SF 5343 (2023-2024 Minnesota Regular Session): Educational instruction material with sexually explicit images prohibition.",
+      "subjects": [
+        "named content kept out of every school library"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-SF-5343-2024.txt",
+          "sha256": "183bf5fa4506ce665c3db3e063d4eba5d4a2355f97664c334b3dfaedb5239b73"
+        }
+      }
+    },
+    {
+      "id": "0efe7076a8c13cd9f467a6f681aa98a7bf2ec3ab2181c19276dc7c655a5b3c09",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2434&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2434-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2023-03-02, sponsor list on file",
+      "note": "prime sponsor of MN-SF-2434-2023 (introduced 2023-03-02, sponsor list on file): SF 2434 (2023-2024 Minnesota Regular Session): Obscenity laws exemption for public schools and postsecondary institutions removal.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Introduction); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MN-SF-2434-2023.txt",
+          "sha256": "46a65705dce13031b8a02c4e508fb2bc8c5cc049c2bc027c097dd850d1a03f9a"
+        }
+      }
     }
   ],
   "searches": [

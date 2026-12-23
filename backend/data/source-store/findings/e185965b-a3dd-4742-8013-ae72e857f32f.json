@@ -334,6 +334,91 @@
         "fetched_at": "2026-12-22T23:30:19.923Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "aefcd5bf5bea08796660abbff7508f0a153025c0a94b0bf7abc075746ab3214e",
+      "kind": "own-words",
+      "url": "https://www.alaskasnewssource.com/2026/07/08/doj-settles-state-lawsuit-against-oil-gas-leasing-program/",
+      "date": "2026-07-08",
+      "date_precision": "day",
+      "passage": "This settlement supports the Trump Administration’s commitment to secure American energy independence and our national security",
+      "note": "Statement issued in his name as Acting Attorney General on the Justice Department settling two Alaska suits over the 2024 Arctic refuge coastal plain oil and gas leasing program. Quoted by Alaska's News Source.",
+      "subjects": [
+        "Arctic refuge coastal plain leasing",
+        "limits on leasing and surface use",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:40:46.751Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a99e13f9842617fd3a14cea7cf89c126b0b7541686c0d0ea331c954451b17bb3",
+      "kind": "record",
+      "url": "https://www.alaskasnewssource.com/2026/07/08/doj-settles-state-lawsuit-against-oil-gas-leasing-program/",
+      "date": "2026-07-07",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Justice Department settlement of two Alaska suits over the 2024 Arctic refuge coastal plain oil and gas leasing program",
+      "note": "The Justice Department, under his lead, settled two suits from Alaska and its development authority, stating that the 2024 program broke the 2017 tax law by closing 75% of the coastal plain to leasing and limiting surface disturbance to 995 acres instead of 2,000. Date is the Tuesday before the July 8 story.",
+      "subjects": [
+        "Arctic refuge coastal plain leasing",
+        "opening closed public land to leasing",
+        "limits on leasing and surface use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:40:46.751Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "48a1353f0189e1f4cfa4b51e465e2b98706f6338ab145d656eb39540a2fd22ea",
+      "kind": "own-words",
+      "url": "https://www.mediaite.com/media/news/trumps-ag-tells-foxs-bartiromo-he-wont-promise-definitive-answer-on-whether-2020-election-was-rigged-but-insists-theres-a-ton-of-evidence/",
+      "date": "2026-05-17",
+      "date_precision": "day",
+      "passage": "“Well, there’s a ton of evidence that the election was rigged,” Blanche replied.",
+      "note": "Mediaite report of Blanche's answer to Maria Bartiromo on Fox 'Sunday Morning Futures', 17 May 2026. The Fox original was not opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1a1bf1aed67348dabeda65999c32ced5a9c880578d543a254d87ddb133b65176",
+      "kind": "own-words",
+      "url": "https://www.mediaite.com/media/news/trumps-ag-tells-foxs-bartiromo-he-wont-promise-definitive-answer-on-whether-2020-election-was-rigged-but-insists-theres-a-ton-of-evidence/",
+      "date": "2026-05-17",
+      "date_precision": "day",
+      "passage": "“I’m not going to promise there’s going to be a definitive answer,” Blanche said.",
+      "note": "Same interview, asked if the DOJ work would give a definitive answer on whether 2020 was stolen. He did not say whether he thinks it was stolen. Published by Mediaite.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.207Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -392,6 +477,50 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.923Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "Arctic refuge coastal plain leasing",
+        "limits on leasing and surface use",
+        "oil and gas energy independence",
+        "offshore wind cancellation payments tied to fossil fuel investment",
+        "coal company enforcement case"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: general federal drilling news, none naming him",
+        "search 2 offshore drilling or public lands leasing: Interior and advocacy pages, none naming him",
+        "search 3 fracking or coal mining: news on a Justice Department coal-company probe ended under his deputy office; nothing in his own words; not fetched",
+        "search 4 energy issues: advocacy group pages and confirmation coverage; fetched https://www.lcv.org/bio/todd-blanche/ (advocacy group claims, not his words, not saved)",
+        "search 5 statement drilling permits or lease sale or Arctic refuge: found his statement on the Arctic refuge leasing settlement, fetched https://www.alaskasnewssource.com/2026/07/08/doj-settles-state-lawsuit-against-oil-gas-leasing-program/",
+        "search 6 official site justice.gov drilling oil gas energy: enforcement releases and a Gulf exemption release, none with his own words on the subject; his own press release on the settlement not found",
+        "extra search for the justice.gov settlement release: not found, only news coverage",
+        "blocked: https://courthousenews.com/trump-settles-suits-challenging-biden-era-oil-restrictions-in-alaska/ (fetch returned no text with his name)",
+        "Ballotpedia and congress.gov not reviewed: he is an appointed official, not a legislator"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:40:46.751Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Todd Blanche \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Todd Blanche January 6 2021 electoral votes statement objection",
+        "search: Todd Blanche 2020 election Biden won legitimately OR lost interview",
+        "opened: https://www.mediaite.com/media/news/trumps-ag-tells-foxs-bartiromo-he-wont-promise-definitive-answer-on-whether-2020-election-was-rigged-but-insists-theres-a-ton-of-evidence/",
+        "tried to open: https://www.judiciary.senate.gov/download/2025-02-12-qfr-responses-blanche?download=1 (PDF came back unreadable; answer not read)",
+        "no interview or debate search under that exact wording beyond the above; no January 2021 statement found (he was not in Congress)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.207Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

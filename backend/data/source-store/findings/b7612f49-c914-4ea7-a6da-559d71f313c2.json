@@ -671,6 +671,22 @@
       "found": 2,
       "at": "2026-12-22T23:30:19.824Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Derek Tran \"2020 election\" Biden won OR stolen OR fraud (nothing about him)",
+        "search: Derek Tran congressman Biden legitimately won 2020 election debate (nothing)",
+        "search: \"Derek Tran\" Jan. 6 certify election (only 2025 certification coverage, nothing from him)",
+        "Not run: separate Jan 6 2021 search by name (he took office in 2025 and was not in Congress in 2021); no pages opened"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

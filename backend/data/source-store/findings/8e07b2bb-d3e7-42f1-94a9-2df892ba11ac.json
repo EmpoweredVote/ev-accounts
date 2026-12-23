@@ -51,6 +51,51 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.619Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and public land leasing",
+        "fracking",
+        "coal mining",
+        "drilling permits and lease sales",
+        "Arctic refuge",
+        "energy production",
+        "energy for AI data centers"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 oil gas drilling: returned general drilling-policy coverage and hearing transcripts; none quoted him on drilling",
+        "search 2 offshore drilling or public lands leasing: returned Interior leasing program pages and advocacy releases; nothing naming him",
+        "search 3 fracking or coal mining: returned general coal and fracking policy stories; nothing naming him",
+        "search 4 energy issues: returned stories on his remarks about power demand from AI and on regulation generally; no sentence on drilling or mining; not saved as off-subject",
+        "search 5 statement on drilling permits, lease sale or Arctic refuge: returned advocacy releases and news on the refuge sales; nothing naming him",
+        "search 6 official site (whitehouse.gov/ostp) drilling oil gas energy: the office's page describes the director's role as technology policy; no drilling or mining statement found; the energy pages are from the wider White House, not him",
+        "the office's own page https://www.whitehouse.gov/ostp/ read: director role is science and technology policy",
+        "Ballotpedia: page fetched, nothing on drilling or fossil fuels",
+        "not reviewed: congress.gov (he is an executive-branch official with no votes or sponsorships)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:39:30.320Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Kratsios \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Michael Kratsios January 6 2021 electoral votes statement objection",
+        "search: Michael Kratsios \"2020 election\" interview OR debate",
+        "search: Kratsios OR Sonderling asked whether Biden won 2020 election confirmation hearing answer (no 2020-election item for Kratsios)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.206Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

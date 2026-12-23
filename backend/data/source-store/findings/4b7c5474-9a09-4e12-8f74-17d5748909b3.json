@@ -751,5 +751,24 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Brandon Gill \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Brandon Gill January 6 2021 electoral votes statement objection",
+        "search: Brandon Gill \"2020 election\" interview OR debate",
+        "search: \"Brandon Gill\" Biden 2020 election stolen OR rigged OR legitimately Congress",
+        "search: Rep. Brandon Gill says Trump won 2020 election",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (not listed as a member)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

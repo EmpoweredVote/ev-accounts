@@ -1507,6 +1507,28 @@
         "fetched_at": "2026-12-22T23:30:19.960Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "36f2361cfb029a8a66503bd56592f66c664c76bdecf4d3254bfb2e83384f8f4f",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, January 6, 2021 count: she is recorded Nay on this vote on agreeing to an objection to electoral votes. The roll-call page give",
+      "note": "House Clerk roll call, January 6, 2021 count: she is recorded Nay on this vote on agreeing to an objection to electoral votes. The roll-call page gives no reason. Same result on roll011.xml. Published by the Clerk of the House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.228Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1566,6 +1588,24 @@
       "found": 7,
       "at": "2026-12-22T23:30:19.960Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Elissa Slotkin January 6 2021 electoral votes statement 2020 election Biden won",
+        "search: Slotkin statement January 6 2021 electoral certification Biden",
+        "opened: https://www.michiganpublic.org/politics-government/2021-01-06/how-michigan-politicians-responded-to-situation-at-the-u-s-capitol (no election statement by her in the text)",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: separate interview/debate search and full-name 2020 search (only combined queries run)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.228Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

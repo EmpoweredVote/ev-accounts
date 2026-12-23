@@ -1281,6 +1281,66 @@
           "sha256": "4dfd16e51104e68caa6b029f9f8b6342c4077c633de852acb5bbc54d44882c3a"
         }
       }
+    },
+    {
+      "id": "20dc11b2e55cd023bbb8e084a8bc087afefcaa569d5037ad4dc43be0cb7e5224",
+      "kind": "own-words",
+      "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-speaks-on-senate-floor-about-violence-at-the-us-capitol-and-2020-election-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "No evidence whatsoever of this rigged election and this fraudulence.",
+      "note": "Senate floor remarks on Jan 6, 2021, published on his Senate site. Says there was no evidence of a rigged election or fraud. A fragment, not a full sentence; he does not name the winner in the text retrieved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "97a204e0fa323a46ce32d4594c463d99e302ddd28f09bfd278d6022b184fff0c",
+      "kind": "own-words",
+      "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-speaks-on-senate-floor-about-violence-at-the-us-capitol-and-2020-election-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "This mob was inspired by a President who cannot accept defeat.",
+      "note": "Same floor remarks. Implies the president lost; does not name Biden as winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "01c2e697542c28fd37336a7069288b2c5c3a70d6fe035f8d94c1a9fefa63fb83",
+      "kind": "own-words",
+      "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-statement-on-outcome-of-2020-presidential-election",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Senate Democratic Whip Dick Durbin (D-IL) today released the following statement on the outcome of the 2020 presidential election: “President-elect Joe Biden is a public servant in the best sense of the term.",
+      "note": "Own press release, Nov 7, 2020. Only calls Biden president-elect; no comment on fairness.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.222Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1315,6 +1375,21 @@
       "found": 10,
       "at": "2026-12-22T19:23:41.482Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Richard Durbin \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.durbin.senate.gov/newsroom/press-releases/durbin-speaks-on-senate-floor-about-violence-at-the-us-capitol-and-2020-election-certification",
+        "opened: https://www.durbin.senate.gov/newsroom/press-releases/durbin-statement-on-outcome-of-2020-presidential-election"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.222Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

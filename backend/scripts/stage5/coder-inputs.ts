@@ -25,6 +25,7 @@
  * pre-fill's fixed sentence is never collapsed: it stays word for word. The same refusal applies: the collapsed
  * file must rebuild every finding, note included, exactly as the store holds it.
  */
+import { ladderSize } from '../lib/ladderSize.js';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { summaryJobSection, withSummaryJob } from '../lib/stage5CoderSummary.js';
@@ -138,7 +139,10 @@ function main() {
   const table = tablePath ? (JSON.parse(readFileSync(tablePath, 'utf8')) as { bills: Record<string, BillTableRow> }).bills : undefined;
   if (table) rulings.text = BILL_TABLE_NOTE + rulings.text;
   const index = instrumentIndex(store);
-  const template = readFileSync(one('template', TEMPLATE), 'utf8').replace(/<!--[\s\S]*?-->\n?/g, '');
+  // The template says five rungs; a topic with a written exception (ladderSize) gets its own count.
+  const rungCount = ladderSize(config.topic_key);
+  const fiveRungs = readFileSync(one('template', TEMPLATE), 'utf8').replace(/<!--[\s\S]*?-->\n?/g, '');
+  const template = rungCount === 5 ? fiveRungs : fiveRungs.replace('the five rungs', 'the four rungs').replace('(1–5, halves allowed)', `(1–${rungCount}, halves allowed)`);
   // `coder_summaries: true` in the config (or --with-summary for one run): the coder also writes each seated or
   // doesnt-fit person's summary (lib/stage5CoderSummary.ts).
   // The sides come from --sides, or from topic-profile.json beside the config.

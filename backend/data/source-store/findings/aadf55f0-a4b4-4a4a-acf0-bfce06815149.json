@@ -1085,6 +1085,48 @@
         "fetched_at": "2026-11-13T20:40:51.731Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f08d226ea291f800ca30561a969117a2bf3091520f4abb78eab626b2d712bfaf",
+      "kind": "own-words",
+      "url": "https://jeffwilson.src.wastateleg.org/?p=727",
+      "date": "2024-04-27",
+      "date_precision": "day",
+      "passage": "All we’re really doing is banishing a supremely useful form of energy, ducking any discussion of whether this makes sense, and abandoning the principle that utility regulation should reduce costs for consumers.",
+      "note": "In an op-ed in the Longview Daily News, he criticizes HB 1589, which phases out natural gas service in the Puget Sound Energy area, and says he voted no. This concerns gas use, not drilling itself.",
+      "subjects": [
+        "natural gas phaseout",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:06.753Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ffb8690d4783409099631d9960c7bfe79de2af9288ca20a18c7fc57bc081830d",
+      "kind": "own-words",
+      "url": "https://jeffwilson.src.wastateleg.org/gas-prices-sea-lion-threat-among-top-issues-2024-session/",
+      "date": "2023-10-04",
+      "date_precision": "day",
+      "passage": "Nearly everyone understands the reason – the high-cost cap-and-trade program passed by our colleagues in 2021, which every member on my side of the aisle opposed.",
+      "note": "In a newsletter, he blames the state's cap-and-trade program for high gas prices. Nothing on drilling or mining; saved only because nothing closer was found.",
+      "subjects": [
+        "gas prices",
+        "cap-and-trade"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T23:03:06.753Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1111,6 +1153,32 @@
       ],
       "found": 3,
       "at": "2026-11-13T20:40:51.731Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "natural gas phaseout",
+        "moving to clean energy",
+        "gas prices and cap-and-trade",
+        "drilling and mining of oil, gas, coal"
+      ],
+      "places": [
+        "status: sitting state senator for the 19th district, term through January 2029; not on the 2026 ballot (official site and Ballotpedia confirm office)",
+        "On the Record (0 appearances)",
+        "search 1 (oil gas drilling): returned his official site and Ballotpedia; nothing on drilling; found natural gas phaseout op-ed and gas price newsletter",
+        "search 2 (offshore drilling / oil and gas leasing): nothing on him; results were federal officials",
+        "search 3 (fracking OR coal mining): nothing on fracking or coal mining by him; results were his site pages on other topics",
+        "search 4 (energy issues): nothing on drilling; his site pages on fuel prices",
+        "search 5 (fossil fuels / natural gas / coal mine statement): nothing on him; results were about a West Virginia plant",
+        "search 6 (site-restricted search of his official site): returned no pages from his site, only state oil and gas regulation pages",
+        "his official site (fetched two posts: natural gas op-ed, gas price newsletter)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not opened, only search listing seen"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:03:06.753Z",
       "by": "source-collector"
     }
   ]

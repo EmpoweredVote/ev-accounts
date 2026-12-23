@@ -1134,6 +1134,25 @@
       "found": 4,
       "at": "2026-12-23T00:42:08.145Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Nathaniel Moran \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Nathaniel Moran January 6 2021 electoral votes statement objection",
+        "search: Nathaniel Moran statement objecting electoral votes Pennsylvania Arizona reason",
+        "search: Nathaniel Moran Biden 2020 election legitimate asked town hall OR interview",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml (no Moran entry appears in the data returned; his vote not established)",
+        "opened: https://www.tpr.org/government-politics/2021-01-07/who-are-the-texas-representatives-that-objected-to-election-results (Moran not on its list of objecting Texas members; no quotes; list not saved as evidence)",
+        "opened: https://dallasnews.com/... 2021/01/05 list article via texastribune/other (Moran not mentioned)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

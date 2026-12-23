@@ -1,0 +1,84 @@
+{
+  "politician_id": "a36125f1-4a29-5ec0-8f9d-8581019e8c34",
+  "findings": [
+    {
+      "id": "500714c693be633f02cc87ecb69fff1eb7332d56006afca3e34efe1d38e19503",
+      "kind": "own-words",
+      "url": "https://www.loudounnow.com/news/education/school-board-votes-to-keep-book-in-elementary-school-libraries-after-challenge/article_7885a0aa-4a94-48ce-b124-d6092b77e2c7.html",
+      "date": "2026-06-30",
+      "date_precision": "day",
+      "passage": "Jon Pepper (Dulles) said he and all of the board members had read the book and said he saw “pretty much no sexual content of any kind in the book.”",
+      "note": "On the challenged book. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:37.293Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/ld_keep.txt",
+          "sha256": "1197d657a720fde2d14bbd4c91c4115743cd0a5ed3ed291fa4492b49bfac3399"
+        }
+      }
+    },
+    {
+      "id": "a1486d5d3b7168ef65aa5db4a586559f3037585ecbd3430f3dcbac625b7396db",
+      "kind": "record",
+      "url": "https://www.loudounnow.com/news/education/school-board-votes-to-keep-book-in-elementary-school-libraries-after-challenge/article_7885a0aa-4a94-48ce-b124-d6092b77e2c7.html",
+      "date": "2026-06-30",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Motion to keep Parachute Kids in elementary school libraries (board committee)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "A board committee kept the graphic novel Parachute Kids by Betty Tang in elementary school libraries. Tally: unanimous (number not stated). Text on the page: Pepper moved to retain the book and the committee approved it unanimously. Known from a news report; not checked against the minutes. Date is the article date; meeting was the week before. Census gate: none.",
+      "subjects": [
+        "school library books",
+        "review of challenged books",
+        "books by grade or age"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:37.293Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/ld_keep.txt",
+          "sha256": "1197d657a720fde2d14bbd4c91c4115743cd0a5ed3ed291fa4492b49bfac3399"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.loudounnow.com/news/education/school-board-votes-to-keep-book-in-elementary-school-libraries-after-challenge/article_7885a0aa-4a94-48ce-b124-d6092b77e2c7.html",
+        "search: Loudoun school board 2024 2025 vote library book removal appeal",
+        "search: Loudoun school board candidates 2023 questionnaire library books",
+        "search: LoudounNow 2024 2025 book challenge appeal committee",
+        "search: LoudounNow select committee book challenge 2024",
+        "search: Loudoun School Board 2024 committee vote challenged book"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

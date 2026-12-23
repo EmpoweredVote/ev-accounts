@@ -606,7 +606,132 @@
           "sha256": "b7690ba99952e803e7b003f5e7316967279ebfbe9a14853277e8a610ed0fa1cb"
         }
       }
+    },
+    {
+      "id": "1800107b5f3b8f2f8bff980ef9117ccf1d8f4cfe5e0e72822b89749de8432194",
+      "kind": "own-words",
+      "url": "https://www.ernst.senate.gov/news/press-releases/ernst-statement-on-electoral-college-vote-count",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "As a senator, my job is not to overturn the will of voters and choose winners of elections—just like it’s not the House of Representatives’ to handpick who serves as Iowa’s second district congresswoman.",
+      "note": "Ernst's own Senate press release on Jan 6 2021; the reason she gave for not objecting. It does not name the presidential winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68256ac0fa17c9f7285ec97cfa2d93d286702a09585d7a91e785a7508e02d511",
+      "kind": "own-words",
+      "url": "https://www.ernst.senate.gov/news/press-releases/ernst-statement-on-electoral-college-vote-count",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "However, objecting to the Electoral College vote count will not change the outcome.",
+      "note": "Same Jan 6 2021 release; a second reason given. She also says many Iowans are disappointed by the results and refers to the new administration.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "efccaa55ae4df1a4652aefedd33b1a12da4954f639eb9c038491f14a6041901b",
+      "kind": "own-words",
+      "url": "https://kaaltv.com/?p=34994",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "“The election has been certified, okay? But there may be discrepancies that need to be addressed by those states,” Ernst responded.",
+      "note": "Said at a North Iowa town hall, reported by KAAL-TV. The page has no date; 2022 is inferred from a midterm reference, so treat the date as approximate. Ernst does not say here who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a42f9437ade9322233be2ca651ab88ab3dd1b705cb57e9f10c4c8a07fa961ffb",
+      "kind": "own-words",
+      "url": "https://www.ernst.senate.gov/news/columns/joni-ernst-washington-democrats-are-gaslighting-the-american-people",
+      "date": "2022-01-14",
+      "date_precision": "day",
+      "passage": "Just last year, Washington insiders colluded to try to overturn the will of the people of Iowa in a fair and free election.",
+      "note": "Ernst's own column. It is about Iowa's Second District House race, not the presidential result. She does not say who won the presidential race. Open point not settled.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ef1067948615f368250b45a82b0651170189522db030d2a42ed20017cabed669",
+      "kind": "own-words",
+      "url": "https://radio.foxnews.com/2020/11/19/sen-joni-ernst-r-ia-shoots-down-trump-legal-teams-rigged-election-claims-absolutely-outrageous",
+      "date": "2020-11-19",
+      "date_precision": "day",
+      "passage": "But to insinuate that Republican and Democratic candidates paid to throw off this election I think is absolutely outrageous.",
+      "note": "Ernst in a Fox News Radio interview (date taken from the page address). She also said any fraud should be brought to court with proof. She does not say who won or whether the election was fair overall. Open point not settled.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Joni Ernst January 6 2021 electoral votes statement objection",
+        "search: Joni Ernst \"2020 election\" Biden won legitimately interview town hall",
+        "search: Joni Ernst Biden won 2020 election legitimately OR fair Gazette",
+        "opened: https://www.ernst.senate.gov/news/press-releases/ernst-statement-on-electoral-college-vote-count",
+        "opened: https://kaaltv.com/?p=34994",
+        "opened: https://www.ernst.senate.gov/news/columns/joni-ernst-washington-democrats-are-gaslighting-the-american-people (about the Iowa House race, not saved)",
+        "lead only, not opened: Fox News Radio Nov 19 2020 interview; Gazette Dec 2020 reports; Bleeding Heartland",
+        "search: Joni Ernst Biden legitimately won 2020 election",
+        "search: Joni Ernst Biden won 2020 election interview Ernst said legitimate",
+        "opened: https://www.ernst.senate.gov/news/columns/joni-ernst-washington-democrats-are-gaslighting-the-american-people",
+        "opened: https://radio.foxnews.com/2020/11/19/sen-joni-ernst-r-ia-shoots-down-trump-legal-teams-rigged-election-claims-absolutely-outrageous",
+        "blocked: https://votesmart.org/public-statement/1414626/cnn-state-of-the-union-transcript-interview-with-sen-joni-ernst&speechType=3 (404)"
+      ],
+      "found": 5,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

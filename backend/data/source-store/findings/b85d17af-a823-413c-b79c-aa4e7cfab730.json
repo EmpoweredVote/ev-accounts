@@ -90,6 +90,27 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "4ae3ce68350988fbb0e01433f3da929ca532541461830b85599c195558b719bf",
+      "kind": "own-words",
+      "url": "https://www.kirkmcpike.com/issues",
+      "date": "2026-12",
+      "date_precision": "month",
+      "passage": "Kirk knows that addressing the climate crisis will require action at the state level to phase out carbon-heavy energy sources while also expanding the capacity of Virginia’s electrical grid to support the electrification of cars, appliances, and heating.",
+      "note": "Campaign issues page says state action is needed to phase out carbon-heavy energy sources. It does not mention drilling or mining directly; closest statement found.",
+      "subjects": [
+        "phasing out carbon-heavy energy",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:48.813Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -137,6 +158,37 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "phasing out fossil fuels",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "clean energy",
+        "pipelines"
+      ],
+      "places": [
+        "status check: the campaign site names him as a Virginia House of Delegates member for District 5 since February 2026 (formerly Alexandria City Council); the House seat is not on a 2026 ballot",
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): nothing about this person",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): nothing about this person",
+        "search 3 (name + fracking / coal mining): nothing about this person",
+        "search 4 (name + energy issues): nothing about this person; found his own campaign site by direct fetch instead",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement): nothing about this person",
+        "search 6 (site search of his campaign site for drilling oil gas energy): no results from the site; read its issues page directly",
+        "https://www.kirkmcpike.com/issues (read; clean energy section, nothing on drilling or mining itself)",
+        "blocked: https://ballotpedia.org/Kirk_McPike (empty response)",
+        "blocked: https://lis.virginia.gov/members/S112 (page needs JavaScript)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:33:48.813Z",
+      "by": "source-collector"
     }
   ]
 }

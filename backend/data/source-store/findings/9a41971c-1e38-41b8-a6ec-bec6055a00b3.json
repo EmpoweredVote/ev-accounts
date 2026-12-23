@@ -1048,6 +1048,26 @@
           "sha256": "31142b6945155293922f5ef6ca794fc5ab0a09107b50a423197be2ec5fcaba1f"
         }
       }
+    },
+    {
+      "id": "8e1f804550f4e4c284c3bdbc0eecea741f48df4c9db6de2c5637e69a71e914c7",
+      "kind": "own-words",
+      "url": "https://www.risch.senate.gov/news/press-releases/risch-on-u-s-capitol-riots-and-vote-to-certify-the-results-of-the-2020-presidential-election/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Freedom and law and order will always triumph.“The business we conducted today showed there is deep distrust in the integrity and veracity of our elections.",
+      "note": "Risch's own Senate release, Jan 6 2021, titled as being about the riots and his vote to certify the 2020 results. He does not name the winner or give an objection reason beyond this. The roll-call vote itself was not seen on an official page.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.220Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1079,6 +1099,24 @@
       "found": 4,
       "at": "2026-10-22T21:28:44.625Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jim Risch January 6 2021 electoral votes statement objection",
+        "search: Jim Risch \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Risch Crapo Idaho commission irregularities 2020 presidential election Congressional Record",
+        "opened: https://www.risch.senate.gov/news/press-releases/risch-on-u-s-capitol-riots-and-vote-to-certify-the-results-of-the-2020-presidential-election/",
+        "opened: https://www.crapo.senate.gov/media/newsreleases/crapo-risch-submit-idaho-committees-recommended-standards-for-fair-and-honest-elections-to-congressional-record (joint Risch/Crapo statement Jan 5 2021 calling for a commission on irregularities; exact sentence not returned, so not saved)",
+        "blocked: https://www.risch.senate.gov/?p=10338 (HTTP 403)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

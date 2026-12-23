@@ -1,0 +1,52 @@
+{
+  "politician_id": "d488e7ca-f069-4b5f-9deb-cf7d4f277da7",
+  "findings": [
+    {
+      "id": "ecbd38655bbf0b37d83e33a0e9bc07bac4d8494c1a0d03998e560609157263dc",
+      "kind": "own-words",
+      "url": "https://communityimpact.com/mckinney/education/mckinney-isd-board-amends-challenge-process-for-library-materials/",
+      "date": "2026-10-27",
+      "date_precision": "day",
+      "passage": "“I love the fact that we have an opportunity for our parents to be an intimate part of this process for their kids,” trustee Kenneth Ussery said. “I just want to encourage our parents to really know what it is that their kids are reading and looking at.”",
+      "note": "On the library purchase process. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:16:12.612Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/mck_ci_amend.txt",
+          "sha256": "3d5bba525520c47b1b52145c823c798d1b13ccf0b63d3b7fcdc6a3f48fb7721f"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://communityimpact.com/mckinney/education/mckinney-isd-board-amends-challenge-process-for-library-materials/",
+        "search: \"McKinney ISD\" school board library book challenge reconsideration vote trustees",
+        "search: McKinney ISD board 2023 level III appeal book moved to middle school",
+        "search: McKinney ISD trustee election 2026",
+        "search: \"Roxane Morrison\" McKinney ISD trustee"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

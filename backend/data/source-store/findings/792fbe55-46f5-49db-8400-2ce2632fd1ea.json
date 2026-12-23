@@ -1273,6 +1273,25 @@
       "found": 5,
       "at": "2026-12-22T23:30:19.510Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Turner \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rep. Mike Turner Ohio January 6 2021 electoral votes statement objection",
+        "search: Rep. Mike Turner statement electoral college January 6 2021 certify",
+        "search: Michael R. Turner \"2020 election\" interview OR debate Dayton",
+        "opened: https://spectrumnews1.com/oh/dayton/news/2021/01/08/ohio-lawmakers-talk-capitol-hill-attack-and-electoral-vote (no quote from Turner)",
+        "opened: https://bgindependentmedia.org/?p=47973 (only a reporter's sentence about how he voted)",
+        "blocked: https://springfieldnewssun.com/news/heres-what-local-lawmakers-say-about-calls-to-remove-trump-electoral-college-votes/ZV6UWYVKXNB4HIUQV6SADUCGFY/ (HTTP 429)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.254Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

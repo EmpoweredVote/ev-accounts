@@ -1,0 +1,75 @@
+{
+  "politician_id": "b67ea1e2-f99b-43cd-813e-abef098122ad",
+  "findings": [
+    {
+      "id": "ad84078c4cb486fbc5254e7c4f64708c367a06269288d287f1f8e43ad09a6daa",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/brenda-ortiz-mcgrath-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "According to the American Library Association, in 2022 there were at least 45 attempts to restrict access to books in MA schools, disproportionately books that speak to the experiences of LGBTQ students and students of color. Would you oppose such book-banning efforts if they occurred in your city? YES",
+      "note": "Progressive Mass 2025 municipal questionnaire. The text is the group's question; the candidate's answer is the final word YES. Source type: questionnaire.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:34:49.929Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-B/pm-brenda-ortiz-mcgrath.txt",
+          "sha256": "a5d362b371b53e8f23b87203c3ec4b057c818c5f1aab193b94ba29269ccd005c"
+        }
+      }
+    },
+    {
+      "id": "b74d09022a074f5e5caa8eee882adb78a0ec3f3eb37705e68c56acbc15de19c9",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/brenda-ortiz-mcgrath-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Public education is the foundation of democracy. I will use my platform to defend public schools from privatization, censorship, and political interference — ensuring that Lynn’s students have access to inclusive, high-quality education rooted in equity and truth.",
+      "note": "Her own answer in the same questionnaire. About censorship of public schools generally; books are not named in this passage. Source type: questionnaire.",
+      "subjects": [
+        "school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T20:34:49.929Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave1-B/pm-brenda-ortiz-mcgrath.txt",
+          "sha256": "a5d362b371b53e8f23b87203c3ec4b057c818c5f1aab193b94ba29269ccd005c"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.progressivemass.com/brenda-ortiz-mcgrath-2025-questionnaire",
+        "search: \"Lynn School Committee\" book OR library challenge OR removal vote",
+        "search: Lynn school committee candidates 2023 2025 library books",
+        "search: Lynn OR Boston school committee member quote banned books"
+      ],
+      "found": 2,
+      "at": "2026-12-22T20:49:45.280Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

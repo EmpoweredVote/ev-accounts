@@ -1491,6 +1491,66 @@
         "fetched_at": "2026-12-22T23:30:19.382Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a6cd21ba46facaf50c6e4bc2899512adc9ac0a8c4c7bfacfc5f9d09857f65789",
+      "kind": "own-words",
+      "url": "https://strickland.house.gov/2021/01/07/media-press-releases-strickland-slams-domestic-terrorism-votes-certify-election-joe-biden",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“Joe Biden is the clear and legitimate President-Elect.",
+      "note": "Press release on Strickland's House website, Jan 7, 2021, titled as voting to certify the election of Joe Biden. She says Biden is the legitimate winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4ed5b7fb2b0a95a6dfb8d9032b35450f3be4294dae7f88d2399adf82e92edcc",
+      "kind": "own-words",
+      "url": "https://strickland.house.gov/2021/01/07/media-press-releases-strickland-slams-domestic-terrorism-votes-certify-election-joe-biden",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "All claims of fraud have unequivocally failed in the courts.",
+      "note": "Same Jan 7, 2021 House press release. She gives the courts' rejection of fraud claims as a reason.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "419991c58948b1cc82a0c998b681ea90ca458145b5bc7d2a1f709b6ab6e895eb",
+      "kind": "own-words",
+      "url": "https://strickland.house.gov/2021/01/07/media-press-releases-strickland-slams-domestic-terrorism-votes-certify-election-joe-biden",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“As I have said before, I came to work today to certify a free and fair election.",
+      "note": "Same Jan 7, 2021 House press release. She says she voted to certify because the election was free and fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1574,6 +1634,22 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.382Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Marilyn Strickland \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Kim Schrier January 6 2021 ... (results included Strickland release)",
+        "opened: https://strickland.house.gov/2021/01/07/media-press-releases-strickland-slams-domestic-terrorism-votes-certify-election-joe-biden",
+        "opened: https://spokesman.com/stories/2021/feb/07/one-month-later-northwest-lawmakers-reflect-on-hor (no Strickland quotes)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

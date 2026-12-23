@@ -1319,6 +1319,21 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.167Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Becca Balint \"2020 election\" Biden won OR stolen OR fraud (nothing about her)",
+        "search: Becca Balint January 6 2021 electoral votes Vermont state senator statement insurrection election",
+        "opened: https://capitolreleases.com/releases/37c37877-8df8-4966-ab0d-f2bc50e71210"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

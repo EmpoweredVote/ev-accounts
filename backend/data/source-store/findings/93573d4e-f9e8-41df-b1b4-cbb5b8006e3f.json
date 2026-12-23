@@ -619,6 +619,26 @@
         "fetched_at": "2026-12-22T23:30:20.075Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "35c5d6ffc90c65df6e8719476b2cfe3fba96f26faed4ed33fabed8edb127e430",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2022-05-26/nc-congressional-candidate-pat-harrigan-looks-to-win-back-charlotte-republicans",
+      "date": "2022-05-26",
+      "date_precision": "day",
+      "passage": "I think it’s clear Biden won the 2020 election,” he said.Whoever wins the race, their time in office may be short-lived.If the Republicans win a majority on the North Carolina Supreme Court, they may redraw the state’s congressional map.",
+      "note": "Harrigan's words in a WFAE interview during his 2022 run for Congress, as quoted by WFAE. The page ends the quote with a comma.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.232Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -650,6 +670,27 @@
       "found": 4,
       "at": "2026-12-22T23:30:20.075Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Pat Harrigan \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Pat Harrigan NC-10 candidate 2020 election Biden legitimate president debate interview",
+        "opened: https://www.wfae.org/politics/2022-05-26/nc-congressional-candidate-pat-harrigan-looks-to-win-back-charlotte-republicans",
+        "January 6 2021 search not run (not in office)",
+        "search: Pat Harrigan Did Joe Biden win 2020 election candidate forum",
+        "search: Pat Harrigan 2020 election Biden legitimate primary interview",
+        "opened: https://www.wfae.org/politics/2022-05-16/the-nc-primary-and-the-big-lie-what-gop-candidates-are-saying-about-the-2020-election (does not mention Harrigan)",
+        "opened: https://www.yahoo.com/news/nc-members-congress-agree-donald-025942884.html (does not mention Harrigan)",
+        "opened: https://harrigan.house.gov/media/in-the-news/fox-8-swing-state-ep-010-pat-harrigan (nothing on 2020)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.232Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

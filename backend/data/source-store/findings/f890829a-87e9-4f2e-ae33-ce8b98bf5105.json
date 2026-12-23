@@ -501,6 +501,34 @@
       "found": 0,
       "at": "2026-10-28T16:31:56.696Z",
       "by": "source-collector-wave2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "offshore drilling ban",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "all of the above energy",
+        "pipelines and export terminals"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings on file)",
+        "search 1 (name + oil gas drilling): returned only unrelated drilling industry pages; nothing on the subject",
+        "search 2 (name + offshore drilling or oil and gas leasing Virginia): returned general Virginia offshore drilling news that does not mention him; nothing on the subject",
+        "search 3 (name + fracking or coal mining): returned unrelated pages; nothing on the subject",
+        "search 4 (name + energy issues): returned general Virginia energy pages that do not mention him; nothing on the subject",
+        "search 5 (name + fossil fuels or natural gas or coal mine statement Virginia): returned advocacy group pages that do not mention him; nothing on the subject",
+        "search 6 (official site drilling oil gas energy): the Senate member page (https://apps.senate.virginia.gov/Senator/memberpage.php?id=S119) was read: confirms he is the sitting senator for District 24, serving since 2024, with a biography and committee list only; nothing on the subject",
+        "campaign site: blocked: https://www.dannydiggs.com (no content returned)",
+        "Ballotpedia: blocked: https://ballotpedia.org/J.D._Diggs (empty page returned)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:55:53.269Z",
+      "by": "source-collector"
     }
   ]
 }

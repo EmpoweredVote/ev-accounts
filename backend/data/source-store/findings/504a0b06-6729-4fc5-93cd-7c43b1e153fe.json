@@ -1016,6 +1016,68 @@
         "fetched_at": "2026-12-23T00:33:32.388Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "15255fa8eb65b2fe4d35f4fcb1bf329ef3407c9a6500155c3589cccd223f3af1",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/?p=2033",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "The constitution does not give Congress the authority to overturn elections.",
+      "note": "Her press release 'Young Kim Statement on Joint Session of Congress' on her House site, the day before the count. Reason given: Congress counts electors' votes and must respect state authority. Also says: 'The electoral college has voted and I will respect their vote.' Does not say whether the election was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "384883d1e772237c938cca857eae4d78b05b09ed7f76c21aac224bd81ab713d4",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/?p=2033",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "The electoral college has voted and I will respect their vote.",
+      "note": "Same press release, her own words on accepting the electoral vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "68b50358e488e51051dfe05cf9ee96c03319c362aa1b6512a2d908bf85c4bf96",
+      "kind": "record",
+      "url": "https://abc7.com/post/congress-capitol-building-california-name/9444612/",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Jay Obernolte (R-Big Bear Lake) all voted against confirming Biden's presidential win in both states.Only two Republicans from California voted with the majority to accept the results, Rep.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: ABC7 news report naming Kim as one of the two California members voting to accept. A separate search result said she did not vote on the Arizona objec",
+      "note": "ABC7 news report naming Kim as one of the two California members voting to accept. A separate search result said she did not vote on the Arizona objection and voted against the Pennsylvania objection; official roll call not opened (503), so treat exact per-state votes as unconfirmed.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1070,6 +1132,32 @@
       "found": 6,
       "at": "2026-12-23T00:33:32.388Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Young Kim January 6 2021 electoral votes statement objection",
+        "search: Young Kim voted object Arizona Pennsylvania electors",
+        "search: Young Kim 2022 OR 2024 debate Biden won 2020",
+        "search: Young Kim voted to certify / did not vote Arizona Pennsylvania",
+        "opened: https://youngkim.house.gov/?p=2033",
+        "opened: https://abc7.com/post/congress-capitol-building-california-name/9444612/",
+        "opened: https://calmatters.org/politics/elections/2024/10/presidential-election-california-republicans-certify/",
+        "blocked: https://clerk.house.gov/evs/2021/roll011.xml (503)",
+        "blocked: https://clerk.house.gov/evs/2021/roll010.xml (503)",
+        "blocked: https://localnewsmatters.org/... (403)",
+        "search: Young Kim 2020 election Biden won certified statement January 6 electoral college",
+        "search: Young Kim 2020 election Biden won Orange County congresswoman asked",
+        "search: Young Kim statement Capitol attack January 6 2021 Joe Biden electoral votes",
+        "opened: https://youngkim.house.gov/2021/01/06/young-kim-statement-violence-us-capitol (no words on the result)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

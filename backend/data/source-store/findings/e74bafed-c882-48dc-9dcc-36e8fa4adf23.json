@@ -43,6 +43,27 @@
         "fetched_at": "2026-11-24T16:23:44.540Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9113ff178140224c7233a0eaa45e8baa3a933d061679069015f1e34c47978f38",
+      "kind": "own-words",
+      "url": "https://www.stephenforslc.com/platform",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "While we can’t change geographic conditions that lead to inversion, we can and must take action to limit pollution created on the Wasatch Front, including investing in a robust mass transit system and implementing scaling fines for major polluters.",
+      "note": "Campaign platform line on air quality: mass transit and scaled fines for major polluters. Does not mention drilling or mining; saved only because nothing closer exists.",
+      "subjects": [
+        "pollution fines (off-subject, nothing closer)",
+        "moving away from car pollution"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:49:36.902Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -122,6 +143,38 @@
       ],
       "found": 1,
       "at": "2026-11-24T16:23:44.540Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "limits on drilling or mining",
+        "more drilling",
+        "opening closed public land",
+        "pipelines and export terminals",
+        "methane and spills",
+        "severance taxes",
+        "moving to clean energy",
+        "air pollution from major polluters"
+      ],
+      "places": [
+        "status: confirmed on the 2026 general-election ballot for Utah House District 21; the state's primary certification list and a news results page show he won the June 23 2026 primary",
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): nothing on the subject; no page naming him",
+        "search 2 (name + offshore drilling / oil and gas leasing Utah): nothing on the subject",
+        "search 3 (name + fracking OR coal mining): nothing on the subject",
+        "search 4 (name + energy issues Utah): nothing on the subject; a candidate-guide page lists only lake and air-quality items",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Utah): nothing on the subject",
+        "search 6 (site search of the campaign site for drilling oil gas energy): returned no pages from the site; nothing on the subject",
+        "campaign site https://www.stephenforslc.com/platform: read in full; no mention of drilling, mining, oil, gas or coal; only an air-quality line about fines for major polluters",
+        "https://www.ballotready.org/people/stephen-otterstrom: read; environment section covers only Great Salt Lake and air quality",
+        "blocked: https://ballotpedia.org/Stephen_Otterstrom (empty page / connection error)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:49:36.902Z",
       "by": "source-collector"
     }
   ]

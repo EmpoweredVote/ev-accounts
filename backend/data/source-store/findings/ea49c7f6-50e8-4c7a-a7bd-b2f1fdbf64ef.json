@@ -1,6 +1,29 @@
 {
   "politician_id": "ea49c7f6-50e8-4c7a-a7bd-b2f1fdbf64ef",
-  "findings": [],
+  "findings": [
+    {
+      "id": "46344da6c79c7ad05bf82315468b28b5003722cc6f735066ac8b0263733da52c",
+      "kind": "own-words",
+      "url": "https://reedyberg.com/",
+      "date": "2026-12-22",
+      "date_precision": "year",
+      "passage": "The CCA has driven up the cost of everything: fuel, food, farming inputs. Washington was already the 5th cleanest state in America before this law passed. It's an unneeded regulation that punishes working families and Valley farmers without measurable benefit. Reedy will fight to repeal it.",
+      "note": "Campaign issue item on repealing the state Climate Commitment Act (cap-and-invest law), citing fuel costs. It says nothing about drilling or mining itself; saved only because nothing closer exists. The page date is not shown; the 2026 campaign year is used.",
+      "subjects": [
+        "Climate Commitment Act repeal",
+        "fuel prices",
+        "clean energy rules (tangential, not about drilling or mining)"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:56:41.545Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +49,38 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:46:33.804Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues page",
+        "fossil fuels statements",
+        "Climate Commitment Act (fuel costs)"
+      ],
+      "places": [
+        "scope: Reedy Berg, Yakima city council member, won the Aug 4 2026 primary for state House district 15 position 2 and won the Nov 3 2026 general (state results data on file)",
+        "On the Record (0 appearances, 0 sources)",
+        "search 1 \"Reedy Berg\" oil gas drilling: returned only unrelated well and lease records; nothing on the person",
+        "search 2 \"Reedy Berg\" offshore drilling OR oil and gas leasing Washington: nothing on the person, only general offshore leasing pages",
+        "search 3 \"Reedy Berg\" fracking OR coal mining: nothing on the person, only general Appalachian coal pages",
+        "search 4 \"Reedy Berg\" energy issues: nothing on the person; unrelated energy pages",
+        "search 5 \"Reedy Berg\" fossil fuels OR natural gas OR coal mine statement Washington: nothing on the person; returned a different legislator's co-sponsored resolution, not used",
+        "search 6 site:reedyberg.com drilling oil gas energy: returned no pages from the site",
+        "campaign site https://reedyberg.com/ (read): issues section has one item on repealing the Climate Commitment Act, citing fuel cost; no mention of drilling, mining, oil, gas or coal production",
+        "campaign site preview copy https://fp-candidate-berg-ld15.pages.dev/ (read): same issue list, nothing on drilling or mining",
+        "https://www.ballotready.org/people/reedy-berg (read via summary): same Climate Commitment Act repeal item, nothing on drilling or mining",
+        "blocked: https://www.yakimawa.gov/council/reedy-berg/ (404)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: no page found for this person in search results"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:56:41.545Z",
       "by": "source-collector"
     }
   ]

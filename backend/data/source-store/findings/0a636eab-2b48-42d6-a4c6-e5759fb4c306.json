@@ -681,6 +681,68 @@
         "fetched_at": "2026-12-23T00:29:28.077Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "df722fcd17233df10f6680a507f82516bd1ed989b4508ee97ca351bafa909c4e",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/01/gop-candidates-in-co-swing-district-support-trump-and-question-obamacare/59281",
+      "date": "2024-01-26",
+      "date_precision": "day",
+      "passage": "Asked if they thought the 2020 election was “stolen from Donald Trump,” Andujo responded with “Yes,” James answered with a definitive “No,” and Evans said with “No ish.”",
+      "note": "Colorado Times Recorder (a news outlet) report of the January 2024 CD-8 party debate: asked whether the 2020 election was stolen from Trump, Evans answered 'No ish' (reporter wording: 'Evans said with \"No ish.\"'). Short fragment; he was not asked what 'ish' meant.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6545e631cb687c3bc13781287041e81d299961f3aeb5b94edc59baf80696a541",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/06/evans-joshi-will-vote-for-trump-support-his-tax-plan-and-question-the-2020-election-results/62234/",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Evans responded that those “aren’t yes-no questions,” saying that the election could have been tainted because information about Hunter Biden’s laptop was concealed by “big tech” companies.",
+      "note": "Colorado Times Recorder report of the June 1, 2024 debate with Janak Joshi; Evans's reply when pressed on the 'No-ish' answer. Reporter's paraphrase says he pointed to big tech hiding Hunter Biden laptop information as possible taint; the paraphrase is not his own words. Words of his spokesperson (not his own) in the Sept 12, 2024 article say he acknowledges the 2020 result while also citing interference by media and tech; not saved as his words.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c8139769e61a859e3f393265b64b3782003949733be99cdf8fc63dc45d9c5a20",
+      "kind": "record",
+      "url": "https://coloradotimesrecorder.com/2024/09/pointing-to-election-interference-of-the-media-tech-intelligence-officials-etc-evans-spokesman-defends-evans-for-questioning-the-legitimacy-of-the-2020-prez-election/64279/",
+      "date": "2024-09-12",
+      "date_precision": "day",
+      "passage": "Biden is president. Gabe has said it. There was interference. No doubt about it.”",
+      "act": "other",
+      "motion": "On the 2020 presidential result: These are the words of Evans's campaign spokesperson (Alan Philp) by email, not Evans himself, as published by Colorado Times Recorder. Says Biden is ",
+      "note": "These are the words of Evans's campaign spokesperson (Alan Philp) by email, not Evans himself, as published by Colorado Times Recorder. Says Biden is president and that there was 'interference'; does not say whether it changed who won. The same page reports Evans answered 'No-ish' when asked if 2020 was stolen (Jan 2024) and later said it is not a 'yes-no' question; those are the outlet's report of his words, not opened at the original.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.214Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -737,6 +799,27 @@
       "found": 5,
       "at": "2026-12-23T00:29:28.077Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Gabe Evans '2020 election' Biden won OR stolen OR fraud interview debate",
+        "search: Gabe Evans Colorado Politics debate 'No-ish' transcript",
+        "search: Gabe Evans 2020 election Biden is the president legitimate laptop",
+        "opened: https://coloradotimesrecorder.com/2024/06/co-congressional-candidate-evans-refused-to-say-the-2020-prez-election-was-legitimate-then-trump-endorsed-him-was-there-a-connection/62456/",
+        "opened: https://coloradotimesrecorder.com/2024/06/evans-joshi-will-vote-for-trump-support-his-tax-plan-and-question-the-2020-election-results/62234/",
+        "opened: https://coloradotimesrecorder.com/2024/09/pointing-to-election-interference-of-the-media-tech-intelligence-officials-etc-evans-spokesman-defends-evans-for-questioning-the-legitimacy-of-the-2020-prez-election/64279/",
+        "opened: https://coloradotimesrecorder.com/2024/01/gop-candidates-in-co-swing-district-support-trump-and-question-obamacare/59281",
+        "search: Gabe Evans 'Did Joe Biden win' answer",
+        "search: Gabe Evans 2020 election questionnaire"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.214Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -990,6 +990,46 @@
         "fetched_at": "2026-12-23T00:02:12.069Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "9de849ae1fccf74d598a2f0afee036632439f4d387e53e9324f56722ddabe616",
+      "kind": "own-words",
+      "url": "https://www.tillis.senate.gov/2021/1/tillis-statement-on-electoral-college-certification",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I will not oppose the certification of the Electoral College votes, and I will not embolden politicians in the future to appoint our presidents instead of having the American people duly elect them.”",
+      "note": "His Senate press release on Jan 6 2021. He did not object. The page reader's summary says he argued states, not Congress, certify elections and that overturning state results would set a harmful precedent; it also said he backed Trump's right to seek recounts and court challenges and raised mail-in voting concerns. The statement did not name a winner in the text captured. Quote is clipped by the reading tool.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.233Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "669f799d5f3691517016d038ff217aa15a9d576904479fd70ad43df7b2cfb0f9",
+      "kind": "own-words",
+      "url": "https://www.wfae.org/politics/2020-11-10/top-nc-republicans-arent-acknowledging-that-joe-biden-is-the-president-elect",
+      "date": "2020-11",
+      "date_precision": "month",
+      "passage": "His statement wasn’t as inflammatory as Bishop’s call to \"fight,\" but he also has not recognized that Biden is the president-elect.He Tweeted that “every vote legally cast must be counted and Americans should have confidence in our electoral system",
+      "note": "His tweet in Nov 2020 as quoted by WFAE (published 2020-11-10); exact tweet date not given. Does not name a winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.233Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1021,6 +1061,28 @@
       "found": 9,
       "at": "2026-12-23T00:02:12.069Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Thom Tillis \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Thom Tillis Biden won 2020 election interview legitimate",
+        "opened: https://www.tillis.senate.gov/2021/1/tillis-statement-on-electoral-college-certification",
+        "opened: https://www.wfae.org/politics/2020-11-10/top-nc-republicans-arent-acknowledging-that-joe-biden-is-the-president-elect",
+        "opened: https://www.yahoo.com/news/nc-members-congress-agree-donald-025942558.html",
+        "blocked: https://www.axios.com/local/charlotte/2021/01/06/sen-tillis-supports-certification-of-bidens-victory-244149 (403)",
+        "no statement from Tillis since 2021 found",
+        "search: Thom Tillis Biden won election free and fair 2020 statement",
+        "opened: https://www.tillis.senate.gov/2021/1/tillis-statement-on-president-elect-biden-s-inauguration (no statement on who won or fairness)",
+        "opened: https://www.yahoo.com/news/nc-members-congress-agree-donald-025942884.html (only repeats the January 2021 vote to certify; nothing on who won or fairness)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.233Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

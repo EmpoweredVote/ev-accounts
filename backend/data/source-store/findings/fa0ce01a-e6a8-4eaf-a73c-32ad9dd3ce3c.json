@@ -599,6 +599,90 @@
           "sha256": "f51e709edaac0b15ff27b3fbb54306cde27849280af8025211a505818c5407ef"
         }
       }
+    },
+    {
+      "id": "020d567737681fca9b2dadf76b7b7acd23e96c48a4fb42176fa109d57c8c7ea1",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2025/1539/ByCategory",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1539-2025",
+      "act": "yea",
+      "motion": "Third Reading RCS#201",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL House, Third Reading RCS#201, 2025-04-24: yea (tally 81–29); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Comm Sub); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-H1539-2025",
+          "sha256": "be503ee683aae086fae0589f2217860a7e360259adfabf6a0694bf2269f5dc25"
+        }
+      }
+    },
+    {
+      "id": "be1ed71f612e47c1c4404e82e8687e46bd3f795cdae8a5717a74714880f90097",
+      "kind": "record",
+      "url": "https://flsenate.gov/Session/Bill/2022/1467/ByCategory",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1467-2022",
+      "act": "yea",
+      "motion": "Third Reading RCS#4",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "FL Senate, Third Reading RCS#4, 2022-03-10: yea (tally 24–15); census gate: none.",
+      "subjects": [
+        "review of challenged school library books, which can remove a book for all students"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Enrolled); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:23:38.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/FL-HB1467-2022",
+          "sha256": "04632a09fecc3e122e903423b0c2630100da9212aadd75418cb11ad983c2e32c"
+        }
+      }
+    },
+    {
+      "id": "3e776bebd236848adb25f39d96cd5cf00d9f0bb88998da7a3d7164ae5b05518c",
+      "kind": "record",
+      "url": "http://flsenate.gov/Session/Bill/2019/1454/ByCategory",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-SB-1454-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2019-02-27, sponsor list on file",
+      "note": "prime sponsor of FL-SB-1454-2019 (introduced 2019-02-27, sponsor list on file): SB 1454 (2019 Florida Regular Session): Instructional Materials.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (S 1454 Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/FL-SB-1454-2019.txt",
+          "sha256": "5655a9a6b6f2e0235d1c18beb821b7bd7b77f2d97c5dd6f26db76b64f90a04a6"
+        }
+      }
     }
   ],
   "searches": [

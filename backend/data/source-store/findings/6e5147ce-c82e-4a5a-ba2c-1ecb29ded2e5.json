@@ -1,0 +1,55 @@
+{
+  "politician_id": "6e5147ce-c82e-4a5a-ba2c-1ecb29ded2e5",
+  "findings": [
+    {
+      "id": "fb31b619124ddafe236ce46e2d59096e29fc0bdd85f0789ed9674ded18ad2761",
+      "kind": "record",
+      "url": "https://docs.google.com/document/d/1sYWeqdcJEa10JgKPG3KSOjvJzKI-bvD_Ar34n-Iac5k/export?format=txt",
+      "date": "2022-11-30",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Removal of seven challenged books on appeal (voted against removing six of the seven)",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "Same seven appeals: Davis voted to keep six of the seven books. Here 'no' means against removal (on six of seven). Tally: not given. Text on the page: Davis voted to keep six of the seven books (more than any other trustee). Known from a third-party guide; not checked against the minutes. Third-party guide. Census gate: none.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:47.799Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/guideA.txt",
+          "sha256": "b371125ab101c0838cb67a8d4a157c28aa2290447abe69c8522a9f606df903e0"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://docs.google.com/document/d/1sYWeqdcJEa10JgKPG3KSOjvJzKI-bvD_Ar34n-Iac5k/export?format=txt",
+        "search: Frisco ISD trustees 2025 2026 library books vote SB 13",
+        "search: Frisco ISD 2025 candidates Q&A library books",
+        "search: Frisco ISD vote library books reconsideration trustees 2024 2025"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

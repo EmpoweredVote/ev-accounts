@@ -931,6 +931,66 @@
           "sha256": "7ff0feb91c41094e3997342aab9a8654cb17f9285a698074580558c7d7e9c3e5"
         }
       }
+    },
+    {
+      "id": "00f93ff554506011bc11daea40500f205fb1f002ff15d45369b8949fc597a950",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-statement-congratulating-president-elect-joe-biden-and-vice-president-elect-kamala-harris-",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Senator Maria Cantwell (D-WA) released the following statement congratulating President-elect Joe Biden and Vice President-elect Kamala Harris on winning the 2020 election: “Congratulations to the historic ticket of Joe Biden and Kamala Harris for winning the 2020 election.",
+      "note": "Press release on Cantwell's Senate website, dated Nov 7, 2020. She says Biden and Harris won. No statement found from her on the January 6 count or on fairness or fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0949596cee7fae60ff0f6d828c1b07a593a5fde55bb69e2d950131e0e800b294",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-statement-on-electoral-college-certification-attack-on-the-us-capitol",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Senator Maria Cantwell (D-WA) released the following statement after Congress voted to certify the Electoral College vote: “Democracy prevails and endures. In the end, Congress respected the will of the American people and upheld the rule of law.",
+      "note": "Cantwell's own press release after the electoral count. Does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ca20d6b5f2149ddce233a33fe3b8c8eecf9b7a3c21d0d72fa40554e91d48c371",
+      "kind": "own-words",
+      "url": "https://www.cantwell.senate.gov/news/press-releases/cantwell-response-to-trumps-prime-time-speech-attacking-election-integrity",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Washington State’s universal vote-by-mail system is safe and secure and so was the 2020 election.",
+      "note": "Cantwell's own press release responding to a Trump speech on election integrity. The date was read from the page as July 16, 2026 and is uncertain. She says the 2020 election was safe and secure; she does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.266Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1014,6 +1074,24 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.485Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maria Cantwell \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.cantwell.senate.gov/news/press-releases/cantwell-statement-congratulating-president-elect-joe-biden-and-vice-president-elect-kamala-harris-",
+        "search lead only (columbian.com Jan 6 2021): not opened",
+        "search: Maria Cantwell January 6 statement certification electoral votes Biden won election",
+        "opened: https://www.cantwell.senate.gov/news/press-releases/cantwell-statement-on-electoral-college-certification-attack-on-the-us-capitol",
+        "opened: https://www.cantwell.senate.gov/news/press-releases/cantwell-response-to-trumps-prime-time-speech-attacking-election-integrity"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

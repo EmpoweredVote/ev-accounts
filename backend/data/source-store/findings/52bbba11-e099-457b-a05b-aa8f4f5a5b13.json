@@ -2481,6 +2481,50 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "989f4516523108b46e73d5e3425a8ee5b026d8bd57c7bc6aa964b054fdc15a1a",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202110",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk Roll Call 10 (objection to Arizona electoral votes): Tonko voted Nay.",
+      "note": "House Clerk Roll Call 10 (objection to Arizona electoral votes): Tonko voted Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6460fb8c3a67b6f1cbbef8fef47c51ee2c47531f55713cdb31887600b9b56c34",
+      "kind": "record",
+      "url": "https://clerk.house.gov/Votes/202111",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk Roll Call 11 (objection to Pennsylvania electoral votes): Tonko voted Nay. His own certification statement was seen only as a search snipp",
+      "note": "House Clerk Roll Call 11 (objection to Pennsylvania electoral votes): Tonko voted Nay. His own certification statement was seen only as a search snippet, so it is not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.251Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2518,6 +2562,24 @@
       "found": 2,
       "at": "2026-12-22T23:30:19.339Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Paul Tonko January 6 2021 electoral votes statement objection",
+        "search: Paul Tonko \"2020 election\" Biden won OR stolen OR fraud statement",
+        "search: tonko.house.gov Tonko statement certification Electoral College vote Congress Biden Harris January 2021",
+        "opened: https://tonko.house.gov/news/documentquery.aspx?Page=56 (wrong date range; the certification release was not on it)",
+        "opened: https://clerk.house.gov/Votes/202110",
+        "opened: https://clerk.house.gov/Votes/202111"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.251Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1970,7 +1970,70 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "c41aae9c081e26b1bab68bccc6a05f7c0e9b841bbfaea626de05fefe39f55cc3",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona): Grothman recorded Nay.",
+      "note": "House Clerk roll call 10 (Arizona): Grothman recorded Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3fdfd3594fd10257ab4ecb014655f2ba26ce5ee56c4cf50aea9f7b3e3270faa5",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 11 (Pennsylvania): Grothman recorded Nay.",
+      "note": "House Clerk roll call 11 (Pennsylvania): Grothman recorded Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.267Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Glenn Grothman \"2020 election\" Biden won OR stolen OR fraud",
+        "opened: https://www.wispolitics.com/2021/u-s-rep-grothman-statement-on-capitol-chaos-election-certification/",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://www.wispolitics.com/2021/dc-wrap-tiffany-fitzgerald-oppose-electoral-votes-as-congress-finalizes-bidens-win-in-bipartisan-vote/",
+        "search: Bryan Steil January 6 2021 statement (also covered Grothman vote)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

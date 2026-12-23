@@ -2384,6 +2384,68 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "f59c707092f0b8da96bb65eb3e2ce0f026bc19b29d3355cd500fc3a9544095fa",
+      "kind": "own-words",
+      "url": "https://evans.house.gov/media-center/press-releases/evans-congratulates-biden-and-harris-welcomes-their-steady-leadership",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "7, 2020) – Congressman Dwight Evans (PA-03) issued the following statement:\"I am overjoyed to call Joe Biden and Kamala Harris our president-elect and vice president-elect!",
+      "note": "Evans's own press release on his House site, Nov. 7, 2020, calling Biden the president-elect.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b9200f44b0c3a12eb28c106279c4d52d0f76d2aa11a9796293e99e8bc48a3eaa",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call, Jan. 7, 2021 (the Pennsylvania objection; page shows only 'PA' per member). Evans voted Nay. No reason was given in the record.",
+      "note": "House Clerk roll call, Jan. 7, 2021 (the Pennsylvania objection; page shows only 'PA' per member). Evans voted Nay. No reason was given in the record.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "695686f701d59cdc972f00fe02c0de75c32413d467a3acb5c03dbaa34d7b2e64",
+      "kind": "own-words",
+      "url": "https://evans.house.gov/media-center/press-releases/evans-people-have-spoken-count-every-vote",
+      "date": "2020-11-03",
+      "date_precision": "day",
+      "passage": "3, 2020) – Congressman Dwight Evans (PA-03) issued the following statement:\"The people have spoken – and now we just need to follow the law and count every vote, so that everyone is actually heard.",
+      "note": "Evans's own House press release on election day 2020, before the result; says count every vote. Does not say who won or whether it was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.257Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2422,6 +2484,27 @@
       "found": 5,
       "at": "2026-12-22T23:30:19.276Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Dwight Evans \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Dwight Evans January 6 2021 electoral votes statement Congress certify Biden",
+        "search: Dwight Evans \"2020 election\" interview OR debate",
+        "opened: https://evans.house.gov/media-center/press-releases/evans-people-have-spoken-count-every-vote",
+        "opened: https://evans.house.gov/media-center/press-releases/evans-impeachment-necessary-remove-threat-america (nothing on the result)",
+        "opened: https://evans.house.gov/media-center/press-releases/evans-congratulates-biden-and-harris-welcomes-their-steady-leadership",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "search: Dwight Evans 2020 election free and fair Biden won",
+        "search: Evans statement January 6 2021 certify electors"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.257Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

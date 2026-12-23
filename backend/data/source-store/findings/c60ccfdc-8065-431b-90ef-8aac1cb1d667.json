@@ -691,6 +691,24 @@
       "found": 3,
       "at": "2026-12-23T00:39:57.140Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Michael Baumgartner \"2020 election\" Biden won OR stolen OR fraud (no relevant results)",
+        "search: Michael Baumgartner January 6 2021 electoral votes statement (no relevant results; he was Spokane County treasurer then, not in Congress)",
+        "search: Baumgartner Spokane 2020 election interview OR debate",
+        "opened: https://spokesman.com/stories/2024/oct/13/how-michael-baumgartner-became-the-frontrunner-to- (the reporter writes that he agreed Biden was legitimately elected; no direct quote from him, so not saved)",
+        "opened: https://spokesman.com/stories/2020/nov/09/northwest-republicans-react-to-biden-win-trumps-ch (does not mention him)",
+        "opened: https://www.yahoo.com/news/northwest-lawmakers-reflect-capitol-riot-030400138.html (his Jan 2025 words are about the peaceful 2025 certification, not the 2020 result; not saved)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.267Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

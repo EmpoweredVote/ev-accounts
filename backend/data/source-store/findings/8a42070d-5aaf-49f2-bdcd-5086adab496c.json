@@ -985,6 +985,91 @@
         "fetched_at": "2026-12-22T23:30:19.595Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fb1bf616f9b7160ea6386e633802586976cacfa59296d926588b22d2a6ed36d4",
+      "kind": "own-words",
+      "url": "https://patryan.house.gov/media/press-releases/congressman-pat-ryan-fights-back-against-house-gops-pro-pollution-anti-union",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "passage": "They’re selling out Hudson Valley families to appease the oil billionaires and corporate elites. For your kids and mine, for my friends in labor that are the backbone of our Hudson Valley economy, I promise I will keep working for you, not the special interests.",
+      "note": "Quote in a House-site release explaining his no votes on a week of bills, including ones cutting federal drilling lease fees and barring a presidential fracking moratorium on federal land. Criticizes the bills as favoring oil companies.",
+      "subjects": [
+        "fees for federal drilling leases",
+        "fracking moratorium on federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:41.828Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa96f07ea0f4cd4c8e04bf5208059a6843492f8ef327cc6377a45ee6077612ec",
+      "kind": "record",
+      "url": "https://patryan.house.gov/media/press-releases/congressman-pat-ryan-fights-back-against-house-gops-pro-pollution-anti-union",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6009-2023",
+      "act": "nay",
+      "note": "His release lists a vote against H.R. 6009, which it describes as reducing the fee oil companies pay before securing a lease to drill on federal lands. Source is his own release; the roll call page was not checked.",
+      "subjects": [
+        "fees for federal drilling leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:41.828Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "894ce0b977434a58173a1a2aea2178b72d2c04770515ff044423267263485384",
+      "kind": "record",
+      "url": "https://patryan.house.gov/media/press-releases/congressman-pat-ryan-fights-back-against-house-gops-pro-pollution-anti-union",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1121-2023",
+      "act": "nay",
+      "note": "His release lists a vote against H.R. 1121, which it describes as barring the President from placing a moratorium on fracking on federal lands. Source is his own release; the roll call page was not checked.",
+      "subjects": [
+        "fracking moratorium on federal land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:41.828Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "007b354b9c49494fa21713ad3f90d4b4038a69d18d08383fe05fc4fabb4115c9",
+      "kind": "record",
+      "url": "https://patryan.house.gov/media/press-releases/congressman-pat-ryan-fights-back-against-house-gops-pro-pollution-anti-union",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1023-2023",
+      "act": "nay",
+      "note": "His release lists a vote against H.R. 1023, which it describes as repealing the Greenhouse Gas Reduction Fund and the methane emissions penalty program. Related to methane, not drilling itself.",
+      "subjects": [
+        "methane emissions",
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:41.828Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1021,6 +1106,48 @@
       "found": 11,
       "at": "2026-12-22T23:30:19.595Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "fees for federal drilling leases",
+        "fracking moratorium on federal land",
+        "gas prices",
+        "moving to clean energy",
+        "methane emissions"
+      ],
+      "places": [
+        "On the Record: 0 appearances",
+        "search 1 \"Patrick Ryan\" oil gas drilling: returned only unrelated companies and lawyers, nothing on this member",
+        "search 2 \"Patrick Ryan\" offshore drilling OR public lands leasing: general leasing news, nothing naming this member",
+        "search 3 \"Patrick Ryan\" fracking OR coal mining: nothing about this member",
+        "search 4 \"Patrick Ryan\" energy issues: found the member's House site press releases (he goes by Pat Ryan, patryan.house.gov), two read and saved",
+        "search 5 \"Patrick Ryan\" statement drilling permits OR lease sale OR Arctic refuge: statements by other people only, nothing by this member",
+        "search 6 site:ryan.house.gov: wrong site (the member's site is patryan.house.gov); returned other people. Fetched patryan.house.gov/issues instead: one environment page, no drilling statements, not opened further",
+        "official site patryan.house.gov press releases: read two releases (March 2024 votes release, April 2026 gas price release)",
+        "blocked: https://ballotpedia.org/Pat_Ryan_(New_York) (page came back empty); 2026 ballot status not confirmed, the member's own site calls him Congressman in April 2026",
+        "congress.gov sponsorships: not reviewed"
+      ],
+      "found": 4,
+      "at": "2026-12-22T20:46:41.828Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Patrick Ryan \"2020 election\" Biden won OR stolen OR fraud Ulster County Executive",
+        "search: Pat Ryan congressman \"2020 election\" interview Trump lost OR \"big lie\" OR \"election denier\"",
+        "note: Pat Ryan was Ulster County Executive in Jan 2021 and entered Congress Sept 2022; no January 6 2021 vote. Search 2 (Jan 6 statement) not run separately; no pages about him on the 2020 result were opened."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.251Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

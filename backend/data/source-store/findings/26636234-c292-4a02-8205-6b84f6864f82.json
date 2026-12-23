@@ -2855,7 +2855,92 @@
           "sha256": "8a8af93cbca73eb7b7d5f23263803f22134236d6f468361b00d5ce5bfac22e83"
         }
       }
+    },
+    {
+      "id": "9c785338b28a645c3b871da7e393fdd286df6af53f1e936bd99f75ed29ca7897",
+      "kind": "own-words",
+      "url": "https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-denounces-justice-alito-urges-recusal-january",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "passage": "The inverted flag was a well-known symbol flown by far-right MAGA activists in early 2021—extremists who believed Donald Trump’s nonsensical election lie and who supported the goals of the January 6th assault on our democracy.",
+      "note": "Espaillat's official press release (2024-05-22) on Justice Alito; calls the claim about the 2020 election a lie. Fragment only (sentence over 125 characters).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "be7a46e7c46a92258c06afcbfd86e31c7adfe6fa6bf21eb9c92652b6e76dbf34",
+      "kind": "own-words",
+      "url": "https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-statement-marking-one-year-anniversary",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "“The insurrection incited by Donald Trump and abetted by his most ardent supporters and allies in Congress, was an assault on our American Democracy in an attempt to undermine the process to certify our election results.",
+      "note": "Espaillat's official press release marking the one-year anniversary of January 6; describes the attack as an attempt to undermine certification. Fragment.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "80834465c585a20e1fb197baf1f98f14f90e895dd6f49865a6602afb8473db71",
+      "kind": "own-words",
+      "url": "https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-reflects-fifth-year-january-6th-attack-us",
+      "date": "2026-01-06",
+      "date_precision": "day",
+      "passage": "Capitol Police and other law enforcement, their attempt to overturn the 2020 election failed.",
+      "note": "Espaillat's House office press release on the fifth anniversary of Jan 6. He also said he was at the Capitol that day, ready to certify the election. It does not name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.205Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Adriano Espaillat \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Adriano Espaillat January 6 2021 electoral votes statement objection",
+        "search: Adriano Espaillat \"2020 election\" interview OR debate",
+        "search: Espaillat statement Biden certified president January 6 2021 Trump election lie",
+        "opened: https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-statement-marking-one-year-anniversary",
+        "opened: https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-recognizes-second-year-attacks-january-6th",
+        "opened: https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-denounces-justice-alito-urges-recusal-january",
+        "opened: https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-statement-republican-voter-suppression-and",
+        "search: Espaillat 2020 election Biden won free and fair statement",
+        "search: Espaillat statement January 6 2021 electoral college certification",
+        "opened: https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-recognizes-second-year-attacks-january-6th - Jan 2023, no statement on who won or fairness",
+        "opened: https://espaillat.house.gov/media/press-releases/representative-adriano-espaillat-reflects-fifth-year-january-6th-attack-us"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

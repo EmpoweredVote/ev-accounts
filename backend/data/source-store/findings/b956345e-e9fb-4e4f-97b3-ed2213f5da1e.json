@@ -1888,6 +1888,88 @@
           "sha256": "ea6f891e5069bce45242fda15e25bf965aa524571f7cdb83e21c8f469ab1da93"
         }
       }
+    },
+    {
+      "id": "2f6da698fad292c04b42e9a52b769a9845ea388918919651c4d065335696b89b",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "29)Yes\"Today the Electoral College reflected the true will of the American people.",
+      "note": "Her answer (marked Yes) to a Texas survey on accepting the Electoral College result, as printed by ABC13 from the Texas Tribune survey. Reported by a news outlet; words are hers.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d114074f47f19a08aa9759851677bf56eb27f72d0ddd058f3dc228fe177879d",
+      "kind": "own-words",
+      "url": "https://sylviagarcia.house.gov/media/press-releases/congresswoman-sylvia-garcia-issues-statement-president-elect-joe-biden-and-vice",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "President-elect Joe Biden and Vice President-elect Kamala Harris are going to lead this country with heart and compassion.",
+      "note": "Her own House office press release the day the race was called; calls Biden the president-elect.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bef9d6ff3bb577c4b210a0b4901235fb9c92a1d858a202f88209094948cf0335",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call 10 (Arizona objection): she voted Nay. A vote record only; no reason given on the page. Roll call 11 (Pennsylvania, https://cler",
+      "note": "House Clerk roll call 10 (Arizona objection): she voted Nay. A vote record only; no reason given on the page. Roll call 11 (Pennsylvania, https://clerk.house.gov/evs/2021/roll011.xml, 2021-01-07): also Nay.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "74ff673991e4acbc938cffd62911eb7858ef927d9ca8777ccdbbac6c51fab6e5",
+      "kind": "own-words",
+      "url": "https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "\"Today the Electoral College reflected the true will of the American people. It cemented what America voted for in November, positive change and a promise towards progress and healing.",
+      "note": "More of the same source: Her answer (marked Yes) to a Texas survey on accepting the Electoral College result, as printed by ABC13 from the Texas Tribune survey. Reported by a news outlet; words are hers.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.082Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1919,6 +2001,44 @@
       ],
       "found": 8,
       "at": "2026-10-31T00:11:43.263Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sylvia Garcia January 6 2021 electoral votes statement Congress certify",
+        "search: Rep. Sylvia Garcia \"2020 election\" Trump lie fraud statement",
+        "opened: https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+        "opened: https://sylviagarcia.house.gov/media/press-releases/congresswoman-sylvia-garcia-issues-statement-president-elect-joe-biden-and-vice",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: separate full-name interview/debate search (budget spent on the two above plus record pages)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Sylvia Garcia January 6 2021 electoral votes statement Congress certify",
+        "search: Rep. Sylvia Garcia \"2020 election\" Trump lie fraud statement",
+        "opened: https://abc13.com/post/texas-republicans-president-elect-joe-biden-election-lawsuit-2020-presidential/8845647/",
+        "opened: https://sylviagarcia.house.gov/media/press-releases/congresswoman-sylvia-garcia-issues-statement-president-elect-joe-biden-and-vice",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "not run: separate full-name interview/debate search (budget spent on the two above plus record pages)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.082Z",
       "by": "source-collector"
     }
   ]

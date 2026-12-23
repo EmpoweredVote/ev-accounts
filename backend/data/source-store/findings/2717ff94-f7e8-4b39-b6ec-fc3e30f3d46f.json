@@ -1373,6 +1373,66 @@
           "sha256": "4dfd16e51104e68caa6b029f9f8b6342c4077c633de852acb5bbc54d44882c3a"
         }
       }
+    },
+    {
+      "id": "bbb2cf913586f766b7de388b0000c80a12aef86a1eae26e96f284907613f7373",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=88663",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "Senator Alex Padilla (D-Calif.), Ranking Member of the Senate Rules Committee, which oversees federal elections, released the following statement on President Trump’s continued unfounded election denial claims during a primetime address to the nation: “Let me lay out the facts: Donald Trump lost the 2020 election. Period.",
+      "note": "Press release 'Padilla Responds to Trump's Election Conspiracy Address', published by Padilla's Senate office. Says who lost.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bca30246019b66e5233e956df010cd5250b1d7d3beb297819888123bd723a361",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=88663",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "Despite his false claims, there is no evidence of any widespread voter fraud in that election and we heard nothing new today.",
+      "note": "Same release, Senate office. Says no evidence of widespread fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ac0ee89ab7ec27f9472c432f9adf986edba4517884d00cc7cfc9d2903e8eafd5",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=88663",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "WASHINGTON, D.C. — U.S. Senator Alex Padilla (D-Calif.), Ranking Member of the Senate Rules Committee, which oversees federal elections, released the following statement on President Trump’s continued unfounded election denial claims during a primetime address to the nation: “Let me lay out the facts: Donald Trump lost the 2020 election. Period. Despite his false claims, there is no evidence of any widespread voter fraud in that election and we heard nothing new today. Remember, Donald Trump was President at the time and even his own Administration said the election was safe and secure. It’s been more than half a decade, with numerous audits, recounts, and more than 60 court cases, each finding no evidence of widespread voter fraud. Clearly, this is no longer about an election Donald Trump lost six years ago.",
+      "note": "More of the same source: Same release, Senate office. Says no evidence of widespread fraud.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.055Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1429,6 +1489,38 @@
       ],
       "found": 10,
       "at": "2026-12-22T19:24:03.425Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alex Padilla \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Alex Padilla January 6 2021 electoral votes statement objection",
+        "opened: https://www.padilla.senate.gov/?p=88663",
+        "note: interview/debate search not run separately; he was not in the Senate on Jan 6 2021 (sworn in Jan 21 2021) per search results, not opened"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.210Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alex Padilla \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Alex Padilla January 6 2021 electoral votes statement objection",
+        "opened: https://www.padilla.senate.gov/?p=88663",
+        "note: interview/debate search not run separately; he was not in the Senate on Jan 6 2021 (sworn in Jan 21 2021) per search results, not opened"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.055Z",
       "by": "source-collector"
     }
   ]

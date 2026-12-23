@@ -1119,6 +1119,67 @@
         "fetched_at": "2026-12-22T23:30:19.468Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "bacc0cdab29c1683a580333f538b226aa94843a79296445bc766cf19acfa53c7",
+      "kind": "own-words",
+      "url": "https://landsman.house.gov/media/press-releases/landsman-introduces-bill-to-reduce-the-cost-of-evs-and-gas-for-americans",
+      "date": "2026-10-22",
+      "date_precision": "day",
+      "passage": "We have to make life more affordable and give folks more choices. Our bill would make electric vehicles more accessible and help families save money on gas.",
+      "note": "His quote on his 21st Century Vehicle Choice Act, which raises EV tax credits and orders a study of where drivers use the most gas. It says nothing about drilling or mining; saved only as the closest item on moving to clean energy and gas costs.",
+      "subjects": [
+        "moving to clean energy",
+        "gas prices"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:46:54.191Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bfaa8fbfb8f266d1bc0433e2e086160f07665d66867d911fe57d94428ed365d0",
+      "kind": "own-words",
+      "url": "https://spectrumnews1.com/oh/columbus/news/2022/09/07/greg-landsman-campaign-interview",
+      "date": "2022-09-07",
+      "date_precision": "day",
+      "passage": "I think the issue here is that Chabot has proven that if he’s going to lie about the election, he’ll lie about anything.",
+      "note": "Landsman in a Spectrum News interview (interview 2022-08-24, published 2022-09-07), about his opponent's conduct on the 2020 election. He does not say in this text who won or whether it was fair.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "11d2607fc58b198444896dc78f455766b292b3fb3948b246b2410e9330bf447c",
+      "kind": "own-words",
+      "url": "https://www.citybeat.com/news/in-their-own-words-1st-congressional-district-candidates-steve-chabot-and-greg-landsman-14137723",
+      "date": "2022-11-01",
+      "date_precision": "day",
+      "passage": "Chabot voted to overturn the 2020 presidential election.",
+      "note": "Landsman's own answer in CityBeat's candidate Q&A (published 2022-11-01); describes his opponent's vote. No direct statement of who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.204Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1153,6 +1214,59 @@
       "found": 7,
       "at": "2026-12-22T23:30:19.468Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "offshore and public land leasing",
+        "fracking",
+        "coal mining",
+        "Arctic refuge lease sales",
+        "moving to clean energy",
+        "gas prices",
+        "all of the above energy"
+      ],
+      "places": [
+        "confirmed in scope: his House site and his office's releases name him as the sitting Ohio 1st District member of Congress and an Energy and Commerce Committee member",
+        "On the Record: 0 meetings found for him",
+        "search 1 (name + oil gas drilling): only a third-party public-lands scorecard; no statement of his own on drilling",
+        "search 2 (name + offshore drilling OR public lands leasing): nothing naming him",
+        "search 3 (name + fracking OR coal mining): only the scorecard and his House environment page; nothing on fracking or coal mining in his words",
+        "search 4 (name + energy issues): his House energy page and releases on data centers, utility rates, EV and gas costs; nothing on drilling or mining itself",
+        "search 5 (name + statement drilling permits OR lease sale OR Arctic refuge): nothing naming him",
+        "search 6 (his official site + drilling oil gas energy): the site filter returned no pages from his site; I then read his energy and environment issue pages directly and a release on EVs and gas costs; nothing on drilling or mining",
+        "his official House site: read the energy issue page, environment issue page, and two releases (EV and gas cost bill; open letter to the President); no sentence on drilling or mining",
+        "blocked: https://ballotpedia.org/Greg_Landsman (bot challenge, not reviewed)",
+        "congress.gov not separately fetched; the votes and co-sponsorship on file were left as they are"
+      ],
+      "found": 1,
+      "at": "2026-12-22T20:46:54.191Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Greg Landsman \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Greg Landsman January 6 2021 electoral votes statement objection (he was not in Congress then; Cincinnati council)",
+        "search: Greg Landsman \"2020 election\" interview OR debate",
+        "search: Landsman Cincinnati council candidate 2021 Biden election Trump stolen",
+        "opened: https://www.citybeat.com/news/in-their-own-words-1st-congressional-district-candidates-steve-chabot-and-greg-landsman-14137723",
+        "opened: https://spectrumnews1.com/oh/columbus/news/2022/09/07/greg-landsman-campaign-interview",
+        "opened: https://www.wvxu.org/politics/2024-10-03/ohio-1st-congressional-district-candidate-greg-landsman (nothing on 2020)",
+        "blocked: https://www.aol.com/debate-enquirer-hosts-ohio-1st-130953746.html (404)",
+        "search: Greg Landsman January 6 2021 electoral votes statement objection",
+        "search: Greg Landsman statement January 6 anniversary Trump election free and fair 2020"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.204Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1145,6 +1145,52 @@
         "fetched_at": "2026-11-13T20:48:57.786Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f5dc35ba7b527abfa97ae14c0ed7329d22aa77675b8781e336ff2040339a49f0",
+      "kind": "own-words",
+      "url": "https://housedemocrats.wa.gov/tmp/sites/10/2026/04/47058_27th-LD-2026-session-wrap-newsletter_2026.pdf",
+      "date": "2026-04-01",
+      "date_precision": "month",
+      "passage": "In addition, we launched WA Builds, Washington’s new “Green Bank” to make low-cost loans to families and small businesses to invest in clean energy infrastructure.",
+      "note": "End-of-session newsletter from the 27th district delegation (Sen. Trudeau and two House members), written as \"we\". Mentions a state green bank for clean energy loans; says nothing about drilling or mining for oil, gas or coal. Saved only because nothing closer was found.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:31:14.827Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8e1441aedb986c8a854126230a3dd19763b3dbb2808134b460c02691bc1fbe16",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=6208&year=2023",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "WA-SB-6208-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2024-01-12, sponsor list on file",
+      "note": "co sponsor of WA-SB-6208-2024 (introduced 2024-01-12, sponsor list on file): SB 6208 (2023-2024 Washington Regular Session): Modifying requirements for public school instructional and supplemental instructional materials.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Bill); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/WA-SB-6208-2024.txt",
+          "sha256": "2df347ae84f9192db6fd49c024dabccad73a3a0fd89a2dac4bfab14ac87d5f62"
+        }
+      }
     }
   ],
   "searches": [
@@ -1173,6 +1219,36 @@
       ],
       "found": 2,
       "at": "2026-11-13T20:48:57.786Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "drilling and mining for oil, gas and coal",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "pipelines and export terminals",
+        "severance taxes"
+      ],
+      "places": [
+        "On the Record (0 meetings; extractor found no appearances)",
+        "search 1 '\"Yasmin Trudeau\" oil gas drilling': returned only Canadian federal government material about a different person with the same surname; nothing about this senator",
+        "search 2 offshore drilling / oil and gas leasing Washington: returned federal offshore leasing news and congressional letters; none name her",
+        "search 3 fracking OR coal mining: returned only Canadian coal-policy pages about a different person; nothing about her",
+        "search 4 energy issues: returned only Canadian federal energy-policy pages; no campaign or issue page for her",
+        "search 5 fossil fuels OR natural gas OR coal mine statement Washington: returned Canadian federal material; nothing about her",
+        "search 6 official site drilling oil gas energy (site: operator): returned no pages from her site; general Washington pipeline and offshore-drilling items, none naming her",
+        "her official Senate member page https://senatedemocrats.wa.gov/trudeau/ (read; no drilling or mining content)",
+        "her official news release list https://senatedemocrats.wa.gov/trudeau/news-releases (read; no oil, gas or coal release; two releases on environmental-crime penalties not on the subject)",
+        "27th district 2026 session wrap newsletter (read; one clean-energy line, joint with two House colleagues)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Yasmin_Trudeau (empty/202 response); a news search shows her as sitting state senator for the 27th district, term to 2029",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:31:14.827Z",
       "by": "source-collector"
     }
   ]

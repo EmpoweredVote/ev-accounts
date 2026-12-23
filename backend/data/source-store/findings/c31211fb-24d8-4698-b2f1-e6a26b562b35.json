@@ -1170,6 +1170,32 @@
           "sha256": "e71950802acdf38cf4d9beab880c26a68a184e5dec8be88b929c70f0b0b809ad"
         }
       }
+    },
+    {
+      "id": "c47a74c20e24cc3719d9ad6166bd4ee76611fc2a934db656c1fdd97c8836f121",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280098062",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2025-04-01, sponsor list on file",
+      "note": "co sponsor of ME-LD-1395-2025 (introduced 2025-04-01, sponsor list on file): LD 1395 (2025-2026 Maine Regular Session): An Act Regarding Human Trafficking Prevention Instruction and Dissemination of and Access to Obscene Material in Schools.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "the state's own site (Introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-22T18:22:50.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/bills/raw/ME-LD1395-2025",
+          "sha256": "2541ecd66abc314b9c4cb87bdd8372d0471734186d590b0feb7662689c3f50f5"
+        }
+      }
     }
   ],
   "searches": []

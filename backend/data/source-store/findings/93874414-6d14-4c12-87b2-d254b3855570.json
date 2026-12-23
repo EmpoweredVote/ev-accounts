@@ -242,6 +242,22 @@
       "found": 2,
       "at": "2026-12-22T23:30:19.642Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Analilia Mejia \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Analilia Mejia January 6 2021 electoral votes statement objection",
+        "search: Analilia Mejia \"2020 election\" interview OR debate",
+        "web search: the person's name with \"stolen election\" and \"2020 election\""
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:51:04.998Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

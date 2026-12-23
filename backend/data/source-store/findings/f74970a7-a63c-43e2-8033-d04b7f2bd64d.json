@@ -1599,6 +1599,26 @@
         "fetched_at": "2026-12-22T23:30:20.015Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f51c97a9f3107ec5fef2a85d20cccdeddfd3059ceead6cf348a448d645fa1f45",
+      "kind": "own-words",
+      "url": "https://ramirez.house.gov/media/press-releases/ramirez-statement-congress-certification-presidential-results",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "But this is not 2020.",
+      "note": "Rep. Ramirez's own press release on voting to certify the 2024 presidential results. Weak: it does not say who won in 2020 or whether it was fair. Saved only as a plain note; useful lead is the Daily Herald 2022 candidate questionnaire, which could not be opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.221Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1634,6 +1654,27 @@
       "found": 11,
       "at": "2026-12-22T23:30:20.015Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Delia Ramirez \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Delia Ramirez January 6 2021 electoral votes statement objection",
+        "search: Delia Ramirez \"2020 election\" interview OR debate",
+        "search: Delia Ramirez 2022 candidate Daily Herald questionnaire 2020 election Biden",
+        "opened: https://ramirez.house.gov/media/press-releases/ramirez-statement-congress-certification-presidential-results",
+        "blocked: https://www.dailyherald.com/?p=35933 (404, twice)",
+        "blocked: https://www.dailyherald.com/20241003/us-congress-politics/delia-ramirez-2024-candidate-for-u-s-house-3rd-district-representative/ (404)",
+        "opened: https://ballotpedia.org/Delia_Ramirez (page returned empty)",
+        "note: she was a state legislator, not in Congress, on Jan 6 2021, so no objection vote. Search snippets suggest 2022 and 2024 Daily Herald questionnaire answers on the 2020 result, but I could not open them, so they are NOT saved."
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.221Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

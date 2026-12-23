@@ -1,0 +1,86 @@
+{
+  "politician_id": "ba8bb16c-2e44-4038-86fe-eeb28d637fdc",
+  "findings": [
+    {
+      "id": "48f9c0bc9979a34a6ea345f62768212a513553671b067a3e6e0107fae4702b15",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/890985.pdf",
+      "date": "2022-08-09",
+      "date_precision": "day",
+      "instrument_id": "UT-ALPINE-6161-PILOT-2022",
+      "act": "yea",
+      "motion": "Motion to approve Policy 6161 as a pilot, with amendments",
+      "gate_by_topic": {
+        "education-library-books": "higher-law-duty"
+      },
+      "note": "Alpine School District Board of Education, Motion to approve Policy 6161 as a pilot, with amendments, 2022-08-09: yea (tally 7–0); census gate: higher-law-duty.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:32.520Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/alp-min0809.txt",
+          "sha256": "69aee92ff9559edfd861fc64a5fa707d2a9807823fca18c7d54c1eecbd7ebf47"
+        }
+      }
+    },
+    {
+      "id": "c1fcdebd727356ec6461e87ea82d832bc91081c29da65a7e90420b8aaf378628",
+      "kind": "record",
+      "url": "https://www.utah.gov/pmn/files/899101.pdf",
+      "date": "2022-09-27",
+      "date_precision": "day",
+      "instrument_id": "UT-ALPINE-6161-2022",
+      "act": "yea",
+      "motion": "Motion to approve Policy 6161",
+      "gate_by_topic": {
+        "education-library-books": "higher-law-duty"
+      },
+      "note": "Alpine School District Board of Education, Motion to approve Policy 6161, 2022-09-27: yea (tally 5–2); census gate: higher-law-duty.",
+      "subjects": [
+        "school library books",
+        "parent choice over a child's books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:23:36.905Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/ut/alp-min0927.txt",
+          "sha256": "2e85610b3a28ac196a15db21132ee12615503804ea634cc73487239408c92ae6"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.utah.gov/pmn/files/890985.pdf",
+        "https://www.utah.gov/pmn/files/899101.pdf",
+        "search: Alpine board vote appeal challenged book retain 2024 OR 2025"
+      ],
+      "found": 2,
+      "at": "2026-12-22T17:25:25.343Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

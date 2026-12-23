@@ -896,6 +896,32 @@
           "sha256": "8f4d9bda94e27d7b46183077c0a7edcfec7d726c3f5b723ab2a3126e22237b9b"
         }
       }
+    },
+    {
+      "id": "437f84c8bf4ecae436e69a065174907eff66919d4db4702b0aff64fafb4e7812",
+      "kind": "record",
+      "url": "http://billstatus.ls.state.ms.us/documents/2023/pdf/HB/1000-1099/HB1045CS.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MS-HB-1045-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-16, sponsor list on file, which does not name a lead sponsor",
+      "note": "co sponsor of MS-HB-1045-2023 (introduced 2023-01-16, sponsor list on file, which does not name a lead sponsor): HB 1045 (2023 Mississippi Regular Session): Libraries; regulate the material that is curated for children and younger teens.",
+      "subjects": [
+        "school library books limited by grade or age, or needing a parent's permission"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "shared bill-text store (introduced); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/MS-HB-1045-2023.txt",
+          "sha256": "9a64f51180ef4cca6cb3890214a338195722957d65b789365677198768792b5a"
+        }
+      }
     }
   ],
   "searches": [

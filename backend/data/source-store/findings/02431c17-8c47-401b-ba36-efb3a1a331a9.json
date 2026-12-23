@@ -297,6 +297,35 @@
       "found": 0,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking",
+        "coal mining",
+        "energy issues",
+        "clean energy"
+      ],
+      "places": [
+        "On the Record: 0 appearances, nothing on the subject",
+        "search 1 (name + oil gas drilling): returned only general Virginia gas and oil pages, none naming this person",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): general offshore drilling news, none naming this person",
+        "search 3 (name + fracking OR coal mining): unrelated coal and fracking pages, none naming this person",
+        "search 4 (name + energy issues): identity confirmed as the sitting House of Delegates member for District 86 (took office January 2026); candidate-guide pages show no energy answer; a Branch profile says his site had no energy information as of Sept 2025",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Virginia): general Virginia energy pages, none naming this person",
+        "search 6 (official site only): site search for the campaign domain returned nothing from his site; no own site found in results",
+        "Official member page https://house.vga.virginia.gov/members/H0400: fetched, no drilling or energy content",
+        "Ballotpedia https://ballotpedia.org/Virgil_Thornton_Sr.: fetch returned an empty page, no energy content obtained",
+        "https://virginiamercury.com/2025/10/31/education-gun-rights-and-workforce-development-shape-house-district-86-race/: a news story, nothing on the subject",
+        "https://leadlocally.org/2025/09/lets-flip-va-blue-more-virginia-assembly-endorsements: an endorsement post in a third party's words about clean energy investment and green jobs training, not his own words, not about drilling or mining; not saved",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-22T22:55:17.992Z",
+      "by": "source-collector"
     }
   ]
 }

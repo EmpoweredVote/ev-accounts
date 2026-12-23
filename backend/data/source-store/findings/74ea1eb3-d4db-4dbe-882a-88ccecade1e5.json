@@ -623,6 +623,49 @@
           "sha256": "aab21de6e0d4552bcd02420259aab685a4daee4cff4f26bb1d1a86699b1cb9b9"
         }
       }
+    },
+    {
+      "id": "7c4e1a3c1e23e2d766ae7ce651a52e643be2a8895c2c58da8f4d3d84c87340aa",
+      "kind": "own-words",
+      "url": "https://www.salimforsenate.com/policy",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "Senator Salim believes that climate change is an existential threat and is working to ensure that Virginia does its part to reduce carbon emissions.",
+      "note": "Policy page on his Senate site (date is the fetch date; page undated). Says Virginia should cut carbon emissions; nothing specific about drilling or mining.",
+      "subjects": [
+        "moving to clean energy",
+        "climate action"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:56:11.927Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8857242c6c146391b4d24d4d2bb96f0742e3eb82fad332151d7c2e1317ff935c",
+      "kind": "own-words",
+      "url": "https://www.salimforsenate.com/policy",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "He has fought back against Republican efforts to weaken the Virginia Clean Economy Act, RGGI, and Clean Car standards.",
+      "note": "Policy page on his Senate site (undated; date is fetch date). Says he opposed efforts to weaken the Virginia Clean Economy Act, the regional greenhouse gas program and clean car rules. Nothing on drilling or mining itself.",
+      "subjects": [
+        "moving to clean energy",
+        "Virginia Clean Economy Act",
+        "RGGI"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:56:11.927Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -676,6 +719,35 @@
       ],
       "found": 8,
       "at": "2026-10-30T22:56:35.599Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "clean energy",
+        "climate action",
+        "Virginia Clean Economy Act",
+        "RGGI",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 'Saddam Azlan Salim' oil gas drilling: returned only unrelated oil-industry pages, nothing about this person",
+        "search 2 offshore drilling / oil and gas leasing Virginia: returned only general Virginia offshore history, nothing naming this person",
+        "search 3 fracking / coal mining / natural gas / fossil fuels: returned only general Virginia energy pages, nothing naming this person",
+        "search 4 energy issues: returned the campaign site climate and policy pages, voting-record pages and news items; no drilling or mining statement",
+        "search 5 fossil fuels / natural gas / coal mine statement Virginia: covered by the combined search 3 and search 4 results; nothing on drilling or mining",
+        "search 6 official site only (site: search): returned no pages from the site; fetched the site home and policy pages directly instead",
+        "campaign and official site: home page, policy page read; https://www.salimforsenate.com/climate and /vafuture now return 404",
+        "Ballotpedia: blocked: https://ballotpedia.org/Saddam_Salim (empty response)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-22T22:56:11.927Z",
       "by": "source-collector"
     }
   ]

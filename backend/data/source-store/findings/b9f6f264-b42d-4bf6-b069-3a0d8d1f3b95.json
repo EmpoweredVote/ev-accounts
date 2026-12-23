@@ -1891,6 +1891,66 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "cc6e64f6c003a5ebade225967c75632bf43231188d504463441aefbadbf12bd5",
+      "kind": "own-words",
+      "url": "https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "33)Yes\"Today, the Electoral College confirmed that @JoeBiden will be our next president.",
+      "note": "Veasey's answer in the Texas Tribune survey of Texas House members, published by ABC13.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.039Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d35e355f76ceaf97f38b21f9affe688774fdc1c602ca5449e4b653f476801956",
+      "kind": "own-words",
+      "url": "https://veasey.house.gov/media-center/press-releases/congressman-marc-veasey-tx-33-statement-on-violent-insurrection-at-us",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "Despite this attack, Congress still gathered to complete the Electoral College certification process and cemented President-elect Biden and Vice President-elect Harris's historic 2020 election victory.",
+      "note": "Veasey's own House press release of Jan 8, 2021. The sentence continues: President-elect Biden and Vice President-elect Harris's historic 2020 election victory. Quote is clipped by the tool's length limit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.039Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "00c99509d59c8c0bf20d26c1ecafce56877371e04e83f7a32699aa7d549ea8f1",
+      "kind": "own-words",
+      "url": "https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "\"Today, the Electoral College confirmed that @JoeBiden will be our next president. It's time for President Trump to stop threatening our democracy and acknowledge that President-Elect Biden won this election fair and square.\"",
+      "note": "More of the same source: Veasey's answer in the Texas Tribune survey of Texas House members, published by ABC13.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.039Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1924,6 +1984,40 @@
       ],
       "found": 9,
       "at": "2026-12-22T23:30:19.831Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Marc Veasey\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Marc Veasey\" January 6 2021 electoral votes statement objection Electoral College",
+        "opened: https://veasey.house.gov/media-center/press-releases/congressman-veasey-statement-on-president-trump-s-claim-of-voter-fraud (dated 2017, about 2016; not used)",
+        "opened: https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647",
+        "opened: https://veasey.house.gov/media-center/press-releases/congressman-marc-veasey-tx-33-statement-on-violent-insurrection-at-us"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.262Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Marc Veasey\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Marc Veasey\" January 6 2021 electoral votes statement objection Electoral College",
+        "opened: https://veasey.house.gov/media-center/press-releases/congressman-veasey-statement-on-president-trump-s-claim-of-voter-fraud (dated 2017, about 2016; not used)",
+        "opened: https://abc13.com/politics/where-do-tx-politicians-stand-on-accepting-election-results/8845647",
+        "opened: https://veasey.house.gov/media-center/press-releases/congressman-marc-veasey-tx-33-statement-on-violent-insurrection-at-us"
+      ],
+      "found": 3,
+      "at": "2026-12-23T03:26:29.039Z",
       "by": "source-collector"
     }
   ]

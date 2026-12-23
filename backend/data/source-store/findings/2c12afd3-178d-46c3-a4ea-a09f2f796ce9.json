@@ -2122,6 +2122,106 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "0e3174430bb47de279a95eed76ec16a35f14f6a080d87541ea83b7166da2a1cb",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "– Today, Congresswoman Alma Adams (NC-12) released the following statement on the certification of the Electoral College votes from the fifty states and the District of Columbia:\"The quixotic Republican scheme to object to the Electoral College vote today is a distraction,\" said Adams.",
+      "note": "Adams's official press release on January 6, 2021, opposing the objections.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bbf7198a64c6e728e6fc6ac4ec14a5ccc4a9873f7caf6294b73232c92b6f37ec",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The job of Congress today is to count the votes and enable the peaceful transfer of power",
+      "note": "Same release; clipped from a longer sentence. Also says 'that's why we elected Joe Biden and Kamala Harris'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "107b24422bf4f9eaf7d87a870b0d0135e6d83fd6e50cc2bd35b4b9b14472c5fa",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/rep-adams-votes-certify-2024-election",
+      "date": "2025-01-06",
+      "date_precision": "day",
+      "passage": "Just as we certified the votes cast on January 6, 2021, we did so again on January 6th, 2025 for the same reason – because the American people will always have the last word.”",
+      "note": "Adams's official statement on January 6, 2025; says she certified the 2020 votes; clipped from a longer sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54afc8c0d6045d0860d7dc211526d5d5f1e64085d318f66c1b52ac3cb77bf2cb",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "It's a distraction from Donald Trump's continued attempts at election fraud and his calls to overturn a free and fair election.",
+      "note": "More of the same source: Same release; clipped from a longer sentence. Also says 'that's why we elected Joe Biden and Kamala Harris'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3871b1216c1e06fd07838a0390e75e3583b255b2c35a188ec20ea4558c77036a",
+      "kind": "own-words",
+      "url": "https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The job of Congress today is to count the votes and enable the peaceful transfer of power; not to undermine our Democratic process.\"\"America doesn't need sore losers in this moment of crisis – it needs leadership, and that's why we elected Joe Biden and Kamala Harris, and why Georgia elected Senators Raphael Warnock and John Ossoff.\"",
+      "note": "More of the same source: Same release; clipped from a longer sentence. Also says 'that's why we elected Joe Biden and Kamala Harris'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.073Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2182,6 +2282,36 @@
       ],
       "found": 3,
       "at": "2026-12-22T23:30:19.216Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alma Adams January 6 2021 electoral votes statement objection",
+        "opened: https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+        "opened: https://adams.house.gov/media-center/press-releases/rep-adams-votes-certify-2024-election"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.231Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Alma Adams January 6 2021 electoral votes statement objection",
+        "opened: https://adams.house.gov/media-center/press-releases/rep-alma-adams-statement-todays-joint-session-congress",
+        "opened: https://adams.house.gov/media-center/press-releases/rep-adams-votes-certify-2024-election"
+      ],
+      "found": 5,
+      "at": "2026-12-23T03:26:29.073Z",
       "by": "source-collector"
     }
   ]

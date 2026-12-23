@@ -740,6 +740,26 @@
           "sha256": "12418d229c386368a2c48d9a1c8ed4d7bf70408d14deffde4d9b26cf0aa2260c"
         }
       }
+    },
+    {
+      "id": "d7cdcdad2fd2aec0837a5d1ca894df3e2bd7560a6813c025947c22680dc5b1b3",
+      "kind": "own-words",
+      "url": "https://www.raecousins.com",
+      "date": "2026-12-22",
+      "date_precision": "day",
+      "passage": "She has sought to ensure more urban green spaces, invest in Virginia's developing clean energy economy, and fight for transparency, accountability, and community input in the decisions behind new development projects.",
+      "note": "Campaign site environment section; mentions investing in clean energy but says nothing about drilling or mining. Page undated, date is fetch date.",
+      "subjects": [
+        "moving to clean energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:55:09.209Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -785,6 +805,32 @@
       "found": 2,
       "at": "2026-10-30T13:29:50.971Z",
       "by": "gun-policy Stage 3 preview (Stage 5-style search)"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "moving to clean energy",
+        "utility prices",
+        "no new drilling permits",
+        "offshore drilling",
+        "fracking",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "search 1 oil gas drilling: only unrelated Texas and Oklahoma lease listings for other people named Cousins",
+        "search 2 offshore drilling or oil and gas leasing Virginia: general state offshore drilling coverage, nothing naming her",
+        "search 3 fracking or coal mining: nothing naming her (Australian material)",
+        "search 4 energy issues: nothing naming her",
+        "search 5 fossil fuels or natural gas or coal mine statement Virginia: a 2024 environmental group release lists her as a signer of a legislators' letter on a utility gas plant; blocked: https://sierraclub.org/virginia/blog/2024/03/release-state-legislators-express-opposition-dominion-s-chesterfield-gas (redirect loop, letter text not read; a gas power plant, not drilling or mining)",
+        "search 6 official site: site search returned nothing; read https://www.raecousins.com directly, issues page has no drilling or mining language, only one clean energy line",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Rae_Cousins (page came back empty)"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:55:09.209Z",
+      "by": "source-collector"
     }
   ]
 }

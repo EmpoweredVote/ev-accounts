@@ -22,6 +22,70 @@
         "fetched_at": "2026-12-22T19:20:45.558Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f8c4760926917e6561ab04db16e9dc79df986b9510bcf83e75ea741be345c84f",
+      "kind": "own-words",
+      "url": "https://www.congress.gov/119/chrg/CHRG-119shrg61929/CHRG-119shrg61929.pdf",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "I can commit to that. I do not understand. I will study, of course, the work of NOAA, but the speed restrictions seem illogical to our fishermen and to our businesses, so they need to be studied.",
+      "note": "Asked at his confirmation hearing to commit that NOAA would not hamper energy production in the Gulf through vessel speed rules, he committed to that and called the speed restrictions illogical but in need of study. In the preceding answer he said he would work hard to see NOAA meets its May deadline for the new biological opinion on Gulf offshore work, which the questioner said could otherwise shut down Gulf oil and gas operations.",
+      "subjects": [
+        "keep Gulf offshore oil and gas operating",
+        "looser rules on offshore energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:56.925Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "721254768142e3ebd86625b1b08db2cf0bb0f05df1e69202775dd7160d1b308a",
+      "kind": "own-words",
+      "url": "https://www.congress.gov/119/chrg/CHRG-119shrg61929/CHRG-119shrg61929.pdf",
+      "date": "2025-01-29",
+      "date_precision": "day",
+      "passage": "Fortunately we have the greatest land in the world, and under our seas is the rest of whatever we do not have on land. We need to harvest it, we need to understand it, and we need to take care of America.",
+      "note": "Answering a senator who asked how Commerce and NOAA could expand undersea mining and resource extraction (the question named minerals, oil and gas), he said resources under the seas should be harvested.",
+      "subjects": [
+        "undersea resource extraction",
+        "more offshore extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:56.925Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "95a1f76844d237e4cef74b061156da2d09071bea8d474bae5ac14085b44904a8",
+      "kind": "own-words",
+      "url": "https://www.congress.gov/119/chrg/CHRG-119shrg61929/CHRG-119shrg61929.pdf",
+      "date": "2025-01",
+      "date_precision": "month",
+      "passage": "I expect that President Trump’s trade policies, and his commitments to deregulation and American energy independence will help Mississippi’s power plants, processing plants, and natural gas exporters expand their sales and production.",
+      "note": "Written answer to a senator's question on tariffs and natural gas exports; he expects deregulation and energy independence to help gas exporters expand sales and production. Closest available line, mainly about exports.",
+      "subjects": [
+        "natural gas exports",
+        "deregulation",
+        "all of the above energy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T20:38:56.925Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -78,6 +142,56 @@
       "found": 1,
       "at": "2026-12-22T19:20:45.558Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "offshore oil and gas in the Gulf",
+        "undersea resource extraction",
+        "deregulation and energy production",
+        "natural gas exports",
+        "no new drilling permits",
+        "fracking",
+        "coal mining",
+        "public land leasing",
+        "Arctic refuge"
+      ],
+      "places": [
+        "On the Record (0 appearances, no unlinked-name matches)",
+        "search 1 (name + oil gas drilling): returned an industry group's statement on his confirmation and general energy news; no words of his on drilling",
+        "search 2 (offshore drilling or public lands leasing): returned Interior Department leasing-program pages and advocacy statements; none quote him",
+        "search 3 (fracking or coal mining): returned nomination statements and coverage of the administration's coal and fracking agenda; nothing by him on either",
+        "search 4 (energy issues): returned the January 2025 confirmation hearing record, an industry statement and a profile of his climate role; the hearing record was fetched and used",
+        "search 5 (drilling permits, lease sale, Arctic refuge): returned Arctic refuge lease sale press items from others; none from or quoting him",
+        "search 6 (commerce.gov drilling oil gas energy): surfaced an April 2026 Senate testimony PDF and the department's news lists",
+        "blocked: https://www.commerce.gov/sites/default/files/2026-04/4.22.2026%20Howard%20Lutnick%20Testimony.pdf",
+        "blocked: https://www.commerce.gov/about/leadership/howard-lutnick",
+        "blocked: https://ballotpedia.org/Howard_Lutnick",
+        "Senate Commerce Committee confirmation hearing record of 29 January 2025 with written answers (confirms he was the nominee for Secretary of Commerce); read in full for the subject words",
+        "not a legislator and not a candidate: no bill sponsorships to check; the office touches the subject through NOAA and offshore energy"
+      ],
+      "found": 3,
+      "at": "2026-12-22T20:38:56.925Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: \"Howard Lutnick\" \"2020 election\" Biden won OR stolen OR fraud",
+        "search: \"Howard Lutnick\" January 6 2021 electoral votes statement",
+        "search: \"Howard Lutnick\" \"2020 election\" interview OR debate",
+        "search: Howard Lutnick asked who won 2020 election Trump cabinet",
+        "search: Howard Lutnick Trump won OR stolen election OR Biden won (extended)",
+        "opened: https://www.govinfo.gov/content/pkg/CHRG-119shrg61929/html/CHRG-119shrg61929.htm (first 100000 characters only; no statement on 2020 found)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

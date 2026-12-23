@@ -56,6 +56,52 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.180Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil, gas and coal drilling or mining",
+        "new permits and leases",
+        "offshore and public land leasing",
+        "fracking",
+        "coal mining",
+        "energy issues"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "search 1 oil gas drilling: results were about other people and general drilling news, nothing naming him",
+        "search 2 offshore drilling or public lands leasing: Interior leasing news only, nothing naming him",
+        "search 3 fracking or coal mining: general fracking and coal pages, nothing naming him",
+        "search 4 energy issues: other members' issue pages only, no issue page for him",
+        "search 5 drilling permits, lease sale, Arctic refuge: advocacy and Interior pages, nothing naming him",
+        "search 6 official site (dol.gov) drilling oil gas energy: only older safety pages on well drilling, nothing in his name",
+        "extra search on Labor Secretary and coal miners or mine safety: older hearings and a Senate letter to the mine safety agency, nothing in his name on the subject",
+        "blocked: https://www.dol.gov/agencies/osec/keith-sonderling",
+        "blocked: https://ballotpedia.org/Keith_Sonderling",
+        "blocked: https://www.help.senate.gov/download/05/08/2025/sonderling_-help-committee-opening-statementpdf",
+        "https://www.govinfo.gov/content/pkg/CHRG-119shrg59493/html/CHRG-119shrg59493.htm: his Senate confirmation hearing, energy appears only in a list of agencies, nothing on the subject",
+        "He holds an executive office with no legislative record, so no votes or sponsorships to search; none of his own pages could be read, as listed above"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:39:04.148Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Keith Sonderling \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Keith Sonderling January 6 2021 electoral votes statement objection",
+        "search: Keith Sonderling \"2020 election\" interview OR debate",
+        "search: Kratsios OR Sonderling asked whether Biden won 2020 election confirmation hearing answer (no mention of Sonderling)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.205Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

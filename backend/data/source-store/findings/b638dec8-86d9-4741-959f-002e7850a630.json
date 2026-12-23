@@ -1084,6 +1084,22 @@
       "found": 4,
       "at": "2026-12-22T23:30:19.797Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Morgan Luttrell \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Morgan Luttrell January 6 2021 electoral votes statement objection",
+        "search: Morgan Luttrell \"2020 election\" interview OR debate",
+        "No page about him opened. Not in Congress on Jan 6 2021. 2022 campaign sources not searched further."
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.263Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

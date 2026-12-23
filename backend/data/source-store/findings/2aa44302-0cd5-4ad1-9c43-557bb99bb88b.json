@@ -1701,7 +1701,91 @@
           "sha256": "7b710e71dd7894787c9f87e6595b7c9c041a7963be5bbcf49f05bd6542a734d3"
         }
       }
+    },
+    {
+      "id": "9f264261951033e8bdc7443fb1d8d5ba5ac0bbd2aea63362cdde892059e6e2be",
+      "kind": "record",
+      "url": "https://legistorm.com/stormfeed/view_rss/1706172/member/166/title/carter-to-object-to-electoral-college.html",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "“So, on January 6, I will stand for the millions of Americans and thousands of my own constituents who feel like our democracy cannot be trusted, and I will object to fight for transparency, truth and the future of our country.”",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Carter's press release (reposted by LegiStorm) announcing he would object to the Electoral College certification on January 6, 2021. Does not say who ",
+      "note": "Carter's press release (reposted by LegiStorm) announcing he would object to the Electoral College certification on January 6, 2021. Does not say who won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b33d8ee7db9d2239d86f7b4ac4a87e83173ff4986cf960022c2d664a759019d",
+      "kind": "own-words",
+      "url": "https://legistorm.com/stormfeed/view_rss/1706172/member/166/title/carter-to-object-to-electoral-college.html",
+      "date": "2021-01-05",
+      "date_precision": "day",
+      "passage": "I want my constituents to know that I hear them, and I will fight to ensure that the results of this election are legal, accurate and representative of Americans’ votes.",
+      "note": "Reason in same release; he also cited constituents who 'feel like their vote didn't count'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "65cb7a6d47346575c0baa219536d3940759470aa5325e9ee5c6ba57a2983db04",
+      "kind": "record",
+      "url": "https://carter.house.gov/in-the-news/carter-texas-ag-lawsuit-was-dangerous-precedent",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "“With regard to the Texas lawsuit specifically, I believe that one state attempting to police another state’s voting procedures, or any other law, sets a dangerous precedent that could open the doors for other issues.",
+      "act": "other",
+      "motion": "On the 2020 presidential result: Carter, quoted on his House site (from Killeen Daily Herald), on why he did not join the Texas lawsuit/amicus brief about other states' 2020 voting; a",
+      "note": "Carter, quoted on his House site (from Killeen Daily Herald), on why he did not join the Texas lawsuit/amicus brief about other states' 2020 voting; about state authority, not about who won. Partial sentence.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.262Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: John Carter Texas congressman January 6 2021 electoral votes statement objection",
+        "search: John Carter Texas \"2020 election\" interview OR debate Biden legitimate",
+        "opened: https://legistorm.com/stormfeed/view_rss/1706172/member/166/title/carter-to-object-to-electoral-college.html",
+        "opened: https://carter.house.gov/in-the-news/carter-texas-ag-lawsuit-was-dangerous-precedent",
+        "opened: https://www.texastribune.org/2022/01/06/texas-congress-ted-cruz-2020-election-jan-6 (reporter says he did not answer whether he accepts the results)",
+        "search: John Carter Texas congressman 2020 election Biden won fraud statement",
+        "opened: https://www.texastribune.org/2022/01/06/texas-congress-ted-cruz-2020-election-jan-6 (he is only listed; he did not answer the Tribune)"
+      ],
+      "found": 3,
+      "at": "2026-12-22T23:50:45.262Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

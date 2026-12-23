@@ -2066,6 +2066,26 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "88c486cd384362ee65bcd00f3792608e1652a8994269ad8b648a2a2ddf38cf78",
+      "kind": "own-words",
+      "url": "https://lindasanchez.house.gov/media-center/press-releases/sanchez-trump-focused-conspiracy-theories-not-solving-americans",
+      "date": "2026-07-16",
+      "date_precision": "day",
+      "passage": "released the following statement after President Trump addressed the nation regarding his disproven conspiracy theories about widespread election fraud:“President Trump is reviving long-debunked conspiracy theories because he refuses to accept that he lost the 2020 election.",
+      "note": "Press release on Rep. Linda Sánchez's official House site (date as shown on the page). She says Donald Trump lost the 2020 election and calls the fraud claims long-debunked conspiracy theories.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.212Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2097,6 +2117,25 @@
       "found": 6,
       "at": "2026-12-22T23:30:19.842Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Linda Sánchez \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Linda Sanchez January 6 2021 electoral votes statement objection",
+        "opened: https://lindasanchez.house.gov/media-center/press-releases/sanchez-trump-focused-conspiracy-theories-not-solving-americans",
+        "opened: https://lindasanchez.house.gov/media-center/press-releases/s-nchez-statement-two-year-anniversary-january-6th-insurrection (no 2020-result sentence)",
+        "opened: https://lindasanchez.house.gov/media-center/press-releases/s-nchez-calls-president-trump-s-immediate-removal-office (no 2020-result sentence)",
+        "blocked: https://clerk.house.gov/Votes/202110, /202111 and /evs/2021/roll010.xml, roll011.xml (HTTP 503); her January 2021 objection votes were not confirmed",
+        "not run: 'interview OR debate' search, which is the third required search, was not run for her"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.212Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

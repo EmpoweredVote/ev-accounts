@@ -1008,5 +1008,26 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Wesley Hunt \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Wesley Hunt Biden legitimately elected 2020 election interview",
+        "search: Wesley Hunt 2020 candidate Lizzie Fletcher election results",
+        "search: Wesley Hunt election Biden won/stolen/rigged 2022 2023",
+        "search (extended): Wesley Hunt Biden legitimate president election 2020",
+        "search: Wesley Hunt Trump lost or won 2020 election 2026",
+        "blocked: https://www.mediaite.com/media/podcasts/sage-steel-pushes-stolen-election-lies-on-podcast-with-top-house-republican/ (403)",
+        "not run: January 6 2021 statement search (he was not in Congress then, a 2020 candidate)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.264Z",
+      "by": "claude-sonnet-search"
+    }
+  ]
 }

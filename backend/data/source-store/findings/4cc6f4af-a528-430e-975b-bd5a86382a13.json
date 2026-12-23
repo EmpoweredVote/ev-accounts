@@ -658,6 +658,86 @@
         "fetched_at": "2026-12-22T23:30:19.305Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6b07b0d6875e850b7bbd00a8df89940d2e50f897333fe52d76ba1780e95d6423",
+      "kind": "own-words",
+      "url": "https://www.paul.senate.gov/news-dr-rand-paul-we-simply-cannot-destroy-constitution-our-laws-and-electoral-college-process",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "I cannot vote to overturn the verdict of the states.",
+      "note": "Paul's prepared Senate remarks on Jan. 6, 2021, from his Senate site. Reason given: Congress was never meant to overturn state-certified elections and his oath to the Constitution. The remarks as read contain no statement on fraud or who won. He is reported to have voted against the Arizona objection (not opened).",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.058Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d60b1b7e885b871f3bd237ff82778b960287ba53cfafbddd0e7c60435502061",
+      "kind": "own-words",
+      "url": "https://www.fox19.com/2020/12/17/rand-paul-biden-victory-fraud-happened/?outputType=amp",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "“We’re just going to ignore it? We’re going to sweep it under the rug?”Biden received more than 7 million more votes than President Donald Trump, taking the electoral college by a margin of 306-232.",
+      "note": "Paul at a Dec. 16, 2020 Senate hearing, as quoted by Fox19 (a news report). The article reports he said the fraud happened and the election was in many ways stolen; those are the reporter's words and he is quoted asking about ignoring fraud claims. Later ABC interview (Jan. 24, 2021) found only in search results; page could not be opened.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.058Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bc6230d87faf496d0bfd06d2295d59690110200f15fe7c5ca2adaea811bf6966",
+      "kind": "own-words",
+      "url": "https://www.fox19.com/2020/12/17/rand-paul-biden-victory-fraud-happened/?outputType=amp",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "During a congressional hearing on election irregularities Wednesday, Paul claimed, without evidence, that “the fraud happened.”",
+      "note": "His quoted words at a hearing on the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.058Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d937fdc7d14e196806cefbcc0e013aec26e340939260235c025ea4f85fe09dbc",
+      "kind": "own-words",
+      "url": "https://www.fox19.com/2020/12/17/rand-paul-biden-victory-fraud-happened/?outputType=amp",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "“We can’t just say (fraud) didn’t happen,” Paul said. “We’re just going to ignore it? We’re going to sweep it under the rug?”",
+      "note": "His quoted words at a hearing on the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.058Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -689,6 +769,44 @@
       ],
       "found": 10,
       "at": "2026-12-22T23:30:19.305Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rand Paul \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rand Paul January 6 2021 electoral votes statement objection",
+        "search: Rand Paul \"2020 election\" interview OR debate Biden legitimately elected 2022 OR 2024",
+        "opened: https://www.paul.senate.gov/news-dr-rand-paul-we-simply-cannot-destroy-constitution-our-laws-and-electoral-college-process",
+        "opened: https://www.fox19.com/2020/12/17/rand-paul-biden-victory-fraud-happened/?outputType=amp",
+        "blocked: https://votesmart.org/public-statement/1498421/... (ABC This Week transcript, 404)",
+        "blocked: https://www.cnn.com/2021/01/25/politics/rand-paul-stolen-election-2020-abc (451)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.224Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Rand Paul \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Rand Paul January 6 2021 electoral votes statement objection",
+        "search: Rand Paul \"2020 election\" interview OR debate Biden legitimately elected 2022 OR 2024",
+        "opened: https://www.paul.senate.gov/news-dr-rand-paul-we-simply-cannot-destroy-constitution-our-laws-and-electoral-college-process",
+        "opened: https://www.fox19.com/2020/12/17/rand-paul-biden-victory-fraud-happened/?outputType=amp",
+        "blocked: https://votesmart.org/public-statement/1498421/... (ABC This Week transcript, 404)",
+        "blocked: https://www.cnn.com/2021/01/25/politics/rand-paul-stolen-election-2020-abc (451)"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.058Z",
       "by": "source-collector"
     }
   ]

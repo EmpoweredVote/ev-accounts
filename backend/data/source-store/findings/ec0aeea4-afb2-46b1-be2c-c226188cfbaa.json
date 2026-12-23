@@ -996,6 +996,46 @@
           "sha256": "7ff0feb91c41094e3997342aab9a8654cb17f9285a698074580558c7d7e9c3e5"
         }
       }
+    },
+    {
+      "id": "48d3775e57176c048d8ae11eb046c02e886ba8c838c9666362c22761dfb60b92",
+      "kind": "own-words",
+      "url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-election-certification",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "“It is hard to fully process the destructive and un-American scenes that we witnessed, which followed weeks of the President and his allies sowing doubt in our election system and undermining our democracy.",
+      "note": "Hassan's statement on her Senate site, Jan. 7, 2021, after Congress certified the result. Ending of a longer sentence; the release also praises members of both parties for certifying the results.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.236Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9219d250e8d9ae473d85d7e2e05f26ed022a2ff2e00c91412fccf0ea296f53ed",
+      "kind": "own-words",
+      "url": "https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-congratulating-president-elect-joe-biden-and-vice-president-elect-kamala-harris-",
+      "date": "2020-11-08",
+      "date_precision": "day",
+      "passage": "congratulations to President-elect Joe Biden and Vice President-elect Kamala Harris on their historic election.",
+      "note": "Hassan's own press release, 8 Nov 2020, on her Senate site. It names Biden as the winner. It says nothing on fairness.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.236Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1054,6 +1094,24 @@
       "found": 11,
       "at": "2026-12-22T23:30:19.963Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Maggie Hassan January 6 2021 electoral votes statement objection",
+        "opened: https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-election-certification (twice)",
+        "not run: required searches 1 and 3; Senate roll call (reported 'No' on the Arizona objection by Ballotpedia in a search summary) not opened, so not saved",
+        "search: Maggie Hassan 2020 election free and fair Biden won statement",
+        "opened: https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-congratulating-president-elect-joe-biden-and-vice-president-elect-kamala-harris-",
+        "opened: https://www.hassan.senate.gov/news/press-releases/senator-hassan-statement-on-election-results (this is a 2024 release; not relevant)"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.236Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

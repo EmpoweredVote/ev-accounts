@@ -733,6 +733,84 @@
           "sha256": "97b30ed8e55d65b2deda891691141fa43ee9e9276a9b3b35c542df49d7dceee2"
         }
       }
+    },
+    {
+      "id": "59c56ff5aa9d628f481735092813f6a92640af4caafac18438e5deedb9e9b545",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=424&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-S-424-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-01-19, sponsor list on file",
+      "note": "co sponsor of SC-S-424-2023 (introduced 2023-01-19, sponsor list on file): S 424 (2023-2024 South Carolina Regular Session): SC Integrity in Education Act.",
+      "subjects": [
+        "school library books, in a bill on several subjects"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-S-424-2023.txt",
+          "sha256": "e3a6bd9fff7199ac6b661be643c0f8ea074b50b7906ed5e7410e62ce9150a16b"
+        }
+      }
+    },
+    {
+      "id": "b6716d94649b254285438e139465b87ed22e75db4d84da7bf04d3755224b0169",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=919&session=126&summary=B",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SC-S-919-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2026-02-11, sponsor list on file",
+      "note": "prime sponsor of SC-S-919-2026 (introduced 2026-02-11, sponsor list on file): S 919 (2025-2026 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-S-919-2026.txt",
+          "sha256": "47dbf3e7ef10ad10204acfe98fbd1ba2b21d6f58c7bd7c74d0d677fdc082b3f3"
+        }
+      }
+    },
+    {
+      "id": "4b5d60ebf940182b531a8f58a793cca8c371c4febea6ef676bfd954888a537da",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=506&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-S-506-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced 2023-02-08, sponsor list on file",
+      "note": "co sponsor of SC-S-506-2023 (introduced 2023-02-08, sponsor list on file): S 506 (2023-2024 South Carolina Regular Session): Protection of Minors from Pornography and Obscenities Act.",
+      "subjects": [
+        "school library books: a rule that takes a side but states no clear position"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk text (Filed); sponsors and votes from essentials.legislative_* (education-library-books Stage 5 states)",
+        "fetched_at": "2026-12-23T03:30:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-education-library-books/stage5/states/texts/SC-S-506-2023.txt",
+          "sha256": "58601f7817696478e74ec6c1cfcdb3be2b2c310986a636e1812340b3bb7faad5"
+        }
+      }
     }
   ],
   "searches": [

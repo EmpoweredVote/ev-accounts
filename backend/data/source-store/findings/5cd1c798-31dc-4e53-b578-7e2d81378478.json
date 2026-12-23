@@ -132,38 +132,6 @@
       }
     },
     {
-      "id": "3cb7a6eb2595e83f808e9aa6a3f3bb5e782a0aa86dc925a943767e1bab71e9ec",
-      "kind": "record",
-      "url": "https://malegislature.gov/Bills/188/House/H4376",
-      "date": "2014-07-31",
-      "date_precision": "day",
-      "instrument_id": "MA-H-4376-2013",
-      "act": "yea",
-      "motion": "Acceptance of the committee of conference report (Yea and Nay No. 483)",
-      "gate_by_topic": {
-        "gun-policy": "multi-subject"
-      },
-      "note": "MA House, Acceptance of the committee of conference report (Yea and Nay No. 483), 2014-07-31: yea (tally 122–30); census gate: multi-subject.",
-      "subjects": [
-        "firearm license classes merged and Class B licences phased out",
-        "new penalties for shooting and for trafficking guns into the state",
-        "background-check records sent to the federal system",
-        "ban on carrying firearms on school and college grounds"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "malegislature.gov roll-call PDFs + LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy",
-        "fetched_at": "2026-10-31T18:34:02.477850Z",
-        "method": "curl",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MA-H-4376-2013.introduced.pdf",
-          "sha256": "b94514a66e779c1400d1b875eb3aac207f6b1b1f12f9928fd8d977feab23bb61"
-        }
-      }
-    },
-    {
       "id": "b217bf7236d592008af6b6b55e2f9966e9a1bad25733c3822a32a66bc1d68a0d",
       "kind": "record",
       "url": "https://malegislature.gov/Bills/188/House/H4376",

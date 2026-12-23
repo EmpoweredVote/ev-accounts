@@ -1744,6 +1744,24 @@
       "found": 2,
       "at": "2026-12-22T23:30:19.489Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jill Tokuda \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jill Tokuda January 6 2021 electoral votes Capitol statement state senator",
+        "search: Jill Tokuda 2022 congressional candidate Trump election 2020 Biden Capitol insurrection forum",
+        "blocked: https://tokuda.house.gov/media/press-releases/rep-tokuda-responds-to-president-trumps-remarks-on-election-integrity (connection failed)",
+        "opened: https://civilbeat.org/2022/09/candidate-qa-2nd-congressional-district-jill-tokuda/ (answers do not address who won or fairness of 2020)",
+        "note: not in Congress in Jan 2021, so no electoral-vote objection record"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.220Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

@@ -1,0 +1,51 @@
+{
+  "politician_id": "f9e80b26-9155-45cb-a1bc-83b35d0c70ec",
+  "findings": [
+    {
+      "id": "3a7b3e99506cfd477ef877124531990ecb0ccd367c97fbda86c968e6ed440f4d",
+      "kind": "own-words",
+      "url": "https://beverlypress.com/2024/10/bhusd-board-candidates-weigh-in-on-key-issues/",
+      "date": "2024-10-23",
+      "date_precision": "day",
+      "passage": "“Censorship and limiting expression is a complex matter and it is one of the freedoms that we value as a democracy,” Stern said. “However, I am interested in preserving the right for families, parents and children’s extended family to have the right and have the predominating influence on their children about certain sensitive topics, including about human development, sexuality and other sensitive subjects.",
+      "note": "Candidate and then board president, under the article's book bans heading. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:19:30.463Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/lacounty/bh-2024.txt",
+          "sha256": "a6b70c56b19064954db8b6042ebe07644076a3fb50e572c0fb5e857251d2ac15"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://beverlypress.com/2024/10/bhusd-board-candidates-weigh-in-on-key-issues/",
+        "search: Beverly Hills Unified school board candidates 2024 banning books"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:22:10.000Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

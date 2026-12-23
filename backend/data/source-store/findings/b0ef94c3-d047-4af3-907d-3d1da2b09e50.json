@@ -1341,6 +1341,46 @@
           "sha256": "46e657a21834c6d8318211a2df4d5884c4ad2f8585af7476143b6c45860819b8"
         }
       }
+    },
+    {
+      "id": "e5cca62f53291b61f53bb7fb94ca0980aa2b6e310dc0120ba5c7228094e0f8f6",
+      "kind": "own-words",
+      "url": "https://www.columbian.com/news/2021/jan/21/widow-of-louisiana-congressman-elect-qualifies-for-election/",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "passage": "“I have faith in our election cycle, I do,” she said. “I have faith in our democracy.”",
+      "note": "AP interview (republished by The Columbian) with Letlow, then a candidate, Jan 21 2021. AP reports she said Biden 'is the legitimate U.S. president', that she lacks continuing fraud concerns, and that fraud claims were litigated with no widespread fraud found. She was not in office on Jan 6 2021, so no vote. A Wikipedia line saying she would have objected was not checked against a primary source and is not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2d115273466e5c79b7b6478620f034bf5838e2e4e4f0a0da3aa3c346480f1df6",
+      "kind": "own-words",
+      "url": "https://www.columbian.com/news/2021/jan/21/widow-of-louisiana-congressman-elect-qualifies-for-election/",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "passage": "Then, she said she believes Biden “is the legitimate U.S. president.”",
+      "note": "More of the same source: AP interview (republished by The Columbian) with Letlow, then a candidate, Jan 21 2021. AP reports she said Biden 'is the legitimate U.S. president', that she lacks continuing fraud concerns, and that fraud claims were litigated with no widespread fraud found. She was not in office on Jan 6 2021, so no vote. A Wikipedia line saying she would have objected was not checked against a primary source and is not saved.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.062Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1400,6 +1440,42 @@
       ],
       "found": 5,
       "at": "2026-12-22T19:23:17.591Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Julia Letlow 2020 election Biden won OR stolen OR fraud",
+        "search: Julia Letlow January 6 2021 electoral votes statement objection",
+        "search: Julia Letlow 2020 election interview OR debate",
+        "search: Julia Letlow Biden legitimately elected president 2020",
+        "opened: https://www.redriverradio.org/news/2026-05-06/only-louisiana-senate-gop-primary-debate-proves-contentious-held-without-incumbent (no Letlow quotes; only a rival's description of her, used as a lead)",
+        "opened: https://www.columbian.com/news/2021/jan/21/widow-of-louisiana-congressman-elect-qualifies-for-election/"
+      ],
+      "found": 1,
+      "at": "2026-12-22T23:50:45.225Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Julia Letlow 2020 election Biden won OR stolen OR fraud",
+        "search: Julia Letlow January 6 2021 electoral votes statement objection",
+        "search: Julia Letlow 2020 election interview OR debate",
+        "search: Julia Letlow Biden legitimately elected president 2020",
+        "opened: https://www.redriverradio.org/news/2026-05-06/only-louisiana-senate-gop-primary-debate-proves-contentious-held-without-incumbent (no Letlow quotes; only a rival's description of her, used as a lead)",
+        "opened: https://www.columbian.com/news/2021/jan/21/widow-of-louisiana-congressman-elect-qualifies-for-election/"
+      ],
+      "found": 2,
+      "at": "2026-12-23T03:26:29.062Z",
       "by": "source-collector"
     }
   ]

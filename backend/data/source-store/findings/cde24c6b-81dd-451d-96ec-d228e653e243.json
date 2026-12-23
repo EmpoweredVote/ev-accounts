@@ -1,6 +1,28 @@
 {
   "politician_id": "cde24c6b-81dd-451d-96ec-d228e653e243",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ecccfb9f8533c045784656f4b8556747e687de6f02787886dfa57f01219f4d43",
+      "kind": "own-words",
+      "url": "https://electdavidberg.com/the-issues/",
+      "date": "2026-07-19",
+      "date_precision": "day",
+      "passage": "I think we need to revisit the topic to ensure that those who are creating the increased costs are also responsible for paying them.",
+      "note": "Campaign issues-page post on data centers' power and water use. He cites a bill from the last session requiring new high-power facilities to use new renewable or nonemitting electricity (80 percent by 2030, 100 percent by 2045) and says the topic should be revisited. Nothing on drilling or mining itself; saved only because nothing closer exists.",
+      "subjects": [
+        "moving to clean energy",
+        "data center power demand"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:57:15.238Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -28,6 +50,40 @@
       ],
       "found": 0,
       "at": "2026-11-13T20:38:58.740Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "no new drilling permits",
+        "ending oil gas coal production",
+        "offshore drilling",
+        "fracking",
+        "coal mining",
+        "oil and gas leasing",
+        "moving to clean energy",
+        "power demand of data centers"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): nothing on the subject; results were state oil and gas rules and unrelated people",
+        "search 2 (offshore drilling / oil and gas leasing, Washington): nothing on the subject; results were federal leasing plan coverage with no mention of him",
+        "search 3 (fracking OR coal mining): nothing on the subject; results were other people",
+        "search 4 (energy issues): found his candidate pages for the 2026 House District 25 Position 1 race; no drilling or mining content",
+        "search 5 (fossil fuels / natural gas / coal mine statement, Washington): nothing on the subject",
+        "search 6 (his own site, drilling oil gas energy): search returned no pages from the site; fetched the campaign site home, About and Issues pages directly, only the data-center power post touches energy",
+        "campaign site: https://electdavidberg.com/the-issues/ read; one post on data-center power and water, nothing on drilling or mining",
+        "campaign site about page: https://electdavidberg.com/about-david/ read; nothing on the subject",
+        "https://ivoterguide.com/candidate/93067/race/34979/election/1502: he did not answer the climate or energy questionnaire items",
+        "https://arcwa.org/wp-content/uploads/2026/07/David_Berg.docx: disability-advocacy survey; nothing on the subject",
+        "blocked: https://washingtonstatestandard.com/voter-guides/contests/legislative-district-25-house-position-1/ (403)",
+        "status check: on the 2026 general ballot for House District 25 Position 1; county vote reports show him leading in the November 3 general (not certified when checked)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: only a 2025 school board page surfaced; not a source on the subject"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:57:15.238Z",
       "by": "source-collector"
     }
   ]

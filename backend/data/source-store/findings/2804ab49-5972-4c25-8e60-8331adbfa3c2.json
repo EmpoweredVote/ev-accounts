@@ -435,6 +435,50 @@
       "found": 1,
       "at": "2026-12-22T23:30:19.196Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "oil and gas drilling",
+        "offshore drilling and leasing",
+        "fracking and coal mining",
+        "drilling permits and lease sales",
+        "Arctic refuge",
+        "refinery restart on St. Croix (tangential)",
+        "clean energy rebates (tangential)"
+      ],
+      "places": [
+        "On the Record: 0 appearances for this person",
+        "search 1 \"Stacey Plaskett\" oil gas drilling: returned general offshore drilling coverage and letters from other members; nothing naming her",
+        "search 2 offshore drilling OR public lands leasing: returned the federal offshore leasing plan and other members' letters; nothing naming her",
+        "search 3 fracking OR coal mining: nothing on the subject; one Vote Smart list of her environment statements with no fracking or coal item",
+        "search 4 energy issues: local news on the Virgin Islands power authority, a 2024 Energy Secretary visit, refinery restart talks and home energy rebates; none is about drilling or mining, so none saved",
+        "search 5 drilling permits OR lease sale OR Arctic refuge: general Arctic refuge lease coverage; nothing naming her",
+        "search 6 official site only (site: query): returned no pages from her site",
+        "her official site https://plaskett.house.gov/issues: fetched; no drilling, mining or fossil fuel text found on the page",
+        "Ballotpedia https://ballotpedia.org/Stacey_Plaskett: nothing on the subject came back",
+        "not reviewed: https://votesmart.org/public-statement/1543173/congresswoman-stacey-e-plaskett-statement-on-limetree-refinery-announcement-to-suspend-plans-to-restart-refinery-operations (page fetched but no usable statement text; refinery topic is tangential anyway)",
+        "congress.gov sponsorship search: not run in this pass",
+        "scope: sitting delegate; reported running for territorial governor in 2026 and won that primary, delegate seat primary went to someone else; she holds office through the end of the term"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:49:05.285Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Stacey Plaskett January 6 2021 electoral votes statement Biden election",
+        "opened: https://stthomassource.com/content/2026/01/06/plaskett-addresses-jan-6-riot-anniversary/"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.266Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

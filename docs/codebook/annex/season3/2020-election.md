@@ -51,6 +51,15 @@ about who won picks no rung.
      the winner; signing a certificate that claims to be the state's true electors _(proposed)_. A certificate
      that says it counts only if a court rules for Trump → 3 _(proposed)_.
 
+**Kinds of statement, read once so that the same words get the same answer** _(proposed, 2026-12-22; four blind readers, no names; all four agreed
+unless said)_. Each is for a person with nothing else on file; other or newer words are weighed as usual.
+- Rung 4: "the election was rigged", as the person's own belief about 2020, with nothing more; "Trump was robbed"; "the election was taken from him, he should have won"; "we will find out that Trump did win".
+- Rung 3: a refusal to certify, or an objection, whose stated reason is fraud or irregularities ("shrouded in allegations of irregularities and fraud too voluminous to ignore"; "millions of Americans have important questions about voter fraud", three of four readers).
+- Rung 2: accepts Biden as the winner or the legitimate president and complains that states broke their own rules; "he won because the media rigged the election by hiding a story" (three of four readers).
+- Rung 1: "Joe Biden is the legitimate president", or "yes" when asked if he legitimately won; "duly elected"; "the claim of fraud is based on nothing"; "Trump lost, and courts rejected every claim of fraud"; doubts about 2020 are "debunked conspiracy theories"; "tried to overturn a free and fair election"; Biden won and the result "restores faith in the democratic process"; the people elected Biden, and every state and officials of both parties confirmed it; Congress "upheld the will of the voters and the sanctity of the democratic process" (three of four readers).
+- Blank: "the stolen claim is a lie, and Trump lost"; "tried to overturn the results of a democratic election"; "we accept the results of free and fair elections" as a general line; "it is over, the challenges are exhausted, Biden won"; states changed their rules unlawfully, with no word on who won.
+- Signers of the Texas v. Pennsylvania brief: later words "Biden is the president" and nothing more do not take the doubt back (rung 3). Later words that call him the legitimate president and complain of broken rules govern (rung 2). A paper the person signed is their own words, so a later change of office does not remove it.
+
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a
   stated reason, place it by the reason.

@@ -3057,6 +3057,86 @@
           "sha256": "deba0925c591a5884cb7191a5013ca3222a09af6eb51cff8287f801f690a619a"
         }
       }
+    },
+    {
+      "id": "caa02a3fd1fc39c71e10915818e82e66cb09a392e7368930ad7d1d6e9445e4f0",
+      "kind": "own-words",
+      "url": "https://cbsnews.com/news/jamie-raskin-face-the-nation-transcript-09-04-2022/",
+      "date": "2022-09-04",
+      "date_precision": "day",
+      "passage": "It was rejected in the states and he lost the election.",
+      "note": "Raskin on CBS Face the Nation (transcript by CBS) speaking of Donald Trump's claims; in the same answer he says over 60 courts rejected every claim of electoral fraud Trump advanced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ace0bc6d04c62e56d72576c8e848f957f7418b5ef2ffcb69abe2556e90b85f1",
+      "kind": "own-words",
+      "url": "https://raskin.house.gov/2022/1/congressman-raskin-statement-on-the-one-year-anniversary-of-the-january-6th-insurrection",
+      "date": "2022-01-06",
+      "date_precision": "day",
+      "passage": "After the bloody violence on January 6, we returned to our chamber to complete the electoral count and certify the election results.",
+      "note": "Raskin's own one-year-anniversary statement; published by his House office. Says the count was completed and certified; does not itself name the winner.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "79705df7670f20c2c0ef598d5e98705290cb779e86d1b304dad728d94158e298",
+      "kind": "own-words",
+      "url": "https://cbsnews.com/news/jamie-raskin-face-the-nation-transcript-09-04-2022/",
+      "date": "2022-09-04",
+      "date_precision": "day",
+      "passage": "Well, first, if he's saying that the election should be rerun, which is something he's been asserting from the beginning, that's totally outside of the Constitution.",
+      "note": "More of the same source: Raskin on CBS Face the Nation (transcript by CBS) speaking of Donald Trump's claims; in the same answer he says over 60 courts rejected every claim of electoral fraud Trump advanced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0a0a78e035cdd05214d7ed8847141f0a6029fc415fbe1f5bc5973240259e5ccf",
+      "kind": "own-words",
+      "url": "https://cbsnews.com/news/jamie-raskin-face-the-nation-transcript-09-04-2022/",
+      "date": "2022-09-04",
+      "date_precision": "day",
+      "passage": "And look, more than 60 courts rejected every claim of electoral fraud and corruption which Donald Trump advanced. He's had the benefit of more than 60 courts, including eight courts, where he appointed the judges to office, look at all those claims and they were all rejected. It was rejected in the states and he lost the election.",
+      "note": "More of the same source: Raskin on CBS Face the Nation (transcript by CBS) speaking of Donald Trump's claims; in the same answer he says over 60 courts rejected every claim of electoral fraud Trump advanced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-23T03:26:29.061Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3092,6 +3172,42 @@
       ],
       "found": 6,
       "at": "2026-12-22T23:30:20.050Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jamie Raskin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jamie Raskin January 6 2021 electoral votes statement objection",
+        "search: Jamie Raskin \"2020 election\" interview OR debate",
+        "opened: https://raskin.house.gov/2022/1/congressman-raskin-statement-on-the-one-year-anniversary-of-the-january-6th-insurrection",
+        "opened: https://raskin.house.gov/2025/1/raskin-statement-on-four-year-anniversary-of-jan-6-insurrection-and-2024-presidential-election-certification",
+        "opened: https://cbsnews.com/news/jamie-raskin-face-the-nation-transcript-09-04-2022/"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.227Z",
+      "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Jamie Raskin \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Jamie Raskin January 6 2021 electoral votes statement objection",
+        "search: Jamie Raskin \"2020 election\" interview OR debate",
+        "opened: https://raskin.house.gov/2022/1/congressman-raskin-statement-on-the-one-year-anniversary-of-the-january-6th-insurrection",
+        "opened: https://raskin.house.gov/2025/1/raskin-statement-on-four-year-anniversary-of-jan-6-insurrection-and-2024-presidential-election-certification",
+        "opened: https://cbsnews.com/news/jamie-raskin-face-the-nation-transcript-09-04-2022/"
+      ],
+      "found": 4,
+      "at": "2026-12-23T03:26:29.061Z",
       "by": "source-collector"
     }
   ]

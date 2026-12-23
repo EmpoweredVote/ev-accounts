@@ -6,6 +6,9 @@ First used on education-library-books (2026-12-22): 893 members on about 160 boa
 1. **Board votes.** One search per board for a vote on the topic. Before looking for a policy's text, check in the
    minutes or agenda that the vote was its own action item. A consent-agenda vote, or one vote on several policies,
    gives no rung (ruling `local.lr1`), whatever the text says. A vote that only carries out a state law gives none either.
+   Minutes that print who was present and say "passed unanimously" give a vote for **every** member present, not only
+   the mover and seconder. File them all, with a note that the count is worked out. Four members were listed as
+   "nothing found" because only the two named movers had been recorded.
 2. **Questionnaires that ASK the topic's question.** Voter groups, community councils and local papers put one
    question to every candidate. Two such guides gave 8 of the 11 new rungs. Find them first, then look up every
    roster member in them. The group's question with the member's YES is a `statement-answer` (codebook V3).
@@ -32,3 +35,8 @@ while the pamphlet said "Resist censorship of reading materials". A script reads
 searches that found nothing. Make the script exit 1 if anyone is missing. On this topic it caught nine people.
 
 **Cost:** about 1,800 to 2,500 helper tokens a member. Readers: about 1,500 tokens a member with a record.
+
+**Filing in the source store.** Direct words go in `findings/` as `own-words`. A reporter's or the minutes' summary goes
+in `people/` with `useful: false`: it is a lead. A vote read in the board's own minutes, with a count, goes on an
+instrument (`school:<geoid>`). A vote known only from news or a guide is a `record` finding with the motion named and no
+instrument. When one record holds several members' words, give each text to its speaker and check the name on the page.

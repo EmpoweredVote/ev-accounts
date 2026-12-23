@@ -1,0 +1,54 @@
+{
+  "politician_id": "853c008a-d5bd-5700-8728-bb8f35b73921",
+  "findings": [
+    {
+      "id": "193b24e6b739ff51c9e11dff9568aeae4a3206a5de8b987fcfb039063632b001",
+      "kind": "own-words",
+      "url": "https://jewishnewsva.org/?p=22260",
+      "date": "2023-06-22",
+      "date_precision": "day",
+      "passage": "“It is important that we preserve access to important historical and cultural literary works and research. Policy 6-65 was an ambiguous policy defined by subjective criteria that could have created a gateway to book banning.”",
+      "note": "On the failed June 2023 policy to limit sexually explicit library content. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "sexual content in school library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:27:23.874Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/vb_jnv.txt",
+          "sha256": "81525fe4464ce90787831f4bb23314b5d7949b8db9a5259b9cc1dac719ed854a"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://jewishnewsva.org/?p=22260",
+        "search: Virginia Beach school board vote 2024 2025 remove book library appeal",
+        "search: Virginia Beach school board candidates 2024 questionnaire library books",
+        "search: Virginia Beach school board 2025 book appeal vote",
+        "search: Virginia Beach February 2024 6-4 vote library books",
+        "search: Virginia Beach 2026 school board candidates book bans"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

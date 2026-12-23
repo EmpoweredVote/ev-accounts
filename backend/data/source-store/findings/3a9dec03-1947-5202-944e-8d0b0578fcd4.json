@@ -1,0 +1,53 @@
+{
+  "politician_id": "3a9dec03-1947-5202-944e-8d0b0578fcd4",
+  "findings": [
+    {
+      "id": "8b8da57ee2dc224f8cbe3066bcd028a17ab0a9913ff601959aa59ede0bd2a58e",
+      "kind": "own-words",
+      "url": "https://www.loudounnow.com/news/education/school-board-votes-to-keep-book-in-elementary-school-libraries-after-challenge/article_7885a0aa-4a94-48ce-b124-d6092b77e2c7.html",
+      "date": "2026-06-30",
+      "date_precision": "day",
+      "passage": "Chair April Chandler (Algonkian) said the book “definitely enlightened me to a historical situation that I was not aware of”",
+      "note": "On the challenged book. Only the words in quotation marks are the person's own. Source type: news.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T17:26:37.293Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/south/ld_keep.txt",
+          "sha256": "1197d657a720fde2d14bbd4c91c4115743cd0a5ed3ed291fa4492b49bfac3399"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.loudounnow.com/news/education/school-board-votes-to-keep-book-in-elementary-school-libraries-after-challenge/article_7885a0aa-4a94-48ce-b124-d6092b77e2c7.html",
+        "search: Loudoun school board 2024 2025 vote library book removal appeal",
+        "search: Loudoun school board candidates 2023 questionnaire library books",
+        "search: LoudounNow 2024 2025 book challenge appeal committee",
+        "search: LoudounNow select committee book challenge 2024",
+        "search: Loudoun School Board 2024 committee vote challenged book"
+      ],
+      "found": 1,
+      "at": "2026-12-22T17:31:09.213Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

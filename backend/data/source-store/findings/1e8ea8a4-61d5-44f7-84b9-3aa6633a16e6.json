@@ -65,6 +65,51 @@
       "found": 0,
       "at": "2026-12-22T23:30:19.162Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "ending or phasing out oil, gas or coal production",
+        "no new drilling permits or leases",
+        "limits on where or how to drill or mine",
+        "more or faster drilling or mining",
+        "opening closed public land or waters",
+        "pipelines, methane, severance taxes, clean energy, all of the above energy"
+      ],
+      "places": [
+        "status: not a sitting member of Congress; she was a first-time U.S. Senate candidate in Oklahoma, won her runoff for the nomination, then lost the 3 Nov 2026 general election (news: https://www.news9.com/oklahoma-elections/oklahoma-u-s-senate-election-results, https://ktar.com/national-news/republican-kevin-hern-wins-election-to-u-s-senate-from-oklahoma); she holds no office that touches the subject, so no legislative record exists",
+        "On the Record: 0 appearances for this politician",
+        "search 1 (name + oil gas drilling): nothing on her; results were other people named Thomas and well-data sites",
+        "search 2 (name + offshore drilling OR public lands leasing): nothing on her; general leasing news only",
+        "search 3 (name + fracking OR coal mining): nothing on her; results were other people named Thomas",
+        "search 4 (name + energy issues): nothing on her; a follow-up search for her campaign issues page found the campaign policies page (https://www.jasmineforok.com/policies), which now returns a page-not-found message",
+        "search 5 (name + statement drilling permits OR lease sale OR Arctic refuge): nothing on her; general Arctic refuge lease news only",
+        "search 6 (her own site, drilling oil gas energy): the campaign site https://www.jasmineforok.com has no issue pages left (home, about and media have nothing on energy, drilling, oil, gas or coal; media returns not found)",
+        "https://ivoterguide.com/candidate/94702/race/35072/election/1506: voter guide; her answer to the energy question is 'Did not answer'; nothing on the subject",
+        "https://www.oudaily.com/news/democratic-socialism-nkiyla-jasmine-thomas-kevin-hern-senate-election/article_fcdfa6da-9f29-4359-8c3b-2abf9d6932ec.htm: news story; nothing on the subject",
+        "https://www.news9.com/oklahoma-elections/oklahoma-senate-race-democrats-thomas-priest-hern: news story; nothing on the subject from her",
+        "not reviewed: https://ballotpedia.org/N'Kiyla_Thomas (page returned empty to curl and the fetch tool; a candidate survey there may hold energy answers)",
+        "not reviewed: congress.gov (she never held a seat, so no sponsorships or votes to look up)"
+      ],
+      "found": 0,
+      "at": "2026-12-22T20:47:50.265Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: N'Kiyla Thomas Oklahoma Senate \"2020 election\" Biden won OR stolen OR fraud",
+        "search: N'Kiyla Thomas Oklahoma \"2020 election\" interview OR debate",
+        "opened (empty content): https://ballotpedia.org/N'Kiyla_Thomas"
+      ],
+      "found": 0,
+      "at": "2026-12-22T23:50:45.255Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

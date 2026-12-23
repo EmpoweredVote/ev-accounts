@@ -1,0 +1,54 @@
+{
+  "politician_id": "665372e8-49fe-4c6e-9930-fca6ed3430f0",
+  "findings": [
+    {
+      "id": "d862444e9bf96d2465cdc21746748e1f3e7bb8319a9da746394d85e4497c7f52",
+      "kind": "own-words",
+      "url": "https://www.smdp.com/school-board-candidate-alicia-mignano/",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "My proposed way of addressing improving students’ social and emotional learning is forming a committee of teachers, librarians, school counselors, a district representative, and parents, with the task of finding modern books about historical world health events like polio, cholera, the plague, past pandemics, etc., and relating these events to the present day, with COVID and now Monkeypox infections. Educating students while addressing their concerns, showing them that they aren’t alone, and that humanity has persevered in the face of adversity by helping each other, taking precautions, and talking about our fears, as well as our hopes for the future.",
+      "note": "Santa Monica Daily Press written candidate Q&A. About choosing books for a social-emotional learning effort, not about removals or challenges. Source type: questionnaire answer.",
+      "subjects": [
+        "school library books",
+        "removal of challenged books",
+        "parent choice over a child's books",
+        "review of challenged books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector (school boards, 2026-12-22)",
+        "fetched_at": "2026-12-22T22:36:32.366Z",
+        "method": "unrecorded",
+        "saved_copy": {
+          "path": "s3-prep-education-library-books/school-evidence/out/pages/wave2-G/smdp-mignano-2022.html",
+          "sha256": "a1fe81c078c7c8e93f069761b585c584a06c39b6e2ec214eaa89c1b3c7123633"
+        }
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "education-library-books",
+      "season": 3,
+      "subjects": [
+        "removing or keeping school library books",
+        "review of challenged books",
+        "parent permission for library books",
+        "content rules for school libraries"
+      ],
+      "places": [
+        "https://www.smdp.com/school-board-candidate-alicia-mignano/",
+        "search: school board resolution against book bans freedom to read unified Los Angeles County 2023 adopted Pasadena OR Glendale OR Culver City OR Santa Monica",
+        "search: LAist voter guide 2026 school board candidates books library Long Beach OR Pasadena OR Glendale OR Santa Monica",
+        "search: Santa Monica-Malibu school board book removed OR challenge",
+        "search: Santa Monica school board candidates book banning"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:42:48.418Z",
+      "by": "source-collector (school boards)"
+    }
+  ]
+}

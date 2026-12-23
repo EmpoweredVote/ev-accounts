@@ -1537,6 +1537,46 @@
         "fetched_at": "2026-12-22T23:30:19.246Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "feab1370ed6b83fdf3e5005ac6b290ca8b9bb93bd6aaf4d8e5ea5000b2ea2522",
+      "kind": "own-words",
+      "url": "https://susielee.house.gov/media/press-releases/rep-lee-congress-certify-2020-election-after-failed-violent-extremist",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Joe Biden is our next President.",
+      "note": "Press release from Rep. Lee's official House site, dated Jan 7, 2021, after the electoral count. Says Biden is the next President.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f5680c50b197f68d1eb8787fba45c94285bf6d49fb9359dab4f24b9c9391d1fb",
+      "kind": "own-words",
+      "url": "https://susielee.house.gov/media/press-releases/rep-lee-congress-certify-2020-election-after-failed-violent-extremist",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "But the American people have spoken.",
+      "note": "Same Jan 7, 2021 press release on her official site; the release is titled as Congress certifying the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.241Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1571,6 +1611,25 @@
       "found": 8,
       "at": "2026-12-22T23:30:19.246Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Susie Lee January 6 2021 electoral votes statement objection",
+        "search: Susie Lee \"2020 election\" interview OR debate Biden legitimate Nevada 2022",
+        "opened: https://susielee.house.gov/media/press-releases/rep-lee-congress-certify-2020-election-after-failed-violent-extremist",
+        "search: Susie Lee 2020 election free and fair Biden won statement Texas v. Pennsylvania",
+        "search: Susie Lee statement Biden won election certified January 2021",
+        "search: Susie Lee O'Donnell debate 2022 2020 election Biden legitimately won",
+        "opened: https://news3lv.com/news/local/story/news-3-asks-voter-questions-to-nv-03-candidates-rep-susie-lee-and-marty-odonnell"
+      ],
+      "found": 2,
+      "at": "2026-12-22T23:50:45.241Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

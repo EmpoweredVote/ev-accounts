@@ -1694,6 +1694,90 @@
         "fetched_at": "2026-12-23T00:52:40.594Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5829fab7d1adb84545ae08ae8ac9ca7ae9790e1119e6b74357d4e35fc08be0e2",
+      "kind": "own-words",
+      "url": "https://ksat.com/news/local/2020/11/07/texas-politicians-celebrities-react-to-joe-biden-kamala-harris-winning-presidential-election",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "Henry Cuellar released the following statement following Biden and Harris' win:\"Congratulations to President-elect Joe Biden and Vice President-elect Kamala Harris on winning this hard-fought race!",
+      "note": "Cuellar's statement as published by KSAT, San Antonio. Says Biden and Harris won.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c78cba7161efce242da43e9c811efa9e09b8096704be8c6a908284ba755c79cc",
+      "kind": "own-words",
+      "url": "https://www.sacurrent.com/the-daily/archives/2021/01/06/us-rep-henry-cuellar-of-texas-warns-election-subversion-by-ted-cruz-and-others-will-backfire",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“To say all these other elections were fine, except the presidential election just doesn’t make sense.”Stay on top of San Antonio news and views.",
+      "note": "Cuellar quoted by San Antonio Current on objections to electors; he also said 'They were elected using the same ballots, the same voting machines, the same scanners, the same election officials,'.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "95493957daebcd56a1e9f2bdd8775a354faa9eff68cbcc0688931b5ccc685607",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll010.xml",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "House of Representatives 10 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call: Cuellar voted Nay on the Arizona objection.",
+      "note": "House Clerk roll call: Cuellar voted Nay on the Arizona objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "58021a23b2cc234d03e649ec68aa683e148c518b0d9ff74c477e1c9af5c73019",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2021/roll011.xml",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "House of Representatives 11 MOTION On Agreeing to the Objection",
+      "act": "other",
+      "motion": "On the 2020 presidential result: House Clerk roll call: Cuellar voted Nay on the Pennsylvania objection.",
+      "note": "House Clerk roll call: Cuellar voted Nay on the Pennsylvania objection.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-sonnet-search",
+        "fetched_at": "2026-12-22T23:50:45.261Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1791,6 +1875,28 @@
       "found": 1,
       "at": "2026-12-23T00:52:40.594Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "places": [
+        "search: Henry Cuellar \"2020 election\" Biden won OR stolen OR fraud",
+        "search: Henry Cuellar statement Biden Harris won 2020 election decisively",
+        "opened: https://www.sacurrent.com/the-daily/archives/2021/01/06/us-rep-henry-cuellar-of-texas-warns-election-subversion-by-ted-cruz-and-others-will-backfire",
+        "opened: https://ksat.com/news/local/2020/11/07/texas-politicians-celebrities-react-to-joe-biden-kamala-harris-winning-presidential-election",
+        "opened: https://clerk.house.gov/evs/2021/roll010.xml",
+        "opened: https://clerk.house.gov/evs/2021/roll011.xml",
+        "opened: https://cuellar.house.gov/news/documentquery.aspx?Page=66 (release not on page)",
+        "blocked: https://votesmart.org/public-statement/1499098/rep-cuellar-i-will-vote-to-certify-the-electoral-college (404)",
+        "blocked: https://votesmart.org/public-statement/1499097/rep-cuellars-statement-on-continuation-of-the-joint-session-of-congress (404)",
+        "not run separately: Jan 6 and interview/debate queries"
+      ],
+      "found": 4,
+      "at": "2026-12-22T23:50:45.261Z",
+      "by": "claude-sonnet-search"
     }
   ]
 }

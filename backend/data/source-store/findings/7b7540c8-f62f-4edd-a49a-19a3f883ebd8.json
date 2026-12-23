@@ -497,6 +497,27 @@
         "fetched_at": "2026-10-30T23:19:26.838Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dfbf6d425db4dbd43e7a84b87b98b9fefc968091d65353251a6eaf7a855fbb4a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/71655/race/18906/election/1032",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I support the use of hydraulic fracking to extract oil and natural gas resources. Agree",
+      "note": "Her answer on a voter-guide questionnaire for her state Senate race: she marked Agree to the statement supporting hydraulic fracking to extract oil and natural gas. The page also shows a question on whether stricter environmental laws cost too many jobs; the answer as rendered on the page is not clearly separable, so it is not saved. The year is taken from the election listing; the page gives no exact date.",
+      "subjects": [
+        "fracking allowed",
+        "oil and gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-22T22:33:42.564Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -537,6 +558,35 @@
       ],
       "found": 1,
       "at": "2026-10-30T23:19:26.838Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "hydraulic fracking",
+        "oil and natural gas extraction",
+        "drilling and mining",
+        "environmental regulation cost",
+        "offshore drilling",
+        "coal mining"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "search 1 (name + oil gas drilling): returned only unrelated Texas lease and company pages, nothing about her",
+        "search 2 (name + offshore drilling / oil and gas leasing Virginia): returned general Virginia offshore drilling coverage, nothing naming her",
+        "search 3 (name + fracking or coal mining): returned unrelated Australian, UK and US coal and fracking pages, nothing about her",
+        "search 4 (name + energy issues): returned pages about other people with similar surnames, nothing about her",
+        "search 5 (name + fossil fuels / natural gas / coal mine statement Virginia): returned advocacy-group pages on Virginia fossil fuels, nothing quoting her",
+        "search 6 (official site): no personal or campaign site found; the state Senate member page https://apps.senate.virginia.gov/Senator/memberpage.php?id=S118 was read and has nothing on the subject",
+        "additional search on her name and office with energy words: only campaign finance filings, no statements",
+        "Ballotpedia https://ballotpedia.org/Christie_Craig_(Virginia): read, nothing on the subject",
+        "Wikipedia page: read, nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "voter guide questionnaire https://ivoterguide.com/candidate/71655/race/18906/election/1032: read, one answer on fracking"
+      ],
+      "found": 1,
+      "at": "2026-12-22T22:33:42.564Z",
       "by": "source-collector"
     }
   ]
