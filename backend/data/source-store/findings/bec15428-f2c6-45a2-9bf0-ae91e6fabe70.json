@@ -2532,6 +2532,32 @@
           "sha256": "b4e8877f6d394190d6841d80ee180b08b7f0d5493858793902c5634ddf4d7bca"
         }
       }
+    },
+    {
+      "id": "a99794263dd38e57d0889d593305c5a6341d19815739e144d250d43d034b0a25",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, stored sponsor list",
+      "note": "co sponsor of CA-SJR-12-2025 (stored sponsor list): Proposed 2026–2031 National Outer Continental Shelf Oil and Gas Leasing Program: opposition..",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
     }
   ],
   "searches": [

@@ -1662,6 +1662,124 @@
         "fetched_at": "2026-12-24T05:37:09.626Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "25b87b30b5b0c618ec927b1a9dedf57d8babcf0b42da89d2fa901d3012ec2d01",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: yea (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "899a36b68a43645552eff8d20eda8e05db13f23279840a6d840dfcb88a8f657c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: yea (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
+    },
+    {
+      "id": "fd5c0a1fe0154616406c26a59a9e80817a022ca474557d5de679ea03a3e79e1b",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "yea",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2019-03-13: yea (tally 19–15); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
+    },
+    {
+      "id": "307af42941c246507747840751f07731ddf4d0ce44e075d9e27f5c03c1256cae",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "yea",
+      "motion": "Senate House Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate House Amendments - REPASS, 2019-04-03: yea (tally 19–16); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
     }
   ],
   "searches": [

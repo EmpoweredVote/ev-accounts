@@ -1739,6 +1739,35 @@
           "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
         }
       }
+    },
+    {
+      "id": "c7298f2866af3ab981f0fb601ad97d8e63fb8aefdf65dda34327840594a95b13",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HCR15&year=2015&code=R",
+      "date": "2015-02-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HCR-15-2015",
+      "act": "yea",
+      "motion": "HCR 15 HCRs FOR THIRD READING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MO House, HCR 15 HCRs FOR THIRD READING, 2015-02-17: yea (tally 125–25); census gate: none.",
+      "subjects": [
+        "Asks the president to support and facilitate permits for oil production off northern Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T20:15:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HCR-15-2015.introduced.txt",
+          "sha256": "87592f157444a0c1587cb862bee47d128a2a15e90256bcfc4dc951b42e58011e"
+        }
+      }
     }
   ],
   "searches": [

@@ -2893,6 +2893,58 @@
           "sha256": "d3cc3fe04570e97a4fb37a956ad8085f7bf8fb52cadaa73aa193495a2256eff3"
         }
       }
+    },
+    {
+      "id": "fd707cc59e9c4c2d06dfcce814410eadc4893526959f2a57f11e4aafe266d6d1",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=B&bn=950",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-950-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, stored sponsor list",
+      "note": "co sponsor of PA-HB-950-2013 (stored sponsor list): Providing for a moratorium on leasing lands owned and managed by the Department of Conservation and Natural Resources for the purposes of oil and natural gas development..",
+      "subjects": [
+        "Bans new oil and gas leases on all land owned and managed by the Department of Conservation and Natural Resources, with no end date"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:59:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-950-2013.introduced.txt",
+          "sha256": "868c1bbf82da465031c9f36f358ff463a44b5fed409d4d46cfc82af3d4677e33"
+        }
+      }
+    },
+    {
+      "id": "5c962d9ddf4a88e6f464474b60e6b71aa2abfc8d4cc904b9d55846c5c1d8cb3e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2013&sind=0&body=H&type=R&bn=500",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "PA-HR-500-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, stored sponsor list",
+      "note": "co sponsor of PA-HR-500-2013 (stored sponsor list): Encouraging the Governor and the Secretary of Conservation and Natural Resources to prevent drilling operations in the Clarence Moore Lands and preserve the character of the Loyalsock State Forest..",
+      "subjects": [
+        "Urges the Governor and the conservation secretary to prevent drilling in a named part of a state forest"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T06:00:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-500-2013.introduced.txt",
+          "sha256": "10f1245e0f39fcfae00bb4f6af4e80954b8179cb25b7a7a6df4c9623ee629b1d"
+        }
+      }
     }
   ],
   "searches": [

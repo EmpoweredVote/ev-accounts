@@ -1,6 +1,47 @@
 {
   "politician_id": "e5aa41c9-af47-4c55-8f98-32232c682748",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c9e4a69b0508b9196223450e4e73ec86f6a2e295c9db99035cd21c8a37a36d3d",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Passionate about 2nd Amendment rights, the Pro-Life movement, and Securing the Border",
+      "note": "Answer to Ballotpedia's 2024 Candidate Connection survey as candidate for Lieutenant Governor, on policy areas of personal interest",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2c6cd0c87dff20182fff246be2968d2046e49e84cbf86c7b1561863922769dd",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/David_Wasinger#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Dave has stood with President Donald Trump from Day One and will be unyielding in his commitment to limiting government, cutting bureaucracy, defending the rights of the unborn, upholding the Second Amendment, and safeguarding Missouri values from the encroachment of big government and the DC liberals.",
+      "note": "Text of the campaign website for the 2024 Lieutenant Governor race, as shown on Ballotpedia; the same sentence is in the 2024 survey",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +143,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches with no topic word (own site; questionnaires; interviews and opinion pieces): finished; robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T16:47:28Z",
+      "by": "person-pages test, three searches with no topic word (step 3)"
     }
   ]
 }

@@ -105,6 +105,49 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a1812392a18071de69bc8ea53b369e1408e805bf877a4d2b7db43a6f416c88e7",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/2022-gubernatorial-candidates-debate-grsyc7",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "WE HAVE FREE, FAIR AND TRANSPARENT ELECTIONS IN OUR STATE. NEVER HAS THE QUESTION OF ELECTION INTEGRITY COME UP IN THE STATE OF MARYLAND. AND THEY WILL NOT COME UP IN 2022. WE ARE PROUD OF THE ELECTION PROCESS THAT WE HAVE HERE IN THE STATE OF MARYLAND. AND I WILL HONOR THE RESULTS OF THE ELECTION AND I'M HOPING THAT MY OPPONENT WILL DO THE SAME.",
+      "note": "Transcript of the 2022 gubernatorial candidates debate, as candidate for governor; answer on election integrity and faith in results",
+      "subjects": [
+        "election security",
+        "election results"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "73911e0c41e1791a5d5a3eefeaed4a98b0b85e42e190ec47e112900ec9c46b41",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/2022-gubernatorial-candidates-debate-grsyc7",
+      "date": "2022-10-12",
+      "date_precision": "day",
+      "passage": "WELL, I THINK PUBLIC TRUST IN THE ELECTION SYSTEM IS THERE. YOU KNOW, WE HAVE AN ELECTION SYSTEM WHERE WE OFFER MAIL-IN BALLOT, AN ELECTION SYSTEM WHERE WE OFFER EARLY VOTING. WE HAVE AN ELECTION SYSTEM WHERE WE OFFER DAY OF. AND WE HAVE A COURT SYSTEM THAT REINFORCED THE FACT THAT EARLY BALLOTS SHOULD BE COUNTED PRIOR. WE HAVE A REMARKABLY TRANSPARENT ELECTION SYSTEM IN OUR STATE. AND ONE THAT IS IRRESPONSIBLE AND FRANKLY DANGEROUS TO CONTINUE TO CAST DOUBT IN THE ELECTION SYSTEM OF MARYLAND.",
+      "note": "Transcript of the 2022 gubernatorial candidates debate, as candidate for governor; answer on what more could be done for public trust in election results",
+      "subjects": [
+        "election security",
+        "mail ballots",
+        "early voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -200,6 +243,21 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "voting rights"
+      ],
+      "places": [
+        "three searches with no topic word (own site; questionnaires; interviews and opinion pieces): finished; robots.txt respected; 2 passages kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T16:47:28Z",
+      "by": "person-pages test, three searches with no topic word (step 3)"
     }
   ]
 }

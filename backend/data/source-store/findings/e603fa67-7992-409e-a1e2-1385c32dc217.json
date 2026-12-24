@@ -1486,6 +1486,35 @@
           "sha256": "d89c936242eee408619872c1fede23f2c4a9aec0f1bb1f2509c6c2d669869c78"
         }
       }
+    },
+    {
+      "id": "8b03ee4ecee831e478fedee9f4ada5533a975913db822e13242e08af8b928854",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+SB1165",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-1165-2019",
+      "act": "nay",
+      "motion": "House: VOTE: PASSAGE (81-Y 17-N)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "VA House, House: VOTE: PASSAGE (81-Y 17-N), 2019-02-13: nay (tally 81–17); census gate: none.",
+      "subjects": [
+        "Extends the end date of the local gas severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T15:03:56.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/VA-SB-1165-2019.introduced.txt",
+          "sha256": "72df96ae1f3cf1681eeded64568703e552a16ce70c6a94aa90b8f3e08b68163b"
+        }
+      }
     }
   ],
   "searches": [

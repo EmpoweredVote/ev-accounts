@@ -81,6 +81,26 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7e96e645d0beed868291cdac3ee47ad1219be893c0210ccbf947d9ce49a46078",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Jim_Howell_(Kansas)#Campaign_themes",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Election integrity is the foundation of self-government. Voters need confidence that our elections are secure, accurate, and transparent, and that every legal vote counts.",
+      "note": "Ballotpedia candidate survey answer, county commission District 5; on policy areas the person is passionate about",
+      "subjects": [
+        "election security"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -127,6 +147,21 @@
       "found": 4,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "voting rights"
+      ],
+      "places": [
+        "three searches with no topic word (own site; questionnaires; interviews and opinion pieces): finished; robots.txt respected; 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T16:47:28Z",
+      "by": "person-pages test, three searches with no topic word (step 3)"
     }
   ]
 }
