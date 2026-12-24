@@ -2,27 +2,32 @@
   "politician_id": "8b40944d-30a6-42f4-b4d0-bfa9427e36a6",
   "findings": [
     {
-      "id": "5904a1d08c3194982b1b1e305296e0b2c91fb453dc24bd72db03da4d626061a1",
+      "id": "89921514cb68274e0a87913e8bf202122f32c3365691293d0ccda5c0aec7dbae",
       "kind": "record",
       "url": "https://www.leg.state.nv.us/Session/77th2013/Bills/SB/SB221_EN.pdf",
       "date": "2013",
       "date_precision": "year",
+      "instrument_id": "NV-SB-221-2013",
       "act": "sponsor",
-      "motion": "main sponsor, NV Senate, Senate Bill 221 (2013)",
+      "motion": "prime sponsor, first name on the bill",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "As a member of the Nevada Senate: main sponsor of Senate Bill 221 (2013), which would have required a background check before most transfers of a gun from one person to another. Cast in a state legislature before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "note": "prime sponsor of NV-SB-221-2013 (Senate Bill No. 221–Senators Jones, Ford, Kihuen, Segerblom and Spearman). As a member of the Nevada Senate.",
       "subjects": [
-        "state gun bill, earlier office"
+        "background checks on private gun transfers"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
-        "fetched_at": "2026-12-24T08:33:54.000Z",
-        "method": "api"
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s103/pages/sb221.pdf",
+          "sha256": "80a51aaa7b144eba55940a6cf7bc225b528052849dab69a451bb1cadec66f56e"
+        }
       }
     }
   ],
@@ -70,6 +75,20 @@
       "found": 1,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }
