@@ -848,6 +848,61 @@
         "fetched_at": "2026-12-24T05:37:09.617Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f0ddd93d950e39b01f66298693d6d8ae3b58097f1be3d28d6107c3f25fc383c0",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=85R&Bill=SCR26",
+      "date": "2017-04-10",
+      "date_precision": "day",
+      "instrument_id": "TX-SCR-26-2017",
+      "act": "yea",
+      "motion": "Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Adopted, 2017-04-10: yea (tally 26–5); census gate: none.",
+      "subjects": [
+        "urges federal officials to review and possibly revise, delegate or eliminate rules on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SCR-26-2017.enrolled.txt",
+          "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
+        }
+      }
+    },
+    {
+      "id": "14183de040c2a7e159e58474b29459b7bc42535d52753fc1a2678ee6587fbffb",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB367",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-SB-367-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-SB-367-2021 (LegiScan sponsor list): Relating to the requirements for an application for a permit to drill an oil or gas well at a site adjacent to a well blowout site..",
+      "subjects": [
+        "Makes drilling permit applicants in large counties disclose a past well blowout at an adjacent site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SB-367-2021.engrossed.txt",
+          "sha256": "dc07d141ea8eb295f5eb86f6fe5802e3643dc42602412d63b7be96abbd1ea66c"
+        }
+      }
     }
   ],
   "searches": [

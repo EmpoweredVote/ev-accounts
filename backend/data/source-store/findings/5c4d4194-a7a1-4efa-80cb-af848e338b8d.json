@@ -694,6 +694,178 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "79db5b2c52168e948b16f9a8312c29fe6c8c9d908f6f81529041412eea5396cf",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1448",
+      "date": "2026-08-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1448-2025",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB1448 Hart et al. By Blakespear",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1448 Hart et al. By Blakespear, 2026-08-26: yea (tally 29–10); census gate: none.",
+      "subjects": [
+        "Bars state oil and gas leases in marine protected areas and national marine sanctuaries",
+        "Bars new state-water leases for infrastructure that supports newer federal offshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1448-2025.chaptered.txt",
+          "sha256": "c38d6c267ffd381e7df1021e579592e6e0ad6d1903a7ab885411fb73ae9bed47"
+        }
+      }
+    },
+    {
+      "id": "4b2a31c671f7301e6a4223b7dd65aa3fe53ab9108d01be105851f2053242625a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB237",
+      "date": "2025-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-237-2025",
+      "act": "yea",
+      "motion": "Consent Calendar 2nd SB237 Grayson",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, Consent Calendar 2nd SB237 Grayson, 2025-05-15: yea (tally 34–0); census gate: near-unanimous.",
+      "subjects": [
+        "treats an existing Kern County environmental report as enough for the county's revised zoning ordinance",
+        "requires a new coastal permit to repair or restart oil facilities idle for five years or more"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-237-2025.chaptered.txt",
+          "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
+        }
+      }
+    },
+    {
+      "id": "fbd43aa4d4fa27da4a4d47c57617d3a8f8683dafcc12c284d595e06cbd5e28da",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB237",
+      "date": "2025-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-237-2025",
+      "act": "yea",
+      "motion": "W/O REF. TO FILE SB237 Grayson",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA Senate, W/O REF. TO FILE SB237 Grayson, 2025-09-13: yea (tally 28–0); census gate: near-unanimous.",
+      "subjects": [
+        "treats an existing Kern County environmental report as enough for the county's revised zoning ordinance",
+        "requires a new coastal permit to repair or restart oil facilities idle for five years or more"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-237-2025.chaptered.txt",
+          "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
+        }
+      }
+    },
+    {
+      "id": "e672669e49abd395dd0ac19f9169dd1e127fb3374cfd57ba103be222d93e6fdc",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2026-04-23",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SJR12 Laird et al",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SJR12 Laird et al, 2026-04-23: yea (tally 27–8); census gate: none.",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
+    },
+    {
+      "id": "452873b8bf59a38e646a078ceffe309101557dd3d6924223e14e74d2d4dcbc9d",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB237",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CA-SB-237-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of CA-SB-237-2025 (LegiScan sponsor list): Oil spill prevention: gasoline specifications: suspension: California Environmental Quality Act: exemptions: County of Kern: transportation fuels assessment: coastal resources..",
+      "subjects": [
+        "treats an existing Kern County environmental report as enough for the county's revised zoning ordinance",
+        "requires a new coastal permit to repair or restart oil facilities idle for five years or more"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T05:46:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-237-2025.chaptered.txt",
+          "sha256": "069a3653305a3101b44827afb35cb2d98f8e04b4e308a250ec4c6eea7e503d2c"
+        }
+      }
+    },
+    {
+      "id": "3938a238ca66b768a3193afdc49ad0adbdd09cc093605fef9979a3e15f14a817",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SJR12",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CA-SJR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of CA-SJR-12-2025 (LegiScan sponsor list): Proposed 2026–2031 National Outer Continental Shelf Oil and Gas Leasing Program: opposition..",
+      "subjects": [
+        "supports keeping the federal ban on new drilling off the Pacific coast and opposes new offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:46:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-12-2025.chaptered.txt",
+          "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
+        }
+      }
     }
   ],
   "searches": [
