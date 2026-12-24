@@ -1,6 +1,27 @@
 {
   "politician_id": "aae23342-e3c9-45c0-a1b5-5bcaca1fac47",
-  "findings": [],
+  "findings": [
+    {
+      "id": "059df20593eb0ccf708bd92f6f429ca17ed692a8a1cf3e60acf7fe0f413f0754",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/2020-11-18/michigans-wayne-county-certifies-election-results-after-brief-gop-refusal",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "passage": "\"They are denying justice and insulting and disregarding the will of Wayne County voters. They have neglected their responsibility by politicizing the certification process,\"",
+      "note": "Own statement as chair of the county commission, on two canvassers who first refused to certify the county's vote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,19 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://www.michiganpublic.org/2020-11-18/michigans-wayne-county-certifies-election-results-after-brief-gop-refusal"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
     }
   ]
 }

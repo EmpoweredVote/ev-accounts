@@ -902,6 +902,46 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1efcc85921694266e76a459e351c6b1579bb8a0ab3a401c428ca27aaf58f17b7",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/rep-slagh-calls-upon-attorney-general-to-take-legal-action-on-election-fraud",
+      "date": "2020-12-15",
+      "date_precision": "day",
+      "passage": "“Any sense of unresolved improprieties in an election undermines the results and public trust in our government. The integrity of the November 2020 election and future elections requires determined, judicious enforcement of the law.”",
+      "note": "Own statement on a resolution to ask for legal action over the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1d19201697e512264b4550d65523b628b0d5e0c14a474fc0d0f77d74015872be",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/rep-slagh-reacts-to-u-s-capitol-violence",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "We are a nation of freedoms, bound together by laws, and while many may be disappointed by the outcome of the election, it can’t be changed by violating those laws. If there are needed changes that will make our election process better, then we must go through the normal channels to make those changes and have a civil debate.",
+      "note": "Own statement on January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -964,6 +1004,20 @@
       "found": 1,
       "at": "2026-11-05T22:05:20.540Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://gophouse.org/posts/rep-slagh-calls-upon-attorney-general-to-take-legal-action-on-election-fraud",
+        "opened by script: https://gophouse.org/posts/rep-slagh-reacts-to-u-s-capitol-violence"
+      ],
+      "found": 2,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
     }
   ]
 }

@@ -1,6 +1,29 @@
 {
   "politician_id": "14ff4710-712d-4981-a8c7-1721f83c5439",
-  "findings": [],
+  "findings": [
+    {
+      "id": "29964bee66804def8457d789f6397f3e94d67152df5db300141db5595ef84556",
+      "kind": "record",
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2021-01/RESOLUTION%20CONDEMNING%20THE%20ACTS%20OF%20VIOLENCE%20AT%20THE%20US%20CAPITOL%20REVISED%20%28final%29%20NEW%202%20REVISION.pdf",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "(7) Recognizes President-Elect Joe Biden won the 2020 election fairly;",
+      "act": "sponsor",
+      "motion": "Detroit City Council resolution on the violence at the U.S. Capitol, January 2021",
+      "note": "Resolution of the Detroit City Council \"by councilmembers Gabe Leland and James Tate\", drafted at their request. No vote was found.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +40,19 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://detroitmi.gov/sites/detroitmi.localhost/files/2021-01/RESOLUTION%20CONDEMNING%20THE%20ACTS%20OF%20VIOLENCE%20AT%20THE%20US%20CAPITOL%20REVISED%20%28final%29%20NEW%202%20REVISION.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
     }
   ]
 }

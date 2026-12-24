@@ -77,6 +77,8 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   Also _(2026-12-23; four of four)_: the statement of 16 Pennsylvania senators and senators-elect on the Texas suit of 2020-12-10: "Joe Biden won the election", with votes cast "freely and fairly".
   Also _(2026-12-23; four of four on each)_, Wisconsin: the joint statement of caucus leaders in the Assembly of 2022-02-17 on the resolution to recall the 2020 electors, which calls the election
   "safe, secure, and accurate"; and the joint statement of three members of the Assembly elections committee of 2021-02-22: "Donald Trump lost in a free and fair election".
+  Also _(2026-12-23; four of four)_, Detroit: the City Council resolution of January 2021 on the violence at the U.S. Capitol, for its two sponsors: "Recognizes President-Elect Joe Biden won the
+  2020 election fairly". No vote on it was found, and a vote for it would not count.
 - Rung 3, Congress: H.Res. 1021 (118th), which prints Biden's "victory" in quotation marks and ties it to a suppressed story _(read again 2026-12-23: our copy had lost the marks, and four readers had said 2; with them, four of four say 3)_; H.Res. 1252 (116th); H.Res. 1131 (117th), 547 (118th) and 25 (119th), one text; the letters to Attorney General Barr (2020-12-01), to the
   President (2020-12-09) and to Georgia's Secretary of State (2020-12-15); two Michigan members' statement of 2021-01-04.
 - Rung 3, states: the state legislators' letter of 2021-11-23; the Arizona legislators' joint resolution of 2020-12-14 and AZ HCR 2033 (2022), which find no clear winner; MO HR 2 (2020, second extra
@@ -86,6 +88,8 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   Also, _(2026-12-23; four of four on each)_: the Tennessee senators' letter of 2020-11-10 ("the ultimate result remains uncertain", "no winner should be declared"); the Tennessee
   House members' letter of 2020-11-12, which wants courts "to decide the outcome" over "alleged software glitches, lost or destroyed ballots"; and the letter of legislators from five
   states to the Vice President of 2021-01-05, which asks for time to vote on "certification or decertification" (read from the passages news pages print; one of them prints the full list of 88 signers, and two others print the same names for their own state).
+  Also, _(2026-12-23; four of four)_: the brief of the State Legislators and Voters Group in Texas v. Pennsylvania of 2020-12-10, filed for twelve Michigan and four Pennsylvania legislators:
+  "irregularities and improprieties have cast doubt on the outcome". The motion filed with it names them; two more named only in a press release are not counted.
 - Rung 4: the elector certificates of Arizona and Georgia, which carry no condition.
 - No rung: the written objections to Arizona's and Pennsylvania's votes ("not regularly given"); the 37 members' statement of 2021-01-06 and H.Res. 103 (117th), two readers against two;
   the Missouri and 16 states' brief and the six states' motion to join, the briefs of Pennsylvania's legislators and of the officials of Alaska, Arizona and Idaho (one reader in four said 3), and Pennsylvania House members' letter
@@ -107,6 +111,8 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   Also, _(2026-12-23; four of four on each)_, Wisconsin: the letter of 15 senators and senators-elect to the Governor of 2020-12-17, which claims "significant flaws"; the complaint in Wisconsin
   Voters Alliance v. Pence of 2020-12-22, which claims broken rules; the letter of legislators to the Assembly Speaker of 2022-03-08, which asks to dismiss the head of the election review; and the
   statement of three members of the Assembly elections committee of 2022-03-01, which says "Joe Biden won the 2020 Election" and nothing on whether it was fair.
+  Also, _(2026-12-23; four of four on each)_, Michigan: HR 118 (2025), which argues that one county's vote to certify the 2020 result was not done properly, and HR 165 (2023), which objects to the
+  charges against 16 people who signed another list of electors. Neither says who won in the sponsors' own voice.
 
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a
