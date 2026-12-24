@@ -59,6 +59,28 @@
           "sha256": "7636c314559d7c4f2e70edf43f46a29d2a4d2e9a2891fd2c034a70a61f92ffd1"
         }
       }
+    },
+    {
+      "id": "cde876a614215b0519112dc4cc7123e79029750881269e842034cca712d13c67",
+      "kind": "record",
+      "url": "https://www.archives.gov/files/electoral-college/2020/vote-massachusetts.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "LIST OF ALL PERSONS VOTED FOR AS PRESIDENT, WITH THE NUMBER OF VOTES FOR EACH Name of person voted for: Joseph R. Biden of Delaware Number of Votes: Eleven",
+      "act": "signed",
+      "motion": "Signed: Certificate of Vote of the Massachusetts electors, December 14, 2020",
+      "note": "The lawful certificate of the state. It is signed \"The Honorable Kathleen Donaghue\". The page is a picture; the passage was read from the picture. It gives no reason and no view of how the election was run. Local news names the elector as Kathleen (Kate) Donaghue of Westborough.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:48:55.327Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -214,6 +236,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.archives.gov/files/electoral-college/2020/vote-massachusetts.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:48:55.327Z",
+      "by": "source-collector"
     }
   ]
 }
