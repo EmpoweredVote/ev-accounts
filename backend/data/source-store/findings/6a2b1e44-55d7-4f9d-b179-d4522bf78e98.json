@@ -496,6 +496,28 @@
           "sha256": "50c682283255b193e4b97107991d62678cb6783d79626a797a99a6a76a44b8db"
         }
       }
+    },
+    {
+      "id": "66f1057508f07dd47636bccf249875840e950bf6888996719442a38232553930",
+      "kind": "record",
+      "url": "https://electioncases.osu.edu/wp-content/uploads/2020/12/WVA-v-Pence-Doc1.pdf",
+      "date": "2020-12-22",
+      "date_precision": "day",
+      "passage": "44. This lawsuit is not about voter fraud. The harm here is the loss of a voter remedy under Article II conducted as a core governmental function under federal and state election laws to ensure the integrity of the election.",
+      "act": "signed",
+      "motion": "Signed: complaint in Wisconsin Voters Alliance v. Pence, December 22, 2020",
+      "note": "Complaint in a federal suit. David Steffen is a plaintiff (paragraph 13). The suit asks that no electors of five states be counted until their legislatures vote (paragraph 90). The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -558,6 +580,19 @@
       ],
       "found": 0,
       "at": "2026-11-10T22:15:40.245Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://electioncases.osu.edu/wp-content/uploads/2020/12/WVA-v-Pence-Doc1.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.507Z",
       "by": "source-collector"
     }
   ]

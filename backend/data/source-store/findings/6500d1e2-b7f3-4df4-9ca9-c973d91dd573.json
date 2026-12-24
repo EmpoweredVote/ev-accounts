@@ -505,6 +505,46 @@
           "sha256": "9fdc2faa5d231df35351b3a61d539d1de4242a8713e3c1f97ceb9c1816b9c38d"
         }
       }
+    },
+    {
+      "id": "59a056e6a7bf6eba69baafddc28d7ec7fa5c5a28a2dcabe993f5a1d1350585e1",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220124005108id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-responds-to-governor-s-veto-of-election-bills/",
+      "date": "2021-08-10",
+      "date_precision": "day",
+      "passage": "“The Spring and Fall 2020 elections faced unprecedented challenges due to the pandemic and legal battles,”",
+      "note": "Own statement on vetoed election bills.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2672f01bc1584e84a93cb9ac778782d5eaa060877255163ae39c628e0527ce53",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20220524192358id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-votes-to-increase-ballot-integrity/",
+      "date": "2021-06-10",
+      "date_precision": "day",
+      "passage": "“Last Fall, too many questions were raised about our election system and it was a top priority to identify and address these issues. The bills we voted on were part of a continued effort to bring integrity back to our elections.”",
+      "note": "Own statement on election bills.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -569,6 +609,20 @@
       ],
       "found": 0,
       "at": "2026-11-10T22:15:40.283Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20220124005108id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-responds-to-governor-s-veto-of-election-bills/",
+        "opened by script: https://web.archive.org/web/20220524192358id_/https://legis.wisconsin.gov/senate/13/jagler/press-releases/sen-jagler-votes-to-increase-ballot-integrity/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T00:06:33.507Z",
       "by": "source-collector"
     }
   ]

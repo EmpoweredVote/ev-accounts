@@ -606,6 +606,28 @@
           "sha256": "50c682283255b193e4b97107991d62678cb6783d79626a797a99a6a76a44b8db"
         }
       }
+    },
+    {
+      "id": "4dd6a075196f07d23f7ba59b0fd54c82c551c602e01dd2c46239b52c9c931113",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20201217211909id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1256/letter-to-gov-evers-regarding-2020-election.pdf",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "passage": "There is one thing that is crystal clear from the 2020 election: that exploitation of our election laws in Wisconsin have fomented distrust and concern among the electorate. As you know, on December 11th, 2020 the Senate Committee on Elections, Ethics and Rural Issues and Assembly Committee on Campaigns and Elections held a joint public hearing on the 2020 general election. It was critical that the legislature take an opportunity to illuminate the significant flaws that occurred.",
+      "act": "signed",
+      "motion": "Signed: letter of 15 Wisconsin state senators and senators-elect to the Governor on the 2020 election, December 17, 2020",
+      "note": "Letter to the Governor, signed by 15 state senators and senators-elect, each named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.505Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -622,6 +644,19 @@
       "found": 17,
       "at": "2026-10-28T23:15:12.771Z",
       "by": "identity-wi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20201217211909id_/https://legis.wisconsin.gov/senate/33/kapenga/media/1256/letter-to-gov-evers-regarding-2020-election.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.505Z",
+      "by": "source-collector"
     }
   ]
 }

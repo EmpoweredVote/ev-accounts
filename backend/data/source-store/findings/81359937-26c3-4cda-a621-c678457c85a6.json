@@ -572,6 +572,46 @@
         "fetched_at": "2026-11-10T22:15:40.195Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e48a9217cd54099b9b2f5b58b9a7fab9a04cb4926019790e47bac9a192a0917f",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20201214210040id_/https://legis.wisconsin.gov/assembly/38/Dittrich/media/1764/repdittrichcallsforelectionreform.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "“The joint hearing by the Assembly and Senate Committees on Campaigns and Elections in review of the 2020 election offered a disturbing display of election irregularities. The first-hand testimony by a wide range of individuals cannot be ignored. Some of the most startling concerns to come forward in the hearing that must be addressed by the legislature include:",
+      "note": "Own statement after a hearing on the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b0734a581330853496317c63c27727b216b4fd5dce4fc917762bf3d2eba76891",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20201214210040id_/https://legis.wisconsin.gov/assembly/38/Dittrich/media/1764/repdittrichcallsforelectionreform.pdf",
+      "date": "2020-12-14",
+      "date_precision": "day",
+      "passage": "“I call on my fellow legislators on both sides of the political aisle to work together in the forthcoming legislative session to amend Wisconsin procedures and the consequences for violation of those procedures to restore confidence in the vote. Until such time, our fellow citizens will remain skeptical and mistrusting of election outcomes.",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -635,6 +675,19 @@
       ],
       "found": 1,
       "at": "2026-11-10T22:15:40.195Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20201214210040id_/https://legis.wisconsin.gov/assembly/38/Dittrich/media/1764/repdittrichcallsforelectionreform.pdf"
+      ],
+      "found": 2,
+      "at": "2026-12-24T00:06:33.507Z",
       "by": "source-collector"
     }
   ]

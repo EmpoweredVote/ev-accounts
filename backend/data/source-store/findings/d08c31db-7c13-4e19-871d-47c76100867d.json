@@ -314,6 +314,28 @@
           "sha256": "ab2e9cc55e3b3cf8840766c9cc0ff162e60a1250455ffc793fdb6950b9517865"
         }
       }
+    },
+    {
+      "id": "8d0726f61e87f3c684b44e82a9565502ad9fd49f4b21de880c71b4c13b4c9775",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "last week’s testimony in the Assembly Committee on Campaigns and Elections from Mike Gableman - who you personally selected to be your Special Counsel - has further emboldened those who seek to unlawfully overturn the results of the 2020 election. In the same hearing, Mr. Gableman endorsed legal theories that have been repeatedly debunked and policy approaches that you have personally dismissed.",
+      "act": "signed",
+      "motion": "Signed: letter of Wisconsin legislators to the Assembly Speaker on the review of the 2020 election, March 8, 2022",
+      "note": "Letter to the Speaker of the Assembly. Every signer is named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.505Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -453,6 +475,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.505Z",
+      "by": "source-collector"
     }
   ]
 }

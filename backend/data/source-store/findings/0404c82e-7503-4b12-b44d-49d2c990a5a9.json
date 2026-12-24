@@ -602,6 +602,26 @@
           "sha256": "623b89b606cfd9f7d718fe1fe40c25440e25ddd2d3bb71c60d7ad3cf0f634fa3"
         }
       }
+    },
+    {
+      "id": "0aeaf3d1405631fb17a767e8ce6e8040b759a3636ddfdfdd8cecb1ccd2361f28",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20201120234200id_/https://legis.wisconsin.gov/assembly/34/swearingen/media/eupdates/District-Dialogue---November-20,-2020.html",
+      "date": "2020-11-20",
+      "date_precision": "day",
+      "passage": "With concerns surfacing about mail-in ballot dumps and voter fraud, we all deserve to know that our votes were counted. Most Wisconsinites agree that should be no question as to whether the election was fair and legitimate, and there must be absolute certainty that the impending recount finds any and all irregularities. I fully support the efforts of Representative Ron Tusler and the Assembly Committee on Campaigns and Elections and stand committed to fighting any fraud or irregularities that may exist.",
+      "note": "Own newsletter on the review of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.508Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -671,6 +691,19 @@
       ],
       "found": 0,
       "at": "2026-11-10T22:15:40.347Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20201120234200id_/https://legis.wisconsin.gov/assembly/34/swearingen/media/eupdates/District-Dialogue---November-20,-2020.html"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:06:33.508Z",
       "by": "source-collector"
     }
   ]

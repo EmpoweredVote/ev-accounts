@@ -75,6 +75,8 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   Michigan, Pennsylvania and Wisconsin attorneys general of 2020-12-08; the letter of two Ohio House members to colleagues; CA HR 18 (2021); CO SM 22-001, SR 25-010 and HR 22-1004 (2022), which has the same operative text as SM 22-001; GA SR 5
   (2021); KY HR 29 (2021); MI SR 3, SCR 3, SR 4, SCR 4 (2021), HR 252, 333, 334 (2022), HR 15 (2025), HR 325 (2026); MN HR 1 (2021); WI SR 3 (2021).
   Also _(2026-12-23; four of four)_: the statement of 16 Pennsylvania senators and senators-elect on the Texas suit of 2020-12-10: "Joe Biden won the election", with votes cast "freely and fairly".
+  Also _(2026-12-23; four of four on each)_, Wisconsin: the joint statement of caucus leaders in the Assembly of 2022-02-17 on the resolution to recall the 2020 electors, which calls the election
+  "safe, secure, and accurate"; and the joint statement of three members of the Assembly elections committee of 2021-02-22: "Donald Trump lost in a free and fair election".
 - Rung 3, Congress: H.Res. 1021 (118th), which prints Biden's "victory" in quotation marks and ties it to a suppressed story _(read again 2026-12-23: our copy had lost the marks, and four readers had said 2; with them, four of four say 3)_; H.Res. 1252 (116th); H.Res. 1131 (117th), 547 (118th) and 25 (119th), one text; the letters to Attorney General Barr (2020-12-01), to the
   President (2020-12-09) and to Georgia's Secretary of State (2020-12-15); two Michigan members' statement of 2021-01-04.
 - Rung 3, states: the state legislators' letter of 2021-11-23; the Arizona legislators' joint resolution of 2020-12-14 and AZ HCR 2033 (2022), which find no clear winner; MO HR 2 (2020, second extra
@@ -102,6 +104,9 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   Also, _(2026-12-23; four of four on each)_: the petition of 91 Pennsylvania legislators of December 2020 for a special session ("substantial questions remain"); the letter of about 30 of
   them to the Governor of 2020-12-02, which asks for records and names ballots moved from New York; the statement of one county's five House members of 2020-11-09 asking for an audit of
   all results "no matter the outcome"; and the statement of seven Philadelphia officials of 2021-01-07, which condemns votes "to overturn the presidential election". None says who won.
+  Also, _(2026-12-23; four of four on each)_, Wisconsin: the letter of 15 senators and senators-elect to the Governor of 2020-12-17, which claims "significant flaws"; the complaint in Wisconsin
+  Voters Alliance v. Pence of 2020-12-22, which claims broken rules; the letter of legislators to the Assembly Speaker of 2022-03-08, which asks to dismiss the head of the election review; and the
+  statement of three members of the Assembly elections committee of 2022-03-01, which says "Joe Biden won the 2020 Election" and nothing on whether it was fair.
 
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a

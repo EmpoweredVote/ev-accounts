@@ -583,6 +583,88 @@
           "sha256": "d814ae14dfcc4c45223cdbba60030204499773c3386b2eafc65e75acd3f7ac1a"
         }
       }
+    },
+    {
+      "id": "8d0726f61e87f3c684b44e82a9565502ad9fd49f4b21de880c71b4c13b4c9775",
+      "kind": "record",
+      "url": "https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "last week’s testimony in the Assembly Committee on Campaigns and Elections from Mike Gableman - who you personally selected to be your Special Counsel - has further emboldened those who seek to unlawfully overturn the results of the 2020 election. In the same hearing, Mr. Gableman endorsed legal theories that have been repeatedly debunked and policy approaches that you have personally dismissed.",
+      "act": "signed",
+      "motion": "Signed: letter of Wisconsin legislators to the Assembly Speaker on the review of the 2020 election, March 8, 2022",
+      "note": "Letter to the Speaker of the Assembly. Every signer is named under it. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4c2c125f54c2accec235aa97bad44fb7ca1838912287ab18f3e08288e865d9b7",
+      "kind": "own-words",
+      "url": "https://legis.wisconsin.gov/assembly/13/vining/media/voflq2ei/rep-robyn-vining-thanks-election-workers-and-calls-on-her-republican-colleagues-to-get-back-to-work-on-covid-19-response.pdf",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "“We can have confidence in the election that was conducted in Wisconsin. It was free, fair, and transparent. Voters – not political parties, candidates, or legislative committees – decide our elections. No evidence has been provided that would suggest that the election results in Wisconsin are fraudulent in any way.",
+      "note": "Own statement after the electors voted.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "de63c6caa372063d1d683de04768735f45f46df6f0fc3dc02808d73335b670de",
+      "kind": "own-words",
+      "url": "https://legis.wisconsin.gov/assembly/13/vining/media/voflq2ei/rep-robyn-vining-thanks-election-workers-and-calls-on-her-republican-colleagues-to-get-back-to-work-on-covid-19-response.pdf",
+      "date": "2020-12-16",
+      "date_precision": "day",
+      "passage": "“There is no reason to distrust the outcome of this election. The results are in and must be accepted.",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78a4686df5b71c4fb7790146662b6f83cbbaf3d058ab522ba99055ca6f770053",
+      "kind": "own-words",
+      "url": "https://web.archive.org/web/20210106232114id_/https://legis.wisconsin.gov/assembly/14/vining/media/1997/rep-robyn-vining-condemns-insurrection-at-us-capitol.pdf",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "“We can have confidence in the election. It was free, fair, and transparent. Voters – not political parties, candidates, or legislative committees, or armed protestors storming government buildings – decide our elections. No evidence has been provided that would suggest that the election results are fraudulent.",
+      "note": "Own statement on January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T00:06:33.507Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -722,6 +804,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the legislators' own pages"
+      ],
+      "places": [
+        "opened by script: https://web.archive.org/web/20231204002537id_/https://legis.wisconsin.gov/assembly/23/andraca/media/1340/dem-letter-to-vos-gableman-3822.pdf",
+        "opened by script: https://legis.wisconsin.gov/assembly/13/vining/media/voflq2ei/rep-robyn-vining-thanks-election-workers-and-calls-on-her-republican-colleagues-to-get-back-to-work-on-covid-19-response.pdf",
+        "opened by script: https://web.archive.org/web/20210106232114id_/https://legis.wisconsin.gov/assembly/14/vining/media/1997/rep-robyn-vining-condemns-insurrection-at-us-capitol.pdf"
+      ],
+      "found": 4,
+      "at": "2026-12-24T00:06:33.507Z",
+      "by": "source-collector"
     }
   ]
 }
