@@ -31,10 +31,15 @@ export function normaliseForMatch(s: string): string {
     .trim();
 }
 
-/** True when the passage is on the page, word for word, up to whitespace, quote marks and dashes. */
+/**
+ * True when the passage is on the page, word for word, up to whitespace, quote marks and dashes. Spaces that touch a
+ * quote mark are ignored: pageText turns a link inside quotation marks (`“<a>2000 Mules</a>”`) into `“ 2000 Mules ”`.
+ * The quote marks themselves must still be there, and no word can be added or lost this way.
+ */
 export function passageOnPage(passage: string, pageText: string): boolean {
+  const tight = (s: string) => normaliseForMatch(s).replace(/ ?" ?/g, '"');
   const p = normaliseForMatch(passage);
-  return p.length > 0 && normaliseForMatch(pageText).includes(p);
+  return p.length > 0 && (normaliseForMatch(pageText).includes(p) || tight(pageText).includes(tight(passage)));
 }
 
 export const QuoteCheckSchema = z

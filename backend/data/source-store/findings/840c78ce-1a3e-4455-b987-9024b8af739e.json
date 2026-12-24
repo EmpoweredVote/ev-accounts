@@ -1,6 +1,27 @@
 {
   "politician_id": "840c78ce-1a3e-4455-b987-9024b8af739e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c18ce647e65326ab90dd34ebf9d56a1f52f2cb28838bd95ccea92dbdcceca49",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/06/voters-in-anaheim-santa-ana-orange-and-tustin-are-picking-a-new-county-rep-what-do-the-candidates-say/",
+      "date": "2022-06",
+      "date_precision": "month",
+      "passage": "“Absolutely not. I have complete faith, trust and confidence in [the] County Registrar [of Voters].”",
+      "note": "The question was: \"Do you believe the last presidential election was stolen?\" Written answer to a Voice of OC candidate questionnaire of 2022, so the last presidential election is that of 2020. Mayor of Santa Ana and candidate for county supervisor then. The square brackets are those of the news site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -47,6 +68,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://voiceofoc.org/2022/06/voters-in-anaheim-santa-ana-orange-and-tustin-are-picking-a-new-county-rep-what-do-the-candidates-say/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
     }
   ]
 }
