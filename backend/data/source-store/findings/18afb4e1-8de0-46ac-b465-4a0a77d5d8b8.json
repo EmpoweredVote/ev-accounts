@@ -50,6 +50,131 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7ba1fc76160a487ca405396ad9e1a590f19c6b9473c635de7d4b3e9976852e34",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb18-097",
+      "date": "2018-03-08",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-97-2018",
+      "act": "nay",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Colorado Senate: nay on CO-SB-97-2018, 2018-03-08. SB097 (2018 Regular): Concealed Handgun Carry With No Permit Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "37eed69d48fc780098e8212751765485d2bcd3825499d9b4a6138ecf80e5b706",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb17-116",
+      "date": "2017-03-23",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-116-2017",
+      "act": "nay",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Colorado Senate: nay on CO-SB-116-2017, 2017-03-23. SB116 (2017 Regular): Concealed Handgun Carry Without A Permit Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "235d854aaccf57f3091756f4051407a11a61700f3e2a1fc550113b0c94b54854",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb24-1174",
+      "date": "2024-04-22",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1174-2024",
+      "act": "yea",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Colorado Senate: yea on CO-HB-1174-2024, 2024-04-22. HB1174 (2024 Regular): Concealed Carry Permits & Training Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dc54a220cdc01051b0872c645c519e88b99424f1549299d7b8bb63cb652b44cf",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb24-131",
+      "date": "2024-04-30",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-131-2024",
+      "act": "yea",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Colorado Senate: yea on CO-SB-131-2024, 2024-04-30. SB131 (2024 Regular): Prohibiting Carrying Firearms in Sensitive Spaces Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3d25ae88b85feb836cf802d4344c7a02fc3df10272a47c8669e9dd5b1e821715",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-279",
+      "date": "2023-04-28",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-279-2023",
+      "act": "yea",
+      "motion": "floor vote, CO Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Colorado Senate: yea on CO-SB-279-2023, 2023-04-28. SB279 (2023 Regular): Unserialized Firearms And Firearm Components Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -84,6 +209,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rachel Zenzinger\" Jefferson County Colorado guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

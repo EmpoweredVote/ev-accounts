@@ -1,6 +1,51 @@
 {
   "politician_id": "81978e46-16b1-4f75-a95a-41b9fe4c6334",
-  "findings": [],
+  "findings": [
+    {
+      "id": "983faa5f9943d5632e823e8d024a3c1850ef6b8a486a2f2773cf8858ba65e3ed",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=14249",
+      "date": "2023-07-20",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (final passage, 14-0)",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit (final passage, 14-0) The page says: Pamela Boyd Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6f9dc51883af2a1c27f9955047962e32ad5067d0d347aeace7f9517c1c1644c6",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=16317",
+      "date": "2023-11-17",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (final passage, 12-0)",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (final passage, 12-0) The page says: Pamela Boyd Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +75,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Pamela Boyd\" St. Louis Missouri guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

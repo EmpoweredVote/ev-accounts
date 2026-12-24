@@ -1,6 +1,49 @@
 {
   "politician_id": "4279801f-275d-4e0b-8094-35a806b33480",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fd5e106ee573e0ae426a31634d233c77557663f5fb4a14be69a5db9152949899",
+      "kind": "own-words",
+      "url": "https://beverlypress.com/2025/05/weho-passes-increased-firearm-regulations/",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "passage": "This ordinance builds on West Hollywood’s legacy of proactive, progressive gun safety policy",
+      "note": "Hang at the May 19, 2025 council meeting, on the ordinance the council was adopting: no gun sales within 1,000 feet of places that sell alcohol, liability insurance for gun owners, no firearms in city buildings and parks",
+      "subjects": [
+        "guns in public places",
+        "gun sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b7eb482cb06e52f3277473bf2b248cdfe8956c24237e393a811fd37cda4d818a",
+      "kind": "own-words",
+      "url": "https://beverlypress.com/2025/05/weho-passes-increased-firearm-regulations/",
+      "date": "2025-05-21",
+      "date_precision": "day",
+      "passage": "We’ve done it before and we’re going to do it again. If the federal government won’t act, it’s on cities like us to act and lead.",
+      "note": "Hang at the same meeting, on the same city gun ordinance",
+      "subjects": [
+        "guns in public places",
+        "gun sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -32,6 +75,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Danny Hang\" West Hollywood California guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

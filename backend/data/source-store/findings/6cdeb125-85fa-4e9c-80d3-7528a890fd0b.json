@@ -1,6 +1,82 @@
 {
   "politician_id": "6cdeb125-85fa-4e9c-80d3-7528a890fd0b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "240a9e13ab11295cfc0a8cf4e71bba2d494d3edbcdaa720be7373165f10d4fc7",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6530/Overview",
+      "date": "2019-04-23",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-291-2019",
+      "act": "yea",
+      "motion": "floor vote, NV House",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Assembly: yea on NV-AB-291-2019, 2019-04-23. AB291 (2019 Regular): Revises provisions relating to public safety. (BDR 3-759) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5982ddba63773307a9eaf32dc838d2216e45c0eeb81b361a6e863540e242d55a",
+      "kind": "record",
+      "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB143_EN.pdf",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NV-SB-143-2019",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Assembly: co-sponsor on NV-SB-143-2019, 2019. SB 143 (2019 (80th)) — Background check by a licensed dealer on private-party firearm sales and transfers (re-enacts the 2016 Question 1 Background Check Act) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5b54a06320f3a19d75d89c6875cfa2edb113b6d35bdecb6ada22219092a718ed",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4923/Overview",
+      "date": "2017-06-03",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-124-2017",
+      "act": "yea",
+      "motion": "floor vote, NV House",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Assembly: yea on NV-SB-124-2017, 2017-06-03. SB124 (2017 Regular): Revises provisions concerning the ownership, possession and control of firearms by certain persons. (BDR 3-307) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +106,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"William McCurdy\" Clark County Nevada guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 1 opened, 2 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

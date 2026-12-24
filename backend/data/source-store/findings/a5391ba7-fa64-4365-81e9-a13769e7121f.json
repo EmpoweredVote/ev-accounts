@@ -1,6 +1,68 @@
 {
   "politician_id": "a5391ba7-fa64-4365-81e9-a13769e7121f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1652a768d636b48c44ecaf6b494236133af5481120e1a2f8f82157df2de48ab0",
+      "kind": "own-words",
+      "url": "https://greenecountycommonwealth.com/content/sheriffs-arnott-delay-join-alliance-missouri-sheriffs-primary-tabs",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "passage": "The alliance provides a unified voice for Sheriffs passionate about protecting the Second Amendment. We will advocate for firearm protections for law-abiding citizens, legislation that holds criminals accountable, that demands transparency in criminal sentences, and promote firearm safety.",
+      "note": "Greene County Commonwealth, on the Missouri Sheriffs Constitutional Firearms Alliance he joined",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "db78a8bb5798de93ab3cc51c8f69a84492ff06546f8c49ae0664f181d291f61f",
+      "kind": "own-words",
+      "url": "https://greenecountycommonwealth.com/content/sheriffs-arnott-delay-join-alliance-missouri-sheriffs-primary-tabs",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "passage": "This is an alliance of sheriffs from across the state that have committed to defending Second Amendment rights,",
+      "note": "Greene County Commonwealth, describing the sheriffs' firearms alliance",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8a0d3eb525fffa7287692967ee5dab55abcfe7633b807e9eec70223ad26c2db1",
+      "kind": "own-words",
+      "url": "https://greenecountycommonwealth.com/content/sheriffs-arnott-delay-join-alliance-missouri-sheriffs-primary-tabs",
+      "date": "2025-08-18",
+      "date_precision": "day",
+      "passage": "The alliance will grow, and so will our influence to protect the Second Amendment. We are excited to make a difference with our unified voice.",
+      "note": "Greene County Commonwealth, on the alliance's future",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +93,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jim Arnott\" Greene County Missouri guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

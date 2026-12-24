@@ -1,6 +1,67 @@
 {
   "politician_id": "df1d9502-d82e-4eb8-9759-0fc4d655e9a1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a789bb98e9c4bfd71b657e3b2b3c46d606e1fd4ba1d5de06fd2531bee6a359de",
+      "kind": "own-words",
+      "url": "https://co.summitoh.net/news/20691/news_upload/press-release-gun-violence-awareness-jun-2023.pdf",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "passage": "Common sense gun laws are overwhelmingly supported by Americans, including gun owners. We can and must enact common sense laws to prevent future tragedies.",
+      "note": "Quoted in county news release for Gun Violence Awareness Day; calls for common sense gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e006efcb689bc64f8b4cd971d8db0f645445089e0ab53eefad94b146a6000213",
+      "kind": "own-words",
+      "url": "https://co.summitoh.net/news/22028/news_upload/2024-gun-violence-awareness-day.pdf",
+      "date": "2024-06-06",
+      "date_precision": "day",
+      "passage": "This does not have to be our reality. We must call on our state and national lawmakers to finally say enough is enough. On an individual level, we must also have the tough conversations with our kids to educate them about guns and gun safety.",
+      "note": "Quoted in county news release after an Akron mass shooting; calls on lawmakers to act and on families to discuss gun safety",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "116eb7b3a32db6ff34ac93e1f09d476585ec0245dac7e5eaa003d965087d5cb7",
+      "kind": "own-words",
+      "url": "https://co.summitoh.net/news/20691/news_upload/press-release-gun-violence-awareness-jun-2023.pdf",
+      "date": "2023-05-30",
+      "date_precision": "day",
+      "passage": "Our nation continues to experience unmatched levels of gun violence and mass shootings. Enough is enough,",
+      "note": "Quoted in county news release for Gun Violence Awareness Day",
+      "subjects": [
+        "general gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +91,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ilene Shapiro\" Summit Ohio guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

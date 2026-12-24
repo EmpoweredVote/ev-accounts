@@ -1,6 +1,52 @@
 {
   "politician_id": "f3c5ace7-d05f-4dd8-b97c-a84c6cf83ec6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2f0697f1f3db03fefa1ec652456ff782efbeab806affef76540a361971f97ff8",
+      "kind": "own-words",
+      "url": "https://krdo.com/?p=115740",
+      "date": "2019-02-27",
+      "date_precision": "day",
+      "passage": "the Sheriff will not enforce those laws.",
+      "note": "Quoted by KRDO on what the county's 2nd Amendment Sanctuary resolution opposing the red flag bill means",
+      "subjects": [
+        "Second Amendment sanctuary",
+        "red-flag orders",
+        "sheriff enforcement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a5752ecde979daa8919e56fcca6c7fb75ea0a5526d3dbfe318a0f0a5eee11f67",
+      "kind": "record",
+      "url": "https://fremontcountyco.gov/sites/default/files/commissioners/minutes/022619.pdf",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "moved and voted for the resolution declaring Fremont County a Second Amendment Sanctuary County, brought against the state red-flag bill HB 1177 (county board minutes, 3-0)",
+      "local_record": true,
+      "note": "moved and voted for the resolution declaring Fremont County a Second Amendment Sanctuary County, brought against the state red-flag bill HB 1177 (county board minutes, 3-0) The page says: Commissioner McFall moved to approve resolution #12. Commissioner Bell seconded the motion. Upon Vote: Commissioner McFall, aye; Commissioner Bell, aye; Commissioner Payne, aye.",
+      "subjects": [
+        "Second Amendment sanctuary",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +76,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Dwayne McFall\" Fremont County Colorado guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

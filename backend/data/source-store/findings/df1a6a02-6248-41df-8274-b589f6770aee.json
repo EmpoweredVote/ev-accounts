@@ -1,6 +1,132 @@
 {
   "politician_id": "df1a6a02-6248-41df-8274-b589f6770aee",
-  "findings": [],
+  "findings": [
+    {
+      "id": "98c58b9e5bf6f09254e2eaae54c4899b41f26a97c156f796786ae8f416713749",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7778/Overview",
+      "date": "2021-05-21",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-286-2021",
+      "act": "nay",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Senate: nay on NV-AB-286-2021, 2021-05-21. AB286 (2021 Regular): Prohibits certain acts relating to firearms. (BDR 15-21) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ddb345c909141a0b8dd09dd64a9f0b94199558e3d9484df4426da7344027c90",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/8210/Overview",
+      "date": "2021-05-26",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-452-2021",
+      "act": "nay",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Senate: nay on NV-SB-452-2021, 2021-05-26. SB452 (2021 Regular): Prohibits the carrying or possession of a firearm on a covered premises in certain circumstances. (BDR 15-1154) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f509dffafb41d9ccf82138273dfc15abdefec6097209cb695822561f13abf9b8",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/80th2019/Bill/6530/Overview",
+      "date": "2019-05-31",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-291-2019",
+      "act": "nay",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Senate: nay on NV-AB-291-2019, 2019-05-31. AB291 (2019 Regular): Revises provisions relating to public safety. (BDR 3-759) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "339a37c42fda9d68c4077daa3725f9bd1fb60685b9e8d152201bb5d2ca97001e",
+      "kind": "record",
+      "url": "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB143_EN.pdf",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-143-2019",
+      "act": "nay",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Senate: nay on NV-SB-143-2019, 2019-02-13. SB 143 (2019 (80th)) — Background check by a licensed dealer on private-party firearm sales and transfers (re-enacts the 2016 Question 1 Background Check Act) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "698f0db89119483af884e3340d9b7771a6b03b13396bfac5c47d48d8474ecac7",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/79th2017/Bill/4875/Overview",
+      "date": "2017-03-21",
+      "date_precision": "day",
+      "instrument_id": "NV-SB-115-2017",
+      "act": "nay",
+      "motion": "floor vote, NV Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Senate: nay on NV-SB-115-2017, 2017-03-21. SB115 (2017 Regular): Revises provisions concerning the prohibition against carrying or possessing certain weapons while on certain property. (BDR 15-279) Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +156,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Joe Hardy\" Boulder City Nevada guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

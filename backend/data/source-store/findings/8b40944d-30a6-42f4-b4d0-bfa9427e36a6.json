@@ -1,6 +1,31 @@
 {
   "politician_id": "8b40944d-30a6-42f4-b4d0-bfa9427e36a6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5904a1d08c3194982b1b1e305296e0b2c91fb453dc24bd72db03da4d626061a1",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/Session/77th2013/Bills/SB/SB221_EN.pdf",
+      "date": "2013",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "main sponsor, NV Senate, Senate Bill 221 (2013)",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Nevada Senate: main sponsor of Senate Bill 221 (2013), which would have required a background check before most transfers of a gun from one person to another. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +55,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Justin Jones\" Clark County Nevada guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 1 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }
