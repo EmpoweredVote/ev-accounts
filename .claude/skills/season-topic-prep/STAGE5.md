@@ -1183,4 +1183,9 @@ gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic end
 6. **Code, write and explain** these people as any others: two blind readers, never the person who opened the page. Our
    checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
    person saw the words on the page: use it only for rows of this list with result `words`.
-7. Report how many pages were opened, how many held words, and how many people moved.
+7. **A blank over an old rung whose own source is such a page** (ruling 2026-12-24, voting-rights): open that exact address
+   by hand, save it with its `Address:` and `Opened:` lines, list it in a manifest, and run the verifier with
+   `--hand-opened <manifest>`. The program takes the page as examined, never visits it, and writes the date on the review
+   row. Blanks in a draft season only; a missing file, a changed file or another address stops the run
+   (`scripts/lib/handOpenedPages.ts`).
+8. Report how many pages were opened, how many held words, and how many people moved.

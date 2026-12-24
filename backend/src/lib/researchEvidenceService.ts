@@ -5,6 +5,7 @@
  */
 
 import type { VerifiedRow } from './researchVerifier.js';
+import type { HandOpenedMark } from './humanSavedCopy.js';
 // A value import is safe: researchVerifier imports nothing (no db.js), unlike seasonService below.
 import { normalizeText, MIN_SNIPPET_WORDS } from './researchVerifier.js';
 import { isRollCallXmlUrl, parseRollCallLine } from './rollCallEvidence.js';
@@ -137,6 +138,8 @@ export function buildReviewRowForInsert(args: {
   servedRevisionId?: string | null;
   /** decidePublish's reasons for queueing this row. */
   queueReasons?: string[] | null;
+  /** A draft blank's old source pages, checked by hand and never requested (ruling 2026-12-24). A record only. */
+  handOpened?: ({ url: string } & HandOpenedMark)[];
 }): ReviewInsertRow {
   return {
     batch_id: args.batchId,
@@ -146,7 +149,11 @@ export function buildReviewRowForInsert(args: {
     topic_key: args.row.stance.topic_key,
     proposed_value: args.row.stance.value,
     proposed_reasoning: args.row.stance.reasoning,
-    evidence: snippetsForJsonb(args.row.verifiedSources, args.row.failedSources),
+    evidence: [
+      ...snippetsForJsonb(args.row.verifiedSources, args.row.failedSources),
+      // No snippet, so approval never publishes it and never counts it as a source.
+      ...(args.handOpened ?? []).map(({ url, opened_on, sha256 }) => ({ url, hand_opened: { opened_on, sha256 }, snippets: [] })),
+    ],
     verified_source_count: args.row.verifiedSources.length,
     threshold: args.threshold,
     status: args.politicianId === null ? 'unresolved_politician' : 'pending',
@@ -252,6 +259,8 @@ export interface ResearchReviewRow {
     date_precision?: 'day' | 'month' | 'year' | null;
     /** A person-saved copy of this own-site page exists; reviewer information only (humanSavedCopy.ts). */
     human_saved?: { sha256: string; snippets_found: number[]; snippets_total: number };
+    /** An old rung's source page checked by hand on that date, not by the program (draft blanks only). */
+    hand_opened?: HandOpenedMark;
     snippets: Array<{
       snippet_index: number;
       snippet: string;

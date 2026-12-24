@@ -85,6 +85,10 @@ describe('unverifiableNote', () => {
       '2026-11-03')).toBe('Blank approved with no verified source (2026-11-03, approve-batch --unverifiable-blank; ruling '
       + '2026-10-31 "Write a blank for all 26"): no cited page verified: https://a.example/x (name_not_present).');
   });
+  it('says which old page was checked by hand, and when', () => {
+    expect(unverifiableNote([{ url: 'https://a.example/x', snippets: [], hand_opened: { opened_on: '2026-12-23' } }], '2026-12-24'))
+      .toContain('https://a.example/x (old source, checked by hand on 2026-12-23)');
+  });
   it('says so when nothing could be cited', () => {
     expect(unverifiableNote(null, '2026-11-03')).toMatch(/: no page could be cited\.$/);
   });
