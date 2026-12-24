@@ -1,6 +1,27 @@
 {
   "politician_id": "f8fc0768-f42d-426c-b580-b053cb802f3f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dd66be8c14f146b0227cb141f61b63b457aead52ba9fa8f736aa28238b24ce1b",
+      "kind": "own-words",
+      "url": "https://www.cocoalinsug.com/news",
+      "date": "2021-09-04",
+      "date_precision": "day",
+      "passage": "We are excited to receive an endorsement from VOTEPROCHOICE. VoteProChoice works to empower voters to identify pro-choice candidates in every election, everywhere. I'm so proud and honored to be endorsed by them just as I believe in equitable housing, equal access to economic opportunities, and the right of all people to have a seat at the table, I believe in equitable health care.",
+      "note": "Campaign website post during a Lynn city council race, on an endorsement from a pro-choice group.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:22:33Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

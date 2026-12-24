@@ -1,6 +1,47 @@
 {
   "politician_id": "76f60a22-7fee-59e3-acab-bf372f5a201a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fb2d7a89019b9471d11ed76a4cad6a01154fbc288061bd410779058626f508b6",
+      "kind": "own-words",
+      "url": "https://joemadgeforsc.com/#:~:text=Protected%20Personal%20Freedoms%20Defending%20reproductive%20rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protected Personal Freedoms: Defending reproductive rights and stopping government overreach into our private lives.",
+      "note": "Own campaign site for South Carolina House District 89, on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:54:26Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d55dca65d0bf6e075854d101841fe1861ef67b5e5d6afbdac72d42c7f62e435",
+      "kind": "own-words",
+      "url": "https://joemadgeforsc.com/#:~:text=Protecting%20Fundamental%20Freedoms%20Defending%20voting%20rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protecting Fundamental Freedoms Defending voting rights and reproductive freedom from government overreach.",
+      "note": "Own campaign site platform summary, on reproductive freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:54:26Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

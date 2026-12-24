@@ -1,6 +1,27 @@
 {
   "politician_id": "8242a03d-6801-4b91-aed9-918a603b4a21",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6c06370bb9fb179639352c9b1c9a2530edc86825ada250f15ccc72a37317eca5",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/jon-link-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I will back ordinances that strengthen Sanctuary protections, safeguard abortion and gender-affirming care, and block local data from being used for federal enforcement.",
+      "note": "Candidate questionnaire for city council; on local ordinances to safeguard abortion care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:32:50Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

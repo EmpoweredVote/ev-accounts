@@ -1,6 +1,27 @@
 {
   "politician_id": "ce28e398-7169-4a53-ad01-dd2afd00fce7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8fb294866102f0682ec1f521c2fc8a2cd8a490938dc9879fad58fffecccdbf3f",
+      "kind": "own-words",
+      "url": "https://thebradentontimes.com/stories/candidate-profile-mike-rahn,31139",
+      "date": "2022-06-26",
+      "date_precision": "day",
+      "passage": "I am pro-life. I am pro-Trump. I am pro-DeSantis. I am pro-freedom,",
+      "note": "Press release announcing county commission candidacy, as quoted in a candidate profile.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:19:06Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

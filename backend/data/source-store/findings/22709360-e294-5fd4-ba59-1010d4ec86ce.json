@@ -1,6 +1,27 @@
 {
   "politician_id": "22709360-e294-5fd4-ba59-1010d4ec86ce",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fe44ef328d4f0372a5b93c04ffe3f25903fd29de7d24f13c425ec33bc04fe2a8",
+      "kind": "own-words",
+      "url": "https://nickforschouse.com/#:~:text=Re%2Destablishing%20reproductive%20freedoms%20because%20these%20decisions",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Re-establishing reproductive freedoms, because these decisions should be made by women and their doctors—not politicians or the government",
+      "note": "Own campaign site for State House District 115, priority list.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:54:26Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

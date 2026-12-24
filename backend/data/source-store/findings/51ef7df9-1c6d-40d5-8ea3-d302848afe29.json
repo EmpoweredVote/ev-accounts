@@ -1,6 +1,27 @@
 {
   "politician_id": "51ef7df9-1c6d-40d5-8ea3-d302848afe29",
-  "findings": [],
+  "findings": [
+    {
+      "id": "60aad7cb952e692ac9b7b4ac0bc5f710a8634b6980c1d2036029782b1f2e6a59",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/beeker-seeks-reelection-its-crucial-to-me-to-fight-on-behalf-of-hard-working-alabamians/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m also a farmer and pro-life, patriotic American.",
+      "note": "Quoted in Yellowhammer News on seeking reelection to the Public Service Commission.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T10:36:48Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

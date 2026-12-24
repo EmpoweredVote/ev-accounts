@@ -1,6 +1,27 @@
 {
   "politician_id": "cd772ac3-d63b-4767-9198-ec4f1fb36f4d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "33fe47a76e1c7ddc4e2a27dbfe11fab5b6f588833e46c8e7603e3239aa99e3ee",
+      "kind": "own-words",
+      "url": "https://www.claudiabalducci.com/about-claudia/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Her legal career began at the Northwest Women’s Law Center (now Legal Voice), where she fought discrimination against women and LGBTQ+ people, defended reproductive rights, and supported survivors of domestic violence.",
+      "note": "About page of the person's own site, on earlier legal work defending reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T11:59:46Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "7000d6cc-4e21-4aa4-a573-d6cbf36caba9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "048f6a50fa8e1434bee6e380ec0fa352d0489024bc006411cca98ec18580b2e3",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Dyana_Limon-Mercado#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "What areas of public policy are you personally passionate about? Voting rights, fair and secure elections, open government, civic engagement, criminal justice reform, racial justice, reproductive rights, health care access, immigration, disability rights, LGBTQ+ equality, and public education.",
+      "note": "Candidate survey answer in a County Clerk race, listing reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T05:10:10Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

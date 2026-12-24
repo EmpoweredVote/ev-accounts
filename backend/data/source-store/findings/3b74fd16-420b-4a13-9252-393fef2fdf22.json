@@ -1,6 +1,27 @@
 {
   "politician_id": "3b74fd16-420b-4a13-9252-393fef2fdf22",
-  "findings": [],
+  "findings": [
+    {
+      "id": "063c4394ecf3ca3a1537b603e8947ef6922172d4734a7e20a31545b51df8109f",
+      "kind": "own-words",
+      "url": "https://profs.wisc.edu/?p=9853",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "A critical goal is to expand access to abortion services by repealing the antiquated 1849 abortion ban, ensuring that reproductive health care is accessible, safe, and comprehensive for everyone.",
+      "note": "Candidate questionnaire response for Wisconsin Assembly District 77, on repealing the 1849 abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:18:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

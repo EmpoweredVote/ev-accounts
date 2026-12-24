@@ -1,6 +1,27 @@
 {
   "politician_id": "18d5fa5e-d52d-48f9-aa53-2575129e1fe4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f5c7e2e87129a09f0b30cbb3c40a17f66b7b330edf5488a13f3efb16e0486ccc",
+      "kind": "own-words",
+      "url": "https://democraticwomenscaucus.nationbuilder.com/julie_thomas_2024",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "In addition, I am proud of our work to provide an abortion travel fund for county employees.",
+      "note": "survey answer about work on an abortion travel fund for county employees.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T09:05:27Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "f928a8f0-07fc-47c4-98b2-9801e6adf3dd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "32299cb6586038cdc74b668b384f412017d47f175edbe38fbb7dc6daeda87cb0",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Jennifer_Allen_(Arizona)#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "As Executive Director of ACLU of Arizona, Jen Allen has fought for abortion access and bodily autonomy, as well as civil rights.",
+      "note": "Answer in a Ballotpedia candidate survey, written in the third person.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T05:10:25Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

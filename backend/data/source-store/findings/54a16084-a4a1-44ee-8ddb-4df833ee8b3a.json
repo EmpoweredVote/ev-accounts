@@ -1,61 +1,6 @@
 {
   "politician_id": "54a16084-a4a1-44ee-8ddb-4df833ee8b3a",
-  "findings": [
-    {
-      "id": "565eb5db071f18deedde1c036384e4a9dab62b44a07f790e3606fed943f84714",
-      "kind": "record",
-      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=3",
-      "date": "2017-02-08",
-      "date_precision": "day",
-      "instrument_id": "PA-SB-3-2017",
-      "act": "nay",
-      "motion": "Senate Floor: SB 3 PN 283, FINAL PASSAGE",
-      "gate_by_topic": {
-        "abortion": "none"
-      },
-      "note": "PA Senate, Senate Floor: SB 3 PN 283, FINAL PASSAGE, 2017-02-08: nay (tally 32–18); census gate: none.",
-      "subjects": [
-        "time limits and bans on abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
-        "fetched_at": "2026-12-24T04:03:26.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-3-2017.txt",
-          "sha256": "a8e8a9c5d9e3ef6da3b16da42dae8b523026f1d9e301ee33afe28d5db568d167"
-        }
-      }
-    },
-    {
-      "id": "328c6366101ce2ac67f12a0c5809fa969a12520137d49723dcf514209946a8dd",
-      "kind": "record",
-      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
-      "date": "2019-11-20",
-      "date_precision": "day",
-      "instrument_id": "PA-HB-321-2019",
-      "act": "nay",
-      "motion": "Senate Floor: HB 321 PN 1404, FINAL PASSAGE",
-      "gate_by_topic": {
-        "abortion": "none"
-      },
-      "note": "PA Senate, Senate Floor: HB 321 PN 1404, FINAL PASSAGE, 2019-11-20: nay (tally 27–22); census gate: none.",
-      "subjects": [
-        "reason-based ban (sex, race, disability)"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
-        "fetched_at": "2026-12-24T04:03:26.000Z",
-        "method": "api"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "voting-rights",
