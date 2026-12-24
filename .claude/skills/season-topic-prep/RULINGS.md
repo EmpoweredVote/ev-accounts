@@ -1582,6 +1582,14 @@ brief does not point here. Rulings that name a person are kept in the local stor
 - **Question:** On gun-policy, how is a rule on how a gun or ammunition seller runs the business read?
 - **Ruling:** yes, approve all 11 gun policy rules
 - **Date and source:** 2026-12-22, Chris Andrews, proposal gun-policy.s5-seller-business-rules.
+### gun-policy — federal bills that end registration of short-barrel guns are rung 5
+- **Question:** does a federal bill that ends National Firearms Act registration of short-barrel rifles or shotguns meet rung 5?
+- **Ruling:** yes, rung 5.
+- **Reasons:** the bills end a registration duty for a gun, which is rung 5's own wording. Rung 4 covers cutting back a ban or a limit; federal law does not ban these guns, it makes the owner register them.
+- **How it fits the two rulings beside it:** [gun-policy.s5-short-barrel-rung4-revision6] covers a state ban on having such a gun (rung 4). [gun-policy.s5-federal-suppressor-bills] covers a suppressor, which is an accessory and not a gun (a side only). A bill that covers both suppressors and short-barrel guns is read by its short-barrel part.
+- **Precedent:** rung review 2, round rr6 (2026-11-22, `RUNG-REVIEW-2-2026-11-21.md`): a member of Congress stayed on rung 5 for taking short-barrel guns out of federal registration, "a registration for a gun, not an accessory", in the same round that moved a suppressor-only record off rung 5.
+- **Bills:** US-HR-151-2023, US-HR-173-2023, US-HR-646-2023, US-S-163-2023, US-HR-2395-2025, US-HR-3034-2025, US-S-1162-2025. A withdrawn sponsorship does not count.
+- **Who ruled:** the head session (Claude) on 2026-12-23, not Chris Andrews, so this file has no `ruled` block. Chris may overrule it. Source: the review of the 55 people placed on rung 5 only by these bills, `.planning/todos/gun-policy-NEXT.md` and `.planning/season3-ladders-DECISION-TRAIL.md`.
 ### voting-rights — Every ID rule ends (rung 1)
 - **Ruling:** **Every ID rule ends (rung 1):** a law that ends every ID rule for voters, or says a voter need not show any proof, sits on rung 1, whether or not it mentions signatures. A law that ends a photo-ID rule and says nothing about what is accepted instead meets no rung.
 - **Date and source:** 2026-12-22. Chris Andrews approved the ladder on 2026-12-22 and ruled on ID cards that show citizenship, officials' checks and named photo cards the same day; the head session wrote the rest under his 2026-12-18 delegation (2026-12-22: "you can make decisions, as long as they are defensible and consistent"). Text: version 8 of the rule sheet used to place 453 bills; 76 of them were read on excerpts or on versions 2 and 3.

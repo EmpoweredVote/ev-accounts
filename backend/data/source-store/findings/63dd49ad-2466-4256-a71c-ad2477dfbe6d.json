@@ -404,6 +404,32 @@
           "sha256": "a436a795a0230d40eafaa3a1c7ff7a792a6878a3a7575253ae4f8c7c4716257f"
         }
       }
+    },
+    {
+      "id": "2ba670bcc41de670bc0b446ec337101ac23a736cbc9c433f597618e5a40686c7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF5350&ssn=0&y=2024",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5350-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-5350-2023 (Open States sponsor list): Gas or oil exploration and production leases and permits on state-owned land provided, advisory committee created, rulemaking authorized, report required, and money appropriated..",
+      "subjects": [
+        "expressly authorizes gas and oil extraction leases on state-owned land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-HF-5350-2023.introduced.txt",
+          "sha256": "40564ae39df47888dab347386d2b8cae71dfcfcc71b0aee9cdb1dc048dcd1ae7"
+        }
+      }
     }
   ],
   "searches": [

@@ -1958,6 +1958,114 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3be368a071862910fbe7cf2c128b2905e857e2267e9013e97b751218644acd85",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-10",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD House, Third Reading, 2017-03-10: yea (tally 97–40); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "751fcd5b003acb9cb704de6a705dce224d3ec72e204862a101f1f75fbed0f652",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-1325-2017 (Open States sponsor list): Oil and Natural Gas - Hydraulic Fracturing - Prohibition.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "73b3f18b07d1e7a4530bd37d29cfeccc8f98fd7e960550d7da78da42983af6f9",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1387?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-1387-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-1387-2017 (Open States sponsor list): Criminal Law - Hydraulic Fracturing - Prohibition.",
+      "subjects": [
+        "bans fracking statewide with criminal penalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:45:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-HB-1387-2017.introduced.txt",
+          "sha256": "58ca4555595907a20c32c848c295302084d864a1abeff910acbfa82a0b107f5b"
+        }
+      }
+    },
+    {
+      "id": "8b36440a5965d95e5182da08a0c54ee0e58bd0e7a98bc05d62dd12c1b64d52af",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0919?ys=2020RS&search=True",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-919-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-919-2020 (Open States sponsor list): Coal - Tax Credits and Exemption - Repeal.",
+      "subjects": [
+        "Repeals tax credits for buying Maryland-mined coal",
+        "Ends the sales tax exemption for coal used in homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:46:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-HB-919-2020.introduced.txt",
+          "sha256": "e09344e2f8710737cffd0fd13c3c54eaf5de3d8787bf3858f2ef178bc5dc8d4b"
+        }
+      }
     }
   ],
   "searches": [

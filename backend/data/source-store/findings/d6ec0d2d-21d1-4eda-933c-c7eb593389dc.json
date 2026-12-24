@@ -870,6 +870,32 @@
         "fetched_at": "2026-12-03T23:45:20.250Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ff13ea49ed418c2a6d25d93c7a2e3e4123a6aa805250d302b52cfe2eda0963a5",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4558&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4558-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-4558-2021 (Open States sponsor list): A resolution urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress..",
+      "subjects": [
+        "urges the President to resume federal lease sales and prepare a new offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:50:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MN-HF-4558-2021.introduced.txt",
+          "sha256": "41d78e2e3bad7868682be6c70aca1ca82c8927624bc4dd107379f79b318f44e0"
+        }
+      }
     }
   ],
   "searches": [

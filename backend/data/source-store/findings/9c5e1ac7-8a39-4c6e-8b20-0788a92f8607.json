@@ -1721,6 +1721,33 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8b36440a5965d95e5182da08a0c54ee0e58bd0e7a98bc05d62dd12c1b64d52af",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0919?ys=2020RS&search=True",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-919-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-919-2020 (Open States sponsor list): Coal - Tax Credits and Exemption - Repeal.",
+      "subjects": [
+        "Repeals tax credits for buying Maryland-mined coal",
+        "Ends the sales tax exemption for coal used in homes"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:46:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-HB-919-2020.introduced.txt",
+          "sha256": "e09344e2f8710737cffd0fd13c3c54eaf5de3d8787bf3858f2ef178bc5dc8d4b"
+        }
+      }
     }
   ],
   "searches": [

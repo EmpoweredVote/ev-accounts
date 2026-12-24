@@ -77,12 +77,50 @@ class T(unittest.TestCase):
             st.remade(row['id'], {'marks_status': 'no-changes', 'marks_struck': None, 'marks_added': None, 'marks_note': 'a person checked', 'text_tool': 'bill-text/5', 'plain_path': row['plain_path'], 'marked_path': None})
             self.assertEqual(bt.remake(st, 'MI-HB-4317-2019'), [])   # a person's answer is never overwritten
 
+    def test_one_session_under_two_year_ranges_is_one_bill(self):
+        """Georgia: LegiScan prints 2019-2020, Open States 2019-2019, and both list a text, so 10 bills were refused as two (2026-12-23)."""
+        def c(a, b, title, special=''): return {'state': 'GA', 'kind': 'HR', 'number': '48', 'start': a, 'end': b, 'special': special, 'title': title, 'title2': '', 'texts': [{'type': 'Introduced', 'state_link': f'u{a}{b}'}], 'session': 's'}
+        b = {'id': 'GA-HR-48-2019', 'state': 'GA', 'kind': 'HR', 'number': '48', 'special': ''}; t = "Georgia's coastal tourism and fisheries; support"
+        for pair in ([c(2019, 2020, t), c(2019, 2019, t)], [c(2019, 2019, t), c(2019, 2020, t)]):
+            self.assertEqual(bt.choose(b, pair)['end'], 2020)
+        with self.assertRaises(bt.Stop): bt.choose(b, [c(2019, 2020, t), c(2019, 2019, 'Wholly other matter; honor a school band')])
+        with self.assertRaises(bt.Stop): bt.choose(b, [c(2019, 2020, t), c(2020, 2020, t)])
+        self.assertEqual(bt.choose(b, [c(2019, 2020, t), c(2019, 2019, t, '1')])['end'], 2020)
+
+    def test_minnesota_resolution_address(self):
+        """revisor.mn.gov answers 404 on the listed text.php address of a resolution (type=resolution) and the page on the new one."""
+        q = 'https://www.revisor.mn.gov/bills/text.php?number=SF4192&version=0&session=ls92&session_year=2022&session_number=0&type=resolution&format=pdf'
+        self.assertEqual(bt.live_url(q), 'https://www.revisor.mn.gov/bills/92/2022/0/SF/4192/versions/0/pdf/')
+        bill = 'https://www.revisor.mn.gov/bills/text.php?number=HF840&version=0&session=ls92&session_year=2021&session_number=0&format=pdf'
+        self.assertEqual(bt.live_url(bill), bill)
+
+    def test_a_maine_joint_resolution_prints_no_paper_number(self):
+        """HP 1390 (2023), a joint resolution, prints only its draft number (131LR2652) and was refused as another document (2026-12-23)."""
+        c = {'state': 'ME', 'kind': 'HP', 'number': '1390', 'start': 2023, 'end': 2024, 'title': 'Joint Resolution Affirming The Goals Of The Paris Climate Agreement', 'title2': ''}
+        text = "STATE OF MAINE JOINT RESOLUTION AFFIRMING THE GOALS OF THE PARIS CLIMATE AGREEMENT WHEREAS, x Page 1 - 131LR2652(01)"
+        u = 'https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1390&item=1&snum=131'
+        self.assertTrue(bt.unnumbered_draft(c, text, u, True))
+        self.assertFalse(bt.unnumbered_draft(c, text, u, None))
+        self.assertFalse(bt.unnumbered_draft(c, text, u.replace('HP1390', 'HP1391'), True))
+        self.assertFalse(bt.unnumbered_draft(c, text, u.replace('snum=131', 'snum=130'), True))
+        self.assertFalse(bt.unnumbered_draft(c, text.replace('131LR', '130LR'), u, True))
+        self.assertFalse(bt.unnumbered_draft(c, text.replace('PARIS CLIMATE AGREEMENT', 'SCHOOL BAND'), u, True))
+
     def test_michigan_and_north_carolina_moved(self):
         """Michigan answers 404 on http and the page on https; North Carolina's old host sends you to ncleg.gov (60 and 8 bills refused, 2026-12-23)."""
         d = 'legislature.mi.gov/documents/2013-2014/billintroduced/House/htm/2013-HIB-4061.htm'
         for old in ('http://www.' + d, 'http://' + d, 'https://www.' + d): self.assertEqual(bt.live_url(old), 'https://www.' + d)
         self.assertEqual(bt.live_url('http://www.ncga.state.nc.us/Sessions/2013/Bills/Senate/HTML/S786v8.html'), 'https://www.ncleg.gov/Sessions/2013/Bills/Senate/HTML/S786v8.html')
         self.assertEqual(bt.live_url('http://example.org/legislature.mi.gov/x'), 'http://example.org/legislature.mi.gov/x')
+
+    def test_texas_and_pennsylvania_moved(self):
+        """Both old hosts only send you to the new one, so the reader refused 23 bills as another site's document (2026-12-23)."""
+        self.assertEqual(bt.live_url('http://www.legis.state.tx.us/tlodocs/86R/billtext/pdf/HB00896I.PDF'), 'https://capitol.texas.gov/tlodocs/86R/billtext/pdf/HB00896I.PDF')
+        pa = '://www.legis.state.pa.us/%s?txtType=PDF&sessYr=2021&sessInd=0&billBody=H&billTyp=B&billNbr=%s&pn=2121'
+        for old in ('http' + pa % ('CFDOCS/Legis/PN/Public/btCheck.cfm', '1872'), 'https' + pa % ('cfdocs/legis/PN/Public/btCheck.cfm', '1872')):
+            self.assertEqual(bt.live_url(old), 'https://www.palegis.us/legislation/bills/text/PDF/2021/0/HB1872/PN2121')
+        short = 'http://www.legis.state.pa.us/cfdocs/legis/PN/Public/btCheck.cfm?billNbr=5'
+        self.assertEqual(bt.live_url(short), short)   # an address with parts missing stays as it is
 
     def test_florida_and_north_carolina_number_resolutions_with_the_bills(self):
         """The dataset lists HR 319 of Florida as H 319, and H.R. 1083 of North Carolina as H 1083: one number series a chamber."""
