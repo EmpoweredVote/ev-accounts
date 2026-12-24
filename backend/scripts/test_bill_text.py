@@ -443,6 +443,21 @@ class T(unittest.TestCase):
         finally: bt.datetime.date = real
         self.assertEqual(bt.REQUESTS, [])
 
+    def test_legiscan_copy_asks_with_legiscans_own_document_number(self):
+        """2026-12-24, CA AB 2223: Open States' list replaced LegiScan's list of the same session, and its invented doc_id was sent."""
+        t = lambda n, d='2022-09-27': dict(type='Chaptered', date=d, state_link=f'https://x.gov/{n}', doc_id=n)
+        tx = dict(cand(None), state='TX', kind='SB', number='13')
+        own = dict(tx, legiscan_id=5, texts=[t(1, '2022-01-01'), t(2609184)]); os_ = dict(tx, legiscan_id=None, texts=[t(90769431, '2022-01-01'), t(90769432)])
+        asked = []; old, bt.lc.bill_text_document = bt.lc.bill_text_document, lambda i: asked.append(i) or {'text': {'doc': 'eA=='}}
+        real = bt.LEGISCAN_FROM; bt.LEGISCAN_FROM = bt.datetime.date(2000, 1, 1)
+        try:
+            for order in ([own, os_], [os_, own]):
+                c = bt.choose(bt.parse_id(self.ID), [dict(x) for x in order]); bt.legiscan_copy(c, bt.wanted(c['texts'], None))
+            self.assertEqual(asked, [2609184, 2609184])
+            with self.assertRaisesRegex(bt.Stop, 'no call made'): bt.legiscan_copy(os_, os_['texts'][1])   # Open States' list alone: no number to ask with
+            self.assertEqual(len(asked), 2)
+        finally: bt.lc.bill_text_document = old; bt.LEGISCAN_FROM = real
+
     def test_put_checks_the_document(self):
         self.plant(cand(None))
         with self.assertRaisesRegex(bt.Stop, 'not saved'): bt.put(self.s, self.ID, PAGES['/leave'][1].encode(), BASE + '/2023/x', 'Enrolled')

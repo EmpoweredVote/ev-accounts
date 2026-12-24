@@ -1202,4 +1202,8 @@ gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic end
    `--hand-opened <manifest>`. The program takes the page as examined, never visits it, and writes the date on the review
    row. Blanks in a draft season only; a missing file, a changed file or another address stops the run
    (`scripts/lib/handOpenedPages.ts`).
+   When the old page is a **bill page on a site that refuses us** and nobody will open it (ruling 2026-12-24, abortion),
+   read that bill's text through `npm run bill-text` and list the page in `<batch>/closed-pages.json`
+   (`scripts/lib/closedPages.ts`). The verifier then does not look for the page and prints `NOT OPENED`. The page still
+   counts as not examined, so the blank waits for an approval by name. Say in the reasoning that the page was not opened.
 8. Report how many pages were opened, how many held words, and how many people moved.

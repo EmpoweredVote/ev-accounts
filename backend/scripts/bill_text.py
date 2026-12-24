@@ -173,6 +173,7 @@ def choose(b, cands, session=None, special=None, title=None):
         k = key_of(c); old = by_key.get(k)
         if old and old['texts'] and not c['texts']: old.setdefault('bill_uuid', c.get('bill_uuid')); old['bill_uuid'] = old['bill_uuid'] or c.get('bill_uuid'); continue
         if old: c['bill_uuid'] = c.get('bill_uuid') or old.get('bill_uuid')
+        if old and old.get('legiscan_id') and not c.get('legiscan_id'): c['legiscan_texts'] = old['texts']   # LegiScan's own document numbers, for legiscan_copy
         by_key[k] = c
     c = list(by_key.values())
     # one session printed with different years by two sources (2021-2021, 2021-2022) is one session: same title, years overlap
@@ -524,7 +525,9 @@ def fetch(c, t):
 
 def legiscan_copy(c, t):
     if datetime.date.today() < LEGISCAN_FROM: raise Stop(f'LegiScan is closed to us until {LEGISCAN_FROM}: no call made')
-    if not t.get('doc_id'): raise Stop('LegiScan lists no document for this text')
+    if not c.get('legiscan_id'):   # Open States' list: its doc_id is invented (CA AB 2223, 2026-12-24), so take LegiScan's for the same text
+        t = dict(t, doc_id=next((x.get('doc_id') for x in c.get('legiscan_texts') or [] if (x['type'], x.get('date')) == (t['type'], t.get('date'))), None))
+    if not t.get('doc_id'): raise Stop('LegiScan lists no document for this text: no call made')
     import base64
     REQUESTS.append('legiscan:getBillText'); d = lc.bill_text_document(t['doc_id'])['text']
     return base64.b64decode(d['doc']), 'legiscan-copy', f"legiscan getBillText {t['doc_id']}", t['state_link']
