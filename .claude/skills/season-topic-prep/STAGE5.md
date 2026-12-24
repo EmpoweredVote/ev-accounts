@@ -1218,4 +1218,32 @@ gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic end
    read that bill's text through `npm run bill-text` and list the page in `<batch>/closed-pages.json`
    (`scripts/lib/closedPages.ts`). The verifier then does not look for the page and prints `NOT OPENED`. The page still
    counts as not examined, so the blank waits for an approval by name. Say in the reasoning that the page was not opened.
-8. Report how many pages were opened, how many held words, and how many people moved.
+8. **The order on every page** (live session, 2020-election, 2026-12-24): open it, take a picture and **look**, scroll and
+   look again, and only then read the text by script, when no box asks to sign in, register or pay. A page often shows its
+   box only after scrolling. 🔴 A script reads text hidden under such a box: text read that way is not saved and not used.
+   - A newsletter or donation box with a plain Close button may be closed. A box that takes closing as agreeing to terms or
+     cookies is the runner's click.
+   - Use **one** working tab, and leave a page that waits for the runner in its own tab. Four pages loading at once froze
+     the browser for minutes.
+   - On a video page never run a script that scans the page over and over (it froze the player). Read the captions from
+     pictures, or ask the runner what is said. Never save a picture that shows the runner's own account.
+   - Read what **everyone** on the page says, not only the listed person, and match names against the roster. A survey or a
+     joint statement answered for several people at a time.
+   - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
+     sentence the cited article left out.
+   - Page gone: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
+     is free to read (an official's own news room first), before closing the row.
+   - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
+9. **Rows that ask to confirm a name.** Look in our own database first (`legislative_bill_cosponsors`,
+   `legislative_bills.sponsor_id`), then save the legislature's own sponsor list in `official-records.json` as the public
+   source. A bill's text may end its list with "and others"; the bill's page has them all. Three people waited for a page to
+   be opened by hand while our database named them.
+   - 🔴 Cite the **https** address. The checks take no other address as official, and an `http` one was refused as
+     "too short" (GA SR 5).
+   - A name missing from a court paper may be in a companion paper of the same filing: look there before giving up.
+   - A letter is the person's own act only when their name, letterhead or signature is on it. A website that says who wrote
+     it is not enough.
+   - Save the text of every bill cited: `npm run bill-text -- get`.
+10. **Keep a come-back list** (`.planning/todos/<topic>-COME-BACK-LIST.md`): each closed or gone page with the person, why it
+    failed, and where else the words may be. Remove a line when the words are found.
+11. Report how many pages were opened, how many held words, and how many people moved.
