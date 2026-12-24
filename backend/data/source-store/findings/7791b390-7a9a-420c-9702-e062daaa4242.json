@@ -1,6 +1,27 @@
 {
   "politician_id": "7791b390-7a9a-420c-9702-e062daaa4242",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5ec5f3f0abe3aa0e5fd7d1dcc5e676bb349a61f81d6b9328f6b87c4a875666f5",
+      "kind": "own-words",
+      "url": "https://archive.amarkfoundation.org/the2020election/house-statements-about-the-2020-election/",
+      "date": "2020-12-07",
+      "date_precision": "day",
+      "passage": "I am pleased to see that the will of the people may yet triumph in North Carolina. Voter ID is integral to the safety and security of our election process, and liberal forces will do anything to remove the apparatus that safeguards our elections. I thank the thousands of North Carolinians who have joined this fight with me for our nation’s future. Let us continue to fight for a secure electoral process.",
+      "note": "As a member-elect of the U.S. House for North Carolina, a post on the state voter ID law.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T07:27:09Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

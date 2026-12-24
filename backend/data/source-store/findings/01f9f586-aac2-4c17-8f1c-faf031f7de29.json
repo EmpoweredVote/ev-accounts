@@ -1,6 +1,27 @@
 {
   "politician_id": "01f9f586-aac2-4c17-8f1c-faf031f7de29",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e16c619b8aebdfcbeb6fa054ca988f11c57855698faa0946f95e9ce1eebd94f5",
+      "kind": "own-words",
+      "url": "https://ocvote.gov/fileadmin/user_upload/elections/GEN2024/cs/5091-6.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Former Mayor Tony Strickland supports my campaign. He knows I’ll fight to implement our Voter ID laws; making it easier to vote and ensuring election integrity.",
+      "note": "As a candidate for city council, own statement in the county voter guide.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T07:24:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

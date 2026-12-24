@@ -1,6 +1,27 @@
 {
   "politician_id": "97243dc4-1b2c-4e37-b480-264f47b3f1bd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "967bfdb5fdafa69d486e00bbf459c1f6a85f2d67edf431581dc9467bf96e8a1f",
+      "kind": "own-words",
+      "url": "https://news.wnin.org/2026-04-13/congressional-candidates-take-questions",
+      "date": "2026-04-11",
+      "date_precision": "day",
+      "passage": "We're making up a problem or a solution to a problem that doesn’t exist.",
+      "note": "As city council member and candidate for Congress, at a forum, asked about the SAVE Act.",
+      "subjects": [
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T09:05:28Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

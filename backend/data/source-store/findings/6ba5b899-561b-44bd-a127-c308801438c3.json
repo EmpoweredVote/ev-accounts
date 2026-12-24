@@ -1,6 +1,27 @@
 {
   "politician_id": "6ba5b899-561b-44bd-a127-c308801438c3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0cfb3f1c541b9a660475cd37bb83cfc0f9b719ebfcf7e40cd496ffe895f50ff5",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/on-the-record-where-lieutenant-governor-candidate-kate-marshall-stands-on-policy-issues",
+      "date": "2014",
+      "date_precision": "year",
+      "passage": "There is not $5 million hanging around,\" Marshall told The Review-Journal in 2014. \"If we did have $5 million lying around, I would put it toward education and not toward a problem that we don't have.",
+      "note": "As a candidate for secretary of state, on the cost of a voter ID law.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T07:22:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
