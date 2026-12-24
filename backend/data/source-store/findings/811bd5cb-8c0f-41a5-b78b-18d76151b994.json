@@ -235,6 +235,50 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "30d2574c7bd773b87783a1bb40e89ad92b028baaaae3013e9089ffce4f7aa7d7",
+      "kind": "record",
+      "url": "https://agportal-s3bucket.s3.amazonaws.com/uploadedfiles/Another/News/Press_Releases/2020.09.08%20MASTER%20FINAL%20Complaint2.pdf",
+      "date": "2020-09-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Lawsuit by 15 states to set aside the 2020 oil and gas leasing program for the Arctic refuge coastal plain",
+      "note": "Named in the complaint as attorney general of a plaintiff state. The complaint asks the court to cancel the program decision for faults in how it was made; it does not ask that the refuge stay closed for good.",
+      "subjects": [
+        "opening closed refuge to drilling",
+        "Arctic refuge coastal plain leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6841d364baf6162b5f87eeefd3bd893e386425dd55e68d9572fefe58807ff312",
+      "kind": "record",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-leads-states-brief-opposing-increased-oil-and-gas-development-alaska-s",
+      "date": "2026-06-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Amicus brief supporting lawsuits against the 2025 Coastal Plain Oil and Gas Leasing Program, Arctic National Wildlife Refuge",
+      "note": "On the signature pages of the brief as attorney general (Native Village of Venetie v. Burgum, 3:20-cv-00223, document 162-1; copy saved). The link is the release that carries the brief. Washington led.",
+      "subjects": [
+        "opening closed refuge to drilling",
+        "Arctic refuge coastal plain leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

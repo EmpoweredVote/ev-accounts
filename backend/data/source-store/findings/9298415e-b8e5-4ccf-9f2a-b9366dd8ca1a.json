@@ -192,6 +192,90 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d972b24d10321665884002b2a3e5cb08c9b3338c153fef44510ae05696f64be8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/6082",
+      "date": "2012-07-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 6082, on passage",
+      "note": "HR 6082 (Congressional Replacement of President Obama's Energy-Restricting and Job-Limiting Offshore Drilling Plan): yea, 253-170. From our vote records. Cast as a U.S. Representative, another kind of office than the one held now. The subject comes from the official summary in our records; the bill text was not read.",
+      "subjects": [
+        "requires a set list of offshore lease sales in place of the federal plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dbc191eaef0bfe8addf33bb641a2d26e256e2399f8712cc6a58aa80ef0842dd5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/1230",
+      "date": "2011-05-05",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 1230, on passage",
+      "note": "HR 1230 (Restarting American Offshore Leasing Now Act): yea, 266-149. From our vote records. Cast as a U.S. Representative, another kind of office than the one held now. The subject comes from the official summary in our records; the bill text was not read.",
+      "subjects": [
+        "requires offshore lease sales in the Gulf and off Virginia"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "12e79c5e943a0cc2afa572f8d036a046bf7e2b103df0de6a714a29c51121e14b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/112th-congress/house-bill/1231",
+      "date": "2011-05-12",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 1231, on passage",
+      "note": "HR 1231 (Reversing President Obama's Offshore Moratorium Act): yea, 243-179. From our vote records. Cast as a U.S. Representative, another kind of office than the one held now. The subject comes from the official summary in our records; the bill text was not read.",
+      "subjects": [
+        "requires leasing half of the unleased offshore acreage in the areas with the most oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4ffd8cf1bd7f435104c6f3c0a5a9d64b5af2d56e5fae6e11ea26b452456a40c3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/113th-congress/house-bill/2231",
+      "date": "2013-06-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "HR 2231, on passage",
+      "note": "HR 2231 (Offshore Energy and Jobs Act): yea, 235-186. From our vote records. Cast as a U.S. Representative, another kind of office than the one held now. The subject comes from the official summary in our records; the bill text was not read.",
+      "subjects": [
+        "requires leasing half of the unleased offshore acreage in the areas with the most oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
