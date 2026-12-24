@@ -92,48 +92,6 @@
       }
     },
     {
-      "id": "e01295d0d868a39c2e0a87f610c02e3c522dc12f50a8cbdaf5955bda02c0d4c5",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "Felons and mentally ill people should suffer restrictions. Law abiding citizens have no restrictions.",
-      "note": "His answer on a 2024 voter-guide questionnaire to the question 'What restrictions on gun ownership are needed to protect public safety?'",
-      "subjects": [
-        "limits on who may have a gun",
-        "no restrictions on law-abiding gun owners"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-19T16:09:31.147Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "c6000680b0eed494a0026e718fa5ffbc75aed29f42d0238245582d1b4e6604f2",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "Yes If the teacher elects to do so and is fully and rigorously trained and vetted.",
-      "note": "His answer on the same 2024 questionnaire to 'Should teachers be allowed to carry guns at school?'",
-      "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-19T16:09:31.147Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "1a9aa070b5958f8e495d0cd85b86cf6312cb46381915c8687eed83a36c3a7c8c",
       "kind": "record",
       "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2307.html",
@@ -390,6 +348,26 @@
           "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
         }
       }
+    },
+    {
+      "id": "9adebb80d6cd99e64a95063f78d806acb02f5aeb8ee96d37aa59e0c18d4b5545",
+      "kind": "own-words",
+      "url": "https://markenget.com/issue/respect-the-constitution/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The right to bear arms is constantly under attack. It is obvious that the intent of the Biden administration is to remove legal access to arms that can be used by law-abiding citizens to protect their families.",
+      "note": "Issues page of the campaign site for State Senate District 2; the page shows no date.",
+      "subjects": [
+        "general statement on gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -519,6 +497,73 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "e01295d0d868a39c2e0a87f610c02e3c522dc12f50a8cbdaf5955bda02c0d4c5",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Felons and mentally ill people should suffer restrictions. Law abiding citizens have no restrictions.",
+        "note": "His answer on a 2024 voter-guide questionnaire to the question 'What restrictions on gun ownership are needed to protect public safety?'",
+        "subjects": [
+          "limits on who may have a gun",
+          "no restrictions on law-abiding gun owners"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-19T16:09:31.147Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "c6000680b0eed494a0026e718fa5ffbc75aed29f42d0238245582d1b4e6604f2",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/80959/race/20381/election/1222",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Yes If the teacher elects to do so and is fully and rigorously trained and vetted.",
+        "note": "His answer on the same 2024 questionnaire to 'Should teachers be allowed to carry guns at school?'",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-19T16:09:31.147Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

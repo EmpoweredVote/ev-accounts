@@ -269,27 +269,6 @@
           "sha256": "6933ecc1981c83b3d7313eea18239a5ee7b0e3d3bd08cbb353141deb4dac3127"
         }
       }
-    },
-    {
-      "id": "486cd27ebfdd2f354fc3b57a95ba8b7cbf97e712a096bc067fd50b298366eb8b",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/79482/race/4902/election/1203",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "Law abiding citizens should be free to own firearms as they wish.",
-      "note": "Questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' (2024 general-election questionnaire, State Representative District 24). The teachers-carrying question was left unanswered.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:33:58.918Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -364,6 +343,48 @@
       "found": 1,
       "at": "2026-10-31T20:33:58.918Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "486cd27ebfdd2f354fc3b57a95ba8b7cbf97e712a096bc067fd50b298366eb8b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/79482/race/4902/election/1203",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Law abiding citizens should be free to own firearms as they wish.",
+        "note": "Questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' (2024 general-election questionnaire, State Representative District 24). The teachers-carrying question was left unanswered.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:33:58.918Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

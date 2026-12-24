@@ -759,33 +759,13 @@
       }
     },
     {
-      "id": "db652ad34197111aaf07df6d1d32579656b34f17f57b381e570346a44dbfc053",
+      "id": "746924c21775f08ba52dba5deb5c5307772c6a649ee35e62adc200c7c8b04cc5",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48985/race/8564/election/1244",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "I believe a convicted violent felon may have their liberties revoked.",
-      "note": "Voter guide answer (page for the Nov. 5, 2024 general election) to the question on what restrictions on gun ownership are needed for public safety.",
-      "subjects": [
-        "gun rights and the Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-05T22:14:40.111Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "82a38f1a843c8c41578feafd869851b630672badb9c731874a344decfe944c5f",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48985/race/8564/election/1244",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "url": "https://ivoterguide.com/candidate/48985/race/8551/election/799",
+      "date": "2020-11-03",
+      "date_precision": "day",
       "passage": "Yes",
-      "note": "Voter guide answer to \"Should teachers be allowed to carry guns at school?\" (page for the Nov. 5, 2024 general election).",
+      "note": "Voter guide answer to \"Should teachers be allowed to carry guns at school?\" (page for the Nov. 5, 2024 general election). Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2020-11-03. Address corrected 2026-12-24 to the race whose saved page holds the answer.",
       "subjects": [
         "carry guns at school"
       ],
@@ -1076,6 +1056,56 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "db652ad34197111aaf07df6d1d32579656b34f17f57b381e570346a44dbfc053",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48985/race/8564/election/1244",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "I believe a convicted violent felon may have their liberties revoked.",
+        "note": "Voter guide answer (page for the Nov. 5, 2024 general election) to the question on what restrictions on gun ownership are needed for public safety.",
+        "subjects": [
+          "gun rights and the Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-05T22:14:40.111Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "82a38f1a843c8c41578feafd869851b630672badb9c731874a344decfe944c5f",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48985/race/8564/election/1244",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Yes",
+        "note": "Voter guide answer to \"Should teachers be allowed to carry guns at school?\" (page for the Nov. 5, 2024 general election).",
+        "subjects": [
+          "carry guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-05T22:14:40.111Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/48985/race/8551/election/799; use finding 746924c21775f08ba52dba5deb5c5307772c6a649ee35e62adc200c7c8b04cc5.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

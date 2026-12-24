@@ -1002,27 +1002,6 @@
       }
     },
     {
-      "id": "f31656f7aba9c4b79658318fed7e7657fb150c83a76b2e0dcee4972cabc5c8c7",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/2187/race/28213/election/1426",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "There should be no restrictions on law-abiding citizens",
-      "note": "His answer on iVoterGuide's 2026 questionnaire (State Representative, District 19, primary July 21, 2026) to 'What restrictions on gun ownership are needed to protect public safety?'. No exact date is shown on the page.",
-      "subjects": [
-        "no limits on law-abiding gun owners",
-        "general Second Amendment statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:20:16.353Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "a648cafb510d62f6b5d93f00c99814a4069d837d0c6ab1524b18333c1e85e1d8",
       "kind": "record",
       "url": "https://apps.azleg.gov/BillStatus/BillOverview/79379?SessionId=127",
@@ -1537,6 +1516,33 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f31656f7aba9c4b79658318fed7e7657fb150c83a76b2e0dcee4972cabc5c8c7",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/2187/race/28213/election/1426",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "There should be no restrictions on law-abiding citizens",
+        "note": "His answer on iVoterGuide's 2026 questionnaire (State Representative, District 19, primary July 21, 2026) to 'What restrictions on gun ownership are needed to protect public safety?'. No exact date is shown on the page.",
+        "subjects": [
+          "no limits on law-abiding gun owners",
+          "general Second Amendment statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:20:16.353Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

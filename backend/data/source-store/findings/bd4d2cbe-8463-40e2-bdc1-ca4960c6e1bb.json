@@ -23,24 +23,23 @@
       }
     },
     {
-      "id": "d8623e8428e2745559dc60d58c22ae2a8d914e08d56782e586d783fd23ad3427",
+      "id": "3e601743e5cf66c58be50940061bf2063742ede63547571f0fa799bacaeb6628",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/21056/race/2055/election/308",
-      "date": "2014",
-      "date_precision": "year",
-      "passage": "Gun control this is our second amendment right.2nd amendment secures all of us freedom .",
-      "note": "His written answer in a voter-guide questionnaire (profile for the Nov 4, 2014 Maryland District 5 general election, as listed on the page) when asked for three issues of most concern. Page does not show an exact answer date.",
+      "url": "https://elections2018.news.baltimoresun.com/primary/us-senate/chris-chaffee/",
+      "date": "2018-06-26",
+      "date_precision": "day",
+      "passage": "Federal gun laws should not be changed. Our second amendment is not the problem it is our right.",
+      "note": "Own answer in the Baltimore Sun voter guide for the June 2018 primary, to: \"Should federal gun laws be changed, and if so, how?\"",
       "subjects": [
-        "general gun safety statements",
-        "gun rights and the Second Amendment"
+        "federal gun laws"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T00:13:25.566Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -67,6 +66,48 @@
       "found": 2,
       "at": "2026-10-31T00:13:25.566Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d8623e8428e2745559dc60d58c22ae2a8d914e08d56782e586d783fd23ad3427",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/21056/race/2055/election/308",
+        "date": "2014",
+        "date_precision": "year",
+        "passage": "Gun control this is our second amendment right.2nd amendment secures all of us freedom .",
+        "note": "His written answer in a voter-guide questionnaire (profile for the Nov 4, 2014 Maryland District 5 general election, as listed on the page) when asked for three issues of most concern. Page does not show an exact answer date.",
+        "subjects": [
+          "general gun safety statements",
+          "gun rights and the Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T00:13:25.566Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

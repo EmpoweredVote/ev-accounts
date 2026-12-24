@@ -813,35 +813,14 @@
       "id": "6f05162f87f1b3b68f279e225c5e67b2679c5646610dacbbade69609448617e7",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/54219/race/8569/election/799",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "date": "2020-11-03",
+      "date_precision": "day",
       "passage": "We have some of the toughest restrictions in country here in Michigan. Keeping guns out of the hands of criminals and the mental ill is most important.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?'. The same page records 'Yes' to 'Should teachers be allowed to carry guns at school?'. The election cycle of this profile is not shown on the page text.",
+      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?'. The same page records 'Yes' to 'Should teachers be allowed to carry guns at school?'. The election cycle of this profile is not shown on the page text. Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2020-11-03.",
       "subjects": [
         "who may own a gun",
         "keep guns from criminals and people with serious mental illness",
         "teachers carrying guns at school"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-05T22:10:08.040Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "293c768c8dbc3703ec85781377eae762ccb7221c82725e6395eb7b9e419aee34",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/54219/race/8569/election/976",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "I believe in the Second Amendment and believe the restrictions in the State of Michigan need to be constantly monitored for abuse.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' on a different cycle's profile. The same page records 'Strongly Disagree' to 'Victims of gun violence should be able to sue firearms dealers and manufacturers.' Cycle not shown on the page text.",
-      "subjects": [
-        "gun rights and the Second Amendment",
-        "suing gun makers and dealers"
       ],
       "topic_keys": [
         "gun-policy"
@@ -1131,6 +1110,33 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "293c768c8dbc3703ec85781377eae762ccb7221c82725e6395eb7b9e419aee34",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/54219/race/8569/election/976",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "I believe in the Second Amendment and believe the restrictions in the State of Michigan need to be constantly monitored for abuse.",
+        "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' on a different cycle's profile. The same page records 'Strongly Disagree' to 'Victims of gun violence should be able to sue firearms dealers and manufacturers.' Cycle not shown on the page text.",
+        "subjects": [
+          "gun rights and the Second Amendment",
+          "suing gun makers and dealers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-05T22:10:08.040Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

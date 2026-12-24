@@ -1,27 +1,6 @@
 {
   "politician_id": "458ce145-7835-43de-9b6d-6d557cbaa444",
-  "findings": [
-    {
-      "id": "f8033e2bcceb1b2a52af8bf8066e9d0b3f806eae165db7e990dc14dc6acc4e0a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60413/race/11031/election/943",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Teachers who are licensed to carry should be allowed to carry guns at school. Neutral I have a voting record, as a School Board Trustee, to allow school staff that has an LTC to keep a firearm in their vehicle. As a school district, we adopted a \"don't ask, don't tell\" policy because teachers often run errands after school and I wanted to ensure their safety off campus if they choose to conceal carry. Also, I am a proponent for The School Marshall Program where police response time is slow in rural areas and in districts where it makes financial sense.",
-      "note": "Questionnaire answer on teachers carrying guns, staff firearms in vehicles and School Marshal program",
-      "subjects": [
-        "carry in schools"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
-        "fetched_at": "2026-12-24T05:15:00.000Z",
-        "method": "curl"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -67,6 +46,47 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f8033e2bcceb1b2a52af8bf8066e9d0b3f806eae165db7e990dc14dc6acc4e0a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60413/race/11031/election/943",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Teachers who are licensed to carry should be allowed to carry guns at school. Neutral I have a voting record, as a School Board Trustee, to allow school staff that has an LTC to keep a firearm in their vehicle. As a school district, we adopted a \"don't ask, don't tell\" policy because teachers often run errands after school and I wanted to ensure their safety off campus if they choose to conceal carry. Also, I am a proponent for The School Marshall Program where police response time is slow in rural areas and in districts where it makes financial sense.",
+        "note": "Questionnaire answer on teachers carrying guns, staff firearms in vehicles and School Marshal program",
+        "subjects": [
+          "carry in schools"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+          "fetched_at": "2026-12-24T05:15:00.000Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

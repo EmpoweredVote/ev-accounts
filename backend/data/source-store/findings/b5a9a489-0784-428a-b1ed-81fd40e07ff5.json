@@ -649,26 +649,6 @@
       }
     },
     {
-      "id": "3e5b7f7dafd657d846690aca780dc61c87ac166800a542549f4069a8c00306a8",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/29659/race/4873/election/392",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "More restrictive gun control laws are needed to protect public safety. Disagree",
-      "note": "Her questionnaire answer in a 2016 voter guide (State Senate District 12 primary): she marked 'Disagree' with the statement that more restrictive gun control laws are needed.",
-      "subjects": [
-        "more restrictive gun control laws"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:35:24.204Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "3119462b4513781b216cdec7dff313c122cf3b5aae78f54232df92e0805fd4bf",
       "kind": "record",
       "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
@@ -921,6 +901,32 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "3e5b7f7dafd657d846690aca780dc61c87ac166800a542549f4069a8c00306a8",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29659/race/4873/election/392",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "More restrictive gun control laws are needed to protect public safety. Disagree",
+        "note": "Her questionnaire answer in a 2016 voter guide (State Senate District 12 primary): she marked 'Disagree' with the statement that more restrictive gun control laws are needed.",
+        "subjects": [
+          "more restrictive gun control laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:35:24.204Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

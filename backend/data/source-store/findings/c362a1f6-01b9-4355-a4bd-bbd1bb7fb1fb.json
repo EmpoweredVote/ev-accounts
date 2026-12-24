@@ -177,48 +177,6 @@
       }
     },
     {
-      "id": "a4d4eace6da97610a53899ab59977847853a4711e8c9793d659c7922d4276803",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/20440/race/4851/election/490",
-      "date": "2016-01-01",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "Candidate questionnaire on iVoterGuide (Kentucky General, November 8, 2016). The statement shown is \"People should be able to vote without photo identification.\" and the ticked answer is \"Strongly Disagree\". Date is the election the guide covers; the day of the answer is not shown.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID required to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T19:00:42.300Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "bc34ab61bab08ea7d74ea15abdc692c2ccd6ff787d4700aa91f2b03e707174c8",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/20440/race/21042/election/1211",
-      "date": "2024-01-01",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "Candidate questionnaire on iVoterGuide (Kentucky General, November 5, 2024). The statement shown is \"People should be able to vote without photo identification.\" and the ticked answer is \"Strongly Disagree\". Date is the election the guide covers; the day of the answer is not shown.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID required to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T19:00:42.300Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "6b2d8ef2688625b22614e74317a809c0dc6de09c60bc4105cebbd1dbb6568e78",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/20RS/sb2.html",
@@ -1562,6 +1520,58 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "a4d4eace6da97610a53899ab59977847853a4711e8c9793d659c7922d4276803",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/20440/race/4851/election/490",
+        "date": "2016-01-01",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "Candidate questionnaire on iVoterGuide (Kentucky General, November 8, 2016). The statement shown is \"People should be able to vote without photo identification.\" and the ticked answer is \"Strongly Disagree\". Date is the election the guide covers; the day of the answer is not shown.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID required to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T19:00:42.300Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "bc34ab61bab08ea7d74ea15abdc692c2ccd6ff787d4700aa91f2b03e707174c8",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/20440/race/21042/election/1211",
+        "date": "2024-01-01",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "Candidate questionnaire on iVoterGuide (Kentucky General, November 5, 2024). The statement shown is \"People should be able to vote without photo identification.\" and the ticked answer is \"Strongly Disagree\". Date is the election the guide covers; the day of the answer is not shown.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID required to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T19:00:42.300Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -11,15 +11,18 @@
  *               passed its checks), or a passage of their own words, which
  *               carries its source. With neither, the profile shows nothing at all
  *   no-stance   nothing more: the profile prints "We researched <name> and found no public stance" from the outcome
+ * Every outcome is also refused while it cites a page, or shows a passage, whose finding was taken out of use in the source
+ * store (`set_aside`) and no finding in use has that page: 38 draft rows quoted removed voter-guide answers (2026-12-24).
  * --codes also compares the draft with the newest code files, because a recode can sit unsaved for days (9 gun-policy
  * people, 2026-12-22). It names a different outcome or rung, and a draft row with no code file; it counts the people
  * coded but not in the draft, which is normal before a unit's write.
  * Exit 0: all fine. Exit 1: someone lacks it (--list prints the ids). Exit 2: bad arguments, or nobody to check.
  */
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { officeWords } from '../lib/stage5RecordRule.js';
+import { storePaths } from '../lib/sourceStore.js';
 
 export interface ExplainedRow {
   politician_id: string; outcome: string; has_answer: boolean; has_explanation: boolean; sources: number; passages: number; reasoning?: string | null;
@@ -41,6 +44,22 @@ export function missing(r: ExplainedRow): string | null {
   return r.outcome === 'no-stance' ? null : `unknown outcome ${r.outcome}`;
 }
 
+type AsideFinding = { id: string; url: string };
+const page = (u: string) => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/#.*$/, '').replace(/\/$/, '').toLowerCase();
+/** What a draft row still quotes from findings taken out of use, or null. `store` is the person's findings file. */
+export function quotesSetAside(
+  r: { source_urls: string[]; passage_findings: string[] },
+  store: { findings: AsideFinding[]; set_aside?: { finding: AsideFinding }[] } | null,
+): string | null {
+  const aside = store?.set_aside ?? [];
+  if (!aside.length) return null;
+  const inUse = new Set(store!.findings.map((f) => page(f.url)));
+  const gone = new Set(aside.map((a) => page(a.finding.url)).filter((u) => !inUse.has(u)));
+  if (r.source_urls.some((u) => gone.has(page(u)))) return 'cites a page whose finding was set aside';
+  const ids = new Set(aside.map((a) => a.finding.id));
+  return r.passage_findings.some((i) => ids.has(i)) ? 'shows a passage whose finding was set aside' : null;
+}
+
 export interface SavedCode { outcome: string; value?: number | null }
 /** How the draft differs from the person's newest code file, or null. `saved` is null when there is no code file. */
 export function codeMismatch(r: { outcome: string; value: number | null }, saved: SavedCode | null): string | null {
@@ -54,7 +73,9 @@ export function codeMismatch(r: { outcome: string; value: number | null }, saved
 // @zero-scope: counts-blanks — a blank answer row (value 0) is what this check looks for.
 const SQL = `SELECT res.politician_id::text, res.outcome, (a.politician_id IS NOT NULL AND a.value <> 0) AS has_answer, a.value::float8 AS value,
     CASE WHEN res.outcome = 'doesnt-fit' THEN coalesce(x.summary_sha256 = encode(sha256(convert_to(x.reasoning, 'UTF8')), 'hex'), false)
-         ELSE coalesce(btrim(x.reasoning), '') <> '' END AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources, x.reasoning,
+         ELSE coalesce(btrim(x.reasoning), '') <> '' END AS has_explanation, coalesce(cardinality(x.sources), 0)::int AS sources, coalesce(x.sources, '{}') AS source_urls, x.reasoning,
+    ARRAY(SELECT w.finding_id::text FROM inform.own_words_passages w
+      WHERE w.politician_id = res.politician_id AND w.topic_id = res.topic_id AND w.season_id = res.season_id) AS passage_findings,
     (SELECT count(*)::int FROM inform.own_words_passages w
       WHERE w.politician_id = res.politician_id AND w.topic_id = res.topic_id AND w.season_id = res.season_id) AS passages
   FROM inform.topic_research_outcomes res
@@ -74,11 +95,19 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { pool } = await import('../../src/lib/db.js');
   const topic = flag('--topic', 'check-explained.ts --topic <key> [--codes <dir>] [--list]');
   const codesDir = process.argv.includes('--codes') ? flag('--codes', 'check-explained.ts --topic <key> --codes <stage5>/codes') : null;
-  const { rows } = await pool.query<ExplainedRow & { value: number | null }>(SQL, [await topicId(topic), await draftSeasonId()]);
+  const { rows } = await pool.query<ExplainedRow & { value: number | null; source_urls: string[]; passage_findings: string[] }>(SQL, [await topicId(topic), await draftSeasonId()]);
   await pool.end();
   if (!rows.length) { console.error(`${topic}: nobody researched in the draft season, so nothing was checked`); process.exit(2); }
   const bad = new Map<string, string[]>();
   for (const r of rows) { const m = missing(r); if (m) bad.set(m, [...(bad.get(m) ?? []), r.politician_id]); }
+  const store = storePaths(join(fileURLToPath(new URL('../../', import.meta.url)), 'data', 'source-store'));
+  for (const r of rows) {
+    if (!r.source_urls.length && !r.passage_findings.length) continue;
+    const f = store.findings(r.politician_id);
+    const text = existsSync(f) ? readFileSync(f, 'utf8') : '';
+    const m = text.includes('"set_aside"') ? quotesSetAside(r, JSON.parse(text)) : null;
+    if (m) bad.set(m, [...(bad.get(m) ?? []), r.politician_id]);
+  }
   let unsaved = 0;
   if (codesDir) {
     const files = readdirSync(codesDir).filter((f) => f.endsWith('.json'));

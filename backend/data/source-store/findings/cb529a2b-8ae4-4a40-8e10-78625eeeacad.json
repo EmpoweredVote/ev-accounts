@@ -41,26 +41,6 @@
         "fetched_at": "2026-10-30T14:59:49.367Z",
         "method": "webfetch"
       }
-    },
-    {
-      "id": "4a70f81e1f83ef785040168d4428ddeabd5c4588af7bbd7156f3b0170bdb7c2f",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/93093/race/31333/election/1464",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "What restrictions on gun ownership are needed to protect public safety?",
-      "note": "Voter-guide questionnaire question; his answer is listed as 'Did not answer.'",
-      "subjects": [
-        "restrictions on gun ownership (left unanswered)"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T14:59:49.367Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -137,6 +117,32 @@
       "found": 3,
       "at": "2026-10-30T14:59:49.367Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "4a70f81e1f83ef785040168d4428ddeabd5c4588af7bbd7156f3b0170bdb7c2f",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/93093/race/31333/election/1464",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety?",
+        "note": "Voter-guide questionnaire question; his answer is listed as 'Did not answer.'",
+        "subjects": [
+          "restrictions on gun ownership (left unanswered)"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T14:59:49.367Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: the finding records that the person gave no answer: evidence of nothing",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -24,48 +24,6 @@
       }
     },
     {
-      "id": "e6beed76f6da1b344be72a14f47190217c10abd9f9c7dabbdda3c19dc7a57bfd",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/61652/race/15142/election/955",
-      "date": "2022-11-08",
-      "date_precision": "day",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "His ticked answer on the iVoterGuide questionnaire, 'Elections and Voting' section, for the 2022 general election (the same answer appears on the 2022 primary page, election/885). The statement is 'People should be able to vote without photo identification.' and his answer is 'Strongly Disagree'. Date is the election date the page lists, not the date he answered.",
-      "subjects": [
-        "photo ID at the polls"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:40:35.540Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "3b4ee26bf6301db89d4114dffb6d0a51f9cee502c4182a6a03b95f8204c6a260",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/61652/race/15142/election/955",
-      "date": "2022-11-08",
-      "date_precision": "day",
-      "passage": "Strengthen procedures to ensure only qualified voters are registered on the voter roles, better ensure the authenticity and chain of custody of absentee ballots and ensure voting machine source code is transparent. Results should be verifiable via audits prior to certification.",
-      "note": "His written answer to 'What laws would you propose to change present voting practices?' on the same 2022 iVoterGuide questionnaire. Date is the election date the page lists, not the date he answered.",
-      "subjects": [
-        "voter roll accuracy",
-        "absentee ballot security",
-        "election audits"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:40:35.540Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "5dc5ff336a639ab5900ef167d3b3a549505deb4cea313cfb82eccf4bc309e626",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/24RS/sb80/vote_history.pdf",
@@ -819,6 +777,58 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "e6beed76f6da1b344be72a14f47190217c10abd9f9c7dabbdda3c19dc7a57bfd",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/61652/race/15142/election/955",
+        "date": "2022-11-08",
+        "date_precision": "day",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "His ticked answer on the iVoterGuide questionnaire, 'Elections and Voting' section, for the 2022 general election (the same answer appears on the 2022 primary page, election/885). The statement is 'People should be able to vote without photo identification.' and his answer is 'Strongly Disagree'. Date is the election date the page lists, not the date he answered.",
+        "subjects": [
+          "photo ID at the polls"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:40:35.540Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "3b4ee26bf6301db89d4114dffb6d0a51f9cee502c4182a6a03b95f8204c6a260",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/61652/race/15142/election/955",
+        "date": "2022-11-08",
+        "date_precision": "day",
+        "passage": "Strengthen procedures to ensure only qualified voters are registered on the voter roles, better ensure the authenticity and chain of custody of absentee ballots and ensure voting machine source code is transparent. Results should be verifiable via audits prior to certification.",
+        "note": "His written answer to 'What laws would you propose to change present voting practices?' on the same 2022 iVoterGuide questionnaire. Date is the election date the page lists, not the date he answered.",
+        "subjects": [
+          "voter roll accuracy",
+          "absentee ballot security",
+          "election audits"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:40:35.540Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

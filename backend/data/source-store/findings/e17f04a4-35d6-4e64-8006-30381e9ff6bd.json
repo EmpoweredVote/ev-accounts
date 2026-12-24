@@ -280,48 +280,6 @@
       }
     },
     {
-      "id": "30349db20c634343e6494e5f2cea87c2b066f972cb7e0f8ff76dd2bc3ea4dcb8",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/51944/race/11172/election/955",
-      "date": "2022-01-01",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "Questionnaire for the 2022 general election (iVoterGuide). The statement is \"People should be able to vote without photo identification.\" and her ticked answer is \"Strongly Disagree\".",
-      "subjects": [
-        "photo ID",
-        "voter ID at the polls"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:57:01.625Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "06966849535e7360ff88b27395ca57b0f956802a7f70f8384bd2e3e9abbd5965",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/51944/race/11172/election/955",
-      "date": "2022-01-01",
-      "date_precision": "year",
-      "passage": "I would ensure that voting machines cannot be connected to the internet, and that voting must take place in-person on Election Day unless there is a verifiable reason for an absentee ballot: Serving overseas, surgery, disability, major illness, out of town, etc.",
-      "note": "Her written answer to \"What laws would you propose to change present voting practices?\" in the same 2022 questionnaire: in-person voting on Election Day unless a verifiable reason for an absentee ballot.",
-      "subjects": [
-        "mail-ballot ID / absentee voting",
-        "election integrity"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:57:01.625Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "83b481c1b0e50b737bd494bb4986a48ebea5ce02bc03bb909e102e05c92c1f46",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/24RS/hb374.html",
@@ -1783,6 +1741,58 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "30349db20c634343e6494e5f2cea87c2b066f972cb7e0f8ff76dd2bc3ea4dcb8",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/51944/race/11172/election/955",
+        "date": "2022-01-01",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "Questionnaire for the 2022 general election (iVoterGuide). The statement is \"People should be able to vote without photo identification.\" and her ticked answer is \"Strongly Disagree\".",
+        "subjects": [
+          "photo ID",
+          "voter ID at the polls"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:57:01.625Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "06966849535e7360ff88b27395ca57b0f956802a7f70f8384bd2e3e9abbd5965",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/51944/race/11172/election/955",
+        "date": "2022-01-01",
+        "date_precision": "year",
+        "passage": "I would ensure that voting machines cannot be connected to the internet, and that voting must take place in-person on Election Day unless there is a verifiable reason for an absentee ballot: Serving overseas, surgery, disability, major illness, out of town, etc.",
+        "note": "Her written answer to \"What laws would you propose to change present voting practices?\" in the same 2022 questionnaire: in-person voting on Election Day unless a verifiable reason for an absentee ballot.",
+        "subjects": [
+          "mail-ballot ID / absentee voting",
+          "election integrity"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:57:01.625Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

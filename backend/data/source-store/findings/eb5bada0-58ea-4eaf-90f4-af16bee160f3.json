@@ -790,27 +790,6 @@
       }
     },
     {
-      "id": "d0d977cc38b425ca2b1fb6fe53a3e87ac35053bf0027b7e97f9900dca593c324",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/54119/race/8623/election/1244",
-      "date": "2024-11-05",
-      "date_precision": "day",
-      "passage": "The right to keep and bear arms shall not be infringed",
-      "note": "His answer on a 2024 voter-guide questionnaire to 'What restrictions on gun ownership are needed to protect public safety?'. Same page: 'Should teachers be allowed to carry guns at school?' answered 'Yes'. Date is the election the questionnaire covers.",
-      "subjects": [
-        "gun rights, no limits on ownership",
-        "teachers carrying guns"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-05T22:07:21.866Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "44d009e208b86e3c9b501517255fa748b38388697d431a51c9df619a25ce231e",
       "kind": "record",
       "url": "https://wendyrogers.org/wp-content/uploads/2021/11/MFR-Election-Integrity-Statement-v6.pdf",
@@ -1199,6 +1178,33 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d0d977cc38b425ca2b1fb6fe53a3e87ac35053bf0027b7e97f9900dca593c324",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/54119/race/8623/election/1244",
+        "date": "2024-11-05",
+        "date_precision": "day",
+        "passage": "The right to keep and bear arms shall not be infringed",
+        "note": "His answer on a 2024 voter-guide questionnaire to 'What restrictions on gun ownership are needed to protect public safety?'. Same page: 'Should teachers be allowed to carry guns at school?' answered 'Yes'. Date is the election the questionnaire covers.",
+        "subjects": [
+          "gun rights, no limits on ownership",
+          "teachers carrying guns"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-05T22:07:21.866Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

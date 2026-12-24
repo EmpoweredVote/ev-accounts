@@ -929,67 +929,6 @@
       }
     },
     {
-      "id": "f6a43689a075fd86c03c775846cb2aa1aeabf9d88297f53ae72ea957ec23ae15",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "The Second Amendment is very clear that the right to keep and bear arms shall not be infringed.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' (page is his 2022 primary profile; answer date not shown).",
-      "subjects": [
-        "general statement on gun rights",
-        "restrictions on gun ownership"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:01:42.900Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "8a05b99d6a95988acdc47f4f2a8a40a7899ad05b26e937c4fc89ef58a1a4c1bd",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "As your State Representative, I'm committed to lowering taxes, protecting life, upholding our Second Amendment, and supporting our law enforcement.",
-      "note": "Candidate statement on the same voter-guide profile; names upholding the Second Amendment as a commitment.",
-      "subjects": [
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:01:42.900Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "b1c5d6201cdd7e502aaec72f1a757b76bbcd2c1681fd8ea63c954dff92baf47b",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
-      "note": "His rating on the same voter-guide questionnaire of a statement that victims of gun violence should be able to sue gun dealers and makers.",
-      "subjects": [
-        "lawsuits against gun makers and dealers"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:01:42.900Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
@@ -1237,6 +1176,81 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f6a43689a075fd86c03c775846cb2aa1aeabf9d88297f53ae72ea957ec23ae15",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "The Second Amendment is very clear that the right to keep and bear arms shall not be infringed.",
+        "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' (page is his 2022 primary profile; answer date not shown).",
+        "subjects": [
+          "general statement on gun rights",
+          "restrictions on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:01:42.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "8a05b99d6a95988acdc47f4f2a8a40a7899ad05b26e937c4fc89ef58a1a4c1bd",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "As your State Representative, I'm committed to lowering taxes, protecting life, upholding our Second Amendment, and supporting our law enforcement.",
+        "note": "Candidate statement on the same voter-guide profile; names upholding the Second Amendment as a commitment.",
+        "subjects": [
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:01:42.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "b1c5d6201cdd7e502aaec72f1a757b76bbcd2c1681fd8ea63c954dff92baf47b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48517/race/8406/election/869",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
+        "note": "His rating on the same voter-guide questionnaire of a statement that victims of gun violence should be able to sue gun dealers and makers.",
+        "subjects": [
+          "lawsuits against gun makers and dealers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:01:42.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

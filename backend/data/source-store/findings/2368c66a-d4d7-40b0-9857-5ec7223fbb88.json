@@ -27,27 +27,6 @@
       }
     },
     {
-      "id": "f03f82fe40a16410b8584a1a6daa083aadc98bfcd937f3604e95f68dd625bb66",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/25095/race/4234/election/292",
-      "date": "2014",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
-      "note": "In the candidate questionnaire on his 2014 State House District 108 profile, the statement is printed with the answer 'Strongly Disagree'. The page names the candidate Stephen Goldfinch Jr; the same profile lists his later Senate District 34 races. The exact date of the answers is not printed; the page is for the 2014-11-04 general election.",
-      "subjects": [
-        "photo ID to vote",
-        "voter ID at the polls"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "sc-newton-verified",
-        "fetched_at": "2026-11-10T21:26:01.000Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "b506837854b0adf9fc5c780a99d6c8040710317478de36513a259ec81071eb61",
       "kind": "record",
       "url": "https://www.scstatehouse.gov/votehistory.php?KEY=11554",
@@ -534,6 +513,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f03f82fe40a16410b8584a1a6daa083aadc98bfcd937f3604e95f68dd625bb66",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/25095/race/4234/election/292",
+        "date": "2014",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+        "note": "In the candidate questionnaire on his 2014 State House District 108 profile, the statement is printed with the answer 'Strongly Disagree'. The page names the candidate Stephen Goldfinch Jr; the same profile lists his later Senate District 34 races. The exact date of the answers is not printed; the page is for the 2014-11-04 general election.",
+        "subjects": [
+          "photo ID to vote",
+          "voter ID at the polls"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "sc-newton-verified",
+          "fetched_at": "2026-11-10T21:26:01.000Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -1004,27 +1004,6 @@
       }
     },
     {
-      "id": "55156e797f7f8e90de9d86c686c6ba001215d11bfe656a91f69eefe2ebf8149e",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/2151/race/24646/election/1371",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "none",
-      "note": "His whole answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' (2nd Amendment section, 2026 candidate profile). The page does not say how the answer was collected.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:03:10.045Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "bdf2e55b94765d900804436be765cf51230cddfef931ee20298d5e1cfe287360",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2025/H206",
@@ -1461,6 +1440,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "55156e797f7f8e90de9d86c686c6ba001215d11bfe656a91f69eefe2ebf8149e",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/2151/race/24646/election/1371",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "none",
+        "note": "His whole answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' (2nd Amendment section, 2026 candidate profile). The page does not say how the answer was collected.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:03:10.045Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

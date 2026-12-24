@@ -367,34 +367,13 @@
       }
     },
     {
-      "id": "38113d60c367480e8d61cc1ded6460eecdafcc8ac5b620a9f9e24302df3e0f57",
+      "id": "9415733f8d6d08dc7cb342fb0e22ed19875d648639edbb331446fafff37f1ac4",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48696/race/11694/election/1246",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? none",
-      "note": "Her answer on a 2024 general-election voter guide questionnaire (House District 111): she wrote that no restrictions on gun ownership are needed for public safety.",
-      "subjects": [
-        "limits on who may own a gun",
-        "gun rights general statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-18T21:48:26.011Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "3ae41a2cad4a8ac177de0885abc31d33717b5707888db685e02934ae343d9980",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48696/race/11694/election/1246",
-      "date": "2024",
-      "date_precision": "year",
+      "url": "https://ivoterguide.com/candidate/48696/race/11694/election/797",
+      "date": "2020-11-03",
+      "date_precision": "day",
       "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "Her answer on the same 2024 voter guide questionnaire: she answered yes to teachers carrying guns at school.",
+      "note": "Her answer on the same 2024 voter guide questionnaire: she answered yes to teachers carrying guns at school. Date corrected 2026-12-24 from \"2024\": the questionnaire is for the election of 2020-11-03. Address corrected 2026-12-24 to the race whose saved page holds the answer.",
       "subjects": [
         "teachers carrying guns at school",
         "places where carry is allowed"
@@ -771,6 +750,58 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "38113d60c367480e8d61cc1ded6460eecdafcc8ac5b620a9f9e24302df3e0f57",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48696/race/11694/election/1246",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? none",
+        "note": "Her answer on a 2024 general-election voter guide questionnaire (House District 111): she wrote that no restrictions on gun ownership are needed for public safety.",
+        "subjects": [
+          "limits on who may own a gun",
+          "gun rights general statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-18T21:48:26.011Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "3ae41a2cad4a8ac177de0885abc31d33717b5707888db685e02934ae343d9980",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48696/race/11694/election/1246",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "Her answer on the same 2024 voter guide questionnaire: she answered yes to teachers carrying guns at school.",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-18T21:48:26.011Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/48696/race/11694/election/797; use finding 9415733f8d6d08dc7cb342fb0e22ed19875d648639edbb331446fafff37f1ac4.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -1,28 +1,6 @@
 {
   "politician_id": "e091da26-dbcf-4d12-87c3-4e2e023d00a1",
-  "findings": [
-    {
-      "id": "f1d35d50ed612949fd4a31db32553bd1a2fbca98900de21a4ad296e5b7b6bc34",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/89217/race/34158/election/1495",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Felons convicted of heinous crimes should not (and already are barred from) be able to own a firearm.  Our current system does too much to infringe on law abiding citizens ability to defend themselves and thus I feel that we need to restore the rights of citizens to bear arms to the greatest extent possible.",
-      "note": "His written answer to a voter guide question on what limits on gun ownership are needed; the page is undated (2026 general-election profile). He names only people convicted of serious crimes and says current rules go too far.",
-      "subjects": [
-        "who may own a gun",
-        "general gun rights statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:06:55.243Z",
-        "method": "webfetch"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -48,6 +26,48 @@
       "found": 1,
       "at": "2026-10-30T15:06:55.243Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f1d35d50ed612949fd4a31db32553bd1a2fbca98900de21a4ad296e5b7b6bc34",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/89217/race/34158/election/1495",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Felons convicted of heinous crimes should not (and already are barred from) be able to own a firearm.  Our current system does too much to infringe on law abiding citizens ability to defend themselves and thus I feel that we need to restore the rights of citizens to bear arms to the greatest extent possible.",
+        "note": "His written answer to a voter guide question on what limits on gun ownership are needed; the page is undated (2026 general-election profile). He names only people convicted of serious crimes and says current rules go too far.",
+        "subjects": [
+          "who may own a gun",
+          "general gun rights statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:06:55.243Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

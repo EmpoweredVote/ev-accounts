@@ -999,27 +999,6 @@
       }
     },
     {
-      "id": "169fedeeb29d14a587e63baf7ff280dec175b21bba9aa26497829e3fdf2fa097",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48521/race/30899/election/1457",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? None",
-      "note": "His answer on the 2nd Amendment item of the iVoterGuide candidate questionnaire for the 2026 North Carolina House District 81 race: asked what restrictions on gun ownership are needed, the recorded answer is 'None'. Exact date of the answer is not shown on the page.",
-      "subjects": [
-        "no restrictions on gun ownership needed",
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:00:42.618Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "bdf2e55b94765d900804436be765cf51230cddfef931ee20298d5e1cfe287360",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2025/H206",
@@ -1301,6 +1280,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "169fedeeb29d14a587e63baf7ff280dec175b21bba9aa26497829e3fdf2fa097",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48521/race/30899/election/1457",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? None",
+        "note": "His answer on the 2nd Amendment item of the iVoterGuide candidate questionnaire for the 2026 North Carolina House District 81 race: asked what restrictions on gun ownership are needed, the recorded answer is 'None'. Exact date of the answer is not shown on the page.",
+        "subjects": [
+          "no restrictions on gun ownership needed",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:00:42.618Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

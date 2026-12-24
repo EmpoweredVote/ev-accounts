@@ -1,28 +1,6 @@
 {
   "politician_id": "65aadaef-c855-4fb7-907a-b7adae5d9559",
-  "findings": [
-    {
-      "id": "d504ce995b0811a876fddef65f296d0d98a8bafd799538352f823e741e0bcc6a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/79516/race/24237/election/1357",
-      "date": "2026-05",
-      "date_precision": "month",
-      "passage": "Refugees from countries that are fleeing war and violence that enter our ports of entry. Those who follow legal channels, requiring intense background checks. Legal, high-skilled immigrants and individuals who fill labor needs.",
-      "note": "Voter guide answer, for the May 2026 election, on who should be allowed to immigrate and under what circumstances.",
-      "subjects": [
-        "refugees",
-        "ports of entry"
-      ],
-      "topic_keys": [
-        "border-security"
-      ],
-      "provenance": {
-        "fetched_by": "border-security Stage 5 search of everyone, part 4",
-        "fetched_at": "2026-12-24T06:47:52Z",
-        "method": "curl"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -122,6 +100,48 @@
       "found": 0,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border security",
+        "immigration"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d504ce995b0811a876fddef65f296d0d98a8bafd799538352f823e741e0bcc6a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/79516/race/24237/election/1357",
+        "date": "2026-05",
+        "date_precision": "month",
+        "passage": "Refugees from countries that are fleeing war and violence that enter our ports of entry. Those who follow legal channels, requiring intense background checks. Legal, high-skilled immigrants and individuals who fill labor needs.",
+        "note": "Voter guide answer, for the May 2026 election, on who should be allowed to immigrate and under what circumstances.",
+        "subjects": [
+          "refugees",
+          "ports of entry"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "border-security Stage 5 search of everyone, part 4",
+          "fetched_at": "2026-12-24T06:47:52Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

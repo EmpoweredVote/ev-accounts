@@ -695,28 +695,6 @@
       }
     },
     {
-      "id": "08e4e053b07cba4cb6a1dfc900d7ccbdf9647f0c0193a800c6909b14ae7695be",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "I strongly support the Second Amendment and the constitutional rights of law-abiding citizens to own and responsibly use firearms. We should holding violent criminals accountable, and not put additional burdens on the rights of responsible gun owners.",
-      "note": "Voter-guide answer under '2nd Amendment' to the question on what restrictions on gun ownership are needed. The identical text also appears on her earlier-race profile, so the exact date is uncertain; it is her stated answer on a voter guide.",
-      "subjects": [
-        "Second Amendment",
-        "gun rights",
-        "limits on gun ownership"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:47:15.754Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "ae2882f488d2142ca5f998d21099d19afb90e26b4bc0dca65070d51a10261924",
       "kind": "record",
       "url": "https://legiscan.com/WA/bill/SB5208/2023",
@@ -924,6 +902,49 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "08e4e053b07cba4cb6a1dfc900d7ccbdf9647f0c0193a800c6909b14ae7695be",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/70237/race/34889/election/1502",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "I strongly support the Second Amendment and the constitutional rights of law-abiding citizens to own and responsibly use firearms. We should holding violent criminals accountable, and not put additional burdens on the rights of responsible gun owners.",
+        "note": "Voter-guide answer under '2nd Amendment' to the question on what restrictions on gun ownership are needed. The identical text also appears on her earlier-race profile, so the exact date is uncertain; it is her stated answer on a voter guide.",
+        "subjects": [
+          "Second Amendment",
+          "gun rights",
+          "limits on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:47:15.754Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

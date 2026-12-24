@@ -88,48 +88,6 @@
       }
     },
     {
-      "id": "8ef052a96c20595b9eaf426baa37b1109a5fc9cd9041d1545704208df611e321",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/785/race/6539/election/711",
-      "date": "2019",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification.",
-      "note": "iVoterGuide candidate questionnaire for the 2019 general election; the statement is the survey's, and her recorded answer is 'Agree'.",
-      "subjects": [
-        "voter ID at the polls",
-        "voters with no ID"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector-wave2",
-        "fetched_at": "2026-10-28T16:26:03.104Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "ac18c098f75d261b130ee20406fa5459939eefe5618c386b29d737c250695e0f",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/785/race/6539/election/848",
-      "date": "2021",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification.",
-      "note": "iVoterGuide candidate questionnaire for the 2021 general election; the statement is the survey's, and her recorded answer is 'Agree'.",
-      "subjects": [
-        "voter ID at the polls",
-        "voters with no ID"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector-wave2",
-        "fetched_at": "2026-10-28T16:26:03.104Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "72409f23f702420d5ed806eb8f36b804c4dde1a26549bef4bef535a711f66044",
       "kind": "record",
       "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?221+vot+HV0417+HB0544",
@@ -1860,6 +1818,58 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "8ef052a96c20595b9eaf426baa37b1109a5fc9cd9041d1545704208df611e321",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/785/race/6539/election/711",
+        "date": "2019",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification.",
+        "note": "iVoterGuide candidate questionnaire for the 2019 general election; the statement is the survey's, and her recorded answer is 'Agree'.",
+        "subjects": [
+          "voter ID at the polls",
+          "voters with no ID"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector-wave2",
+          "fetched_at": "2026-10-28T16:26:03.104Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "ac18c098f75d261b130ee20406fa5459939eefe5618c386b29d737c250695e0f",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/785/race/6539/election/848",
+        "date": "2021",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification.",
+        "note": "iVoterGuide candidate questionnaire for the 2021 general election; the statement is the survey's, and her recorded answer is 'Agree'.",
+        "subjects": [
+          "voter ID at the polls",
+          "voters with no ID"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector-wave2",
+          "fetched_at": "2026-10-28T16:26:03.104Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

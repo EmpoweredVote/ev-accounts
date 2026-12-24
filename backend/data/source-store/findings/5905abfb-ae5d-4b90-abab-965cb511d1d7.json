@@ -1031,26 +1031,6 @@
       }
     },
     {
-      "id": "8099b47a7a71b3244af36ea0e8fac1eefacb58746e2bd518e48c1d7b2600614c",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/47226/race/8412/election/763",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "Voter-guide questionnaire entry for his 2020 general-election race (the page says its ratings apply to the 2020 race). Question and his answer are shown together. On the same page the question about what gun restrictions are needed to protect public safety is marked 'Did not answer'.",
-      "subjects": [
-        "teachers carrying guns at school"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T13:59:57.348Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "cb78f9c66609cf52bd06048316fca3abb3068861f83477a6e723c05e9f8d20a4",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2021/H981",
@@ -1247,6 +1227,32 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "8099b47a7a71b3244af36ea0e8fac1eefacb58746e2bd518e48c1d7b2600614c",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/47226/race/8412/election/763",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "Voter-guide questionnaire entry for his 2020 general-election race (the page says its ratings apply to the 2020 race). Question and his answer are shown together. On the same page the question about what gun restrictions are needed to protect public safety is marked 'Did not answer'.",
+        "subjects": [
+          "teachers carrying guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T13:59:57.348Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

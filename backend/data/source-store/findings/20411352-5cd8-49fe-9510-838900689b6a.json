@@ -370,27 +370,6 @@
       }
     },
     {
-      "id": "22553672e4878113211bba48635b59bb80239dae06fad70ecb85f911f89f63a6",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/54765/race/3418/election/803",
-      "date": "2020-11-03",
-      "date_precision": "year",
-      "passage": "More restrictive gun control is needed to protect public safety. Answer: Strongly Disagree",
-      "note": "His answer to a published voter-guide questionnaire for his first Assembly race (2020 general election, District 41). The page shows the question and his answer only.",
-      "subjects": [
-        "gun restrictions to protect public safety",
-        "Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.175Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "e93385067859870f9cbaf223e223c1a7589c355586b236090d419f851a2879ff",
       "kind": "record",
       "url": "https://docs.legis.wisconsin.gov/2021/proposals/ab669",
@@ -616,6 +595,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "22553672e4878113211bba48635b59bb80239dae06fad70ecb85f911f89f63a6",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/54765/race/3418/election/803",
+        "date": "2020-11-03",
+        "date_precision": "year",
+        "passage": "More restrictive gun control is needed to protect public safety. Answer: Strongly Disagree",
+        "note": "His answer to a published voter-guide questionnaire for his first Assembly race (2020 general election, District 41). The page shows the question and his answer only.",
+        "subjects": [
+          "gun restrictions to protect public safety",
+          "Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.175Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

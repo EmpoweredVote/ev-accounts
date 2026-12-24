@@ -1201,28 +1201,6 @@
       }
     },
     {
-      "id": "94c61d1da169a1b08be916c786ea8eeb943f1e8a8e5d4d0f01af05821fb545e5",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/48520/race/8427/election/763",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "I think we have plenty of Gun laws in place, we just need to enforce the ones that we have.",
-      "note": "His 2020 voter-guide answer on what restrictions on gun ownership are needed; on the same page he answered Yes to whether teachers should be allowed to carry guns at school.",
-      "subjects": [
-        "limits on gun ownership",
-        "enforce existing gun laws",
-        "guns at school"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T14:00:45.411Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "e09631c95dffbe56ea97194dfb7054d7386f60d802f8e617936100160b5ab324",
       "kind": "own-words",
       "url": "https://jeffmcneely.com/bills/",
@@ -1503,6 +1481,34 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "94c61d1da169a1b08be916c786ea8eeb943f1e8a8e5d4d0f01af05821fb545e5",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/48520/race/8427/election/763",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "I think we have plenty of Gun laws in place, we just need to enforce the ones that we have.",
+        "note": "His 2020 voter-guide answer on what restrictions on gun ownership are needed; on the same page he answered Yes to whether teachers should be allowed to carry guns at school.",
+        "subjects": [
+          "limits on gun ownership",
+          "enforce existing gun laws",
+          "guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T14:00:45.411Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

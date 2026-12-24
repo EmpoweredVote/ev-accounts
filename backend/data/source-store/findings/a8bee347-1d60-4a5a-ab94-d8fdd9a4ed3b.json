@@ -272,28 +272,6 @@
       }
     },
     {
-      "id": "17232fdf825020f568c8428c09c33f3ea7edda2361ebacb01af92cf030eae314",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/78016/race/4488/election/1170",
-      "date": "2024-08-20",
-      "date_precision": "year",
-      "passage": "Very few. Convicted felons lose their civil rights until they are restored, and gun ownership is one of those rights they lose. Other than that, we need to safeguard the liberty afforded by the Second Amendment to every law-abiding citizen.",
-      "note": "Answer on a voter-guide questionnaire to what restrictions on gun ownership are needed. Date is the 2024 primary; exact answer date not shown.",
-      "subjects": [
-        "restrictions on who may own a gun",
-        "Second Amendment",
-        "gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-15T02:15:12.885Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "5f10593a67c3d93cfc5c55f70142b15194f8fbe6284c58ba44f8668cd2e85c8a",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/78016/race/4488/election/1170",
@@ -381,6 +359,34 @@
       "found": 4,
       "at": "2026-11-15T02:15:12.885Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "17232fdf825020f568c8428c09c33f3ea7edda2361ebacb01af92cf030eae314",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/78016/race/4488/election/1170",
+        "date": "2024-08-20",
+        "date_precision": "year",
+        "passage": "Very few. Convicted felons lose their civil rights until they are restored, and gun ownership is one of those rights they lose. Other than that, we need to safeguard the liberty afforded by the Second Amendment to every law-abiding citizen.",
+        "note": "Answer on a voter-guide questionnaire to what restrictions on gun ownership are needed. Date is the 2024 primary; exact answer date not shown.",
+        "subjects": [
+          "restrictions on who may own a gun",
+          "Second Amendment",
+          "gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-15T02:15:12.885Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

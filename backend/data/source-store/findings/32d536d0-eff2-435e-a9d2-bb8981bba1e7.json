@@ -224,48 +224,6 @@
       }
     },
     {
-      "id": "b8c1f2d5e3e0a5abd3c1cc714173f05d57323da40765748795de5d08083e3cdf",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/80526/race/12068/election/1245",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "Restrict the reach and power of the ATF.",
-      "note": "Answer in his 2024 candidate questionnaire to the question 'What restrictions on gun ownership are needed to protect public safety?'",
-      "subjects": [
-        "limit federal agency gun rules (ATF)",
-        "restrictions on gun ownership"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T21:23:45.953Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "2cd2baa999c08b5b1f04b77df8768d8052e0bf8c2e157e524b1dce6511c20e36",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/80526/race/12068/election/1245",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "Yes. Open to exceptions.",
-      "note": "Answer in his 2024 candidate questionnaire to 'Should teachers be allowed to carry guns at school?'; the two sentences ran together on the page as 'YesOpen to exceptions.'",
-      "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T21:23:45.953Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "ef76710a923399f27e2cfde3c8145f5f884070643c4f9529fc693fd8e47a14f5",
       "kind": "record",
       "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
@@ -460,6 +418,58 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "b8c1f2d5e3e0a5abd3c1cc714173f05d57323da40765748795de5d08083e3cdf",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/80526/race/12068/election/1245",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Restrict the reach and power of the ATF.",
+        "note": "Answer in his 2024 candidate questionnaire to the question 'What restrictions on gun ownership are needed to protect public safety?'",
+        "subjects": [
+          "limit federal agency gun rules (ATF)",
+          "restrictions on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T21:23:45.953Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "2cd2baa999c08b5b1f04b77df8768d8052e0bf8c2e157e524b1dce6511c20e36",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/80526/race/12068/election/1245",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "Yes. Open to exceptions.",
+        "note": "Answer in his 2024 candidate questionnaire to 'Should teachers be allowed to carry guns at school?'; the two sentences ran together on the page as 'YesOpen to exceptions.'",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T21:23:45.953Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

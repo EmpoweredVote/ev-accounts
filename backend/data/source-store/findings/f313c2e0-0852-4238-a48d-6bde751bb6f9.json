@@ -2,28 +2,6 @@
   "politician_id": "f313c2e0-0852-4238-a48d-6bde751bb6f9",
   "findings": [
     {
-      "id": "71b945a5acc811f07bab335e7754bf5a5ab217f60cf8601f191ccf6fd1ef5abc",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/61651/race/31132/election/1461",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "People should be able to vote without photo identification.",
-      "note": "iVoterGuide 2026 candidate questionnaire for Gary M. Boswell, State Senator District 8. Under the heading ELECTIONS AND VOTING the statement is \"People should be able to vote without photo identification.\" and his ticked answer is \"Strongly Disagree\". Page is undated; it is for the 2026-11-03 general election.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID",
-        "candidate questionnaire answer"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:44:41.407Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "5dc5ff336a639ab5900ef167d3b3a549505deb4cea313cfb82eccf4bc309e626",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/24RS/sb80/vote_history.pdf",
@@ -719,6 +697,34 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "71b945a5acc811f07bab335e7754bf5a5ab217f60cf8601f191ccf6fd1ef5abc",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/61651/race/31132/election/1461",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "People should be able to vote without photo identification.",
+        "note": "iVoterGuide 2026 candidate questionnaire for Gary M. Boswell, State Senator District 8. Under the heading ELECTIONS AND VOTING the statement is \"People should be able to vote without photo identification.\" and his ticked answer is \"Strongly Disagree\". Page is undated; it is for the 2026-11-03 general election.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID",
+          "candidate questionnaire answer"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:44:41.407Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

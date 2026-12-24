@@ -636,27 +636,6 @@
       }
     },
     {
-      "id": "0a53902a7660d0b4b422df42bb05d58819e9f2c8b9b8a5d4faaf7c6c991598a0",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60848/race/8428/election/1206",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "The US Constitution gives each citizen the right to protect ourselves, our families, and our property. The second amendment is the visible symbol of our freedom and one of the protections against tyranny. As a gun owner with a concealed carry permit, I will always fight to defend the second amendment.",
-      "note": "His answer to a voter-guide question on what restrictions on gun ownership are needed for public safety. The page shows no date; it is his candidate profile for House District 78.",
-      "subjects": [
-        "Second Amendment",
-        "gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:02:28.830Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "bdf2e55b94765d900804436be765cf51230cddfef931ee20298d5e1cfe287360",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2025/H206",
@@ -804,6 +783,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "0a53902a7660d0b4b422df42bb05d58819e9f2c8b9b8a5d4faaf7c6c991598a0",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60848/race/8428/election/1206",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "The US Constitution gives each citizen the right to protect ourselves, our families, and our property. The second amendment is the visible symbol of our freedom and one of the protections against tyranny. As a gun owner with a concealed carry permit, I will always fight to defend the second amendment.",
+        "note": "His answer to a voter-guide question on what restrictions on gun ownership are needed for public safety. The page shows no date; it is his candidate profile for House District 78.",
+        "subjects": [
+          "Second Amendment",
+          "gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:02:28.830Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

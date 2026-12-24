@@ -609,47 +609,6 @@
       }
     },
     {
-      "id": "91c732de2fce72f8f85e7785412050d38c771668596373dfc051e9a0e71ac808",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
-      "date": "2021",
-      "date_precision": "year",
-      "passage": "I am in favor of construction of a wall and other necessary infrastructure on our border that gives complete control over entering and exiting the United States.",
-      "note": "Answer in a 2021 candidate questionnaire (U.S. House special primary) supporting a border wall and other border infrastructure. Does not address asylum terms directly.",
-      "subjects": [
-        "border wall"
-      ],
-      "topic_keys": [
-        "border-security"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T19:33:47.043Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "3b636b97030942e4b816e204c40f7783224df2d416f9510811a7c047a90ad94a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
-      "date": "2021",
-      "date_precision": "year",
-      "passage": "I want to restore President Trump’s policies and secure the border.",
-      "note": "Same 2021 questionnaire: says he wants to restore the former president's border policies and secure the border; no asylum detail.",
-      "subjects": [
-        "restoring prior border policies",
-        "border security"
-      ],
-      "topic_keys": [
-        "border-security"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-12-22T19:33:47.043Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "9720767bc7c995694543c6cf0010ee5ab808214c2444a3a31295c567c629e855",
       "kind": "record",
       "url": "https://www.legislature.ohio.gov/legislation/135/hcr12",
@@ -907,6 +866,72 @@
       "found": 3,
       "at": "2026-12-22T19:33:47.043Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border security",
+        "immigration"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "91c732de2fce72f8f85e7785412050d38c771668596373dfc051e9a0e71ac808",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+        "date": "2021",
+        "date_precision": "year",
+        "passage": "I am in favor of construction of a wall and other necessary infrastructure on our border that gives complete control over entering and exiting the United States.",
+        "note": "Answer in a 2021 candidate questionnaire (U.S. House special primary) supporting a border wall and other border infrastructure. Does not address asylum terms directly.",
+        "subjects": [
+          "border wall"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-22T19:33:47.043Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "3b636b97030942e4b816e204c40f7783224df2d416f9510811a7c047a90ad94a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52139/race/12877/election/836",
+        "date": "2021",
+        "date_precision": "year",
+        "passage": "I want to restore President Trump’s policies and secure the border.",
+        "note": "Same 2021 questionnaire: says he wants to restore the former president's border policies and secure the border; no asylum detail.",
+        "subjects": [
+          "restoring prior border policies",
+          "border security"
+        ],
+        "topic_keys": [
+          "border-security"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-12-22T19:33:47.043Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }
