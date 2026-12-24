@@ -1,6 +1,27 @@
 {
   "politician_id": "ddb4ff9a-d17a-4db7-9d70-b326aaf72e05",
-  "findings": [],
+  "findings": [
+    {
+      "id": "70928fc90f25d8d74599c552c9ce4c9612106fa54ae5b44982a638f80b1f81ce",
+      "kind": "own-words",
+      "url": "https://progressivemass.com/hong-net-2024",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "3. Right to Learn. Right-wing efforts to ban books from school or public libraries disproportionately target books about LGBTQ people and communities of color. Would you support legislation to prevent book removal due to personal or political views in public and school libraries, require public libraries to adopt the American Library Association’s Library Bill of Rights, and protect librarians from retaliation? YES.",
+      "note": "Marked answer in a group's questionnaire for candidates, as a candidate for the state house.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T07:29:16Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

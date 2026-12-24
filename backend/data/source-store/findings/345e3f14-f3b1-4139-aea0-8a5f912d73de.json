@@ -1,6 +1,47 @@
 {
   "politician_id": "345e3f14-f3b1-4139-aea0-8a5f912d73de",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6d7a90c61855b67ff1e969737c366c4146872336e4f3a5b9fea83c8ba11bb90f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Aaron_Kinsey#Campaign_themes",
+      "date": "2022-02-04",
+      "date_precision": "day",
+      "passage": "Additionally, I will ensure that our textbooks and our library books do not contain content that sexualizes our children and reached outside the bounds of parental rights.",
+      "note": "Written answer to a candidate survey, on what the candidate is passionate about, for the Texas State Board of Education. The page says the answers were sent in on February 4, 2022.",
+      "subjects": [
+        "banning books with certain content"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T12:17:30Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b414536d20d4ead097d7daa8afdb35786b6af857ad7e7876088dac9dc8717c06",
+      "kind": "own-words",
+      "url": "https://amarillopioneer.com/2024-general-election-guide/kinsey",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "If elected, what will be your top three priorities in office? 1. No Woke Curriculum and Parental Rights. 2. Library Book Oversight. 3. End Participation in ESG Initiatives.",
+      "note": "Answer in a news site's election guide, as a member of the State Board of Education.",
+      "subjects": [
+        "library books"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T12:17:25Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

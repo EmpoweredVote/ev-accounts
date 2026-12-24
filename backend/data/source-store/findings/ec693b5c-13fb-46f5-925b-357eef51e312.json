@@ -1,6 +1,27 @@
 {
   "politician_id": "ec693b5c-13fb-46f5-925b-357eef51e312",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4e7378c454d4cd6c916a0e9881d9cb211adf2afa17a2a70c616648165d52e899",
+      "kind": "own-words",
+      "url": "https://www.inquirer.com/politics/election/rue-landau-philly-city-council-primary-election-20230517.html",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "passage": "We’re now in scary times where we’re watching laws get rolled back, we’re watching books get banned, we’re watching places from Florida to our own Bucks County passing ‘don’t say gay’ laws,” Landau said.",
+      "note": "Newspaper interview after winning a primary for city council.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-23T22:57:52Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

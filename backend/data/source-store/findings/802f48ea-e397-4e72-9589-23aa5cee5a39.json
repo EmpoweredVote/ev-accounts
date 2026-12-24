@@ -1,6 +1,27 @@
 {
   "politician_id": "802f48ea-e397-4e72-9589-23aa5cee5a39",
-  "findings": [],
+  "findings": [
+    {
+      "id": "21d3b28dbceecc45af825d596d3165533dd8b14235c7b6bbbc80b3013be179e1",
+      "kind": "own-words",
+      "url": "https://docs.google.com/document/d/1vLpRM9UTidifUL32vPhPDchjm2GyS--Y2W1sCH_oDU4/export?format=pdf",
+      "date": "2023-10-24",
+      "date_precision": "day",
+      "passage": "1. Do you believe in the right to read, for all people, and would you defend that right against attempts to remove books from libraries in Worcester? I fully believe in the right to read for all, and will defend against attempts to remove or ban books from Worcester libraries and WPS. In this moment and during these times, it is increasingly imperative that books are not censored in order for complete and for educational historical purposes and applications. As an elected official in the city I will always stand with supporting quest for information, knowledge, and context.",
+      "note": "Written answer to a questionnaire on libraries, as a city council member. WPS is the Worcester Public Schools. The document says its answers are up to date as of October 24, 2023.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T07:24:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

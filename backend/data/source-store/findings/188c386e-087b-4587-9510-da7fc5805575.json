@@ -1586,6 +1586,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cadcdadc7290422201d07bc8bc5c7378f815c82ead2ac1cdf5f4e3a66adcd74c",
+      "kind": "record",
+      "url": "https://www.azleg.gov/legtext/55leg/2r/laws/0205.htm",
+      "date": "2022-04-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Arizona House Bill 2439 (2022), School library; review; policy: House, final passage (31 to 26); also a sponsor",
+      "note": "As a state representative. The law, read from our copy: school districts must let parents see the list of library books and what their own child borrowed, and must put new library books up for public review. It does not say when a book must be kept or removed.",
+      "subjects": [
+        "parents may see library lists"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2022-12-25T09:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

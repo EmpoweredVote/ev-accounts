@@ -1,6 +1,71 @@
 {
   "politician_id": "86ceb1d5-b225-4a1b-9eb0-bb708532eea8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "530fbe62d08ec2fbd7ce96db2821076356b668aba829a7b17639e6bcfd8f8073",
+      "kind": "own-words",
+      "url": "https://californiainsider.com/california-news/politics/legislature-policy/huntington-beach-reaffirms-constitutional-rights-after-feud-among-election-rivals-5664290",
+      "date": "2024-03-19",
+      "date_precision": "day",
+      "passage": "“This is normalizing adults bathing nude with children. This is a pedophile’s dream,” Mr. Williams said during the meeting.",
+      "note": "A resident speaking at a city council meeting, before being elected, on a picture book in the children's section of the city library.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T12:50:26Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "517e46c850a41f3ea5c98f378672a1db91b2bc9b424a79667d2e71d09a1e8ea1",
+      "kind": "record",
+      "url": "https://californiainsider.com/california-news/politics/legislature-policy/huntington-beach-reaffirms-constitutional-rights-after-feud-among-election-rivals-5664290",
+      "date": "2024-03-19",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Asked the Huntington Beach City Council in March 2024, as a resident, to remove a picture book from the children's section of the city library",
+      "local_record": true,
+      "note": "The same meeting. The page says: Mr. Williams asked the council to remove the book from the library’s children’s section",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T12:50:26Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "23a7e0e87731a42dd0c3e6b809c849493eb31c2825fe093dfb7fcc11718f0c5f",
+      "kind": "record",
+      "url": "https://www.cbsnews.com/losangeles/news/huntington-beach-councilmans-election-signs-with-word-porn-outrages-parents/",
+      "date": "2025-04-22",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Paid for campaign signs against Huntington Beach Measures A and B of 2025, on the city library; the signs say \"Protect our kids from porn\"",
+      "local_record": true,
+      "note": "As a city council member, on two ballot measures on the city library. The page says Measure A would end the city's review board for library books. The page says: Councilman Chad Williams paid for signs against Measures A and B, calling on parents to \"Protect our kids from porn.\"",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T12:50:28Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

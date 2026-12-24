@@ -1,6 +1,27 @@
 {
   "politician_id": "4c8274a3-0905-480d-acfd-6ceec0179e9f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "21bade873b6fc66882b47d123106870eec6b8f5986a6da3a7f19a7fe7e986fe2",
+      "kind": "own-words",
+      "url": "https://blairtoday.com/interview/lisa-schonhoff-a-conservative-voice-for-nebraskas-state-board-of-education/",
+      "date": "2024-09-24",
+      "date_precision": "day",
+      "passage": "I am anti-book banning. I am pro making sure that we have age-appropriate materials in our classrooms.",
+      "note": "Interview as a candidate for the State Board of Education. The page prints the date September 24, 2024.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T10:36:49Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "5c606d45-84fd-5d61-a5fb-4d49f577d17d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c6a633c6c87b979141caf93968a5ed4509705143b1ebaf3f4b2ed08db0fec928",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/749191-felipe-sousa-lazaballet-will-launch-hd-42-campaign-in-orlando-tuesday",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I believe that instead of banning books, they should be making sure that our environment is protected and our infrastructure is resilient against these storms.",
+      "note": "Interview as a candidate for the state house, on state leaders.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T12:17:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

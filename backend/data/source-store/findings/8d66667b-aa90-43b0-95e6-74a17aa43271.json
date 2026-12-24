@@ -148,6 +148,32 @@
           "sha256": "9b9e7315ec04b60717009c75f00234dd44dfa9f557772795de352030747f1115"
         }
       }
+    },
+    {
+      "id": "2b30510facd1f13a7464814540e186f303d123f59e048dc1a2f85b11cf56388d",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/LawMakerWeb/summary.asp?ID=280085256",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-123-2023",
+      "act": "nay",
+      "motion": "House, on accepting the report that the bill ought not to pass (77 to 65)",
+      "against_bill": true,
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "As a state representative. A No here was a vote to keep the bill alive.",
+      "subjects": [
+        "removes a legal defence for schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-12-24T11:56:20Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
