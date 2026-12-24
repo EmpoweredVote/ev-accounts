@@ -35,7 +35,7 @@ export type ReReason = 'gate-high' | 'below-threshold';
 /** What a refresh rewrites: the context row's reasoning, its sources, or its evidence snippets. */
 export type RefreshField = 'reasoning' | 'sources' | 'evidence';
 /** Why a row whose content differs is still left unchanged. */
-export type KeepReason = 'summary-written' | 'pending-review';
+export type KeepReason = 'summary-written' | 'pending-review' | 'text-only';
 export type Decision =
   | { action: 'auto-push' }
   | { action: 'unchanged'; reasons?: KeepReason[] }
@@ -82,6 +82,12 @@ export interface PolicyInput {
    * row: nothing to refresh, and a refresh never creates one.
    */
   storedContext?: StoredContextState | null;
+  /**
+   * The run rewords stored reasoning and nothing else (`--text-only`): only a refresh whose one change is the
+   * reasoning is written. A page that fails to load during the run would otherwise drop its source and snippets from
+   * the stored row, or queue the seat as below-threshold (2020-election, 2026-12-23: 18 of 407 rows in one dry run).
+   */
+  textOnly?: boolean;
 }
 
 export interface StoredContextState {
@@ -123,6 +129,13 @@ const supportedOnlyByHumanSaved = (i: PolicyInput): boolean =>
   && i.verifiedSourceCount + (i.humanSavedSourceCount ?? 0) >= i.threshold;
 
 export function decidePublish(i: PolicyInput): Decision {
+  const d = decideWrite(i);
+  if (!i.textOnly || d.action === 'unchanged') return d;
+  const reasoningOnly = d.action === 'refresh' && d.changed.every((c) => c === 'reasoning');
+  return reasoningOnly ? d : { action: 'unchanged', reasons: ['text-only'] };
+}
+
+function decideWrite(i: PolicyInput): Decision {
   // C43/D3: checked first and unconditionally. A scope finding means the OFFICE does not hold this
   // question — not that the evidence is bad — so it is never folded into the generic gate-high
   // re-research bucket (which invites re-queuing the same pair) and never blocked on the politician

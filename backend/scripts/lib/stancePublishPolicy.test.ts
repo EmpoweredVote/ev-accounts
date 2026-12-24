@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { decidePublish, type PolicyInput } from './stancePublishPolicy.js';
-import { planRefresh } from './stanceRefresh.js';
+import { planRefresh, textOnlyPlan } from './stanceRefresh.js';
 import type { GateFinding } from './stanceGate.js';
 
 const f = (check_id: GateFinding['check_id'], severity: GateFinding['severity']): GateFinding =>
@@ -210,6 +210,16 @@ describe('decidePublish — refresh of an unchanged value', () => {
     expect(decidePublish({ ...same, storedContext: stored({ summaryWritten: true }) }))
       .toEqual({ action: 'unchanged', reasons: ['summary-written'] });
   });
+  it('🔴 --text-only writes a reasoning-only refresh, and leaves every other row alone (a page that failed to load)', () => {
+    const t: PolicyInput = { ...same, textOnly: true };
+    const alone = { action: 'unchanged', reasons: ['text-only'] };
+    expect(decidePublish({ ...t, storedContext: stored() })).toEqual({ action: 'refresh', changed: ['reasoning'], reasons: [] });
+    expect(decidePublish({ ...t, storedContext: stored({ changed: ['reasoning', 'evidence'] }) })).toEqual(alone);
+    expect(decidePublish({ ...t, storedContext: stored({ changed: ['sources'] }) })).toEqual(alone);
+    expect(decidePublish({ ...t, verifiedSourceCount: 0, storedContext: stored() })).toEqual(alone); // below-threshold would be queued
+    expect(decidePublish({ ...t, proposedValue: 3, storedContext: stored() })).toEqual(alone); // value-change would be queued
+    expect(decidePublish({ ...t, storedContext: stored({ summaryWritten: true }) })).toEqual({ action: 'unchanged', reasons: ['summary-written'] });
+  });
   it('a pair with a pending review row is left to the person deciding it', () => {
     expect(decidePublish({ ...same, storedContext: stored({ pendingReview: true }) }))
       .toEqual({ action: 'unchanged', reasons: ['pending-review'] });
@@ -243,6 +253,32 @@ describe('decidePublish — refresh of an unchanged value', () => {
       .toEqual({ action: 'unchanged' });
     expect(decidePublish({ ...blank, storedContext: stored({ summaryWritten: true }) }))
       .toEqual({ action: 'unchanged', reasons: ['summary-written'] });
+  });
+});
+
+describe('textOnlyPlan — --text-only keeps the stored sources and evidence', () => {
+  const ev = (source_url: string, snippet: string) => ({ id: source_url, source_url, snippet_index: 0, snippet, batch_id: 'w2' });
+  const stored = { reasoning: 'He said "it was fair", which meets the clause.', sources: ['https://a.gov/1', 'https://b.gov/2'],
+    summary_sha256: null, evidence: [ev('https://a.gov/1', 'it was fair'), ev('https://b.gov/2', 'more')] };
+  // b.gov did not load this time, so the batch offers one source fewer.
+  const proposed = (reasoning: string) => ({ reasoning, sources: ['https://a.gov/1'], evidence: [ev('https://a.gov/1', 'it was fair')] });
+  const LADDER = ['Joe Biden won, and the election was fair.'];
+
+  it('🔴 a page that failed to load costs no source and no snippet; ladder wording may be added', () => {
+    const p = planRefresh(stored, proposed('Lee said “it was fair.” That matches "Joe Biden won, and the election was fair."'));
+    expect(p.changed).toEqual(['reasoning', 'sources', 'evidence']);
+    expect(p.remove).toHaveLength(1);
+    expect(textOnlyPlan(p, LADDER)).toMatchObject({ changed: ['reasoning'], sources: stored.sources, add: [], change: [], remove: [] });
+  });
+  it('🔴 a quotation changed, added or dropped → the plan is not touched, so the row is left alone', () => {
+    for (const r of ['Lee said "it was unfair".', 'Lee said "it was fair" and "more".', 'Lee called it fair.']) {
+      const p = planRefresh(stored, proposed(r));
+      expect(textOnlyPlan(p, LADDER)).toBe(p);
+    }
+  });
+  it('nothing reworded → nothing to write', () => {
+    const p = planRefresh(stored, proposed(stored.reasoning));
+    expect(textOnlyPlan(p, LADDER)).toBe(p);
   });
 });
 
