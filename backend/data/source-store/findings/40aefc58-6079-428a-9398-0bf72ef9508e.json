@@ -25,6 +25,35 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
+      "date": "2025-05-18",
+      "date_precision": "day",
+      "instrument_id": "AK-SJR-19-2025",
+      "act": "yea",
+      "motion": "House (H) PASSED Y38 N2 #1302",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "subjects": [
+        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
+          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
+        }
+      }
     }
   ],
   "searches": [

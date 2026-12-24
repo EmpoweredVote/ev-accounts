@@ -707,6 +707,168 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6363123f0cb3d547cce552428cfcd45bb78b386f6ecaf7d2cc5453f75c1af219",
+      "kind": "record",
+      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=85R&Bill=SCR26",
+      "date": "2017-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SCR-26-2017",
+      "act": "yea",
+      "motion": "Adopted RV#1769",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TX House, Adopted RV#1769, 2017-05-24: yea (tally 141–4); census gate: near-unanimous.",
+      "subjects": [
+        "urges federal officials to review and possibly revise, delegate or eliminate rules on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SCR-26-2017.enrolled.txt",
+          "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
+        }
+      }
+    },
+    {
+      "id": "90b4ac83a048a7054cd9cc30756abc3ef1a65db10a5959e74459ad8db6bf22d8",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB367",
+      "date": "2021-05-24",
+      "date_precision": "day",
+      "instrument_id": "TX-SB-367-2021",
+      "act": "yea",
+      "motion": "Read 3rd time RV#1398",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX House, Read 3rd time RV#1398, 2021-05-24: yea (tally 92–51); census gate: none.",
+      "subjects": [
+        "Makes drilling permit applicants in large counties disclose a past well blowout at an adjacent site"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SB-367-2021.engrossed.txt",
+          "sha256": "dc07d141ea8eb295f5eb86f6fe5802e3643dc42602412d63b7be96abbd1ea66c"
+        }
+      }
+    },
+    {
+      "id": "12d76d2152f7ea969fd1a47dca05ce2b4d6144b4244697a5e03596c5713e8450",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=86R&Bill=HB2920",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2920-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-2920-2019 (LegiScan sponsor list): Relating to the requirement of a public hearing on certain applications for a permit to drill an oil or gas well..",
+      "subjects": [
+        "bars new well permits within 1,500 feet of schools and child-care facilities unless a public hearing is held and comments considered"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:47:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-HB-2920-2019.introduced.txt",
+          "sha256": "a48d0347a41a0b1419da3ad712126b6ad16fdb9b082f0b5d9257f7b811df09c5"
+        }
+      }
+    },
+    {
+      "id": "104efab98dc412b83a16ef108aa2ee630ec1443732d44e3090dc0ce25c13e543",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=HB2814",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-2814-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-2814-2021 (LegiScan sponsor list): Relating to the requirement of a public hearing on certain applications for a permit to drill an oil or gas well..",
+      "subjects": [
+        "Requires a public hearing before permitting a new well within 1,500 feet of a school or child-care facility"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:47:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-HB-2814-2021.introduced.txt",
+          "sha256": "614a7d7118017d0fae8a1cbfddace456d10a2cd193374b9caf27b5fe7f8933e4"
+        }
+      }
+    },
+    {
+      "id": "bb1031a80c908abbcc3fcc365e8d62e153cd6c06b01807a21852bc8a12e63437",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB1194",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1194-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-1194-2023 (LegiScan sponsor list): Relating to the requirement of a public hearing on certain applications for a permit to drill an oil or gas well..",
+      "subjects": [
+        "Bars approval of new wells within 1,500 feet of schools and child-care facilities unless a public hearing is held and comments are considered"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-HB-1194-2023.introduced.txt",
+          "sha256": "bb55778ccb27e4bcc807313c725569a75feb6ccf767ccf79947f509bdc6665f8"
+        }
+      }
+    },
+    {
+      "id": "0c6d30af8fe0dc722ed9d831c616f802ba62910bb5b0443d832f370598701c82",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB1230",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TX-HB-1230-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TX-HB-1230-2025 (LegiScan sponsor list): Relating to the requirement of a public hearing on certain applications for a permit to drill an oil or gas well..",
+      "subjects": [
+        "Bars approval of new wells within 1,500 feet of schools and child-care facilities unless a public hearing is held and comments are considered"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:45:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-HB-1230-2025.introduced.txt",
+          "sha256": "cee710616e4c0808c8cef884f665dbc52dc745590bd69a0ade5a42b51235e625"
+        }
+      }
     }
   ],
   "searches": [

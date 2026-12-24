@@ -3777,6 +3777,92 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "22203e91f61d6db5c80e87e8ef5d5ed1f02c8fc79fe3cb433a37a9f9d519d7d9",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HJR1009&ga=112",
+      "date": "2022-03-28",
+      "date_precision": "day",
+      "instrument_id": "TN-HJR-1009-2021",
+      "act": "yea",
+      "motion": "FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "TN House, FLOOR VOTE: CONSENT CALENDAR PASSAGE ON THIRD CONSIDERATION, 2022-03-28: yea (tally 87–0); census gate: near-unanimous.",
+      "subjects": [
+        "Commends policies that increase domestic oil and natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HJR-1009-2021.openstates.txt",
+          "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
+        }
+      }
+    },
+    {
+      "id": "27f44208f76c36bb4cf664673cfd16a189387bea6287b8f93da3a9c3bc859cd3",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2070&ga=114",
+      "date": "2026-03-12",
+      "date_precision": "day",
+      "instrument_id": "TN-HB-2070-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2026-03-12: yea (tally 69–18); census gate: none.",
+      "subjects": [
+        "shields companies from most lawsuits and liability over emissions from producing and using coal, oil and gas",
+        "declares a right to engage in fossil fuel activities, including exploration and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HB-2070-2025.openstates.txt",
+          "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
+        }
+      }
+    },
+    {
+      "id": "67c4ef5a93a4d7c0f9b13ab36fd1bf8049bfd521e3d5941ba57a620bf449975d",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2070&ga=114",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-2070-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TN-HB-2070-2025 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 4; Title 60 and Title 68, relative to the \"Tennessee Energy Freedom Act.\".",
+      "subjects": [
+        "shields companies from most lawsuits and liability over emissions from producing and using coal, oil and gas",
+        "declares a right to engage in fossil fuel activities, including exploration and production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:56:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TN-HB-2070-2025.openstates.txt",
+          "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
+        }
+      }
     }
   ],
   "searches": [

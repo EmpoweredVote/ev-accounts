@@ -406,6 +406,32 @@
           "sha256": "071e0dc9fbd31662e8138410220fd02edbf7ab1ebeea332b29e0a4b6d2408a56"
         }
       }
+    },
+    {
+      "id": "01e3cb0d21836123b441eb34396b18aa1d1c805307481004c4efaf029d03a068",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=175",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-175-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-175-2023 (LegiScan sponsor list): Providing for public health protections related to hydraulic fracturing infrastructure; imposing duties on Department of Health and Department of Environmental Protection; and establishing the Oil and Natural Gas Public Health Registry Fund..",
+      "subjects": [
+        "requires baseline community health research before new fracking infrastructure is permitted"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:48:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-175-2023.introduced.txt",
+          "sha256": "1d06a7f40be3523b8cbfc0b8b719d8812f8c8c65698675e640bcd5c127c9b3a0"
+        }
+      }
     }
   ],
   "searches": [

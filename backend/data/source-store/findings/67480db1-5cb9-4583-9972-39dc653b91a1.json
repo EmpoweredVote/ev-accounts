@@ -228,6 +228,33 @@
           "sha256": "2e5fad1f0b885ed578e934eab853a8d0ffe4e1d7229a016c0aa3feb10b5cc709"
         }
       }
+    },
+    {
+      "id": "609e7d048a04183ee56d7c1a2c86892722b4f5ce39e23cb064dd83f5a7fc6b77",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=170",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-170-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-170-2023 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Raises the setback for unconventional gas wells from buildings and water wells to 2,500 feet",
+        "Raises the setback for unconventional wells from wetlands to 2,500 feet"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:47:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-170-2023.introduced.txt",
+          "sha256": "978c2eb7112732e99c377753e3d50fb66c716230daf3539b0045d18385d05d23"
+        }
+      }
     }
   ],
   "searches": [
