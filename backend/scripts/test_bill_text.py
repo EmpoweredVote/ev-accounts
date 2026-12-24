@@ -224,6 +224,7 @@ class T(unittest.TestCase):
         self.assertEqual(last('HB9_SD1_', 'HB9_HD2_', 'HB9_'), 'HB9_SD1_.PDF')   # a House bill's Senate draft comes after its House drafts
         self.assertEqual(last('SB9_SD2_', 'SB9_HD1_', 'SB9_'), 'SB9_HD1_.PDF')   # and the other way round
         self.assertEqual(last('SB9_SD1_SFA10_', 'SB9_HD1_PROPOSED_', 'SB9_SD1_', 'SB9_'), 'SB9_SD1_.PDF')   # a floor amendment or a proposal is not a version
+        self.assertEqual([bt.wanted(t('HB9_HD1_', 'HB9_'), v)['type'] for v in ('introduced', None)], ['Introduced', 'HD1'])   # a later draft is not saved as "Introduced"
         with self.assertRaisesRegex(bt.Stop, 'as filed is not listed'): bt.wanted(t('HB648_HD1_'), 'introduced')
 
     def test_a_hawaii_stamp_that_does_not_scan_needs_its_listed_address(self):

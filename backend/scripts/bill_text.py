@@ -560,7 +560,7 @@ def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky and Colorado list them beside the bill's versions, last
     if texts and all(HI_NAME.search(t['state_link']) for t in texts):
-        texts = sorted(texts, key=hawaii_order)
+        texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
         if (version or '').lower() == 'introduced':
             if hawaii_order(texts[0]) != (0, 0): raise Stop('the text as filed is not listed, only later drafts; nothing recorded')
             return texts[0]
