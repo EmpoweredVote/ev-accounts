@@ -2517,6 +2517,26 @@
           "sha256": "ff33c0b45c8b293869549fd8d14e023e1cc9f240c5cc844e2e355d92395cd8eb"
         }
       }
+    },
+    {
+      "id": "948a5d9edc7ed954b8315b59db6db2e75e9fd91480d1fddaf32a38c66eb8d83e",
+      "kind": "own-words",
+      "url": "https://www.nashvillescene.com/news/the-grand-old-pity-party/article_a72d7a8f-68d8-5fac-9e1c-6721ee879c81.html",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "passage": "No one presented evidence to me of massive voter fraud that would change the results of the election",
+      "note": "Told to a Nashville newspaper in November 2020, about not signing the letter in which Tennessee senators stood with Donald Trump in contesting the result.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "e33-search",
+        "fetched_at": "2026-12-24T10:39:49.442Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2649,6 +2669,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.nashvillescene.com/news/the-grand-old-pity-party/article_a72d7a8f-68d8-5fac-9e1c-6721ee879c81.html"
+      ],
+      "found": 1,
+      "at": "2026-12-24T10:39:49.442Z",
+      "by": "e33-search"
     }
   ]
 }
