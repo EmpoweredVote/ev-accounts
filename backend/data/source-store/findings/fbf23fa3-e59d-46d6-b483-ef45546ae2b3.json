@@ -1,6 +1,49 @@
 {
   "politician_id": "fbf23fa3-e59d-46d6-b483-ef45546ae2b3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6ee5e031060d1a2ccce9f9f62e1246dbd3dc0344f7ee8e37e193db8db0da46f0",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-city-council-at-large-carl-rist/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "In the meantime, we need guns off our streets, and we absolutely must lobby our legislators to pass common sense gun legislation. In our current state of a Republican supermajority, this seems unlikely to happen.",
+      "note": "Own answer to the INDY Week candidate questionnaire for Durham City Council At-Large, about lobbying the legislature for gun legislation",
+      "subjects": [
+        "gun safety laws",
+        "state gun legislation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2f043cdbd9c8b81ce67ac6fd2b2f49484ab54418934ea4f514c7c0b97ebd1ab1",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-city-council-at-large-carl-rist/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "At present, there are too many guns on our streets and violent crime is destroying families and communities. Unfortunately, with a conservative legislature that has limited the ability of local governments to control guns, the challenge of ensuring community safety in Durham is no easy task.",
+      "note": "Same INDY Week questionnaire, answer on what the city can do about shootings, about state limits on local gun rules",
+      "subjects": [
+        "local control of gun rules",
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +88,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

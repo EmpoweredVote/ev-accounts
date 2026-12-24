@@ -1,6 +1,30 @@
 {
   "politician_id": "3dc6be9c-9fa2-5cb8-9695-32c047c27fa7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "48046dd2a845bcb7e94840f1cfa36d0fa1a04c912f079c6a2d486d8b9665ef28",
+      "kind": "record",
+      "url": "https://duboiscountyfreepress.com/dont-make-ordinances-just-to-make-ordinances-dubois-county-sheriff/",
+      "date": "2013-04-16",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as Dubois County Commissioner, invited a speaker on a Second Amendment ordinance; reporter's wording in Dubois County Free Press, and the passage shows no vote",
+      "local_record": true,
+      "note": "as Dubois County Commissioner, invited a speaker on a Second Amendment ordinance; reporter's wording in Dubois County Free Press, and the passage shows no vote The page says: To this end, Commissioner Doug Uebelhor invited Franklin County Indiana Commissioner Scott McDonough to speak to the Dubois County Commissioners about passing an ordinance in support of the sheriff upholding rights guaranteed under the Second Amendment.",
+      "subjects": [
+        "Second Amendment ordinance",
+        "sheriff enforcement of gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +69,21 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

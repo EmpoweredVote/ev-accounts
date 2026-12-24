@@ -1,6 +1,29 @@
 {
   "politician_id": "3c026fa7-8597-47cf-9b99-dfc85c456521",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7654639e80bcf53372bceb319f6071adab3d49ee10d5de61c047185b4ab6089a",
+      "kind": "own-words",
+      "url": "https://thecontributor.org/?p=180659",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "passage": "Another area I’ve been really proud of is in the area of interpersonal violence. We funded a position for a domestic violence dispossession investigator under the Domestic Violence Division of MNPD (Metro Nashville Police Department). It’s an investigator position to focus on dispossession of firearms for those offenders who have an order of protection and those who have firearms that they’re supposed to be dispossessing of. What we did was take the step to ensure that we gather evidence and investigate whether or not that firearm has truly been dispossessed.",
+      "note": "Interview answer in The Contributor as Metro Council member, about funding an investigator for firearm dispossession in domestic violence cases",
+      "subjects": [
+        "firearm dispossession",
+        "domestic violence",
+        "orders of protection"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +69,21 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

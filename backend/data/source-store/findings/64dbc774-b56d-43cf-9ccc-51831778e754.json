@@ -1,6 +1,48 @@
 {
   "politician_id": "64dbc774-b56d-43cf-9ccc-51831778e754",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0dd4c944650038e8d0c179c8d31576e470e63c44af1bf1669889ccf2587d8db4",
+      "kind": "own-words",
+      "url": "https://www.statecollege.com/articles/local-news/state-college-borough-council-considers-banning-guns-on-municipal-property/",
+      "date": "2015-08-18",
+      "date_precision": "day",
+      "passage": "I don’t think this has anything to do with second amendment rights. Businesses can chose to keep people carrying firearms from entering, and I think we can do the same thing,",
+      "note": "Quoted in StateCollege.com as borough council member, about a possible ordinance banning guns on municipal property",
+      "subjects": [
+        "guns on municipal property",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9fe50380133e098c47021fde783c7ed0df6f810e7b792f64dada2066f9c228c6",
+      "kind": "own-words",
+      "url": "https://www.statecollege.com/articles/local-news/state-college-borough-council-considers-banning-guns-on-municipal-property/",
+      "date": "2015-08-18",
+      "date_precision": "day",
+      "passage": "No one is taking anyone’s gun away from them.",
+      "note": "Quoted in StateCollege.com as borough council member, about the same possible ordinance on guns on municipal property",
+      "subjects": [
+        "guns on municipal property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +87,21 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

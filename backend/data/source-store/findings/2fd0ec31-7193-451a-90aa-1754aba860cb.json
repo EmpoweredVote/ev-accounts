@@ -1,6 +1,29 @@
 {
   "politician_id": "2fd0ec31-7193-451a-90aa-1754aba860cb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3513ddf830ea75c432eb91c1b81167d028814b43e962d3f3e47ecd46c0d0352d",
+      "kind": "record",
+      "url": "https://cowboystatedaily.com/2025/10/08/meier-erupts-at-gray-says-he-keeps-derailing-meetings/",
+      "date": "2025-10-08",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "unanimous State Building Commission vote on a concealed-carry rule for leased buildings; the page shows Meier speaking at the meeting as State Treasurer but does not list votes by name",
+      "note": "unanimous State Building Commission vote on a concealed-carry rule for leased buildings; the page shows Meier speaking at the meeting as State Treasurer but does not list votes by name The page says: The initial discussion was on a rule change requiring Wyoming agencies to “endeavor” to negotiate concealed-carry permissions with private landlords whose buildings they lease. Meeting Wednesday in Cheyenne, the board voted unanimously to advance that revision to the public comment phase for later review.",
+      "subjects": [
+        "concealed carry",
+        "carry in state buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -78,6 +101,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }
