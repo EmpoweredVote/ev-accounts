@@ -1,6 +1,27 @@
 {
   "politician_id": "f5bf4ec4-7d1b-460e-b4e2-539826c59596",
-  "findings": [],
+  "findings": [
+    {
+      "id": "de58ee68ff92448b7b4ed410a5fa025d5c028a464893a42d916093cea36ad81b",
+      "kind": "own-words",
+      "url": "https://www.westcovina.gov/directory.aspx?eid=39",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She strongly supports the 1st and 2nd Amendments and proudly hosted the first Mayor’s Prayer Breakfast",
+      "note": "Own page on the city's official site, in the third person, as a city council member.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T13:15:59Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

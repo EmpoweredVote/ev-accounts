@@ -1,6 +1,27 @@
 {
   "politician_id": "c2cfdf00-d537-4c57-92a8-27dadf7a0274",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6d4ef535cc8c5a9a03418512ebfe6b4c786d6009ca662ddbd27e67bf76049371",
+      "kind": "own-words",
+      "url": "https://www.mishlerforelkhart.com/#:~:text=And%20as%20a%20proud%20supporter",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "And as a proud supporter of the Second Amendment, he founded Dem Guns for individuals to learn and practice firearms safety free from political rhetoric found at traditional gun ranges.",
+      "note": "Own campaign site for city council, in the third person.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T13:50:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

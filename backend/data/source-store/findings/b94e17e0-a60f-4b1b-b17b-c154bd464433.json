@@ -1,6 +1,28 @@
 {
   "politician_id": "b94e17e0-a60f-4b1b-b17b-c154bd464433",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5f7eb6770c988af2cdbe2314de65bb14dc4486d47e6804efa4686025fe3e4837",
+      "kind": "own-words",
+      "url": "https://www.muncieresists.org/saragullion2026",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I called my legislators about both the voter ID laws and the SAVE act, asking them to vote against them.",
+      "note": "As a candidate for the state house, written answer to a local group.",
+      "subjects": [
+        "voter ID",
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T09:39:16Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

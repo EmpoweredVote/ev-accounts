@@ -1,6 +1,27 @@
 {
   "politician_id": "4ef9bb0c-8070-566d-8e84-950d3a7ff92c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d0100782098bb0a4a376e93c0b13ade47a9782588d0752881f3bef3c17c43564",
+      "kind": "own-words",
+      "url": "https://www.clementforhouse.com/#:~:text=We%20need%20to%20establish%20voter%20ID",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Step 1: We need to establish voter ID. It boggles the mind that you need to produce identification for the most mundane of things yet to exercise one of your greatest rights, that of voicing your choice, no proof is required.",
+      "note": "Own campaign site for the state house.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T07:30:11Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

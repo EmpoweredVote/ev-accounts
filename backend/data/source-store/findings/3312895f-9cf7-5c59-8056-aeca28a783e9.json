@@ -1,6 +1,47 @@
 {
   "politician_id": "3312895f-9cf7-5c59-8056-aeca28a783e9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "413a709842419d12ecca9964e42a50e1faf5cddea2c50ab380f12057627c423c",
+      "kind": "own-words",
+      "url": "https://www.darlingforfl.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Advocate for universal background checks on all gun purchases while protecting the rights of law-abiding owners.",
+      "note": "Own campaign site for the state house.",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T07:27:25Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e59c5175f6b2abb3c09d86866922a3864a6d942605dc67552b3b1e121b87e6d9",
+      "kind": "own-words",
+      "url": "https://www.darlingforfl.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Work to make sure domestic abusers and violent criminals are banned from owning a firearm.",
+      "note": "Same page.",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T07:27:25Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

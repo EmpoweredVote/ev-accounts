@@ -1,6 +1,51 @@
 {
   "politician_id": "59ae2b63-0e76-4e21-93ce-e16994f64581",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a45d3d9f237d47f6d307625b4f03a2149af7f95eadad6471e1f92e587316281a",
+      "kind": "record",
+      "url": "https://www.mikesmith.vote/#:~:text=Aided%20in%20drafting%20and%20securing",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "signed",
+      "motion": "Helped write, and signed with all 29 Utah sheriffs, a document pledging to safeguard Second Amendment rights",
+      "local_record": true,
+      "note": "Own campaign site, as county sheriff, in a list of what was done in office. The page says: Aided in drafting and securing the signatures of all 29 sheriffs in the State of Utah on a document pledging our dedication and service in safeguarding Constitutional Rights and specifically Second Amendment Rights.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:52:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7e294bdfa154b33e620de06899b557e2b865da38a9ea6d23373a16667498dc4a",
+      "kind": "record",
+      "url": "https://www.mikesmith.vote/#:~:text=Aided%20in%20drafting%20and%20establishing",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "Helped write a Utah County resolution protecting Second Amendment rights",
+      "local_record": true,
+      "note": "The same list. The page says: Aided in drafting and establishing a Utah County Resolution protecting rights guaranteed under the second amendment of the US Constitution",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:52:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

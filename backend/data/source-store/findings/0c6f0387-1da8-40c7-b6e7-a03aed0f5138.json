@@ -1,6 +1,28 @@
 {
   "politician_id": "0c6f0387-1da8-40c7-b6e7-a03aed0f5138",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fb4280a70e57a197dd09dc84aec26b185ce33e3d9c78072a213219eb5e0ab1f7",
+      "kind": "record",
+      "url": "https://www.midvale.utah.gov/Document%20Center/Agendas%20&%20Minutes/Recorders%20Office/2021/Minutes/CC%20Minutes%20542021.pdf",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 2021-R-16 of Midvale, Utah: ranked-choice voting in the 2021 city election",
+      "note": "City council minutes. The page says: Council Member Dustin Gettel Aye The motion passed 4 to 1 in favor.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T18:33:45Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

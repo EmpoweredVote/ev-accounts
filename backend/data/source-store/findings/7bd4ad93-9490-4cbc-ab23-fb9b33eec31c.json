@@ -1,6 +1,27 @@
 {
   "politician_id": "7bd4ad93-9490-4cbc-ab23-fb9b33eec31c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "35660325523fcb9d32cca70a3887ecdce6970ee47632e95356a5bd54f3cc64c9",
+      "kind": "own-words",
+      "url": "https://checksandbalances.com/ramsey-county-district-6-contest-marked-by-overstated-accomplishments-and-claims-of-racism/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Defeated Voter ID and Marriage Amendment in Minnesota",
+      "note": "Line from the own campaign site for county board, as printed by a news site, on the 2012 ballot question.",
+      "subjects": [
+        "photo ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T11:04:42Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

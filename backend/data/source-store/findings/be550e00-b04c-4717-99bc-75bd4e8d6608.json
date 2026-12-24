@@ -1,6 +1,27 @@
 {
   "politician_id": "be550e00-b04c-4717-99bc-75bd4e8d6608",
-  "findings": [],
+  "findings": [
+    {
+      "id": "417ba72c8e5429cc24972923d10c94cccfce37528ceb5f59bc454e7a619d3c5b",
+      "kind": "own-words",
+      "url": "https://voterchoicearizona.org/endorsements",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I definitely support ranked choice voting and hope that this effort is successful so that Arizona voters may have the best and most accurate method for making their candidate preferences known during future elections. Count me as an enthusiastic supporter for the effort!",
+      "note": "As county supervisor, on the site of a campaign for ranked-choice voting in Arizona.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T17:00:47Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

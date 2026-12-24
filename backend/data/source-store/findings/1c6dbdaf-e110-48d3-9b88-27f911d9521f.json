@@ -1,6 +1,47 @@
 {
   "politician_id": "1c6dbdaf-e110-48d3-9b88-27f911d9521f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c439feff5b7ebfd6ef425e4ce769896d2a1ea580e806ff237369036a04797193",
+      "kind": "own-words",
+      "url": "https://kerryforbloomington.com/plan",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I'll work with the General Assembly to let local governments designate crowded public gathering areas as gun-free zones during large events, so cities can cordon off those areas and take reasonable steps to keep firearms out.",
+      "note": "Own campaign site, as mayor of Bloomington, a proposal for the state legislature.",
+      "subjects": [
+        "guns in public places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T13:50:38Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "57739a88427832da2a3671eb9e3b9a9c9623df55bc08ccf02654ea60595ca14e",
+      "kind": "own-words",
+      "url": "https://kerryforbloomington.com/plan",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Recent gun violence, including on Kirkwood on nights when our community should have been celebrating, is unacceptable. Reducing and ultimately eliminating gun violence will be a cornerstone of my administration.",
+      "note": "Same page.",
+      "subjects": [
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T13:50:38Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

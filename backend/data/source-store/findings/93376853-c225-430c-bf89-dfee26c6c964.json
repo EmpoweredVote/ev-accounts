@@ -2620,6 +2620,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "99902d623b70044b6132c229226cecfddc1963b341ba794d70e9a911c3745362",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/hbillint/HB0349S02.pdf",
+      "date": "2017-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-HB349-2017",
+      "act": "sponsor",
+      "motion": "Name on the bill as cosponsor",
+      "note": "Name on the bill as cosponsor. The page says: 1 RANKED CHOICE VOTING 2 2017 GENERAL SESSION 3 STATE OF UTAH 4 Chief Sponsor: Rebecca Chavez-Houck 5 Senate Sponsor: Lyle W. Hillyard 6 Cosponsors: Sandra Hollins Marc K. Roberts 7 Patrice M. Arent Brian S. King Angela Romero 8 Joel K. Briscoe Karen Kwan Norman K Thurston",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T01:50:36Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

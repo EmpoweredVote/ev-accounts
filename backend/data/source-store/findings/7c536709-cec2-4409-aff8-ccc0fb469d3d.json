@@ -1,6 +1,47 @@
 {
   "politician_id": "7c536709-cec2-4409-aff8-ccc0fb469d3d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8ed61d340bade752315d2b9f655fbd5251693d3207d05c7df800e304d55d24da",
+      "kind": "own-words",
+      "url": "https://bocamag.com/the-boca-interview-wendy-sartory-link/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "If you have an ID, then [poll workers] are going to be able to look at that at the polling location. So there’s going to be very little fraud that occurs there. If you don’t have a picture ID with you, you are not denied the right to vote. You’re still going to be able to vote your ballot, but it’s going to be put into a provisional envelope, and you’re going to sign it, you’re going to put all of your information there, and that will come back to our office. Our office will then do the research, just to confirm that, yes, this is the correct address for this voter. They’ll check the signature on it.",
+      "note": "As supervisor of elections, in a magazine interview.",
+      "subjects": [
+        "photo ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T11:04:42Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed4bd0eb48e34d3400ce80ad0e2d5ab536631bd78e7e4081f05ac01e74979b43",
+      "kind": "own-words",
+      "url": "https://bocamag.com/the-boca-interview-wendy-sartory-link/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I don’t think so, because you don’t have to have a driver’s license. You can have a Florida ID. There are 12 different types of ID you can have. It can be a number of other things, and you can even do a combination of two different ones. If you have one that’s a photo ID but that doesn’t have a signature, but you have something else that has your signature, you can combine those to get there. We have not had very many people say, “I don’t have any of these available to me.",
+      "note": "Same interview, asked whether the photo ID law keeps groups of voters from voting.",
+      "subjects": [
+        "photo ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T11:04:42Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

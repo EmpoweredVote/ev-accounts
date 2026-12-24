@@ -1,6 +1,27 @@
 {
   "politician_id": "bc02a2c7-2033-40a3-89f6-e50d95ac1e4e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b7a64b6eeb87cdf4a2781f1f6f487511245d89e1dfdfd64f82795055386a0ed8",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/emily-hardt-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I would like Somerville to move forward with democratic reforms to engage more people and make our democratic systems more relevant, responsive and accountable. I will work to advance ranked choice voting, allow non-citizen voting in municipal elections, and lower the voting age to 16.",
+      "note": "As a candidate for city council, written answer to a local group.",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-24T07:32:57Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

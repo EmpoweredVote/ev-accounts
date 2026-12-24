@@ -1,6 +1,47 @@
 {
   "politician_id": "d8449201-38b4-4851-b8a7-40b1bcf40161",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2b55b2a13f1ccdefa6e5266b777cd59d2913ee5d66ab6307b0c668cf2d630001",
+      "kind": "own-words",
+      "url": "https://senatorjohnvelis.com/news/velis-amendment-to-firearm-bill-receives-praise/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I want to commend state Senator John Velis for having the intestinal fortitude and filing this amendment. This important language will go a long way to help protect our residents and business community from repeat violent criminal offenders that time and time again continue to create mayhem on our streets and in our community through the use of violence and guns.",
+      "note": "Mayor of Springfield, quoted on a state senator's site about an amendment to a state gun bill. The page says it deals with people who are charged again for a gun crime while they are out on bail or were convicted before.",
+      "subjects": [
+        "gun crime and bail"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-11-04T06:12:22Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "52cae66d515904b9cf2fd129b66c131677b832f2ae0e873770f750d14de056d9",
+      "kind": "own-words",
+      "url": "https://senatorjohnvelis.com/news/velis-amendment-to-firearm-bill-receives-praise/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Thank you, Senator Velis and the Massachusetts Senate for passing this language. I would encourage the House to do the right thing and to also adopt this language to keep our neighborhoods and streets safe and sound.",
+      "note": "Same page: asks the state House to adopt the amendment.",
+      "subjects": [
+        "gun crime and bail"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-11-04T06:12:22Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

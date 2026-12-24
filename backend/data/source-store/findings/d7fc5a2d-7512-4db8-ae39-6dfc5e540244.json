@@ -1,6 +1,47 @@
 {
   "politician_id": "d7fc5a2d-7512-4db8-ae39-6dfc5e540244",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bca75f741bf490f0f636de6d7fda4d4022e020d89cc6c81d57f868f0b58697b7",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/on-the-record-assembly-district-4-candidates-lisa-cole-and-ryan-hampton",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "protecting the rights of responsible gun owners and keeping guns out of the hands of dangerous individuals without imposing an assault weapons ban in the state.",
+      "note": "As a candidate for the state assembly, a news site on what the state can do.",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-23T21:54:29Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f69269521bcc66105d325f2704da4cefb844fc50359ff7fa3c36821195fa651",
+      "kind": "own-words",
+      "url": "https://thenevadaindependent.com/article/on-the-record-assembly-district-4-candidates-lisa-cole-and-ryan-hampton",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "I do know plenty of people who own assault weapons, for sport or otherwise, who are responsible gun owners,",
+      "note": "Same article.",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-23T21:54:29Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

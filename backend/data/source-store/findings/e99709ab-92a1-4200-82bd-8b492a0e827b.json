@@ -1,6 +1,27 @@
 {
   "politician_id": "e99709ab-92a1-4200-82bd-8b492a0e827b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1c2fb07c61ffca2104b5f2eeec2e83cdd87eea7961b334fe83c1d58f895c98e5",
+      "kind": "own-words",
+      "url": "https://www.jacksonfreepress.com/news/2020/oct/28/2020-election-issue-preparing-nov-3-voting-unprece/",
+      "date": "2020-10-28",
+      "date_precision": "day",
+      "passage": "(The absentee voters can) come in person; they must have a reason. We ask for their ID, also if someone is 65 years or older, or they have a temporary or permanent disability,",
+      "note": "As circuit clerk, on absentee voting in person.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-24T12:27:04Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

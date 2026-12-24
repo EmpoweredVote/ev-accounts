@@ -1,6 +1,69 @@
 {
   "politician_id": "e7a155f4-eb21-4e0f-b901-695f64ccb5cb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5c0687ab73369e6863de24a2fec24a34c92f4aa7b60e744372bd495e46d4cb8b",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2023/08/huntington-moves-to-ask-voters-if-they-want-ballot-box-monitors-voter-ids/",
+      "date": "2023-08",
+      "date_precision": "month",
+      "passage": "This is to give faith in our elections,” McKeon said. “It’s not hard to understand.",
+      "note": "As city council member, at a council debate on putting voter ID and ballot box monitoring to the voters.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-23T16:45:24Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f1f5c37630bc58ae507f8b7dcb56d27f9f34dfbb379af8135be97320a0eff518",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2023/10/two-oc-cities-on-track-to-put-two-opposite-voting-eligibility-questions-before-voters/",
+      "date": "2023-09-19",
+      "date_precision": "day",
+      "passage": "To me, it’s just increasing faith in our elections and increasing voter turnout,",
+      "note": "As city council member, on the same ballot measure.",
+      "subjects": [
+        "voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-22T23:32:25Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "62f7e12bc7267d55603cb6d9fdaa6307e5aaf57d5cc797e272048fb57bf6da70",
+      "kind": "record",
+      "url": "https://oag.ca.gov/system/files/attachments/press-docs/Complaint_2.pdf",
+      "date": "2023-10-05",
+      "date_precision": "day",
+      "instrument_id": "CA-MEASURE-A-2024",
+      "act": "yea",
+      "motion": "act",
+      "note": "Voted Yes on the City Council (Ayes: Van Der Mark, Strickland, McKeon, and Burns) to approve new Charter Sections 702 and 705 for the March 5, 2024 ballot. Official minutes, printed as an exhibit in this court filing.",
+      "subjects": [
+        "voter identification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 9)",
+        "fetched_at": "2026-12-22T23:40:05Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

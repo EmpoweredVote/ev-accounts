@@ -1,6 +1,28 @@
 {
   "politician_id": "3c5878fe-b61b-4e87-ab66-117d15f167b3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4562e218c407722dca7f3a89b91e63b3ee01e42a8811fc1996d65224e5607d6e",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/051426.pdf",
+      "date": "2026-05-14",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Puerto Rico Senate Bill 1258 (2026), to amend the Weapons Act of 2020 on license holders with a disabling neurocognitive disorder",
+      "note": "Senate journal, as a senator. In English: to define a disabling neurocognitive disorder in the Weapons Act and set the steps to take away for a time, suspend or revoke the guns and license of a license holder who has a condition that greatly affects the safe handling of guns. Only the title is on file. The page says: P. del S. 1258 Por la señora Álvarez Conde: “Para enmendar los Artículos 1.02; 2.09; 2.13 de la Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”; a los fines de definir trastorno neurocognitivo incapacitante para propósitos de dicha Ley, a los fines de incorporar la definición del término “trastorno neurocognitivo incapacitante”; establecer el procedimiento para la ocupación provisional, suspensión, revocación y disposición de armas de fuego cuando el titular de la licencia padezca de una condición neurocognitiva que afecte sustancialmente su capacidad para el",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T12:41:10Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

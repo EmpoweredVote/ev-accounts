@@ -1,6 +1,27 @@
 {
   "politician_id": "ac91cacc-2bd7-496c-894f-47d9e9d31fa4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "bbcb439c7c4697bed1abab6bb87284f6092b7488f5e00e8ebbad731288834eb5",
+      "kind": "own-words",
+      "url": "https://www.koaa.com/news/local-news/one-on-one-with-colorado-springs-city-council-president-lynette-crow-iverson",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We've added, you know, that ordinance, we opted out of concealed carry in sensitive spaces so that people, our judges and our elected officials can protect themselves to keep our city as safe as possible with ordinances that we have in our control, because we can't control what the state does.",
+      "note": "Television interview, as city council president. A 2024 state law (Senate Bill 131) bans carrying a gun in local government meeting buildings; the city opted out.",
+      "subjects": [
+        "guns in public places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-22T20:13:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

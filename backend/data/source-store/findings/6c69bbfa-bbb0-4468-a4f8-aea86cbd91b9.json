@@ -1,6 +1,28 @@
 {
   "politician_id": "6c69bbfa-bbb0-4468-a4f8-aea86cbd91b9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f188056bfd5138325d8377dcfa198a01d93731c1b26922998e90086baaaf83a5",
+      "kind": "record",
+      "url": "https://www.midvale.utah.gov/Document%20Center/Agendas%20&%20Minutes/Recorders%20Office/2025/Minutes/CC%20Minutes%202-4-2025.pdf",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Resolution 2025-R-08 of Midvale, Utah: ranked-choice voting in the 2025 city election",
+      "note": "City council minutes. The page says: D. CONSIDER RESOLUTION NO. 2025-R-08 AUTHORIZING THE USE OF THE ALTERNATIVE VOTING METHOD OF RANKED CHOICE VOTING FOR THE 2025 MUNICIPAL ELECTION. MOTION: Council Member Paul Glover MOVED to Approve the Consent Agenda. The motion was SECONDED by Council Member Heidi Robinson. Mayor Gettel called for discussion on the motion. There being none, he called for a roll call vote. The voting was as follows: Council Member Bonnie Billings Aye Council Member Paul Glover Aye Council Member Heidi Robinson Aye",
+      "subjects": [
+        "ranked-choice voting"
+      ],
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 10)",
+        "fetched_at": "2026-12-22T18:28:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
