@@ -410,7 +410,11 @@ export function checkStanceRow(
       const code = PAGE_CODE.exec(e.snippet);
       if (code) { add('snippet-page-code', 'high', `snippet ${e.snippet_index} for ${url} holds page code or an unreadable character ("${code[0].slice(0, 40)}"): the reader saved markup, not the page's words`); continue; }
       const n = wordCount(e.snippet);
-      if (n < MIN_SNIPPET_WORDS) add('snippet-too-short', 'high', `snippet ${e.snippet_index} for ${url} has ${n} words (< ${MIN_SNIPPET_WORDS})`);
+      // An official line on an address that is not taken as official (http, most often) lands here. Its length is not the
+      // fault, and "too short" alone sent a reader to look for a longer passage (GA SR 5, 2026-12-24).
+      const why = parseOfficialLine(e.snippet) ?? parseSignedLine(e.snippet)
+        ? '; this is an official-record line, so the address is the fault: it must be https on a legislature or government site' : '';
+      if (n < MIN_SNIPPET_WORDS) add('snippet-too-short', 'high', `snippet ${e.snippet_index} for ${url} has ${n} words (< ${MIN_SNIPPET_WORDS})${why}`);
     }
     if (hasNoPath(url)) add('source-no-path', 'medium', `source URL has no path: ${url}`);
     if (POINTER_ONLY_SOURCE.test(url)) {
