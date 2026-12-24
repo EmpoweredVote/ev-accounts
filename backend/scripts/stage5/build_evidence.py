@@ -300,7 +300,8 @@ for r in rows:
             # Mississippi prints "HOUSE BILL NO. 1502" (ms-01, 2026-11-18): an optional "No." between the kind and the number.
             # Texas PDFs print "H.B.ANo.A1515", an "A" for each space (abortion tx-01, 2026-12-24): [\sA].
             # Maryland's bill page heads itself "Legislation - HB0083" (md-01, 2026-11-18): zero padding before the number.
-            for mm in re.finditer(r'\b([HS]\.\s?B\.|[HS]\.\s?J\.\s?R\.|H\.?\s?R\.?|S\.|SB|HB|SJR|HJR|Senate Bill|House Bill)[\sA]?(?:No\.?[\sA]?)?0*' + num + r'\b', t, re.I):
+            # Ohio's page heads itself "House Joint Resolution 5" (abortion oh-01, 2026-12-24).
+            for mm in re.finditer(r'\b([HS]\.\s?B\.|[HS]\.\s?J\.\s?R\.|H\.?\s?R\.?|S\.|SB|HB|SJR|HJR|Senate Bill|House Bill|(?:Senate|House) Joint Resolution)[\sA]?(?:No\.?[\sA]?)?0*' + num + r'\b', t, re.I):
                 got.append(window(t, mm.start(), mm.end())); break
         got = [x for x in got if x]
         if not got: miss.append((r['full_name'], u, 'no anchor')); continue

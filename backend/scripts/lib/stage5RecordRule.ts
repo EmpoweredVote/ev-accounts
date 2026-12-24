@@ -20,6 +20,7 @@
  */
 import type { CoderFinding } from './stage5CoderInputs.js';
 import { SCRIPT_CODER } from './stage5Code.js';
+import { asPassed } from './stage5Ingest.js';
 
 export { SCRIPT_CODER };
 
@@ -236,6 +237,14 @@ export function decideRecord(input: RuleInput): RuleResult {
       if (!same(core(input, new Map(noted.map((id, i) => [id, combo[i]]))), base)) { base.lanes.push('per-vote-note'); break; }
     }
   } else if (noted.length) base.lanes.push('per-vote-note');
+  // A Yes whose own entry carries no rung still shows a side. When the bill as read sits on the other side of the seat
+  // the script found, the newest-evidence rule is a judgment (Tennessee, abortion, 2026-12-24).
+  const seat = base.decision?.outcome === 'seated' ? base.decision.value : undefined;
+  const sideOf = (r?: number | null) => (r == null ? -1 : input.sides.findIndex((s) => s.includes(r)));
+  if (seat && input.findings.some((f) => {
+    const row = f.kind === 'record' && f.act === 'yea' && f.instrument_id ? input.table[f.instrument_id] : undefined;
+    return row?.per_vote && perVoteEntry(f, row)?.rung === null && sideOf(row.rung) !== -1 && sideOf(row.rung) !== sideOf(seat);
+  })) base.lanes.push('per-vote-note');
   if (base.lanes.length) return { lanes: [...new Set(base.lanes)] };
   return base;
 }
@@ -296,7 +305,7 @@ export function wordsFor(d: Decision, table: Readonly<Record<string, RuleBillRow
     const row = table[top.bill];
     const cited = [top, ...d.deciding.filter((a) => a !== top && billName(a.bill)).slice(0, 2)];
     const parts = [
-      `${actWords(top)} ${billName(top.bill)}${top.act === 'yea' ? ` on ${top.date}${top.tally ? ` (${top.tally})` : ''}` : ''}. The bill says "${row.deciding_words!.trim()}".`,
+      `${actWords(top)} ${billName(top.bill)}${top.act === 'yea' ? ` on ${top.date}${top.tally ? ` (${top.tally})` : ''}` : ''}. The bill says "${asPassed(row.deciding_words!).replace(/\s+/g, ' ').trim()}".`,
     ];
     // Voters read this text as it is until section 7b replaces it, so a note in our working words is left out.
     if (withWhy && row.why?.trim() && !officeWords(row.why)) parts.push(sentence(row.why));
