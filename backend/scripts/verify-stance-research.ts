@@ -69,6 +69,9 @@
  * --hand-opened <manifest.json> (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung sources that a
  *   person opened and saved by hand are taken as examined and never requested (scripts/lib/handOpenedPages.ts). A bad
  *   entry, or a listed address that the batch itself cites, exits 2. Rungs are checked as always.
+ * <dir>/closed-pages.json (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung pages on a site that
+ *   refuses us, whose bill text was read instead, are not looked for (scripts/lib/closedPages.ts). They count as not
+ *   examined, so the blank still waits for an approval that names it.
  * Exit: 0 ok, 1 --apply finished with row errors, 2 usage / unreadable / refused batch.
  *
  * Idempotent: re-running the same batch is safe. Stance writes are season-aware
@@ -103,12 +106,13 @@ import {
   type PoliticianNames,
   type VerifiedRow,
 } from '../src/lib/researchVerifier.js';
-import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage } from '../src/lib/verificationFetch.js';
+import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage, robotsAllows } from '../src/lib/verificationFetch.js';
 import { createHeadingCheck } from '../src/lib/headingAttribution.js';
 import { createRevisorAuthorCheck } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
 import { loadHumanSavedCopies } from './lib/humanSavedCopies.js';
 import { examineOldSources, handOpenedCited, loadHandOpenedPages } from './lib/handOpenedPages.js';
+import { isClosedPage, loadClosedPages } from './lib/closedPages.js';
 import { withOtrTranscripts } from '../src/lib/otrTranscript.js';
 import { createLegiscanRecordFetcher, withLegiscanRecords } from '../src/lib/legiscanEvidence.js';
 import { loadGovernorTerms } from '../src/lib/governorTerms.js';
@@ -230,6 +234,11 @@ if (flag('--hand-opened')) {
   if (SEASON_SPEC === 'open') { console.error('ERROR: --hand-opened is for blanks in a draft season only'); process.exit(2); }
   try { handOpened = loadHandOpenedPages(opt('--hand-opened') ?? ''); } catch (e) { console.error(`ERROR: ${(e as Error).message}`); process.exit(2); }
 }
+
+// Old source pages on a site that refuses us, whose bill text was read instead (<dir>/closed-pages.json; draft blanks only).
+let closedPages: ReturnType<typeof loadClosedPages>;
+try { closedPages = loadClosedPages(DIR); } catch (e) { console.error(`ERROR: ${(e as Error).message}`); process.exit(2); }
+if (closedPages.size && SEASON_SPEC === 'open') { console.error('ERROR: closed-pages.json is for blanks in a draft season only'); process.exit(2); }
 
 // ---------------------------------------------------------------- load CSVs
 const stancesPath = join(DIR, 'stances.csv');
@@ -475,6 +484,9 @@ try {
   if (ALLOWANCE.auto) { // --auto writes the draft season only
     try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--auto: ${(e as Error).message}`); }
   }
+  if (closedPages.size) {
+    try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`closed-pages.json: ${(e as Error).message}`); }
+  }
   if (handOpened.size) {
     try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--hand-opened: ${(e as Error).message}`); }
   }
@@ -670,6 +682,10 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
   const fallbackSources = ctx[0]?.sources ?? [];
   // A bot check is not the page: nobody can examine it, so it is not required. The blank stays pending all the same.
   const { live, byHand } = await examineOldSources(fallbackSources, handOpened, async (u) => {
+    if (await isClosedPage(u, closedPages, robotsAllows)) {
+      console.log(`  NOT OPENED (the site refuses us; text of ${closedPages.get(u.trim())!.bill} read instead)  ${row.stance.full_name}  ${u}`);
+      return false;
+    }
     const p = await fetcher(u);
     return p.ok && !isChallengePage(p.text);
   });
