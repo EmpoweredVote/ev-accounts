@@ -263,6 +263,127 @@
         "fetched_at": "2026-12-24T05:37:09.628Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "75f07250ad6e394a216fa86cba343f1e1e558ea987442050ac58dfa6213f2c7a",
+      "kind": "own-words",
+      "url": "https://www.scottwiener.com/gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Pass a federal Assault Weapons Ban modeled on California's law, taking high-capacity, military-style weapons off the market nationwide",
+      "note": "Campaign site gun violence page: federal assault weapons ban",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a3a25cb87e2921def13a155666ec2a4955bf614fa4bca54ce44422891df82bd6",
+      "kind": "own-words",
+      "url": "https://www.scottwiener.com/gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Expand and strengthen federal background checks, closing loopholes that let prohibited buyers acquire guns with no questions asked — including closing the \"Charleston loophole\" so officials have the time they need to complete a check before a sale can proceed by default",
+      "note": "Campaign site gun violence page: background checks",
+      "subjects": [
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e02e24db5d0a510cf9b40a93e2da134807765cf9fc8d0981f5b3b72b8a12d458",
+      "kind": "own-words",
+      "url": "https://www.scottwiener.com/gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Expand Extreme Risk Protection Order (red flag) laws nationally, with federal funding and incentives to help every state adopt and enforce these proven tools for preventing suicide and mass shootings",
+      "note": "Campaign site gun violence page: red flag laws",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ff720e7c8b35a8e9257f4b000f48ace1d06029f9270ea139939ba3459293580a",
+      "kind": "own-words",
+      "url": "https://www.scottwiener.com/gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Oppose national concealed carry reciprocity, which would gut California's and every other state's gun laws by forcing them to honor out-of-state permits — even for carriers with no training or background check",
+      "note": "Campaign site gun violence page: concealed carry reciprocity",
+      "subjects": [
+        "permit reciprocity",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dceee1c9000322ebb8f57381bbae018999c7b36edff8b153e8562f21f21b5d1f",
+      "kind": "own-words",
+      "url": "https://www.scottwiener.com/gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Disarm domestic abusers by closing gaps that allow people under final domestic violence restraining orders to retain access to firearms",
+      "note": "Campaign site gun violence page: firearm access under restraining orders",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61eb01f0e8f5ea6ec1f2e7d43aa6787d61e57d292697fe33a3be4aecb7ea1c30",
+      "kind": "own-words",
+      "url": "https://www.scottwiener.com/gun-violence",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Oppose efforts to bring more guns into K-12 schools, including proposals to arm teachers or use federal funds for that purpose, outside of trained law enforcement and security personnel",
+      "note": "Campaign site gun violence page: guns in schools",
+      "subjects": [
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -383,6 +504,21 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.628Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Scott Wiener\" California Congress guns gun safety gun rights position candidate questionnaire: finished; 8 pages listed, 8 opened, 0 would not open; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

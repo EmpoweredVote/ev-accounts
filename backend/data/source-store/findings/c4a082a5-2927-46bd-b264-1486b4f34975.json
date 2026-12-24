@@ -243,6 +243,27 @@
           "sha256": "a34e8ccaada07c4b7590354f7b9288090decd55236f8e1f8df2995c0ed60f447"
         }
       }
+    },
+    {
+      "id": "4ddb6a1a5aa5f3f76c875971f2cd29ae6edef437958f1a9cfbef54ebe3006f55",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Ben_Adams_(Idaho)",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The second amendment is the citizen's last line of defense against an oppressive government, and I will NEVER vote for any form of gun control. Red Flag laws are a prime example of legislation being forced on us by the Federal Government and anti-Second Amendment groups. You can count on my NO vote against any law that infringes your constitutional right to keep and bear arms.",
+      "note": "Own answer to Ballotpedia candidate survey; on gun control and red-flag laws",
+      "subjects": [
+        "red-flag orders",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -285,6 +306,21 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.626Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ben Adams\" Idaho state senator guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

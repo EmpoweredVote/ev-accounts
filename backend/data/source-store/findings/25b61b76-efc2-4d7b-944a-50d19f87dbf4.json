@@ -1,6 +1,29 @@
 {
   "politician_id": "25b61b76-efc2-4d7b-944a-50d19f87dbf4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c3d6872140d1ec288d7a600dbf3f445e6f5857c2e3f44c26ab65180122054a3b",
+      "kind": "record",
+      "url": "https://www.wkar.org/wkar-news/2023-09-08/msu-trustees-update-firearm-restrictions-hear-from-nassar-survivors",
+      "date": "2023-09-08",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against MSU trustees ordinance barring visitors with concealed carry permits from bringing guns onto campus",
+      "note": "voted against MSU trustees ordinance barring visitors with concealed carry permits from bringing guns onto campus The page says: Chair Rema Vassar and Trustee Dan Kelly voted against the ordinance.",
+      "subjects": [
+        "carry locations",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -34,6 +57,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rema Vassar\" Michigan Michigan State University Trustee guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

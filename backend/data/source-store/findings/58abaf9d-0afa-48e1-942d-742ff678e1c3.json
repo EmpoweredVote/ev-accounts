@@ -315,6 +315,49 @@
           "sha256": "39c652a797de5bc6d6d5a35e0bbd09ced60a5088a9811c58b3355c345c74af8f"
         }
       }
+    },
+    {
+      "id": "bad7e0215432b00bdfd253ea9a63fb88712bb5c91f3c7dbd810040300d449430",
+      "kind": "record",
+      "url": "https://www.wrdw.com/2026/01/28/augusta-state-senator-backs-second-amendment-after-pretti-shooting/?outputType=amp",
+      "date": "2026-01",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "co-signed Senate Resolution 605 reasserting Georgians' Second Amendment right after a fatal shooting by federal agents",
+      "note": "co-signed Senate Resolution 605 reasserting Georgians' Second Amendment right after a fatal shooting by federal agents The page says: Co-signing McLaurin’s resolution were state Sens. Kim Jackson from Stone Mountain; Derek Mallow from Savannah; Ed Harbison from Columbus; David Lucas from Macon; Freddie Powell Sims from Dawson;",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e693077f5262c07b79f819f46dad47adf720b4d362ae54c6a809d94df1aac0e7",
+      "kind": "own-words",
+      "url": "https://senatepress.net/tag/freddie-powell-sims",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am proud to have co-sponsored several pieces of legislation since the beginning of the Legislative Session, including Senate Bills (SB) 53 and 54. SB 53, sponsored by Sen. Emanuel Jones (D – Decatur), would increase public education on safe firearm storage for citizens. Senate Bill 54, also sponsored by Sen. Emanuel Jones, would establish a state-wide database for schools to use to report safety threats made to schools. Addressing gun violence is vital not only to the well-being of our students but to all Georgians. We must provide all students with the safest possible learning environment.",
+      "note": "Senate press office column under her name on co-sponsoring safe firearm storage and school threat bills",
+      "subjects": [
+        "safe storage",
+        "school safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -384,6 +427,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Freddie Powell Sims\" Georgia state senator guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

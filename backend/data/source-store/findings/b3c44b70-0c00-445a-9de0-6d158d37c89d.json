@@ -1,0 +1,63 @@
+{
+  "politician_id": "b3c44b70-0c00-445a-9de0-6d158d37c89d",
+  "findings": [
+    {
+      "id": "18ad6f0daaf564cc3fa75e24a8d3126447d00edf7c943ee0450c5100becfd207",
+      "kind": "own-words",
+      "url": "https://www.live5news.com/2026/10/16/sc-1-debate-lacore-honeycutt-spar-over-economy-data-centers-guns/",
+      "date": "2026-10-16",
+      "date_precision": "day",
+      "passage": "I support the Second Amendment, the right to bear arms. I’ve grown up around weapons in the military. I have a family of responsible gun owners. But we need to have comprehensive, universal background checks.",
+      "note": "SC-1 debate, quoted on Second Amendment support and universal background checks",
+      "subjects": [
+        "background checks",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "53ca4baa9153e79e49a2324f7c017c81b0c90b051b969ec67ed95a2e484a2925",
+      "kind": "own-words",
+      "url": "https://www.live5news.com/2026/10/16/sc-1-debate-lacore-honeycutt-spar-over-economy-data-centers-guns/",
+      "date": "2026-10-16",
+      "date_precision": "day",
+      "passage": "We absolutely do need more gun-sense safety rules,",
+      "note": "SC-1 debate, quoted on need for more gun safety rules after a school shooting",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Nancy Lacore\" South Carolina Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

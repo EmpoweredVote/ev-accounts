@@ -1,6 +1,69 @@
 {
   "politician_id": "95ee890b-81c3-4376-972c-ac474e5a95fe",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fe7a307eaf90d0627e9c6912a77c47a6e1647bb7e115f2b4cefdad1fc06cb33e",
+      "kind": "record",
+      "url": "https://www.rilegislature.gov/Special/comdoc/House%20Judiciary%202024/03-13-2024--H7217,%20H7373--The%20Honorable%20James%20A.%20Diossa,%20RI%20General%20Treasurer.pdf",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "letter to the House Judiciary Committee supporting assault weapons and weapons bills",
+      "note": "letter to the House Judiciary Committee supporting assault weapons and weapons bills The page says: I write in support of both 2024-H 7217 and 2024-H 7373 – common sense gun reforms that will make our state safer. Our country has a gun problem and Rhode Island is no exception. Despite recent and commendable efforts to ban bump stocks, limit cartridge size and ban ghost guns, gun-related violence continues to impact far too many across our state.",
+      "subjects": [
+        "assault weapons ban",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "20eccd95d05e97f7a9c54b4d0063f1d1d86045cfded68ea4a641ca2c27a24ee2",
+      "kind": "own-words",
+      "url": "https://www.rilegislature.gov/Special/comdoc/House%20Judiciary%202024/03-13-2024--H7217,%20H7373--The%20Honorable%20James%20A.%20Diossa,%20RI%20General%20Treasurer.pdf",
+      "date": "2024-03-13",
+      "date_precision": "day",
+      "passage": "A statewide ban on assault weapons, and common-sense gun safety practices will save lives and help ensure a safer future for all Rhode Islanders. I therefore urge this Committee to act and support passage of these bills.",
+      "note": "Letter to the House Judiciary Committee urging passage of an assault weapons ban",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "549e5b6976ab129ad434af9cd318e46dd85350469dbdd4cbb62e98998f317e5f",
+      "kind": "own-words",
+      "url": "https://www.ri.gov/press/view/45152",
+      "date": "2023-01-31",
+      "date_precision": "day",
+      "passage": "Representative Knight and Senator Miller's common sense legislation will save lives. By preventing the sale of these weapons of war, we are protecting our children, our families, and our community",
+      "note": "Said as General Treasurer in the joint state press release on the introduction of the Assault Weapons Ban bill.",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T06:00:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -46,6 +109,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"James Diossa\" Rhode Island Treasurer guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

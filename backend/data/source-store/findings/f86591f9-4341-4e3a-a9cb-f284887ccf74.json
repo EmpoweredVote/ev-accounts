@@ -20,6 +20,71 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "394ca626b7ad0d119af3a04e2fed97e817e5b4652026e8af8c3807c4768d306d",
+      "kind": "record",
+      "url": "https://www.sandiego.gov/sites/default/files/2025-11/cd3-pr-ab127-071525.pdf",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "authored a council resolution supporting AB 1127 on pistols convertible to machine guns",
+      "local_record": true,
+      "note": "authored a council resolution supporting AB 1127 on pistols convertible to machine guns The page says: The San Diego City Council today unanimously approved a resolution authored by Councilmember Stephen Whitburn in support of California Assembly Bill 1127 (AB 1127), groundbreaking legislation to close a deadly loophole that allows semi-automatic pistols to be easily converted into illegal machine guns.",
+      "subjects": [
+        "gun bans",
+        "machine gun conversion"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "38a3429f51108070d29e57c90f0d28603f30f7004b451e2585179403be943d36",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2025-11/cd3-pr-ab127-071525.pdf",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "DIY machine guns have no place on our streets,” said Councilmember Stephen Whitburn. “These modified weapons are fueling gun violence and making our neighborhoods less safe. AB 1127 is a common-sense step to stop the spread of these dangerous firearms and protect the lives of all Californians.",
+      "note": "Press release quote backing AB 1127 on convertible pistols",
+      "subjects": [
+        "gun bans",
+        "machine gun conversion"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d8137ce2f46705d50c157d31ebf443202b39f6fd4276e183aeb89a67d4125721",
+      "kind": "own-words",
+      "url": "https://www.sandiego.gov/sites/default/files/2025-11/cd3-pr-ab127-071525.pdf",
+      "date": "2025-07-15",
+      "date_precision": "day",
+      "passage": "We must close the loophole that allows bad actors to turn handguns into battlefield weapons. I’m proud San Diego is standing with our state leaders to get this done.",
+      "note": "Press release quote on the AB 1127 resolution",
+      "subjects": [
+        "gun bans",
+        "machine gun conversion"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -51,6 +116,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Stephen Whitburn\" San Diego California guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

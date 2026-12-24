@@ -1,0 +1,47 @@
+{
+  "politician_id": "7a5dc812-ec6c-4eeb-bb9b-cf3d2077b684",
+  "findings": [
+    {
+      "id": "8edb36ee9fb40e34b52eea724cac1af1f36677bba463b6652f7ea2d854d473be",
+      "kind": "record",
+      "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20250325_HJNL.pdf",
+      "date": "2025-03-25",
+      "date_precision": "day",
+      "instrument_id": "IA-HF-924-2025",
+      "act": "yea",
+      "motion": "Shall the bill pass? (H.F. 924)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "IA House, passage of HF 924, 2025-03-25: yea (tally 79–18); census gate: none.",
+      "subjects": [
+        "minimum age for handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Josh Turek\" Iowa Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

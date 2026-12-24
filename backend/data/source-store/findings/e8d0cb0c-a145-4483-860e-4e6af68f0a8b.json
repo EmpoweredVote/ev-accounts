@@ -106,6 +106,88 @@
         "fetched_at": "2026-12-23T13:48:20.036Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "039b2625f0bf009c8b97a679c01ad7f51d20c2b204cee2fdf435c62eb20e341a",
+      "kind": "own-words",
+      "url": "https://www.leslierutledge.com/record",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As Attorney General of Arkansas, I have defended our Second Amendment Rights in the Supreme Court and in front of hostile activist judges nationwide. Constitutional rights do not stop at state lines -- I will fight to secure my fellow Americans’ rights to bear arms just as vigorously as I protect Arkansans.",
+      "note": "Lt. Governor campaign site record page on defending Second Amendment rights",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2780eaf530359b8a0976cae0f9152c49742ce7caa19a9990c7ee1f143a76bbe6",
+      "kind": "own-words",
+      "url": "https://www.leslierutledge.com/record",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Worked with the state legislature to make Arkansas a sanctuary 2nd Amendment state.",
+      "note": "Lt. Governor campaign site record page on Second Amendment sanctuary status",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f477b37c447d14f68bcaac7fc0fc3abbaa562327fb34c6c19bb661f8f3c08a79",
+      "kind": "own-words",
+      "url": "https://www.leslierutledge.com/record",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Fought in a 16 state coalition opposing Illinois’ unconstitutional gun permit law.",
+      "note": "Lt. Governor campaign site record page on opposing an Illinois gun permit law",
+      "subjects": [
+        "permit to buy",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "638de064bd4e8e9a94fc9ea849a53b263308a68ec77359e5e15610b463c840e1",
+      "kind": "own-words",
+      "url": "https://www.leslierutledge.com/post/leslie-rutledge-enters-arkansas-lieutenant-governor-s-race",
+      "date": "2021-11-09",
+      "date_precision": "day",
+      "passage": "Over the last 7 years as the Attorney General, I have successfully fought Obama and Biden’s overreach, made Arkansas the most pro life state, defended our Second Amendment rights, kept Critical Race Theory out of our schools, and kept biological boys out of girls' sports.",
+      "note": "Campaign press release announcing Lt. Governor run, listing record including Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -176,6 +258,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Leslie Rutledge\" Arkansas Lieutenant Governor guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -129,6 +129,112 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "994f11182041d193c2682c9b542f0e59c5b5521f0a033eea7c96d62e7e7151d6",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2025/01/13/ag-jennings-applauds-two-major-gun-safety-wins/",
+      "date": "2025-01-13",
+      "date_precision": "day",
+      "passage": "The idea that the Founders envisioned unfettered access to AR-15s when they described a “well-regulated militia” is absolute delusion. Assault weapons and large capacity magazines are modern tools whose sole purpose is to kill.",
+      "note": "Statement on U.S. Supreme Court denying review of Delaware's assault weapon and magazine ban",
+      "subjects": [
+        "assault weapons ban",
+        "large magazines",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c47adde38a89cb78008ff781ea02870cbe2ce01fbdf76df34933fb1a9ab9dda9",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2025/01/13/ag-jennings-applauds-two-major-gun-safety-wins/",
+      "date": "2025-01-13",
+      "date_precision": "day",
+      "passage": "This is a huge win for gun safety in our state and in our country. With the U.S. Supreme Court’s denials today, both in Maryland with the gun licensing law that laid the groundwork for Delaware’s own permit to purchase legislation and in Delaware with the ban on assault weapons and large capacity magazines, the laws of the land remain intact and fully enforceable despite increasingly frantic efforts by the gun lobby.",
+      "note": "Statement on Supreme Court denials regarding Maryland licensing law and Delaware weapon ban",
+      "subjects": [
+        "permit to buy",
+        "assault weapons ban",
+        "large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "16015195e58f432b3c7d1ba6b75b4657b7cf91e8a18e2dd0347da6c83c3fb2b0",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2025/11/14/ag-jennings-statement-on-federal-permit-to-purchase-ruling/",
+      "date": "2025-11-14",
+      "date_precision": "day",
+      "passage": "This is not just a win for the State—it’s a win for everyone who has been impacted by gun homicide, gun suicide, or gun trafficking. Tonight in this country the leading cause of death for children and teens will be guns; permit to purchase is the gold standard for evidence-based policies to change that. It’s too soon to declare mission accomplished—but this is a good night for common sense gun safety policy.",
+      "note": "Statement after federal court denied injunction against Delaware permit to purchase law",
+      "subjects": [
+        "permit to buy",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bdd278708d3e9bdb9c7f59654343e3d0d9fde4804075a56745979fb0b934649e",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/2025/11/07/jennings-calls-out-gun-lobbys-inaccurate-and-deceptive-filings",
+      "date": "2025-11-07",
+      "date_precision": "day",
+      "passage": "“Permit to purchase is up and running in Delaware and permits are being issued. Training and licensing for handgun buyers is not just a popular policy—it’s an effective and lifesaving one,”",
+      "note": "Quoted in state news release on rollout of handgun permit to purchase",
+      "subjects": [
+        "permit to buy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fbe4aa0ac2fb4d891512b99feb6e4629094ed1d5190499a7cb496df317e491e8",
+      "kind": "own-words",
+      "url": "https://news.delaware.gov/?p=205354",
+      "date": "2023-06-30",
+      "date_precision": "day",
+      "passage": "“States with permit to purchase laws have on average a 25% lower gun homicide rate, a 50% lower gun suicide rate, and reduce gun trafficking by 75%. It is the single most impactful gun safety policy available to us — and at a time when guns have become the leading cause of death for children, our constituents expect us to get it done.",
+      "note": "Statement on commitment to pass Senate Bill 2 creating a handgun permit to purchase",
+      "subjects": [
+        "permit to buy",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -180,6 +286,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kathy Jennings\" Delaware Attorney General guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

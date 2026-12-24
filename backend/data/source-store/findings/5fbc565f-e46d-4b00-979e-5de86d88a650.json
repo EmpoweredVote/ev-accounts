@@ -22,6 +22,26 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f660bb7cc2b389e34a0cb208415e4b9c8366cc2d25f927bb2499480aa0001555",
+      "kind": "own-words",
+      "url": "https://www.juneauempire.com/news/guns-a-low-caliber-issue-at-capitol-this-session",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "I do support taking steps to address domestic violence and when we see indicators of violence, but we’ve had no discussions of that (bill) this year because we need to remain focused on what we need to achieve this year",
+      "note": "Juneau Empire, on the red-flag bill he earlier co-sponsored not being discussed this session",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -112,6 +132,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Zack Fields\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

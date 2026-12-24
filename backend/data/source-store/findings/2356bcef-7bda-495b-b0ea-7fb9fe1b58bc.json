@@ -82,6 +82,107 @@
         "fetched_at": "2026-12-23T13:48:20.035Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c0f6d6ac603198c9f7dd38c8073f828f0b4e2eb307c3d3fd7ee047e2ebb4c425",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Andrew_Sorrell#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am passionate about conserving freedom and liberty for future generations. As a state legislator, I have carried many bills aiming to restore your liberties such as Constitutional Carry and Civil Asset Forfeiture reform.",
+      "note": "Ballotpedia candidate survey answer for State Auditor race; mentions carrying constitutional carry bills",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f4a084ff2a21a9bfe4c59625f2e2582a48c5f903445d8ddaab387abb184db40a",
+      "kind": "own-words",
+      "url": "https://1819news.com/news/item/andrew-sorrell-campaigns-for-auditor-ahead-of-republican-primary-runoff",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Any person who can legally obtain a gun buys them from a store. Anybody who is obtaining them illegally is someone you don’t want with guns, because they have already done something bad to have their firearm rights taken away.",
+      "note": "Campaign remarks reported by 1819 News during Auditor runoff, on missing state weapons and who obtains guns",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1ec26d01940bc3182758d40d264a35efe521efcb15b9a31534eb11bc55d3fc27",
+      "kind": "record",
+      "url": "https://www.alreporter.com/2025/09/02/bamacarry-endorses-andrew-sorrell-for-secretary-of-state-run/",
+      "date": "2025-09",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "filed permitless carry bills each legislative session as House District 3 representative (2018-2022), per Alabama Political Reporter",
+      "note": "filed permitless carry bills each legislative session as House District 3 representative (2018-2022), per Alabama Political Reporter The page says: During his four years in the legislature, he filed versions of a permitless, or “constitutional,” carry bill each session he participated in, often with little initial support.",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6d11b1749987b7b7ad0085f21e004fc7d1447263886d6b1f1d1c4bce80bfffbb",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/state-rep-sorrell-constitutional-carry-will-pass-in-upcoming-legislative-session",
+      "date": "2021-11-12",
+      "date_precision": "day",
+      "passage": "My first year, I carried constitutional carry, a lot of members of the legislature were laughing. They were chuckling when I said I was going to carry this bill. And I only had five co-sponsors, maybe six. Fast-forward to this year, Jeff, I’m going to have 40 co-sponsors on my bill this year",
+      "note": "Said in a radio interview during the campaign for State Auditor, on a bill to end the permit for carrying a gun.",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T06:00:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b5ee6506a598df2ec630285af8266555d89ba81df1feb53d4a6b7c4a94b7d512",
+      "kind": "own-words",
+      "url": "https://yellowhammernews.com/andrew-sorrell-requiring-gun-permits-for-alabamians-under-21-would-be-unconstitutional",
+      "date": "2024-09-04",
+      "date_precision": "day",
+      "passage": "It is my belief that any restriction on 18 to 21-year-olds obtaining a pistol permit in Alabama is unconstitutional, would be overturned by a federal appeals court, and ultimately by the United State Supreme Court",
+      "note": "Said as State Auditor in a radio interview, against a sheriff’s call to bring back carry permits for people under 21.",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T06:00:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -132,6 +233,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andrew Sorrell\" Alabama Auditor guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }
