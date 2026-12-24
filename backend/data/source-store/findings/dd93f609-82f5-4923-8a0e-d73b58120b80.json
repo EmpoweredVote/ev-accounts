@@ -2858,6 +2858,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "158a561b07478a163e6134cec258dd30ccd9646b5caae3b863c6ac7c7bb7fabd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/3876",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3876-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-02-26",
+      "note": "co sponsor of US-HR-3876-2019 (cosponsor 2020-02-26): HR 3876 (116th Congress): Black Lung Benefits Disability Trust Fund Solvency Act.",
+      "subjects": [
+        "Extends the higher coal excise tax rate through 2029"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-3876-2019.introduced.txt",
+          "sha256": "f8feffab551e35f0222b837559bf7b533dd7e15fe95bdb974b199a8b77d18335"
+        }
+      }
     }
   ],
   "searches": [

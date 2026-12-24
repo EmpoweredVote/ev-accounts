@@ -36,7 +36,11 @@
 - A spending rider that bars permits or leases: the amendment vote takes the rung of the act it bars. The whole spending bill is `multi-subject`.
 - A permitting bill that also covers pipelines or power lines: seat it on the drilling part; `multi-subject` only if another part is evidence for another compass topic.
 - A resolution or memorial counts only when a resolved clause names the limit, duty, tax, place or approval to change or keep. General calls for more or less energy, and clauses that only support, oppose, praise or condemn, are `direction-only`.
-- **Vote gate** _(head)_: a floor vote seats nobody when 10 or more of its Yes voters have other acts all on one side, and over 20% of those are on the other side from the bill. It only removes. Gated so far: CA AB 218 (2023), ND HB 1279 (2025), PA HB 1144 (2021).
+- **Vote gate** _(head)_: a floor vote seats nobody when 10 or more of its Yes voters have other acts all on one side, and over 20% of those are on the other side from the bill. It only removes. Gated so far: CA AB 218 (2023), ND HB 1279 (2025), TX HB 591 (2023), TX HB 3159 (2025), UT SB 207 (2025), VA SB 1165 (2019), VA HB 2334 (2023). Sponsors still count. PA HB 1144 (2021) is no longer listed: its text does not settle a rung, so it is `direction-only`.
+- The vote gate also covers the Virginia coal tax credit bills of 2015 to 2018 (HB 1879, SB 1161, HB 298, SB 44, SB 1470, SB 378): too few Yes voters have other acts for the 10-voter test, but every one already seated sits on rung 2 or 3. _(head, 2026-12-24)_
+- A statewide ban on one drilling method (fracking) for five years or more: 3, as a named area closed is. _(head, 2026-12-24)_
+- A tax on extraction, or a tax break for it, allowed to run on past its end date counts as kept: the tax 3, the tax break 4. _(head, 2026-12-24)_
+- A bill any reader marks as several subjects takes no rung. _(head, 2026-12-24)_
 
 **No rung**
 - `direction-only`: a No vote on any of these acts; a bill that only makes a company disclose, report or give notice; a pause that is timed or waits for a review (the review part is `study-directive`); one site's permit decided under existing rules; a rule on how agencies make rules; a bill that states a right and changes no limit, duty or tax.

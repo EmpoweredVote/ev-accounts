@@ -2382,6 +2382,84 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f9ab7ca86fc392c90b77bbf28e63d494b54bdf12552adac0311ecd0b23e85194",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1710",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1710-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-08-02",
+      "note": "co sponsor of US-S-1710-2017 (cosponsor 2017-08-02): S 1710 (115th Congress): Close Big Oil Tax Loopholes Act.",
+      "subjects": [
+        "Limits the deduction for drilling costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:57:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-1710-2017.introduced.txt",
+          "sha256": "f026ede8ec7f1c72039faf382369205b592e2c71d0e931534065f27c86e4687e"
+        }
+      }
+    },
+    {
+      "id": "95495058c4867ba37d046cae18ef96ebd33848f199dfe91aa864dc30f189d1ee",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3710",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-3710-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-05-13",
+      "note": "co sponsor of US-S-3710-2020 (cosponsor 2020-05-13): S 3710 (116th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Requires mine operators to give miners protective equipment and supplies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-3710-2020.introduced.txt",
+          "sha256": "f7f2813f88abcf3a2cc2f884b934ba8504f3a5b9f47f7b8964cc5bd101317d01"
+        }
+      }
+    },
+    {
+      "id": "d23ef85020daa8fe1401956c38756fe304ef80a21ea2e12ec7c8de34c010dc58",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/184",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-184-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-02",
+      "note": "co sponsor of US-S-184-2021 (cosponsor 2021-02-02): S 184 (117th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Mine operators, coal included, must adopt an infectious disease control plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-184-2021.introduced.txt",
+          "sha256": "4632bafbf98f4a9ac438a510869b83b25aa750efad0f9575ffdb8b8dd7eb8a55"
+        }
+      }
     }
   ],
   "searches": [

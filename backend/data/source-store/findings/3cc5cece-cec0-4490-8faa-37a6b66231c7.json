@@ -2295,6 +2295,110 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "76fd80a98c8177b82abda9b038aa9c3121b548c56a20d1bfe23a83fd89cc538e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3488",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-3488-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-03-12",
+      "note": "co sponsor of US-S-3488-2020 (cosponsor 2020-03-12): S 3488 (116th Congress): A bill to amend the Mineral Leasing Act to repeal a provision relating to the suspension, waiver, or reduction of rents or royalties by the Secretary of the Interior to promote development or operation, to amend the Outer Continental Shelf Lands Act to limit the authority of the Secretary to reduce or eliminate certain royalties and net profit shares, and for other purposes.",
+      "subjects": [
+        "Repeals the power to suspend, waive or reduce rents and royalties under the Mineral Leasing Act"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:54:39.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-3488-2020.introduced.txt",
+          "sha256": "c139844c186bebdf117162d4c58f78568b666cb689c3ba8b53bfd5baa61ca75f"
+        }
+      }
+    },
+    {
+      "id": "222d2b8aadee476b6f6f56ff4573de1cc6ddd7b69f24b125ce03e1dede9c0353",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3802",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-3802-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-10",
+      "note": "co sponsor of US-S-3802-2022 (cosponsor 2022-03-10): S 3802 (117th Congress): Big Oil Windfall Profits Tax Act.",
+      "subjects": [
+        "Puts a per-barrel windfall profits tax on large crude oil producers and importers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-3802-2022.introduced.txt",
+          "sha256": "008eab5d28d20ba5d9c6d18385c0030515996fe901db26019b4750ca2167cf1c"
+        }
+      }
+    },
+    {
+      "id": "c0211e268af1b7b78a0e46eed8113ab7128c28ae423c3080db00041fdf887197",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2720",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-2720-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-04-19",
+      "note": "co sponsor of US-S-2720-2018 (cosponsor 2018-04-19): S 2720 (115th Congress): Clean Coasts Act.",
+      "subjects": [
+        "Writes offshore well control and Arctic drilling safety rules into law"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T19:34:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2720-2018.introduced.txt",
+          "sha256": "5cc9210c8f4545012e85457912d05bcf61a0bffd8b8dce6c2ec5bde466213b45"
+        }
+      }
+    },
+    {
+      "id": "4ff226d540f8270c38913d34ff9bf9b4aaa5597ffc9a1129226c7e3c3b11a7bb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1167",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1167-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2021-04-15",
+      "note": "prime sponsor of US-S-1167-2021 (introduced 2021-04-15): S 1167 (117th Congress): End Polluter Welfare Act of 2021.",
+      "subjects": [
+        "Ends the tax credit for oil and gas from marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-1167-2021.introduced.txt",
+          "sha256": "38274900933ccd7c1e31532e908779e7150885ac8b0e3f946201c18f605f08be"
+        }
+      }
     }
   ],
   "searches": [

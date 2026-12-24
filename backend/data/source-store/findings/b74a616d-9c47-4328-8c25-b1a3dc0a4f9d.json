@@ -2180,6 +2180,110 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7669c07a1e31a651f57d6e16d74455b21bc530a6dd949fb675b59397bed71c6f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4888",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4888-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-03-13",
+      "note": "co sponsor of US-HR-4888-2018 (cosponsor 2018-03-13): HR 4888 (115th Congress): Safe COAST Act.",
+      "subjects": [
+        "Writes offshore production safety and well control rules into law"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:57:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-4888-2018.introduced.txt",
+          "sha256": "7132ac45b06fc9129aa790ed08077e7e0594e05ae8d636a804f673bd59b7b006"
+        }
+      }
+    },
+    {
+      "id": "f9fa0d0552a71bdc8979064184f2b1bce4eaf1adbfb837ea659db83e84e14f40",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/7700",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7700-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-07-21",
+      "note": "co sponsor of US-HR-7700-2020 (cosponsor 2020-07-21): HR 7700 (116th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Mine operators, coal included, must adopt an infectious disease control plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-7700-2020.introduced.txt",
+          "sha256": "b1911c0c9b2c2a2d426966d4b7f6d3f8af52542934b1821a10c54c3f91ed4cc7"
+        }
+      }
+    },
+    {
+      "id": "5d676ae8d9fd590a81e388a9a6f9318f289a6cabba6913bfd9a16747c291369d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/646",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-646-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-02-01",
+      "note": "co sponsor of US-HR-646-2021 (cosponsor 2021-02-01): HR 646 (117th Congress): COVID–19 Mine Worker Protection Act.",
+      "subjects": [
+        "Mine operators, coal included, must adopt an infectious disease control plan"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-646-2021.introduced.txt",
+          "sha256": "d3cc3fe04570e97a4fb37a956ad8085f7bf8fb52cadaa73aa193495a2256eff3"
+        }
+      }
+    },
+    {
+      "id": "fde644aa27701097498e4c1499a3743d9bac953048132298c653419c3e400a17",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/1903",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1903-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-27",
+      "note": "co sponsor of US-HR-1903-2017 (cosponsor 2018-02-27): HR 1903 (115th Congress): Robert C. Byrd Mine Safety Protection Act of 2017.",
+      "subjects": [
+        "Requires underground coal mine operators to sample dust for explosion risk"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:00:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-1903-2017.introduced.txt",
+          "sha256": "8f69c25c49801fd3c50260d4a195626a9d989723a9759db7140b48b535a09e82"
+        }
+      }
     }
   ],
   "searches": [

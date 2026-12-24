@@ -1165,6 +1165,58 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ad93b0f1dcaaf8cc63329c9b431cb674d6f49203ddb55a1335f6b8e23dcefe4d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/senate-bill/3330",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-S-3330-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-02-25",
+      "note": "co sponsor of US-S-3330-2020 (cosponsor 2020-02-25): S 3330 (116th Congress): Fair Returns for Public Lands Act of 2020.",
+      "subjects": [
+        "Raises the onshore oil and gas royalty rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-3330-2020.introduced.txt",
+          "sha256": "0d9eb5989bb5e18e946cb997e8504193a95b4b5fd556445ba5552b8873db0c2b"
+        }
+      }
+    },
+    {
+      "id": "19709baa5c958386e7a0ecb05f57abc04df254f7f18ade3e0a52e29be5ef7b3a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/624",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-624-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-09",
+      "note": "co sponsor of US-S-624-2021 (cosponsor 2021-03-09): S 624 (117th Congress): Fair Returns for Public Lands Act of 2021.",
+      "subjects": [
+        "Raises the onshore oil and gas royalty rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-624-2021.introduced.txt",
+          "sha256": "21e351466085d3e28674f7eed3cbf3c9c8451ca8804b5eb203208128ba5017dc"
+        }
+      }
     }
   ],
   "searches": [

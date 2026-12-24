@@ -2424,6 +2424,84 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "228c1133594696e04c5be966f00f9b5844c0726004656c1bbad0d8e2b3378194",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2810",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2810-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-07",
+      "note": "co sponsor of US-S-2810-2021 (cosponsor 2022-03-07): S 2810 (117th Congress): Black Lung Benefits Disability Trust Fund Solvency Act of 2021.",
+      "subjects": [
+        "Extends the coal excise tax for ten years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-2810-2021.introduced.txt",
+          "sha256": "7b92104c6d211e8d22abfb8a326664ee6ee2deda289beff86a00c656a8557e7d"
+        }
+      }
+    },
+    {
+      "id": "c0211e268af1b7b78a0e46eed8113ab7128c28ae423c3080db00041fdf887197",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2720",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-2720-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-04-19",
+      "note": "co sponsor of US-S-2720-2018 (cosponsor 2018-04-19): S 2720 (115th Congress): Clean Coasts Act.",
+      "subjects": [
+        "Writes offshore well control and Arctic drilling safety rules into law"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T19:34:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2720-2018.introduced.txt",
+          "sha256": "5cc9210c8f4545012e85457912d05bcf61a0bffd8b8dce6c2ec5bde466213b45"
+        }
+      }
+    },
+    {
+      "id": "531b8cbf37f027c514e769a143af1403f2557cca2a485b07187054dae1083fd3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1167",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1167-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-15",
+      "note": "co sponsor of US-S-1167-2021 (cosponsor 2021-04-15): S 1167 (117th Congress): End Polluter Welfare Act of 2021.",
+      "subjects": [
+        "Ends the tax credit for oil and gas from marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-1167-2021.introduced.txt",
+          "sha256": "38274900933ccd7c1e31532e908779e7150885ac8b0e3f946201c18f605f08be"
+        }
+      }
     }
   ],
   "searches": [

@@ -3386,6 +3386,58 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e0342a4a7dc7f187d8874dc2982f7b50c03464873856733c21a12dcc12b3b820",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2133",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2133-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-03-23",
+      "note": "co sponsor of US-HR-2133-2021 (cosponsor 2021-03-23): HR 2133 (117th Congress): FRESHER Act of 2021.",
+      "subjects": [
+        "Ends the stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2133-2021.introduced.txt",
+          "sha256": "547b63fe7e833b3b3fa36b84082789850b86c7c5bc773b19d54bd946db1bdd45"
+        }
+      }
+    },
+    {
+      "id": "c59aedd724a5c5f5512b8ac8383e2ab0633018846d67e61fd43cc9153204a12f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6090",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6090-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-18",
+      "note": "co sponsor of US-HR-6090-2025 (cosponsor 2025-11-18): HR 6090 (119th Congress): FRESHER Act of 2025.",
+      "subjects": [
+        "Strikes the Clean Water Act stormwater permit exemption for oil, gas and mining operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T19:26:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6090-2025.introduced.txt",
+          "sha256": "20843de8b311d233774285e1fb6f9ef96a2695d04f127d50d8adca5074922a21"
+        }
+      }
     }
   ],
   "searches": [

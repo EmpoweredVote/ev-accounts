@@ -294,6 +294,684 @@
           "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
         }
       }
+    },
+    {
+      "id": "192478df5a4313092c488dc10f089eacf58c7e2d34f771ad92408c8c42595a0a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9319",
+      "date": "2019-02-21",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1056-2019",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2019-02-21: yea (tally 31–3); census gate: near-unanimous.",
+      "subjects": [
+        "state preemption of local firearm and ammunition ordinances",
+        "attorney general enforcement and attorney's fees"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (House Engrossed, 2019-02-08; official copy, https://mylrc.sdlegislature.gov/api/Documents/53361.pdf (sdlegislature.gov DocumentId 53361, BillId 9319)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1056-2019.house_engrossed.pdf",
+          "sha256": "ba02e5e810efd1bf262e16e36ce2c4eb6ce57d0d64098e7e9aff2f5c708fbbde"
+        }
+      }
+    },
+    {
+      "id": "9e390f43af1d911461bea6daef27c17d6ea3ad620995a3f54f329a6fc0f3b803",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22756",
+      "date": "2022-02-02",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1065-2022",
+      "act": "yea",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass, 2022-02-02: yea (tally 34–0); census gate: near-unanimous.",
+      "subjects": [
+        "repeal recognition of out-of-state concealed pistol permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Introduced, 2022-01-12; official copy, https://mylrc.sdlegislature.gov/api/Documents/226929.pdf (sdlegislature.gov DocumentId 226929, BillId 22756)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1065-2022.introduced.pdf",
+          "sha256": "f18d046ee4a30e7f6575b652c7622b7dc22b59bd522b48f7d9db22ed6852313f"
+        }
+      }
+    },
+    {
+      "id": "b851ddd774601098798d30d8cc499bb1d8dcbfbaf832f483333fb66494b57999",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9535",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-50-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced text (Introduced by:)",
+      "note": "co sponsor of SD-SB-50-2019 (introduced text (Introduced by:)): SB50 (2019 Regular): remove restrictions regarding the carrying of a concealed weapon in the state capitol by permit holders..",
+      "subjects": [
+        "end firearm ban in the state capitol"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2019-01-17; official copy, https://mylrc.sdlegislature.gov/api/Documents/51885.pdf (sdlegislature.gov DocumentId 51885, BillId 9535)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-50-2019.senate_judiciary_engrossed.pdf",
+          "sha256": "a768b5493d59b08ad08beb4865f98fc91ae4ac04a187d97ad3136d34acb6680f"
+        }
+      }
+    },
+    {
+      "id": "088d25aa074a9828d428fdac40bd90935ce9942c79cd958d17375e82d54dfba9",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9535",
+      "date": "2019-01-30",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-50-2019",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2019-01-30: yea (tally 10–22); census gate: none.",
+      "subjects": [
+        "end firearm ban in the state capitol"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 30 (2026-12-23), from the stored bill files of the South Dakota setup; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-12-24T04:09:33.280Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "113b7b1a842d273f9d4a69a494ebc35e03c116b6328e2ed78ab4d204bade8e8e",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9053",
+      "date": "2018-02-20",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-115-2018",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2018-02-20: yea (tally 16–17); census gate: none.",
+      "subjects": [
+        "concealed pistol allowed while driving a motorcycle"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Transportation Engrossed, 2018-02-14; official copy, https://mylrc.sdlegislature.gov/api/Documents/49263.pdf (sdlegislature.gov DocumentId 49263, BillId 9053)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-115-2018.senate_transportation_engrossed.pdf",
+          "sha256": "0c56952c6b551a561fa9a9013566ea11f943f369675c46ca520a9d61dc783b41"
+        }
+      }
+    },
+    {
+      "id": "e8f1e56f1f7e88d82c3d2f0089cfdbe9c2b3aa53f0a8f8141321fa30b7b66f1a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9112",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1209-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced text (Introduced by:)",
+      "note": "co sponsor of SD-HB-1209-2018 (introduced text (Introduced by:)): HB1209 (2018 Regular): require a National Instant Criminal Background Check for certain concealed carry permits..",
+      "subjects": [
+        "federal instant background check for concealed pistol permits",
+        "background check on permit renewal"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2018-02-28; official copy, https://mylrc.sdlegislature.gov/api/Documents/50077.pdf (sdlegislature.gov DocumentId 50077, BillId 9112)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1209-2018.senate_judiciary_engrossed.pdf",
+          "sha256": "f01335771904fbd81c2f13f5ad44299caf0c377822c86be6da51aa4ec662717d"
+        }
+      }
+    },
+    {
+      "id": "d199f02685491998e7f5d7ab804983db7f284dcedac446fd71d2352909d263e7",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9112",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1209-2018",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2018-03-05: yea (tally 31–1); census gate: near-unanimous.",
+      "subjects": [
+        "federal instant background check for concealed pistol permits",
+        "background check on permit renewal"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2018-02-28; official copy, https://mylrc.sdlegislature.gov/api/Documents/50077.pdf (sdlegislature.gov DocumentId 50077, BillId 9112)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1209-2018.senate_judiciary_engrossed.pdf",
+          "sha256": "f01335771904fbd81c2f13f5ad44299caf0c377822c86be6da51aa4ec662717d"
+        }
+      }
+    },
+    {
+      "id": "6b6fa1e2adb294f371cd817a0a6602c806ccbd307f93334ca7f79ded3cc51fbe",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/8669",
+      "date": "2018-01-31",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-87-2018",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2018-01-31: yea (tally 16–19); census gate: none.",
+      "subjects": [
+        "firearm-free zones need screening or trained staff"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2018-01-25; official copy, https://mylrc.sdlegislature.gov/api/Documents/48004.pdf (sdlegislature.gov DocumentId 48004, BillId 8669)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-87-2018.senate_judiciary_engrossed.pdf",
+          "sha256": "a3713e4e15f58be4b3f9cc207a17e251bf5df325141f150adc70cc5976f2c672"
+        }
+      }
+    },
+    {
+      "id": "f8b3b253beb5e8373f35d62121348ee7fe8f617ff13334a794329605ab20b35a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9797",
+      "date": "2019-02-20",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-115-2019",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2019-02-20: yea (tally 20–13); census gate: none.",
+      "subjects": [
+        "ban on firearms in the state capitol",
+        "concealed carry in capitol with enhanced permit and 24-hour notice"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2019-02-14; official copy, https://mylrc.sdlegislature.gov/api/Documents/53742.pdf (sdlegislature.gov DocumentId 53742, BillId 9797)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-115-2019.senate_judiciary_engrossed.pdf",
+          "sha256": "6b9c04207c0ed7c28a9160966a528c090aaa0d8fa047660df17eee502ad0d00d"
+        }
+      }
+    },
+    {
+      "id": "98ddaa5c5c6f831503ac6a5fd557934c6ec543ec9864406494d6ba1c04577c51",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9681",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-9-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced text (Introduced by:)",
+      "note": "co sponsor of SD-SB-9-2019 (introduced text (Introduced by:)): SB9 (2019 Regular): provide for the Firearms Protection Act..",
+      "subjects": [
+        "state bodies may not restrict concealed pistol carry",
+        "residents may sue to enforce"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Military and Veterans Affairs Engrossed, 2019-02-21; official copy, https://mylrc.sdlegislature.gov/api/Documents/54051.pdf (sdlegislature.gov DocumentId 54051, BillId 9681)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-9-2019.senate_military_and_veterans_affairs_engrossed.pdf",
+          "sha256": "73d1a22061cda7294f838ac7098fa76c56707137da5c1f03eccfee312b1bb846"
+        }
+      }
+    },
+    {
+      "id": "31b021d84e628e881516096ac0876decd240ba3834fd4499375ad54e39f18fa5",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9681",
+      "date": "2019-02-25",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-9-2019",
+      "act": "nay",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2019-02-25: nay (tally 4–31); census gate: none.",
+      "subjects": [
+        "state bodies may not restrict concealed pistol carry",
+        "residents may sue to enforce"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Military and Veterans Affairs Engrossed, 2019-02-21; official copy, https://mylrc.sdlegislature.gov/api/Documents/54051.pdf (sdlegislature.gov DocumentId 54051, BillId 9681)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-9-2019.senate_military_and_veterans_affairs_engrossed.pdf",
+          "sha256": "73d1a22061cda7294f838ac7098fa76c56707137da5c1f03eccfee312b1bb846"
+        }
+      }
+    },
+    {
+      "id": "b573ff3c566202e56d306711e5852a46aa0704f597fb34ae1964084e6ae59b4a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/12302",
+      "date": "2021-02-05",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1043-2021",
+      "act": "yea",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass, 2021-02-05: yea (tally 31–0); census gate: near-unanimous.",
+      "subjects": [
+        "officer shooting qualification accepted for enhanced concealed permit renewal"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Introduced, 2021-01-09; official copy, https://mylrc.sdlegislature.gov/api/Documents/210676.pdf (sdlegislature.gov DocumentId 210676, BillId 12302)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1043-2021.introduced.pdf",
+          "sha256": "1c3c87c159ec056576bb93658d3ddff07c26ef1df3fc10c6b8e91b15a2e6d436"
+        }
+      }
+    },
+    {
+      "id": "bc966b86781a2510d99d877d4ca3531d40bfd1a7af9420fa9af63618e9d3ab8a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/11561",
+      "date": "2020-02-10",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-98-2020",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2020-02-10: yea (tally 30–5); census gate: none.",
+      "subjects": [
+        "capitol carry notice runs to December 31 each year"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2020-02-06; official copy, https://mylrc.sdlegislature.gov/api/Documents/66883.pdf (sdlegislature.gov DocumentId 66883, BillId 11561)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-98-2020.senate_judiciary_engrossed.pdf",
+          "sha256": "1251b7134f4f6b6679a4746d23271fa95fe0cc5479d50d9dff064e78de01cb0b"
+        }
+      }
+    },
+    {
+      "id": "dfce727275bbc0db76a312c6296509c3c27ec39b28e4db37afc71e01bf22b96d",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/12070",
+      "date": "2020-02-25",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-169-2020",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2020-02-25: yea (tally 28–7); census gate: none.",
+      "subjects": [
+        "county employees may carry firearms in courthouses",
+        "county commission can waive the employee exception"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2020-02-21; official copy, https://mylrc.sdlegislature.gov/api/Documents/68293.pdf (sdlegislature.gov DocumentId 68293, BillId 12070)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-169-2020.senate_judiciary_engrossed.pdf",
+          "sha256": "57a69d22a9fcb08800fa6ff552b90a60e3c2db7d0ae4ee70ed61dfe541a78391"
+        }
+      }
+    },
+    {
+      "id": "d5eb0283abfeec228b172d89b719754d936469520f2f5e382e17b62b17cbf896",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22954",
+      "date": "2022-03-02",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1162-2022",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2022-03-02: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "legal definition of a loaded firearm"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (House Agriculture and Natural Resources Engrossed, 2022-02-22; official copy, https://mylrc.sdlegislature.gov/api/Documents/234275.pdf (sdlegislature.gov DocumentId 234275, BillId 22954)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1162-2022.house_agriculture_and_natural_resources_engrossed.pdf",
+          "sha256": "d0fc72eb10fc3ec47b802b1d32221eb1aa0c5f39139c2bf64cd6b6522ff5fbca"
+        }
+      }
+    },
+    {
+      "id": "0b11414ac4ce58608cb40b2187ac21acc16861aa4d9ff6d70ea2d0956c51d26e",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/8913",
+      "date": "2018-03-05",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1083-2018",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2018-03-05: yea (tally 30–1); census gate: near-unanimous.",
+      "subjects": [
+        "restricted enhanced carry permit for ages 18-20",
+        "fingerprinting at no extra charge",
+        "permit name and address updates"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Senate Judiciary Engrossed, 2018-02-28; official copy, https://mylrc.sdlegislature.gov/api/Documents/50081.pdf (sdlegislature.gov DocumentId 50081, BillId 8913)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1083-2018.senate_judiciary_engrossed.pdf",
+          "sha256": "2eb82eaeefbe2f4669073bdc654cd44a406d7c930e73cf00e05c47fdb0acd190"
+        }
+      }
+    },
+    {
+      "id": "54c0bf172f829899b548f9055fa28aee31e58ea371c0003094cb5624d805365f",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9724",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1041-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced text (Introduced by:)",
+      "note": "co sponsor of SD-HB-1041-2019 (introduced text (Introduced by:)): HB1041 (2019 Regular): provide for the carrying of a concealed pistol without a permit..",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba042c42637640f5e600fab84fe2991d5da6c1ad972c8bd8d1ab825abd90991f",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9020",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1271-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, introduced text (Introduced by:)",
+      "note": "co sponsor of SD-HB-1271-2018 (introduced text (Introduced by:)): HB1271 (2018 Regular): revise certain provisions regarding the carrying of certain guns on certain premises..",
+      "subjects": [
+        "gun ban limited to public school premises",
+        "exemptions for nonpublic schools and churches"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Introduced, 2018-01-31; official copy, https://mylrc.sdlegislature.gov/api/Documents/48282.pdf (sdlegislature.gov DocumentId 48282, BillId 9020)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1271-2018.introduced.pdf",
+          "sha256": "0f315b19898430fb4c45381472e226e4f7e8d07dae285583f9900e423769030b"
+        }
+      }
+    },
+    {
+      "id": "a5cd12a344f3996912acbd5e57e96432c6843e59752fabbcb9fc59c6d48b437b",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9020",
+      "date": "2018-03-01",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1271-2018",
+      "act": "yea",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass, 2018-03-01: yea (tally 28–6); census gate: none.",
+      "subjects": [
+        "gun ban limited to public school premises",
+        "exemptions for nonpublic schools and churches"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Introduced, 2018-01-31; official copy, https://mylrc.sdlegislature.gov/api/Documents/48282.pdf (sdlegislature.gov DocumentId 48282, BillId 9020)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1271-2018.introduced.pdf",
+          "sha256": "0f315b19898430fb4c45381472e226e4f7e8d07dae285583f9900e423769030b"
+        }
+      }
+    },
+    {
+      "id": "b98b95851e701d95ee857047b2d370d195b2d947cadaaced604cca82bc35b4ff",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9836",
+      "date": "2019-02-25",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-79-2019",
+      "act": "nay",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass, 2019-02-25: nay (tally 12–21); census gate: none.",
+      "subjects": [
+        "firearm theft is a Class 4 felony at any value"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (Introduced, 2019-01-24; official copy, https://mylrc.sdlegislature.gov/api/Documents/52140.pdf (sdlegislature.gov DocumentId 52140, BillId 9836)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-SB-79-2019.introduced.pdf",
+          "sha256": "f93deebcd03b4227655144336203999bca83caa4529956928eb52ab3d7e2113c"
+        }
+      }
+    },
+    {
+      "id": "4269c470b65d2e270c632baede6ceadf65f324ae24e2d533c2c5f938bf89cb7f",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9374/51605",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-47-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced text (Introduced by:)",
+      "note": "prime sponsor of SD-SB-47-2019 (introduced text (Introduced by:)): Senate Bill No. 47 (94th Session, 2019): An Act to repeal and revise certain provisions regarding permits to carry a concealed pistol.",
+      "subjects": [
+        "carry a concealed gun without a permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "T2 (source-collector subagent, gun-policy Stage 1, 2026-10-29); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-10-29T23:30:09.001Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage1/raw/T2-docs/SD_SB47_intro_51605.pdf",
+          "sha256": "0466d77011414fe00091581533ef0c56b6517e871eb47c4d1e116e852eb5a663"
+        }
+      }
+    },
+    {
+      "id": "d7f5b45636fcbcee8ecf77e1041cd36850513fa414a5c2dedac60e6f0b33e9b7",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9374/51605",
+      "date": "2019-01-22",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-47-2019",
+      "act": "yea",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass, 2019-01-22: yea (tally 23–11); census gate: none.",
+      "subjects": [
+        "carry a concealed gun without a permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "T2 (source-collector subagent, gun-policy Stage 1, 2026-10-29); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-10-29T23:30:09.001Z",
+        "method": "webfetch",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage1/raw/T2-docs/SD_SB47_intro_51605.pdf",
+          "sha256": "0466d77011414fe00091581533ef0c56b6517e871eb47c4d1e116e852eb5a663"
+        }
+      }
+    },
+    {
+      "id": "d203b4ce657416ad2372ec58771710c9394a6da64505efe989dac44d91e7698d",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/12021",
+      "date": "2020-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1182-2020",
+      "act": "yea",
+      "motion": "Senate Do Pass Amended",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass Amended, 2020-03-03: yea (tally 29–6); census gate: none.",
+      "subjects": [
+        "concealed pistol permit renewal window and grace period",
+        "live-fire training proof to renew enhanced permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (South Dakota) (gun-policy Stage 5, South Dakota); operative text read by a Sonnet fill agent from the official South Dakota text (House State Affairs Engrossed, 2020-02-20; official copy, https://mylrc.sdlegislature.gov/api/Documents/68108.pdf (sdlegislature.gov DocumentId 68108, BillId 12021)); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-17T21:51:15.348062Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/SD-HB-1182-2020.house_state_affairs_engrossed.pdf",
+          "sha256": "998b1339fd0d07fd040efe8ef1c82f3e731477bb8304c821b27693fe16297a97"
+        }
+      }
+    },
+    {
+      "id": "3183d1903be6ae9abe6a01e6a8e28f3ca0d958bf058e68d5f966a54a3fa424d1",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9935",
+      "date": "2019-02-19",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-122-2019",
+      "act": "yea",
+      "motion": "Senate Do Pass",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "SD Senate, Senate Do Pass, 2019-02-19: yea (tally 10–24); census gate: none.",
+      "subjects": [
+        "campus firearm policies preempted at public colleges"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 30 (2026-12-23), from the stored bill files of the South Dakota setup; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-12-24T04:09:33.280Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -363,6 +1041,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 24,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

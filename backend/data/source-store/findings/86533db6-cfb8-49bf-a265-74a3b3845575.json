@@ -2928,6 +2928,58 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4e3b9edac554a4b0c8d0cfa4e6a8adc44c390d0a923143536a076055596c3c41",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/2102",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2102-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-06-08",
+      "note": "co sponsor of US-HR-2102-2021 (cosponsor 2021-06-08): HR 2102 (117th Congress): End Polluter Welfare Act of 2021.",
+      "subjects": [
+        "Ends the tax credit for oil and gas from marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-2102-2021.introduced.txt",
+          "sha256": "9852660ecf1d6ea5dee6d7f11e2b83a83f81e7e2961d245613a00da267f99977"
+        }
+      }
+    },
+    {
+      "id": "21b431079cad9299ed429ffe97287583b1a1b7727cac1bb2b5f4a9686158031b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/6289",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6289-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2020-03-19",
+      "note": "co sponsor of US-HR-6289-2020 (cosponsor 2020-03-19): HR 6289 (116th Congress): STOP Act of 2020.",
+      "subjects": [
+        "Repeals Interior's power to waive or cut rents and royalties on onshore leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-6289-2020.introduced.txt",
+          "sha256": "f31bab9e8d4a1df86cbbc27f5fc61a4cee021b96fe5bd40a200cd27e8313ccd6"
+        }
+      }
     }
   ],
   "searches": [

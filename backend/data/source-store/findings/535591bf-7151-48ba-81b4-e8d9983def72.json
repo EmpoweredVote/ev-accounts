@@ -1996,6 +1996,58 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3790ce09f6f5b3d08f7410c341422713ef5c80590875c46ef95ba2141fdea506",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/2810",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-2810-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-01-31",
+      "note": "co sponsor of US-S-2810-2021 (cosponsor 2022-01-31): S 2810 (117th Congress): Black Lung Benefits Disability Trust Fund Solvency Act of 2021.",
+      "subjects": [
+        "Extends the coal excise tax for ten years"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-2810-2021.introduced.txt",
+          "sha256": "7b92104c6d211e8d22abfb8a326664ee6ee2deda289beff86a00c656a8557e7d"
+        }
+      }
+    },
+    {
+      "id": "222d2b8aadee476b6f6f56ff4573de1cc6ddd7b69f24b125ce03e1dede9c0353",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3802",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-3802-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-10",
+      "note": "co sponsor of US-S-3802-2022 (cosponsor 2022-03-10): S 3802 (117th Congress): Big Oil Windfall Profits Tax Act.",
+      "subjects": [
+        "Puts a per-barrel windfall profits tax on large crude oil producers and importers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-3802-2022.introduced.txt",
+          "sha256": "008eab5d28d20ba5d9c6d18385c0030515996fe901db26019b4750ca2167cf1c"
+        }
+      }
     }
   ],
   "searches": [

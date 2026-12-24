@@ -1,6 +1,288 @@
 {
   "politician_id": "6451060b-575e-4729-bbbe-8d10581a738b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "185e9955ebf31c2d24fe8c1d4174f2bc4f71d1f09ce592895d54cdb0f9442b35",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/74500",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2111-2021",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2021-02-24: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "state and local non-cooperation with conflicting federal firearm rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2111-2021.chaptered.html",
+          "sha256": "45ea8e85fbc2a7e034e07d63f5e80f3b848ccbcefd65120293e76ac59569fecf"
+        }
+      }
+    },
+    {
+      "id": "1a5413970ead1ec5bae54a4b0df4032d6980c08a1cb950906c3ab91000f1c51c",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76920",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2414-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-17: nay (tally 31–27); census gate: none.",
+      "subjects": [
+        "loaded-firearm limit removed for vehicles on school grounds"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2414-2022.engrossed.html",
+          "sha256": "e01803f8448e86e0a931318466176235ca3c2c5818509493c15669d48c9221f1"
+        }
+      }
+    },
+    {
+      "id": "dc9df6a847c998ffab387c3b7f4c276f5f45b2547b494520e8ec9aab42c0611a",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78706",
+      "date": "2023-04-04",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1109-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-04-04: nay (tally 31–28); census gate: none.",
+      "subjects": [
+        "suppressors removed from prohibited weapons list"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-SB-1109-2023.engrossed.html",
+          "sha256": "837e8c7cea691c075629d0bad7c7740938a2973ca4d251f8fe3874dfc6f46db3"
+        }
+      }
+    },
+    {
+      "id": "a4347bbf6de4075ab31089d97284351e238303357165ad961d689b0e754abb9b",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76818",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2316-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-17: nay (tally 31–28); census gate: none.",
+      "subjects": [
+        "permit holders exempt from public-building and public-event carry request rule",
+        "secured facilities, schools and bars excluded"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2316-2022.engrossed.html",
+          "sha256": "4dec07451f487707350ba056eaf9213053029d2b5e8bc164bb3ef712033f30b3"
+        }
+      }
+    },
+    {
+      "id": "b411d8ca3739682da947e1867580657d58eb7043967be1dbb948f3d585583319",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76967",
+      "date": "2022-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2489-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-22: nay (tally 29–30); census gate: none.",
+      "subjects": [
+        "concealed carry permit for ages 18 to 20",
+        "provisional permit converts to full permit at 21",
+        "exemption from under-21 concealed carry offence",
+        "recognition of other states provisional permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2489-2022.engrossed.html",
+          "sha256": "41c4a28ad4b09f59de39c539ceeffe273ca4a0f8f7fe8fa4b03f2adfc232c145"
+        }
+      }
+    },
+    {
+      "id": "0b1b12e74b0df950f2a39f7cfe49ef473d8d15489a624079a11ee0be448899aa",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76967",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2489-2022",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2022-02-24: nay (tally 30–29); census gate: none.",
+      "subjects": [
+        "concealed carry permit for ages 18 to 20",
+        "provisional permit converts to full permit at 21",
+        "exemption from under-21 concealed carry offence",
+        "recognition of other states provisional permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2489-2022.engrossed.html",
+          "sha256": "41c4a28ad4b09f59de39c539ceeffe273ca4a0f8f7fe8fa4b03f2adfc232c145"
+        }
+      }
+    },
+    {
+      "id": "30a80e2ad78ffa7046115734eb92e99dfd51850950d3d7fa128d47dbc1677326",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78523",
+      "date": "2023-02-21",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2394-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-02-21: nay (tally 31–29); census gate: none.",
+      "subjects": [
+        "no state help enforcing special federal taxes on guns and ammunition"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-HB-2394-2023.engrossed.html",
+          "sha256": "199e1da01376ea5bfcc4a3058e5bebb025c34a22056f6d967647ca0c5c36a9fe"
+        }
+      }
+    },
+    {
+      "id": "ba9a6ae5cc4313415a319a6e6e8b56a9777591aab13c6c30a4461c80f2b1c513",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/78984",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1331-2023",
+      "act": "nay",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2023-04-11: nay (tally 31–26); census gate: none.",
+      "subjects": [
+        "permit-holding parents may carry on school grounds",
+        "school boards barred from banning such carry",
+        "exception to school-grounds weapons offence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by a Sonnet fill agent from the official azleg.gov HTML of the version named in note (via LegiScan getBillText; change marks kept); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-11T03:51:26.779713Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/AZ-SB-1331-2023.engrossed.html",
+          "sha256": "340c166fe3fc1891d31da368cc2af33848661f748b1c6757143b7546a3ea5d47"
+        }
+      }
+    },
+    {
+      "id": "e232dfce793a7f53ce2689fb95a1fc3349bb90895c26706b1c07cf2a2e71b7aa",
+      "kind": "own-words",
+      "url": "https://www.amishforarizona.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "In Congress, he’ll continue to work to keep our communities safe by taking action to reduce gun violence, fully funding our police, and stopping the flow of fentanyl across the border.",
+      "note": "Own campaign site for Congress, 2026. Campaign site for Congress, issues page, public safety section; general statement that names no specific gun law",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc5b2d100177713bb3a49d6e6906610600ec5cd42b3300f3024eefe5088f8da7",
+      "kind": "own-words",
+      "url": "https://www.amishforarizona.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As an emergency room physician, Amish has seen firsthand the devastating impacts of gun violence and illegal drug trafficking.",
+      "note": "Own campaign site for Congress, 2026. Campaign site for Congress, issues page, public safety section, about experience as a physician",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +298,20 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 10,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }
