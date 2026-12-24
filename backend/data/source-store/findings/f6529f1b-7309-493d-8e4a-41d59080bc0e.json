@@ -1,6 +1,50 @@
 {
   "politician_id": "f6529f1b-7309-493d-8e4a-41d59080bc0e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b20d636e8d8228c4e05a75ef638bfb97fa1673ad1a2844f930a9f660a2832627",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/philadelphia-city-council-harrisburg-stricter-gun-laws-curtis-jones/",
+      "date": "2023-04-01",
+      "date_precision": "day",
+      "passage": "I just think that if we are allowed all those kinds of freedoms and we can do what Connecticut has done,” Jones said. “Connecticut has implemented sensible gun safety laws. They reduced their shootings by 24%. All I’m saying is let’s give that option a chance.",
+      "note": "WHYY quote on letting Philadelphia adopt stricter gun laws like Connecticut's",
+      "subjects": [
+        "gun safety laws",
+        "local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a3bd980629668717c53a40b072ca5b66c0eb0ac955d55af8db9d5cbf7281dedc",
+      "kind": "record",
+      "url": "https://whyy.org/articles/philadelphia-city-council-harrisburg-stricter-gun-laws-curtis-jones/",
+      "date": "2023-04-01",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "authored Council resolution asking the state to let Philadelphia set stricter gun regulations",
+      "local_record": true,
+      "note": "authored Council resolution asking the state to let Philadelphia set stricter gun regulations The page says: Councilmember Curtis Jones authored the resolution, saying he would not back down on Harrisburg’s continued refusal to give Philadelphia the right to author stronger gun regulations in the wake of the ongoing violence.",
+      "subjects": [
+        "local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -32,6 +76,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Curtis Jones\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

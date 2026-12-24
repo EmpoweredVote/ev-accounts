@@ -355,6 +355,26 @@
           "sha256": "a34e8ccaada07c4b7590354f7b9288090decd55236f8e1f8df2995c0ed60f447"
         }
       }
+    },
+    {
+      "id": "fdde281fb0bf82fc885cdeeab5981d32500e8901c73557ca1c6f999517869fc3",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Vito_Barbieri",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Gun control Excerpt: \"Our gun rights are not negotiable. Idahoans must defend our right to keep and bear arms.\"",
+      "note": "Campaign theme excerpt quoted on Ballotpedia, year of section not shown (a separate 2012 copy left out); general statement on gun rights",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -384,6 +404,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Vito Barbieri\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

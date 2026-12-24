@@ -131,6 +131,26 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8f8f814a0f3c35d6e74aab09afa053a142b4da93b9a6a2b3d6f6a1f07736143e",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Idaho_House_of_Representatives_District_14B_candidate_surveys,_2022",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I am a proud supporter of our Constitution and your 2nd amendment rights. I am a proud gun owner, and was raised around guns, and I’m an avid hunter in Idaho’s beautiful backcountry. As issues continue to rise internationally and in our own country, I will adamantly defend our fundamental constitutional right to keep and bear arms.",
+      "note": "2022 candidate survey answer on the Second Amendment",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -147,6 +167,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Josh Tanner\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

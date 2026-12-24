@@ -20,6 +20,46 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "a753a432cd1d31726b0b83fc388180b773639f44aeadaf363ec54439bceb1c6a",
+      "kind": "own-words",
+      "url": "https://webdocs.sandiego.gov/newsletters/cd7/cd7-weekly-roundup-65.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "GVROs keep our community safe by allowing a judge to issue a temporary restriction on a person’s ability to purchase or possess a firearm when they are deemed a danger to themselves or others. Before I was a City Councilmember, I was a Deputy City Attorney – and part of my work was to prosecute GVROs, so I know their effectiveness firsthand. They are an innovative tool that not only has made San Diego safer, but has been adopted by other cities across California because leaders far and wide recognize the positive impact of GVROs.",
+      "note": "Weekly newsletter on a council update about gun violence restraining orders",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "25ed86871a2efd472b45dbff05798bac8d34f69027b2b76382090ca6438c1aac",
+      "kind": "own-words",
+      "url": "https://SanDiego.gov/sites/default/files/cd7newsrelease210925.pdf",
+      "date": "2021-09-25",
+      "date_precision": "day",
+      "passage": "We have a gun violence epidemic in our Country which is largely caused by the over-proliferation of firearms in our communities. We need to get as many guns out of our communities as we can.",
+      "note": "Press release quote on gun proliferation, issued at a gun exchange event",
+      "subjects": [
+        "gun rights general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -51,6 +91,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Raul Campillo\" San Diego California guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

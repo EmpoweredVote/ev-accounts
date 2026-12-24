@@ -1,6 +1,70 @@
 {
   "politician_id": "b64f7b14-ebf1-4bbf-a1c3-498b72dbee08",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e8f489c5b604e3dd63ae3babd7b9eaba77de833a8895f3fa4114dbd580ab0b4b",
+      "kind": "record",
+      "url": "https://whyy.org/articles/philly-gun-control-large-capacity-magazines-ahmad-legislature",
+      "date": "2024-10",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "introduced City Council resolution urging the General Assembly to pass SB 200 on large-capacity magazines",
+      "local_record": true,
+      "note": "introduced City Council resolution urging the General Assembly to pass SB 200 on large-capacity magazines The page says: Councilmember at-large Dr. Nina Ahmad introduced a resolution calling on state lawmakers to pass Senate Bill 200, which restricts the sale of large-capacity magazines.",
+      "subjects": [
+        "large magazines",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cdd30993550e0903a4255e4a1a3d95bacf6fc63b10a4a490d5ab33ba10e32098",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/philly-gun-control-large-capacity-magazines-ahmad-legislature",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "“If this law had been passed, that lone gunman could not have fired 50 rounds of ammunition; that just wouldn’t have happened,”",
+      "note": "WHYY interview on SB 200 magazine limits after a North Philadelphia shooting",
+      "subjects": [
+        "large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1dee1c7714a159691e0f2c8a805accaf89acd426bccace6e19db9fd609cd5e55",
+      "kind": "own-words",
+      "url": "https://whyy.org/articles/philly-gun-control-large-capacity-magazines-ahmad-legislature",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "“We’re gonna attack it from every different perspective, whether it’s limiting how much damage you do, whether it’s making sure we are tracking these guns and how they’re passing through the illegal channels,.”",
+      "note": "WHYY interview on approaches to gun violence, including limits and gun tracing",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -32,6 +96,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Nina Ahmad\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

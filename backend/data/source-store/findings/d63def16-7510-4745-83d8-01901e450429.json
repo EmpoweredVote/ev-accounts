@@ -41,6 +41,26 @@
         "fetched_at": "2026-12-24T05:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8283dee86807ac7d1987b6ea940ab40fc4b71af96ac4f5c2e51c8543b93f0d71",
+      "kind": "own-words",
+      "url": "https://www.boston.gov/news/mayor-michelle-wus-opening-statement-united-states-house-committee-oversight-and",
+      "date": "2025-03",
+      "date_precision": "month",
+      "passage": "We are the safest major city in the country because our gun laws are the strongest in the nation, because our officers have built relationships over decades, and because all of our residents trust that they can call 911 in the event of an emergency or to report a crime.",
+      "note": "Opening statement to the U.S. House Oversight Committee, crediting state gun laws for Boston's safety",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -72,6 +92,21 @@
       "found": 1,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Michelle Wu\" Boston Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

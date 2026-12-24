@@ -1,6 +1,29 @@
 {
   "politician_id": "42d35f76-f6d8-454d-bb0a-79669a9e6ff5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "415178f2194e640d7ae03f629b67e54efb191d438db107d3c0e38dc0d0a8977e",
+      "kind": "record",
+      "url": "https://www.metro.pr/noticias/2026/03/19/superintendente-de-la-policia-rechaza-propuesta-para-permitir-la-portacion-simultanea-de-armas-de-fuego/",
+      "date": "2026-03",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "filed House Bill 1138 amending the Puerto Rico Weapons Law, including simultaneous carry of loaded pistols or revolvers",
+      "note": "filed House Bill 1138 amending the Puerto Rico Weapons Law, including simultaneous carry of loaded pistols or revolvers The page says: Pacheco Burgos presentó el proyecto de ley por petición de la Corporación para la Defensa del Poseedor de Licencia de Armas (Codepola), cuyo presidente Ariel Torres describió la medida como un “esfuerzo por modernizar y corregir vacíos normativos que han sido señalados desde la implementación de la ley vigente”.",
+      "subjects": [
+        "carrying a gun",
+        "gun law amendments"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -93,6 +116,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Félix Pacheco\" Puerto Rico state representative armas de fuego Ley de Armas posición candidato: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

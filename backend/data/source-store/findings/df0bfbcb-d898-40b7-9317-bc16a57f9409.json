@@ -25,6 +25,48 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e7ab2ad926fd323400de1bb2af33452fb47452519ff6c9028dad5ff3ae066b55",
+      "kind": "own-words",
+      "url": "https://www.peninsulaclarion.com/opinion/capitol-corner-as-session-nears-end-pace-picks-up-in-juneau",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Credit card companies and big banks are becoming increasingly predatory on Alaskans. The latest attack is on your gun rights. The financial services industry is attempting to track firearm sales and retailers separately from other sales as a backdoor way to deny people from being able to purchase guns.",
+      "note": "Own newspaper column on financial tracking of firearm sales",
+      "subjects": [
+        "gun rights",
+        "firearm purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8f7c64cf9874d749117db61b2eca33422e0d0aef5319547ccf30f7f3c1388b2d",
+      "kind": "record",
+      "url": "https://www.peninsulaclarion.com/opinion/capitol-corner-as-session-nears-end-pace-picks-up-in-juneau",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "own column states he co-sponsored SB 136 Firearm Financial Privacy Act and moved it out of committee",
+      "note": "own column states he co-sponsored SB 136 Firearm Financial Privacy Act and moved it out of committee The page says: That’s why I have co-sponsored and as chairman of the Senate Labor and Commerce committee passed SB 136 “The Firearm Financial Privacy Act” from committee. This bill will make it illegal for big banks and credit card companies to discriminate against firearm retailers or firearm transactions.",
+      "subjects": [
+        "firearm purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -118,6 +160,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jesse Bjorkman\" Alaska state senator guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -246,6 +246,48 @@
           "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
         }
       }
+    },
+    {
+      "id": "52b4daeb540d52bef3724796b266eb1aefc49bc77bc14ce3f354e2d96057d649",
+      "kind": "record",
+      "url": "https://nraila.org/articles/20220204/idaho-nra-backed-emergency-powers-legislation-introduced",
+      "date": "2022-02-04",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "introduced Senate Bill 1262 protecting firearm sellers and ranges during declared emergencies (NRA-ILA report)",
+      "note": "introduced Senate Bill 1262 protecting firearm sellers and ranges during declared emergencies (NRA-ILA report) The page says: This week, State Senator Todd Lakey (R-12) introduced NRA-Backed Emergency Powers Legislation, Senate Bill 1262.",
+      "subjects": [
+        "emergency powers",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "41fd0201ec9015890f1f6c082b313315e8be0d5c7eee081ec359b6b5e960a1ca",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Todd_Lakey",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I also understand the importance of personal property rights, second amendment rights and other individual freedoms.",
+      "note": "Campaign theme excerpt quoted on Ballotpedia; general mention of Second Amendment rights",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -262,6 +304,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Todd Lakey\" Idaho state senator guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

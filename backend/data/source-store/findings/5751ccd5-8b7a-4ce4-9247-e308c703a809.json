@@ -40,6 +40,48 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "51e0403013e40f5cbab666a9fb8674dc8ab04e10e9c8813fdbcd46ec3767c24b",
+      "kind": "own-words",
+      "url": "https://governor.nebraska.gov/press/constitutional-carry-just-start",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This week, I signed LB77 Constitutional Carry into Nebraska law. This bill fulfills the promise I made to voters to uphold our Second Amendment rights and the ability of all law-abiding Nebraskans to defend themselves. This law also affirms the rights promised by the Nebraska and United States constitutions.",
+      "note": "Governor's column on signing LB77, permitless carry",
+      "subjects": [
+        "permitless carry",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0aa76e1ad840a475a1b6d0f22e9bf37a9f8d0ac3a407fa4ddf30a9848143eb33",
+      "kind": "own-words",
+      "url": "https://governor.nebraska.gov/node/9501",
+      "date": "2025-01-26",
+      "date_precision": "day",
+      "passage": "In Nebraska, we believe in the free marketplace, and we want to reduce mandates on businesses as much as possible. But at the same time, we should not have a state contract with a company that discriminates against the Second Amendment. I’m looking forward to signing the Firearm Industry Nondiscrimination Act into law this session.",
+      "note": "Governor's office release, SHOT Show panel, on LB687 firearm industry nondiscrimination bill",
+      "subjects": [
+        "gun rights",
+        "firearm industry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -97,6 +139,21 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jim Pillen\" Nebraska Governor guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -68,6 +68,26 @@
         "fetched_at": "2026-12-22T20:47:35.742Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5e871ad7b6967c0ee5c3d65ef86edf663f35bbcee5dad983f72c50b4f025a894",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Mark_Tedford#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Strong families, shared values, and individual freedoms are the foundation of a strong country. I’ll defend our constitutional rights, parental rights, religious liberty, and the conservative values that hold our nation and community together. Protect the unborn Defend the Second Amendment Stand for parental rights",
+      "note": "Campaign text quoted on Ballotpedia listing defending the Second Amendment among priorities",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -234,6 +254,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mark Tedford\" Oklahoma Congress guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -22,6 +22,28 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5085e845ea5999c28ed55a0b04bebea331e3762c3d690427428e22f3df9891ad",
+      "kind": "record",
+      "url": "https://juneauempire.com/news/ban-on-gun-limits-during-emergencies-passes-house",
+      "date": "2023-05",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "Juneau Empire reports her vote against HB 26, barring firearm restrictions during disaster declarations",
+      "note": "Juneau Empire reports her vote against HB 26, barring firearm restrictions during disaster declarations The page says: Hannan and Juneau Democratic Rep. Andi Story voted against the bill.",
+      "subjects": [
+        "gun rights",
+        "emergency firearm restrictions"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -111,6 +133,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andi Story\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }
