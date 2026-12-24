@@ -82,6 +82,27 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4dc0e9c7c8c615dfc92d498349000bd7ece064bfb1f49b1a10375dcca651c594",
+      "kind": "own-words",
+      "url": "https://www.live5news.com/2023/05/12/mcmaster-demands-airports-officials-report-illegal-immigrants-title-42-lifted/?outputType=amp",
+      "date": "2023-05",
+      "date_precision": "month",
+      "passage": "As video and pictures from our nation’s southern border indicate, large numbers of immigrants from around the world have gathered in preparation to illegally cross the United States-Mexico border upon the expiration of Title 42,",
+      "note": "Letter to the state law enforcement director ahead of the end of Title 42, on expected border crossings",
+      "subjects": [
+        "Title 42",
+        "border crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -128,6 +149,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Henry McMaster\" South Carolina governor OR \"attorney general\" asylum seekers border limits: finished",
+        "search 2 \"Henry McMaster\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"executive order\" OR \"crossed illegally\": finished"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

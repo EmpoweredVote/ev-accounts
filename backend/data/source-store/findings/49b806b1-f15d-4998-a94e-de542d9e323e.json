@@ -722,6 +722,46 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a9a1d46176c6c15db888e2d2401ff83e197669626f0952662544d491a16c1db2",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/arizona-voters-decide-fate-texas-style-border-law-ballot-box",
+      "date": "2024-05",
+      "date_precision": "month",
+      "passage": "We’re truly just dealing with the border… this is truly a border security bill. It’s not an immigration bill.",
+      "note": "Told Fox News Digital about the state Secure the Border Act measure on illegal entry into Arizona",
+      "subjects": [
+        "state border arrest plans"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6eff7d631d4696bfb25acca585c502d37708c74575b4d43bc578d940e29df649",
+      "kind": "own-words",
+      "url": "https://www.kawc.org/news/2024-11-15/incoming-white-house-administration-means-arizona-gop-border-security-measure-now-unnecessary-lawmaker-says",
+      "date": "2024-11",
+      "date_precision": "month",
+      "passage": "Biden didn't need a new bill",
+      "note": "Quoted on federal border legislation and enforcement of existing law",
+      "subjects": [
+        "2024 Senate border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -761,6 +801,20 @@
       "found": 8,
       "at": "2026-12-23T16:16:35.624Z",
       "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Warren Petersen\" Arizona state senator asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

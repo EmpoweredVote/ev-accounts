@@ -1133,6 +1133,26 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "da29442905069b5008b3e756cd2c5f9e1d9c38658a95f5f22b93114eb1059a1e",
+      "kind": "own-words",
+      "url": "https://www.azhousedemocrats.com/post/press-release-rep-sandoval-calls-on-feds-to-reopen-lukeville-port-of-entry",
+      "date": "2023-12-05",
+      "date_precision": "day",
+      "passage": "If we can’t get the produce across the border the entire country will be affected. The Administration needs to redirect staffing to this port and reopen Lukeville immediately,",
+      "note": "Press release on the Lukeville port of entry closure during an influx of asylum seekers",
+      "subjects": [
+        "closing or opening the border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1287,6 +1307,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Mariana Sandoval\" Arizona state representative asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

@@ -3130,6 +3130,48 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "390895d97e2932decaf1bfb2495cb71e3a591ab384b57d997987240ba25a2833",
+      "kind": "own-words",
+      "url": "https://latinocaucus.legislature.ca.gov/news/june-04-2024-california-latino-legislative-caucus-statement-president-bidens-asylum-executive",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "As the Chair of the California Latino Legislative Caucus, I urge President Joe Biden to remember the promises he made and reconsider implementing an asylum ban. This ban could significantly restrict access to asylum—an essential human right that has been enshrined in Article 14 of the Universal Declaration of Human Rights—which the United States has made available to people fleeing their home countries due to a well-founded fear of persecution for decades.",
+      "note": "Statement as caucus chair on the June 2024 executive order on asylum",
+      "subjects": [
+        "June 2024 border order",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c4f690fd709e5fa63153ffa8ee4501358f59b0922757dbc925d042c5a36433d9",
+      "kind": "own-words",
+      "url": "https://latinocaucus.legislature.ca.gov/news/june-04-2024-california-latino-legislative-caucus-statement-president-bidens-asylum-executive",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "I urge President Biden to reverse his executive order and listen to the hundreds of immigration advocates and California’s own United States Senator, Alex Padilla, who have led on immigration reform and rethinking our broken immigration system, which has not been updated in nearly 40 years. Both California and our country deserve a functioning immigration system that is humane, efficient, and secure.",
+      "note": "Statement as caucus chair on the June 2024 executive order on asylum",
+      "subjects": [
+        "June 2024 border order",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3230,6 +3272,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sabrina Cervantes\" California state senator asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

@@ -354,6 +354,27 @@
         "fetched_at": "2026-12-23T13:48:20.040Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f8f346d3364ab969907b58da199b39a48caac3896029afedfbf03b07bf64ae02",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/raffensperger-urges-trump-administration-delay-181215028.html",
+      "date": "2025-04-24",
+      "date_precision": "day",
+      "passage": "learned that several Afghan Christian refugees currently residing in the United States were told they had to return to Afghanistan. Many of these Afghan Christians had risked their lives for religious freedom and democratic values in service of American forces in-country, and we should make sure we hear their asylum claims before sending them back to a government that is known to persecute Christians.",
+      "note": "Statement on letter to DHS asking that Afghan Christians' asylum claims be heard before removal",
+      "subjects": [
+        "asylum claims",
+        "Afghan Christians"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -400,6 +421,20 @@
       "found": 4,
       "at": "2026-12-23T13:48:20.040Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Brad Raffensperger\" Georgia Secretary of State asylum seekers border immigration: finished; 5 pages listed, 2 opened, 3 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }
