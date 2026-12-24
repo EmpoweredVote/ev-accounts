@@ -312,6 +312,28 @@ def state_legiscan_places_a_conference_report_and_names_bills_as_the_datasets_do
 
 
 @check
+def state_legiscan_names_bills_of_congress_as_legiscan_does(t):
+    """LegiScan calls H.R. 36 "HB36", S. 160 "SB160" and H.Res. 36 "HR36" (abortion step 16, 2026-12-24: every House and
+    Senate sponsorship of Zeldin, Loeffler, Kahele and Bishop asked for a page that is not there, or is another measure's)."""
+    ids = ['US-HR-36-2017', 'US-S-160-2017', 'US-HRES-36-2017', 'US-SJRES-10-2017', 'US-H-R-26-2017']
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [f'https://www.congress.gov/{i}' for i in ids]}], ncols=5)
+    os.makedirs(f'{t}/f')
+    s = [{'kind': 'record', 'url': f'https://www.congress.gov/{i}', 'act': 'sponsor', 'instrument_id': i, 'note': ''} for i in ids]
+    v = {'kind': 'record', 'url': 'https://www.congress.gov/US-HR-36-2017', 'act': 'yea', 'instrument_id': 'US-HR-36-2017', 'date': '2018-10-03', 'note': 'US House, On Passage: yea (tally 237-189)', 'motion': 'On Passage'}
+    json.dump({'findings': s + [v]}, open(f'{t}/f/a.json', 'w'))
+    d = f'{t}/ds/US-1/US/2017-2018_115th_Congress/bill'; os.makedirs(d)
+    for n in ('HB36', 'SB160', 'HR36', 'SJR10', 'HB26'): json.dump({'bill': {'bill_number': n, 'session': {'year_start': 2017, 'year_end': 2018, 'special': 0}}}, open(f'{d}/{n}.json', 'w'))
+    want = ['HB26', 'HB36', 'HR36', 'SB160', 'SJR10']
+    for env in ({'LEGISCAN_DATASETS': f'{t}/ds'}, None):  # with and without the datasets on disk
+        run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'US', '--host', 'www.congress.gov', **({'env': env} if env else {}))
+        assert [p['bill'] for p in json.load(open(f'{B}/legiscan/vote-pages.json'))] == ['HB36']
+        json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+        run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'US', '--host', 'www.congress.gov', '--topic', 'tp', **({'env': env} if env else {}))
+        got = sorted(r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv'))
+        assert got == [f'https://legiscan.com/US/bill/{b}/2017' for b in want], got
+
+
+@check
 def massachusetts_signer_is_cited_on_the_petitioner_list_the_bill_prints(t):
     """Massachusetts ma-01 (2026-12-23): LegiScan lists 1 sponsor of S 2328 (2025), the PDF prints 21. The PDF is cited for
     a person its petitioner list names; anyone else (another first name, a name only in the bill's text) keeps the LegiScan page."""

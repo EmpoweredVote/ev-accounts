@@ -226,8 +226,9 @@ export function withLegiscanRecords(base: PageFetcher, records: (url: string) =>
 // ---------------------------------------------------------------------------------------------
 
 const SUFFIX = /\b(jr|sr|ii|iii|iv|v)\b\.?/g;
-/** Accents and case folded as the verifier folds names; hyphens and periods become spaces; suffixes dropped. */
-const fold = (s: string): string => normalizeText(s).replace(/[-.,]/g, ' ').replace(SUFFIX, '').replace(/\s+/g, ' ').trim();
+/** Accents and case folded as the verifier folds names; hyphens and periods become spaces; suffixes and
+ * apostrophes dropped (LegiScan prints Kaiali'i Kahele as "Kaialii"). */
+const fold = (s: string): string => normalizeText(s).replace(/['`\u02BB]/g, '').replace(/[-.,]/g, ' ').replace(SUFFIX, '').replace(/\s+/g, ' ').trim();
 
 /** "J.D." / "J. D." → "JD": two or more dotted initials are one name the person goes by, not two letters. */
 const joinInitials = (s: string): string =>

@@ -475,6 +475,11 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HB1121/id/1').map(canonicalizeInstrumentId)).toEqual(['hr1121']);
     expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HR5/id/1').map(canonicalizeInstrumentId)).toEqual(['hres5']);
     expect(officialBillPageIdentifiers('https://legiscan.com/MI/rollcall/HJR38/id/1')).toEqual([]);
+    // the bill's own page, for a sponsorship (abortion step 16, 2026-12-24)
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/HB784/2019').map(canonicalizeInstrumentId)).toEqual(['hr784']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/SB160/2019').map(canonicalizeInstrumentId)).toEqual(['s160']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/HR36/2017').map(canonicalizeInstrumentId)).toEqual(['hres36']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/MI/bill/HB784/2019')).toEqual([]);
   });
   it('reads the bill from a Massachusetts bill page or PDF address (2026-12-23), and no other page there', () => {
     const at = (p: string) => officialBillPageIdentifiers(`https://malegislature.gov/${p}`).map(canonicalizeInstrumentId);

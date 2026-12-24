@@ -279,8 +279,9 @@ export function officialBillPageIdentifiers(url: string): string[] {
     return [`${house ? 'H' : 'S'}${kind} ${us[3]}`];
   }
   // LegiScan's US pages name the bill its own way: HB is H.R., SB is S., HR is H.Res., HJR is H.J.Res. A roll-call line
-  // prints only that form when the motion does not name the bill (fossil-fuels fed-01, 2026-12-23).
-  const ls = url.trim().match(/^https?:\/\/(?:www\.)?legiscan\.com\/US\/rollcall\/([HS])(B|R|JR|CR)(\d{1,5})\/id\/\d+\/?$/);
+  // prints only that form when the motion does not name the bill (fossil-fuels fed-01, 2026-12-23), and a sponsor line
+  // always (abortion fed-us2-c16, 2026-12-24).
+  const ls = url.trim().match(/^https?:\/\/(?:www\.)?legiscan\.com\/US\/(?:rollcall|bill)\/([HS])(B|R|JR|CR)(\d{1,5})\/(?:id\/\d+|\d{4})\/?$/);
   if (ls) {
     const kind = { B: ls[1] === 'H' ? 'R' : '', R: 'RES', JR: 'JRES', CR: 'CONRES' }[ls[2]];
     return [`${ls[1]}${kind} ${ls[3]}`];
