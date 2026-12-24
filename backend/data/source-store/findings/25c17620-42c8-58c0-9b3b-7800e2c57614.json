@@ -1,6 +1,27 @@
 {
   "politician_id": "25c17620-42c8-58c0-9b3b-7800e2c57614",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fc9691771f1170d22e65b9ab4350f253d16a534f6622d37af9b67b444da72cc1",
+      "kind": "own-words",
+      "url": "https://www.wfyi.org/news/articles/indiana-election-security",
+      "date": "2024-11-01",
+      "date_precision": "day",
+      "passage": "There’s a lot of groups in Indiana, what we call ‘election enthusiasts.’ They feel like all the elections are hacked and rigged and stolen, even here in Indiana. Even though Trump won resoundingly in 2020 here in Indiana, they still think the system is rigged, and they can be intimidating.",
+      "note": "Words of this person as Knox County clerk, in a WFYI story on election security.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "2020-election step 41",
+        "fetched_at": "2026-12-24T14:44:52.741Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from stories on election security"
+      ],
+      "places": [
+        "opened by script: https://www.wfyi.org/news/articles/indiana-election-security"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:52.741Z",
+      "by": "2020-election step 41"
     }
   ]
 }
