@@ -1199,6 +1199,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c868811bb5eca9aecc822a6074e79bf41a6c2c249dd9dd080fed436ae27047cb",
+      "kind": "own-words",
+      "url": "https://jacksonadvocateonline.com/opinion-senator-david-blount/",
+      "date": "2026-11-17",
+      "date_precision": "day",
+      "passage": "All this is unnecessary, and the result of bad laws and bad policies pushed by Republicans. Why? Because of baseless claims by the President (who still insists he won the 2020 election) and because Republicans think purging will only hurt Democrats.",
+      "note": "Own opinion article in a local newspaper, about voter rolls in Mississippi.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:48:55.326Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1379,6 +1399,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://jacksonadvocateonline.com/opinion-senator-david-blount/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:48:55.326Z",
+      "by": "source-collector"
     }
   ]
 }
