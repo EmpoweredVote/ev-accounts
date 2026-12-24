@@ -673,6 +673,153 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8de02cf4f413c00d03f8f42339f9d0459fbfc509d206cc4043d39f8f941925fb",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2021-02-22: yea (tally 55–13); census gate: none.",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f2dc2adfa6c87b3f4af6bb7040c8a765d02dbf21aea0c0d31fa22bc8bf90260b",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26454",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1257-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: yea (tally 60–6); census gate: near-unanimous.",
+      "subjects": [
+        "definition of abortion: excluded treatments"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "257a010638b8027eeaadef12447ade58e0ce3cf74e620284a0a154320377bc14",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26881",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1274-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: yea (tally 61–5); census gate: near-unanimous.",
+      "subjects": [
+        "ban on distributing abortion drugs or articles"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a85e3c0baaf393fee3edf4fa85f75c10316e0f0b65c5e95e7440bd238e101ba7",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23247",
+      "date": "2022-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1318-2022",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2022-02-23: yea (tally 62–8); census gate: none.",
+      "subjects": [
+        "telemedicine ban for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c62353dff9b2489932b381f6321ab8e11860f3c7d0106245cc104ab07653e195",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "yea",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2024-02-12: yea (tally 63–7); census gate: none.",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "479b5357592cca92314dcd3f7d2d2f9b2d9e048baf307c13500cb1d452fc37d6",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HCR-6008-2024 (Open States sponsor list): Opposing an initiated measure to place the right to an abortion in the Constitution of South Dakota..",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

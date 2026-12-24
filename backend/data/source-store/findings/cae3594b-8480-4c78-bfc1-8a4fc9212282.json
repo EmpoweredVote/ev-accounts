@@ -922,6 +922,32 @@
           "sha256": "028378319233e3195033b8dac9946e368e7ad8314e358ad332328a0171134a9e"
         }
       }
+    },
+    {
+      "id": "6868b98effcd0f7abddca93e87adeb4effa834d6d4e47bba3fb6dd3bfcd2bd2b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SB-123",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-123-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OH-SB-123-2021 (Open States sponsor list): Enact the Human Life Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-SB-123-2021/OH-SB-123-2021.introduced.txt",
+          "sha256": "0abac0e3a58a1b213935c92c2a7f86b9dca369d641fecac433786e9d722bf356"
+        }
+      }
     }
   ],
   "searches": [

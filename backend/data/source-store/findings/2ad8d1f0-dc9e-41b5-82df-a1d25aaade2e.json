@@ -550,6 +550,135 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "3150cfd2cd5b21a496ebe45a8cb97943065ee6ee4f99e3deb021db0b2a5d20e1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "nay",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: nay (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d7e58eaba401fd3336fd331d38a216f04515d636bacf8d572c6263407df39c6d",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70719",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-598-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-598-2025 (LegiScan sponsor list): Reproductive Freedom Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-598-2025/GA-HB-598-2025.introduced.txt",
+          "sha256": "90bf30844a12b9c6ac2b7f1361f998a80363ce614a57c6b66d294048b30f5590"
+        }
+      }
+    },
+    {
+      "id": "5ad8ea25a96eb6bc6307d0e1b971865089c3d6ddcd59eb8d80a906bb42310688",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/63636",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-75-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-75-2023 (LegiScan sponsor list): Reproductive Freedom Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-75-2023/GA-HB-75-2023.introduced.txt",
+          "sha256": "e7694361e7d4e6a7cf311245b2e1c3c5f45f09ebe515e99dd9a3b0ad7f0b787d"
+        }
+      }
+    },
+    {
+      "id": "b5e7b5be99dc7a501908349966c0cd04f2b5352eab5c5030275635949dc714d4",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/65481",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-795-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-795-2023 (LegiScan sponsor list): Crimes and offenses; criminal abortion; immaculate conception clause; enact.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-795-2023/GA-HB-795-2023.introduced.txt",
+          "sha256": "6937364286e58926c3c64513576e0ea4422375df4269ddd576d44e3c556c08b1"
+        }
+      }
+    },
+    {
+      "id": "2eb2e4a0a5873687d25e4eefa0a572895567cfc2b5d10a938d3d24210aa4fcbc",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/66207",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HR-836-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HR-836-2023 (LegiScan sponsor list): Reproductive freedom; provide that every individual has the right and such right shall not be denied by a state interest - CA.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HR-836-2023/GA-HR-836-2023.introduced.txt",
+          "sha256": "54d724d75316bda5207685216d0ec21e081f82497b13fb503ab9dcfdae919592"
+        }
+      }
     }
   ],
   "searches": [

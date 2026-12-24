@@ -1273,6 +1273,173 @@
           "sha256": "be2c9900e7fa39122205211cdb39f5851c5f5f85520f0ed16d30273c9e572572"
         }
       }
+    },
+    {
+      "id": "fe5805437a9fb54406fe9793c990dcc7aee12054f085fbb97340f53840826ce0",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "yea",
+      "motion": "Senate concurred in House amendments (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH Senate, Senate concurred in House amendments (final), 2019-04-10: yea (tally 18–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d3f4aff5b5c96925d1e03a338ffd334c797d2e6aba46e3db748d1bed8893922",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2020-03-04",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "yea",
+      "motion": "Senate Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH Senate, Senate Pass, 2020-03-04: yea (tally 20–9); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7242862f8778b3349df9b37a8c5a797b2ddf3df56ea14239069f101c3032f77b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "yea",
+      "motion": "Senate Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH Senate, Senate Pass, 2019-03-27: yea (tally 24–7); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b94c56304d2b02ed5b569b481b187f32ccc4b81befd3ae1537570561cde29488",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SB-123",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-123-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-123-2021 (Open States sponsor list): Enact the Human Life Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-SB-123-2021/OH-SB-123-2021.introduced.txt",
+          "sha256": "0abac0e3a58a1b213935c92c2a7f86b9dca369d641fecac433786e9d722bf356"
+        }
+      }
+    },
+    {
+      "id": "ad2288433ec3cac13dba4c8befe0bae4df82827ecf5cc4016e4f3f771d75f76d",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-23-2019 (Open States sponsor list): SB 23 (Sub. S.B. 23, Human Rights and Heartbeat Protection Act) (2019-20 (133rd General Assembly)) — Bans abortion once a fetal heartbeat is detected, felony of the fifth degree, with a medical-procedure exception; no rape or incest exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b5921d1239170a8a81dd7d44c367315e6738757e335f31bb685047d6c222f1ef",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-260-2019 (Open States sponsor list): Regards abortion-inducing drugs.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "827d4492de5cc9e5ac1d74003810652cd3731e149b37a085396be6bdbfa9ec99",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-27-2019 (Open States sponsor list): Regards disposition of fetal remains from surgical abortion.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

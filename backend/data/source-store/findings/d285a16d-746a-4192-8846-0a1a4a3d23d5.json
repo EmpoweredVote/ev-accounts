@@ -1152,6 +1152,154 @@
           "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
         }
       }
+    },
+    {
+      "id": "500d72795285732e36f501c6a39b09541360d6b1609a411cac18e68c15250412",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "yea",
+      "motion": "House passage of substitute bill (final House vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House passage of substitute bill (final House vote), 2019-04-10: yea (tally 56–40); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eb549ed60a318dce00c58d32c3f4ff999fb43f2dcec661493c599cbb82b40c28",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb347",
+      "date": "2026-03-26",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-347-2025",
+      "act": "yea",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Passed, 2026-03-26: yea (tally 64–32); census gate: none.",
+      "subjects": [
+        "waiting period and counselling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9848389476ae6ebccaf338d8342a08d3c839617bb6b103d6f47d78cae09c81a3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2020-12-17",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-17: yea (tally 54–30); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3bea681a7adcdcda2f6902e0f1d3724dea14584951f61878d539b762ecc595a8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-03: yea (tally 60–36); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9e0f531ec5175f1dae214942c234b93e23e350b00e3800bb0b14cb80720e4b1e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-HB-68",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-68-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-68-2019 (Open States sponsor list): Prohibit abortion if detectable heartbeat.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-68-2019/OH-HB-68-2019.introduced.txt",
+          "sha256": "48c185ca6e55ea52320ac8f07ba08d443b2f124588366c1461bbce4a426e3108"
+        }
+      }
+    },
+    {
+      "id": "ad2288433ec3cac13dba4c8befe0bae4df82827ecf5cc4016e4f3f771d75f76d",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-23-2019 (Open States sponsor list): SB 23 (Sub. S.B. 23, Human Rights and Heartbeat Protection Act) (2019-20 (133rd General Assembly)) — Bans abortion once a fetal heartbeat is detected, felony of the fifth degree, with a medical-procedure exception; no rape or incest exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

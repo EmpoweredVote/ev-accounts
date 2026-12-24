@@ -441,6 +441,82 @@
           "sha256": "c59f0e01f1a663d12e51ba85d00959c308f43c946231030a25f8d19f49146ae8"
         }
       }
+    },
+    {
+      "id": "dc67da9b40e28ec15fbb94b0f15d86e63481a1f9995b96a82adfb6631902a58c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023-01-19",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "nay",
+      "motion": "Final passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Final passage, 2023-01-19: nay (tally 69–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "91ecb8c18097542fa96df8f0d8c7e13d085f1dcce504d2dceb992f755543ced6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0366&ssn=0&y=2023",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-366-2023",
+      "act": "nay",
+      "motion": "Repassage, as amended by the Senate",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Repassage, as amended by the Senate, 2023-04-26: nay (tally 70–58); census gate: none.",
+      "subjects": [
+        "shield law for providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e4f006bfd75f8d022860493fc1b5ae94e5139ea90261137050ad62cd58ee17a1",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1809&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1809-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1809-2023 (Open States sponsor list): Partial-birth abortions and abortions in third trimester of pregnancy prohibited, licensure of abortion facilities required, notice to parent or guardian of minor on whom an abortion is performed required, unborn child who is born alive following an attempted abortion required to be treated as person under law, and money appropriated..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-1809-2023/MN-HF-1809-2023.introduced.txt",
+          "sha256": "d7281cc74bb014d7c1915123ac2604ee8d98bebd308ac9b95eeaa0fe171e9aea"
+        }
+      }
     }
   ],
   "searches": [

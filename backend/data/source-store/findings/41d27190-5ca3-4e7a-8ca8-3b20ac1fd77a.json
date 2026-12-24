@@ -1467,6 +1467,125 @@
           "sha256": "85624c3f8aaedcea6f94c289fa9ce2575f619edd0a4ca6484a801c0ab3c1aafc"
         }
       }
+    },
+    {
+      "id": "61909ad4879cba9ae977bd94def51ca6c1b62056eaa234b198f977ba15fef9bf",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2026-04-27: yea (tally 41–22); census gate: none.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "04486c6bd95eba35f744e5741581a8410728d7ebe674c1ab319954843b778804",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-183",
+      "date": "2025-04-06",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-183-2025",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2025-04-06: yea (tally 40–21); census gate: none.",
+      "subjects": [
+        "public funding of abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "93ef12795a349c7eecd38a51b24f13d0ba4c4bdda3c44cda5c64ec44d01a3b83",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-190",
+      "date": "2023-04-01",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-190-2023",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2023-04-01: yea (tally 43–19); census gate: none.",
+      "subjects": [
+        "deceptive abortion advertising and pill reversal ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "85fdff39f784e2272d316b8b47c72b7b423ea298d648711bcf28051e8f6dee1e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-HB-1335-2026 (Open States sponsor list): Abortion Medication Access on College Campuses.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "05fc2e6f1592dbb86ac1691ef27d458c8e41c2920e53b9abc98cb8317c54e1c1",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb25-183",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "CO-SB-183-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-SB-183-2025 (Open States sponsor list): Coverage for Pregnancy-Related Services.",
+      "subjects": [
+        "public funding of abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

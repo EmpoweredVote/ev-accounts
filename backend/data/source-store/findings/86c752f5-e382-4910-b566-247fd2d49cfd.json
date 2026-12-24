@@ -249,6 +249,182 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "275dac10814d045068ec6c0d0b3a233680c6c78da5fafa14cf5af3fc5eae176e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "yea",
+      "motion": "Passage of Bill (third reading; House Roll Call 932)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC House, Passage of Bill (third reading; House Roll Call 932), 2023-05-17: yea (tally 82–32); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a26ec20cb25b2ce78dfa7ac011ce3a9102adb1a0f827a079c0e0b0269387a4af",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4760&session=126&summary=B",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4760-2025",
+      "act": "yea",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2026-02-05: yea (tally 76–28); census gate: none.",
+      "subjects": [
+        "medication abortion drug crimes and liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dbb02bac4d21ba6d4769cbe053b57cdd7c4f2cea308b5a867d2d787392aaced3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3457&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3457-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3457-2025 (LegiScan sponsor list): Human Life Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3457-2025/SC-H-3457-2025.introduced.txt",
+          "sha256": "9fb1345de8913543a4da5f1a59c68cb172991412bc253732a0d714c3f8ee4f9a"
+        }
+      }
+    },
+    {
+      "id": "b1e71fa375bf022792fbd0f02f545285da8bca8725982fa85e3120c757f61ae5",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3552&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3552-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3552-2023 (LegiScan sponsor list): Human Life Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3552-2023/SC-H-3552-2023.introduced.txt",
+          "sha256": "3cf058f86f84f68c8f6c9c47c96801f96271a917b79406a765b415cc8d9f4e13"
+        }
+      }
+    },
+    {
+      "id": "6c3bc3fd153b5249fba5ac81424cc5f7bfcd334ceaed082233109294809f45e1",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3774-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3774-2023 (LegiScan sponsor list): Abortion Ban with Exceptions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3774-2023/SC-H-3774-2023.introduced.txt",
+          "sha256": "8d21c79e578a902709070da8bad8c8a21dd233c85b27c3d7b8b3d05f2a3ab002"
+        }
+      }
+    },
+    {
+      "id": "5c6f26fb74674473e60fd841e05df9a0e4caf75e4d385de0067a736e99ce84cd",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4161&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4161-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4161-2025 (LegiScan sponsor list): Life.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-4161-2025/SC-H-4161-2025.introduced.txt",
+          "sha256": "b335c0960b6cba1e8e681d7288d16dc90352eac093b18e72ef6fcdfb061316c3"
+        }
+      }
+    },
+    {
+      "id": "3850edcbf42a31c9c2245dff7ffb2bfb1963e8aee7bbf3e11d154b82ea77d950",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4760&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4760-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4760-2025 (LegiScan sponsor list): Abortion-Inducing Drugs.",
+      "subjects": [
+        "medication abortion drug crimes and liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

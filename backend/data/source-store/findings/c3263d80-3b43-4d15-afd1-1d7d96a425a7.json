@@ -796,6 +796,31 @@
           "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
         }
       }
+    },
+    {
+      "id": "9aa3e9ccbfb189809f678b11a1d246a7af2e63f326f9f5c463c4f5cff6c67cd3",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "yea",
+      "motion": "CS/HB 5 Passage, Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, CS/HB 5 Passage, Third Reading, 2022-02-17: yea (tally 78–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

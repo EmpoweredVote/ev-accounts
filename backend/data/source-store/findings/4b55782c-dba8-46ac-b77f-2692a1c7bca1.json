@@ -519,6 +519,81 @@
           "sha256": "cc0a2af21f69886843e41f55a0b493f02094da059e3d4e01fd42841fbe4c46f0"
         }
       }
+    },
+    {
+      "id": "706b0fd2ff5dde96b44eb2c9925bd6585f1910b49db5bb2c5661feb74200ff7e",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=6&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HCR-6-2026",
+      "act": "nay",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: nay (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "611500f087df98d795dc1b14c8fd549db246144bce871ff0041744ddf5484cc8",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=5&year=2026",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "instrument_id": "HI-HR-5-2026",
+      "act": "nay",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-01: nay (tally 43–7); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a354e2627c34d064294dfb11baaaaf839dd9873c2e7afa60c1e5aa467efb3fb5",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=7&year=2026",
+      "date": "2026-04-24",
+      "date_precision": "day",
+      "instrument_id": "HI-SCR-7-2026",
+      "act": "nay",
+      "motion": "Adopted.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "HI House, Adopted., 2026-04-24: nay (tally 42–8); census gate: none.",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

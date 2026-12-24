@@ -1186,6 +1186,184 @@
           "sha256": "fffe6df7705e25b0c19c904d7a9930e727cd0d3dd93018290e0eeddb66ade81b"
         }
       }
+    },
+    {
+      "id": "3f485c814c5e182926ce927d7749c16484d12d6e36fb9cbcd882a2d5fb7e689a",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1-2023 (Open States sponsor list): SB 1 (SD 2); Act 2 of 2023 (2023 Regular (32nd Legislature)) — Relating to health care: keeps abortion right to nonviable fetus or to protect life or health, repeals old penalty and place-of-service rules, lets physician assistants and APRNs provide abortion care, adds shield provisions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "15763cc4984d5bf8445ede7fc3b994c932e3d9f431b6022cfea3bd2515e15ae9",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1528&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1528-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1528-2023 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1528-2023.txt",
+          "sha256": "7eb5ca7d1d9d00176e8497b3c7d39ff8562aa4cad3da0b072488310f5b5bacaa"
+        }
+      }
+    },
+    {
+      "id": "9b734bf6b6010b36e0de70216e657e65953d4cacead59ec046432e6db3cef4bc",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1528&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1528-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1528-2024 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1528-2023.txt",
+          "sha256": "7eb5ca7d1d9d00176e8497b3c7d39ff8562aa4cad3da0b072488310f5b5bacaa"
+        }
+      }
+    },
+    {
+      "id": "1a7575ded75d4c616e33935b93853ec5d024f1f7641d1e436a9de26c2bc1b92b",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=297&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-297-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-297-2025 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-297-2025.txt",
+          "sha256": "d49e7b91fad2b784a55bd898c20d107e1d2ace763694b51a399ec3f95a92e451"
+        }
+      }
+    },
+    {
+      "id": "1b1d5f1062dbf3d9cb402fa3cd1e46ee82800d0cc323ba403b84e84fc8a70dc4",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=297&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-297-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-297-2026 (Open States sponsor list): PROPOSING A CONSTITUTIONAL AMENDMENT TO THE CONSTITUTION OF THE STATE OF HAWAII TO PROTECT THE RIGHT TO REPRODUCTIVE FREEDOM..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/HI-SB-297-2026/HI-SB-297-2026.introduced.txt",
+          "sha256": "9ccd707baa2a8c217e50a4e04ea88b12928c4a527e7943f6c5a9f0dde5ef98f8"
+        }
+      }
+    },
+    {
+      "id": "5793cd61fbd6bd892d0aacfa59c023c14e4c66a06d59a89b395fc3ee0b784ae2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1167&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1167-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1167-2023 (Open States sponsor list): PROPOSING AN AMENDMENT TO THE HAWAII STATE CONSTITUTION TO PROTECT INDIVIDUAL REPRODUCTIVE RIGHTS..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1167-2023.txt",
+          "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
+        }
+      }
+    },
+    {
+      "id": "add73b8234afcba97c91aecb7da82e32bb52946091a6e2177ba676f63c3fcc68",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1167&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1167-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1167-2024 (Open States sponsor list): PROPOSING AN AMENDMENT TO THE HAWAII STATE CONSTITUTION TO PROTECT INDIVIDUAL REPRODUCTIVE RIGHTS..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/dec/HI-SB-1167-2024.txt",
+          "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
+        }
+      }
     }
   ],
   "searches": [

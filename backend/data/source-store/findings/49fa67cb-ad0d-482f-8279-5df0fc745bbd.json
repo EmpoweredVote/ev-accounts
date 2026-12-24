@@ -349,6 +349,165 @@
           "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
         }
       }
+    },
+    {
+      "id": "6de0a5ce2b337939de9c6d134cf209025d13f0d258f23be508e4a3044d9be0a2",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "yea",
+      "motion": "SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10, 2019-05-15: yea (tally 24–10); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "955771247c5fd14c290e1bbeb41de06a92e3973cf39048010785e8b92cd70e3f",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1266&year=2018&code=R",
+      "date": "2018-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1266-2018",
+      "act": "yea",
+      "motion": "House: HB 1266 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1266 HBs FOR THIRD READING, 2018-04-03: yea (tally 117–31); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-HB-1266-2018.txt",
+          "sha256": "cfcc562873b990bae65eabf99d236641e6196defdc4aff45de99d0ad2348f989"
+        }
+      }
+    },
+    {
+      "id": "ca4961ba566c5e53f2898f50fd7686f48312b20bbf8241eb2274fddaf0a4d2b5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2025-05-14: yea (tally 21–11); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "f6a777e97545cec1d65b0db167765026ae3cf15318f982acfc16785691a8dcda",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1383&year=2018&code=R",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1383-2018",
+      "act": "yea",
+      "motion": "House: HB 1383 HBs 3rd READ - INFORMAL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1383 HBs 3rd READ - INFORMAL, 2018-02-26: yea (tally 113–37); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "902b7eda4e87f0f0e1189ed279ee44915016385644875e8b52c53fb0de288499",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB194&year=2017&code=R",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-194-2017",
+      "act": "yea",
+      "motion": "House: HB 194 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 194 HBs FOR THIRD READING, 2017-04-24: yea (tally 110–45); census gate: none.",
+      "subjects": [
+        "abortion clinic inspections, fetal tissue and consent rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0cbee58aa8186866a9cd4e89b923dc1fa39081892ff58228e8fba1e39d45cd14",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/19info/BTS_Web/Bill.aspx?SessionType=R&BillID=2950013",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-345-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MO-SB-345-2019 (LegiScan sponsor list): Makes the performance or inducement of an abortion, except in a medical emergency, a criminal offense.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-SB-345-2019.txt",
+          "sha256": "cac131796287f931760124f600c985c1276fe689cfe361e8c6c8833f9f1394dc"
+        }
+      }
     }
   ],
   "searches": [

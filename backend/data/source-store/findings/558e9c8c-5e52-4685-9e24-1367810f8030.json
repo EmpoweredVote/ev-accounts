@@ -331,6 +331,80 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "eb56431398c5989497e2e12d032e5d844ddc92e417a87525d0bf1630bd503a06",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3248",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3248-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3248-2025 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3248-2025/OR-HB-3248-2025.introduced.txt",
+          "sha256": "cf8df919ad798cdfc4f7a14eaf02795a9c04b09a3a190bd49174c8d478908189"
+        }
+      }
+    },
+    {
+      "id": "0c99cdee456c9982af079a8c17fb931a5dc5712640ccce08072eb8446e654026",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2024R1/Measures/Overview/SB1536",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1536-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-1536-2024 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-1536-2024/OR-SB-1536-2024.introduced.txt",
+          "sha256": "5bf39475d5f8ca8ea6742a238a761626c0639f1b9ec9930357f4ff1cdde0e208"
+        }
+      }
+    },
+    {
+      "id": "838a88e6b800f8ebe4151709b18049131ca4a89699edd4e34171dcd26fbfd1c2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4087",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4087-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4087-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

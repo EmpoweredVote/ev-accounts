@@ -541,6 +541,50 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a975c03dd99f1de355a3c64c1390c529e34075070745835147ad3a80bb07bb63",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1007&snum=132",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1007-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-1007-2025 (Open States sponsor list): An Act To Update The State'S Informed Consent Laws Regarding Drug-Induced Abortion.",
+      "subjects": [
+        "informed consent for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "989072c7e9fa01ce5b329f5d436d512c55d839de5a4f0e805b3e74cb6dc3841b",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1154&snum=132",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1154-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-1154-2025 (Open States sponsor list): An Act To Require That Informed Consent For Abortion Include Information On Perinatal Hospice.",
+      "subjects": [
+        "informed consent: perinatal hospice information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

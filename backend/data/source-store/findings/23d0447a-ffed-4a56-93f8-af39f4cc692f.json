@@ -592,6 +592,107 @@
           "sha256": "2f5dc12ef153c0522ded230925540f44679a8e8bf8d246ad23dd814badc35b98"
         }
       }
+    },
+    {
+      "id": "e2b42426aceba32ae633de243e442e042e645acb36094dd0661a3409406e9746",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Motion 11, Roll Call #215)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC Senate, Veto override (Motion 11, Roll Call #215), 2023-05-16: nay (tally 30–20); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "851506c7195ecde014d2094e1d7942d265e745b0176eac4d5de66c10ea60a5c3",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-28",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "M11 Concur",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, M11 Concur, 2015-09-28: yea (tally 79–29); census gate: none.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "792ac6195ff20e30f872f91109b6bc9fa01ed0da5145bdcfe6ad830f62974a02",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "nay",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: nay (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "30013b9d54c609aa05ecdc625148d0fdc95925a2b4764d46048dd09b12b9c546",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H1119",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-1119-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-1119-2021 (LegiScan sponsor list): Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-1119-2021/NC-H-1119-2021.amended.txt",
+          "sha256": "a1a85937b4407bd96b898b53ba7c933f5c14040892fc614fc66dbac90b027c6e"
+        }
+      }
     }
   ],
   "searches": [

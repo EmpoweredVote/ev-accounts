@@ -546,6 +546,80 @@
           "sha256": "e84caed89efdb989f81d525a221199f51cc3290e086d8b35999d13752a050d2b"
         }
       }
+    },
+    {
+      "id": "b5e538212e860e78df793472dabbfc0c6248e074fae1ca0c9bc694571ea55268",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0001&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1-2023 (Open States sponsor list): HF 1 (Protect Reproductive Options Act; companion SF 1) (2023 (93rd Legislature)) — Declares fundamental right to reproductive freedom including to obtain an abortion; adds Minn. Stat. 145.409.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35389ef79e701bb60d5db1d3a531bb1038f159ed3343c8e33b6ec100466fdbf",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0001&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1-2023 (Open States sponsor list): Fundamental right to reproductive health establishment.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1-2023/MN-SF-1-2023.introduced.txt",
+          "sha256": "8d26608472a75209312fad18af3058bd7fb293ed8a7fa0c28ba064f09b2a8887"
+        }
+      }
+    },
+    {
+      "id": "1da6ef3a814e291f35b90bb120cc24d1294812cefbd7c26d3f1eb1c9e0ec0cd6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0731&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-731-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-731-2021 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-731-2021/MN-SF-731-2021.introduced.txt",
+          "sha256": "299440995e620f4e6c89a7a0a41f40c560db72677a852ee781e0e797d7c0edc6"
+        }
+      }
     }
   ],
   "searches": [

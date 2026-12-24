@@ -933,6 +933,81 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "140734ca5d2b023b80451947aee46eb26f57dc79c2080f169439a58a112a77d4",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "nay",
+      "motion": "Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez, 2026-08-25: nay (tally 29–10); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "015dcb8e9d9f47aeecd9b41fa70d8cab4fe3258e54f89fad207e49f87e4ea4fc",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2022-03-17",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "nay",
+      "motion": "SB 245 Gonzalez Senate Third Reading By Akilah Weber",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SB 245 Gonzalez Senate Third Reading By Akilah Weber, 2022-03-17: nay (tally 52–17); census gate: none.",
+      "subjects": [
+        "insurance cost-sharing ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f71d280bb464c3bb42e40df2b6559991d050c740a85ba27ed8ed29bbfcf9ebe2",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "yea",
+      "motion": "SCA 10 Atkins Senate Third Reading By RENDON",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, SCA 10 Atkins Senate Third Reading By RENDON, 2022-06-27: yea (tally 58–17); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

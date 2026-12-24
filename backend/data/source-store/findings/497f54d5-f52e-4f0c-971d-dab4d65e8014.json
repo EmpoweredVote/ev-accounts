@@ -2171,6 +2171,132 @@
           "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
         }
       }
+    },
+    {
+      "id": "e26e67fbf080b58c3e91f4843ce5a1ba56d2fa0ba36732182f61f057105e691c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0136.html",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-136-2019",
+      "act": "nay",
+      "motion": "Passed 2nd and 3rd readings by suspension (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Passed 2nd and 3rd readings by suspension (final), 2019-03-13: nay (tally 23–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "908dd5850a5c6bd9999d749de57c343f421c7b82245fcf7505a8e0d124ae3896",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0467.html",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "nay",
+      "motion": "Senate passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Senate passed 2nd & 3rd readings/suspension, 2023-03-02: nay (tally 22–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/UT-HB-467-2023/UT-HB-467-2023.enrolled.txt",
+          "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
+        }
+      }
+    },
+    {
+      "id": "a03ebb0b4e2dd4a78e13362e799da9bd607fedc967b5b7892e3d5d0154022ded",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/SB0174.html",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-174-2020",
+      "act": "nay",
+      "motion": "Concurs with House amendment (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Concurs with House amendment (final), 2020-03-12: nay (tally 22–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d33d12d766361d4d4c59fb9ee80697259eba4bf1ae8899ed1d82bf767e089f3f",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0166.html",
+      "date": "2019-02-28",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-166-2019",
+      "act": "nay",
+      "motion": "Senate passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Senate passed 3rd reading, 2019-02-28: nay (tally 20–6); census gate: none.",
+      "subjects": [
+        "reason-based ban (Down syndrome)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5199b1c601b51ad9c70a9504c03b8bef897684f8213f6d7b946792bf84acbc79",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/SB0088.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "UT-SB-88-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of UT-SB-88-2023 (Open States sponsor list): Abortion Amendments.",
+      "subjects": [
+        "repeal of police-report condition for rape exception"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

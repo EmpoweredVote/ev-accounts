@@ -1932,6 +1932,185 @@
           "sha256": "6908d0761bd05f85b7cf0965b5e78613f2ab1f3b3c17991869d1282af1cd2795"
         }
       }
+    },
+    {
+      "id": "c2f53d459039dea710d297fc4683b54c0c18c5e34c46059529a4b94d7953a76a",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0136.html",
+      "date": "2019-03-13",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-136-2019",
+      "act": "yea",
+      "motion": "Passed 2nd and 3rd readings by suspension (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Passed 2nd and 3rd readings by suspension (final), 2019-03-13: yea (tally 23–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1915b28650d12169efb6a4ae554db1340bd4bf037c5e3526288c16a0d57a5397",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2023/bills/static/HB0467.html",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "yea",
+      "motion": "Senate passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Senate passed 2nd & 3rd readings/suspension, 2023-03-02: yea (tally 22–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/UT-HB-467-2023/UT-HB-467-2023.enrolled.txt",
+          "sha256": "5db45e1d9bd91a9911ccaa7daa447ffdc8af111cab13a372af066ee5879eb049"
+        }
+      }
+    },
+    {
+      "id": "2ecc8bf2bcaeba697ad1539e1566b3d00fe158333ec3c04d453345fb4a179659",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/SB0174.html",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-174-2020",
+      "act": "yea",
+      "motion": "Concurs with House amendment (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Concurs with House amendment (final), 2020-03-12: yea (tally 22–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9179423dfe274820099e8c293062f61d964b7b15b49a9b14648f397627e2a6b6",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2017/bills/static/HB0141.html",
+      "date": "2017-02-24",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-141-2017",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2017-02-24: yea (tally 56–13); census gate: none.",
+      "subjects": [
+        "informed consent: medication abortion reversal information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0b48fd7d57d330b9038396d0b8ec1d1b89986ad8f176a33d4a32eda1dfb010d1",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2019/bills/static/HB0166.html",
+      "date": "2019-02-28",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-166-2019",
+      "act": "yea",
+      "motion": "Senate passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Senate passed 3rd reading, 2019-02-28: yea (tally 20–6); census gate: none.",
+      "subjects": [
+        "reason-based ban (Down syndrome)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f097173f2b851d69e2ce938fad7e8ccfa65ae4b1c6c85b8f6ae315e0be250049",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0364.html",
+      "date": "2020-03-10",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-364-2020",
+      "act": "yea",
+      "motion": "Senate passed 2nd & 3rd readings/suspension",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT Senate, Senate passed 2nd & 3rd readings/suspension, 2020-03-10: yea (tally 16–7); census gate: none.",
+      "subjects": [
+        "mandatory ultrasound viewing and heartbeat before consent"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4900b7d005839f700b8ce07ce2c41cf06cd6e9584b70776bf8e6600090597c7b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2018/bills/static/SB0118.html",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-118-2018",
+      "act": "yea",
+      "motion": "House passed 3rd reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "UT House, House passed 3rd reading, 2018-03-06: yea (tally 59–10); census gate: none.",
+      "subjects": [
+        "informed consent information module and enforcement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

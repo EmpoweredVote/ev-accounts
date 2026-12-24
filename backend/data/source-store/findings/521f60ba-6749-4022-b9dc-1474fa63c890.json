@@ -614,6 +614,58 @@
           "sha256": "02a5bb3e46d29d2a5dea1a2566066104fc2d6dd0cf6e25956644c9ecf989715b"
         }
       }
+    },
+    {
+      "id": "1d9fbc5766d805f206923a75e6abcd19eae63735ffda564ce8641ae9b65a2279",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1832&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1832-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1832-2023 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1832-2023/MN-SF-1832-2023.introduced.txt",
+          "sha256": "7507a9797bd9a60fa5f891ecad705d087c8be00b9f3a26b1dfeb67c1d6f7eb19"
+        }
+      }
+    },
+    {
+      "id": "62a1491031c5578d6f7425e990a66b25e3c0cad5a504380d4bb2ad92b4e0296c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0356&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-356-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-356-2021 (Open States sponsor list): Fetal heartbeat detection abortion prohibition; penalties.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-356-2021/MN-SF-356-2021.introduced.txt",
+          "sha256": "0f24dd2e9011ccbecc6629d73ab01f98a0d81e0173bc08deaa23ac8297786f57"
+        }
+      }
     }
   ],
   "searches": [

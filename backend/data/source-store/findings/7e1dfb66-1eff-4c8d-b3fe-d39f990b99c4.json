@@ -767,6 +767,128 @@
           "sha256": "257ebba65fd8f3581a4aaeeb77317136e2939fe77960a2c879740655907d89c7"
         }
       }
+    },
+    {
+      "id": "0c1c0e227b84459d8af7999a2d17c4d429f1f452f5c6de0e9ee3faffc1efda35",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-03",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2025-03-03: yea (tally 98–37); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5764af1d732c8aadf40ddcbaa46916f24096f1838af8057ab7c1362b91d5d41c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0169?ys=2026RS",
+      "date": "2026-03-17",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-169-2026",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2026-03-17: yea (tally 96–37); census gate: none.",
+      "subjects": [
+        "emergency abortion care duty for hospitals"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8bbc1eb76f406f9ff89ff61e99624e94235df53c3fbceb8a46066d4b38a78a72",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-03-14",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "yea",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading, 2025-03-14: yea (tally 98–33); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fe24394e5af28a7cac3c39481bee75276d53fa8b9d933137fadd95981560bdcb",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-29",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "yea",
+      "motion": "On Third Reading (Amend)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD House, On Third Reading (Amend), 2024-03-29: yea (tally 100–35); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "72af5d1147df9ca0c5f9636522b0038377edf596440226a3fd9d8f43714ac8e2",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MD-HB-930-2025 (Open States sponsor list): Public Health Abortion Grant Program - Establishment.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

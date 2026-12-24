@@ -273,6 +273,31 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3f5458d41ec732d24a73e09eb549f04e6a080b65a817e2d0288a7999af0cbe9b",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-29",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "yea",
+      "motion": "H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA Senate, H.5179 Question on passing, notwithstanding the objections of the Governor (Roll Call #372), 2020-12-29: yea (tally 32–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

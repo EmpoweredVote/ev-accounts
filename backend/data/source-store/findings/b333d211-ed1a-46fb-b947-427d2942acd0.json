@@ -2823,6 +2823,331 @@
         "fetched_at": "2026-12-23T21:37:04.620Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "89c2ca0f0bd82f269ba2fc76c0acbdd350fae3d22569ab903ac86b9d66ad57c2",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1180&ga=110",
+      "date": "2017-05-03",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1180-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-05-03: yea (tally 69–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1180-2017.txt",
+          "sha256": "bb7bba6caf699faaff229d56c4a86cd9cf740588077948d1e1445d88a7935b45"
+        }
+      }
+    },
+    {
+      "id": "e2702a0d2cc6d40569792996717a058544a179f7a5daeb1d3c14c6b4489967b4",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019-04-22",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2019-04-22: yea (tally 25–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c35d8cc3915eef56dddb1a6f945b5ce2464a3d864fe2f2b7fb0a51715bb2d436",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2024-04-10: yea (tally 26–3); census gate: none.",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6802075b6a47fd3506fe580a40fc060f4df363d37155147750e9efce01b892f8",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2026-04-13: yea (tally 26–6); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e7a331dc8c6808748c78ba583f28f333424653b717ddfba349299d7e2c72749b",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "yea",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2023-03-13: yea (tally 27–6); census gate: none.",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ba304bf59ea191c55aeade2e64e1d92c799c2e4503753232ec6bcda511332ee4",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0101&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-101-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-101-2017 (LegiScan sponsor list): As introduced, prohibits abortions after 20 weeks of pregnancy except to preserve the life and health of the mother. - Amends TCA Title 39, Chapter 15, Part 2; Title 63 and Title 68, Chapter 11..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-HB-101-2017.txt",
+          "sha256": "0626e5f81bd0a8aad0847b9a60c7d2e39aa6052b31db4a882e4e2af34d15eced"
+        }
+      }
+    },
+    {
+      "id": "cec6265675e24f43d7f9977edf14220bd175d0bcc72749e60b6e7345003eef92",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1236&ga=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1236-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TN-SB-1236-2019 (LegiScan sponsor list): As introduced, prohibits abortions from the point a fetal heartbeat is detected; creates exceptions. - Amends TCA Title 39, Chapter 15, Part 2 and Title 68, Chapter 11, Part 2..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1236-2019.txt",
+          "sha256": "acdafae38e79011f0bba213f7199a6430d5880bd2bd3e2dfa6e8b53e26c412f4"
+        }
+      }
+    },
+    {
+      "id": "8b07b36eff218628dbb355d8bd3879c1099320f3996b32070396c4db5e69c33f",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1257&ga=111",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1257-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-1257-2019 (LegiScan sponsor list): SB 1257 / HB 1029 (Human Life Protection Act), Public Chapter 351 (111th GA 2019) — Trigger ban: abortion is a Class C felony; affirmative defense for a licensed physician acting to prevent death or serious risk of substantial and irreversible impairment of a major bodily function..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "47f18f5d6459dfe677060d1e23f69f3236eba65cb4b4ef91299156562f643099",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1961&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1961-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TN-SB-1961-2017 (LegiScan sponsor list): As introduced, prohibits abortions from the point a fetal heartbeat is detected; requires fetal heartbeat testing prior to an abortion; creates exceptions. - Amends TCA Title 39, Chapter 15, Part 2 and Title 68, Chapter 11, Part 2..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1961-2017.txt",
+          "sha256": "fe4bcff477c9b707f54ee32a060d41f22e7e7abc608380b7b2f61ba37937f60a"
+        }
+      }
+    },
+    {
+      "id": "16f671b5a962c55591811e70e06cfbd2ec09bf97bbb597a6eefdc823cea56384",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0204&ga=112",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-204-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TN-SB-204-2021 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 39, Chapter 15, Part 2 and Title 68, Chapter 11, Part 2, relative to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-204-2021.txt",
+          "sha256": "3370c42ed99ccd2596aa5281e9d94f1c13d9e7407deb426a1834355cf4384e5d"
+        }
+      }
+    },
+    {
+      "id": "63ec04616be2cd2c9a7ea807c129dfbb352bccdff2958eab9e02eff41e7f3e4c",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0244&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-244-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of TN-SB-244-2017 (LegiScan sponsor list): As enacted, requires, in cases where an ultrasound is performed as part of an examination prior to an abortion, the person who performs the ultrasound to offer the woman the opportunity to learn the results of the ultrasound; requires, if ultrasound is performed, that report of abortion indicate whether or not a heartbeat was detected. - Amends TCA Title 39, Chapter 15, Part 2 and Title 68, Chapte.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-244-2017.txt",
+          "sha256": "1c325744f530f927c82c7af1209b378c41774dc60f4444a3c1785e62232322d8"
+        }
+      }
+    },
+    {
+      "id": "27295ffe423bc8c95ab82ef3261400c30a537de642cb359d5892c1ed750a1d29",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1971&ga=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-1971-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-1971-2023 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 8, Chapter 6; Title 29; Title 37 and Title 39, relative to abortion..",
+      "subjects": [
+        "abortion trafficking of minors offence"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eefefd05b863c7180989d96ca55b32a2b1592e3b2e27fac649e6eb7157ac567a",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-600-2023 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 5; Title 6; Title 7 and Title 8, relative to use of funds by local governments..",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -531,6 +531,32 @@
           "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
         }
       }
+    },
+    {
+      "id": "89ffbbcb97a2818c332a7c633e52be5f521936e016bd8385f6b2d34c96c38d27",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-258",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-258-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-258-2017 (Open States sponsor list): Prohibit abortion if unborn has detectable heartbeat.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-258-2017/OH-HB-258-2017.introduced.txt",
+          "sha256": "43c644c2c41551365611862a55e903202b08f017d6cc47119e7a1da4e811e6a3"
+        }
+      }
     }
   ],
   "searches": [

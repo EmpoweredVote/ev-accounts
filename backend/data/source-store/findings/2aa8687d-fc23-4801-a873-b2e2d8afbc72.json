@@ -582,6 +582,32 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "c8964a0770e94367bbfb43154ff2705ceb6bb4fec52a8ebfd7f5d737c2ce54a3",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb784.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-784-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-784-2026 (LegiScan sponsor list): AN ACT relating to fetal homicide..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-784-2026/KY-HB-784-2026.introduced.txt",
+          "sha256": "15e3ec0711cad328aafd6073e47ac62b9a2652e7545510b769f0c2bacdaaca46"
+        }
+      }
     }
   ],
   "searches": [

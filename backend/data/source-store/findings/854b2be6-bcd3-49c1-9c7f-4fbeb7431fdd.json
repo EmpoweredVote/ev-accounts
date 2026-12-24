@@ -131,6 +131,60 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f69b13b314047c152497baf47f95ab4eea1fdec6f8dfaf6760343c4c38f4e0e6",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1309/",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1309-2022",
+      "act": "nay",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Third reading: passed, 2022-03-03: nay (tally 28–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "95e40721201062e14312d4c7f53aac0fd2bdc3f0546261b6d327ebb31008a61a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0521/",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "instrument_id": "ID-H-521-2022",
+      "act": "nay",
+      "motion": "Read third time in full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Read third time in full –, 2022-03-15: nay (tally 27–7); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-521-2022/ID-H-521-2022.introduced.txt",
+          "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
+        }
+      }
     }
   ],
   "searches": [

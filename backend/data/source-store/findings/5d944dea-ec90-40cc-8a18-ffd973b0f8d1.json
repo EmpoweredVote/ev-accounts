@@ -189,6 +189,114 @@
           "sha256": "a57be8e34128af79f72841d1977e8d198b41db7121bc6a3e1d9eb5d9e7c948cc"
         }
       }
+    },
+    {
+      "id": "80307af8f5359b947ca801626c3cc7b666d4652ad6452e27fc4b7cdd53ea58ca",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2021/legislation/S1183/",
+      "date": "2021-04-06",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1183-2021",
+      "act": "nay",
+      "motion": "Read third time in full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Read third time in full –, 2021-04-06: nay (tally 28–7); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-S-1183-2021/ID-S-1183-2021.introduced.txt",
+          "sha256": "f5c0c97bf379c873938486829fa4804eabe664fcc1dba3868d32a939856e47e0"
+        }
+      }
+    },
+    {
+      "id": "f69b13b314047c152497baf47f95ab4eea1fdec6f8dfaf6760343c4c38f4e0e6",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1309/",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1309-2022",
+      "act": "nay",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Third reading: passed, 2022-03-03: nay (tally 28–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46b0634d25578062b6fef33077c6584147bbaa1a0e256e3527e40a2518446f0f",
+      "kind": "record",
+      "url": "http://legislature.idaho.gov/sessioninfo/2020/legislation/S1385/",
+      "date": "2020-03-18",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1385-2020",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Third reading: passed (final), 2020-03-18: nay (tally 49–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "95e40721201062e14312d4c7f53aac0fd2bdc3f0546261b6d327ebb31008a61a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0521/",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "instrument_id": "ID-H-521-2022",
+      "act": "nay",
+      "motion": "Read third time in full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Read third time in full –, 2022-03-15: nay (tally 27–7); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-521-2022/ID-H-521-2022.introduced.txt",
+          "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
+        }
+      }
     }
   ],
   "searches": [

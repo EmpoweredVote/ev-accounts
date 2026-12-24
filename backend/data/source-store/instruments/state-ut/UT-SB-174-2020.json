@@ -19,6 +19,18 @@
       "name": "Karianne Lisonbee",
       "role": "co",
       "version": "enrolled copy: \"House Sponsor: Karianne Lisonbee\""
+    },
+    {
+      "name": "Dan McCay",
+      "politician_id": "6ca52345-ae36-4d19-8058-334f66076ee4",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Karianne Lisonbee",
+      "politician_id": "da3ae2d0-95ab-4292-9d49-51f4576fe56b",
+      "role": "co",
+      "version": "Open States sponsor list"
     }
   ],
   "single_subject": [
@@ -39,16 +51,25 @@
       "kind": "roll-call",
       "yes": 51,
       "no": 21,
-      "body_size": 75,
-      "note": "names from: page text (curl of the official le.utah.gov vote page; page prints 'Absent or not voting' as one list); linked voters from dataset roll call 90123777 (https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2020GS&voteid=1195&house=H) by the Stage 5 ID maps",
+      "absent": 3,
+      "note": "Open States bulk data, roll call 90123777",
       "members": [
         {
-          "name": "Carl R. Albrecht",
+          "name": "Cheryl Acton",
+          "politician_id": "2798f59a-89d5-4a09-8d6b-252c91ce337e",
+          "vote": "yea"
+        },
+        {
+          "name": "Carl Albrecht",
           "politician_id": "6cbb80d7-e32b-4ea8-9073-463e0e7c918a",
           "vote": "yea"
         },
         {
-          "name": "Stewart E. Barlow",
+          "name": "Kyle R. Andersen",
+          "vote": "yea"
+        },
+        {
+          "name": "Stewart Barlow",
           "politician_id": "2b2cf5ad-b226-48f6-a49b-616805019c35",
           "vote": "yea"
         },
@@ -63,8 +84,41 @@
           "vote": "yea"
         },
         {
-          "name": "Kay J. Christofferson",
+          "name": "Steve R. Christiansen",
+          "vote": "yea"
+        },
+        {
+          "name": "Kay Christofferson",
           "politician_id": "2fa5347c-fb56-443d-8f1d-c1bff270bf9e",
+          "vote": "yea"
+        },
+        {
+          "name": "Kim F. Coleman",
+          "vote": "yea"
+        },
+        {
+          "name": "Brad M. Daw",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Eliason",
+          "politician_id": "3e569f2a-041d-43e2-a96f-e007eb7d6656",
+          "vote": "yea"
+        },
+        {
+          "name": "Joel Ferry",
+          "vote": "yea"
+        },
+        {
+          "name": "Francis D. Gibson",
+          "vote": "yea"
+        },
+        {
+          "name": "Stephen G. Handy",
+          "vote": "yea"
+        },
+        {
+          "name": "Timothy D. Hawkes",
           "vote": "yea"
         },
         {
@@ -73,38 +127,98 @@
           "vote": "yea"
         },
         {
+          "name": "Dan Johnson",
+          "vote": "yea"
+        },
+        {
+          "name": "Marsha Judkins",
+          "vote": "yea"
+        },
+        {
+          "name": "Bradley G. Last",
+          "vote": "yea"
+        },
+        {
           "name": "Karianne Lisonbee",
           "politician_id": "da3ae2d0-95ab-4292-9d49-51f4576fe56b",
           "vote": "yea"
         },
         {
-          "name": "A. Cory Maloy",
+          "name": "Phil Lyman",
+          "vote": "yea"
+        },
+        {
+          "name": "Cory Maloy",
           "politician_id": "a42272fb-f41b-4a64-86d5-a0a0eeec5b82",
           "vote": "yea"
         },
         {
-          "name": "Michael K. McKell",
+          "name": "Mike McKell",
           "politician_id": "a7cc7fe1-b491-4498-bab5-3f3661987abb",
           "vote": "yea"
         },
         {
-          "name": "Calvin R. Musselman",
+          "name": "Kelly B. Miles",
+          "vote": "yea"
+        },
+        {
+          "name": "Jefferson Moss",
+          "vote": "yea"
+        },
+        {
+          "name": "Cal Musselman",
           "politician_id": "5ad69df3-3a03-45ed-9156-bcac82c93167",
           "vote": "yea"
         },
         {
-          "name": "Doug Owens",
-          "politician_id": "38aec107-ca28-454a-a7f0-d9225fcd4d8b",
+          "name": "Merrill F. Nelson",
           "vote": "yea"
         },
         {
-          "name": "Val L. Peterson",
+          "name": "Doug Owens",
+          "politician_id": "53162004-fa67-42f7-a2f8-6289dc8237b2",
+          "vote": "yea"
+        },
+        {
+          "name": "Lee B. Perry",
+          "vote": "yea"
+        },
+        {
+          "name": "Val Peterson",
           "politician_id": "61816aa4-4de0-4e1a-a249-cea5e2a8d169",
           "vote": "yea"
         },
         {
-          "name": "Candice B. Pierucci",
+          "name": "Candice Pierucci",
           "politician_id": "99198363-2ac9-4b56-9d80-7abfe7b2a01a",
+          "vote": "yea"
+        },
+        {
+          "name": "Val K. Potter",
+          "vote": "yea"
+        },
+        {
+          "name": "Susan Pulsipher",
+          "vote": "yea"
+        },
+        {
+          "name": "Tim Quinn",
+          "vote": "yea"
+        },
+        {
+          "name": "Paul Ray",
+          "vote": "yea"
+        },
+        {
+          "name": "Marc K. Roberts",
+          "vote": "yea"
+        },
+        {
+          "name": "Adam Robertson",
+          "vote": "yea"
+        },
+        {
+          "name": "Douglas V. Sagers",
           "vote": "yea"
         },
         {
@@ -113,7 +227,11 @@
           "vote": "yea"
         },
         {
-          "name": "Rex P. Shipp",
+          "name": "Travis M. Seegmiller",
+          "vote": "yea"
+        },
+        {
+          "name": "Rex Shipp",
           "politician_id": "9dc08f3d-5bef-4291-b385-edcfecdecbbf",
           "vote": "yea"
         },
@@ -123,28 +241,87 @@
           "vote": "yea"
         },
         {
-          "name": "Keven J. Stratton",
+          "name": "V. Lowry Snow",
+          "vote": "yea"
+        },
+        {
+          "name": "Robert Spendlove",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeff Stenquist",
+          "vote": "yea"
+        },
+        {
+          "name": "Keven Stratton",
           "politician_id": "80ec24cb-49d4-48a4-bc01-58d33caf15d7",
           "vote": "yea"
         },
         {
-          "name": "Mark A. Strong",
+          "name": "Mark Strong",
           "politician_id": "6b4748cf-5c32-4a6e-9476-80e2ed7d8d7d",
           "vote": "yea"
         },
         {
-          "name": "Christine F. Watkins",
+          "name": "Norm Thurston",
+          "politician_id": "0b36a14c-3d2d-4e05-88ab-47a738d1283b",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Waldrip",
+          "vote": "yea"
+        },
+        {
+          "name": "Christine Watkins",
           "politician_id": "a3b3d1db-2305-452a-9d53-2627547d751f",
           "vote": "yea"
         },
         {
-          "name": "Melissa G. Ballard",
+          "name": "Brad R. Wilson",
+          "vote": "yea"
+        },
+        {
+          "name": "Patrice M. Arent",
+          "vote": "nay"
+        },
+        {
+          "name": "Melissa Ballard",
           "politician_id": "acd23e3e-ef4c-451e-b227-e9c2b0c8a4cc",
           "vote": "nay"
         },
         {
-          "name": "Jennifer Dailey-Provost",
+          "name": "Joel Briscoe",
+          "vote": "nay"
+        },
+        {
+          "name": "Jen Dailey-Provost",
           "politician_id": "633a3500-8458-4719-bd0e-38c161321707",
+          "vote": "nay"
+        },
+        {
+          "name": "Jim Dunnigan",
+          "politician_id": "2627f1da-6783-4e12-911d-f54dfd2a7f42",
+          "vote": "nay"
+        },
+        {
+          "name": "Craig Hall",
+          "vote": "nay"
+        },
+        {
+          "name": "Suzanne Harrison",
+          "vote": "nay"
+        },
+        {
+          "name": "Sandra Hollins",
+          "politician_id": "c5d4b275-055f-4950-884e-96f63cf36bbd",
+          "vote": "nay"
+        },
+        {
+          "name": "Eric K. Hutchings",
+          "vote": "nay"
+        },
+        {
+          "name": "Brian King",
           "vote": "nay"
         },
         {
@@ -153,8 +330,17 @@
           "vote": "nay"
         },
         {
+          "name": "Carol Moss",
+          "politician_id": "025945fe-7ea8-40aa-8ead-f7b8d5dfca29",
+          "vote": "nay"
+        },
+        {
           "name": "Stephanie Pitcher",
           "politician_id": "4f896b69-d922-4838-b54d-51a00a452e08",
+          "vote": "nay"
+        },
+        {
+          "name": "Marie H. Poulson",
           "vote": "nay"
         },
         {
@@ -163,18 +349,42 @@
           "vote": "nay"
         },
         {
+          "name": "Lawanna Shurtliff",
+          "vote": "nay"
+        },
+        {
           "name": "Andrew Stoddard",
           "politician_id": "4956e47c-d051-4adf-a558-5f29c9f7e854",
           "vote": "nay"
         },
         {
-          "name": "Raymond P. Ward",
+          "name": "Ray Ward",
           "politician_id": "9cccdb83-cf9e-48ef-97b5-6da255733f74",
           "vote": "nay"
         },
         {
-          "name": "Scott H. Chew",
+          "name": "Elizabeth Weight",
+          "vote": "nay"
+        },
+        {
+          "name": "Mark Wheatley",
+          "vote": "nay"
+        },
+        {
+          "name": "Mike Winder",
+          "vote": "nay"
+        },
+        {
+          "name": "Scott Chew",
           "politician_id": "7dc8a341-6d22-48d9-b8fe-2c75fa3a3de5",
+          "vote": "absent"
+        },
+        {
+          "name": "Susan Duckworth",
+          "vote": "absent"
+        },
+        {
+          "name": "Logan Wilde",
           "vote": "absent"
         }
       ]
@@ -186,12 +396,33 @@
       "kind": "roll-call",
       "yes": 22,
       "no": 5,
-      "body_size": 29,
-      "note": "names from: names NOT captured; tally only, from the official le.utah.gov bill status page (page text). Vote detail pages returned HTTP 429 (rate limit) and the fetch cap was reached.; linked voters from dataset roll call 90123780 (https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2020GS&voteid=1649&house=S) by the Stage 5 ID maps",
+      "absent": 2,
+      "note": "Open States bulk data, roll call 90123780",
       "members": [
         {
-          "name": "J. Stuart Adams",
+          "name": "Stuart Adams",
           "politician_id": "34c55402-b570-4746-b6ca-70da00eac4d3",
+          "vote": "yea"
+        },
+        {
+          "name": "Jacob L. Anderegg",
+          "vote": "yea"
+        },
+        {
+          "name": "Curt Bramble",
+          "vote": "yea"
+        },
+        {
+          "name": "Gregg Buxton",
+          "vote": "yea"
+        },
+        {
+          "name": "Allen M. Christensen",
+          "vote": "yea"
+        },
+        {
+          "name": "Kirk Cullimore",
+          "politician_id": "29a72e61-eb0b-44da-b535-974993a59838",
           "vote": "yea"
         },
         {
@@ -205,18 +436,32 @@
           "vote": "yea"
         },
         {
-          "name": "Wayne A. Harper",
+          "name": "Wayne Harper",
           "politician_id": "2d53f024-b180-47c1-9035-90835bc1ab2b",
           "vote": "yea"
         },
         {
-          "name": "David P. Hinkins",
+          "name": "Deidre M. Henderson",
+          "politician_id": "f72689da-fe02-4bdd-977f-bb7760a42fb2",
+          "vote": "yea"
+        },
+        {
+          "name": "Lyle W. Hillyard",
+          "vote": "yea"
+        },
+        {
+          "name": "David Hinkins",
           "politician_id": "f01f1d5b-aeca-4548-bd39-14137e552422",
           "vote": "yea"
         },
         {
-          "name": "Don L. Ipson",
+          "name": "Don Ipson",
           "politician_id": "389df734-b0a0-4223-befd-e02105c4160b",
+          "vote": "yea"
+        },
+        {
+          "name": "Dan McCay",
+          "politician_id": "6ca52345-ae36-4d19-8058-334f66076ee4",
           "vote": "yea"
         },
         {
@@ -225,17 +470,25 @@
           "vote": "yea"
         },
         {
-          "name": "Scott D. Sandall",
+          "name": "Ralph Okerlund",
+          "vote": "yea"
+        },
+        {
+          "name": "Scott Sandall",
           "politician_id": "b93948f7-8dbd-4229-93dd-8702c2695e76",
           "vote": "yea"
         },
         {
-          "name": "Jerry W Stevenson",
+          "name": "Jerry Stevenson",
           "politician_id": "d8e92dad-6bb0-46e3-9c43-c3b7b3599d77",
           "vote": "yea"
         },
         {
-          "name": "Evan J. Vickers",
+          "name": "Daniel Thatcher",
+          "vote": "yea"
+        },
+        {
+          "name": "Evan Vickers",
           "politician_id": "34fcabbb-bbc3-44fc-bd7e-32c05d7abd42",
           "vote": "yea"
         },
@@ -245,12 +498,28 @@
           "vote": "yea"
         },
         {
-          "name": "Ronald M. Winterton",
+          "name": "Ron Winterton",
           "politician_id": "8108dfd3-1039-4eab-b175-091d120ee213",
           "vote": "yea"
         },
         {
-          "name": "Kathleen A. Riebe",
+          "name": "Gene Davis",
+          "vote": "nay"
+        },
+        {
+          "name": "Jani Iwamoto",
+          "vote": "nay"
+        },
+        {
+          "name": "Derek L. Kitchen",
+          "vote": "nay"
+        },
+        {
+          "name": "Karen Mayne",
+          "vote": "nay"
+        },
+        {
+          "name": "Kathleen Riebe",
           "politician_id": "497f54d5-f52e-4f0c-971d-dab4d65e8014",
           "vote": "nay"
         },
@@ -258,13 +527,17 @@
           "name": "Luz Escamilla",
           "politician_id": "bccbcc1f-50fe-4d76-8d1d-528ebbf800bf",
           "vote": "absent"
+        },
+        {
+          "name": "Daniel Hemmert",
+          "vote": "absent"
         }
       ]
     }
   ],
   "provenance": {
-    "fetched_by": "abortion census supplement 1 (Chris Andrews session, 2026-12-04)",
-    "fetched_at": "2026-12-04T20:14:48.987Z",
-    "method": "curl"
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
   }
 }

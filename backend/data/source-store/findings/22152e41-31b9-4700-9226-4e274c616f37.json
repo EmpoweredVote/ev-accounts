@@ -1598,6 +1598,81 @@
           "sha256": "536f00f29c569f2bf3f9968f5b207a4d88b38d35650fce4b857f868ce76cf5b9"
         }
       }
+    },
+    {
+      "id": "140734ca5d2b023b80451947aee46eb26f57dc79c2080f169439a58a112a77d4",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "nay",
+      "motion": "Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez, 2026-08-25: nay (tally 29–10); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c38d9852dbbe0b3d843877c5b43755f4ee29e661e4df504cb98845a678b4f48",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2540",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2540-2025",
+      "act": "nay",
+      "motion": "Assembly 3rd Reading AB2540 Stefani et al. By Menjivar",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB2540 Stefani et al. By Menjivar, 2026-08-27: nay (tally 30–9); census gate: none.",
+      "subjects": [
+        "college health centers must offer medication abortion access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "73b1b77f0e6d91c9832162f64e264f347a77c5112b2d41cbc79c2655244ef078",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SR9",
+      "date": "2023-01-23",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-9-2023",
+      "act": "nay",
+      "motion": "Senate 3rd Reading SR9 Skinner et al",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR9 Skinner et al, 2023-01-23: nay (tally 31–6); census gate: none.",
+      "subjects": [
+        "resolution urging federal right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

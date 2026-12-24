@@ -364,6 +364,81 @@
           "sha256": "264734b98931930000616e081e2f1aa2a5df3dc91a02f82039462d1a8a64bea9"
         }
       }
+    },
+    {
+      "id": "ad559005f0428fe84230b386a1239be9c415f98ae476a769f35444ae75b23fc7",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2023-04-27: yea (tally 29–11); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "12d4301d8b9ccf85ab5497522412b2d767622cbf5cc467aa1e5cbce54b5cf2f6",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "yea",
+      "motion": "Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Override, 2026-03-27: yea (tally 30–9); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a3402ec8dac1462cc03609350496a49ce14ec913b081ba21112f4b6d0f9e5e1d",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/SB5/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-5-2023",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Final Action - Passed;, 2023-02-23: yea (tally 27–12); census gate: none.",
+      "subjects": [
+        "medication abortion telemedicine ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

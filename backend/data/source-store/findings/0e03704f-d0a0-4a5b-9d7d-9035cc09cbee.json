@@ -940,6 +940,57 @@
           "sha256": "e005bdc3912508ee31af01ac4f4a7398c4c6a75369e5cced71696037abedf828"
         }
       }
+    },
+    {
+      "id": "3150cfd2cd5b21a496ebe45a8cb97943065ee6ee4f99e3deb021db0b2a5d20e1",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "nay",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: nay (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "94c4482e98be21cb61112d02dbcf843fd3786bcee7b172cc6f89d737236e26a0",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/73762",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-1480-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-1480-2025 (LegiScan sponsor list): Georgia Medicare for All Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-1480-2025/GA-HB-1480-2025.introduced.txt",
+          "sha256": "aa6d8e3e291bd2f18a073692a15517ed93ee366fd50a68f3b2756e0578e117e4"
+        }
+      }
     }
   ],
   "searches": [

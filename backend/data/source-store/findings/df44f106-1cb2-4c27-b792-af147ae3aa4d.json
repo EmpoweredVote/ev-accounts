@@ -748,6 +748,58 @@
           "sha256": "ec9c67ed1c45011b5f8c84c15ea71ca1685f63c194a876a14fc4fc0c43271972"
         }
       }
+    },
+    {
+      "id": "712145616d238908952c969caab5c1f212de1f3ef5eedf1db073271248e4295b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0731&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-731-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-731-2021 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-731-2021/MN-SF-731-2021.introduced.txt",
+          "sha256": "299440995e620f4e6c89a7a0a41f40c560db72677a852ee781e0e797d7c0edc6"
+        }
+      }
+    },
+    {
+      "id": "40ee1fdae9cebaa8fb2d0d892b100480383a32b0eca68d491733a818d60ee2fb",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0886&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-886-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-886-2023 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-886-2023/MN-SF-886-2023.introduced.txt",
+          "sha256": "26dbc3708320ddfdb477a8b17b50c2d38829c93c803d0b69bcf70fed588cde96"
+        }
+      }
     }
   ],
   "searches": [

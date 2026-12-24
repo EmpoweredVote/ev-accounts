@@ -2496,6 +2496,35 @@
           "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
         }
       }
+    },
+    {
+      "id": "1d3b4badd3f0718485d225dc011fc2bca56c7db1ca98b2bb63463619f22070ae",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1488.html",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1488-2025",
+      "act": "nay",
+      "motion": "Motion for Final Passage on HB 1488",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND House, Motion for Final Passage on HB 1488, 2025-02-12: nay (tally 6–87); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ND-HB-1488-2025/ND-HB-1488-2025.introduced.txt",
+          "sha256": "f75f381480a4231c8ec01cccd7ad25ad0f7fcdfb15d1515d07c076c52ed6c0e3"
+        }
+      }
     }
   ],
   "searches": [

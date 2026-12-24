@@ -913,6 +913,57 @@
           "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
         }
       }
+    },
+    {
+      "id": "3bea681a7adcdcda2f6902e0f1d3724dea14584951f61878d539b762ecc595a8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2020-12-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "yea",
+      "motion": "House Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH House, House Pass, 2020-12-03: yea (tally 60–36); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "89ffbbcb97a2818c332a7c633e52be5f521936e016bd8385f6b2d34c96c38d27",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-258",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-258-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-258-2017 (Open States sponsor list): Prohibit abortion if unborn has detectable heartbeat.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-HB-258-2017/OH-HB-258-2017.introduced.txt",
+          "sha256": "43c644c2c41551365611862a55e903202b08f017d6cc47119e7a1da4e811e6a3"
+        }
+      }
     }
   ],
   "searches": [

@@ -665,6 +665,83 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ea16ab594c72634a86663813269b9d6cead81ee4989200b6576dfb4bbb30253c",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019-11-20",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "yea",
+      "motion": "Senate Floor: HB 321 PN 1404, FINAL PASSAGE",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA Senate, Senate Floor: HB 321 PN 1404, FINAL PASSAGE, 2019-11-20: yea (tally 27–22); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cefcbc0023b7d83932b2e294194e8cff66e4f5238efe6fa9e155dd64e41889e5",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=378",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-378-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-378-2021 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination, further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-378-2021.txt",
+          "sha256": "21b1bbfc2eea4236038106108016c898162cf13817281a001ca665e84891b6d5"
+        }
+      }
+    },
+    {
+      "id": "67bb102ccb4874375314cc4e426a42ef37fdbe90efa2011bc9ed1730f6f503cb",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=912",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-912-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-912-2019 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination, further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-912-2019.txt",
+          "sha256": "8db9bba9a3ecd24a9373d3c647397d95be574fb75e0bdc79792e912a461086ff"
+        }
+      }
     }
   ],
   "searches": [

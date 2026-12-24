@@ -314,6 +314,31 @@
         "fetched_at": "2026-10-31T20:35:52.935Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "50c0f2677a639330a737ca8a1cd1bd5f3fe55d85cb0bf5481c9ada61a976fa20",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2026/bills/senate/236/details",
+      "date": "2026-01-27",
+      "date_precision": "day",
+      "instrument_id": "IN-SB-236-2026",
+      "act": "nay",
+      "motion": "Senate - Third reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "IN Senate, Senate - Third reading, 2026-01-27: nay (tally 35–10); census gate: none.",
+      "subjects": [
+        "civil liability for abortion drug providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

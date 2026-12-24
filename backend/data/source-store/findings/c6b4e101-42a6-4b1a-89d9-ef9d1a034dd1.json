@@ -495,6 +495,53 @@
         "fetched_at": "2026-11-14T02:42:52.870Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "a9c57e3173f9429a56e78c66d95232e8389c2834ba999d2a31e13498e561bff3",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "nay",
+      "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION, 2026-04-16: nay (tally 74–20); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7a593cecc4d5e3d73c4fbed6bb0b07dbe7540e3322add45ea7261431ae5db23",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB0014&ga=114",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-14-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-14-2025 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 37; Title 39; Title 63 and Title 68, relative to abortion..",
+      "subjects": [
+        "ban definition excludes contraception and IVF"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1581,6 +1581,106 @@
           "sha256": "3e2f6a61c84407d1cb4f478aeeff9676c31c14137bf9585b98d78706a54c3b33"
         }
       }
+    },
+    {
+      "id": "5460009a100defe04bf35aac02d5b2621c8923130513182d284d1799194cc968",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "nay",
+      "motion": "AB 1973 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 1973 Aguiar-Curry Assembly Third Reading, 2026-05-18: nay (tally 53–16); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a44bbc0d1adfdfe599d4eb455b5c36c689a587cc50893b57d1ed464192883f05",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2540",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2540-2025",
+      "act": "nay",
+      "motion": "AB 2540 Stefani Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 2540 Stefani Assembly Third Reading, 2026-05-26: nay (tally 60–18); census gate: none.",
+      "subjects": [
+        "college health centers must offer medication abortion access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "965052aad65aa59aa638e02cd9b211077d1a1ea85d0d68c2b2eb0fdc19dccf8a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB260",
+      "date": "2025-05-19",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-260-2025",
+      "act": "nay",
+      "motion": "AB 260 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 260 Aguiar-Curry Assembly Third Reading, 2025-05-19: nay (tally 61–11); census gate: none.",
+      "subjects": [
+        "shield and access for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7cac9c0e406f7a48735fcaedca7bbb4d7f90c544c77dd3aa4af496e863822a3e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB54",
+      "date": "2025-05-12",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-54-2025",
+      "act": "nay",
+      "motion": "AB 54 Krell Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 54 Krell Assembly Third Reading, 2025-05-12: nay (tally 61–10); census gate: none.",
+      "subjects": [
+        "shield for medication abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

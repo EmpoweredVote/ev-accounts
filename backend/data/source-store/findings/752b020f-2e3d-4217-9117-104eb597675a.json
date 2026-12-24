@@ -383,6 +383,81 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "015eea5bfcbf9a238419e7cbec9e11a1d4b9e7f6ce1419ecf5fd40caa192f9f9",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-26",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed;, 2023-04-26: yea (tally 84–40); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc09a0ecbf8705f9958e5be8750a46e7a259ebd1469f64fad0ed9e1ce08c83e3",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2439/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2439-2023",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2023-03-29: yea (tally 85–39); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d26549656652c0e29d908c892bbc24cf96763906a506b8b8d422ee2695c6ff2",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "yea",
+      "motion": "Motion to override veto prevailed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Motion to override veto prevailed, 2026-03-27: yea (tally 87–35); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

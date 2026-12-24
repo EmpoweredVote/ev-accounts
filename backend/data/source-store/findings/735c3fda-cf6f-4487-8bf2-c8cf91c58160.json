@@ -153,6 +153,58 @@
         "fetched_at": "2026-11-14T17:54:00.696Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2d0e9461947e0d9a2ded23afd2a96d4a25656a540ffe1467b87470f405c62f4e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1095&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1095-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1095-2025 (LegiScan sponsor list): Prohibit Abortions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-S-1095-2025/SC-S-1095-2025.introduced.txt",
+          "sha256": "fcf075c2e86d6738752564ecd42b7e0bf8f3fb027a3361810b391d3c7c545736"
+        }
+      }
+    },
+    {
+      "id": "985816e3d94325b4a9835a1a41e313b6513212b09c9ae2a421c70f8ac09bce9a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0783&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-S-783-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-783-2025 (LegiScan sponsor list): South Carolina Prenatal Equal Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-S-783-2025/SC-S-783-2025.introduced.txt",
+          "sha256": "b741927454d93b105480540dd32baeedee4b0484de517aaa7059c471eb624333"
+        }
+      }
     }
   ],
   "searches": [

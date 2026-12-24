@@ -82,6 +82,54 @@
         "fetched_at": "2026-11-21T17:12:02.526Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "615ea06cac39bea7ec8ea09fd37172b0abc1b642b72bcf49aa7137ef6da11fa5",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB666",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-666-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-666-2025 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-SB-666-2025/OR-SB-666-2025.introduced.txt",
+          "sha256": "f989417117cd0983825997e8d0deb84877646fdfa77f8891bbd2c565c8ecbef4"
+        }
+      }
+    },
+    {
+      "id": "c355bfba0b3fba39eb98f2f8b4e0592ee8569b1c0aabde2d6b6b24eac77c80e8",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/SB1554",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-SB-1554-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-SB-1554-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

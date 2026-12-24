@@ -453,6 +453,32 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "681153de558c1ba9a3c80fa9b6c7ce438977060b1afbd647a569ed088658c1ac",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70313",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-441-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-441-2025 (LegiScan sponsor list): Georgia Prenatal Equal Protection Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-441-2025/GA-HB-441-2025.introduced.txt",
+          "sha256": "76196b76a425d0a6bc8ff1ada8f789e9203019d3196273ae2f4d5f7a775cab2e"
+        }
+      }
     }
   ],
   "searches": [

@@ -435,6 +435,32 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "2a038981a2f495fdc554dbbc4f012ae24b4c119690d3225ed3ad845c94f78eac",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H509",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-509-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-509-2025 (LegiScan sponsor list): Right to Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-509-2025/NC-H-509-2025.amended.txt",
+          "sha256": "a220939eba1862827f2f5dc08f16213a66ca51d84954eeb1fc8fbb3340c77b8f"
+        }
+      }
     }
   ],
   "searches": [

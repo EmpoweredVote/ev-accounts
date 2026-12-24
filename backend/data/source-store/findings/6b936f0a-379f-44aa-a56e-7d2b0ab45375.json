@@ -588,6 +588,131 @@
           "sha256": "81e215730caabb91ab869faf628f55e388d9b7bad76c9b770dddef7d010b7060"
         }
       }
+    },
+    {
+      "id": "48691842ebfe0eaaf72e6280f583744b52a37bcf7439d86f3bde74f77a9cb72f",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/HB2264/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2264-2023",
+      "act": "nay",
+      "motion": "Motion to override veto prevailed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Motion to override veto prevailed;, 2023-04-27: nay (tally 29–11); census gate: none.",
+      "subjects": [
+        "medication abortion reversal notice"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f97df48e9ed4da81202c3367ab7d91df0431de0f976ad09763064839f684e7d0",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2025_26/bills/HB2635/",
+      "date": "2026-03-27",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2635-2025",
+      "act": "nay",
+      "motion": "Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Override, 2026-03-27: nay (tally 30–9); census gate: none.",
+      "subjects": [
+        "pregnancy-centre protection from abortion mandates"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "dee328a91679fb62a6b5ed9d2f228c467bb2bdd0db79ab78daf64d1a1c7722b6",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/b2023_24/bills/SB5/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-5-2023",
+      "act": "nay",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Final Action - Passed;, 2023-02-23: nay (tally 27–12); census gate: none.",
+      "subjects": [
+        "medication abortion telemedicine ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec7e2a4dfc252c832deab9691ed166ebffd9f0c598ae50c4f4609fd88603fb49",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/sb83/",
+      "date": "2017-03-16",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-83-2017",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "KS Senate, Final Action - Passed;, 2017-03-16: yea (tally 40–0); census gate: near-unanimous.",
+      "subjects": [
+        "informed consent: physician information disclosure"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9cac29008e5762e15732ca9771b06779b737be30bd2ad6a4dfb266667ba03dea",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2020/b2019_20/measures/scr1613/",
+      "date": "2020-01-29",
+      "date_precision": "day",
+      "instrument_id": "KS-SCR-1613-2019",
+      "act": "nay",
+      "motion": "Emergency Final Action - Adopted as amended by Required 2/3 Majority;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS Senate, Emergency Final Action - Adopted as amended by Required 2/3 Majority;, 2020-01-29: nay (tally 28–12); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

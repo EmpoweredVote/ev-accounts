@@ -48,6 +48,32 @@
           "sha256": "47dbf3e7ef10ad10204acfe98fbd1ba2b21d6f58c7bd7c74d0d677fdc082b3f3"
         }
       }
+    },
+    {
+      "id": "2d0e9461947e0d9a2ded23afd2a96d4a25656a540ffe1467b87470f405c62f4e",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1095&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1095-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1095-2025 (LegiScan sponsor list): Prohibit Abortions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-S-1095-2025/SC-S-1095-2025.introduced.txt",
+          "sha256": "fcf075c2e86d6738752564ecd42b7e0bf8f3fb027a3361810b391d3c7c545736"
+        }
+      }
     }
   ],
   "searches": [

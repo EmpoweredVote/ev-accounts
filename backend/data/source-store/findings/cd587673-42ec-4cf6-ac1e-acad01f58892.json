@@ -913,6 +913,197 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b6aa00c851bf69c4b3f40dee1a27d02b00a032da2df1f5d427435db7102088f1",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "yea",
+      "motion": "Third reading, passed (immediate passage and immediate effect)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed (immediate passage and immediate effect), 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6947f8a8a25993b39a98cb2bf31697ea08f8573ef27f1fb972cb8e6e77cffd13",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 464",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 464, 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "614cb92096a752e381f6d8e64327d2b93f41611049c7a951e8f488a25736e9d0",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0072",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HR-72-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 58",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 58, 2023-04-13: yea (tally 56–51); census gate: none.",
+      "subjects": [
+        "resolution condemning medication abortion court ruling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c6e01ff76279dd6c9bc0b839951e5dad67db9d0e15435db64d309f85f16f133d",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "yea",
+      "motion": "Third reading, passed with substitute H-1",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, Third reading, passed with substitute H-1, 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4d67636ce476875092d36b846008a91d15cbff6a13d9dd725105ecc8a9bd1432",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-01",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 468",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 468, 2023-11-01: yea (tally 56–54); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bbd63c7dcb050291cef58a09dd18af6c6e492d190f2743a5ae988b9afbaddc21",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-4949-2023 (LegiScan sponsor list): HB 4949 (2023) — Reproductive Health Act: lists constitutional rights to reproductive freedom (Art. I sec. 28), remedies, repeals 1931 penal code abortion ban sections 90h and 323 and other acts.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5e7a82cdb0487f05e2d1ce74a98fa19713b1cf0c2a80dc296e408f2c705d1ea2",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-4955-2023 (LegiScan sponsor list): Health: abortion; occupational code; revise to reflect repealed abortion laws. Amends sec. 1810 of 1980 PA 299 (MCL 339.1810). TIE BAR WITH: SB 0474'23.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "abfbf538f3894bc11d65449f1f966ff4e704a8be1771d1213e16204335f04308",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HR-0072",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-HR-72-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HR-72-2023 (LegiScan sponsor list): A resolution to condemn the April 7, 2023, order in the case Alliance for Hippocratic Medicine v. FDA and to denounce any and all efforts to limit access to abortion in Michigan and throughout the country..",
+      "subjects": [
+        "resolution condemning medication abortion court ruling"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

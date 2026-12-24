@@ -1,0 +1,45 @@
+{
+  "id": "US-S-3713-2021",
+  "scope": "federal",
+  "title": "Reproductive Choice Act",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/senate-bill/3713/all-info",
+    "https://www.govinfo.gov/bulkdata/BILLS/117/2/s/BILLS-117s3713is.xml",
+    "https://www.congress.gov/117/bills/s3713/BILLS-117s3713is.pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "S3713 IS: Reproductive Choice Act U.S. Senate 2022-02-28 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II 117th CONGRESS 2d Session S. 3713 IN THE SENATE OF THE UNITED STATES February 28, 2022 Ms. Collins (for herself and Ms. Murkowski) introduced the following bill; which was read twice and referred to the Committee on the Judiciary A BILL To codify the essential holdings of Roe v. Wade (410 U.S. 113 (1973)) and Planned Parenthood of Southeastern Pennsylvania v. Casey (505 U.S. 833 (1992)). 1. Short title This Act may be cited as the Reproductive Choice Act.2. Purpose It is the purpose of this Act to codify the essential holdings of Roe v. Wade (410 U.S. 113 (1973)) and Planned Parenthood of Southeastern Pennsylvania v. Casey (505 U.S. 833 (1992)).3. Clarification of allowable State requirements (a) In general A State—(1) may not impose an undue burden on the ability of a woman to choose whether or not to terminate a pregnancy before fetal viability;(2) may restrict the ability of a woman to choose whether or not to terminate a pregnancy after fetal viability, unless such a termination is necessary to preserve the life or health of the woman; and(3) may enact regulations to further the health or safety of a woman seeking to terminate a pregnancy.(b) Clarification For purposes of this Act, unnecessary health regulations that have the purpose or effect of presenting a substantial obstacle to a woman seeking to terminate a pregnancy impose an undue burden.(c) Rule of construction Nothing in this Act shall be construed to have any effect on laws regarding conscience protection.4. Definitions In this Act:(1) State The term State includes the District of Columbia, the Commonwealth of Puerto Rico, and each other territory or possession of the United States, and any subdivision of any of the foregoing.(2) Undue burden The term undue burden means any burden that places a substantial obstacle in the path of a woman seeking to terminate a pregnancy prior to fetal viability.",
+  "sponsors": [
+    {
+      "name": "Susan Collins",
+      "politician_id": "6b817122-f196-4b72-b0b4-2d9763c4be47",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Lisa Murkowski",
+      "politician_id": "cc873a93-cb47-405a-93b0-bb2848fdd57e",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-S-3713-2021/US-S-3713-2021.introduced.txt",
+      "sha256": "45393beb83e19b72e7457e18f30494a8b8d04c155f01a049504aa894fb2d3cbf"
+    }
+  }
+}

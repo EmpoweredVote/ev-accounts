@@ -266,6 +266,32 @@
           "sha256": "9e5094cfd74d197b691e1b47b5b2ddb180a234e4d308b95163580d23639f0e2e"
         }
       }
+    },
+    {
+      "id": "904dc07a748b05ca014574dd84179c63bfd87e919d7e4fc35628617f7cb7fa1c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1995&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1995-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1995-2021 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1995-2021/MN-SF-1995-2021.introduced.txt",
+          "sha256": "72773da7f12936735494ca2bf404b6bb8795348752acdca59d5517009bb74853"
+        }
+      }
     }
   ],
   "searches": [

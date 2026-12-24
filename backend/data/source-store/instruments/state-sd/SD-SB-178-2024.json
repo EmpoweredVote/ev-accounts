@@ -1,0 +1,59 @@
+{
+  "id": "SD-SB-178-2024",
+  "scope": "state:sd",
+  "title": "expand the authorization for performance of an abortion beyond preserving the life of a pregnant female.",
+  "urls": [
+    "https://sdlegislature.gov/Session/Bill/24606",
+    "https://mylrc.sdlegislature.gov/api/Documents/262792.pdf"
+  ],
+  "version": "as-filed",
+  "operative_text": "24.229.11 99th Legislative Session 178 2024 South Dakota Legislature Senate Bill 178 An Act to expand the authorization for performance of an abortion beyond preserving the life of a pregnant female. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF SOUTH DAKOTA: Section 1. That chapter 22-17 be amended with a NEW SECTION: {+Any person who performs, procures, or advises an abortion other than authorized+} {+by chapter 34-23A is guilty of a Class 6 felony.+} Section 2. That chapter 34-23A be amended with a NEW SECTION: {+An abortion may be performed in this state only if it is performed in compliance+} {+with section 3, 4, or 5 of this Act.+} Section 3. That chapter 34-23A be amended with a NEW SECTION: {+An abortion may be performed by a physician during the first twelve weeks of+} {+pregnancy. The abortion decision and its effectuation must be left to the medical judgment+} {+of the pregnant woman's attending physician during the first twelve weeks of pregnancy.+} Section 4. That chapter 34-23A be amended with a NEW SECTION: {+An abortion may be performed following the twelfth week of pregnancy and+} {+through the twenty-second week of pregnancy by a physician only in a hospital licensed+} {+under the provisions of chapter 34-12 or in a hospital operated by the United States, this+} {+state, or any department, agency, or political subdivision of either, or in the case of+} {+hospital facilities not being available, in the licensed physician's medical clinic or office of+} {+practice subject to the requirements of § 34-23A-6.+} Section 5. That chapter 34-23A be amended with a NEW SECTION: {+Underscores+} indicate new language. [-Overstrikes-] indicate deleted language. 24.229.11 2 178 {+An abortion may be performed following the twenty-second week of pregnancy by+} {+a physician only in a hospital authorized under § 34-23A-4 and only in the case of a+} {+medical emergency.+} Section 6. That § 34-23A-6 be AMENDED: 34-23A-6. Any abortion performed under the provisions of [-§ 34-23A-4-] {+section 4+} or [-34-23A-5 shall-] {+section 5 of this Act must+} be performed only in a facility [-which-] {+that+} has a blood bank or a sufficient supply of blood immediately available [-and such-]{+. The+} facilities shall provide for Rhesus factor (Rh) testing [-and-]{+.+} Rho-gam, Gammulin{+,+} or any other product of equivalency inoculations [-shall-] {+must+} be required for [-women-] {+a woman+} undergoing abortion who [-have-] {+has+} the Rh-negative factor. Section 7. That § 22-17-5.1 be REPEALED: [-Any person who administers to any pregnant female or who prescribes or procures-] [-for any pregnant female any medicine, drug, or substance or uses or employs any-] [-instrument or other means with intent thereby to procure an abortion, unless there is-] [-appropriate and reasonable medical judgment that performance of an abortion is-] [-necessary to preserve the life of the pregnant female, is guilty of a Class 6 felony.-] Section 8. That § 22-17-5.2 be REPEALED: [-A female who undergoes an unlawful abortion, as set forth in § 22-17-5.1, may-] [-not be held criminally liable for the abortion.-] {+Underscores+} indicate new language. [-Overstrikes-] indicate deleted language.",
+  "sponsors": [
+    {
+      "name": "Reynold Nesiba",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Linda Duba",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Liz Larson",
+      "politician_id": "92de0efc-b843-49f5-bcb1-ed841e032acf",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Nelson (Kameron)",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Kadyn Wittman",
+      "politician_id": "2112cab0-4ef4-47b1-bfae-27260e001619",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SD-SB-178-2024/SD-SB-178-2024.introduced.txt",
+      "sha256": "a49cac0673e47964e824b665e1967d27901fe521ffa791e331b44e34e94378c2"
+    }
+  }
+}

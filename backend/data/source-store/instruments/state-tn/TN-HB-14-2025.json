@@ -1,0 +1,45 @@
+{
+  "id": "TN-HB-14-2025",
+  "scope": "state:tn",
+  "title": "AN ACT to amend Tennessee Code Annotated, Title 37; Title 39; Title 63 and Title 68, relative to abortion.",
+  "urls": [
+    "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB0014&ga=114",
+    "https://www.capitol.tn.gov/Bills/114/Bill/HB0014.pdf"
+  ],
+  "version": "other",
+  "operative_text": "product, or procedure that is generally intended for use in the prevention of pregnancy, [...] (B) The disposal of unimplanted embryos resulting from fertility treatments,",
+  "sponsors": [
+    {
+      "name": "Harold Love",
+      "politician_id": "3e57f2a5-5448-41a9-85a5-6766f2baa0ee",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Shaundelle Brooks",
+      "politician_id": "c6b4e101-42a6-4b1a-89d9-ef9d1a034dd1",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Gabby Salinas",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
+  }
+}

@@ -725,6 +725,136 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "08c079f7534c71c1d6f1b8b6b36a550c74d316334135bd03ce552f80c7d305f7",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb428.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-428-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-428-2024 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-428-2024/KY-HB-428-2024.introduced.txt",
+          "sha256": "8e45b5975ed6b6fb8385ed01ba61d1729f3d11ff76c50578aaff2432ef6e4bd2"
+        }
+      }
+    },
+    {
+      "id": "b3de4946aa704225f4bb7e911b3368b834e473ecf1fb5a13a5a4a05f69aaa52e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb476.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-476-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-476-2026 (LegiScan sponsor list): AN ACT proposing to create a new section of the Constitution of Kentucky relating to reproductive rights..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-476-2026/KY-HB-476-2026.introduced.txt",
+          "sha256": "51803184e92020003acc9b8d45a7cd66cb3b129289c83d178fb1019079b01f5a"
+        }
+      }
+    },
+    {
+      "id": "e3bcbb2ba789b7454159ad314060c4270abcef87f8bc0fbee6ddc58b33fa868e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/hb518.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-518-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-518-2023 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-518-2023/KY-HB-518-2023.introduced.txt",
+          "sha256": "2853a08bf320e6ae752daa3b4863766147cd4d3997398bc289f1c07783f9ebeb"
+        }
+      }
+    },
+    {
+      "id": "a73eccffd688c793244edc62c8b3c550fa016e66b65baad4f4f4119c702290c0",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb751.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-751-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of KY-HB-751-2025 (LegiScan sponsor list): AN ACT proposing to create a new section of the Constitution of Kentucky related to reproductive rights..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-751-2025/KY-HB-751-2025.introduced.txt",
+          "sha256": "78be04b8de0d4d3184723a02630a1c444f035610f12a02a3bf324a1002961156"
+        }
+      }
+    },
+    {
+      "id": "8ff7beece4d3a11fa2538ae06b87bc14f583f9e14d64d89e19a4acd7edb25d61",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb759.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-759-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-759-2025 (LegiScan sponsor list): AN ACT relating to abortion..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-759-2025/KY-HB-759-2025.introduced.txt",
+          "sha256": "12efe6d796d3b2a49349d3948d53dbf23597aca25b4196df86664ee5449cbb41"
+        }
+      }
     }
   ],
   "searches": [
