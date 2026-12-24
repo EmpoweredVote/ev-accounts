@@ -1,6 +1,27 @@
 {
   "politician_id": "34521ee7-a88d-4030-afb7-d098574b174f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e8077af2be0c2101b503c2edf41b49f4700512544c763f3c4cad7ea180cdfbb0",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/tallahassee-city-commission-seat-1candidate-forum-june-25-2024-zym4fu",
+      "date": "2024-06-25",
+      "date_precision": "day",
+      "passage": "PUBLISHERS AND HAVE NO ROLE IN MEDICAL DISCUSSIONS THAT WOMEN AND FAMILY NEEDS. I WILL BE VOTING, YES ON AMENDMENT NUMBER FOUR.",
+      "note": "City commission candidate forum transcript, as City Commissioner: on Florida Amendment 4 concerning government interference with abortion. Florida Amendment 4 (2024): \"No law shall prohibit, penalize, delay, or restrict abortion before viability or when necessary to protect the patient's health\".",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-22T18:24:56Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

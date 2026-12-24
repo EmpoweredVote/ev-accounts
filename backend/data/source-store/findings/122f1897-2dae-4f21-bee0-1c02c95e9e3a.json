@@ -1,6 +1,30 @@
 {
   "politician_id": "122f1897-2dae-4f21-bee0-1c02c95e9e3a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "88b2a049f8aa77ffc8d02ffcd93acd9f7a51121948840f90dc4595a3f3843400",
+      "kind": "record",
+      "url": "https://file.lacounty.gov/SDSInter/bos/sop/1124370_050322.pdf",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "After discussion, on motion of Supervisor Mitchell, seconded by Supervisor Kuehl, this item was duly carried by the following vote: Ayes: 5- Supervisor Solis, Supervisor Kuehl, S",
+      "act": "yea",
+      "motion": "Los Angeles County Board of Supervisors, item 17 of May 3, 2022: support for state Senate Bill 1245, an abortion access pilot project, carried 5 to 0",
+      "local_record": true,
+      "note": "the vote list is cut off before Barger's name, though it shows 5 ayes. Board of Supervisors vote to support SB 1245, an abortion access pilot program.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-22T17:23:49Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

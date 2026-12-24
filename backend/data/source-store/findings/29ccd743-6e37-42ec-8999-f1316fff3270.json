@@ -1,6 +1,47 @@
 {
   "politician_id": "29ccd743-6e37-42ec-8999-f1316fff3270",
-  "findings": [],
+  "findings": [
+    {
+      "id": "25a24f27004e32761a591ebdc8981487cec7df3b4f16ac5790f351c58131cbbb",
+      "kind": "own-words",
+      "url": "https://www.smdp.com/john-erickson-makes-his-case-for-state-senate-centering-housing-safety-and-californias-rebuilding-effort/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As VP of Planned Parenthood Los Angeles and at Alliance for a Better Community, I've successfully taken on the Trump Adminsitration to protect reproductive freedom, access to affordable healthcare and immigrant rights.",
+      "note": "Quoted in an article on a State Senate campaign, while West Hollywood Councilmember; about reproductive freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T02:58:06Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed94a1cf5e258f07e1ee4763c4e4fdd0f4326da619467fe97378bcd0301455fb",
+      "kind": "own-words",
+      "url": "https://www.losangelesblade.com/2022/05/23/senator-wieners-no-tax-exemption-for-insurrection-act-passes-senate/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I’m running to fix the way we build housing, fund health care, defend democracy and LGBTQ+ rights, fight ICE, and protect reproductive rights,",
+      "note": "Quoted in a news article on a State Senate race, while West Hollywood City Council member; about reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:06:30Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

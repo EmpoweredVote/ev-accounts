@@ -1,6 +1,47 @@
 {
   "politician_id": "cab6c573-7335-4c8f-8100-5063908dba32",
-  "findings": [],
+  "findings": [
+    {
+      "id": "03c4286fcb2a08e0f2537cb177de31201eecff7a1a23cc302bc6cdd6d763b305",
+      "kind": "own-words",
+      "url": "https://www.annacallahan.com/#:~:text=protected%20vulnerable%20residents%20from%20the%20Trump",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "protected vulnerable residents from the Trump administration (through the Reproductive Healthcare, Gender Affirming Care, and Welcoming City ordinances).",
+      "note": "own campaign site, as City Councilor seeking a second term, on council ordinances including reproductive healthcare.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T12:22:33Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10ebdd00900bddd0fc47dbfd0e560cf5ad5be92695c7c4054009f3b6811af89b",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/anna-callahan-2025-questionnaire",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "We have been pretty early to pass things like Welcoming City, Gender Affirming/Reproductive Healthcare, and divestment ordinances.",
+      "note": "2025 candidate questionnaire answer on resisting federal actions, mentioning a reproductive healthcare ordinance.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:35:03Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

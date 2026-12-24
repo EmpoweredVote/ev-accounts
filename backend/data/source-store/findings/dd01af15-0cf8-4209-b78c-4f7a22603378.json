@@ -1,6 +1,27 @@
 {
   "politician_id": "dd01af15-0cf8-4209-b78c-4f7a22603378",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f9c2ddd574b01ee596fb7cd49e7fa8794495f28c1cf124fefe1f860a2130ba9b",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Sherry_Jones_(Nebraska)#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am pro-life believing life begins at conception.",
+      "note": "Candidate survey self-description, Nebraska State Board of Education race.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T04:48:02Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,87 @@
 {
   "politician_id": "536a4a56-4a91-437b-bac8-362c13c3042d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d6d299f9d4cc0e4cecc14c62d3a25199b50843c94c0f33639c926f9200448059",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/dave-wheeler/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should New Hampshire ban abortions during the first trimester (e.g. after 6 weeks gestation)? \"For",
+      "note": "Citizens Count issue survey answer, on a first-trimester ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T08:13:08Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b0d17e82adff1619411ca99eefc354ae997409ad9ac9fcfa6242d7fd8bac9914",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/dave-wheeler/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should New Hampshire ban abortions during the second trimester (e.g. after 15 weeks gestation)? \"For",
+      "note": "Citizens Count issue survey answer, on a second-trimester ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T08:13:08Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0ecc5beb5338673fb2c4141e5a0d9dd858693ff3ea2dcb1695564f58b3d839a1",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/dave-wheeler/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should New Hampshire guarantee the right to access abortion before 24 weeks? \"Against",
+      "note": "Citizens Count issue survey answer, on guaranteeing access before 24 weeks.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T08:13:08Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5e1fe7bb11c6b4231935424a0ce0ce837ad7eb7b5b881818b5cbbc55d74c772b",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/dave-wheeler/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should New Hampshire repeal the ban on abortion after 24 weeks gestation? \"Against",
+      "note": "Citizens Count issue survey answer, on repealing the 24-week ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-23T08:13:08Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,27 @@
 {
   "politician_id": "84eebb94-9163-40ec-8cc2-1391a00e636e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b61b012b4d7e517f6fc24211a4b14133a950b0e5a375bca6f850d9d82fc9cc1b",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Elen_Asatryan#Campaign_themes",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Just as always, I will champion access, equity, and representation for marginalized communities, women and women’s reproductive rights, minorities, and workers for housing, education, health care, community benefits, rights, and more.",
+      "note": "Ballotpedia candidate survey response, on policy priorities.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "re-read of saved pages (abortion step 17)",
+        "fetched_at": "2026-12-24T07:24:56Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
