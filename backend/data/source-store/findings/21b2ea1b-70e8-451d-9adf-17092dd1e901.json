@@ -27,6 +27,64 @@
       }
     },
     {
+      "id": "194dfcb0fb8056695bc67ccdbbec72b7c525836f347a5db76dc6b2e389c26b13",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HB%20%2061&Page=01211",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 17 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 17 nays 3, 2023-05-16: nay (tally 17–3); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "a6d6e9f51dea87e62fa410d44d36fc6af192d337862d2e85eb2669e84e5d8d54",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HJR%20%203&Page=02599",
+      "date": "2024-05-11",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 14 nays 5",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 14 nays 5, 2024-05-11: nay (tally 14–5); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
       "id": "9ea3619daa8ce8fd7e38bce5433e94ec118585a4488b53d169081ebc52b01cf7",
       "kind": "record",
       "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",

@@ -7,6 +7,12 @@
  *
  *   Official record TX 88th Legislature SB921 (Senate, 2023-03-28): "Parker" (Tan Parker, District 12) voted Yea.
  *   Official record TX 88th Legislature HB1444 (House): "Bucy" (John Bucy, District 136) is listed as a sponsor.
+ *   Official record ID 2024 Regular Session S1374: Signed by the Governor on 2024-03-27.
+ *
+ * The third kind is a governor's signature (Idaho, 2026-12-24). A bill page prints "Signed by Governor on 03/27/24" and
+ * never a name, so an office check stands in for the name check, as on LegiScan's pages (legiscanEvidence.ts): the
+ * person must hold a dated term as governor of that state that covers the day. Its record has act `signed`, prints no
+ * names and names no roster; the saved page must print the signature and that day together.
  *
  * The first name is what the page prints. The second is the one member of that chamber, at that time, whom the
  * printed name can mean. A line is verified only when every check in CHECKS passes, in that order; a refusal
@@ -20,7 +26,7 @@
 import { createHash } from 'node:crypto';
 import { normalizeText, type SnippetVerdict } from './researchVerifier.js';
 import { getNameVariants } from './legiscan/helpers.js';
-import { fitsAmong } from './legiscanEvidence.js';
+import { fitsAmong, heldGovernorship, type GovernorTerm } from './legiscanEvidence.js';
 
 export const OFFICIAL_SIDES = ['Yea', 'Nay', 'Not voting'] as const;
 export type OfficialSide = (typeof OFFICIAL_SIDES)[number];
@@ -34,9 +40,9 @@ export interface OfficialMember {
 }
 export interface OfficialRecord {
   state: string; session: string; bill: string; chamber: OfficialChamber;
-  /** The day of the vote. Null only for a sponsor list. */
+  /** The day of the vote or the signature. Null only for a sponsor list. */
   date: string | null;
-  act: 'vote' | 'sponsor';
+  act: 'vote' | 'sponsor' | 'signed';
   url: string;
   /** The saved page, relative to the records file, and its sha256. */
   file: string; sha256: string;
@@ -55,7 +61,7 @@ export interface OfficialRecordsFile { version: 1; records: OfficialRecord[]; ro
 
 /** The checks, in order. A refusal reports the first one that failed. */
 export const CHECKS = ['records-file', 'known-url', 'record-match', 'page-hash', 'page-date', 'record-integrity', 'name-printed', 'side',
-  'one-member', 'line-member', 'linked-person', 'person-name'] as const;
+  'one-member', 'line-member', 'linked-person', 'person-name', 'governor-then'] as const;
 export type OfficialCheck = (typeof CHECKS)[number];
 
 export interface OfficialLine {
@@ -66,6 +72,16 @@ export interface OfficialLine {
 const CH = OFFICIAL_CHAMBERS.slice().sort((a, b) => b.length - a.length).join('|');
 const LINE = new RegExp(String.raw`^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?) \((${CH})(?:, (\d{4}-\d{2}-\d{2}))?\): `
   + String.raw`"([^"]+)" \((.+), District ([^()]+)\) (?:voted (${OFFICIAL_SIDES.join('|')})|(is listed as a sponsor))\.$`);
+
+const SIGNED = /^Official record ([A-Z]{2}) (.+) ([A-Z]{1,5}\d+[A-Z]?): Signed by the Governor on (\d{4}-\d{2}-\d{2})\.$/;
+export const formatSignedLine = (r: Pick<OfficialRecord, 'state' | 'session' | 'bill' | 'date'>): string =>
+  `Official record ${r.state} ${r.session} ${r.bill}: Signed by the Governor on ${r.date}.`;
+
+/** The parts of a signature line, or null. The gate reads the bill from it. */
+export function parseSignedLine(text: string): { state: string; session: string; bill: string; date: string } | null {
+  const g = SIGNED.exec(text.trim());
+  return g && { state: g[1], session: g[2], bill: g[3], date: g[4] };
+}
 
 export function isOfficialLine(text: string): boolean { return /^Official record /.test(text.trim()); }
 
@@ -191,12 +207,26 @@ async function dateProblem(r: OfficialRecord, date: string, text: string, read: 
   return printsDate(page.text, date) ? null : `the date page does not print ${date}`;
 }
 
+/** Does the page print a governor's signature on this day? The day must stand right after the words, not elsewhere on the page. */
+const printsSignature = (text: string, date: string): boolean => {
+  const t = text.replace(/\s+/g, ' ');
+  return [...t.matchAll(/signed by (?:the )?governor(?: on)? /gi)].some((m) => {
+    const rest = t.slice(m.index + m[0].length);
+    const day = /^(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);
+    return !!day && printsDate(day[0], date);
+  });
+};
+
 async function problemOf(r: OfficialRecord, roster: OfficialMember[], read: SavedPageReader): Promise<Problem | null> {
   const bad = (check: OfficialCheck, reason: string): Problem => ({ check, reason });
   if (!isOfficialHost(r.url)) return bad('known-url', `${r.url} is not an official site`);
   let page: { bytes: Uint8Array; text: string };
   try { page = await read(r.file); } catch (e) { return bad('page-hash', `the saved page cannot be read: ${(e as Error).message}`); }
   if (createHash('sha256').update(page.bytes).digest('hex') !== r.sha256) return bad('page-hash', 'the saved page does not have the hash in the file');
+  if (r.act === 'signed') {
+    if (!r.date) return bad('record-integrity', 'a signature needs its date');
+    return printsSignature(page.text, r.date) ? null : bad('page-date', `the saved page does not print a governor's signature on ${r.date}`);
+  }
   if (!r.printed?.length) return bad('record-integrity', 'the record prints no names');
   if (!roster?.length) return bad('record-integrity', `no roster "${r.roster}"`);
   if (r.act === 'vote') {
@@ -208,7 +238,7 @@ async function problemOf(r: OfficialRecord, roster: OfficialMember[], read: Save
       return bad('record-integrity', `the names (${n('Yea')}-${n('Nay')}) do not add up to the printed totals`);
     }
     if (r.printed.length > roster.length) return bad('record-integrity', 'the page prints more names than the roster holds');
-  } else if (r.act !== 'sponsor') return bad('record-integrity', 'the act must be vote or sponsor');
+  } else if (r.act !== 'sponsor') return bad('record-integrity', 'the act must be vote, sponsor or signed');
   const words = new Set(fold(page.text).split(' '));
   const letters = fold(page.text).replace(/ /g, '');
   const lost = r.printed.find((p) => { const f = fold(p.name); return !letters.includes(f.replace(/ /g, '')) && !f.split(' ').every((w) => words.has(w)); });
@@ -239,6 +269,8 @@ export async function loadOfficialRecords(json: string, read: SavedPageReader): 
 /** `otherNames`: names on file for this person besides the current one (politicians.alternate_names), such as a former surname. */
 export interface OfficialPerson {
   fullName: string; lastName: string; politicianId: string; otherNames?: { fullName: string; lastName: string }[];
+  /** Terms as governor (essentials.office_terms), for a signature. */
+  governorTerms?: GovernorTerm[];
 }
 
 /** Check one canonical line. `records` is null when the batch has no official-records file. */
@@ -248,6 +280,14 @@ export function verifyOfficialLine(line: string, url: string, records: OfficialR
   if (records.fileProblem) return no('records-file', records.fileProblem);
   const at = records.byUrl.get(url.trim());
   if (!at) return no('known-url', 'no official record has this URL');
+  const g = parseSignedLine(line);
+  if (g) {
+    const signed = at.filter(({ record: r }) => r.act === 'signed' && r.state === g.state && r.session === g.session && r.bill === g.bill && r.date === g.date);
+    if (signed.length !== 1) return no('record-match', `${signed.length} records on this page match the bill and the day it was signed`);
+    if (signed[0].problem) return no(signed[0].problem.check, signed[0].problem.reason);
+    return heldGovernorship(who.governorTerms, g.state, g.date) ? { verdict: 'verified', matchOffset: 0 }
+      : no('governor-then', `${who.fullName} holds no dated term as governor of ${g.state} that covers ${g.date}`);
+  }
   const l = parseOfficialLine(line);
   if (!l) return no('record-match', 'the line is not in the canonical form');
   const act = l.act === 'sponsor' ? 'sponsor' : 'vote';
@@ -284,6 +324,11 @@ export function officialLinesFor(records: OfficialRecords, who: OfficialPerson):
   const out: { url: string; line: string }[] = [];
   for (const [url, at] of records.byUrl) {
     for (const { record: r, roster } of at) {
+      if (r.act === 'signed') {
+        const line = formatSignedLine(r);
+        if (verifyOfficialLine(line, url, records, who).verdict === 'verified') out.push({ url, line });
+        continue;
+      }
       const member = roster.find((m) => m.politician_id === who.politicianId);
       if (!member) continue;
       for (const p of r.printed) {

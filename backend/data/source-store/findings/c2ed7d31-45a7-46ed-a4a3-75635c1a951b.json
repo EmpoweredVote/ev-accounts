@@ -27,6 +27,247 @@
       }
     },
     {
+      "id": "3fbed86a16080df57c40354084602c7d7283bcb5115906d196558662f59c356a",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=SB136",
+      "date": "2021-05-05",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-136-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, official bill page",
+      "note": "Prime sponsor of AK-SB-136-2021, AK Senate member, named on the official bill page as \"MYERS\"; date the bill was introduced.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-SB136-A.html",
+          "sha256": "b20be21a675e3ae846e529e0a7c14c898842b4d5f61555313ede8ddc2398bfff"
+        }
+      }
+    },
+    {
+      "id": "82c63157c712c7195c06f4cf5f0b6dbf45ae0ed90c7d09f734094f118cebe424",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB61",
+      "date": "2023-05-09",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor from the other chamber of AK-HB-61-2023, AK Senate member, named on the official bill page as \"Myers\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "ae890c0a7d7097d3556bd5d26c9b465d5afaced4ff27db805bc9b8960efefcfa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HB%20%2061&Page=01211",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 17 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 17 nays 3, 2023-05-16: yea (tally 17–3); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "a18864af5b8439e0f5a92795c92a0efcf3cc282c5164053cc8efd2d018feaca9",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR3",
+      "date": "2023-04-25",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor from the other chamber of AK-HJR-3-2023, AK Senate member, named on the official bill page as \"Myers\"; date the page shows the name added.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "95d60fe33d90fe8dfefcb605ce637e42cd0df9b17c92f711697c750334fb0caa",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HJR%20%203&Page=02599",
+      "date": "2024-05-11",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 14 nays 5",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 14 nays 5, 2024-05-11: yea (tally 14–5); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "4830571671d46469e22a6df2569f92d3a9b80a42046e6a8bd1b55045cb39f1c3",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=SB173",
+      "date": "2024-01-16",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-173-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-SB-173-2024, AK Senate member, named on the official bill page as \"Myers\"; date the bill was introduced.",
+      "subjects": [
+        "school staff carrying guns at school"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/33-SB173-A.html",
+          "sha256": "1cc50f49f1f1e667ab2ff4eb757bedf7cdd3c099c1aafddf6a8e4e38cdd8dae9"
+        }
+      }
+    },
+    {
+      "id": "b08ddf2d2a83ec3962246712d2332e734474277798f06026947e935b9efac338",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=SB63",
+      "date": "2023-02-08",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-63-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-SB-63-2023, AK Senate member, named on the official bill page as \"Myers\"; date the bill was introduced.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/33-SB63-A.html",
+          "sha256": "fdea1b7098a83def86c92b40f774e0933385b69a4dc3ac91190899d3d759457a"
+        }
+      }
+    },
+    {
+      "id": "5886c6a7be7e46d196046fa37418fefd0cd98e2db15e2807cff5dc9536b1067d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB136",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-136-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-SB-136-2025, AK Senate member, named on the official bill page as \"Myers\"; date the bill was introduced.",
+      "subjects": [
+        "ban on gun-owner lists",
+        "card codes for gun sellers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/34-SB136-A.html",
+          "sha256": "ccd01db71f6e9ca396b2360f0fe343837c8a7d3d0f1e18538f9083001d06ad09"
+        }
+      }
+    },
+    {
+      "id": "439c0b604a71938d860cc0fda4b1591a378e4c22fa8a0bbcf81542220bcc5d8a",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB243",
+      "date": "2026-02-16",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-243-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-SB-243-2026, AK Senate member, named on the official bill page as \"Myers\"; date the page shows the name added.",
+      "subjects": [
+        "gun silencers and the state list of banned weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/34-SB243-A.html",
+          "sha256": "7857f7136b4c7241e4091d1491e056d791459155c7abfb1da6b5e4ad2f3ee484"
+        }
+      }
+    },
+    {
       "id": "9ea3619daa8ce8fd7e38bce5433e94ec118585a4488b53d169081ebc52b01cf7",
       "kind": "record",
       "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",

@@ -264,6 +264,239 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "201ebb3d39d92a46cafb722161f8090df8b6e629fcad05d7beff9180c14b6921",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/H0295/",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "ID-H-295-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 34 nays 1",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 34 nays 1, 2023-03-29: yea (tally 34–1); census gate: near-unanimous.",
+      "subjects": [
+        "ban on gun-owner lists",
+        "card codes for gun sellers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-295-2023.introduced.txt",
+          "sha256": "0f912d2e96368e80cba59c0be3d53332b0cc5e7f10661b760c946c721783ea2c"
+        }
+      }
+    },
+    {
+      "id": "35116329770fbdd561d0d28b52ef465c1e2be4b5f093ad54dd3dfae68d9cfbb6",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0048/",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "ID-H-48-2025",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 35 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 35 nays 0, 2025-03-06: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-48-2025.introduced.txt",
+          "sha256": "3a8ce974e33d9eda6d83b192babddfb709a16d7b9482b163b7f0ae27ebfa5b3c"
+        }
+      }
+    },
+    {
+      "id": "5d2fb3af1b2a4620ddd52bcbec0ef4c8c14a3dd691b735a1aabbd3007c4cf852",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0705/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "instrument_id": "ID-H-705-2022",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 66 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 66 nays 0, 2022-03-08: yea (tally 66–0); census gate: near-unanimous.",
+      "subjects": [
+        "gun rules during martial law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-705-2022.introduced.txt",
+          "sha256": "42f347f2e4b0ce638c36587c87ae63ca629b9af0a37a00cedb8742ac59a8e72e"
+        }
+      }
+    },
+    {
+      "id": "f44766ce61138079c828850f58fd222118b01611b7ceb067490d6de6baf36f09",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2023/legislation/S1173/",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1173-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 18 nays 17",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 18 nays 17, 2023-03-23: yea (tally 18–17); census gate: none.",
+      "subjects": [
+        "showing a gun in self-defense"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1173-2023.introduced.txt",
+          "sha256": "e8c71c8d65a1cb25cc1995532537a85dce32845c0cda7d590ca9951b1dfece26"
+        }
+      }
+    },
+    {
+      "id": "6641dd46713aa97fd7d852039cec476e4fd3fd581f6b1be0beb7dbee05ffe5e3",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1262/",
+      "date": "2022-02-23",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1262-2022",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 58 nays 9",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 58 nays 9, 2022-02-23: yea (tally 58–9); census gate: none.",
+      "subjects": [
+        "gun rules during a declared emergency"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1262-2022.introduced.txt",
+          "sha256": "50fa13145ad6eabe0c874f9e815f47fb61e61444f76eb06e4bddc81d0a1635c9"
+        }
+      }
+    },
+    {
+      "id": "7472eee5b5205720a64e7ee42db68c427688393357059cb25733e72d6b1150b3",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1275/",
+      "date": "2024-02-29",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1275-2024",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 28 nays 7",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 28 nays 7, 2024-02-29: yea (tally 28–7); census gate: none.",
+      "subjects": [
+        "lawsuits over workers carrying guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1275-2024.introduced.txt",
+          "sha256": "2af6a04b550fb1079581e7684c69d50081298448ced8b307a385052bb427d09b"
+        }
+      }
+    },
+    {
+      "id": "f89c26e465190c02442e50ef1e97eaa8e499b54163ff81d4bba9dd5a78587948",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/S1374/",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1374-2024",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 28 nays 7",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 28 nays 7, 2024-03-11: yea (tally 28–7); census gate: none.",
+      "subjects": [
+        "hidden guns on public property that is rented or used by others"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1374-2024.introduced.txt",
+          "sha256": "9469b96e162a9ea79f6bd9fb2f94722495872de5bc6401ac1189ef330b27b468"
+        }
+      }
+    },
+    {
+      "id": "7f92a014ab3befc474c359e2dada7d4eae1414f20a9d744e930d561c3b87cd79",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/SJM104/",
+      "date": "2024-02-27",
+      "date_precision": "day",
+      "instrument_id": "ID-SJM-104-2024",
+      "act": "yea",
+      "motion": "Senate floor vote, adopted, yeas 30 nays 5",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID Senate, Senate floor vote, adopted, yeas 30 nays 5, 2024-02-27: yea (tally 30–5); census gate: none.",
+      "subjects": [
+        "gun suppressors and the federal registration law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-SJM-104-2024.introduced.txt",
+          "sha256": "d34499369afc0b31894988bfa0a7a0439de7d26cbc89f4f500b5dff7b4740241"
+        }
+      }
     }
   ],
   "searches": [
