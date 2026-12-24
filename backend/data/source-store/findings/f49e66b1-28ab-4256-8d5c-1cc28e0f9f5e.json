@@ -1,6 +1,47 @@
 {
   "politician_id": "f49e66b1-28ab-4256-8d5c-1cc28e0f9f5e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "953bbd476f90eca1d021405707dd957f39ae641a79826eed36fee3eeedb7c4d9",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/kelli-butler-and-karen-gresham-discuss-their-quest-to-take-both-state-house-seats-in-arizonas-ld-four",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "The other important issue for me is gun safety and gun violence prevention and his record on that is also in the wrong direction.",
+      "note": "As LD4 House candidate, blog interview comparing the candidate's priorities with an opponent's record",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5caac2a5feaf2ae8e509c0777ea07109522a6907c179c30b5255c4a46c9f19f",
+      "kind": "own-words",
+      "url": "https://blogforarizona.net/kelli-butler-and-karen-gresham-discuss-their-quest-to-take-both-state-house-seats-in-arizonas-ld-four",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "We just need to change things like funding our schools, protecting our Reproductive Rights, and enacting some commonsense gun safety legislation.",
+      "note": "As LD4 House candidate, blog interview on priorities",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -27,6 +68,21 @@
       "found": 0,
       "at": "2026-11-11T04:15:43.922Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 8 opened and read, 4 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

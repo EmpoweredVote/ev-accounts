@@ -41,6 +41,46 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1fec0b5f05e6492cbdf2b9a1b0e3dd704dcb0b5c0295d00aab3d8d49fafb3d23",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Stephanie_Thomas_(Connecticut)#Campaign_themes",
+      "date": "2020",
+      "date_precision": "year",
+      "passage": "We need gun laws that expand upon the work of activists and legislators to make Connecticut an even safer place.",
+      "note": "Ballotpedia candidate survey answer on policy priorities, earlier campaign",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b639835a0a69cd7bdf3e9cfd2387c1866640ac3fbf304f62dd78218c7f27f64f",
+      "kind": "own-words",
+      "url": "https://ctnonprofitalliance.org/stephanie-thomas/",
+      "date": "2018-09-26",
+      "date_precision": "day",
+      "passage": "I have seen families torn apart by gun violence when common sense gun laws are not passed.",
+      "note": "Answer to CT Nonprofit Alliance candidate questionnaire, earlier campaign",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -115,6 +155,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 24 pages listed, 20 opened and read, 4 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

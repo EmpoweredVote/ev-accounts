@@ -170,6 +170,107 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "ea1273e520dadd1f4bf75864701d61b7ffc6a1671e1f1b8ba53fc7c01734327c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB217",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-217-2026",
+      "act": "yea",
+      "motion": "Read third time and passed House (58-Y 34-N 0-A)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "VA House, passage, 2026-02-05: yea (tally 58–34).",
+      "subjects": [
+        "ban on assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "882bba97ccad95fae0ab8e55b0743b1a742741ba247ae87e94657680b3e7b5cb",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB217",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-217-2026",
+      "act": "yea",
+      "motion": "Senate substitute agreed to by House (60-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "VA House, agreed to the Senate version, 2026-03-11: yea (tally 60–35).",
+      "subjects": [
+        "ban on assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc2421a30af9ab8e6a82c67643a7e88206e2a5149e7eb7189ed0ae7e077e623c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB229",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-229-2026",
+      "act": "yea",
+      "motion": "Read third time and passed House (63-Y 34-N 0-A)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "VA House, Read third time and passed House (63-Y 34-N 0-A), 2026-02-05: yea (tally 63–34); census gate: none.",
+      "subjects": [
+        "firearm and weapon ban in mental health hospitals",
+        "Class 1 misdemeanor and seizure of weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e01d7370bc15f0c56f635d8f8c095b5508693233845c9f95781e3749746e5584",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB626",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-626-2026",
+      "act": "yea",
+      "motion": "Read third time and passed House (63-Y 35-N 0-A)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "VA House, Read third time and passed House (63-Y 35-N 0-A), 2026-02-05: yea (tally 63–35); census gate: none.",
+      "subjects": [
+        "college building exemption for carrying firearms narrowed to approved curriculum and activities"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -344,6 +445,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 11 pages listed, 4 opened and read, 7 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

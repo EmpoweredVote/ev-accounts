@@ -1,6 +1,47 @@
 {
   "politician_id": "39345779-a4ce-44af-8e15-48437813c282",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6f52dc2a3f3411fd5eabf4fb4f9ed6901e61bf2c0bc1a09f7968efbab075912d",
+      "kind": "own-words",
+      "url": "https://www.sweethomenews.com/?p=357551",
+      "date": "2026-02-03",
+      "date_precision": "day",
+      "passage": "I’ll fight against new taxes, advocate for living-wage jobs and protect the Second Amendment rights of Oregonians while bringing a local perspective as the mayor of a rural community to government decisions in Salem.",
+      "note": "Quoted in campaign announcement for House District 11 while Lebanon mayor",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9375974b4859a34c3424bff93292469393bc2c265321be7f0fddf7777dac19f9",
+      "kind": "own-words",
+      "url": "https://www.votekenjackola.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "STAND UP FOR THE SECOND AMENDMENT RIGHTS OF OREGONIANS",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +57,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 6 pages listed, 4 opened and read, 2 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

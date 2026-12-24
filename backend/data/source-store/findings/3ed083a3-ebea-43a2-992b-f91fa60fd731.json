@@ -1,6 +1,32 @@
 {
   "politician_id": "3ed083a3-ebea-43a2-992b-f91fa60fd731",
-  "findings": [],
+  "findings": [
+    {
+      "id": "70bda2fdfbe2244eefe9e5030f299a3df743ed275fda18290458c7418a9e0968",
+      "kind": "record",
+      "url": "https://www.arkleg.state.ar.us/Bills/Detail?id=HB1190&ddBienniumSession=2015%2F2015R",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AR-HB-1190-2015",
+      "act": "sponsor",
+      "motion": "lead sponsor, printed on the bill",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "lead sponsor of AR HB 1190 (2015) as a state representative; the bill became Act 105 of 2015.",
+      "subjects": [
+        "concealed carry permits from age 18 for current and former military"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +42,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 17 pages listed, 11 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

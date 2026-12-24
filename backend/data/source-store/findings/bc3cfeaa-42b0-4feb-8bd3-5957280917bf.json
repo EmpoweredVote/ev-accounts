@@ -1,6 +1,28 @@
 {
   "politician_id": "bc3cfeaa-42b0-4feb-8bd3-5957280917bf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b7037bc0eb95f1f6edc17e69a86c5f5a73bfd7ed611d53c809bdb90d83f6f10f",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Missi_Hesketh#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "This means electing leaders not owned by the NRA who will finally get some common sense gun laws in place to stop the killing of innocents at schools, stores, parades, churches. No one is coming for your guns, we just want to make sure you lock your piece up so the five-year-old doesn't get accidentally shot by the six-year-old, or that the individual in mental distress can't obtain an AR-15 and an hour later show up at a school.",
+      "note": "Ballotpedia candidate survey answer; on gun laws, safe storage and access by people in distress",
+      "subjects": [
+        "gun safety laws",
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +48,21 @@
       "found": 0,
       "at": "2026-10-31T00:12:43.559Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 5 opened and read, 7 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

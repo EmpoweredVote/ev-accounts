@@ -1,6 +1,49 @@
 {
   "politician_id": "9359f42c-95e8-5f7d-88de-a22e6b4f1ec2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fd96fefcb30fe31e12a58e704477d1bacf8601cde78bfb5e35fb57db79ab61d5",
+      "kind": "own-words",
+      "url": "https://charlestondaily.net/?p=51297",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "just last week he voted to let 18 year olds openly carry guns without any training or a background check.",
+      "note": "Quoted in campaign launch article for SC House District 98, criticizing the incumbent's vote on open carry",
+      "subjects": [
+        "carrying a gun",
+        "background checks",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ed75aced6a2f675f94df16e1502c362e003938f633497ae4a9727fb27685b2f",
+      "kind": "own-words",
+      "url": "https://www.sonjaogletreesatani4sc98.org",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Advocating for Common sense gun safety & gun violence prevention",
+      "note": "Campaign site for SC House District 98, platform list",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -104,6 +147,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 7 opened and read, 6 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,67 @@
 {
   "politician_id": "104a0792-ed43-44ae-a11e-4b67101d629e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9ba11ebf9ed0081015020fa3d2bc8e8508a1e7f4cccb5e9f30d7aa73f5c59511",
+      "kind": "own-words",
+      "url": "https://courtneybangs.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Courtney will always staunchly defend property rights and our Constitutional Second Amendment right to bear arms.",
+      "note": "State Senate District 16 campaign site, public safety and citizen rights priorities",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1aed10204f4201b76a92dc08756560d4bd0cfc18e25954b68a4be9098d7775cc",
+      "kind": "own-words",
+      "url": "https://courtneybangs.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "They even threaten our rights—from preventing parents from deciding what’s best for our children, to endangering our girls’ by allowing biological boys in girls’ sports and spaces, to continually trying to deny our Second Amendment rights.",
+      "note": "State Senate District 16 campaign site, about page in first person",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "502423af3a118151e14c3be3033079d22c152cddae20b5fc6c7265eeba1052df",
+      "kind": "own-words",
+      "url": "https://rightnoworegon.com/2025/10/17/clatsop-county-commissioner-courtney-bangs-enters-republican-primary-for-senate-district-16",
+      "date": "2025-10",
+      "date_precision": "month",
+      "passage": "Protecting Our Values: Life, 2A, & Parents’ Rights in Education",
+      "note": "Campaign priorities list for State Senate District 16 as reproduced from her website by a news site",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +77,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 12 pages listed, 12 opened and read, 0 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

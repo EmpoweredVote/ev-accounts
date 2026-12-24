@@ -1,6 +1,27 @@
 {
   "politician_id": "d3bd1e23-91de-50f6-b5f9-e89599ca3979",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f7357d45b553d7887e8fa4d65786a3a05b9921d53e7eb25a83d3aee0eec7e9fb",
+      "kind": "own-words",
+      "url": "https://nickpachota.com/#:~:text=constantly%20under%20siege%20Second%20Amendment%20rights",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Defending our constantly under siege Second Amendment rights.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -104,6 +125,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 5 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

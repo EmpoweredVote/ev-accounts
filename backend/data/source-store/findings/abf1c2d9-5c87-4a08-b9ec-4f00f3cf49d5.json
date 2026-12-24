@@ -1,6 +1,27 @@
 {
   "politician_id": "abf1c2d9-5c87-4a08-b9ec-4f00f3cf49d5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5a5ed9d1875dc461fc56b0cf7a820a3684af27d9ea0df907f4255a5cc3c03de4",
+      "kind": "own-words",
+      "url": "https://donnaforcongress.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "No one should lose a loved one to gun violence. In Congress, I will partner with anyone that is willing to take on the National Rifle Association and the gun lobby to pass common sense gun laws and work to provide mental health care access to ensure our children, schools and communities are safe.",
+      "note": "Congressional campaign site (IL-2), safe communities priorities; questionnaire gun answer on page 3 belongs to another candidate",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 11 pages listed, 8 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

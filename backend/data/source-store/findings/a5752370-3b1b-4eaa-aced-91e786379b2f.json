@@ -102,6 +102,26 @@
         "fetched_at": "2026-12-24T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "44bcf259ac5cee21b5fd888e5238c61be2772e8e92a2ebba07f69524c5c0d939",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Mark_Metcalf#Campaign_themes",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "I am a Kentucky prosecutor and a retired Soldier. I am a conservative Republican and a pro-life and a pro-Second Amendment candidate.",
+      "note": "Own answer to Ballotpedia candidate survey, 2023 run for Kentucky State Treasurer; general Second Amendment stance",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -248,6 +268,21 @@
       "found": 2,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 9 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "8c159f53-b37b-40a3-a465-235e04ee08bd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fa53001403a9822d42175e2084c4177fd6ab1f59fd0435e6cb0571ef720db758",
+      "kind": "own-words",
+      "url": "https://www.citizenscount.org/candidate/luz-bay/running/2026-primary-nh-exec-council",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "Should NH pass stricter gun control laws? \"For\"",
+      "note": "Own answer to Citizens Count Issue Survey 2022, on stricter gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 7 opened and read, 7 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "fa4abe6a-3786-49f6-8312-ae8b009abef4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a0d3fc96f542daee3ce7be5dfd695c5578925764d6c4e62a437ab3851e89a5bc",
+      "kind": "own-words",
+      "url": "https://atkinsforpsc.com/#:~:text=Pro%2DSecond%20Amendment",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Pro-Second Amendment Member, Speaker Mike Johnson's Finance Committee Member, National Rifle Association (NRA) Member",
+      "note": "Campaign site for Public Service Commission District 5; lists support for the Second Amendment and NRA membership",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 6 opened and read, 9 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

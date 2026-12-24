@@ -1,6 +1,49 @@
 {
   "politician_id": "99947d49-5611-4d13-bf8a-20825ff9e8c5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7038a32931a364d88aa64dc5de894ce9c8792fe4830e0b90f4c5d13e0e06a9a4",
+      "kind": "own-words",
+      "url": "https://patrianuevapr.com/_files/ugd/1df250_62c8ccd30aa14df59cc24a66761d9cf5.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "17. Promover políticas públicas que limiten el acceso a las armas de fuego a personas con antecedentes de casos de violencia de género, así como evaluar y enmendar las políticas públicas existentes en torno a su acceso. a. Revisar el procedimiento y requisitos para la solicitud de portación de armas de fuego. b. Revocar inmediata y permanentemente la licencia de portación a personas encarceladas por violencia de género y a quienes violen órdenes de protección al amparo de las Leyes 54, 148 y 284.",
+      "note": "Social development platform document co-authored by her (with Irma Serrano-García), on limiting gun access for domestic-violence offenders and carry licenses",
+      "subjects": [
+        "who may have a gun",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f7891bcbee48dfd80999fc3c64b035376081e41d949fabc4aa77a45d435a78e",
+      "kind": "own-words",
+      "url": "https://patrianuevapr.com/_files/ugd/1df250_62c8ccd30aa14df59cc24a66761d9cf5.pdf",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "14. Reducir la entrada y circulación ilegal de armas de fuego utilizadas para cometer crímenes y promover medidas de seguridad en el hogar que eviten suicidios de menores, feminicidios y muertes no intencionadas. a. Revisar con urgencia la reciente legislación que amplió la probabilidad de tener acceso a las armas de fuego.",
+      "note": "Same co-authored platform document, on reviewing recent law that widened gun access and home safety measures",
+      "subjects": [
+        "gun safety laws",
+        "gun access"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -108,6 +151,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 10 pages listed, 4 opened and read, 6 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }
