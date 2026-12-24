@@ -787,6 +787,68 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4608f24ee019adc76c0f774ddcc89ad069537312c8b6ddcf42c4b2795cb0ac1b",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/htm/2023-HIR-0165.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "In November 2020, the Michigan Board of State Canvassers certified that the nominees of the Democratic Party for President and Vice President received the greatest number of votes at the November 3, 2020, general election.",
+      "act": "sponsor",
+      "motion": "MI HR 165 (2023): impeachment of the Attorney General",
+      "note": "Sponsors are named at the head of the resolution, which objects to the charges against 16 people who signed another list of electors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9ab1390eccd626e522c48d8d86459b13bea5a84289561510e10ac60dbd358696",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/rep-rigas-issues-statement-on-nessels-partisan-report-on-dismissed-2020-electors-case",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "passage": "“These Michiganders were not ‘conspiring to steal an election.’ They were preparing a lawful contingency in the face of widespread, legitimate concerns about election integrity. Mind you, these concerns were shared by millions of Americans. The electors harmed no one. They changed no votes.",
+      "note": "Own statement on the dismissed case against 16 people who signed another list of electors.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f8055acb089fccd53168be41aa6f46003c73292e70719b19e3cfc88e43b0b220",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/rep-rigas-issues-statement-on-nessels-partisan-report-on-dismissed-2020-electors-case",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "passage": "“The American people have already delivered their verdict, twice! Donald Trump won in 2024, and the federal case against him was dismissed. Now a Michigan court has dismissed this case too. The only people still clinging to 2020 are partisan Democrats like Dana Nessel, who cannot accept that their lawfare campaign has failed.",
+      "note": "Same statement.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -853,6 +915,20 @@
       "found": 3,
       "at": "2026-11-05T22:15:05.412Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://www.legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/htm/2023-HIR-0165.htm",
+        "opened by script: https://gophouse.org/posts/rep-rigas-issues-statement-on-nessels-partisan-report-on-dismissed-2020-electors-case"
+      ],
+      "found": 3,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
     }
   ]
 }

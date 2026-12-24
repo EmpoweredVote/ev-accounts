@@ -139,17 +139,19 @@
       "date": "2026-07-17",
       "date_precision": "day",
       "passage": "This was an attempt to defraud our elections system with thousands of bogus registration forms, and we need to prosecute these acts and provide clear deterrents when they occur.",
-      "note": "Statement issued in his name on the 2020 Muskegon voter-registration forms case. He calls for prosecution and clear deterrents.",
+      "note": "Own statement on voter registration forms handed in at Muskegon in October 2020.",
       "subjects": [
         "voter registration fraud",
-        "election integrity in general"
+        "election integrity in general",
+        "the result of the 2020 presidential election"
       ],
       "topic_keys": [
-        "voting-rights"
+        "voting-rights",
+        "2020-election"
       ],
       "provenance": {
-        "fetched_by": "source-collector-wave3",
-        "fetched_at": "2026-10-28T22:53:44.432Z",
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
         "method": "webfetch"
       }
     },
@@ -829,6 +831,19 @@
       "found": 3,
       "at": "2026-10-28T22:53:44.432Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://gophouse.org/posts/rep-deboyer-president-referencing-muskegon-voter-registration-case-shows-need-for-reforms-election-security"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
     }
   ]
 }

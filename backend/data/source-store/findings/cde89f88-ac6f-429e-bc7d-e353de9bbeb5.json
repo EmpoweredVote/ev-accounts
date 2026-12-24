@@ -1091,6 +1091,28 @@
         "fetched_at": "2026-11-05T22:06:07.381Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "faed45d2b1216e41ae8e8820e8a4c2fb15b4ff123230470078ccdc776f0660e8",
+      "kind": "record",
+      "url": "https://www.supremecourt.gov/DocketPDF/22/22O155/163392/20201210150121416_SCOTUS%20Brief%20for%20Intervention%20Final%2012-10-20.pdf",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "The States’ election irregularities and improprieties have cast doubt on the outcome of Presidential contests determined by razor-thin margins.",
+      "act": "signed",
+      "motion": "Signed: brief of the State Legislators and Voters Group in Texas v. Pennsylvania, December 10, 2020",
+      "note": "Brief filed in the Supreme Court for a group of state legislators and voters who asked to join Texas v. Pennsylvania. The motion filed with it names each legislator (footnote 1). The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.441Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1152,6 +1174,19 @@
       "found": 5,
       "at": "2026-11-05T22:06:07.381Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://www.supremecourt.gov/DocketPDF/22/22O155/163392/20201210150121416_SCOTUS%20Brief%20for%20Intervention%20Final%2012-10-20.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:47:38.441Z",
+      "by": "haiku-method-a"
     }
   ]
 }

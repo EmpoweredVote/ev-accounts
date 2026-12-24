@@ -747,6 +747,70 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "64924e6d4b52eddedc678d10f068fbe5992f8c4e6205bb10b5b3dff70b1d6816",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2025-2026/resolutionintroduced/House/htm/2025-HIR-0118.htm",
+      "date": "2025-06-03",
+      "date_precision": "day",
+      "passage": "The Bureau of Elections, which operates under the Department of State, also arguably exceeded its authority when it recommended that the Board of State Canvassers certify the results of the November 3, 2020, general election, despite the fact that they had been made aware of allegations that the Wayne County Board of Canvassers never properly certified the results.",
+      "act": "sponsor",
+      "motion": "MI HR 118 (2025): impeachment of the Secretary of State",
+      "note": "Sponsors are named at the head of the resolution. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.441Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4608f24ee019adc76c0f774ddcc89ad069537312c8b6ddcf42c4b2795cb0ac1b",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/htm/2023-HIR-0165.htm",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "In November 2020, the Michigan Board of State Canvassers certified that the nominees of the Democratic Party for President and Vice President received the greatest number of votes at the November 3, 2020, general election.",
+      "act": "sponsor",
+      "motion": "MI HR 165 (2023): impeachment of the Attorney General",
+      "note": "Sponsors are named at the head of the resolution, which objects to the charges against 16 people who signed another list of electors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.441Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "06c2500c195f3f96e48c4000cb2948a89b6524497cdbaed0bcf5aa578b7a0ef0",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/charlie-kirk-vigil-and-legislative-updates-for-9-16-25",
+      "date": "2025-09-27",
+      "date_precision": "day",
+      "passage": "We heard from Kevin Kijewski, who is also running for Attorney General, and attorney Nicholas Somberg, who has been standing with the falsely-accused 2020 Republican electors who stood for election integrity throughout a vicious attack in the courts by Dana Nessel. These electors were exonerated as innocent earlier this month.",
+      "note": "Own update on a committee hearing about the case against 16 people who signed another list of electors.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.441Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -812,6 +876,21 @@
       "found": 7,
       "at": "2026-11-05T22:15:05.414Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://www.legislature.mi.gov/documents/2025-2026/resolutionintroduced/House/htm/2025-HIR-0118.htm",
+        "opened by script: https://www.legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/htm/2023-HIR-0165.htm",
+        "opened by script: https://gophouse.org/posts/charlie-kirk-vigil-and-legislative-updates-for-9-16-25"
+      ],
+      "found": 3,
+      "at": "2026-12-24T00:47:38.441Z",
+      "by": "haiku-method-a"
     }
   ]
 }

@@ -474,6 +474,17 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   seat (33, of which 12 rest on a vote alone), the 2 federal seats on spoken words, and 30 drawn from the 142 federal
   seats that rest on sponsored bills; the other 112 were not read again. The one miss is held. Record: the local
   planning folder `s3-prep-education-library-books/stage5/blind-check/`.
+- **Retired for `2020-election`** (2026-12-23, under Chris Andrews' standing yes for this topic: "I want you to have
+  blanket permission on everything except when we need to decide on rung wording changes, otherwise try not to involve
+  me"): blind check run 4 agreed on 38 of 38 seats that rest on own words alone (mark 37) and gave a rung to 3 of 75
+  own-words blanks (limit 6); 60 of 60 seats that rest on a paper or measure agreed too (mark 57), and none of 25 such
+  blanks was given a rung. The marks were set before the reading. Runs 1 to 3 met the 95% mark on seats (162 of 165, 163
+  of 165, 34 of 34) but each gave a rung to one blank more than its limit (4 of 35, 8 of 92, 5 of 53), so none of them
+  released anything. Run 4 read other people: everyone coded who was in no earlier run and rests on own words, and a
+  random part of the rest. Its one change of setup, fixed before the people were found, is that the reader also gets the
+  coder's rulings sheet. 16 of the 38 seats came from newsroom lists that asked every candidate about 2020, so they are
+  clearer than average. One fresh Opus reader per packet. One of the 3 misses was read once more and moved to a rung.
+  Record: the local planning folder `s3-prep-2020-presidential-election/stage5/blind-check/`.
 ### A vote on the record carries a joint seat
 - **Ruling:** a seat that rests on the person's own words together with a legislative record (a vote, sponsorship
   or other act on an instrument, not a local record) is record evidence. It goes through the record gate and does
