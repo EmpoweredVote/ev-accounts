@@ -1887,6 +1887,95 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "88df364072e6ddab685fb55bd5a6b3a672ebe41bd2ebcdfba62fb88c6a91ae9d",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=2461",
+      "date": "2022-04-11",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2461-2021",
+      "act": "nay",
+      "motion": "House Floor: HB 2461 PN 2907, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HB 2461 PN 2907, FP, 2022-04-11: nay (tally 116–84); census gate: none.",
+      "subjects": [
+        "Cancels Executive Order 2015-03 and any other order or policy that conflicts with leasing under state forests and parks",
+        "Sets up a program to lease oil and gas rights under state forests and parks, drilled from outside their borders"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T06:10:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-2461-2021.amended.txt",
+          "sha256": "9bcdb8f3d0737be00a1eaab9f47e18684d9cb30de610a7624cfd48d86b2c5b37"
+        }
+      }
+    },
+    {
+      "id": "18db2583a989ea6456da9c191c34a17ad57ab780dad7110d5ee29b378865a095",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "House Floor: SB 694 PN 1284, FP",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA House, House Floor: SB 694 PN 1284, FP, 2019-10-29: yea (tally 197–1); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "03d998ceb2a7497e474e4cf177630ed0a01df392217dc40fcf7d48beab559a91",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=R&bn=189",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "PA-HR-189-2021",
+      "act": "nay",
+      "motion": "House Floor: HR 189 PN 2879",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA House, House Floor: HR 189 PN 2879, 2022-03-30: nay (tally 126–72); census gate: none.",
+      "subjects": [
+        "urges the President and Congress to resume regular federal lease sales",
+        "urges an immediate program to allow offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes and sponsors in essentials.legislative_* cast in an earlier office; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:57:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HR-189-2021.introduced.txt",
+          "sha256": "261b9853bb4bc9346510c3514b7728da34fe002cc46b7f33d660482946121f0f"
+        }
+      }
     }
   ],
   "searches": [
