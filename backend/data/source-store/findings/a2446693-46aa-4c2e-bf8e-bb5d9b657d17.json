@@ -1,6 +1,29 @@
 {
   "politician_id": "a2446693-46aa-4c2e-bf8e-bb5d9b657d17",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6cc09d722f44b7acdd3771764c9176a4f4b0dac57bc3370f0fa2fc9aaef416ac",
+      "kind": "own-words",
+      "url": "https://www.stpaul.gov/news/city-saint-paul-introduce-gun-violence-prevention-ordinance-october-22",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "Every community member—especially our children—deserves the fundamental right to feel safe in their neighborhoods, whether they’re reading at the library or playing at a local park or recreation center. There is no reason for unauthorized assault weapons, large-capacity magazines, ghost guns, or other dangerous firearm accessories to be present in our city. We have seen far too many mass shootings and senseless tragedies. This ordinance is a proactive step toward a safer Saint Paul—one that reflects our values and prioritizes the well-being of our families. We are sending a clear message: we are ready to act the moment we are empowered to do so. Our children and our communities are worth protecting.",
+      "note": "Statement as Ward 7 councilmember in a City of Saint Paul news release on a gun violence prevention ordinance to be introduced October 22 (year not shown in the passage).",
+      "subjects": [
+        "assault weapons and large magazines",
+        "ghost guns",
+        "local gun ordinance"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +69,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

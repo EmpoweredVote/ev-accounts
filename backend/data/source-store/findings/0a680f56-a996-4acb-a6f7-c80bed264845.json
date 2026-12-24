@@ -1,6 +1,29 @@
 {
   "politician_id": "0a680f56-a996-4acb-a6f7-c80bed264845",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6705454979141a319429536b5096f18d5bf913e9417e455ff670d369559e3faf",
+      "kind": "own-words",
+      "url": "https://www.stpaul.gov/news/city-saint-paul-introduce-gun-violence-prevention-ordinance-october-22",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "Elected officials at every level have a solemn duty to keep our communities safe. For too long, our failure to adequately regulate guns has cost too many people their lives and left too many in Saint Paul at risk. We are no longer willing to wait for somebody else to act first—we’re going to pass the laws that we need to enact the common-sense gun control that people in Saint Paul, and we stand prepared to enforce them as soon as the state will allow us.",
+      "note": "Statement as Ward 4 councilmember in a City of Saint Paul news release on a gun violence prevention ordinance to be introduced October 22 (year not shown in the passage).",
+      "subjects": [
+        "gun safety laws",
+        "local gun ordinance",
+        "state preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +69,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

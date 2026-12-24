@@ -1,6 +1,48 @@
 {
   "politician_id": "e0cffa50-fb65-48e1-b2aa-a799e5771440",
-  "findings": [],
+  "findings": [
+    {
+      "id": "564d83a30b62bcb16fd4ce2e1ebbcdfbbd1c7f9a6595f42c714afa1cbff60556",
+      "kind": "own-words",
+      "url": "https://yellowscene.com/2022/10/21/2022-boulder-county-election-guide/",
+      "date": "2022-10-21",
+      "date_precision": "day",
+      "passage": "I’m not anti-gun but I think it’s too easy for people to get guns. I think there’s a type of gun that should not be in the hands of anybody but the military.",
+      "note": "Answer under GUNS/MILITANT GROUPS in the Yellow Scene Magazine 2022 Boulder County election guide, as candidate for county assessor; about access to guns and a type of gun",
+      "subjects": [
+        "access to guns",
+        "banning a type of gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7b3bcf0c5521370e1070fd779933448d1a46f86ec663137855070b063fe7db9f",
+      "kind": "own-words",
+      "url": "https://yellowscene.com/2022/10/21/2022-boulder-county-election-guide/",
+      "date": "2022-10-21",
+      "date_precision": "day",
+      "passage": "I don’t agree with arming teachers.",
+      "note": "Answer under POLICE/SCHOOLS/MENTAL HEALTH in the same election guide, as candidate for county assessor; about teachers having guns in schools",
+      "subjects": [
+        "guns in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +88,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

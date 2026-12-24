@@ -372,6 +372,9 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
 - **Searches by name: read `robots.txt` before a script opens pages.** Read it at the bare and the `www` address; the
   stricter one counts. A site that names ClaudeBot, Claude-User, Claude-Web or anthropic-ai is a refusal (iVoterGuide is
   one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
+- **Ballotpedia words: check them before the readers.** After storing findings run `npx tsx
+  scripts/stage5/check-survey-passages.ts --topic <key> --pages <saved page folders>`. It refuses campaign-site text that
+  Ballotpedia only reprints. The gate does not see "fits no rung" rows, so nothing else checks those.
 - **Reasoning text is voter-facing.** When a store fix changes a fact that seated reasoning repeats, search the
   codes for the phrase and fix each row with a guarded text-only migration (CA_0355, CA_0357), not a batch
   re-write, which would send the rows back to review.

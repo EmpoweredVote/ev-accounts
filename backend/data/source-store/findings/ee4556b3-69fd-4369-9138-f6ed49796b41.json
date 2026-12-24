@@ -1,6 +1,49 @@
 {
   "politician_id": "ee4556b3-69fd-4369-9138-f6ed49796b41",
-  "findings": [],
+  "findings": [
+    {
+      "id": "52e09130728c2064895bb44b9e1d5829d6481dc97a6d4d7e7b752528cd6560b0",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-county-board-of-commissioners-wendy-jacobs/",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "passage": "While we as county commissioners have no authority over gun control and gun safety laws that could have a significant impact on reducing violent crime, there are many things the county can do to address the root causes of violence.",
+      "note": "INDY Week questionnaire answer as a county commissioner running for re-election, on what the county can do about violent crime.",
+      "subjects": [
+        "gun safety laws",
+        "county authority"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ff2c3f8022a351f272ccf5e56a7fdf7e9415a0840888cc5a2273670f42f2cd2",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-county-board-of-commissioners-wendy-jacobs/",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "passage": "Our Public Health Gun Safety Team leads education and outreach about safe storage and responsible gun ownership, which directly prevents gun violence and deaths. In the future, I would like to see the work of the Gun Safety Team expanded with a Countywide Gun Safety Education Campaign involving all possible stakeholders.",
+      "note": "Same INDY Week questionnaire answer as a county commissioner, on gun safety education and safe storage.",
+      "subjects": [
+        "safe storage",
+        "gun safety education"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +88,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

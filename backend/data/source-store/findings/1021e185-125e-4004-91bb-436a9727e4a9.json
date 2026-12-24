@@ -235,7 +235,7 @@
       "date": "2021-10-06",
       "date_precision": "day",
       "passage": "The governors also outlined a 10-point plan that President Biden can take to end the crisis. The 10-point plan includes: Continue Title 42 public health restrictions Fully reinstate the Migrant Protection Protocols",
-      "note": "Named as one of ten governors who presented the joint plan in person. The full plan is on the Idaho governor's site and says the protocols \"require asylum seekers to return to Mexico to await their court hearing outside of the United States\". Not counted for the present office: older than the campaign that won the current term.",
+      "note": "Named as one of ten governors who presented the joint plan in person. The full plan is on the Idaho governor's site and says the protocols \"require asylum seekers to return to Mexico to await their court hearing outside of the United States\".",
       "subjects": [
         "waiting in Mexico"
       ],
@@ -598,6 +598,54 @@
       "provenance": {
         "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
         "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "862049e4f88d5cdf2a42bf2e235921044edb76c76a2e7243dca30f0b9a7759a7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/586",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-586-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2019-06-03",
+      "note": "co sponsor of US-HR-586-2019 (cosponsor 2019-06-03): HR 586 (116th Congress): Fix the Immigration Loopholes Act.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements be more likely true than not",
+        "Allows removal to a safe third country without a bilateral or multilateral agreement",
+        "Ends USCIS initial jurisdiction over unaccompanied children's asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-22T19:01:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-116hr586ih.txt",
+          "sha256": "dfe23cc13e42e0f32fc2da3ff329676ba6d87d1d7d5f9a1c173c26e2333ca5b1"
+        }
+      }
+    },
+    {
+      "id": "1fbc7fc1e437681349acac59aa49c5375146044174c4c3c8813e372b9444ae4a",
+      "kind": "own-words",
+      "url": "https://news.mt.gov/Governors-Office/Governor_Gianforte_Statement_on_End_of_Title_42",
+      "date": "2023-05-11",
+      "date_precision": "day",
+      "passage": "Today marks another disastrous milestone for the Biden administration with the end of Title 42 protections, throwing gasoline on the fire that is the crisis at our southern border. Since Joe Biden took office, more than 5.8 million migrants have illegally crossed our border, 2.3 million of which have been expelled under Title 42.",
+      "note": "Written statement as Governor of Montana on the end of Title 42 expulsions",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 1",
+        "fetched_at": "2026-12-24T16:00:00Z",
         "method": "curl"
       }
     }

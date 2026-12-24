@@ -1,6 +1,53 @@
 {
   "politician_id": "173f686c-fde6-477e-b791-0b6f5ed0359b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8dc18361a206d982f59708159478f0617da00c4266c5c74ee1b481a0e4adf6b9",
+      "kind": "record",
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-03/Resolution%20Urging%20State%20Action%20on%20Guns.pdf",
+      "date": "2023-03-01",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "requested a resolution urging state gun laws as Detroit City Council President; the sentence is by the Legislative Policy Division",
+      "local_record": true,
+      "note": "requested a resolution urging state gun laws as Detroit City Council President; the sentence is by the Legislative Policy Division The page says: Council President Mary Sheffield requested that the Legislative Policy Division (LPD) draft a RESOLUTION URGING STATE ACTION ON GUNS, calling on the Michigan State Legislature to enact the 11 common-sense gun laws recently introduced in the state house and senate.",
+      "subjects": [
+        "state gun laws",
+        "background checks",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "62b33e96743daddda117f6141650df817b2a5fb34cedd08815eb0dfac1b6c371",
+      "kind": "record",
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2023-03/Resolution%20Urging%20State%20Action%20on%20Guns.pdf",
+      "date": "2023-03-01",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "named as the sponsor in the heading of the draft resolution urging state gun laws, as Detroit City Council President; the page does not show a vote",
+      "local_record": true,
+      "note": "named as the sponsor in the heading of the draft resolution urging state gun laws, as Detroit City Council President; the page does not show a vote The page says: BY COUNCIL PRESIDENT MARY SHEFFIELD RESOLUTION URGING STATE ACTION ON GUNS",
+      "subjects": [
+        "state gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +93,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

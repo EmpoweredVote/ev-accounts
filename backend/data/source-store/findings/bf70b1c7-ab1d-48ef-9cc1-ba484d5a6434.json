@@ -1,6 +1,27 @@
 {
   "politician_id": "bf70b1c7-ab1d-48ef-9cc1-ba484d5a6434",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c949d85c308a3de9891bb3fa79af42f132c89a979716fe9acc3c5bcff3bff063",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections/candidate-questionnaire-javiera-caballero-durham-city-counci/",
+      "date": "2019",
+      "date_precision": "year",
+      "passage": "The solution that would be of greatest benefit to Durham is if our state or federal government would pass comprehensive gun control legislation. Since that seems unlikely at this time, there is work that we are doing at the local level.",
+      "note": "INDY Week city council candidate questionnaire, answering what the city should do about gun violence.",
+      "subjects": [
+        "gun control legislation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -20,6 +20,49 @@
         "fetched_at": "2026-12-23T22:39:12.302Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5aa1e364ac885dadf3952d0f2aab015e3b1b47cfa93917cde627af9a9e084803",
+      "kind": "record",
+      "url": "https://dekalbcountyga.gov/news/2022-07-22/metro-atlanta-elected-officials-unite-push-legislation-addressing-both-housing",
+      "date": "2022-07",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "introduced resolutions on housing and gun violence as Fulton County Commissioner, per a DeKalb County news release that calls them similar to DeKalb's; the same text is on page 2",
+      "local_record": true,
+      "note": "introduced resolutions on housing and gun violence as Fulton County Commissioner, per a DeKalb County news release that calls them similar to DeKalb's; the same text is on page 2 The page says: On Wednesday, July 14, Commissioners Arrington and Hall introduced similar resolutions regarding the housing crisis and gun violence to the Fulton County Commission with the support of Commissioner Abdur-Rahman, both passing 4-0.",
+      "subjects": [
+        "gun violence resolution"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "31052d8c1915170be78ecd832476018e133f85846a7754f4e003aaf5388024a9",
+      "kind": "own-words",
+      "url": "https://dekalbcountyga.gov/news/2022-07-22/metro-atlanta-elected-officials-unite-push-legislation-addressing-both-housing",
+      "date": "2022-07-22",
+      "date_precision": "day",
+      "passage": "We as legislators are charged with creating sound legislation and balancing citizen’s individual rights with the greater good for all.",
+      "note": "Quoted in a DeKalb County news release on housing and gun control resolutions, as Fulton County Commissioner; the same quote is on page 2, dated 2022-07-21",
+      "subjects": [
+        "gun legislation",
+        "individual rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -79,6 +122,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }
