@@ -1825,6 +1825,152 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d187a4ffa89852681c1ef1997e6b6bd4754dfd37c6f27fd007826436abdd7e9c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1071",
+      "date": "2018-02-09",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1071-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-02-09: yea (tally 34–30); census gate: none.",
+      "subjects": [
+        "Requires the state commission to regulate oil and gas so as to prevent and mitigate harm to health and the environment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1071-2018.engrossed.txt",
+          "sha256": "9c2c60e51062c60625fee2cb76d3837994e1f96774da62d216d8eb017de8bb92"
+        }
+      }
+    },
+    {
+      "id": "593b95c48ec036dd1f9724f2b5d9457f13509631e884acb18f8b7755cddfd3f3",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2023-05-04: yea (tally 23–12); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "25b87b30b5b0c618ec927b1a9dedf57d8babcf0b42da89d2fa901d3012ec2d01",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: yea (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "4ab8c102529add3fe55e73c973fe857c53d508752ade14e4d5ec53beb575781d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "yea",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2022-05-11: yea (tally 20–15); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "899a36b68a43645552eff8d20eda8e05db13f23279840a6d840dfcb88a8f657c",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "yea",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: yea (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
     }
   ],
   "searches": [

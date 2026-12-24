@@ -794,6 +794,319 @@
           "sha256": "4b62c4097cf098dc326ed83b2d798e434d9a36e5498c9cf8b9cc3a0ba9d87bb7"
         }
       }
+    },
+    {
+      "id": "4220d8badd9c706166150480b4cd53093f160bb5a1d04e4ce643bc16e7a079e2",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2018-01-31",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "yea",
+      "motion": "House pass_300",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House pass_300, 2018-01-31: yea (tally 85–12); census gate: none.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "597ec27b4d297a33b9447daa626dede2386a17bc5c8f75e41dccba30a9d065d2",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2018-06-07",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "yea",
+      "motion": "House msg_507",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House msg_507, 2018-06-07: yea (tally 73–13); census gate: none.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "87b855834f0ad7d3f1f5bfefd702c9223478c2edd8587a954fe0c87e404489a3",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-507",
+      "date": "2022-12-07",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-507-2021",
+      "act": "yea",
+      "motion": "Senate Pass",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "OH Senate, Senate Pass, 2022-12-07: yea (tally 22–7); census gate: multi-subject.",
+      "subjects": [
+        "changes state agencies' choice to lease state land for oil and gas into a duty to lease"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:22:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-507-2021.enrolled.txt",
+          "sha256": "db0b1c50680e7172982cccdbabc2cba23f05629c2ed75981375e53140e8af17c"
+        }
+      }
+    },
+    {
+      "id": "2fae6c06a452a7bd9a941af7a9ce6bb904967c1f7f97692f2299481ef2f7e5dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "Senate Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH Senate, Senate Passed, 2025-11-19: yea (tally 25–8); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "62cc04da8c31fc2047faa4927f1efe505d242d18ff6b70d6dd03ddb97def133b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "Senate Concurred in House amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Concurred in House amendments, 2026-06-10: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "2efff8f9657d05a41c9b5f7c20d6aa3cb86693ff2a8ee75598575a2e43f3f907",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/sr121",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "OH-SR-121-2023",
+      "act": "yea",
+      "motion": "Senate Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Adopted, 2024-04-24: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "praises natural gas and its industry and urges investment in gas infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-121-2023.introduced.txt",
+          "sha256": "be2c9900e7fa39122205211cdb39f5851c5f5f85520f0ed16d30273c9e572572"
+        }
+      }
+    },
+    {
+      "id": "14b22be96e25c329b37fdf578b2d1c756719a3cfc118a99000d6dff46f8d47ae",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SR-176",
+      "date": "2021-09-15",
+      "date_precision": "day",
+      "instrument_id": "OH-SR-176-2021",
+      "act": "yea",
+      "motion": "Senate Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH Senate, Senate Adopted, 2021-09-15: yea (tally 25–5); census gate: none.",
+      "subjects": [
+        "Urges Congress to oppose higher taxes and punitive measures on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-176-2021.enrolled.txt",
+          "sha256": "028378319233e3195033b8dac9946e368e7ad8314e358ad332328a0171134a9e"
+        }
+      }
+    },
+    {
+      "id": "699dd0742d0b4b56b8c208d4937cf37a45f23f5143378bf2c531af03e0f703dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-430-2017 (Open States sponsor list): HB430 (132st Legislature (2017-2018)): Expand sales tax exemption for oil and gas production property.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "652d40e2fa72a4609592ddd5bfe52b7dbcb215c42009e3e89eb684ae17c2c56a",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-219-2025 (Open States sponsor list): SB219 (136th Legislature (2025-2026)): Revise the law governing oil and gas wells.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "64550b387a1c24be519b7c54e3caf29cb95653b592c4d1c502249123465131fb",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/sr121",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-121-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SR-121-2023 (Open States sponsor list): SR121 (135th Legislature (2023-2024)): Urge continued investment in natural gas infrastructure.",
+      "subjects": [
+        "praises natural gas and its industry and urges investment in gas infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-121-2023.introduced.txt",
+          "sha256": "be2c9900e7fa39122205211cdb39f5851c5f5f85520f0ed16d30273c9e572572"
+        }
+      }
+    },
+    {
+      "id": "4d0421d793b110c0aa1bd05881941cad157b481ed342e23c78c155d095b4099b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SR-176",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-SR-176-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SR-176-2021 (Open States sponsor list): SR176 (134th Legislature (2021-2022)): Urge Congress to protect the natural gas and oil industry.",
+      "subjects": [
+        "Urges Congress to oppose higher taxes and punitive measures on the oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-176-2021.enrolled.txt",
+          "sha256": "028378319233e3195033b8dac9946e368e7ad8314e358ad332328a0171134a9e"
+        }
+      }
     }
   ],
   "searches": [

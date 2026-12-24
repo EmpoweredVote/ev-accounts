@@ -938,6 +938,124 @@
           "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
         }
       }
+    },
+    {
+      "id": "33c3b842b9d2ab69809b9bd05e161b2760b983403695c8a95616d682f7baca3e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb85.html",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-85-2024",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 260",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 260, 2024-03-11: nay (tally 75–18); census gate: none.",
+      "subjects": [
+        "lets coal mine shifts with ten or fewer workers have one emergency technician instead of two"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-85-2024.introduced.txt",
+          "sha256": "01fc5fba7ef50608d1f9aca62c37bcae0d507b94b8dc139e82a229ffbcb15a31"
+        }
+      }
+    },
+    {
+      "id": "2c4aa9278149c2415b7ec7377a46bd281e93f991aede05c4fd94b389fc87f754",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 223",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Third Reading RCS# 223, 2023-03-13: nay (tally 78–20); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "c5d2a043dec074b0ef197a2807a6f98163b11bf5387dc13e79e003be34533615",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "nay",
+      "motion": "House: Veto Override RCS# 345",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY House, House: Veto Override RCS# 345, 2023-03-29: nay (tally 79–18); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "6900c09fabd668385b5c86e974bfae22905312177f214a833fff2e911c748aaf",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb251.html",
+      "date": "2020-04-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-251-2020",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 375",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 375, 2020-04-15: nay (tally 70–19); census gate: none.",
+      "subjects": [
+        "takes excavations made from a refuse fill out of the open-pit coal mine definition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-251-2020.introduced.txt",
+          "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
+        }
+      }
     }
   ],
   "searches": [

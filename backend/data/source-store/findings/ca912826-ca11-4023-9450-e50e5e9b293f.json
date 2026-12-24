@@ -1469,6 +1469,208 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bb7b7338788bf6c8ee1efcc999789041e19980e21deab6488052db3d63f3ae53",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1071",
+      "date": "2018-02-09",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1071-2018",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-02-09: nay (tally 34–30); census gate: none.",
+      "subjects": [
+        "Requires the state commission to regulate oil and gas so as to prevent and mitigate harm to health and the environment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1071-2018.engrossed.txt",
+          "sha256": "9c2c60e51062c60625fee2cb76d3837994e1f96774da62d216d8eb017de8bb92"
+        }
+      }
+    },
+    {
+      "id": "fb33047b41e4b34d4e038345caf16a4791d98469acdc12cdef364b86542dcd1e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2023-05-04: nay (tally 23–12); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "8ba000f33f50d6f48e2df73eafd7887e3ff29e73e36a3223e31a1f8733e63982",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb17-1256",
+      "date": "2017-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1256-2017",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2017-03-29: nay (tally 37–28); census gate: none.",
+      "subjects": [
+        "Measures the 1,000-foot distance for new wells and facilities from the school property line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1256-2017.engrossed.txt",
+          "sha256": "635361323f97d0331ed7116650fc9cdf12513c6be452668e43e56e533a553777"
+        }
+      }
+    },
+    {
+      "id": "98a895bcf032b219b3dabfffe75989d5051c6cf4f1182a6b7f3bb2e37a3db0bf",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "nay",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2022-05-11: nay (tally 20–15); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "0621de1081d37d908a3143368ba22222ab12c6e3aa6046289a6eba4f15a7db4e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb18-1352",
+      "date": "2018-05-01",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1352-2018",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2018-05-01: nay (tally 35–29); census gate: none.",
+      "subjects": [
+        "Requires new wells and production facilities to be 1,000 feet from school property lines"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1352-2018.engrossed.txt",
+          "sha256": "ef603c3b10ed04db0831358f26a2a5b0207e994c59df8012b90023636cfdb96a"
+        }
+      }
+    },
+    {
+      "id": "6dd6f6485c95e482222ee6e13e8b79d8df05f2473c1ef5ab5d96ac81c6e64ac8",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2019-03-29: nay (tally 36–28); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
+    },
+    {
+      "id": "bd9b265dec213db4fb8e96589f9806fb0f912c501f9c9a34b9a7804861bc30bb",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1121",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1121-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-HB-1121-2023 (Open States sponsor list): HB1121 (2023 Regular): Repeal Of Infrequently Used Tax Expenditures.",
+      "subjects": [
+        "Repeals oil shale and mining tax breaks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1121-2023.introduced.txt",
+          "sha256": "105be1b1f937e7951c8a8b37f49e39a86eeddfbcf0d3dacba500a2f5939c56f1"
+        }
+      }
     }
   ],
   "searches": [

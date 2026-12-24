@@ -508,8 +508,14 @@ AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|leg\.col
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky and Colorado list them beside the bill's versions, last
-    L = [t for t in texts if version.lower() in (t.get('type') or '').lower()] if version else ([t for t in texts if is_final(t.get('type'))] or texts)
-    return L[-1] if L else None
+    if not version:
+        L = [t for t in texts if is_final(t.get('type'))] or texts
+        return L[-1] if L else None
+    v = version.lower()
+    L = [t for t in texts if v in (t.get('type') or '').lower() or f'/{v}/' in t['state_link'].lower()]   # Ohio's own code for a version is a part of its address: 02_PS
+    if v == 'introduced' and all(t.get('date') for t in L): L = sorted(L, key=lambda t: t['date'])
+    # Ohio, Kentucky and North Dakota list later versions as "Introduced" too: the introduced text is the first of them, never the last.
+    return (L[0] if v == 'introduced' else L[-1]) if L else None
 
 
 def one_text(u):

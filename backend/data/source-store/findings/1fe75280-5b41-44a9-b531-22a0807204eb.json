@@ -759,6 +759,142 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "3af79f265c800a77b5a0584727f589e388ad387380cbda84f6756d267fef78dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb399",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-399-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-399-2025 (Open States sponsor list): HB399 (136th Legislature (2025-2026)): Prohibit oil and gas removal from under Lake Erie or a state park.",
+      "subjects": [
+        "Bans oil and gas permits and leases under Lake Erie",
+        "Bans oil and gas permits and leases under state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-399-2025.introduced.txt",
+          "sha256": "9d6821d77c49f72a81508c6a4e885b6e6e23d0390734c9c4c532957613108d63"
+        }
+      }
+    },
+    {
+      "id": "50ebe5783d27096f8ab1f9fcc045166fd2c1a631e58da70ffbf3f702626f85c8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb43",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-43-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-43-2023 (Open States sponsor list): HB43 (135th Legislature (2023-2024)): Ban taking, removal of oil or natural gas from or under Lake Erie.",
+      "subjects": [
+        "bans state permits and leases for oil and gas under Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-43-2023.introduced.txt",
+          "sha256": "5a8169cb6167c86748b2b660c8b54bbb74e7e6f132c2c5250b47c432661223c9"
+        }
+      }
+    },
+    {
+      "id": "63378b952334079f167fc393e513d5fc62780c9cad9ec9143e80d1fd73c4075e",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb562",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-562-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OH-HB-562-2023 (Open States sponsor list): HB562 (135th Legislature (2023-2024)): Require certain disclosures for well drilling in state parks.",
+      "subjects": [
+        "Requires horizontal well owners in or under state parks to disclose chemicals 30 days before use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-562-2023.introduced.txt",
+          "sha256": "69ab8bfa5fd9e378f7e04bf2c493ab90c2c0ac7fc1a49ea4c0f7d6c8c2979438"
+        }
+      }
+    },
+    {
+      "id": "562dbd2dd7b81949c882ea090386eb4f617b790a5913015fc36b440e0da86e43",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb71",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-71-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OH-HB-71-2025 (Open States sponsor list): HB71 (136th Legislature (2025-2026)): Require certain info disclosure for wells drilled in state parks.",
+      "subjects": [
+        "requires chemical disclosure for horizontal wells in or under state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-71-2025.introduced.txt",
+          "sha256": "a76c56a4335bf1041b1534c47ef8a416c530a5ed782b0925c9fa7ed53b01df62"
+        }
+      }
     }
   ],
   "searches": [

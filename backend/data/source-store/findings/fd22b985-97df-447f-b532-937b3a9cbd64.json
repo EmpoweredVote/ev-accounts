@@ -674,6 +674,33 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "3af79f265c800a77b5a0584727f589e388ad387380cbda84f6756d267fef78dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/hb399",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-399-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-399-2025 (Open States sponsor list): HB399 (136th Legislature (2025-2026)): Prohibit oil and gas removal from under Lake Erie or a state park.",
+      "subjects": [
+        "Bans oil and gas permits and leases under Lake Erie",
+        "Bans oil and gas permits and leases under state parks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-399-2025.introduced.txt",
+          "sha256": "9d6821d77c49f72a81508c6a4e885b6e6e23d0390734c9c4c532957613108d63"
+        }
+      }
     }
   ],
   "searches": [
