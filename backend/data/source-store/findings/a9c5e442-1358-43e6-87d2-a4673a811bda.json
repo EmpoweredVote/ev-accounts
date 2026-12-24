@@ -22,6 +22,47 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "606fcd0c2210c9dab2efc891ffd6d53372f8474bc0c27ba35fde2a17d5ef8095",
+      "kind": "own-words",
+      "url": "https://ago.wv.gov/article/attorney-general-mccuskey-supports-trumps-bold-action-bring-back-beautiful-clean-coal",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "The President’s executive orders send a clear message that the war on coal is over, and we stand ready to defend the executive orders and continue to be a champion for American energy independence.",
+      "note": "Statement on federal executive orders supporting the coal industry.",
+      "subjects": [
+        "coal production",
+        "federal coal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5bf73749462d702d17a430aaa02a31d710ff3a7ffc18554a6ea80aea8480a3bc",
+      "kind": "own-words",
+      "url": "https://ago.wv.gov/protecting-states-energy-interests",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "We finally have common sense driving energy policy on the national level, but radical state and local governments are now stepping in to continue the war on coal. We cannot allow this to happen.",
+      "note": "Quoted on their office's energy page about coal policy.",
+      "subjects": [
+        "coal policy"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -59,6 +100,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"JB McCuskey\" West Virginia Attorney General oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

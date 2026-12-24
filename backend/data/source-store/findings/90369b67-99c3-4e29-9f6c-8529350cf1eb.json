@@ -122,6 +122,47 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "de91fa2dafb2a3638f6fa34996cb94d4834ce090ecf14c3a6af832342e760f95",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/hochul-says-she-rebuffed-trump-on-fracking/",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "He’s real unhappy with us because I won’t do fracking again. Yes, the fracking debate is alive and well in his head",
+      "note": "Quoted by E&E News on declining the President's push to allow fracking in New York.",
+      "subjects": [
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9fb4501fc422efa89da8a2173b432da435e956c5eb8621cdda26c84612e7c756",
+      "kind": "record",
+      "url": "https://www.wamc.org/2024-12-24/hochul-signs-bill-expanding-new-yorks-fracking-ban",
+      "date": "2024-12-21",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Bill adding carbon dioxide to New York's fracking ban (2024)",
+      "note": "A news report of the signing.",
+      "subjects": [
+        "fracking ban"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -164,6 +205,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kathy Hochul\" New York governor oil gas drilling permits statement: finished",
+        "search 2 \"Kathy Hochul\" offshore drilling fracking governor said: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

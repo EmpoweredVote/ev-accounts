@@ -497,6 +497,26 @@
         "fetched_at": "2026-12-23T13:48:20.054Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cd849bc58e8ed3e618b53d47680f5051d56771c82ffae7126fa23493bfe28cbc",
+      "kind": "own-words",
+      "url": "https://www.txoga.org/?p=15929",
+      "date": "2026-01-14",
+      "date_precision": "day",
+      "passage": "The Texas oil and gas industry is the backbone of our state, powering the American and global economy with energy produced right here at home.",
+      "note": "Statement on an industry impact report about Texas oil and gas.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -599,6 +619,20 @@
       "found": 7,
       "at": "2026-12-23T13:48:20.054Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dan Patrick\" Texas Lieutenant Governor oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

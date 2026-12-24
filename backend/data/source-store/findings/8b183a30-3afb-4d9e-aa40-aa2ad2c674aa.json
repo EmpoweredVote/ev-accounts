@@ -1821,6 +1821,90 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a1dc0244f9286275f2f67fb352c50c06f3508992e7453c3a12fd6bfa9ac02cde",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-rebukes-deficient-environmental-analysis-trump",
+      "date": "2026-09-21",
+      "date_precision": "day",
+      "passage": "Once again, the Trump Administration is pushing to expand oil and gas development into additional areas of California, continuing a pattern that favors fossil fuel interests at the expense of public health and the environment. This lease sale would place a greater burden on communities that already experience severe air pollution, while ignoring the thorough environmental review required by law,",
+      "note": "Press release on comment letter against a federal oil and gas lease sale in Central California.",
+      "subjects": [
+        "federal leasing",
+        "oil and gas lease sale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a8c169b1fee9bb0994265511a1114a4f062563a5a78fdd081d0055e696fc6089",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-rejects-trump-administration%E2%80%99s-offshore-oil-and-gas",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "This time, he’s attempting to expand lease sales for oil and gas drilling off California's coast. My office stands firmly opposed to this plan and will continue to push back against attacks on California’s natural resources and public health.",
+      "note": "Press release on comment letter opposing federal offshore leasing program.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5641b2cf50c53487d82201e9b8fcbff798ff8621924e69f28633b0ca46131f8f",
+      "kind": "own-words",
+      "url": "https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-blasts-boem-planning-fracking-california%E2%80%99s-coast",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "We won’t let the Trump Administration drill off our coast at the expense of California’s coastline, our communities, and our future.",
+      "note": "Press release on comment letter about offshore fracking at Platform Gilda.",
+      "subjects": [
+        "offshore drilling",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a2e7131b85b226d924d0f6dfdba15fc963f89b8e245e35e4b651c9644edff884",
+      "kind": "own-words",
+      "url": "https://oag.ca.gov/node/625290",
+      "date": "2026-06-23",
+      "date_precision": "day",
+      "passage": "The California Department of Justice won't stand idly by — we urge the court to block BLM’s unlawful efforts.",
+      "note": "Press release on amicus briefs against expanded oil and gas program in Alaska's Coastal Plain.",
+      "subjects": [
+        "Arctic refuge",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1892,6 +1976,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Rob Bonta\" California Attorney General oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

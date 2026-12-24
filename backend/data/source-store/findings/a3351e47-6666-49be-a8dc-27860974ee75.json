@@ -1,6 +1,27 @@
 {
   "politician_id": "a3351e47-6666-49be-a8dc-27860974ee75",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dd47152d420767194eb2642cfceb7d9fd485bffc218321820de3f4fcb9fea301",
+      "kind": "own-words",
+      "url": "https://www.rrc.texas.gov/news/chairman-wright-reaffirms-strength-of-texas-energy-in-letter-to-president-trump-and-nedc/",
+      "date": "2026-03-16",
+      "date_precision": "day",
+      "passage": "In times of global uncertainty, the continued development of American oil and natural gas resources—guided by responsible oversight and sound policy—remains one of our greatest strategic advantages.",
+      "note": "Quoted in a release on their letter to the President about Texas oil and gas production.",
+      "subjects": [
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -47,6 +68,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jim Wright\" Texas Railroad Commissioner oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

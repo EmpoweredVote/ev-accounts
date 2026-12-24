@@ -990,6 +990,49 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "364a9283489acca544593358cf156272e231fdbb7ac8843ada0f0ea5f6e34e8f",
+      "kind": "own-words",
+      "url": "https://www.nd.gov/news/armstrong-energy-secretary-wright-nd-can-play-outsized-role-us-energy-dominance",
+      "date": "2025-08-13",
+      "date_precision": "day",
+      "passage": "As a Top 10 energy-producing state and the nation’s No. 3 oil producer, North Dakota stands ready to partner with the Trump administration and private sector to achieve U.S. energy dominance and provide reliable, affordable energy for all Americans,",
+      "note": "Statement welcoming the U.S. Energy Secretary to North Dakota, on oil production and energy dominance.",
+      "subjects": [
+        "oil production",
+        "energy dominance"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cac9e843f627139862f2d5e9e505a3af6d6d357d76a50ae1c8dfc82bb5a90b4c",
+      "kind": "own-words",
+      "url": "https://www.governor.nd.gov/news/armstrong-blms-finalized-resource-management-plan-bad-north-dakota-should-be-repealed",
+      "date": "2025-01-14",
+      "date_precision": "day",
+      "passage": "It’s clear that BLM had no intention of listening to North Dakota and was dead set on imposing this disastrous plan in the waning days of the Biden administration, ignoring our state’s legitimate concerns and unique situation when it comes to mineral ownership,",
+      "note": "Statement opposing the BLM resource management plan that closes federal coal and oil and gas acreage to leasing in North Dakota. About the final federal land plan for North Dakota.",
+      "subjects": [
+        "federal leasing limits",
+        "coal leasing",
+        "oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1039,6 +1082,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kelly Armstrong\" North Dakota governor oil gas coal drilling permits statement: finished",
+        "search 2 \"Kelly Armstrong\" public lands drilling fracking coal mining governor said: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }
