@@ -106,6 +106,17 @@ class T(unittest.TestCase):
         self.assertFalse(bt.unnumbered_draft(c, text.replace('131LR', '130LR'), u, True))
         self.assertFalse(bt.unnumbered_draft(c, text.replace('PARIS CLIMATE AGREEMENT', 'SCHOOL BAND'), u, True))
 
+    def test_missouri_title_on_file_is_a_summary(self):
+        """LegiScan's Missouri title is the House's summary line, which no bill prints; three bills were refused (2026-12-23). The number, Assembly and session must match instead."""
+        c = {'state': 'MO', 'kind': 'HB', 'number': '2738', 'start': 2026, 'end': 2026, 'special': '', 'title': 'Restricts areas relating to mining operations', 'title2': ''}
+        text = 'SECOND REGULAR SESSION HOUSE BILL NO. 2738 103RD GENERAL ASSEMBLY INTRODUCED BY REPRESENTATIVE WOODS. AN ACT To repeal section 444.771, RSMo, and to enact in lieu thereof one new section. Be it enacted by the General Assembly.' + FILL
+        def go(t, c=c): return bt.check_identity(c, t.encode(), 'pdf', t, 'u', 'listed')
+        self.assertTrue(go(text))
+        for bad in (text.replace('103RD', '102ND'), text.replace('SECOND', 'FIRST'), text.replace('REGULAR', 'EXTRAORDINARY')):
+            with self.assertRaisesRegex(bt.Refusal, 'title words'): go(bad)
+        with self.assertRaisesRegex(bt.Refusal, 'front of the document'): go(text.replace('NO. 2738', 'NO. 2739'))
+        with self.assertRaisesRegex(bt.Refusal, 'title words'): go(text, {**c, 'special': '1'})
+
     def test_michigan_and_north_carolina_moved(self):
         """Michigan answers 404 on http and the page on https; North Carolina's old host sends you to ncleg.gov (60 and 8 bills refused, 2026-12-23)."""
         d = 'legislature.mi.gov/documents/2013-2014/billintroduced/House/htm/2013-HIB-4061.htm'

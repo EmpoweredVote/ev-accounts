@@ -445,6 +445,58 @@
       }
     },
     {
+      "id": "f0937e0f60ce31a729b632dd17e585fab5c42ac804e81fe6b8d7399b0be85b96",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0870&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-S-870-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-870-2019 (LegiScan sponsor list): Oil and gas exploration.",
+      "subjects": [
+        "bans state approval of oil and gas exploration, development or production in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:47:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-870-2019.introduced.txt",
+          "sha256": "e0bd804e8d6437439fec74a6ebcc65bbaf9772c55c50c3674d6b78e54ead830d"
+        }
+      }
+    },
+    {
+      "id": "8f01dc87098d7631b954b8b4cd071e0dc5a2b67132779d7dc60dda1aa68e33b8",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1150&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1150-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1150-2021 (LegiScan sponsor list): Petroleum and natural gas.",
+      "subjects": [
+        "Encourages domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:46:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-1150-2021.introduced.txt",
+          "sha256": "412262f8550cdcf53168b4bb6da5b49d59b49e03b55c3ff523a5ed5f92a660c5"
+        }
+      }
+    },
+    {
       "id": "80715a2564df9875adf6912b1da65db4a83963e09ee797c447843cc311cc79d2",
       "kind": "record",
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",

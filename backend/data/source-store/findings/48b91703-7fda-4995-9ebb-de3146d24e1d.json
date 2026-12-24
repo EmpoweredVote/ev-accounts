@@ -317,6 +317,35 @@
       }
     },
     {
+      "id": "9458bd512359f1972b1d9daf012909741dbfa696b583efd47e7ad71bc3e26ada",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/billsummary.aspx?bill=HB2381&year=2016&code=R",
+      "date": "2016-05-09",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-2381-2016",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2016-05-09: yea (tally 30–1); census gate: near-unanimous.",
+      "subjects": [
+        "Taxes unpermitted mining reserve land, including coal, based on its current use"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HB-2381-2016.enrolled.txt",
+          "sha256": "7bbdccbd08508e523d0b3d14b13204936eeeeba4778b1014b3f9256bbf2ae924"
+        }
+      }
+    },
+    {
       "id": "88d81159565ba3a93cc672b631413d6fd36ce886a646a63c8f0a48ef5464ac43",
       "kind": "record",
       "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2&year=2017&code=S2",

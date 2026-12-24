@@ -510,6 +510,32 @@
       }
     },
     {
+      "id": "f0937e0f60ce31a729b632dd17e585fab5c42ac804e81fe6b8d7399b0be85b96",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0870&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-S-870-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-870-2019 (LegiScan sponsor list): Oil and gas exploration.",
+      "subjects": [
+        "bans state approval of oil and gas exploration, development or production in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:47:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-870-2019.introduced.txt",
+          "sha256": "e0bd804e8d6437439fec74a6ebcc65bbaf9772c55c50c3674d6b78e54ead830d"
+        }
+      }
+    },
+    {
       "id": "b4b2edc91d29bd712e11ce542f57c221b2db71ea79f9440099c599ea363d24b1",
       "kind": "record",
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",

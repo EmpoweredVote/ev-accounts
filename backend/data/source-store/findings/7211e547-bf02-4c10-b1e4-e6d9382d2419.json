@@ -353,6 +353,62 @@
       }
     },
     {
+      "id": "4f7b7734d3c0b0991b6a232ad09aaf1bc1456b526b1a47a7a190dcd5009cfca6",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4956&session=119&summary=B",
+      "date": "2012-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4956-2011",
+      "act": "nay",
+      "motion": "House: Passage Of Joint Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SC House, House: Passage Of Joint Resolution, 2012-04-25: nay (tally 63–38); census gate: none.",
+      "subjects": [
+        "Asks the president to lift the 2010 ban on offshore drilling exploration",
+        "Asks federal agencies to speed up oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/SC-H-4956-2011.comm-sub.txt",
+          "sha256": "eac6992c8968c3fc27503d4a1523a35ed6469b647570341ed01f10c1b0a53379"
+        }
+      }
+    },
+    {
+      "id": "f0937e0f60ce31a729b632dd17e585fab5c42ac804e81fe6b8d7399b0be85b96",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0870&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-S-870-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-870-2019 (LegiScan sponsor list): Oil and gas exploration.",
+      "subjects": [
+        "bans state approval of oil and gas exploration, development or production in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:47:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-870-2019.introduced.txt",
+          "sha256": "e0bd804e8d6437439fec74a6ebcc65bbaf9772c55c50c3674d6b78e54ead830d"
+        }
+      }
+    },
+    {
       "id": "80715a2564df9875adf6912b1da65db4a83963e09ee797c447843cc311cc79d2",
       "kind": "record",
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",

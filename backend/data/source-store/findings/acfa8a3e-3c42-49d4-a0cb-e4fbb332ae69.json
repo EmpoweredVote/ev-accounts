@@ -493,6 +493,32 @@
       }
     },
     {
+      "id": "2ec785d79488419017dcf5685059030306251924d76561f1871ce8989b49011b",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5102&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-H-5102-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-5102-2021 (LegiScan sponsor list): Keystone Pipeline.",
+      "subjects": [
+        "urges Congress and the president to maximize domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:45:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-5102-2021.introduced.txt",
+          "sha256": "b0dbef19a0ed1486310ed94d1e4ab58debc8737c3adb01747ff2c658d9fd1011"
+        }
+      }
+    },
+    {
       "id": "cbde71f1d9e38775920b9f16b76ea416af8a68bbe3640bcb6b327103e73aabd1",
       "kind": "record",
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",

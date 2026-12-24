@@ -983,6 +983,85 @@
       }
     },
     {
+      "id": "1a1106bc3c5b22a8aa427c618a8387af9938c2045ddbc92cd53115e86c3d38f3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4956&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4956-2011",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4956-2011 (LegiScan sponsor list): Offshore drilling.",
+      "subjects": [
+        "Asks the president to lift the 2010 ban on offshore drilling exploration",
+        "Asks federal agencies to speed up oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/SC-H-4956-2011.comm-sub.txt",
+          "sha256": "eac6992c8968c3fc27503d4a1523a35ed6469b647570341ed01f10c1b0a53379"
+        }
+      }
+    },
+    {
+      "id": "2ec785d79488419017dcf5685059030306251924d76561f1871ce8989b49011b",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5102&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-H-5102-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-5102-2021 (LegiScan sponsor list): Keystone Pipeline.",
+      "subjects": [
+        "urges Congress and the president to maximize domestic oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:45:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-5102-2021.introduced.txt",
+          "sha256": "b0dbef19a0ed1486310ed94d1e4ab58debc8737c3adb01747ff2c658d9fd1011"
+        }
+      }
+    },
+    {
+      "id": "0725883b377afc14050a7abed409ab7653b29a49d0fdc11df2d70249d0d72476",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/cgi-bin/web_bh10.exe?bill1=3194&session=118",
+      "date": "2009",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3194-2009",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3194-2009 (LegiScan sponsor list): Define The Term Offshore Drilling, To Provide Portions Of Lease Or Royalty Payments Paid By Persons Permitted To Engage In Offshore Drilling In The Atlantic Ocean Within The Territorial Waters Of South Carolina And That Accrue To The Benefit Of This State Must Be Allocated And Expended In A Certain Manner..",
+      "subjects": [
+        "sets how the state spends offshore drilling lease and royalty money"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:48:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-3194-2009.introduced.txt",
+          "sha256": "47104a5af0351304f374e72351f7c155091687021bbe39ab21262bf869d5c8e8"
+        }
+      }
+    },
+    {
       "id": "cbde71f1d9e38775920b9f16b76ea416af8a68bbe3640bcb6b327103e73aabd1",
       "kind": "record",
       "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",
