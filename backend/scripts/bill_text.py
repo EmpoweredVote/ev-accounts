@@ -35,7 +35,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/6', 2.0   # /6: Michigan's added words were read as struck; /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/9', 2.0   # /9: Hawaii's hand-stamped numbers and lost page tops; /6: Michigan's added words were read as struck; /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -114,7 +114,7 @@ def live_url(u):
     if pa:
         q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(pa[1]).items()}
         if all(q.get(k, '').isalnum() for k in ('sessyr', 'sessind', 'billbody', 'billtyp', 'billnbr', 'pn')):
-            return f"https://www.palegis.us/legislation/bills/text/PDF/{q['sessyr']}/{q['sessind']}/{q['billbody']}{q['billtyp']}{int(q['billnbr']):04d}/PN{q['pn'].zfill(4)}"
+            return f"https://www.palegis.us/legislation/bills/text/{'HTM' if q.get('txttype', '').upper() == 'HTM' else 'PDF'}/{q['sessyr']}/{q['sessind']}/{q['billbody']}{q['billtyp']}{int(q['billnbr']):04d}/PN{q['pn'].zfill(4)}"
     m = re.fullmatch(r'https?://www\.revisor\.mn\.gov/bills/text\.php\?number=([A-Z]+)(\d+)&version=(\w+)&session=ls(\d+)&session_year=(\d+)&session_number=(\d+)&type=resolution&format=pdf', u)
     if m: return f'https://www.revisor.mn.gov/bills/{m[4]}/{m[5]}/{m[6]}/{m[1]}/{m[2]}/versions/{m[3]}/pdf/'   # the old address of a resolution answers 404 (2026-12-23)
     return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
@@ -179,6 +179,10 @@ def choose(b, cands, session=None, special=None, title=None):
     for x in [y for y in c if not y['texts']]:
         twin = next((y for y in c if y is not x and y['special'] == x['special'] and y['start'] <= x['end'] and x['start'] <= y['end']
                      and (y['texts'] or y['session'] == 'our store') and (ot.title_share(x['title'], y['title']) or 0) >= .9), None)
+        if twin: twin['bill_uuid'] = twin.get('bill_uuid') or x.get('bill_uuid'); c = [y for y in c if y is not x]
+    for x in [y for y in c if y['texts'] and not y.get('legiscan_id')]:   # Open States' list of the session LegiScan lists too (Wisconsin, Georgia: one year long)
+        twin = next((y for y in c if y is not x and y.get('legiscan_id') and y['texts'] and y['special'] == x['special'] and y['start'] <= x['end'] and x['start'] <= y['end']
+                     and max(ot.title_share(x['title'], y['title']) or 0, ot.title_share(y['title'], x['title']) or 0) >= .9), None)
         if twin: twin['bill_uuid'] = twin.get('bill_uuid') or x.get('bill_uuid'); c = [y for y in c if y is not x]
     # the same when both list a text (Georgia: LegiScan 2019-2020, Open States 2019-2019): same start, same title; the longer range stays
     for x in list(c):
@@ -418,11 +422,13 @@ def unnumbered_draft(c, f, url, listed):
     if c['state'] == 'ME' and c['kind'] in ('HP', 'SP') and listed:   # a joint resolution prints its draft number (131LR2652) and no paper number (2026-12-23)
         leg = (c['start'] - 2023) // 2 + 131
         return bool(re.search(rf"[?&]paper={c['kind']}0*{c['number']}&.*\bsnum={leg}(?!\d)", url or '')) and bool(re.search(rf'\b{leg}LR\d+', f)) and (ot.title_share(c['title'], f) or 0) >= 0.8
-    if c['state'] == 'HI' and listed:   # a scan: the number is stamped by hand and the text layer loses it (2026-12-23)
-        m = re.match(rf"(?i)https?://(?:data|www)\.capitol\.hawaii\.gov/sessions/session((?:19|20)\d\d)/bills/{c['kind']}0*{c['number']}_(?:[A-Z]+\d+_)*\.(?:pdf|htm)$", url or '')
-        if not m or not c['start'] <= int(m[1]) <= c['end'] or (ot.title_share(c['title'], f[:4000]) or 0) < 0.8: return False
-        if c['kind'] in ('HB', 'SB'): return bool(re.search(rf'(?i)LEGISLATURE,?\s+{m[1]}\b', f[:1500]))
-        return len(re.findall(r"[A-Za-z]{4,}", c['title'])) >= 6   # a resolution prints no year: a long title has to match
+    if c['state'] == 'HI' and listed:   # Hawaii stamps the number by hand and the page text loses it ("H B N _ _"); a number that reads clearly ("NO. 1488") and is another refuses it; a loose "O 11 so" is the stamp misread
+        m = re.match(rf"(?i)https?://(?:data|www)\.capitol\.hawaii\.gov/sessions/session((?:19|20)\d\d)/bills/{c['kind']}0*{c['number']}(?:_[A-Z0-9_]*)?\.(?:pdf|htm)$", url or '')
+        if not m or not c['start'] <= int(m[1]) <= c['end'] or 'HAWAII' not in f.upper()[:4000] or (ot.title_share(c['title'], f[:4000]) or 0) < 0.8: return False
+        head = f[:600]; other = re.search(r"\b[HS][\W_]{0,3}(?:C[\W_]{0,3})?[BR][\W_]{0,4}N[O0]\.[\s_]{0,3}([1-9]\d{0,3})(?!\d)", head)
+        year = re.search(r'(?i)LEGISLATURE,?\s+((?:19|20)\d\d)\b', f[:1500]); chamber = re.search(r'(HOUSE)\s*[O0]F\s*REP|THE\s*(SENATE)\b', head)   # either may be lost too: only a contradiction refuses
+        if other or (year and year[1] != m[1]) or (chamber and (chamber[1] or chamber[2])[0] != c['kind'][0]): return False
+        return c['kind'] in ('HB', 'SB') or len(re.findall(r"[A-Za-z]{4,}", c['title'])) >= 6   # a resolution prints no year: a long title has to match
     if c['state'] != 'KY' or not listed or not re.search(rf"/{c['start'] % 100:02d}RS/{c['kind']}0*{c['number']}/", url or '', re.I): return False
     return bool(re.search(rf"\b{c['start'] % 100:02d} RS BR \d+", f[:300])) and (ot.title_share(c['title'], f) or 0) >= 0.8
 
@@ -564,7 +570,15 @@ def remake(store, bid):
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
 
 
-AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?')   # one amendment, never the bill
+AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|capitol\.tn\.gov/.*/Amend/|capitol\.hawaii\.gov/.*_(?:PROPOSED|[HS]FA\d+)_?\.(?:pdf|htm)$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?')   # one amendment, never the bill
+
+
+HI_NAME = re.compile(r'(?i)capitol\.hawaii\.gov/.*/([HS])[A-Z]*\d+_?(?:([HSC])D(\d+)_?)?\.(?:pdf|htm)$')
+
+
+def hawaii_order(t):
+    """Hawaii lists every version as "Introduced" with no date: the file name says which it is. As filed, the first chamber's drafts, the other's, the conference's."""
+    m = HI_NAME.search(t['state_link']); return (0, 0) if not m[2] else (3 if m[2].upper() == 'C' else 1 if m[2].upper() == m[1].upper() else 2, int(m[3]))
 
 
 PA_PRINT = re.compile(r'palegis\.us/legislation/bills/text/.*/PN(\d+)$')
@@ -582,6 +596,11 @@ def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
     texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
     texts = by_print(texts)
+    if texts and all(HI_NAME.search(t['state_link']) for t in texts):
+        texts = [dict(t, type=f'{m[2].upper()}D{m[3]}') if (m := HI_NAME.search(t['state_link']))[2] else t for t in sorted(texts, key=hawaii_order)]
+        if (version or '').lower() == 'introduced':
+            if hawaii_order(texts[0]) != (0, 0): raise Stop('the text as filed is not listed, only later drafts; nothing recorded')
+            return texts[0]
     if not version:
         L = [t for t in texts if is_final(t.get('type'))] or texts
         return L[-1] if L else None
