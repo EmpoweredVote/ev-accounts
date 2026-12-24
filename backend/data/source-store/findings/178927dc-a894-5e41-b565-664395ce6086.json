@@ -1,6 +1,49 @@
 {
   "politician_id": "178927dc-a894-5e41-b565-664395ce6086",
-  "findings": [],
+  "findings": [
+    {
+      "id": "05d51496192de9f90c3a09553319aff42fc54fbfd4cad6caf712b32b3d1af47f",
+      "kind": "record",
+      "url": "https://www.giant.fm/fulton-county/news/local-news/m-c-commissioners-declare-county-as-a-second-amendment-sanctuary-county/",
+      "date": "2025-11-17",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for Marshall County's Second Amendment Sanctuary resolution, in which the county vows not to pass any law on owning, carrying, registering, storing or selling guns; it does not stop county staff from enforcing stat",
+      "local_record": true,
+      "note": "voted for Marshall County's Second Amendment Sanctuary resolution, in which the county vows not to pass any law on owning, carrying, registering, storing or selling guns; it does not stop county staff from enforcing state and federal gun laws (passed by all the commissioners) The page says: unanimously passed by the Marshall County Commissioners on Monday",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "37e590230528b1871281baf62c5d8ff1b8fcbf762147ec561abbd99c7eb49bea",
+      "kind": "own-words",
+      "url": "https://www.giant.fm/fulton-county/news/local-news/m-c-commissioners-declare-county-as-a-second-amendment-sanctuary-county/",
+      "date": "2025-11-17",
+      "date_precision": "day",
+      "passage": "What this does is basically reinforces the Constitution. What it does not do is allow anybody who has committed a felony or any crime, and it does not supersede when the court tells them they cannot have a weapon.",
+      "note": "Klotz, president of the commissioners, before the vote on the Second Amendment Sanctuary resolution",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +73,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Stan Klotz\" Marshall County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

@@ -1,6 +1,53 @@
 {
   "politician_id": "9689f31f-81d6-4a49-b151-164f7d0b2151",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f1f50416f1d8ed7a6ae8955ae815c8a204e103d99498a319af67807310213147",
+      "kind": "record",
+      "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/sZU6sHIGSdyWslBdoEAB",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Ma",
+      "local_record": true,
+      "note": "voted for Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Marion County, and takes effect only if state and federal law allow it (passed 18-5) The page says: 18 YEAS: Adamson, Barth, Boots, Brown, Evans-E, Evans-J, Graves, Gray, Jackson, Jones, Larrison, Lewis, Mascari, McCormick, Oliver, Osili, Potts, Robinson",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b9fd1d8b1bf489bf416ea004f2404fbbc05cf06b08c11f9820ba731c7717c348",
+      "kind": "own-words",
+      "url": "https://wrtv.com/news/public-safety/city-council-passes-two-gun-safety-proposals",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "passage": "You say this doesn’t mean anything, actually it does. We’re raising up an orange flag, a red flag to the statehouse to say look what happening here, instead of just giving away guns the way you’re doing it",
+      "note": "Mascari at the July 10, 2023 council meeting, on the city gun ordinance",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +78,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Frank Mascari\" Marion County Indiana guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }
