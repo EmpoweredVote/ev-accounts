@@ -1,6 +1,28 @@
 {
   "politician_id": "f4150e6d-2a65-44cc-b963-4f2d4667f598",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1bd134420381b967b1045742beb5713a72830c73a8f2ecbb02562d3ede16473f",
+      "kind": "own-words",
+      "url": "https://www.shootingnewsweekly.com/concealed-carry/durham-county-sheriff-doing-his-damnedest-to-make-sure-north-carolina-doesnt-become-the-30th-permitless-carry-state/",
+      "date": "2026-04-30",
+      "date_precision": "day",
+      "passage": "Permitless carry “makes our jobs more difficult – to put a gun in the hand of someone who’s not trained, who’s 18 years of age – so we have to approach every encounter as if there’s a weapon, because we just don’t know,” Birkhead said. “It increases the risk of someone being harmed in that encounter, whether it’s the officer, the deputy, or the citizen. That to me is unacceptable.”",
+      "note": "Quoted in a gun news site item on North Carolina Senate Bill 50 and permitless concealed carry",
+      "subjects": [
+        "permitless carry",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +52,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Clarence Birkhead\" Durham County North Carolina guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

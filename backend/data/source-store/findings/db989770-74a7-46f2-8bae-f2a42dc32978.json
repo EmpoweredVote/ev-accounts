@@ -1,6 +1,27 @@
 {
   "politician_id": "db989770-74a7-46f2-8bae-f2a42dc32978",
-  "findings": [],
+  "findings": [
+    {
+      "id": "83073528ce3b54a4393a356e20cc429838580655dc26049b711df93e1f2f5931",
+      "kind": "own-words",
+      "url": "https://www.wsbtv.com/news/local/atlanta/atlanta-city-councilwoman-says-metal-detectors-could-have-prevented-deadly-nightclub-shooting/SSRWBEHCXJHPFOIDHU2DMXUIBI/?outputType=amp",
+      "date": "2024-05-16",
+      "date_precision": "day",
+      "passage": "No one should’ve been able to enter that establishment with a gun unless they were law enforcement.",
+      "note": "To WSB-TV after a Buckhead nightclub shooting, calling for metal detectors in clubs",
+      "subjects": [
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +51,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andrea Boone\" Atlanta Georgia guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "95b20ca9-330d-4c67-9497-53d9becc13c1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dc839c9457a2c6025c421b0920ca06e624fafa70ded37381f18b6aae26ea1d7d",
+      "kind": "own-words",
+      "url": "https://www.weku.org/lexington-richmond/2023-04-11/lexington-mayor-says-local-authority-over-guns-worth-discussing",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "passage": "“I think there could be an argument for that, but what that would result in is different laws all over the state, which sometimes could be problematic, if there’s not something that applies to everyone,” said Gorton.",
+      "note": "Answer to a question on letting local governments set their own gun laws, after the Louisville shooting",
+      "subjects": [
+        "local gun laws",
+        "preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +52,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Linda Gorton\" Lexington-Fayette Urban County Government Kentucky guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

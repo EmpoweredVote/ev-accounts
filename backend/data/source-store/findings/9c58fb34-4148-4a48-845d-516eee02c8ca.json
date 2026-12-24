@@ -1,6 +1,47 @@
 {
   "politician_id": "9c58fb34-4148-4a48-845d-516eee02c8ca",
-  "findings": [],
+  "findings": [
+    {
+      "id": "658566740eecde39be93d8fd9f1b114a5f8ef7269e02caac4f1e6e350a476c48",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=73756",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "passage": "The Bipartisan Safer Communities Act was an important step to protecting our communities, and I thank Senator Padilla for his continued advocacy at the federal level for common-sense gun safety reforms that will keep our communities safe.",
+      "note": "Senator's press release naming him State of the Union guest, on federal gun safety law",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "945c2181524b77c4fc660e9644aea06f4242e5b35fb94c750fa09744b4e2e681",
+      "kind": "own-words",
+      "url": "https://www.padilla.senate.gov/?p=73756",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "passage": "It is urgent that we take federal action to ensure that no other community in America has to mourn lives lost to senseless gun violence",
+      "note": "Same release, after the Monterey Park mass shooting, calling for federal action",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +71,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Henry Lo\" Monterey Park California guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,68 @@
 {
   "politician_id": "79bc8a97-cf30-4dcb-88df-474b6cfe4706",
-  "findings": [],
+  "findings": [
+    {
+      "id": "59e814915ae7aaa12e3a3736ebf74d7fb140809f6802c132df8da1fae1851815",
+      "kind": "own-words",
+      "url": "https://communityreporter.org/?p=4996",
+      "date": "2023-01-02",
+      "date_precision": "day",
+      "passage": "If we can make sure all St. Paul residents safely store their guns, in their homes and cars, we can prevent these kinds of tragedies here. I’m committed to finding a way for the city to take action on this issue. I’m grateful to be working with Moms Demand Action, a group of organized, energized and knowledgeable advocates, in looking for solutions in St. Paul. While gun-related legislation is generally the prerogative of the state, meaning cities are preempted from enacting more stringent laws, we are exploring what actions are available for us at the local level, especially when it comes to safe storage. Legislation is just one approach to this issue.",
+      "note": "Own column in the Community Reporter on safe gun storage and city action",
+      "subjects": [
+        "safe storage",
+        "preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94aab7df516872b4587a435c4c23e462287eedf0a8959674bbf5457c7f43ddf6",
+      "kind": "own-words",
+      "url": "https://communityreporter.org/?p=4996",
+      "date": "2023-01-02",
+      "date_precision": "day",
+      "passage": "We can change these heart-wrenching statistics. One way is to make sure guns are stored safely. Safe gun storage means unloading firearms by removing all ammunition, securing firearms with a locking device such as a jacket lock, or in a locked location, like a safe or lockbox, and storing ammunition separately from the firearm in a secure location.",
+      "note": "Own column on children's firearm deaths and safe storage",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9104f93d4417ac71eae1f4b001f57a96cdd486ac9ebcbe323ce0fb53267175eb",
+      "kind": "own-words",
+      "url": "https://communityreporter.org/?p=4996",
+      "date": "2023-01-02",
+      "date_precision": "day",
+      "passage": "As a mom, a neighbor, a former teacher and a public official, I’m horrified by this situation and I’m committed to doing all I can to change it.",
+      "note": "Own column on child firearm deaths",
+      "subjects": [
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +93,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rebecca Noecker\" Saint Paul Minnesota guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

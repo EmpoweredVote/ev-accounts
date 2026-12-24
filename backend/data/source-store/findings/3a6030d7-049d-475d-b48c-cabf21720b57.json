@@ -1,6 +1,92 @@
 {
   "politician_id": "3a6030d7-049d-475d-b48c-cabf21720b57",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d90433cc9e8ed4582dd51a0ee0bc8e0393b107272bf3a3b8c3ea4032754ecc84",
+      "kind": "own-words",
+      "url": "https://www.wtxl.com/downtown-tallahassee/leon-county-directs-hired-lobbyists-to-push-for-gun-reform-laws-during-next-legislative-session",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Well, I can say right here in the microphone, I support common-sense gun safety reform. Making it a legislative priority, I think, is counterproductive to our ability to actually receive appropriations, to actually get traction on the other issues that we find important. It’s just antagonistic of a legislature and a capitol that we know aren’t going to receive this issue in any way, shape, or form,",
+      "note": "County workshop remarks on making gun reform a county lobbying priority",
+      "subjects": [
+        "gun laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ce84901b5f6323973c2214baf2116a1ae36ca15072696c216ecf595b094269f3",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/tomknighton/2025/10/30/leon-county-commissioners-want-florida-to-pass-gun-control-n1230434",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "passage": "We are completely and utterly preempted from doing anything about this issue. I think we can all stand up here to her blue in the face and say, we support common sense gun safety laws, but we just heard our lobbying team tell us, to, quote, try and find alignment on issues where we can find success,",
+      "note": "County commission remarks on state preemption and gun safety laws as a lobbying priority",
+      "subjects": [
+        "gun laws in general",
+        "preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc129ab2b717382bb7f8959535d66afac40c685d9848c76121bde5d6cbcf9c9c",
+      "kind": "own-words",
+      "url": "https://tallahasseereports.com/?p=241667",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "passage": "We don’t have any ability to affect any meaningful change in this arena…we take actions like this and then the state just preempts us…",
+      "note": "County commission remarks on gun reform priorities and state preemption",
+      "subjects": [
+        "preemption"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "65e31f73680654c53f0ed9abb155db8bb9b569fe3a0a7241c861ad6a73b3d88d",
+      "kind": "record",
+      "url": "https://tallahasseereports.com/?p=241667",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against adding background checks, secure storage, red-flag orders and lost-gun reporting to county legislative priorities",
+      "local_record": true,
+      "note": "voted against adding background checks, secure storage, red-flag orders and lost-gun reporting to county legislative priorities The page says: The commonsense gun policies were passed 5-2, with Commissioner Welch and Caban in opposition.",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +117,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brian Welch\" Leon County Florida guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

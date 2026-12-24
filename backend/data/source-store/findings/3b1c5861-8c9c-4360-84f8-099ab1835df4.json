@@ -1,6 +1,27 @@
 {
   "politician_id": "3b1c5861-8c9c-4360-84f8-099ab1835df4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b25f12c324813958d7e6159a1afa351e436a7760ee16ba972ae657d7c4517e35",
+      "kind": "own-words",
+      "url": "https://madison.citycast.fm/local-civics/meet-the-2025-madison-city-council-candidates-derek-field",
+      "date": "2025-03-16",
+      "date_precision": "day",
+      "passage": "Further, I'm recognized by Moms Demand Action as a Gun Sense candidate this spring because I support common-sense restrictions on the availability of firearms.",
+      "note": "Candidate questionnaire (2025 race): supports restrictions on availability of firearms",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +52,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Derek Field\" Madison Wisconsin guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }
