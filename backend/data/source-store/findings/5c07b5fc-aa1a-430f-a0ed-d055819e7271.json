@@ -46,6 +46,26 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "63de00879f1601def54309eeb674223d9fb8fdf79a3b24c6b628aba956577183",
+      "kind": "own-words",
+      "url": "https://lgtobin.substack.com/p/sen-tobins-statement-on-the-indictment?utm_source=substack&utm_medium=email",
+      "date": "2023-08-01",
+      "date_precision": "day",
+      "passage": "Former President Donald Trump was indicted today for attempting to prevent the peaceful transfer of power following the 2020 Presidential election.",
+      "note": "Own statement on the day Donald Trump was charged over the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.261Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -148,6 +168,19 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://lgtobin.substack.com/p/sen-tobins-statement-on-the-indictment?utm_source=substack&utm_medium=email"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.261Z",
+      "by": "stage5-step25"
     }
   ]
 }

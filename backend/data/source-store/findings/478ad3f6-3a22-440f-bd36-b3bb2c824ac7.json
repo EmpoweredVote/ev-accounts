@@ -25,6 +25,26 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b2329a0b63e62cd4878a50b6777de0159fad6ee823cdc6aa69ed8e33d6c57fc3",
+      "kind": "own-words",
+      "url": "https://www.krbd.org/2022/06/06/two-candidates-challenge-rep-dan-ortiz-for-southern-panhandle-state-house-seat/",
+      "date": "2022-06-06",
+      "date_precision": "day",
+      "passage": "Bynum said he believes that there were “anomalies” brought about by pandemic-related rule changes, like the Alaska Supreme Court’s decision to suspend the requirement that a witness sign an absentee ballot. He says those changes created uncertainty in the results of the presidential election, but he stops short of questioning the ultimate result. “I don’t think that the presidential election was stolen — I mean, that would require a vast conspiracy beyond, I think, what’s capable. I do believe, however, though, that the systems that we have had in place historically were changed, you know, and they changed rapidly,",
+      "note": "Own words to a radio station while running for the state House. The sentences outside quotation marks are the reporter's account; the words inside them are the person's own.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.261Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -137,6 +157,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.krbd.org/2022/06/06/two-candidates-challenge-rep-dan-ortiz-for-southern-panhandle-state-house-seat/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.261Z",
+      "by": "stage5-step25"
     }
   ]
 }

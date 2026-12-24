@@ -1080,6 +1080,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f83ce123914d9fa8c26ad1ca060f0fd22e20c6d09e02fd83f8d27c6ffa715f6b",
+      "kind": "record",
+      "url": "https://aacounty.org/sites/default/files/2023-04/res-5-21-final.pdf",
+      "date": "2021-02-01",
+      "date_precision": "day",
+      "passage": "confidence in the certified results of the November 2020 election, which he lost",
+      "act": "sponsor",
+      "motion": "Anne Arundel County Resolution 5-21 (2021): condemns the January 6 attack",
+      "note": "Resolution of the Anne Arundel County Council, printed in full; \"Mr. Pruski\" is one of the four council members who introduced it. \"He\" is Donald Trump. This line was in the text as introduced.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.260Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1163,6 +1185,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://aacounty.org/sites/default/files/2023-04/res-5-21-final.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.260Z",
+      "by": "stage5-step25"
     }
   ]
 }
