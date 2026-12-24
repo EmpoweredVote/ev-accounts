@@ -114,6 +114,10 @@ Every instrument, person source and portal records who fetched it (`fetched_by`)
 never recorded one) and, for a saved copy, its path and SHA-256.
 A hand-saved source keeps the existing rule: the source and method on its first line, with the runner's OK.
 
+🔴 **An address is only an address.** Write a finding's `url` with no space in it (`%20` for a space) and no remark after
+it; a remark such as "403 via curl" goes in the note. The summary writer refuses the rest, and `source-store -- validate`
+now reports it. An instrument's `urls` may hold older remarks: take the plain address from it, never the whole line.
+
 ## Large copies stay out of the repo
 
 PDFs, page captures and OCR output are **not** committed. Text extraction drops strike-through: when a saved PDF
