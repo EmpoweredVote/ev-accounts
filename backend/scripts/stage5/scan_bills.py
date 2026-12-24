@@ -81,6 +81,20 @@ TOPICS["homelessness-response"] = (re.compile(r"\b(homeless(ness)?|unhoused|unsh
     re.compile(r"(animal|pet|dog|cat|wildlife) shelters?|tax shelters?|shelter animals?|(state|public) parks? camping|campgrounds?|bus shelters?|"
                  r"(storm|tornado|hurricane) shelters?|shelter.in.place|domestic violence shelters?|(military|student|farm ?worker) housing", re.I),
     r"homeless|unhoused|unsheltered|supportive housing|transitional housing|housing first")
+# abortion (2026-12-23): the ladder asks how late the law allows abortion, so a ban or a limit is what places people. Titles often name only
+# the unborn child, a heartbeat, viability or "reproductive freedom", so those words are kept. Pills, clinics, funding and consent rules place
+# nobody but are kept: a person's explanation names them. Bare "pregnancy", "health care" and "life" bring in too many other bills and are
+# left out. Checked on the bills read in full for this topic; the counts are in the pull request.
+TOPICS["abortion"] = (re.compile(r"\b(abortions?|abortifacients?|abort(ed|ing)?|unborn|pre.?born|born.alive|fetal heartbeats?|heartbeat|cardiac activity|"
+                 r"mifepristone|misoprostol|planned parenthood|viability|"
+                 r"(terminat\w+|interrupt\w+|end(ing)?) (of )?(a |the |her )?(human )?pregnanc(y|ies)|pregnancy (termination|resource|help|(crisis|care) cent)\w*|crisis pregnancy|"
+                 r"(fetal|foetal|fetus|embryonic|prenatal|preborn) (pain|personhood|homicide|remains|tissue|life|protection|rights?|development|anomal(y|ies))|fetus(es)?|dismemberment|"
+                 r"personhood|(human )?life (begins )?at conception|(moment of|from) conception|"
+                 r"reproductive (health ?care|health|freedoms?|rights?|autonomy|choices?|decisions?|liberty|services?|justice|care|privacy)|"
+                 r"right to life|pro.?life|sanctity of (human )?life|partial.birth|roe v|dobbs|hyde amendment)\b", re.I),
+    re.compile(r"(economic|financial|fiscal|commercial|project|long.term) viability|heartbeat (of|detector)|abort(ed|ing)? (a |the )?(launch|landing|takeoff|call)|"
+                 r"(livestock|cattle|bovine|animal|plant|crop)\b.{0,40}(abort|fetal)|fetal alcohol|corporat\w+ personhood|animal personhood", re.I),
+    r"abortion|unborn|reproductive|planned parenthood|mifepristone|heartbeat bill|fetal heartbeat")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)
