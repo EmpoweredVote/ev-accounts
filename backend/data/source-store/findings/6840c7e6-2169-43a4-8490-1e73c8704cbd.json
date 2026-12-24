@@ -2753,6 +2753,36 @@
           "sha256": "0037ec8cda3b89f0cc75df5764804bb66863da246d292137696fad57725cc8b4"
         }
       }
+    },
+    {
+      "id": "4a518d45ea542ed84b6a6549dd0a0237ee7366278658296eded2dc2ac9256c32",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2015&sind=0&body=S&type=B&bn=279",
+      "date": "2016-06-15",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-279-2015",
+      "act": "yea",
+      "motion": "Senate Floor: SB 279 PN 1903, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 279 PN 1903, CONCUR IN HOUSE AMENDMENTS, 2016-06-15: yea (tally 37–12); census gate: none.",
+      "subjects": [
+        "cancels the 2016 well-site standards for conventional oil and gas wells",
+        "council must plan to increase Pennsylvania grade crude oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:57:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-279-2015.amended.txt",
+          "sha256": "fe9b72c1fc1b3c0e2392af0280c54bba630247004403147239652587523d3300"
+        }
+      }
     }
   ],
   "searches": [

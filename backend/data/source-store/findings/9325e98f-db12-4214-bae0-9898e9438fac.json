@@ -3045,6 +3045,58 @@
           "sha256": "832116ddc13ba8cf57fac2c730d06c52ba331aecfb7fb28daa99a7d4de0c557e"
         }
       }
+    },
+    {
+      "id": "20deb0839ce5c8b13f808443d03888b9d7cee4c11e27b89289b6bf93c5e37139",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/462",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-S-462-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, stored sponsor list",
+      "note": "co sponsor of FL-S-462-2018 (stored sponsor list): Advanced Well Stimulation Treatment.",
+      "subjects": [
+        "Bans fracking and similar advanced well stimulation treatments statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:00:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-462-2018.introduced.txt",
+          "sha256": "5eb1b6b3dd18245812a5b827b3573c24254b59975e9e46f33b77a6e3b9289228"
+        }
+      }
+    },
+    {
+      "id": "bad3021a474da26cbcd77759b65726895a97bed063a15c871b176c7b1ccd369c",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/550",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-S-550-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, stored sponsor list",
+      "note": "co sponsor of FL-S-550-2018 (stored sponsor list): Gulf of Mexico Range Complex.",
+      "subjects": [
+        "Supports indefinitely extending the federal ban on oil and gas leasing in the eastern Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-550-2018.introduced.txt",
+          "sha256": "5db1e845e9a03dcf26c23363d1d0109daa9527b8d37ff0cf663864060a912ffe"
+        }
+      }
     }
   ],
   "searches": [
