@@ -366,6 +366,35 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6900c09fabd668385b5c86e974bfae22905312177f214a833fff2e911c748aaf",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb251.html",
+      "date": "2020-04-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-251-2020",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 375",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 375, 2020-04-15: nay (tally 70–19); census gate: none.",
+      "subjects": [
+        "takes excavations made from a refuse fill out of the open-pit coal mine definition"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-23T23:30:53.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-SB-251-2020.introduced.txt",
+          "sha256": "7418514af6e3ef6a9ee356de13ca9c4d87021df738444e282fcebb0f0e8b988d"
+        }
+      }
     }
   ],
   "searches": [

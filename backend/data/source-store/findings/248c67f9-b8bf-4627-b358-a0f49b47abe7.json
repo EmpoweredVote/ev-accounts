@@ -1938,6 +1938,96 @@
           "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
         }
       }
+    },
+    {
+      "id": "74526b738bc96fbe0a25130c1fbf47c43e4549d0d80b99270194fb64f4f5365a",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-21",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Second Reading, 2014-05-21: nay (tally 33–13); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "d8ce900623e084bd7a5182d8365b13a9768ce6d40c493bfacd6e6b9e4ed6c362",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Third Reading, 2014-05-22: nay (tally 35–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "b5eb3c0c085f2f8fdd2ae08263b8fd9e1b77c20a8f93ffe48153b804b2977446",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2014-05-29: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
     }
   ],
   "searches": [

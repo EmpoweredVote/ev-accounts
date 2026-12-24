@@ -860,6 +860,124 @@
           "sha256": "dc9456cccc4b33389442ffb18fab7011247f8079215fc53547276d98a7dddde8"
         }
       }
+    },
+    {
+      "id": "850a3a711f2ce5aedeee2a2cc2e3339d5484a656f16345a7dac7ddbd9595d580",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SB704",
+      "date": "2023-09-11",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-704-2023",
+      "act": "nay",
+      "motion": "SB 704 Min Senate Third Reading By Pellerin",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, SB 704 Min Senate Third Reading By Pellerin, 2023-09-11: nay (tally 68–5); census gate: near-unanimous.",
+      "subjects": [
+        "ends special coastal permit treatment for new or expanded oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SB-704-2023.chaptered.txt",
+          "sha256": "1649390fc5cc8b6467ddcd0d03fe36695027d892062c8077bce8b6fdbcbd0d65"
+        }
+      }
+    },
+    {
+      "id": "182a304e7dca3d484cf11aaa4bafc29dd8e63c4c4e68dac1750b8d70f9bf50f8",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB218",
+      "date": "2023-03-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-218-2023",
+      "act": "nay",
+      "motion": "AB 218 Budget Assembly Third Reading By TING",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 218 Budget Assembly Third Reading By TING, 2023-03-23: nay (tally 60–14); census gate: none.",
+      "subjects": [
+        "delays health, safety and environmental requirements for wells and facilities near homes until July 2026",
+        "allows a temporary extra charge on oil and gas production to fund regulation"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:21.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-218-2023.chaptered.txt",
+          "sha256": "2f2443cc34eb1a65f61a8392acdf32e68ea173588e8f12f7879e81da3194863b"
+        }
+      }
+    },
+    {
+      "id": "341dc09e4fdaabad2273d27a7cb7eec4e6626aafc5f64911a06baa9d307bb5e8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "AB 1472 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 1472 LIMÓN Assembly Third Reading, 2017-05-15: yea (tally 74–4); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "8dbfe070c168410dd1554129e4239d935243bbf96bfbe2ee1c836cd1ba923dd1",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SJR2",
+      "date": "2023-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SJR-2-2023",
+      "act": "nay",
+      "motion": "SJR 2 Gonzalez Senate Third Reading By Kalra",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, SJR 2 Gonzalez Senate Third Reading By Kalra, 2023-09-01: nay (tally 50–14); census gate: none.",
+      "subjects": [
+        "affirms the need for a plan to phase out existing fossil fuel production",
+        "agrees that expansion of coal, oil and gas production must end"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:28.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-SJR-2-2023.chaptered.txt",
+          "sha256": "bdfe88e6fece30bdbfbc2773654afe360c4a2b07570ff7de062adf3d56b77650"
+        }
+      }
     }
   ],
   "searches": [

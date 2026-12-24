@@ -145,6 +145,14 @@ sessions load sitting members only, ADR 0010), members whose Open States vote ha
 with no LegiScan link in a LegiScan session. Those keep their hand finding. WA gun-policy, 2026-12-05: 117 roll calls
 paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, all of those three kinds).
 
+**Earlier offices (2026-12-24, fossil-fuels step 21).** The pre-fill matches a vote only to the people of its own unit, so
+a member of Congress who sat in a state legislature has none of those votes on file. After each state's bills are in the
+store, and before federal is coded or coded again, run `earlier_offices.py --topic <key> --stage5 <stage5> --homes <tsv>`
+(tools README). Exit 1 = acts are missing: file them, then code those people. The other way round, look up the federal
+votes of every state official with a `bioguide` id in `essentials.legislative_politician_id_map`, and read the stored
+sponsor lists of the federal bills for their names. `essentials.legislative_*` alone is not enough: it holds few former
+members (fossil-fuels: 152 acts from the database, 112 more from our own bill files).
+
 ### 3. Search, one unit at a time
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic

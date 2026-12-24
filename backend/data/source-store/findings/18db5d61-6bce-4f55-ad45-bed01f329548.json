@@ -1684,6 +1684,64 @@
           "sha256": "92b1f44012b3d3bcd15d39a86c9883df8d621c8d4be6e117e51a8babeee459be"
         }
       }
+    },
+    {
+      "id": "341dc09e4fdaabad2273d27a7cb7eec4e6626aafc5f64911a06baa9d307bb5e8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1472",
+      "date": "2017-05-15",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1472-2017",
+      "act": "yea",
+      "motion": "AB 1472 LIMÓN Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "CA House, AB 1472 LIMÓN Assembly Third Reading, 2017-05-15: yea (tally 74–4); census gate: near-unanimous.",
+      "subjects": [
+        "lets the commission weigh a new leaseholder's fitness before approving a lease transfer"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:46:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-1472-2017.enrolled.txt",
+          "sha256": "dab499d6a24dce94b8bd0180840dd700d194060369a97e513f6ee339e3ec2461"
+        }
+      }
+    },
+    {
+      "id": "ce5848b7cccd880dbed650b8b59404c5d28a0fbc5d214a40d985f852d74f84a2",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_356&sess=1516&house=A",
+      "date": "2015-06-04",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-356-2015",
+      "act": "nay",
+      "motion": "AB 356 WILLIAMS Assembly Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CA House, AB 356 WILLIAMS Assembly Third Reading, 2015-06-04: nay (tally 28–33); census gate: none.",
+      "subjects": [
+        "Lets the state require monitoring for leaks at underground tanks and at disposal and injection wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "name in the stored roll call or sponsor list, an earlier office (given name, surname and home state match; fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-24T05:45:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/CA-AB-356-2015.amended-assembly.txt",
+          "sha256": "f9138583af8f703438cac9b6e374b8a1dd22dc53eb31c2b6820e8399c0da147f"
+        }
+      }
     }
   ],
   "searches": [
