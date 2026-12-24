@@ -3113,6 +3113,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b5a6fa9583226227d57ce8b06597b1b791dbff8d126f818eca7ff4361e5d0007",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/7061",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-HR-7061-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-15",
+      "note": "co sponsor of US-HR-7061-2022 (cosponsor 2022-03-15): HR 7061 (117th Congress): Big Oil Windfall Profits Tax Act.",
+      "subjects": [
+        "Puts a per-barrel windfall profits tax on large crude oil producers and importers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-7061-2022.introduced.txt",
+          "sha256": "65a441a2ad0da1d4cc62790fd582a95a791fa0468dda439ac1abbe4c9aa4f771"
+        }
+      }
     }
   ],
   "searches": [

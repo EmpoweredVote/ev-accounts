@@ -1664,6 +1664,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c6a3e58a84fe595ad8579ce669ab30b971e5f9f57a521be9c5d5caba450fe4a3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/224",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-224-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2025-01-23",
+      "note": "prime sponsor of US-S-224-2025 (introduced 2025-01-23): S 224 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-224-2025.introduced.txt",
+          "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
+        }
+      }
     }
   ],
   "searches": [

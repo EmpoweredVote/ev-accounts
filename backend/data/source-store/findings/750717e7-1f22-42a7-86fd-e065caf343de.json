@@ -1459,6 +1459,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4564ce627eada4cd99ee6c5e6967b7789af692789aaebf93791e4b8fb80a5f2b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/2720",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-S-2720-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced 2018-04-19",
+      "note": "prime sponsor of US-S-2720-2018 (introduced 2018-04-19): S 2720 (115th Congress): Clean Coasts Act.",
+      "subjects": [
+        "Writes offshore well control and Arctic drilling safety rules into law"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-22T19:34:03.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-S-2720-2018.introduced.txt",
+          "sha256": "5cc9210c8f4545012e85457912d05bcf61a0bffd8b8dce6c2ec5bde466213b45"
+        }
+      }
     }
   ],
   "searches": [

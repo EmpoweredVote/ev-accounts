@@ -914,6 +914,75 @@
           "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
         }
       }
+    },
+    {
+      "id": "0852be9aa3640d02a8e8ca40de3ec48ccd263cdf8f880e9bdf65b4fa76b0dd92",
+      "kind": "record",
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB591",
+      "date": "2023-05-10",
+      "date_precision": "day",
+      "instrument_id": "TX-HB-591-2023",
+      "act": "yea",
+      "motion": "Read 3rd time",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "TX Senate, Read 3rd time, 2023-05-10: yea (tally 26–4); census gate: none.",
+      "subjects": [
+        "Exempts gas used near the well, which would otherwise be vented or flared, from the severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:05:05.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/TX-HB-591-2023.enrolled.txt",
+          "sha256": "24f3c5d7814aeed8a4254e1bd1264d9401d01fa5a83129139c7ffb8317482c82"
+        }
+      }
+    },
+    {
+      "id": "f40df23115fc0c39b6342bd3c62ae062cf22f6ed1a2c0dc74b58f13bfb352909",
+      "kind": "own-words",
+      "url": "https://www.tpr.org/border-immigration/2023-10-11/texas-senate-committee-moves-quickly-to-advance-immigration-and-border-legislation",
+      "date": "2023-10-11",
+      "date_precision": "day",
+      "passage": "With that criminal charge, their chances of seeking asylum later on are going to be significantly reduced if not impossible",
+      "note": "As state senator, against a state bill that makes illegal entry a crime.",
+      "subjects": [
+        "asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c570b089aa0fd0f23964ab8dce86b6cc3c93735f2289836fdab9239be52225a0",
+      "kind": "own-words",
+      "url": "https://www.tpr.org/border-immigration/2023-10-11/texas-senate-committee-moves-quickly-to-advance-immigration-and-border-legislation",
+      "date": "2023-10-11",
+      "date_precision": "day",
+      "passage": "The process of charging someone through Operation Lone Star is faster than asylum",
+      "note": "Same hearing.",
+      "subjects": [
+        "asylum claims"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

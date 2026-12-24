@@ -1,0 +1,43 @@
+{
+  "id": "US-HR-4219-2021",
+  "scope": "federal",
+  "title": "HR 4219 (117th Congress): To amend the Mineral Leasing Act to adjust the royalty rates for leases for coal mining and oil and gas extraction on Federal land, and for other purposes",
+  "urls": [
+    "https://www.congress.gov/bill/117th-congress/house-bill/4219",
+    "https://www.govinfo.gov/bulkdata/BILLS/117/1/hr/BILLS-117hr4219ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "117 HR 4219 IH: To amend the Mineral Leasing Act to adjust the royalty rates for leases for coal mining and oil and gas extraction on Federal land, and for other purposes. U.S. House of Representatives 2021-06-29 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I 117th CONGRESS 1st Session H. R. 4219 IN THE HOUSE OF REPRESENTATIVES June 29, 2021 Ms. Cheney introduced the following bill; which was referred to the Committee on Natural Resources A BILL To amend the Mineral Leasing Act to adjust the royalty rates for leases for coal mining and oil and gas extraction on Federal land, and for other purposes. 1. Adjustments to royalty rates from mineral leasing (a) Coal leasing rates Section 7(a) of the Mineral Leasing Act (30 U.S.C. 207(a)) is amended—(1) by striking less than 121/2 per centum and inserting more than 12.5 percent; and(2) by striking , except the Secretary may determine a lesser amount in the case of coal recovered by underground mining operations.(b) Oil and gas leasing rates Section 17(b)(1)(A) of the Mineral Leasing Act (30 U.S.C. 226(b)(1)(A)) is amended—(1) by striking not less than; and(2) by inserting except in a case in which a different rate is established pursuant to section 31 after sold from the lease.",
+  "sponsors": [
+    {
+      "name": "Liz Cheney",
+      "role": "prime",
+      "version": "introduced 2021-06-29"
+    },
+    {
+      "name": "Dan Newhouse",
+      "politician_id": "85e712ff-8b13-4a29-8c94-cb4394650d73",
+      "role": "co",
+      "version": "cosponsor 2021-07-02"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+    "fetched_at": "2026-12-24T14:57:59.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-4219-2021.introduced.txt",
+      "sha256": "d71a491d42d1e23414dd2856d94f92883c9eb208adf15ba0617d25939768149b"
+    }
+  }
+}

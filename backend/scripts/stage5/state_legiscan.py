@@ -265,8 +265,9 @@ def _text_line(bill_file, cited, full_name, pick=None):
     while len(toks) > 1 and toks[-1].lower() in ('jr', 'sr', 'ii', 'iii', 'iv', 'v'): toks.pop()
     sur = toks[-1] if toks else ''
     import unicodedata
-    fold = lambda s: ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c))
+    fold = lambda s: ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c)).replace('\u2019', "'")
     # Nevada prints names in capitals without accents ("DONATE" for Doñate): compare with accents dropped.
+    # It prints a curly apostrophe ("D’SILVA"): compare with a straight one.
     if not sur or not re.search(r'\b' + re.escape(fold(sur)) + r'\b', fold(by), re.I): return tl, None, f'{sur} is not printed in the sponsor line of {tl}'
     words = t[m.start():].split(' ')
     n = max(len(t[m.start():end].split(' ')) + 8, 25)
@@ -445,6 +446,12 @@ else:
                 early = [h for h in hits.get(kid(k), {}).get('hits', []) if h['date'] == eve]
                 if len(early) == 1 and words(early[0].get('desc')) and words(early[0].get('desc')) == words(f.get('motion')):
                     hs = early; late.add(f"{kid(k)}: stored one day late; the roll call is {eve}")
+            if not hs and ST == 'MD' and re.search(r'\bthird reading\b', f.get('motion') or '', re.I):
+                # Maryland's vote sheets print a legislative date (the finding's) and a calendar date (the dataset's), days
+                # or weeks later (md-01: SB 169, 2026, Mar 17 and Apr 2). One third reading of this bill, chamber and tally.
+                far = (datetime.date.fromisoformat(k['date']) + datetime.timedelta(days=45)).isoformat()
+                cal = [h for h in hits.get(kid(k), {}).get('hits', []) if k['date'] < h['date'] <= far and re.search(r'\bthird reading\b', h.get('desc') or '', re.I)]
+                if len(cal) == 1: hs = cal; late.add(f"{kid(k)}: stored on its legislative date; the calendar date is {cal[0]['date']}")
             # A special session reuses the regular session's bill numbers: keep only the hits from the matching
             # session (LegiScan's special-session bill URL ends /X<n>; a regular one ends with the year).
             # An Open States hit has no LegiScan URL; it says itself whether its session is a special one.
