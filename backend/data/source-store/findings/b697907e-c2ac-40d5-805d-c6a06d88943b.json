@@ -1511,31 +1511,6 @@
       }
     },
     {
-      "id": "b13b51189c48e94e31311394d6cdffc9530ff936855809dce537b507681e614e",
-      "kind": "record",
-      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
-      "date": "2018-05-10",
-      "date_precision": "day",
-      "instrument_id": "MN-SF-2849-2017",
-      "act": "nay",
-      "motion": "S.F. NO. 2849",
-      "gate_by_topic": {
-        "abortion": "none"
-      },
-      "note": "MN House, S.F. NO. 2849, 2018-05-10: nay (tally 48–79); census gate: none.",
-      "subjects": [
-        "ultrasound viewing offer before abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
-        "fetched_at": "2026-12-24T04:03:26.000Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "b28ce276ba49aa1ed11b7b87c222b2b66cfc7cdc795d60127deb99e612bf8f0c",
       "kind": "record",
       "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0271&ssn=0&y=2019",
@@ -1651,6 +1626,31 @@
       "note": "co sponsor of MN-HF-809-2017 (Open States sponsor list): Abortion funding from state-sponsored health programs limited..",
       "subjects": [
         "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e5528cbf4a7a76cdeefb5b1eff10c20022db88b0a60079c4a3b3e5401513961e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Passage, 2018-05-10: yea (tally 79–48); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
       ],
       "topic_keys": [
         "abortion"

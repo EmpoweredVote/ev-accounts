@@ -343,31 +343,6 @@
       }
     },
     {
-      "id": "843fa925464080b6a36b3f05a11a50c5754ad0aa6402f88f915d22236aec6747",
-      "kind": "record",
-      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
-      "date": "2018-05-10",
-      "date_precision": "day",
-      "instrument_id": "MN-SF-2849-2017",
-      "act": "yea",
-      "motion": "S.F. NO. 2849",
-      "gate_by_topic": {
-        "abortion": "none"
-      },
-      "note": "MN House, S.F. NO. 2849, 2018-05-10: yea (tally 48–79); census gate: none.",
-      "subjects": [
-        "ultrasound viewing offer before abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
-        "fetched_at": "2026-12-24T04:03:26.000Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "a6eb69ea35636383517e96526c05d2ab366477bf99bd3eadbbb733fe381f701d",
       "kind": "record",
       "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0001&ssn=0&y=2023",
@@ -391,6 +366,57 @@
           "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1-2023/MN-SF-1-2023.introduced.txt",
           "sha256": "8d26608472a75209312fad18af3058bd7fb293ed8a7fa0c28ba064f09b2a8887"
         }
+      }
+    },
+    {
+      "id": "acc9276483e33282989174299e5044e48bf99f848970a7ac19607dae63b131d7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=SF70&version=0&session=ls93&session_year=2023&session_number=0&format=pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-70-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-70-2023 (Open States sponsor list): Repealing certain abortion provisions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T11:40:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-70-2023/MN-SF-70-2023.introduced.txt",
+          "sha256": "9c226c3af79d67af632107baf583f1e6f9091925078bb20dbc3356b808fb1d1b"
+        }
+      }
+    },
+    {
+      "id": "d94f9fbc06b2190d1f777fd554a513e7c63cb68301ff74f95e1326f2ace393ff",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Passage, 2018-05-10: nay (tally 79–48); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
       }
     }
   ],
