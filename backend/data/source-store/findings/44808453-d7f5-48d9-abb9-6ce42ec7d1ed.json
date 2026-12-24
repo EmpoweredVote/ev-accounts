@@ -895,6 +895,26 @@
         "fetched_at": "2026-12-24T00:47:38.442Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "49cc67580d8705606daea306ee26b132bf5f97af89efc9ea2ba3049f92314e4a",
+      "kind": "own-words",
+      "url": "https://www.rogerhauck.com/#issues",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "2020 showed some glaring deficiencies in our elections. Unsolicited absentee ballot applications, liberal millionaire money fueled into democratic precincts, unclear ballot verification and acceptance processes all deteriorated voters’ faith in our system. Free and fair elections are the cornerstone of our democracy and every voter deserves to have faith that their ballot counts.",
+      "note": "Own campaign page for the State Senate, election of 2022.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "own-words",
+        "fetched_at": "2026-12-24T01:15:17.676Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -974,6 +994,19 @@
       "found": 1,
       "at": "2026-12-24T00:47:38.442Z",
       "by": "haiku-method-a"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://www.rogerhauck.com/#issues"
+      ],
+      "found": 1,
+      "at": "2026-12-24T01:15:17.676Z",
+      "by": "own-words"
     }
   ]
 }
