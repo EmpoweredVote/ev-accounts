@@ -11119,6 +11119,15 @@ def auto_yes_holds_a_record_seat_at_an_own_words_level(t):
     prof({'own_words_levels': 'federal'}); p = go(); assert p.returncode == 2 and 'not a list' in p.stdout, p.stdout
     prof({'own_words_levels': ['federal']}); roster(('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
     p = go(); assert p.returncode == 2 and 'level is unknown' in p.stdout, p.stdout
+    # two people with one name (Senators Padilla and Young and local namesakes, 2026-12-24): the batch's own ids decide
+    roster(('a', 'Ann A', 'state'), ('z', 'Ann A', 'federal'), ('b', 'Bo B', 'state'), ('c', 'Cy C', 'federal'))
+    open(f'{B}/approve-skip.txt', 'w').write('Bo B\n')
+    p = go(); assert p.returncode == 1 and 'Ann A' in p.stdout, 'without pids.txt every namesake counts: ' + p.stdout
+    open(f'{B}/pids.txt', 'w').write('a\nb\n')
+    p = go(); assert p.returncode == 0, 'the federal Ann A is not in this batch: ' + p.stdout
+    assert ay_log(B, 'batch-approve')['files']['pids.txt'] != 'absent', 'the log goes stale when the ids change'
+    open(f'{B}/pids.txt', 'w').write('z\nb\n')
+    p = go(); assert p.returncode == 1 and 'Ann A' in p.stdout, 'the federal Ann A is in this batch: ' + p.stdout
 
 
 @check

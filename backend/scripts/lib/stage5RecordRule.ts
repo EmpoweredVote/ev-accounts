@@ -306,7 +306,7 @@ export function wordsFor(d: Decision, table: Readonly<Record<string, RuleBillRow
     if (below.length) parts.push(`Yes votes or sponsorships on the same side that go less far: ${list(below)}.`);
     const no = named(d.nays);
     if (no.length) parts.push(`The record also shows a No on ${list(no)}. A No vote shows what a person opposed, not what that person wants instead, so it does not change this.`);
-    if (d.gatedYes) parts.push(`Yes votes or sponsorships left out, because nearly everyone voted for the bill or it covered several subjects: ${d.gatedYes}.`);
+    if (d.gatedYes) parts.push(`Yes votes or sponsorships left out, because the vote was on procedure, nearly everyone voted for the bill, or it covered several subjects: ${d.gatedYes}.`);
     return { reasoning: parts.join(' '), finding_ids: [...new Set(cited.map((a) => a.id))] };
   }
   // What the sponsorships on file are, and why none of them counts: said in both kinds of blank.
