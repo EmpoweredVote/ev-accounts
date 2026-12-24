@@ -474,47 +474,6 @@
       }
     },
     {
-      "id": "8d922d8881c23bfeedea97ef2d3b9453d43f2837a12cfab99cd6ac0b0a5b6c77",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/7651/race/3450/election/1169",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "I am a proud gun owner, have my CCW, was previously in law enforcement and the US Air Force, and a strong supporter of the second amendment.",
-      "note": "His own answer to the iVoterGuide 2024 questionnaire question 'What restrictions on gun ownership are needed to protect public safety?' He names no restriction. The page is for the August 13, 2024 primary; the November 5, 2024 general-election page carries the same answer. Exact day he wrote it is not shown.",
-      "subjects": [
-        "gun rights and the Second Amendment",
-        "carry a gun with a permit"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.286Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "0e1059572b848535df7e7656c3b6cf678e5b744ff52424f5c3852f001d38c001",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/7651/race/3450/election/1169",
-      "date": "2024",
-      "date_precision": "year",
-      "passage": "With proper training given they are mostly around children.",
-      "note": "His own follow-up on the same iVoterGuide 2024 questionnaire, after answering 'Yes' to 'Should teachers be allowed to carry guns at school?' The page shows the answer 'Yes' and this sentence; the wording of the question is the site's. Exact day not shown.",
-      "subjects": [
-        "teachers carrying guns at school"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.286Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "633163f3574a38cbe722badd49844a9a9cd73a243dc7d8c8d93df2629452222d",
       "kind": "record",
       "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/asm/bill/ab975",
@@ -934,6 +893,72 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "8d922d8881c23bfeedea97ef2d3b9453d43f2837a12cfab99cd6ac0b0a5b6c77",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/7651/race/3450/election/1169",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "I am a proud gun owner, have my CCW, was previously in law enforcement and the US Air Force, and a strong supporter of the second amendment.",
+        "note": "His own answer to the iVoterGuide 2024 questionnaire question 'What restrictions on gun ownership are needed to protect public safety?' He names no restriction. The page is for the August 13, 2024 primary; the November 5, 2024 general-election page carries the same answer. Exact day he wrote it is not shown.",
+        "subjects": [
+          "gun rights and the Second Amendment",
+          "carry a gun with a permit"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.286Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "0e1059572b848535df7e7656c3b6cf678e5b744ff52424f5c3852f001d38c001",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/7651/race/3450/election/1169",
+        "date": "2024",
+        "date_precision": "year",
+        "passage": "With proper training given they are mostly around children.",
+        "note": "His own follow-up on the same iVoterGuide 2024 questionnaire, after answering 'Yes' to 'Should teachers be allowed to carry guns at school?' The page shows the answer 'Yes' and this sentence; the wording of the question is the site's. Exact day not shown.",
+        "subjects": [
+          "teachers carrying guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.286Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

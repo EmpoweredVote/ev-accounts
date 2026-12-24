@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { codeMismatch, missing, type ExplainedRow, unknownOptions } from './check-explained.js';
+import { codeMismatch, missing, type ExplainedRow, unknownOptions, quotesSetAside } from './check-explained.js';
 
 const row = (o: Partial<ExplainedRow>): ExplainedRow =>
   ({ politician_id: 'p', outcome: 'seated', has_answer: true, has_explanation: true, sources: 1, passages: 0, ...o });
@@ -44,4 +44,21 @@ describe('codeMismatch: the draft holds what the newest code file says', () => {
 describe('unknownOptions: an option the tool does not know is refused, never skipped', () => {
   it('names a misspelled or newer option', () => expect(unknownOptions(['--topic', 'gun-policy', '--code', 'x'])).toEqual(['--code']));
   it('accepts the options it has', () => expect(unknownOptions(['--topic', 'gun-policy', '--codes', 'x', '--list'])).toEqual([]));
+});
+
+describe('quotesSetAside', () => {
+  const a = { id: 'a', url: 'https://www.guide.example/candidate/1' };
+  const b = { id: 'b', url: 'https://own.example/issues' };
+  const store = { findings: [b], set_aside: [{ finding: a }] };
+  it('names a row that cites the page of a finding taken out of use', () => {
+    expect(quotesSetAside({ source_urls: ['http://guide.example/candidate/1/'], passage_findings: [] }, store)).toMatch(/cites a page/);
+  });
+  it('names a row that still shows its passage', () => {
+    expect(quotesSetAside({ source_urls: [b.url], passage_findings: ['a'] }, store)).toMatch(/shows a passage/);
+  });
+  it('passes when another finding in use has the same page, and when nothing was set aside', () => {
+    expect(quotesSetAside({ source_urls: [a.url], passage_findings: ['c'] }, { ...store, findings: [{ id: 'c', url: a.url }] })).toBeNull();
+    expect(quotesSetAside({ source_urls: [a.url], passage_findings: ['a'] }, { findings: [a] })).toBeNull();
+    expect(quotesSetAside({ source_urls: [a.url], passage_findings: [] }, null)).toBeNull();
+  });
 });

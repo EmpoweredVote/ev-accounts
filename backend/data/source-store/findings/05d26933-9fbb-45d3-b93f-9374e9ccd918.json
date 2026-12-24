@@ -66,27 +66,6 @@
       }
     },
     {
-      "id": "7fa2f6fb9f07522b088fbe503740e958fc23350c65a062307f44445220377b2f",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/39954/race/158/election/948",
-      "date": "2022",
-      "date_precision": "year",
-      "passage": "Question: \"What restrictions on gun ownership are needed to protect public safety?\" Answer: \"-\"",
-      "note": "2022 congressional-race voter guide: no answer given to the gun-restrictions question. Also marked \"Choose not to answer\" on whether gun-violence victims should be able to sue dealers and makers.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "suing gun sellers and makers"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:12:35.011Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "a9c3d2e5d454489fbb2d0ed6ece53e05b22379c114c85880eed56e79c69dba04",
       "kind": "record",
       "url": "https://policyrisk.com/state-bill/PA-HB548-2025-2026",
@@ -312,6 +291,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "7fa2f6fb9f07522b088fbe503740e958fc23350c65a062307f44445220377b2f",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/39954/race/158/election/948",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "Question: \"What restrictions on gun ownership are needed to protect public safety?\" Answer: \"-\"",
+        "note": "2022 congressional-race voter guide: no answer given to the gun-restrictions question. Also marked \"Choose not to answer\" on whether gun-violence victims should be able to sue dealers and makers.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "suing gun sellers and makers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:12:35.011Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: the finding records that the person gave no answer: evidence of nothing",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

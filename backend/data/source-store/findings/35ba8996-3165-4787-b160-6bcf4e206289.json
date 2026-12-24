@@ -259,28 +259,6 @@
       }
     },
     {
-      "id": "0f19e9559a3592c06e0be0e895d07a392f62fa78a45da9d32f42dd15d4ab280a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/19741/race/11187/election/885?culture=en-us",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "I think in Kentucky we do elections right with strong election security measures, like requiring a photo identification to vote. The Kentucky General Assembly should always work to make elections secure.",
-      "note": "His written answer to the iVoterGuide question 'What laws would you propose to change present voting practices?' He cites the photo-ID requirement as a security measure and says the legislature should keep working to secure elections. He also marked Strongly Disagree on 'People should be able to vote without photo identification.' Page is the 2022 general-election profile; exact answer date not printed.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID",
-        "election security laws in general"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:30:04.307Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "aa88c91dabdd88a8f716919f2c245b2d810294a2008b6405163cb02853d2c7f9",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/16RS/sb169/vote_history.pdf",
@@ -1356,6 +1334,34 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "0f19e9559a3592c06e0be0e895d07a392f62fa78a45da9d32f42dd15d4ab280a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/19741/race/11187/election/885?culture=en-us",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "I think in Kentucky we do elections right with strong election security measures, like requiring a photo identification to vote. The Kentucky General Assembly should always work to make elections secure.",
+        "note": "His written answer to the iVoterGuide question 'What laws would you propose to change present voting practices?' He cites the photo-ID requirement as a security measure and says the legislature should keep working to secure elections. He also marked Strongly Disagree on 'People should be able to vote without photo identification.' Page is the 2022 general-election profile; exact answer date not printed.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID",
+          "election security laws in general"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:30:04.307Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

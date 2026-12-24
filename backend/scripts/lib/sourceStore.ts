@@ -257,10 +257,19 @@ export const SearchSchema = z.object({
 });
 export type Search = z.infer<typeof SearchSchema>;
 
+/**
+ * A finding taken out of use: kept for the record, read by no tool, because it is not in `findings`. A merge never brings
+ * it back, however often a topic folder holds the old copy, unless a person saved the page that proves it (method
+ * hand-saved). First use: the iVoterGuide answers with no page text to prove them (2026-12-24).
+ */
+export const SetAsideSchema = z.object({ finding: FindingSchema, reason: z.string().min(1), at: z.string().min(1) });
+export type SetAside = z.infer<typeof SetAsideSchema>;
+
 export const PersonFindingsSchema = z.object({
   politician_id: z.string().uuid(), // becomes a file name, so it must not contain / or ..
   findings: z.array(FindingSchema),
   searches: z.array(SearchSchema),
+  set_aside: z.array(SetAsideSchema).optional(),
 });
 export type PersonFindings = z.infer<typeof PersonFindingsSchema>;
 
@@ -377,9 +386,14 @@ export function mergePerson(prev: PersonSources, next: PersonSources): PersonSou
 }
 
 export function mergeFindings(prev: PersonFindings, next: PersonFindings): PersonFindings {
+  const proven = new Set([...prev.findings, ...next.findings].filter((f) => f.provenance.method === 'hand-saved').map((f) => f.id));
+  const aside = unionBy(prev.set_aside ?? [], next.set_aside ?? [], (x) => x.finding.id, (o) => o).filter((x) => !proven.has(x.finding.id));
+  const out = new Set(aside.map((x) => x.finding.id));
+  const inUse = (l: Finding[]) => l.filter((f) => !out.has(f.id));
   return PersonFindingsSchema.parse({
     politician_id: prev.politician_id,
-    findings: unionBy(prev.findings, next.findings, (f) => f.id, (o, n) => {
+    ...(aside.length ? { set_aside: aside } : {}),
+    findings: unionBy(inUse(prev.findings), inUse(next.findings), (f) => f.id, (o, n) => {
       // The same passage or act can be on file for several topics: keep the newer copy's fields, but every
       // topic, subject and per-topic gate either copy carries.
       const win = time(n.provenance.fetched_at) >= time(o.provenance.fetched_at) ? n : o;
@@ -565,6 +579,17 @@ function barredSiteProblems(root: string): { file: string; error: string }[] {
   });
 }
 
+/** A finding both in use and set aside: some tool wrote it back without the merge. */
+function setAsideProblems(root: string): { file: string; error: string }[] {
+  return walkJson(join(root, 'findings')).flatMap((f) => {
+    let d: { findings?: { id?: string }[]; set_aside?: { finding?: { id?: string } }[] };
+    try { d = JSON.parse(readFileSync(f, 'utf8')); } catch { return []; }
+    const out = new Set((d.set_aside ?? []).map((x) => x.finding?.id));
+    return (d.findings ?? []).filter((x) => out.has(x.id))
+      .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)} is set aside and in use at once; take it out of findings` }));
+  });
+}
+
 /** Check every file in the store against its schema. Returns one entry per problem file (or line). */
 export function validateStore(root: string): { file: string; error: string }[] {
   const problems: { file: string; error: string }[] = [];
@@ -574,6 +599,7 @@ export function validateStore(root: string): { file: string; error: string }[] {
   for (const f of walkJson(join(root, 'findings'))) checkFile(f, PersonFindingsSchema, problems, root);
   problems.push(...addressProblems(root));
   problems.push(...barredSiteProblems(root));
+  problems.push(...setAsideProblems(root));
   for (const f of walkJson(join(root, 'law'))) checkFile(f, LawSchema, problems, root);
   const dead = storePaths(root).deadEnds;
   if (existsSync(dead)) {

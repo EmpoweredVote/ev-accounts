@@ -243,47 +243,6 @@
       }
     },
     {
-      "id": "d68cc3a98e309bf50a57d7757ae192bc6de309c937e1fac47ada8a473570d6c3",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/70823/race/3428/election/1251",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "I support the constitution and believe that every law-abiding citizen has the right to carry.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' for the 2026 race. Page is undated; the 2026 profile tab was used. The same answer appears on the 2024 profile.",
-      "subjects": [
-        "carry a gun without a permit",
-        "Second Amendment and gun rights in general"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.328Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "caca4d10b8b033d256f044aeb12b7a619a0b39902e143394c63eb914642e6694",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/70823/race/3428/election/1251",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "His answer to a yes/no question on the same voter-guide questionnaire: yes, teachers should be allowed to carry guns at school.",
-      "subjects": [
-        "carry a gun in schools"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.328Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "f148127e3c137e2928888554610c1acb42a89916690464e60e7d7132b726b65c",
       "kind": "record",
       "url": "https://docs.legis.wisconsin.gov/2023/proposals/reg/sen/bill/sb256",
@@ -459,6 +418,57 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d68cc3a98e309bf50a57d7757ae192bc6de309c937e1fac47ada8a473570d6c3",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/70823/race/3428/election/1251",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "I support the constitution and believe that every law-abiding citizen has the right to carry.",
+        "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' for the 2026 race. Page is undated; the 2026 profile tab was used. The same answer appears on the 2024 profile.",
+        "subjects": [
+          "carry a gun without a permit",
+          "Second Amendment and gun rights in general"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.328Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "caca4d10b8b033d256f044aeb12b7a619a0b39902e143394c63eb914642e6694",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/70823/race/3428/election/1251",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "His answer to a yes/no question on the same voter-guide questionnaire: yes, teachers should be allowed to carry guns at school.",
+        "subjects": [
+          "carry a gun in schools"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.328Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

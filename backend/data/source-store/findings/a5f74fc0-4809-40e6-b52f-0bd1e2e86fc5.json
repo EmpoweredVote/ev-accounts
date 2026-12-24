@@ -88,13 +88,13 @@
       }
     },
     {
-      "id": "93550a8f2ab09cdfbdb9825f0878bdfd34191b06c9dee267c29bd1ba32ae7475",
+      "id": "c465652611d038f0beb4cec1260cd78e14b23f2e7664dd57f1031c4114a3ccc8",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1169",
+      "date": "2024-08-13",
+      "date_precision": "day",
       "passage": "What restrictions on gun ownership are needed to protect public safety? Background checks - both criminal and mental",
-      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile (a voter guide run by a third party). The same page is also served under her 2024 race (election/1169) with the same answers, so the answer date is not known. The guide does not show the full question wording beyond what is quoted.",
+      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile (a voter guide run by a third party). The same page is also served under her 2024 race (election/1169) with the same answers, so the answer date is not known. The guide does not show the full question wording beyond what is quoted. Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2024-08-13. Address corrected 2026-12-24 to the race whose saved page holds the answer.",
       "subjects": [
         "check every gun buyer",
         "limits on who may own a gun (criminal and mental health checks)"
@@ -109,13 +109,13 @@
       }
     },
     {
-      "id": "89c97b438f22cc5462fc9aae8c5ddef34e340a5cee2ee2ba6022e29b6c396f19",
+      "id": "b11c26c3670938e488a38318880af0bd9d1c4f0caa892f6f6dc5150149a526fe",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1169",
+      "date": "2024-08-13",
+      "date_precision": "day",
       "passage": "Should teachers be allowed to carry guns at school? Yes After background checks",
-      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile: yes, teachers should be allowed to carry guns at school, after background checks. Date of the answer is not known (same answers appear on her 2024 race page).",
+      "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile: yes, teachers should be allowed to carry guns at school, after background checks. Date of the answer is not known (same answers appear on her 2024 race page). Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2024-08-13. Address corrected 2026-12-24 to the race whose saved page holds the answer.",
       "subjects": [
         "guns in schools",
         "armed teachers",
@@ -277,6 +277,59 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "93550a8f2ab09cdfbdb9825f0878bdfd34191b06c9dee267c29bd1ba32ae7475",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? Background checks - both criminal and mental",
+        "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile (a voter guide run by a third party). The same page is also served under her 2024 race (election/1169) with the same answers, so the answer date is not known. The guide does not show the full question wording beyond what is quoted.",
+        "subjects": [
+          "check every gun buyer",
+          "limits on who may own a gun (criminal and mental health checks)"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.309Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/82317/race/3404/election/1169; use finding c465652611d038f0beb4cec1260cd78e14b23f2e7664dd57f1031c4114a3ccc8.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "89c97b438f22cc5462fc9aae8c5ddef34e340a5cee2ee2ba6022e29b6c396f19",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/82317/race/3404/election/1251",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Should teachers be allowed to carry guns at school? Yes After background checks",
+        "note": "Answer shown in the QUESTIONNAIRE section of her iVoterGuide profile: yes, teachers should be allowed to carry guns at school, after background checks. Date of the answer is not known (same answers appear on her 2024 race page).",
+        "subjects": [
+          "guns in schools",
+          "armed teachers",
+          "carry permits"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.309Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/82317/race/3404/election/1169; use finding b11c26c3670938e488a38318880af0bd9d1c4f0caa892f6f6dc5150149a526fe.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -544,28 +544,6 @@
       }
     },
     {
-      "id": "088acb22ecdd847f6403b468f45c3096dca6826b5d707c153cef8627c213bcf0",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/80678/race/33798/election/1486",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Foreign countries do not dare invade the US because they don't know where all the guns are. So, there is that. Guns are not necessarily the issue as much as it is society. If someone is a clear danger to society, they should be restricted. The question is who determines a clear danger. Political parties occasionally refer to the opposite party as a danger. Clearly the 2nd amendment is very clear on what the rights of the citizens are, and those rights deserve our highest priority.",
-      "note": "Questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' Says guns are not the main issue, someone who is a clear danger should be restricted but who decides is the open question, and Second Amendment rights deserve highest priority. Page is the 2026 general-election profile; exact answer date not shown.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "limits on who may have a gun for being a danger",
-        "Second Amendment rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-15T21:15:47.571Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
       "kind": "record",
       "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
@@ -921,6 +899,34 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "088acb22ecdd847f6403b468f45c3096dca6826b5d707c153cef8627c213bcf0",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/80678/race/33798/election/1486",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Foreign countries do not dare invade the US because they don't know where all the guns are. So, there is that. Guns are not necessarily the issue as much as it is society. If someone is a clear danger to society, they should be restricted. The question is who determines a clear danger. Political parties occasionally refer to the opposite party as a danger. Clearly the 2nd amendment is very clear on what the rights of the citizens are, and those rights deserve our highest priority.",
+        "note": "Questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' Says guns are not the main issue, someone who is a clear danger should be restricted but who decides is the open question, and Second Amendment rights deserve highest priority. Page is the 2026 general-election profile; exact answer date not shown.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "limits on who may have a gun for being a danger",
+          "Second Amendment rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-15T21:15:47.571Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

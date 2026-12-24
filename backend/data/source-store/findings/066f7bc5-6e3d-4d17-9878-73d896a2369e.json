@@ -103,26 +103,6 @@
       }
     },
     {
-      "id": "5c448a66fcb030a6b048a01193625d8b9992aba198258d1ccca4eda0ad0af0d6",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/52472/race/33009/election/1477",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? Did not answer",
-      "note": "Voter guide questionnaire: no answer on gun restrictions. Page also lists an NRA-PVF endorsement.",
-      "subjects": [
-        "restrictions on gun ownership"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:42.453Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "18d46a22eb6a91632b1db3f818cb7a70ad12fc9cdef22ab2b155b877d51ff51a",
       "kind": "own-words",
       "url": "https://www.rawstory.com/stacy-garrity/",
@@ -467,6 +447,47 @@
       "found": 3,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "5c448a66fcb030a6b048a01193625d8b9992aba198258d1ccca4eda0ad0af0d6",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52472/race/33009/election/1477",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? Did not answer",
+        "note": "Voter guide questionnaire: no answer on gun restrictions. Page also lists an NRA-PVF endorsement.",
+        "subjects": [
+          "restrictions on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:42.453Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: the finding records that the person gave no answer: evidence of nothing",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -474,27 +474,6 @@
       }
     },
     {
-      "id": "beb1a5d50cdc113488f54cc2118f957dab28953ef387f6054edf7cb252e4409e",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/77987/race/8429/election/1206",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "checks for mental illness may be warranted but gun ownership is one of our fundamental rights as Americans and should not be infringed upon lightly.",
-      "note": "His answer to a voter-guide question on what restrictions on gun ownership are needed to protect public safety. The page text begins mid-sentence at 'checks'. Same answer appears on the 2024-election page. Questionnaire date not shown.",
-      "subjects": [
-        "gun rights and the Second Amendment",
-        "check every gun buyer"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:02:54.491Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "bdf2e55b94765d900804436be765cf51230cddfef931ee20298d5e1cfe287360",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2025/H206",
@@ -693,6 +672,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "beb1a5d50cdc113488f54cc2118f957dab28953ef387f6054edf7cb252e4409e",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/77987/race/8429/election/1206",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "checks for mental illness may be warranted but gun ownership is one of our fundamental rights as Americans and should not be infringed upon lightly.",
+        "note": "His answer to a voter-guide question on what restrictions on gun ownership are needed to protect public safety. The page text begins mid-sentence at 'checks'. Same answer appears on the 2024-election page. Questionnaire date not shown.",
+        "subjects": [
+          "gun rights and the Second Amendment",
+          "check every gun buyer"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:02:54.491Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

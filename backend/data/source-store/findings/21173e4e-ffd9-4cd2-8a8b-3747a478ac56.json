@@ -259,26 +259,6 @@
       }
     },
     {
-      "id": "90f80ea0be714f07648da6a3a07de0c0a7b666fcd9f95ba4a94d4d9b83f70057",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/23839/race/3879/election/393",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification. Disagree",
-      "note": "iVoterGuide 2016 questionnaire, his answer to the statement on voting without photo identification was Disagree (page shows the statement then the answer on the next line).",
-      "subjects": [
-        "voter ID at the polls"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:22:58.050Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "0d46ecb91a31ee5cd1e1e87159cd4301382bc37721ea5bb099f789780020ffed",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/26RS/hb139/vote_history.pdf",
@@ -1192,6 +1172,32 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "90f80ea0be714f07648da6a3a07de0c0a7b666fcd9f95ba4a94d4d9b83f70057",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/23839/race/3879/election/393",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification. Disagree",
+        "note": "iVoterGuide 2016 questionnaire, his answer to the statement on voting without photo identification was Disagree (page shows the statement then the answer on the next line).",
+        "subjects": [
+          "voter ID at the polls"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:22:58.050Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

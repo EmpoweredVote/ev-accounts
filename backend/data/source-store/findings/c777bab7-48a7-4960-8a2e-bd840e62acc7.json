@@ -269,70 +269,6 @@
           "sha256": "6933ecc1981c83b3d7313eea18239a5ee7b0e3d3bd08cbb353141deb4dac3127"
         }
       }
-    },
-    {
-      "id": "3cb949f311c436a8a54d1e6f7c070ce318da8f0a126d93b37a24654db50a72af",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/79515/race/30700/election/1456",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "This is a serious issue that deserves careful consideration. I believe school safety requires a comprehensive approach — including mental health support, secure facilities, trained resource officers, and strong coordination with law enforcement. Any discussion about arming teachers must involve rigorous training, clear standards, and community input.",
-      "note": "His iVoterGuide 2026 questionnaire answer to 'Should teachers be allowed to carry guns at school?' (he marked Yes). Date of the answer not shown on the page.",
-      "subjects": [
-        "guns in schools",
-        "arming teachers"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:40:22.605Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "349c7a963a2c56d63a1702105807301d015e16657d478cae805649b8ba75414c",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/79515/race/30700/election/1456",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "As a strong advocate for the Second Amendment, I firmly support the right of law-abiding citizens to keep and bear arms.",
-      "note": "Start of his iVoterGuide 2026 answer to 'What restrictions on gun ownership are needed to protect public safety?'. Answer continues: stricter enforcement of existing laws against criminals who misuse firearms, stronger penalties for violent offenders, and more school security.",
-      "subjects": [
-        "general statement on gun rights",
-        "Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:40:22.605Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "dff89c4d7594d1efc1528e022d6ed5dd76c8573a6f695f934535ff9ef8e2e225",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/79515/race/30700/election/1456",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "That means stricter enforcement of existing laws against criminals who misuse firearms, stronger penalties for violent offenders, and increased security measures in our schools.",
-      "note": "Same iVoterGuide 2026 answer, on what limits on gun ownership he sees as needed for public safety.",
-      "subjects": [
-        "limits on who may have a gun",
-        "enforce existing gun laws",
-        "school security"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:40:22.605Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -426,6 +362,99 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "3cb949f311c436a8a54d1e6f7c070ce318da8f0a126d93b37a24654db50a72af",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/79515/race/30700/election/1456",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "This is a serious issue that deserves careful consideration. I believe school safety requires a comprehensive approach — including mental health support, secure facilities, trained resource officers, and strong coordination with law enforcement. Any discussion about arming teachers must involve rigorous training, clear standards, and community input.",
+        "note": "His iVoterGuide 2026 questionnaire answer to 'Should teachers be allowed to carry guns at school?' (he marked Yes). Date of the answer not shown on the page.",
+        "subjects": [
+          "guns in schools",
+          "arming teachers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:40:22.605Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "349c7a963a2c56d63a1702105807301d015e16657d478cae805649b8ba75414c",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/79515/race/30700/election/1456",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "As a strong advocate for the Second Amendment, I firmly support the right of law-abiding citizens to keep and bear arms.",
+        "note": "Start of his iVoterGuide 2026 answer to 'What restrictions on gun ownership are needed to protect public safety?'. Answer continues: stricter enforcement of existing laws against criminals who misuse firearms, stronger penalties for violent offenders, and more school security.",
+        "subjects": [
+          "general statement on gun rights",
+          "Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:40:22.605Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "dff89c4d7594d1efc1528e022d6ed5dd76c8573a6f695f934535ff9ef8e2e225",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/79515/race/30700/election/1456",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "That means stricter enforcement of existing laws against criminals who misuse firearms, stronger penalties for violent offenders, and increased security measures in our schools.",
+        "note": "Same iVoterGuide 2026 answer, on what limits on gun ownership he sees as needed for public safety.",
+        "subjects": [
+          "limits on who may have a gun",
+          "enforce existing gun laws",
+          "school security"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:40:22.605Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

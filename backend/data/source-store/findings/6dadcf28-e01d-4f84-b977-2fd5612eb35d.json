@@ -25,29 +25,6 @@
       }
     },
     {
-      "id": "f208c544860ac864f356f3774547d40cd95aba4117576ba9180d2cec2844e171",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/67208/race/15628/election/896",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "There should be a Federal law requiring voter identification to remove possibilities of voter fraud.",
-      "note": "iVoterGuide questionnaire for TN State House/Rep., Dist. 24; his written answer to 'What laws would you propose to change present voting practices?'. The same profile also records the answer 'Strongly Disagree' to the statement 'People should be able to vote without photo identification.' Page shows no date; it is one of several election-year profiles (2022 to 2026) for him, and this is profile election id 896.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID",
-        "federal voter ID law",
-        "voter fraud"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T01:57:27.406Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "6bf6d81a82db697d74298b2d427ff9b8ac3a5267f7ae33bbaa137ed285b615aa",
       "kind": "record",
       "url": "https://legiscan.com/TN/rollcall/HB1316/id/1538770",
@@ -1331,6 +1308,35 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f208c544860ac864f356f3774547d40cd95aba4117576ba9180d2cec2844e171",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/67208/race/15628/election/896",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "There should be a Federal law requiring voter identification to remove possibilities of voter fraud.",
+        "note": "iVoterGuide questionnaire for TN State House/Rep., Dist. 24; his written answer to 'What laws would you propose to change present voting practices?'. The same profile also records the answer 'Strongly Disagree' to the statement 'People should be able to vote without photo identification.' Page shows no date; it is one of several election-year profiles (2022 to 2026) for him, and this is profile election id 896.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID",
+          "federal voter ID law",
+          "voter fraud"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T01:57:27.406Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/67208/race/15628/election/979; use finding d2b4cea7050e8cbfde4ad4cd8b773e353d9c0dfc9db31a327a752d6f3772b5de.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

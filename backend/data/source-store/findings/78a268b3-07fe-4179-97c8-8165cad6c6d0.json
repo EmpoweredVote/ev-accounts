@@ -178,47 +178,6 @@
       }
     },
     {
-      "id": "c4a23f92f52c60d3847c9aa1a17e16e6b11ed50e462a860e65e8c95a0181b4b7",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/53479/race/11987/election/690",
-      "date": "2020-08-04",
-      "date_precision": "year",
-      "passage": "Law abiding citizens should not have their second amendment rights infringed.  Felons should not be allowed to own or possess guns.",
-      "note": "His written answer to a voter-guide questionnaire (2020 primary cycle) on what limits on gun ownership are needed for public safety.",
-      "subjects": [
-        "Second Amendment rights",
-        "keep guns from felons"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T21:23:45.900Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "58b46cc6e7d6d259f38ce195fccb830e9a7f06b3bdc43df77c14283e36919212",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/53479/race/11987/election/690",
-      "date": "2020-08-04",
-      "date_precision": "year",
-      "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "His questionnaire answer on teachers carrying guns at school was Yes (question and answer as shown on the profile page).",
-      "subjects": [
-        "teachers carrying guns at school"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T21:23:45.900Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "b33943455ccb3d141d3f87c8d3e847071822e1937dc9e07346ff26fe44f31bdb",
       "kind": "record",
       "url": "https://legiscan.com/MO/rollcall/HCR48/id/1683939",
@@ -399,6 +358,57 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "c4a23f92f52c60d3847c9aa1a17e16e6b11ed50e462a860e65e8c95a0181b4b7",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/53479/race/11987/election/690",
+        "date": "2020-08-04",
+        "date_precision": "year",
+        "passage": "Law abiding citizens should not have their second amendment rights infringed.  Felons should not be allowed to own or possess guns.",
+        "note": "His written answer to a voter-guide questionnaire (2020 primary cycle) on what limits on gun ownership are needed for public safety.",
+        "subjects": [
+          "Second Amendment rights",
+          "keep guns from felons"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T21:23:45.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "58b46cc6e7d6d259f38ce195fccb830e9a7f06b3bdc43df77c14283e36919212",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/53479/race/11987/election/690",
+        "date": "2020-08-04",
+        "date_precision": "year",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "His questionnaire answer on teachers carrying guns at school was Yes (question and answer as shown on the profile page).",
+        "subjects": [
+          "teachers carrying guns at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T21:23:45.900Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

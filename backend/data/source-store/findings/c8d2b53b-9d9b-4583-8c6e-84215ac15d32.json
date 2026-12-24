@@ -1,28 +1,6 @@
 {
   "politician_id": "c8d2b53b-9d9b-4583-8c6e-84215ac15d32",
-  "findings": [
-    {
-      "id": "2caa7e3dd9145f024502c921af54e0704ceacdfd0c7d6f0d699f917d792a7cd6",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/90414/race/30370/election/1454",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "I am a steadfast advocate of the Second Amendment and believe that California continues to enact laws which directly violate the U.S. Constitution.  I applaud the fed's efforts to reinstitute Californians' 2A rights.",
-      "note": "His answer on the iVoterGuide questionnaire (2026 election cycle, exact date not shown) to the question \"What restrictions on gun ownership are needed to protect public safety?\". Page also gives his reasons: the amendment as a defense against tyranny, and that disarming groups has led to harm.",
-      "subjects": [
-        "gun rights and the Second Amendment in general",
-        "state gun laws"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T00:15:18.656Z",
-        "method": "webfetch"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -51,6 +29,48 @@
       "found": 1,
       "at": "2026-10-31T00:15:18.656Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "2caa7e3dd9145f024502c921af54e0704ceacdfd0c7d6f0d699f917d792a7cd6",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/90414/race/30370/election/1454",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "I am a steadfast advocate of the Second Amendment and believe that California continues to enact laws which directly violate the U.S. Constitution.  I applaud the fed's efforts to reinstitute Californians' 2A rights.",
+        "note": "His answer on the iVoterGuide questionnaire (2026 election cycle, exact date not shown) to the question \"What restrictions on gun ownership are needed to protect public safety?\". Page also gives his reasons: the amendment as a defense against tyranny, and that disarming groups has led to harm.",
+        "subjects": [
+          "gun rights and the Second Amendment in general",
+          "state gun laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T00:15:18.656Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

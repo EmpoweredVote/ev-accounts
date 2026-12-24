@@ -2,25 +2,84 @@
   "politician_id": "cdc84ad5-bad9-447a-a014-836b0401e442",
   "findings": [
     {
-      "id": "62c5b5e87bc56c55aaba1cb1347f889b6fb464a6259310c068b650c013b9cec5",
+      "id": "7eb1ec8fe188ac151fcb9e48036605f731c3a6fdca2e30d60cc9f5988a3fbec7",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/91845/race/26571/election/1403",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "The U.S. Constitution guarantees the right to own firearms. Gun safety, not restrictions, should be the focus. Available gun safety courses teach responsible use and the role of firearms in protection and hunting. With proper education, guns are safe—the responsibility lies with the user. Criminals will break laws regardless of restrictions, while law-abiding citizens risk losing the ability to defend themselves and provide for their families through hunting if ownership is limited.",
-      "note": "Her answer on the voter guide to the question 'What restrictions on gun ownership are needed to protect public safety?' The page is undated.",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/230122",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "I strongly oppose House Bill 4145, which modifies and seeks to implement core provisions of Ballot Measure 114 (2022). This legislation imposes significant new barriers on the lawful acquisition, transfer, and ownership of firearms by law-abiding citizens, directly violating the Second Amendment",
+      "note": "Signed written testimony to the Oregon House Judiciary Committee against HB 4145, the bill that carries out the permit-to-purchase law (Measure 114).",
       "subjects": [
-        "general statement on gun rights",
-        "gun safety courses instead of restrictions",
-        "limits on gun ownership"
+        "permit to buy a gun"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:06:55.241Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bd394a4414a358c7d236dacc9ebc835d6870756c57bd26c0a63e51497140ad2f",
+      "kind": "own-words",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/230122",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "Requiring a government-issued permit before purchasing or transferring a firearm is a prior restraint on a fundamental right.",
+      "note": "Same testimony, on the permit to purchase.",
+      "subjects": [
+        "permit to buy a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ee9f5bcfb89cad3105d55992fcb88c188e8a74257cee2f4441a9e608e2a640a",
+      "kind": "own-words",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/230122",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "Standard-capacity magazines are in common use for lawful purposes, including self-defense. Bans lack historical precedent and infringe on the protected right to possess arms “in common use” (Heller).",
+      "note": "Same testimony, on the magazine limits of Measure 114.",
+      "subjects": [
+        "magazine limits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d7862906cf8e5e71d84c0f2f73ba8678b3ccbc4313da2eec5b0eee200d8b2abc",
+      "kind": "own-words",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/PublicTestimonyDocument/230122",
+      "date": "2026-02",
+      "date_precision": "month",
+      "passage": "I urge the Committee and Legislature to reject House Bill 4145 in its entirety. The right to keep and bear arms is a fundamental constitutional guarantee—not a privilege subject to government permission slips, lengthy waits, or escalating fees.",
+      "note": "Same testimony, closing words.",
+      "subjects": [
+        "permit to buy a gun",
+        "waiting periods"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -51,6 +110,49 @@
       "found": 1,
       "at": "2026-10-30T15:06:55.241Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 4,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "62c5b5e87bc56c55aaba1cb1347f889b6fb464a6259310c068b650c013b9cec5",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/91845/race/26571/election/1403",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "The U.S. Constitution guarantees the right to own firearms. Gun safety, not restrictions, should be the focus. Available gun safety courses teach responsible use and the role of firearms in protection and hunting. With proper education, guns are safe—the responsibility lies with the user. Criminals will break laws regardless of restrictions, while law-abiding citizens risk losing the ability to defend themselves and provide for their families through hunting if ownership is limited.",
+        "note": "Her answer on the voter guide to the question 'What restrictions on gun ownership are needed to protect public safety?' The page is undated.",
+        "subjects": [
+          "general statement on gun rights",
+          "gun safety courses instead of restrictions",
+          "limits on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:06:55.241Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

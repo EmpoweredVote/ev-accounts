@@ -70,28 +70,6 @@
         "fetched_at": "2026-10-27T01:20:12.088Z",
         "method": "webfetch"
       }
-    },
-    {
-      "id": "0ff72485d33528d9c484b9cfb6824d1ffa94223f9b4000092267f33cfa168d24",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/89641/race/24647/election/1371",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "The focus should be on enforcing existing laws, targeting violent offenders, and improving mental health intervention-not creating new gun restrictions for law-abiding citizens. Responsible gun ownership and public safety go hand in hand.",
-      "note": "His answer to the voter-guide question on what restrictions on gun ownership are needed to protect public safety (2026 race).",
-      "subjects": [
-        "limits on gun ownership",
-        "enforce existing gun laws",
-        "no new gun restrictions"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T14:00:45.411Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -263,6 +241,49 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "0ff72485d33528d9c484b9cfb6824d1ffa94223f9b4000092267f33cfa168d24",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/89641/race/24647/election/1371",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "The focus should be on enforcing existing laws, targeting violent offenders, and improving mental health intervention-not creating new gun restrictions for law-abiding citizens. Responsible gun ownership and public safety go hand in hand.",
+        "note": "His answer to the voter-guide question on what restrictions on gun ownership are needed to protect public safety (2026 race).",
+        "subjects": [
+          "limits on gun ownership",
+          "enforce existing gun laws",
+          "no new gun restrictions"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T14:00:45.411Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

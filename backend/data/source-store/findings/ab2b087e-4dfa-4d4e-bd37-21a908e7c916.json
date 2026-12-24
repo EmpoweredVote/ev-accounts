@@ -2,28 +2,6 @@
   "politician_id": "ab2b087e-4dfa-4d4e-bd37-21a908e7c916",
   "findings": [
     {
-      "id": "94d12495bdbfd02cd3647c7d7e9ec25aed1d30195efde7353132421825b99d33",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/93609/race/27833/election/1423",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "I support enforcing existing laws against violent criminals and ensuring those legally prohibited from possessing firearms are held accountable. I do not support restrictions that punish law-abiding citizens or infringe on the Second Amendment.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' for the 2026 Senate District 1 race. Page is undated.",
-      "subjects": [
-        "enforce existing gun laws",
-        "limits on who may have a gun",
-        "Second Amendment and gun rights in general"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.329Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "73b54c58ce95e09c37726583c9cc14e96025b59f310cfdf0edf3ee0308ec9f98",
       "kind": "own-words",
       "url": "https://niccravillionforwi.com/",
@@ -41,6 +19,26 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-11-10T22:15:40.329Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "69201bacc1acce481c1143f0d4859010cf9d5c61556fefae7e62a4cf6ccc3b49",
+      "kind": "own-words",
+      "url": "https://nicforwi.com/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Nic believes our constitutional rights must always be protected. He will stand strong for the Second Amendment, free speech, parental rights, and the individual freedoms that define our country.",
+      "note": "Priorities part of the campaign site, written in the third person; the page shows no date.",
+      "subjects": [
+        "general statement on the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -72,6 +70,49 @@
       "found": 2,
       "at": "2026-11-10T22:15:40.329Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "94d12495bdbfd02cd3647c7d7e9ec25aed1d30195efde7353132421825b99d33",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/93609/race/27833/election/1423",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "I support enforcing existing laws against violent criminals and ensuring those legally prohibited from possessing firearms are held accountable. I do not support restrictions that punish law-abiding citizens or infringe on the Second Amendment.",
+        "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' for the 2026 Senate District 1 race. Page is undated.",
+        "subjects": [
+          "enforce existing gun laws",
+          "limits on who may have a gun",
+          "Second Amendment and gun rights in general"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.329Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

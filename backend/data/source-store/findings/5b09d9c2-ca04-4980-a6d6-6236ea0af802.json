@@ -847,49 +847,6 @@
       }
     },
     {
-      "id": "491aeb6e9cb829ae2a0d459f0990a19ec185ca959b1e655083b855fbb16cd2a0",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/39623/race/24167/election/1357",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Only restrictions that are in compliance with the 2nd Amendment to the United States Constitution are legal.",
-      "note": "2026 voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?' The page adds that convicted felons, people who are mentally ill and people who are mentally disabled should generally be barred from owning guns.",
-      "subjects": [
-        "limits on gun ownership",
-        "limits on who may have a gun",
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:38:02.499Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "244d9db77d4159023c8d146be17f93320ec9587c91ba96e2b956a06a1fb4ebd8",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/39623/race/24167/election/1357",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "A teacher should be allowed to carry a gun at school only when it is done in compliance with a school corporation policy",
-      "note": "2026 voter-guide explanation of his 'Yes' answer to 'Should teachers be allowed to carry guns at school?' The page adds that the policy must ensure the carrying enhances student safety. The fetch tool returned this sentence with its end cut at the length limit.",
-      "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:38:02.499Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "577320df659019a61ffeb3dd25a29345b752e41e7ab3f38b9803c3a07aefa35a",
       "kind": "record",
       "url": "http://iga.in.gov/legislative/2023/bills/senate/12",
@@ -1210,6 +1167,59 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "491aeb6e9cb829ae2a0d459f0990a19ec185ca959b1e655083b855fbb16cd2a0",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/39623/race/24167/election/1357",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Only restrictions that are in compliance with the 2nd Amendment to the United States Constitution are legal.",
+        "note": "2026 voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?' The page adds that convicted felons, people who are mentally ill and people who are mentally disabled should generally be barred from owning guns.",
+        "subjects": [
+          "limits on gun ownership",
+          "limits on who may have a gun",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:38:02.499Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "244d9db77d4159023c8d146be17f93320ec9587c91ba96e2b956a06a1fb4ebd8",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/39623/race/24167/election/1357",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "A teacher should be allowed to carry a gun at school only when it is done in compliance with a school corporation policy",
+        "note": "2026 voter-guide explanation of his 'Yes' answer to 'Should teachers be allowed to carry guns at school?' The page adds that the policy must ensure the carrying enhances student safety. The fetch tool returned this sentence with its end cut at the length limit.",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:38:02.499Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

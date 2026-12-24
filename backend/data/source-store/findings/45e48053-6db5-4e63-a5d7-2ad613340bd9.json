@@ -1017,27 +1017,6 @@
       }
     },
     {
-      "id": "044a90e328cb718583c51c030ae5b77fd78d76d36b3766e67367ef64303cb65c",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/29675/race/4896/election/392",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "More restrictive gun control laws are needed to protect public safety. [Answer recorded: Strongly Disagree]",
-      "note": "Candidate questionnaire on iVoterGuide (page for his 2016 first race); the statement is the survey's wording and the answer is his. Exact answer date not shown.",
-      "subjects": [
-        "Second Amendment and gun rights statements",
-        "bans on assault-style guns or large magazines"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:36:47.537Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "3119462b4513781b216cdec7dff313c122cf3b5aae78f54232df92e0805fd4bf",
       "kind": "record",
       "url": "http://iga.in.gov/legislative/2022ss1/bills/senate/1/",
@@ -1253,6 +1232,33 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "044a90e328cb718583c51c030ae5b77fd78d76d36b3766e67367ef64303cb65c",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29675/race/4896/election/392",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "More restrictive gun control laws are needed to protect public safety. [Answer recorded: Strongly Disagree]",
+        "note": "Candidate questionnaire on iVoterGuide (page for his 2016 first race); the statement is the survey's wording and the answer is his. Exact answer date not shown.",
+        "subjects": [
+          "Second Amendment and gun rights statements",
+          "bans on assault-style guns or large magazines"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:36:47.537Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

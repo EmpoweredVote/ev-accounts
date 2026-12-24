@@ -1730,28 +1730,6 @@
       }
     },
     {
-      "id": "c3299881974b99bd364e05d41954e156f4041210d9dd0eabe6656a5a72c236cb",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/31761/race/3941/election/802",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "We need to respect the civil rights that are protected in the Constitution. The Second Amendment rights are fundamental to protection of liberties. We have many laws that regulate gun purchases. They are sufficient to provide assurance that legal purchases are made by responsible people that will not pose a threat to public safety.",
-      "note": "Her written answer on a voter-guide questionnaire (2016 race page) to what restrictions on gun ownership are needed for public safety. Year taken from the page's listing of the 2016 endorsement; exact questionnaire date not shown.",
-      "subjects": [
-        "general statement on Second Amendment rights",
-        "existing gun purchase laws are sufficient",
-        "restrictions on gun ownership"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:44:37.217Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "f66d47154beb626a312ab82d3cbfcb25ac5b92b82649e9bf24619575c7b6bc08",
       "kind": "record",
       "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
@@ -1983,6 +1961,34 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "c3299881974b99bd364e05d41954e156f4041210d9dd0eabe6656a5a72c236cb",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/31761/race/3941/election/802",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "We need to respect the civil rights that are protected in the Constitution. The Second Amendment rights are fundamental to protection of liberties. We have many laws that regulate gun purchases. They are sufficient to provide assurance that legal purchases are made by responsible people that will not pose a threat to public safety.",
+        "note": "Her written answer on a voter-guide questionnaire (2016 race page) to what restrictions on gun ownership are needed for public safety. Year taken from the page's listing of the 2016 endorsement; exact questionnaire date not shown.",
+        "subjects": [
+          "general statement on Second Amendment rights",
+          "existing gun purchase laws are sufficient",
+          "restrictions on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:44:37.217Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

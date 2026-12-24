@@ -854,26 +854,6 @@
       }
     },
     {
-      "id": "086cb3d2943ccd0f0237963304881d97ff196d2104b312bca34a99ed9bc299e4",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/49037/race/8523/election/1117",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Did not answer",
-      "note": "Voter guide questionnaire (page for the 2024 primary): she left blank both the question on gun-ownership restrictions and the question on teachers carrying guns at school. Recorded as a non-answer, not a position.",
-      "subjects": [
-        "gun rights and the Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-05T22:14:40.108Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "66e9a320f74c4ddb1bd3e8276d7866db036bc46dc7955ec14e3cbb731cbb3b68",
       "kind": "record",
       "url": "https://legislature.mi.gov/documents/2023-2024/resolutionintroduced/House/pdf/2024-HIR-0283.pdf",
@@ -1209,6 +1189,32 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "086cb3d2943ccd0f0237963304881d97ff196d2104b312bca34a99ed9bc299e4",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/49037/race/8523/election/1117",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Did not answer",
+        "note": "Voter guide questionnaire (page for the 2024 primary): she left blank both the question on gun-ownership restrictions and the question on teachers carrying guns at school. Recorded as a non-answer, not a position.",
+        "subjects": [
+          "gun rights and the Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-05T22:14:40.108Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: the finding records that the person gave no answer: evidence of nothing",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

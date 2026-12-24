@@ -1,29 +1,6 @@
 {
   "politician_id": "5ef74cf2-a137-4a96-827d-95e6b9365069",
-  "findings": [
-    {
-      "id": "511ca2fb2e8527793b9686a6a9a71c38bb6031cdde8f36bee0b36db962059d1d",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/44225/race/32757/election/1475",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "I believe the right to keep and bear arms is an individual right. Restrictions should focus narrowly on people who have demonstrated that they pose a serious threat to others, with strong due-process protections, rather than broadly restricting the rights of peaceful, law-abiding gun owners.",
-      "note": "His answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' for the 2026 U.S. Senate race in Colorado. Page shows no answer date; page version stamp is 2026-10-26.",
-      "subjects": [
-        "gun rights as an individual right",
-        "limits on who may have a gun",
-        "due process for gun limits"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T22:41:07.960Z",
-        "method": "webfetch"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -49,6 +26,49 @@
       "found": 1,
       "at": "2026-10-30T22:41:07.960Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "511ca2fb2e8527793b9686a6a9a71c38bb6031cdde8f36bee0b36db962059d1d",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/44225/race/32757/election/1475",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "I believe the right to keep and bear arms is an individual right. Restrictions should focus narrowly on people who have demonstrated that they pose a serious threat to others, with strong due-process protections, rather than broadly restricting the rights of peaceful, law-abiding gun owners.",
+        "note": "His answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' for the 2026 U.S. Senate race in Colorado. Page shows no answer date; page version stamp is 2026-10-26.",
+        "subjects": [
+          "gun rights as an individual right",
+          "limits on who may have a gun",
+          "due process for gun limits"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T22:41:07.960Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

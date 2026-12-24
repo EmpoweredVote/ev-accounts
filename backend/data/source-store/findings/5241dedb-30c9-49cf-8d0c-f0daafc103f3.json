@@ -2,26 +2,6 @@
   "politician_id": "5241dedb-30c9-49cf-8d0c-f0daafc103f3",
   "findings": [
     {
-      "id": "d487a15555e0757b649bd97b756bee81e13ec2dc94c94ca1bc4a2a802853129a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/92971/race/27922/election/1423",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "We need to protect the 2nd amendment for law abiding citizens.",
-      "note": "His iVoterGuide answer to the question 'What restrictions on gun ownership are needed to protect public safety?'. The page shows no date for the answer.",
-      "subjects": [
-        "gun rights and the Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.302Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "134deb29bb2950c24661c77e25e83da0cf277fa23a1d4c43f2da43ba4d6ab331",
       "kind": "own-words",
       "url": "https://www.krentzforassembly.com/",
@@ -89,6 +69,47 @@
       "found": 3,
       "at": "2026-11-10T22:15:40.302Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "d487a15555e0757b649bd97b756bee81e13ec2dc94c94ca1bc4a2a802853129a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/92971/race/27922/election/1423",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "We need to protect the 2nd amendment for law abiding citizens.",
+        "note": "His iVoterGuide answer to the question 'What restrictions on gun ownership are needed to protect public safety?'. The page shows no date for the answer.",
+        "subjects": [
+          "gun rights and the Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.302Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

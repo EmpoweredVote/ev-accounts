@@ -1,27 +1,6 @@
 {
   "politician_id": "04813407-528a-41e9-98e8-a6818767306e",
-  "findings": [
-    {
-      "id": "f43b8eeabe350abaf8bdcf38f4f040ceb4760c5a9e6c3c925e6d222f75500b8a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/42983/race/11029/election/943",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Teachers who are licensed to carry should be allowed to carry guns at school. Strongly Agree Within the coordination of the Superintendent and other members of the school safety and security team.",
-      "note": "Questionnaire answer on licensed teachers carrying guns at school",
-      "subjects": [
-        "carry in schools"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
-        "fetched_at": "2026-12-24T05:15:00.000Z",
-        "method": "curl"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -66,6 +45,47 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f43b8eeabe350abaf8bdcf38f4f040ceb4760c5a9e6c3c925e6d222f75500b8a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/42983/race/11029/election/943",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Teachers who are licensed to carry should be allowed to carry guns at school. Strongly Agree Within the coordination of the Superintendent and other members of the school safety and security team.",
+        "note": "Questionnaire answer on licensed teachers carrying guns at school",
+        "subjects": [
+          "carry in schools"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+          "fetched_at": "2026-12-24T05:15:00.000Z",
+          "method": "curl"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }
