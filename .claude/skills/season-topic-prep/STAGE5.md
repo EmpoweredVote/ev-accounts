@@ -1151,3 +1151,33 @@ the coder at the Stage 3 bar (RULINGS.md "Own-words seats: the hold ends after a
    seats stay `row-held` items) and a `fault` item names the misses and the fix you recommend: the coder prompt, the
    annex, or the rungs.
 
+### 9. Pages to open with the runner (the topic's last step)
+
+Many pages refuse our tools: a site bars automated readers, answers 403, or gives a script no text. Those pages are
+gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic ends with one list, opened one page at a time.
+
+1. **Keep the list as you go.** Every page that could not be read is saved when it happens: `blocked: <url> <title> (<why>)`
+   in the search's `places`, or in the searcher file and the closed list when a script opens the pages. A lead without a
+   page goes in a `leads-not-coded.tsv` (`state`, `who`, `lead`). 🔴 A page nobody read is never "nothing found".
+2. **Build it** when the searches are done (and again any time; finished rows keep their result):
+
+   ```bash
+   python3 -I scripts/stage5/unread_pages.py list --topic <key> --words "<regex>" --out <stage5>/unread-pages.tsv \
+     --codes <stage5>/codes --roster <stage5>/roster.tsv [--pages "<glob>" --saved <dir> --closed <json>] [--leads "<glob>"]
+   ```
+
+   `--words` are words that show a page may hold the person's view on **this question**, not words that only name the
+   subject. Keep them in `<stage5>/unread-words.txt`. People already on a rung are left out.
+3. **Clear the plain misses first.** Read the titles of priorities 0 and 1 and mark the ones about something else
+   `done --result skip`. Aim for 60 pages or fewer. Tell the runner the number, with the best five.
+4. **Open them together.** An unattended run stops here with a `NEEDS CHRIS` line: this step needs the runner present.
+   `unread_pages.py next` gives the page; open it in the visible Playwright browser, one page, then wait. The runner
+   says go on, skip or stop. A sign-in, a payment or a "prove you are human" page is the runner's to do or to leave;
+   never get round one, and never loop over the list by script.
+5. **Save what the page says.** Copy the person's own whole sentences, with the question they answer, the date, the
+   speaker and the address. A reporter's words about them are not evidence. Import them as a finding whose `note` says it
+   was read with the runner on that date, then `done --result words`. Other results: `nothing`, `not-them`, `closed`, `gone`.
+6. **Code, write and explain** these people as any others: two blind readers, never the person who opened the page. Our
+   checker cannot fetch the page again, so a placement goes through `approve-batch.ts --hand-checked`. That flag says a
+   person saw the words on the page: use it only for rows of this list with result `words`.
+7. Report how many pages were opened, how many held words, and how many people moved.
