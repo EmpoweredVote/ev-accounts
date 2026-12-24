@@ -132,6 +132,26 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1ccbd0245285daef89c978cd0602489c3f461b24f9711d5655db46205688995d",
+      "kind": "own-words",
+      "url": "https://lapost.us/?p=28965",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "The race has been called and the American people have decided: Joe Biden is the next President of the United States. 100 years after women won their right to vote, a Black woman has been elected Vice President of the United States. This is a proud day for our nation.",
+      "note": "Statement of this person as a county supervisor on the election of Joe Biden and Kamala Harris, printed in full.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude",
+        "fetched_at": "2026-12-24T13:38:00.152Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -180,6 +200,19 @@
       "found": 6,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from council papers"
+      ],
+      "places": [
+        "opened by script: https://lapost.us/?p=28965"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:38:00.152Z",
+      "by": "claude"
     }
   ]
 }
