@@ -3095,6 +3095,59 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2c0f04cdc806431323b4c19cc8e7f92ffccda6cbfebc6f383d335eb6fc887c3d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=259&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-259-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-259-2019 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-259-2019.introduced.txt",
+          "sha256": "0f47e542615631cc863019da6309cf2240d35698a5d4765f309973f108ab8ac0"
+        }
+      }
+    },
+    {
+      "id": "989656f87b91ba157964e4c836a7d5f7a954cbaa63a83c30c8e4f5a5dc44cf7f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=370&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-370-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-370-2021 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state waters",
+        "Bars permits for facilities tied to offshore drilling in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-370-2021.introduced.txt",
+          "sha256": "4f2bd530020b334f7c67577f142372597d4cfdebc7bd28c2eb125b54fce43593"
+        }
+      }
     }
   ],
   "searches": [

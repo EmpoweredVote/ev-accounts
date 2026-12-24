@@ -107,6 +107,7 @@ def live_url(u):
     if m: return f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_{m[1]}/legislation/{m[2]}/{m[4]}_{m[3]}/pdf/'
     u = re.sub(r'^https?://(?:www\.)?legislature\.mi\.gov/', 'https://www.legislature.mi.gov/', u or '')   # http answers 404 (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?ncga\.state\.nc\.us/', 'https://www.ncleg.gov/', u)
+    u = re.sub(r'^https?://(?:www\.)?malegislature\.gov/Document/Bill/(\d+)/(?:House|Senate)/([HS]\d+)\.pdf$', r'https://malegislature.gov/Bills/\1/\2.pdf', u, flags=re.I)   # the old address answers with the home page (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?legis\.state\.tx\.us/tlodocs/', 'https://capitol.texas.gov/tlodocs/', u)   # the old host only redirects (2026-12-23)
     pa = re.match(r'https?://(?:www\.)?legis\.state\.pa\.us/cfdocs/legis/pn/public/btcheck\.cfm\?(.+)', u, re.I)   # so does Pennsylvania's
     if pa:
@@ -416,6 +417,11 @@ def unnumbered_draft(c, f, url, listed):
     if c['state'] == 'ME' and c['kind'] in ('HP', 'SP') and listed:   # a joint resolution prints its draft number (131LR2652) and no paper number (2026-12-23)
         leg = (c['start'] - 2023) // 2 + 131
         return bool(re.search(rf"[?&]paper={c['kind']}0*{c['number']}&.*\bsnum={leg}(?!\d)", url or '')) and bool(re.search(rf'\b{leg}LR\d+', f)) and (ot.title_share(c['title'], f) or 0) >= 0.8
+    if c['state'] == 'HI' and listed:   # a scan: the number is stamped by hand and the text layer loses it (2026-12-23)
+        m = re.match(rf"(?i)https?://(?:data|www)\.capitol\.hawaii\.gov/sessions/session((?:19|20)\d\d)/bills/{c['kind']}0*{c['number']}_(?:[A-Z]+\d+_)*\.(?:pdf|htm)$", url or '')
+        if not m or not c['start'] <= int(m[1]) <= c['end'] or (ot.title_share(c['title'], f[:4000]) or 0) < 0.8: return False
+        if c['kind'] in ('HB', 'SB'): return bool(re.search(rf'(?i)LEGISLATURE,?\s+{m[1]}\b', f[:1500]))
+        return len(re.findall(r"[A-Za-z]{4,}", c['title'])) >= 6   # a resolution prints no year: a long title has to match
     if c['state'] != 'KY' or not listed or not re.search(rf"/{c['start'] % 100:02d}RS/{c['kind']}0*{c['number']}/", url or '', re.I): return False
     return bool(re.search(rf"\b{c['start'] % 100:02d} RS BR \d+", f[:300])) and (ot.title_share(c['title'], f) or 0) >= 0.8
 

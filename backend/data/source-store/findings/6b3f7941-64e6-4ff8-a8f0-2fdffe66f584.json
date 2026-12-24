@@ -611,6 +611,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b4342fa9748ab56513156ba8a6084b55947abecd1bc0a84783e4b8e32d6e9228",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=210&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-210-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-210-2025 (Open States sponsor list): URGING THE STATE TO REJECT ENERGY SOURCES FOUND TO BE HARMFUL OR DESTABILIZING TO OUR CLIMATE SYSTEM AND ENVIRONMENT AND TO COMMIT TO RENEWABLE ENERGY AND THE VALUES OF HAWAII'S RESIDENTS..",
+      "subjects": [
+        "Urges the state to ensure no investment in new fossil fuel projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:23:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-210-2025.introduced.txt",
+          "sha256": "7748765e844fa61f443dffb14141e94e5aefcdb428568232472781b2b5768749"
+        }
+      }
     }
   ],
   "searches": [

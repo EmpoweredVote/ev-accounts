@@ -267,6 +267,87 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2c0ec49cb5a400eafeb934bde4fab70ce2a0da76d02fbb20fdb5d9917da5a371",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H707",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-707-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-707-2013 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells tied to fracking",
+        "Bans toxic chemicals in natural gas extraction"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:20:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-707-2013.introduced.txt",
+          "sha256": "3694cac438d909ad45c58bc8f478fc835cc80c2650d0ea6254520e28db38a3cc"
+        }
+      }
+    },
+    {
+      "id": "626fb6776921714b2814ba912ad90bace03b681a86eaaca93959a348563cbefa",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/189/H677",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MA-H-677-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-677-2015 (LegiScan sponsor list): To regulate hydraulic fracturing.",
+      "subjects": [
+        "Bans Class II injection wells connected with fracking",
+        "Bans using toxic chemicals to extract natural gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-677-2015.introduced.txt",
+          "sha256": "a1c6847c914139843b6a9943f365d8af8cfa7ddc3992e00a02cdfaf5784d7b19"
+        }
+      }
+    },
+    {
+      "id": "c1d1742fd6c9c9c7302cd8dcf38bdcf217e07372ff780bacb02a8f69db58cf85",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H2852",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2852-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-2852-2019 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore drilling and oil and gas leasing in state waters",
+        "Bars renewing or extending existing oil and gas permits and leases in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:10:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-2852-2019.introduced.txt",
+          "sha256": "9ff1be6a20b8038e28f7a91496a7b9bbafdd9f39d3cc4336a41d1962abc7947d"
+        }
+      }
     }
   ],
   "searches": [

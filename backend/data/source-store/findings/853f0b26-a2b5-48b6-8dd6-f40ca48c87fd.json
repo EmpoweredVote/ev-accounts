@@ -428,6 +428,32 @@
           "sha256": "f629ee3e9e20153e557db387a04acf4df87c404daf3c583ba339401758b2e76a"
         }
       }
+    },
+    {
+      "id": "89956c32c0bf96a27ce82e82d7516be6c71247f61c076d6f3d101b78e82a6a96",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/193/H815",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MA-H-815-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-815-2023 (LegiScan sponsor list): To eliminate hydraulic fracturing in the Commonwealth.",
+      "subjects": [
+        "Bans fracking statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-815-2023.introduced.txt",
+          "sha256": "a367582565338f876d8dfab10f3aac624ceb23f2640463295a0ca9ff3d55a8ae"
+        }
+      }
     }
   ],
   "searches": [
