@@ -773,6 +773,88 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1b49cf1ffeec17a6b76c20da960b0b9106f2e5cc08c8bd2bcf83478751e21e4a",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1325?ys=2017RS",
+      "date": "2017-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-1325-2017",
+      "act": "yea",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MD Senate, Third Reading, 2017-03-27: yea (tally 36–10); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MD-HB-1325-2017.introduced.txt",
+          "sha256": "0ab518fbb1e49579d194b24c24ec6f072fb55833a0e412d8053d1b1a77fca2a2"
+        }
+      }
+    },
+    {
+      "id": "0451b6f2aaf9af61095bc6535c67abbbc526d047b903b2e7aa56e47a8cb90309",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0740?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-740-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-740-2017 (Open States sponsor list): Oil and Natural Gas - Hydraulic Fracturing - Prohibition.",
+      "subjects": [
+        "bans fracking for oil or natural gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:47:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-SB-740-2017.introduced.txt",
+          "sha256": "cadde28694fff6e1b470c556481bd5da1b619ac73ee3873cec2ca4fe0f466f27"
+        }
+      }
+    },
+    {
+      "id": "67164b29dcfb60963798836de8965b2f87331788541e0bccb547edb18c5a35e0",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0862?ys=2017RS",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MD-SB-862-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MD-SB-862-2017 (Open States sponsor list): Environment - Hydraulic Fracturing - Moratorium and Referenda.",
+      "subjects": [
+        "extends the pause on fracking permits by two years, to October 2019",
+        "bars fracking in any local jurisdiction unless its voters approve it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:47:24.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/MD-SB-862-2017.introduced.txt",
+          "sha256": "599b2349ae70d5c29d30110da0af25d8c5ee4e1fa8d80113183cb678fcb36fb4"
+        }
+      }
     }
   ],
   "searches": [

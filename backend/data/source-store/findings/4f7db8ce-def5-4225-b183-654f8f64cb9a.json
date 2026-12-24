@@ -1468,6 +1468,47 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "e411032b2f28b9acbca5fb684f51b228a8f6829ff5ad18ed0394d9fb272322da",
+      "kind": "own-words",
+      "url": "https://www.kold.com/2024/10/26/arizona-lawmakers-agree-theres-an-immigration-crisis-disagree-solutions/",
+      "date": "2024-10",
+      "date_precision": "month",
+      "passage": "This is about getting the worst of the worst. The problem that we have is that the border patrol is so preoccupied with processing all the phony asylum seekers at the ports of entry that there are few border agents that are in the middle areas,",
+      "note": "Quoted by KOLD on Prop 314, the state border enforcement ballot measure",
+      "subjects": [
+        "asylum",
+        "state border law"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "40358cfb9db375df9439b5f1719b2d9d3608af38a6bf024d28e90ee76f4c865b",
+      "kind": "own-words",
+      "url": "https://azcapitoltimes.com/news/2025/05/30/republican-immigration-efforts-continue-despite-vetoes",
+      "date": "2025-05",
+      "date_precision": "month",
+      "passage": "They were going through a legal process to try to scam the federal government based on their illegal claim of refugee status,",
+      "note": "Quoted in Arizona Capitol Times about asylum claims of people arrested at immigration court",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1538,6 +1579,20 @@
       "found": 6,
       "at": "2026-11-11T04:05:27.731Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Kavanagh\" Arizona state senator asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

@@ -1038,6 +1038,35 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fc170f4ecb29007f26e6ed6e7b48bfb7e50c874adf8621f75953feb080369e4d",
+      "kind": "record",
+      "url": "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1390&item=1&snum=131",
+      "date": "2024-01-18",
+      "date_precision": "day",
+      "instrument_id": "ME-HP-1390-2023",
+      "act": "yea",
+      "motion": "ADOPTION",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ME House, ADOPTION, 2024-01-18: yea (tally 74–55); census gate: none.",
+      "subjects": [
+        "Urges the United States to support a treaty that would end new fossil fuel development and phase out existing production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:52:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-10/ME-HP-1390-2023.introduced.txt",
+          "sha256": "0fea1ac19bd1535316e3469238ad471ad26f3ba8fe2e46bf56bf9ed31e900535"
+        }
+      }
     }
   ],
   "searches": [

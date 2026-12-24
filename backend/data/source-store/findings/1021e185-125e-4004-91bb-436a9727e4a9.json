@@ -267,6 +267,47 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6c334e276660a52b21fe3a1c97fd0c57d7c36a2e6636468ecf91c55b5858a045",
+      "kind": "own-words",
+      "url": "https://news.mt.gov/Governors-Office/Governor_Gianforte_Leads_25-State_Effort_Pressing_President_Biden_for_Data_on_Illegal_Migrants",
+      "date": "2023-09-19",
+      "date_precision": "day",
+      "passage": "As governors, we call on you to provide honest, accurate, detailed information on where the migrants admitted at the southern border are being relocated in the United States, in addition to comprehensive data on asylum claim timelines and qualification rates, and successful deportations,",
+      "note": "Letter to the president led by the governor with other governors, asking for data on migrants admitted at the southern border and asylum claims",
+      "subjects": [
+        "asylum",
+        "border crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7167343d869485b12b61bf7839d3e09733318daea55e61144a45a83a0a3955cb",
+      "kind": "own-words",
+      "url": "https://news.mt.gov/Governors-Office/Governor_Gianforte_Leads_25-State_Effort_Pressing_President_Biden_for_Data_on_Illegal_Migrants",
+      "date": "2023-09-19",
+      "date_precision": "day",
+      "passage": "The crisis at the southern border extends to every state. As a result of your policies which incentivize illegal immigration, our states are carrying the burden of both the years-long surge in illegal border crossings and cartels’ coordinated trafficking of drugs and human beings,",
+      "note": "Same letter to the president, on illegal border crossings and federal policy",
+      "subjects": [
+        "border crossings"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -325,6 +366,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Greg Gianforte\" Montana governor OR \"attorney general\" asylum seekers border limits: finished",
+        "search 2 \"Greg Gianforte\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"executive order\" OR \"crossed illegally\": finished"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

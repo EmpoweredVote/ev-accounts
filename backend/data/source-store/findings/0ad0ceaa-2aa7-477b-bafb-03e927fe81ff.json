@@ -777,6 +777,27 @@
           "sha256": "451ff95e716c58a9fb480153504f89db9f883a34c493941ff6715aaa208764ec"
         }
       }
+    },
+    {
+      "id": "0b544386548951e241e5e84139416a061c57d539df3a84b3067d3e676825e8bf",
+      "kind": "own-words",
+      "url": "https://journals.senate.texas.gov/SJRNL/884/HTML/88S4SJ11-09-FA.HTM",
+      "date": "2023-11-09",
+      "date_precision": "day",
+      "passage": "Okay. Then, and then another thing I will point out, I think that's important for people to realize is that you do include affirmative defenses in here. So, if a person is, in fact, lawfully present because they are seeking asylum or they've gotten",
+      "note": "Texas Senate floor debate transcript; on asylum-seeker defenses in the state bill to arrest people who cross",
+      "subjects": [
+        "state border arrests",
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -829,6 +850,20 @@
       "found": 3,
       "at": "2026-10-30T15:13:20.898Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joan Huffman\" Texas state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

@@ -40,6 +40,27 @@
         "fetched_at": "2026-12-23T13:48:20.050Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c522c3ab1cc35388ad07f9c9c4d0550728f54378c9a6390aca989b2950f22f5e",
+      "kind": "own-words",
+      "url": "https://www.osc.ny.gov/press/releases/2024/01/state-comptroller-dinapoli-statement-new-york-city-mayors-2024-state-city-address",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "passage": "The city needs federal funding and policy changes to help manage asylum seeker costs.",
+      "note": "Statement on New York City Mayor's 2024 State of the City address, on asylum seeker costs",
+      "subjects": [
+        "asylum seekers",
+        "federal funding"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -74,6 +95,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Thomas DiNapoli\" New York Comptroller asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

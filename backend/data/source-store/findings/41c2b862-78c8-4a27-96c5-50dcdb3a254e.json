@@ -168,6 +168,46 @@
         "fetched_at": "2026-12-23T16:47:37.015Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e3ac117be9e57bac2c05d7f598112650aa1135936562749f02a5f7a1c7ac0469",
+      "kind": "own-words",
+      "url": "https://tucson.com/opinion/column/article_ef5f22bc-c845-11ef-a83c-1b8f2bb1ed12.html",
+      "date": "2025-01-02",
+      "date_precision": "day",
+      "passage": "We all know that the asylum-seeking process is a total farce. Say just the right words at the right times to the right people and you get a pass to enter our country and to see an immigration judge in say, six, seven, ten or more years.",
+      "note": "Opinion column by Christy in the Arizona Daily Star; on the asylum process",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "afe9da5e3262ff94f7c78754dbe014fbb287732bcffd2b048677db2d933cb07c",
+      "kind": "own-words",
+      "url": "https://www.kold.com/2024/02/07/taxpayers-footing-bill-hundreds-airline-tickets-asylum-seekers-pima-county/?outputType=amp",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "passage": "We were always led to believe, in order to seek legal asylum, you had to have a sponsor and somebody was going to pay for your transportation",
+      "note": "Pima County Board of Supervisors meeting; on what asylum seekers need and who pays for their travel",
+      "subjects": [
+        "asylum"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -211,6 +251,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve Christy\" Pima County Arizona asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

@@ -941,6 +941,27 @@
           "sha256": "6d0508c40b16e967bbef1d966249d822c27889a003020b8bf445e25e9a414868"
         }
       }
+    },
+    {
+      "id": "7c79f55a20588c4937243614ad6dfd55d87ef12ce9857a828fc38a3ae50e9a7f",
+      "kind": "own-words",
+      "url": "https://www.arizonasenatedemocrats.com/post/legislative-democrats-disgusted-by-recent-immigration-policies-introduced-promise-to-keep-fighting",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "passage": "Criminalizing a humanitarian crisis is immoral, un-Christian, and un-American. The similar bill passed in Texas has led to the reawakening of the national giant Latino force. SB1231 and HB2821 would interfere with an individual’s legal ability to seek asylum, which is allowed under federal law. It’s time for our legislature to work together to find humane solutions to our immigration issues -- solutions that create a fair system that allows everyone to seek the American Dream like my family did.”",
+      "note": "Statement in a legislative legislators' press release on state bills SB1231 and HB2821 modeled on a Texas border law",
+      "subjects": [
+        "asylum",
+        "state border arrest plans"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1090,6 +1111,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Cesar Aguilar\" Arizona state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

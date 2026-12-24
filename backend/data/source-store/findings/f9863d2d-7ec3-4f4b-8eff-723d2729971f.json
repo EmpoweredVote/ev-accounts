@@ -1,6 +1,28 @@
 {
   "politician_id": "f9863d2d-7ec3-4f4b-8eff-723d2729971f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d1ddb98d65d1590124de041897a0a016be7cb51ac7c55609eda7c303954c8da3",
+      "kind": "own-words",
+      "url": "https://illinoiscomptroller.gov/newsroom/press-releases/comptroller-mendoza-launches-new-online-portal-to-track-state-spending-on-asylum-seekers",
+      "date": "2024-02-20",
+      "date_precision": "day",
+      "passage": "While the state is incurring expenses that, frankly, should be paid by the federal government, I want to make sure that taxpayers know exactly what the state is spending money on when it comes to the arrival and care of asylum seekers,",
+      "note": "Press release launching a portal on state spending for asylum seekers",
+      "subjects": [
+        "asylum seekers",
+        "federal responsibility"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -33,6 +55,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Susana Mendoza\" Illinois Comptroller asylum seekers border immigration: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

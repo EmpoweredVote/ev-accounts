@@ -840,6 +840,27 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b092816fe12f54c8c51a2e71696b254815b0979316aa8b43381247cbf78f99c8",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/texas-legislator-defends-new-law-allowing-police-to-arrest-migrants-who-entered-illegally",
+      "date": "2023-12-19",
+      "date_precision": "day",
+      "passage": "We're not. First of all, there's a distinction. We're not deporting anyone. We're ordering them to return. And it's not unfair to ask someone to go back to where they came from if they got here illegally. And so there's a distinction there. And I think there's a legal distinction. We're not getting into deportation.",
+      "note": "PBS NewsHour interview on the Texas law letting state judges order people who cross illegally to return",
+      "subjects": [
+        "state border law",
+        "order to return"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -904,6 +925,20 @@
       "found": 2,
       "at": "2026-10-30T20:03:40.576Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"David Spiller\" Texas state representative asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }

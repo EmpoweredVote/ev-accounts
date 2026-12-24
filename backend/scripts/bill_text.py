@@ -102,7 +102,7 @@ def canon_years(state, start, end, special):
 
 def live_url(u):
     """The address that answers today, for moved state sites the datasets still list under the old one (checked 2026-11-14 and
-    2026-11-16, data/legislatures/ky.json and oh.json; Michigan, North Carolina, Texas and Pennsylvania 2026-12-23). Every other address comes back as it is."""
+    2026-11-16, data/legislatures/ky.json and oh.json; Michigan, North Carolina, Minnesota, Texas and Pennsylvania 2026-12-23). Every other address comes back as it is."""
     m = re.fullmatch(r'https?://search-prod\.lis\.state\.oh\.us/solarapi/v1/general_assembly_(\d+)/(?:bills|resolutions)/([a-z]+\d+)/([A-Z]+)/(\d+)/[^/?]+\?format=pdf', u or '')
     if m: return f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_{m[1]}/legislation/{m[2]}/{m[4]}_{m[3]}/pdf/'
     u = re.sub(r'^https?://(?:www\.)?legislature\.mi\.gov/', 'https://www.legislature.mi.gov/', u or '')   # http answers 404 (2026-12-23)
@@ -113,6 +113,8 @@ def live_url(u):
         q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(pa[1]).items()}
         if all(q.get(k, '').isalnum() for k in ('sessyr', 'sessind', 'billbody', 'billtyp', 'billnbr', 'pn')):
             return f"https://www.palegis.us/legislation/bills/text/PDF/{q['sessyr']}/{q['sessind']}/{q['billbody']}{q['billtyp']}{int(q['billnbr'])}/PN{q['pn'].zfill(4)}"
+    m = re.fullmatch(r'https?://www\.revisor\.mn\.gov/bills/text\.php\?number=([A-Z]+)(\d+)&version=(\w+)&session=ls(\d+)&session_year=(\d+)&session_number=(\d+)&type=resolution&format=pdf', u)
+    if m: return f'https://www.revisor.mn.gov/bills/{m[4]}/{m[5]}/{m[6]}/{m[1]}/{m[2]}/versions/{m[3]}/pdf/'   # the old address of a resolution answers 404 (2026-12-23)
     return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
 
 
@@ -176,6 +178,11 @@ def choose(b, cands, session=None, special=None, title=None):
         twin = next((y for y in c if y is not x and y['special'] == x['special'] and y['start'] <= x['end'] and x['start'] <= y['end']
                      and (y['texts'] or y['session'] == 'our store') and (ot.title_share(x['title'], y['title']) or 0) >= .9), None)
         if twin: twin['bill_uuid'] = twin.get('bill_uuid') or x.get('bill_uuid'); c = [y for y in c if y is not x]
+    # the same when both list a text (Georgia: LegiScan 2019-2020, Open States 2019-2019): same start, same title; the longer range stays
+    for x in list(c):
+        twin = next((y for y in c if y is not x and y['special'] == x['special'] and y['start'] == x['start'] and y['end'] > x['end'] and y['texts']
+                     and (ot.title_share(x['title'], y['title']) or 0) >= .9 and (ot.title_share(y['title'], x['title']) or 0) >= .9), None)
+        if twin and not session: twin['bill_uuid'] = twin.get('bill_uuid') or x.get('bill_uuid'); c = [y for y in c if y is not x]
     if special is not None: c = [x for x in c if x['special'] == special]
     if session: c = [x for x in c if f"{x['start']}-{x['end']}" == (session if '-' in session else f'{session}-{session}')]
     shown = lambda L: '; '.join(f"{x['start']}-{x['end']}{' special ' + x['special'] if x['special'] else ''}: {x['title'][:90]}" for x in L)
@@ -406,6 +413,9 @@ def number_seen(c, head):
 
 def unnumbered_draft(c, f, url, listed):
     """Kentucky's introduced PDF prints a draft number (BR 816) and no bill number. Its address is then the proof: listed for this bill, and naming it."""
+    if c['state'] == 'ME' and c['kind'] in ('HP', 'SP') and listed:   # a joint resolution prints its draft number (131LR2652) and no paper number (2026-12-23)
+        leg = (c['start'] - 2023) // 2 + 131
+        return bool(re.search(rf"[?&]paper={c['kind']}0*{c['number']}&.*\bsnum={leg}(?!\d)", url or '')) and bool(re.search(rf'\b{leg}LR\d+', f)) and (ot.title_share(c['title'], f) or 0) >= 0.8
     if c['state'] != 'KY' or not listed or not re.search(rf"/{c['start'] % 100:02d}RS/{c['kind']}0*{c['number']}/", url or '', re.I): return False
     return bool(re.search(rf"\b{c['start'] % 100:02d} RS BR \d+", f[:300])) and (ot.title_share(c['title'], f) or 0) >= 0.8
 

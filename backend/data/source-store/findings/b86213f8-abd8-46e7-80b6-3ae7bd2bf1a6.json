@@ -425,6 +425,67 @@
         "fetched_at": "2026-12-23T13:48:20.055Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5a8583d9a204cda8779747b192970c10d4cadfd7e5bb1421250b9d307bdd62a0",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50409004/controversial-border-policy-stays--for-now-utah-gov-cox-says-repealing-it-would-be-a-mistake",
+      "date": "2022-05-19",
+      "date_precision": "day",
+      "passage": "With the rush that we're seeing at the border right now, we're not prepared for that. The United States is not prepared for that, so I think we need to keep that in place until we can fix these other problems,",
+      "note": "Monthly PBS Utah news conference, on keeping Title 42 in place",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e3cacd78faa5cf55b51221a6e1f1a3fcac78e7f2dbcff9ba63fe4319726f024c",
+      "kind": "own-words",
+      "url": "https://www.deseret.com/utah/2024/03/05/utah-governor-spencer-cox-alejandro-mayorkas-biden-asylum-seekers-immigration",
+      "date": "2024-03-02",
+      "date_precision": "day",
+      "passage": "This is the debate I had with the President at the White House. He said his attorneys told him he doesn’t have the authority to take any executive action at the border. I disagreed (and that hasn’t stopped him before).",
+      "note": "Post on X about his discussion with the president on executive action at the border",
+      "subjects": [
+        "executive action at border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "76fe184a29577516ef50356a0734745e73156b54235fe25d03cd42b51e33e8ca",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50409004/controversial-border-policy-stays--for-now-utah-gov-cox-says-repealing-it-would-be-a-mistake",
+      "date": "2022-05-19",
+      "date_precision": "day",
+      "passage": "We should make illegal immigration more difficult.",
+      "note": "Same news conference, on immigration changes in place of ending Title 42",
+      "subjects": [
+        "border crossings",
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T02:54:31Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -536,6 +597,21 @@
       "found": 6,
       "at": "2026-12-23T13:48:20.055Z",
       "by": "statewide search 2026-12-23"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Spencer J. Cox\" Utah governor OR \"attorney general\" asylum seekers border limits: finished",
+        "search 2 \"Spencer J. Cox\" asylum \"Remain in Mexico\" OR \"border bill\" OR \"executive order\" OR \"crossed illegally\": finished"
+      ],
+      "found": 3,
+      "at": "2026-12-24T02:54:31Z",
+      "by": "border-security search of everyone, part 1"
     }
   ]
 }
