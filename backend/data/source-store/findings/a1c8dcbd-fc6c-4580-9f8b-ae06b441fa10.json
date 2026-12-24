@@ -1,6 +1,133 @@
 {
   "politician_id": "a1c8dcbd-fc6c-4580-9f8b-ae06b441fa10",
-  "findings": [],
+  "findings": [
+    {
+      "id": "845b461730670f32dfed04a2012a52e9d603cf7c5893c96fe0fa23670e79e6e9",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/boulder-county-commissioners-unanimously-approve-gun-violence-prevention-ordinances/",
+      "date": "2022-08-03",
+      "date_precision": "day",
+      "passage": "These ordinances are for all of us who have been hurt by gun violence, either directly or indirectly, and provide examples of what other communities and our State can do to address gun violence in this country. Waiting periods for acquiring a firearm, background checks, prohibition on the sale of assault weapons and large capacity magazines, age restrictions, bans on unlicensed ‘ghost guns’, and restricting guns in public places like playgrounds and places of worship are the steps we’ve taken today.",
+      "note": "Quoted as board chair in a county release on the adopted county gun ordinances",
+      "subjects": [
+        "assault weapons ban",
+        "waiting periods",
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "292f133becb21883b802a45e93f1dfef9896b48d7a728230d73329331f1e9ce9",
+      "kind": "record",
+      "url": "https://bouldercounty.gov/news/boulder-county-commissioners-unanimously-approve-gun-violence-prevention-ordinances/",
+      "date": "2022-08-02",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "voted with the board to adopt five county ordinances on age limit, waiting period, sensitive places, assault weapons and ghost guns",
+      "local_record": true,
+      "note": "voted with the board to adopt five county ordinances on age limit, waiting period, sensitive places, assault weapons and ghost guns The page says: At the August 2 public hearing, the Commissioners voted 3-0 to adopt the ordinances with immediate effect.",
+      "subjects": [
+        "assault weapons ban",
+        "minimum age",
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "32e06ef7f34c6eabb3b3e40293b5bb7b2f1d8f633836bdafdc5332e74ab87c34",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/boulder-county-commissioners-to-declare-june-as-gun-violence-awareness-and-prevention-month-and-take-action-to-reduce-gun-violence/",
+      "date": "2022-06-02",
+      "date_precision": "day",
+      "passage": "I was ready to take action when Colorado suffered the nation’s first school shooting at Columbine High School in 1999. I was ready to take action when I was teaching in the classroom and participating in active shooter drills with my students. I was ready to take action when I waited to see my children at their school after a lockdown due to a gun on campus. And I am ready to take action this month as an elected official representing Boulder County, to pass ordinances that will protect the lives of children and adults in our communities.",
+      "note": "Signed statement in a county release on planned county gun ordinances",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d5c54ef25ee895e74edaa13da1d8398cea0c0c88deb4191f2eae31a10857bc5b",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/boulder-county-commissioners-propose-ordinances-to-address-gun-violence/",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "passage": "At the start of the month, the Board of Commissioners joined other communities across the country in declaring June to be Gun Violence Awareness and Prevention Month, and reiterated our long-standing commitment to the prevention of gun violence,” said Board of Commissioners Chair Marta Loachamin. “While we will continue to support state and federal progress, we need to continue to take action at a local level to protect our communities.",
+      "note": "Quoted as board chair in a county release introducing county gun ordinances",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e30a7428f79431f68356d9aa3ac1c4fdab6b57ebb826b167e2d350326eb24afb",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/?p=194969",
+      "date": "2024-06-04",
+      "date_precision": "day",
+      "passage": "WHEREAS, banning assault weapons in Colorado will prevent and reduce mass shooting injuries and deaths and this essential action to protect our residents is long overdue; and",
+      "note": "2024 county proclamation adopted by the commissioners, on a state assault weapons ban",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8929e4ea09641b79a0375029c0a90c1f0f5ed893b71c43889016bc68a61f3fca",
+      "kind": "own-words",
+      "url": "https://bouldercounty.gov/news/today-is-national-gun-violence-awareness-day/",
+      "date": "2025-06-05",
+      "date_precision": "day",
+      "passage": "Semi-automatic Firearms and Rapid Fire Devices: SB25-003 prohibits selling, transferring, purchasing certain semi-automatic weapons, with exceptions, or if a person has taken specific hunter and firearm education courses.",
+      "note": "2025 county proclamation signed by the commissioners, listing a supported state bill on semi-automatic firearms",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +158,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Marta Loachamin\" Boulder County Colorado guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

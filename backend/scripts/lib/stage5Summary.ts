@@ -301,11 +301,14 @@ export function billTextProblems(draft: SummaryDraft, findings: Finding[], hasTe
 /**
  * He, she, his or her outside a quotation. Nobody's pronouns are on file, so a draft uses the surname or "they".
  * Kept out of lintSummary: summary-assemble calls it before any check is paid for (360 saved summaries, 2026-12-23).
+ * `name` lets a surname through: a mayor named Kaohly Her was refused for "Her sponsored a bill" (2026-12-24). Only the
+ * capitalised surname itself passes; "her" and every other pronoun are still refused.
  */
-export function pronounProblems(draft: SummaryDraft): string[] {
+export function pronounProblems(draft: SummaryDraft, name = ''): string[] {
+  const surname = name.replace(/,?\s+(?:jr|sr|ii|iii|iv)\.?$/i, '').trim().split(/\s+/).pop() ?? '';
   return draft.sentences.flatMap((s, i) => {
     const text = partsOf(s).map((p) => p.text.trim()).join(' ').replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, ' ');
-    const m = /\b(?:[Hh]e|[Ss]he|[Hh]is|[Hh]ers?|[Hh]im|[Hh]imself|[Hh]erself)\b/.exec(text);
+    const m = [...text.matchAll(/\b(?:[Hh]e|[Ss]he|[Hh]is|[Hh]ers?|[Hh]im|[Hh]imself|[Hh]erself)\b/g)].find((x) => x[0] !== surname);
     return m ? [`sentence ${i + 1}: uses the pronoun "${m[0]}"; write the surname or "they" (a quotation may keep it)`] : [];
   });
 }

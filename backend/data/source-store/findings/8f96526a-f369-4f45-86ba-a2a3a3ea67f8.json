@@ -104,6 +104,81 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aad5e7bc230605697ae14b07da06903bca141d2e9d6fa9159114f0d5b413d62a",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5078&year=2021",
+      "date": "2022-02-09",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5078-2022",
+      "act": "yea",
+      "motion": "floor vote, WA Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Washington Senate: yea on WA-SB-5078-2022, 2022-02-09. SB5078 (2021-2022 Regular): Addressing firearm safety measures to increase public safety. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8101d4260065e1d299e279147bbca3afc22e6fbe7e38e902880c2b31a844404b",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=1562&Year=2023&Initiative=false",
+      "date": "2023-04-11",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1562-2023",
+      "act": "yea",
+      "motion": "floor vote, WA Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Washington Senate: yea on WA-HB-1562-2023, 2023-04-11. HB1562 (2023-2024 Regular): Reducing the risks of lethality and other harm associated with gun violence, gender-based violence, and other types of violence. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e0d25acb6a9d63fad3fbdc5afb9738e306bb72c7f01c0402bf54f5be34281a88",
+      "kind": "record",
+      "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=1630&year=2021",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "WA-HB-1630-2022",
+      "act": "yea",
+      "motion": "floor vote, WA Senate",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Washington Senate: yea on WA-HB-1630-2022, 2022-03-01. HB1630 (2021-2022 Regular): Establishing restrictions on the possession of weapons in certain locations. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -136,6 +211,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Christine Rolfes\" Kitsap County Washington guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

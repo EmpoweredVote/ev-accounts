@@ -1,6 +1,27 @@
 {
   "politician_id": "1dfe0787-ceed-46e7-93f9-c005e81e3bd1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "74f42fe1c78c97dd61cd6eb6eea8e28c3b3f6c0fdd417ecd2e831fb28725c9fb",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/durham-city-council-at-large-nate-baker/",
+      "date": "2023-09-19",
+      "date_precision": "day",
+      "passage": "Gun violence – Underlying our violent crime problems are federal and state governments choosing not to invest in housing, education, and fundamental social needs; a powerful gun lobby that sinks meaningful gun control legislation; and a staggeringly unjust criminal justice system.",
+      "note": "INDY Week candidate questionnaire answer on gun violence and gun control legislation",
+      "subjects": [
+        "gun laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +51,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Nate Baker\" Durham North Carolina guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

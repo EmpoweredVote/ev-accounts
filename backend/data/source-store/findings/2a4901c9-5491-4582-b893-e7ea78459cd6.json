@@ -1,6 +1,27 @@
 {
   "politician_id": "2a4901c9-5491-4582-b893-e7ea78459cd6",
-  "findings": [],
+  "findings": [
+    {
+      "id": "eac05f00bcf7941aff106d710c16b11ed4eab93a62da6efca242aa07c777687f",
+      "kind": "own-words",
+      "url": "https://tallahasseereports.com/?p=217301",
+      "date": "2020-11-02",
+      "date_precision": "day",
+      "passage": "pro second amendment",
+      "note": "Interview on his election and political stances, describing himself on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +52,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rocky Hanna\" Leon County Florida guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,51 @@
 {
   "politician_id": "e6682850-601f-4017-b4e7-d9cd4be47aea",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ec8b0fa7ba6781a66717e8ac7d7afe50bb4508dda45aa166ac90b362cd1e251a",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2026/02/20/portland-councilor-loretta-smith-open-carry",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "It’s a defensive mechanism,” Smith told OPB Thursday. “If people know that you’re a serious person and you’re going to protect yourself they’re not going to be as quick to mess with you.",
+      "note": "Told OPB why councilors should be allowed to openly carry firearms at City Hall",
+      "subjects": [
+        "open carry",
+        "carry in government buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "92d79198ba32b53b763ea38f7375bdc0e2254d854058f539a0ade8c33b1e343f",
+      "kind": "record",
+      "url": "https://www.opb.org/article/2026/02/20/portland-councilor-loretta-smith-open-carry",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "withdrew a drafted proposal to let councilors openly carry firearms on city business",
+      "local_record": true,
+      "note": "withdrew a drafted proposal to let councilors openly carry firearms on city business The page says: Portland City Councilor Loretta Smith has rescinded a proposal that would have allowed city councilors to openly carry a firearm while conducting city business.",
+      "subjects": [
+        "open carry",
+        "carry in government buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +75,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Loretta Smith\" Portland Oregon guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

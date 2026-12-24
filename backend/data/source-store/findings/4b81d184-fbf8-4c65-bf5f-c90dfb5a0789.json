@@ -1,6 +1,28 @@
 {
   "politician_id": "4b81d184-fbf8-4c65-bf5f-c90dfb5a0789",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dbee06858d6f6100a2475582271bd154c002c466399f2787e728946be5af0572",
+      "kind": "own-words",
+      "url": "https://www.stpaul.gov/news/city-saint-paul-introduce-gun-violence-prevention-ordinance-october-22",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "“The time for half-measures has passed. Every day we delay action we risk another tragedy. Inaction tells our residents and our children that we value political convenience over their safety. I’m eager to support my colleagues and to partner with other local partners to keep our communities safe and to pass reasonable and long overdue firearm regulations such as restricting firearms in our parks and libraries and banning assault weapons.”",
+      "note": "Statement in a city release on the proposed St. Paul gun violence prevention ordinance",
+      "subjects": [
+        "assault weapons ban",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +53,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"HwaJeong Kim\" Saint Paul Minnesota guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }
