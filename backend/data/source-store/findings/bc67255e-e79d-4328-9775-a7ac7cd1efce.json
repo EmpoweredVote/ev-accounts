@@ -360,6 +360,69 @@
           "sha256": "06dfe20a16e9842ab2bdbddef8f76685629d4cdc8d3f6c3a44aac626e5c4c4cc"
         }
       }
+    },
+    {
+      "id": "51823334bc4737eef72828542be7c5d0924e9cd9982c87a9ce634afb8a867e34",
+      "kind": "own-words",
+      "url": "https://www.tribtalk.org/2017/11/08/we-can-prevent-gun-violence-in-texas-now/",
+      "date": "2017-11-08",
+      "date_precision": "day",
+      "passage": "Pass universal background checks. Quick, simple, and if you're a law-abiding citizen, no problem.",
+      "note": "Op-ed signed by Gina Hinojosa as a state representative; one of ten measures the op-ed calls things Texas leaders can do to address gun violence.",
+      "subjects": [
+        "check every gun buyer",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 26 (2026-12-23)",
+        "fetched_at": "2026-12-24T02:18:24.250Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c155ac45aa4340c04344abbee03403164dd4d62ff046549cd3dd9f910058e2df",
+      "kind": "own-words",
+      "url": "https://www.tribtalk.org/2017/11/08/we-can-prevent-gun-violence-in-texas-now/",
+      "date": "2017-11-08",
+      "date_precision": "day",
+      "passage": "Require a “License to Carry” for long guns. Create lethal violence protective orders to allow courts to temporarily prohibit people at high risk of harming themselves or others from firearm possession.",
+      "note": "Same signed op-ed: a license for carrying long guns, and court orders that take guns from a person found to be a danger.",
+      "subjects": [
+        "license to carry long guns",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 26 (2026-12-23)",
+        "fetched_at": "2026-12-24T02:18:24.250Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8fdc9a29931995730160bcfb3378355ee5e27c9b6ddbf046729fa8921c537a94",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/politics/articles/hinojosa-stages-debate-governors-mansion-211405798.html",
+      "date": "2026-10-15",
+      "date_precision": "day",
+      "passage": "They were asking for the simplest, most reasonable request to raise the age to buy an assault style weapon from 18 to 21. I support that, and when it comes to guns, that will be my priority out of decency and decency for what was lost,",
+      "note": "Direct quote in a news story, said as the nominee for governor outside the Governor's Mansion, about the parents of the Uvalde victims.",
+      "subjects": [
+        "minimum age to buy a gun",
+        "assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 26 (2026-12-23)",
+        "fetched_at": "2026-12-24T02:18:24.250Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -475,6 +538,28 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "red-flag orders",
+        "minimum age to buy a gun",
+        "assault-style guns",
+        "carry without a permit",
+        "Second Amendment"
+      ],
+      "places": [
+        "signed op-ed in TribTalk, 2017-11-08 (read, two passages saved)",
+        "news story with direct quotes, 2026-10-15 (read, one passage saved)",
+        "blocked: https://ginafortexas.com/ (403)",
+        "five web searches on the name plus gun words",
+        "LegiScan datasets on disk, sponsor lists 2017-2025: HB 131 (2019, risk orders, joint author) and firearm bills on false statements, unlawful transfer and storage; not loaded, the texts of 2017 and 2019 were refused by the bill-text tool"
+      ],
+      "found": 3,
+      "at": "2026-12-24T02:18:24.250Z",
+      "by": "gun-policy Stage 5 step 26 (2026-12-23)"
     }
   ]
 }

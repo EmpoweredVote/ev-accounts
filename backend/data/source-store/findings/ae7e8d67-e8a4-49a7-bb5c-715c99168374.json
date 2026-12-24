@@ -559,6 +559,53 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "69a4922c7add26a608487bab0558f20ab547657faf0a5a7c1b216cb12d29462d",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2968",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2968-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, OLIS OData MeasureSponsors",
+      "note": "prime sponsor of OR-HB-2968-2023 (chief sponsor in the legislature's own data, \"Rep Smith DB\"): HB2968 (2023 Regular): Relating to firearms.",
+      "subjects": [
+        "end crime of carrying a concealed firearm or concealed handgun in a vehicle",
+        "public-building owners may ban firearms with posted signs"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 26 (2026-12-23), api.oregonlegislature.gov MeasureSponsors",
+        "fetched_at": "2026-12-24T02:21:27.258093Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8c80b98f7077812b28ff2c382e4a9bf485b41573ba1e0a80cab392307d67501c",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2023R1/Measures/Overview/HB2936",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2936-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, OLIS OData MeasureSponsors",
+      "note": "co sponsor of OR-HB-2936-2023 (regular sponsor in the legislature's own data, \"Rep Smith DB\"): HB2936 (2023 Regular): Relating to firearms.",
+      "subjects": [
+        "repeal safe-storage, theft-reporting and minor-supervision requirements",
+        "repeal limits on concealed licensees in Capitol, airports and school grounds",
+        "cut concealed handgun license fees"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 26 (2026-12-23), api.oregonlegislature.gov MeasureSponsors",
+        "fetched_at": "2026-12-24T02:21:27.258093Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
