@@ -1,6 +1,27 @@
 {
   "politician_id": "a5832455-f2b6-4dae-9523-5bb0f84b1e41",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d64e6bddd31a9f8896541314d88679dc83cdc0771f510dcd00419b3dce97c277",
+      "kind": "own-words",
+      "url": "https://pamphleteer.co/newsletter/q-a-with-courtney-johnston/",
+      "date": "2024-07-18",
+      "date_precision": "day",
+      "passage": "I am ready to take my no-nonsense approach to Washington to reduce spending, close our Southern Border, and be the Member of Congress Middle Tennesseans deserve",
+      "note": "As a candidate for Congress and city council member.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T12:27:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

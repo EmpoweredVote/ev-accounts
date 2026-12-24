@@ -1,6 +1,27 @@
 {
   "politician_id": "1018a81d-652c-46bb-9e18-3adf91d1f474",
-  "findings": [],
+  "findings": [
+    {
+      "id": "05b00cb8be69136c920754679c29cc227fb8814891eb47c0f1310fd24fc7a27e",
+      "kind": "own-words",
+      "url": "https://electerikaevans.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Stand up to attacks on the rights of immigrants and asylum seekers",
+      "note": "Issues page of the own campaign site, a goal for the office of city attorney.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T05:10:14Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,47 @@
 {
   "politician_id": "3ce8b7fa-a703-45be-9e07-71b1a8ebfa8d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c74d4d85bc52eb8356ca39c0d04a188a1da0e0b1d7d80c9241b1b15906d3abb1",
+      "kind": "own-words",
+      "url": "https://www.sarahernandez.com/platform",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As an attorney who has won asylum cases for pro bono clients and spent countless hours inside private immigration detention centers, I’ve seen firsthand the cruelty and dysfunction of our immigration system",
+      "note": "Platform page of the own campaign site.",
+      "subjects": [
+        "asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T10:29:54Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "de2f6f74a05dea70eb76b3493befee1ae74eb3abb53da4d112a4e920f4fea05f",
+      "kind": "own-words",
+      "url": "https://thelalocal.org/government/election/election-senate-district-26-candidates/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As an immigration attorney, I have provided pro bono legal support to asylum seekers, worked with people inside immigration detention centers, and helped young immigrants protect their DACA status. I have seen firsthand the fear families experience when our immigration system threatens to tear them apart",
+      "note": "Written answer in a voter guide of a news site, as a candidate for state senate.",
+      "subjects": [
+        "asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T10:29:51Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

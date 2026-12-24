@@ -1,6 +1,47 @@
 {
   "politician_id": "c00c1058-beea-41c7-80dd-3de2681683fc",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10f0bffc7ed312b8679296ada25b436039b79ef794df223ffb0e9398d5a1b112",
+      "kind": "own-words",
+      "url": "https://tribtown.com/2022/04/30/qs-candidates-for-sheriff/",
+      "date": "2022-04-30",
+      "date_precision": "day",
+      "passage": "I’m currently working with the Indiana Sheriffs’ Association in the fight to keep Title 42 intact. The drugs reaching Jackson County come from the Mexican border. Our current president cannot open the border for everyone or this problem will continue to get worse",
+      "note": "As sheriff and candidate for sheriff, written answers to a newspaper.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T14:48:56Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c2d0b9bd4e8b27a82cb8d0b9759ce6f3a6d991ab61b63f401f032ec2e7b0738",
+      "kind": "own-words",
+      "url": "https://tribtown.com/2022/04/30/qs-candidates-for-sheriff/",
+      "date": "2022-04-30",
+      "date_precision": "day",
+      "passage": "I fought for constitutional carry, and now, I’m fighting for Title 42",
+      "note": "Same answers.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 8)",
+        "fetched_at": "2026-12-24T14:48:56Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
