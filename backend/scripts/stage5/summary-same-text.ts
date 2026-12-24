@@ -5,7 +5,7 @@
  *   npx tsx scripts/stage5/summary-same-text.ts copy   --batch-dir <stage5>/summaries/<batch>
  *
  * When hundreds of people cast the same vote on the same bill, their checker prompts are the same text except for the
- * person's name, id and text hash. Two checks judge one of them; this script proves the others are the same prompt and
+ * person's name (in full, or the surname alone), id and text hash. Two checks judge one of them; this script proves the others are the same prompt and
  * gives each the same two verdicts. It never judges anything.
  *   groups  reads summaries.jsonl, people.json and checker/<id>.md + .2.md, puts people whose prompts are equal once the
  *           name, id, hash and output path are swapped out in one group, and writes same-text.json and check-these.txt
@@ -28,12 +28,21 @@ export interface PromptOf { politician_id: string; name: string; sha256: string;
 
 const swap = (t: string, from: string, to: string) => t.split(from).join(to);
 
+/** The last word of a name, without Jr., Sr. or a numeral: what a summary calls the person after the first mention. */
+export const surnameOf = (name: string): string => name.replace(/,/g, ' ').split(/\s+/).filter((w) => w && !/^(jr|sr|ii|iii|iv|v)\.?$/i.test(w)).pop() ?? '';
+
+/** Swap the surname where it stands as a whole word ("Price", never "prices" or "Pricey"). Under three letters: left alone. */
+const swapSurname = (t: string, name: string, to: string): string => {
+  const s = surnameOf(name);
+  return s.length < 3 ? t : t.replace(new RegExp(`(?<![\\p{L}\\p{N}-])${s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{N}-])`, 'gu'), () => to);
+};
+
 /** The two prompts with everything that names the person taken out. Equal shapes are the same check. */
 export function shapeOf(p: PromptOf): string {
   if (p.name.trim().length < 5 || !p.name.trim().includes(' ')) throw new Error(`${p.politician_id}: "${p.name}" is too short a name to swap safely`);
   const parts = p.prompts.map((t, i) => {
     if (!t.includes(p.name) || !t.includes(p.politician_id) || !t.includes(p.sha256)) throw new Error(`${p.politician_id}: checker prompt ${i + 1} is not this person's prompt on this text`);
-    return swap(swap(swap(t, p.sha256, '{SHA}'), p.politician_id, '{ID}'), p.name, '{NAME}');
+    return swapSurname(swap(swap(swap(t, p.sha256, '{SHA}'), p.politician_id, '{ID}'), p.name, '{NAME}'), p.name, '{SURNAME}');
   });
   return createHash('sha256').update(parts.join('\n=====\n'), 'utf8').digest('hex');
 }
@@ -53,7 +62,9 @@ export function copyCheck(check: Raw, from: PromptOf, to: PromptOf): Raw {
   if (check.politician_id !== from.politician_id || check.text_sha256 !== from.sha256) throw new Error(`${from.politician_id}: the check is not on this person's current text`);
   if (/ via /.test(String(check.checker ?? ''))) throw new Error(`${from.politician_id}: the check is itself a copy`);
   if (shapeOf(from) !== shapeOf(to)) throw new Error(`${to.politician_id}: not the same text as ${from.politician_id}`);
-  const out = JSON.parse(swap(JSON.stringify(check), JSON.stringify(from.name).slice(1, -1), JSON.stringify(to.name).slice(1, -1))) as Raw;
+  const inJson = (s: string) => JSON.stringify(s).slice(1, -1);
+  const named = swap(JSON.stringify(check), inJson(from.name), '{NAME}');
+  const out = JSON.parse(swap(swapSurname(named, from.name, inJson(surnameOf(to.name))), '{NAME}', inJson(to.name))) as Raw;
   return { ...out, politician_id: to.politician_id, text_sha256: to.sha256, checker: `${String(check.checker)} via ${from.politician_id}` };
 }
 
