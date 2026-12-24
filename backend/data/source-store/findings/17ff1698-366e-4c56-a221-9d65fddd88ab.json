@@ -44,6 +44,26 @@
         "fetched_at": "2026-10-30T15:14:59.182Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "dae7e3ce99027327ec55235e289b4b945c20752738892d3ca98aacf9ce38ae97",
+      "kind": "own-words",
+      "url": "https://comptroller.texas.gov/economy/fiscal-notes/infrastructure/2024/energy-oped/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "It is very evident that fossil fuels will and must remain a crucial part of our energy portfolio for the foreseeable future.",
+      "note": "Op-ed by the Comptroller on energy infrastructure and fossil fuels in Texas.",
+      "subjects": [
+        "fossil fuel production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -137,6 +157,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Glenn Hegar\" Texas Comptroller oil gas drilling energy production: finished",
+        "3 pages listed, 3 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

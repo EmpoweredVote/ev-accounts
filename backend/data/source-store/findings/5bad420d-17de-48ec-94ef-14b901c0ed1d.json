@@ -209,6 +209,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a8ca55852861f6cd318bd58e170525a5922fae78fb741a30d7c9ed27dd41d7b0",
+      "kind": "own-words",
+      "url": "https://coag.gov/blog-post/prepared-remarks-attorney-general-phil-weiser-on-colorados-commitment-to-protecting-our-land-air-and-water-april-27-2023/",
+      "date": "2023-04-27",
+      "date_precision": "day",
+      "passage": "In the communities of Craig and Hayden, we must remain focused on how to protect those communities as existing coal operations will be phased out.",
+      "note": "Prepared remarks on Colorado coal operations being phased out in Craig and Hayden. The words name coal operations in two towns, which may mean power plants; they state a fact, not a wish.",
+      "subjects": [
+        "coal phase-out"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -306,6 +326,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Phil Weiser\" Colorado Attorney General oil gas drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

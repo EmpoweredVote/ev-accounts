@@ -162,6 +162,27 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0ee6fa192b86ff93dd5672ca01f18575b10b980865af125cf49f13ad8b10528d",
+      "kind": "own-words",
+      "url": "https://gov.idaho.gov/pressrelease/25-governors-stand-up-for-american-energy-independence-in-light-of-russia-ukraine-conflict/",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "By removing his bans on new oil and gas development on federal lands, building the Keystone XL pipeline, and reinstating regulatory reforms to streamline energy permitting, we can protect our national energy security",
+      "note": "Joint statement of 25 governors to the president; named among the signatories.",
+      "subjects": [
+        "oil and gas development on federal land",
+        "faster energy permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -224,6 +245,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kim Reynolds\" Iowa governor oil gas drilling permits statement: finished",
+        "search 2 \"Kim Reynolds\" public lands drilling fracking governor said: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

@@ -549,6 +549,68 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8d3aa3d505d0ac579db4822b25710eef75b0326c231fdb0e1508efd613bb0c7d",
+      "kind": "own-words",
+      "url": "https://dallasexpress.com/state/texas-land-commissioner-backs-federal-offshore-oil-lease-sale-in-gulf/",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Texas is the energy capital of the world, and expanding responsible offshore production in the Gulf of America is essential to our nation’s economic strength and national security",
+      "note": "News release on comments to BOEM about a proposed federal Gulf offshore lease sale.",
+      "subjects": [
+        "offshore drilling",
+        "federal lease sale"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fc8aa8bba52f63c6fc8cc49a12b6a2a86eff4333e616928b5c4844dcfd7f07f3",
+      "kind": "own-words",
+      "url": "https://dallasexpress.com/state/texas-land-commissioner-backs-federal-offshore-oil-lease-sale-in-gulf/",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "I applaud BOEM for continuing to deliver on President Trump’s commitment to predictable, pro-energy leasing that puts America first.",
+      "note": "News release on the proposed federal Gulf offshore lease sale.",
+      "subjects": [
+        "offshore leasing",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3aad72af185565d1400aca3d518c09fb5d8bfdd16c911e01b64dbd11ee755a9",
+      "kind": "own-words",
+      "url": "https://shalemag.com/commissioner-dawn-buckingham/",
+      "date": "2025-02-06",
+      "date_precision": "day",
+      "passage": "I will unapologetically defend the oil and gas industry to ensure we continue to fund the next generation of Texans",
+      "note": "Quoted in a magazine profile about the oil and gas industry.",
+      "subjects": [
+        "oil and gas industry"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -609,6 +671,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Dawn Buckingham\" Texas Land Commissioner oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "e51676be-9a96-4321-b0c4-a8ac1a1ef759",
-  "findings": [],
+  "findings": [
+    {
+      "id": "50d19de632f0e8fa889cdecc6f4ef8818ec7fe813e1710a73fcc25ddbf26ee76",
+      "kind": "own-words",
+      "url": "https://www.rrc.state.tx.us/about-us/commissioners/christi-craddick/craddick-press-room?p=2022",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "passage": "Texas producers are ready, willing, and able to supply oil and gas on a global scale, and I encourage President Biden to support Ukraine by releasing the chokehold on American energy production.",
+      "note": "Joint press release statement on U.S. oil and gas production.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -48,6 +69,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Christi Craddick\" Texas Railroad Commissioner oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

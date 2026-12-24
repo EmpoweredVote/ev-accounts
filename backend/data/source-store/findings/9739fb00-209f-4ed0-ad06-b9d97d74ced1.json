@@ -201,6 +201,48 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a5bc7b2d9f4e5283f8f077382b8755e9a92ec1da6b42b0f43abf1ac9da180e1d",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/state/dewine-signs-bills-for-voter-photo-id-and-green-energy-natural-gas-drilling-on-state-lands",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "passage": "I believe the amendments in House Bill 507 do not fundamentally change the criteria and processes established by the Ohio General Assembly in 2011 that first established the policy of leasing mineral rights under state parks and lands.",
+      "note": "Signing statement on House Bill 507 about drilling leases on state lands. Signed paper.",
+      "subjects": [
+        "drilling leases",
+        "state lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a109235766cb48e24c08c835f7290a40c251cff48e8686c8c0ae9a37c508fa7c",
+      "kind": "record",
+      "url": "https://www.statenews.org/government-politics/2023-01-09/two-controversial-ohio-bills-on-oil-and-gas-drilling-and-election-laws-both-signed",
+      "date": "2023-01-06",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "House Bill 507 (Ohio, 134th General Assembly)",
+      "note": "A news report of the signing. The reports say it changes \"may\" to \"shall\" in the law on leasing state land for drilling; it also covers other subjects. The bill text was not read in this step.",
+      "subjects": [
+        "oil and gas leasing on state land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -260,6 +302,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mike DeWine\" Ohio governor oil gas drilling permits statement: finished",
+        "search 2 \"Mike DeWine\" public lands drilling fracking governor said: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }
