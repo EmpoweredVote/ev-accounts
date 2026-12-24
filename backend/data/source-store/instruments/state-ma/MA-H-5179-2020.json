@@ -6,7 +6,8 @@
     "https://malegislature.gov/Bills/191/H5179",
     "https://malegislature.gov/Laws/SessionLaws/Acts/2020/Chapter263",
     "https://malegislature.gov/RollCall/191/HouseRollCall374.pdf",
-    "https://malegislature.gov/RollCall/191/SenateRollCall372.pdf"
+    "https://malegislature.gov/RollCall/191/SenateRollCall372.pdf",
+    "https://malegislature.gov/Bills/191/H5179.pdf"
   ],
   "version": "enrolled",
   "operative_text": "Emergency preamble: it is hereby declared to be an emergency law, necessary for the immediate preservation of the public health.\nSec. 1 (c.112): strikes ss.12K-12U and inserts 8 sections (repeal/replace of older provisions): Chapter 112 of the General Laws is hereby amended by striking out sections 12K to 12U, inclusive, as so appearing, and inserting in place thereof the following 8 sections:-\ns.12K definitions: “Abortion”, any medical treatment intended to induce the termination of, or to terminate, a clinically diagnosable pregnancy except for the purpose of producing a live birth; provided, however, that “abortion” shall not include providing care related to a miscarriage.\ns.12L declared freedom / non-interference: The commonwealth, or a subdivision thereof, shall not interfere with a person’s personal decision and ability to prevent, commence, terminate or continue their own pregnancy consistent with this chapter, or restrict the use of medically appropriate methods of abortion or the manner in which medically appropriate abortion is provided.\ns.12M limit: before 24 weeks: A physician, physician assistant, nurse practitioner or nurse midwife may perform an abortion consistent with the scope of their practice and license if, in their best medical judgment, the pregnancy has existed for less than 24 weeks.\ns.12N after 24 weeks: exceptions: If a pregnancy has existed for 24 weeks or more, no abortion may be performed except by a physician and only if it is necessary, in the best medical judgment of the physician, to preserve the life of the patient, if it is necessary, in the best medical judgment of the physician, to preserve the patient’s physical or mental health or, in the best medical judgment of the physician, an abortion is warranted because of a lethal fetal anomaly or the fetus is incompatible with sustained life outside the uterus.\ns.12O equipment for post-24-week abortions: the facility where the abortion is performed shall maintain life-supporting equipment, as defined by the department of public health, to enable the physician performing the abortion to take appropriate steps\ns.12P consent and hospital setting: Except in an emergency requiring immediate action, an abortion shall not be performed under section 12N unless performed in a hospital duly authorized to provide facilities for obstetrical services.\ns.12Q data collection and annual report: The commissioner of public health shall collect aggregate data on abortions performed by a physician, physician assistant, certified nurse practitioner or certified nurse midwife on a form promulgated by the commissioner\ns.12R written informed consent; no waiting period; patients under 16 (parent consent or superior-court bypass): provided, however, that this requirement shall not impose any waiting period between the signing of the consent form and the patient obtaining the abortion.",
@@ -769,78 +770,107 @@
       "kind": "roll-call",
       "yes": 32,
       "no": 8,
-      "body_size": 40,
-      "note": "names from: pdf text (curl + pdftotext -layout); printed totals 32 and 8; linked voters from dataset roll call 984018 (https://malegislature.gov/RollCall/191/SenateRollCall372.pdf) by the Stage 5 ID maps",
+      "absent": 0,
+      "note": "LegiScan roll call 984018 (dataset on disk)",
       "members": [
         {
-          "name": "Michael D. Brady",
+          "name": "Michael Brady",
           "politician_id": "67ea7814-b7aa-42de-aba8-2230c181d15a",
           "vote": "yea"
         },
         {
-          "name": "William N. Brownsberger",
+          "name": "William Brownsberger",
           "politician_id": "8a63eab9-1b32-48c6-ab4e-ba96c12ec5e7",
           "vote": "yea"
         },
         {
-          "name": "Barry R. Finegold",
+          "name": "Barry Finegold",
           "politician_id": "15f59b0c-f71c-4199-b195-7b653a05a310",
           "vote": "yea"
         },
         {
-          "name": "John F. Keenan",
+          "name": "Anne Gobi",
+          "vote": "yea"
+        },
+        {
+          "name": "John Keenan",
           "politician_id": "5cd1c798-31dc-4e53-b578-7e2d81378478",
           "vote": "yea"
         },
         {
-          "name": "Jason M. Lewis",
+          "name": "Jason Lewis",
           "politician_id": "a40f234e-1790-4b52-8670-090b6379eb03",
           "vote": "yea"
         },
         {
-          "name": "Michael J. Rodrigues",
+          "name": "Michael Rodrigues",
           "politician_id": "f865995d-ad3a-4d2d-827f-ed8a1a67af18",
           "vote": "yea"
         },
         {
-          "name": "Michael F. Rush",
+          "name": "Michael Rush",
           "politician_id": "62764b2a-5b54-4edb-9c69-06320cbebbad",
           "vote": "nay"
         },
         {
-          "name": "Cynthia S. Creem",
+          "name": "Walter Timilty",
+          "vote": "nay"
+        },
+        {
+          "name": "James Welch",
+          "vote": "yea"
+        },
+        {
+          "name": "Harriette Chandler",
+          "vote": "yea"
+        },
+        {
+          "name": "Sonia Chang-Diaz",
+          "vote": "yea"
+        },
+        {
+          "name": "Cynthia Creem",
           "politician_id": "b46a6774-2d85-4750-813a-6d4ef2eefb5b",
           "vote": "yea"
         },
         {
-          "name": "James B. Eldridge",
+          "name": "James Eldridge",
           "politician_id": "9ed1b75f-a314-4241-87ff-231de4aba963",
           "vote": "yea"
         },
         {
-          "name": "Patricia D. Jehlen",
+          "name": "Patricia Jehlen",
           "politician_id": "d40a0eda-36fc-4032-8382-20c76a36d6a6",
           "vote": "yea"
         },
         {
-          "name": "Mark C. Montigny",
+          "name": "Mark Montigny",
           "politician_id": "6f66ea3f-d5a3-4a51-96be-58aa0097bfc0",
           "vote": "yea"
         },
         {
-          "name": "Michael O. Moore",
+          "name": "Michael Moore",
           "politician_id": "c0b79f82-6ce7-413a-a18a-286c9a8fa5fd",
           "vote": "yea"
         },
         {
-          "name": "Karen E. Spilka",
+          "name": "Marc Pacheco",
+          "vote": "yea"
+        },
+        {
+          "name": "Karen Spilka",
           "politician_id": "167d272b-fc1b-4a72-a44d-dfa1a9a42fcf",
           "vote": "yea"
         },
         {
-          "name": "Bruce E. Tarr",
+          "name": "Bruce Tarr",
           "politician_id": "b1bd9a21-a37e-49f4-907b-9fba480a1ca2",
           "vote": "nay"
+        },
+        {
+          "name": "Salvatore DiDomenico",
+          "politician_id": "c7e94dda-1862-40fe-bda5-5fa2fe68f536",
+          "vote": "yea"
         },
         {
           "name": "Nick Collins",
@@ -848,61 +878,95 @@
           "vote": "nay"
         },
         {
-          "name": "Ryan C. Fattman",
+          "name": "Ryan Fattman",
           "politician_id": "785c2d95-9d99-41c9-b903-7aab661f8928",
           "vote": "nay"
         },
         {
-          "name": "Michael J. Barrett",
+          "name": "Michael Barrett",
           "politician_id": "60e4da77-0c2b-4ca4-8d02-a4210bd91d90",
           "vote": "yea"
         },
         {
-          "name": "Joan B. Lovely",
+          "name": "Diana DiZoglio",
+          "politician_id": "30b6b674-509f-46f6-a9aa-aa3dbefc2f42",
+          "vote": "yea"
+        },
+        {
+          "name": "Joan Lovely",
           "politician_id": "6d8717ca-45f9-42cf-bd28-6786a50d254f",
           "vote": "yea"
         },
         {
-          "name": "John C. Velis",
+          "name": "John Velis",
           "politician_id": "973d60e2-fca7-4185-bd2a-84a686e925ab",
           "vote": "nay"
         },
         {
-          "name": "Brendan P. Crighton",
+          "name": "Brendan Crighton",
           "politician_id": "99457307-afa4-4045-aebf-06ee8b39d28f",
           "vote": "yea"
         },
         {
-          "name": "Patrick M. O'Connor",
+          "name": "Eric Lesser",
+          "vote": "yea"
+        },
+        {
+          "name": "Joseph Boncore",
+          "vote": "yea"
+        },
+        {
+          "name": "Patrick O'Connor",
           "politician_id": "e1f72270-5809-4d0e-969c-48d1ab34fbdc",
           "vote": "nay"
         },
         {
-          "name": "Julian A. Cyr",
+          "name": "Julian Cyr",
           "politician_id": "bd451748-111f-461d-9752-95e7c243769e",
           "vote": "yea"
         },
         {
-          "name": "Paul R. Feeney",
+          "name": "Adam Hinds",
+          "vote": "yea"
+        },
+        {
+          "name": "Cindy Friedman",
+          "politician_id": "248f76d7-e76a-49e5-88b7-dc43a3131329",
+          "vote": "yea"
+        },
+        {
+          "name": "Paul Feeney",
           "politician_id": "c435ab14-5d64-46e4-a59f-bba18ed483c9",
           "vote": "yea"
         },
         {
-          "name": "Joanne M. Comerford",
+          "name": "Dean Tran",
+          "vote": "nay"
+        },
+        {
+          "name": "Joanne Comerford",
           "politician_id": "961506eb-3f00-4358-a9a3-1730e7004474",
           "vote": "yea"
         },
         {
-          "name": "Rebecca L. Rausch",
+          "name": "Edward Kennedy",
+          "vote": "yea"
+        },
+        {
+          "name": "Rebecca Rausch",
           "politician_id": "b7369e32-1916-413e-b0eb-2871a5348470",
+          "vote": "yea"
+        },
+        {
+          "name": "Susan Moran",
           "vote": "yea"
         }
       ]
     }
   ],
   "provenance": {
-    "fetched_by": "collector-E.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
   }
 }

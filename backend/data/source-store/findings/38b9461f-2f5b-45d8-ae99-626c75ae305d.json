@@ -1207,6 +1207,139 @@
           "sha256": "ffca2f7fe8723526b366100b6db5aad2c59dd1caa2112ed477eab86904009cb6"
         }
       }
+    },
+    {
+      "id": "2235f1358a909da0db5d06307c936b8063939e37f97f0eb266ae83e5b877255c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/HB781",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-781-2026",
+      "act": "yea",
+      "motion": "Passed Senate with amendment (21-Y 19-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Passed Senate with amendment (21-Y 19-N 0-A), 2026-02-02: yea (tally 21–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-HB-781-2026/VA-HB-781-2026.chaptered.txt",
+          "sha256": "0bd9feab5a8e34ad348d3ccea1829c78cf7235c11a95e29a92b9a7df800b2674"
+        }
+      }
+    },
+    {
+      "id": "2208f641027ba0014e1d3bb05c5193af6742ebdd6e472aa7c2f18994a9f92054",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB449",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-449-2026",
+      "act": "yea",
+      "motion": "Read third time and passed Senate (21-Y 17-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Read third time and passed Senate (21-Y 17-N 0-A), 2026-01-26: yea (tally 21–17); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/VA-SB-449-2026/VA-SB-449-2026.chaptered.txt",
+          "sha256": "1362f9daa5533e78d9527f75b5785fec4e021ca5b476a2eec43f439cc16fb4e7"
+        }
+      }
+    },
+    {
+      "id": "f3c927f1932302f67a3d7bf451ac70b5ead84b0e509d77c7e4690d796945018c",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+HB519",
+      "date": "2024-02-26",
+      "date_precision": "day",
+      "instrument_id": "VA-HB-519-2024",
+      "act": "yea",
+      "motion": "Senate: Passed Senate (21-Y 19-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (21-Y 19-N), 2024-02-26: yea (tally 21–19); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4499077d18da67330cf440461398a6b8971af2c501ad7cd9ee0c83c9defe6817",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/bill-details/20261/SB137",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-137-2026",
+      "act": "yea",
+      "motion": "Read third time and passed Senate (20-Y 19-N 0-A)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Read third time and passed Senate (20-Y 19-N 0-A), 2026-01-22: yea (tally 20–19); census gate: none.",
+      "subjects": [
+        "clinic access protection (obstruction offense)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "71f7a02ea19adce80f6cf89d16cf2c276c1bf065988271698f47364fe3921859",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB716",
+      "date": "2024-02-06",
+      "date_precision": "day",
+      "instrument_id": "VA-SB-716-2024",
+      "act": "yea",
+      "motion": "Senate: Passed Senate (21-Y 18-N)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "VA Senate, Senate: Passed Senate (21-Y 18-N), 2024-02-06: yea (tally 21–18); census gate: none.",
+      "subjects": [
+        "licensing protection for abortion providers"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

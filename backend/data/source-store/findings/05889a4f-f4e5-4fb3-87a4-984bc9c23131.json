@@ -255,6 +255,31 @@
         "fetched_at": "2026-12-23T13:48:20.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8f3df875244d381a0b82bb0494037138514d7cca7136c177cabd82f742a23e04",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2015&BillID=H297&votesToView=all",
+      "date": "2015-09-24",
+      "date_precision": "day",
+      "instrument_id": "NC-H-297-2016",
+      "act": "yea",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "NC Senate, Second Reading, 2015-09-24: yea (tally 41–3); census gate: near-unanimous.",
+      "subjects": [
+        "fetal remains sale ban and provider contract exclusion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

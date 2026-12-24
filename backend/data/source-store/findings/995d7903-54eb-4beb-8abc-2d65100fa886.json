@@ -138,7 +138,134 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0729f20bc6fb8110c82ebe386e1c5a4b80aeb36ebb35a8eedc359439f2eb39eb",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2021/legislation/H0366/",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "ID-H-366-2021",
+      "act": "yea",
+      "motion": "Read Third Time in Full – Previously Read in Full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Read Third Time in Full – Previously Read in Full –, 2021-04-16: yea (tally 53–16); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-366-2021/ID-H-366-2021.introduced.txt",
+          "sha256": "a4d69310453f45afc61d41e9440b80ec88c5f25c8374451dbac26d95e07cbc8d"
+        }
+      }
+    },
+    {
+      "id": "5d620b9aa153b59a9d542c518c0b481b9f1a03cb4937a0ceb40223cb9ad2197a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1309/",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1309-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Third reading: passed (final), 2022-03-14: yea (tally 51–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "18f5e89c1c6a95428abae6249a9b24f43742460e4ee832939008a1d5839e8ba2",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0521/",
+      "date": "2022-02-10",
+      "date_precision": "day",
+      "instrument_id": "ID-H-521-2022",
+      "act": "yea",
+      "motion": "Read Third Time in Full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Read Third Time in Full –, 2022-02-10: yea (tally 56–12); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-521-2022/ID-H-521-2022.introduced.txt",
+          "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
+        }
+      }
+    },
+    {
+      "id": "056c798cecff9c7130f56369691f8c3b882aed04b96cbecea0cb5ae0b5bf2515",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1358/",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1358-2022",
+      "act": "yea",
+      "motion": "Read Third Time in Full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Read Third Time in Full –, 2022-03-14: yea (tally 50–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-S-1358-2022/ID-S-1358-2022.introduced.txt",
+          "sha256": "a34e8ccaada07c4b7590354f7b9288090decd55236f8e1f8df2995c0ed60f447"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Marco Adam Erickson\" Idaho state representative asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    }
+  ]
 }

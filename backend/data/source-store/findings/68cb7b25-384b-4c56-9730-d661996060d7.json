@@ -586,6 +586,132 @@
         "fetched_at": "2026-12-23T03:26:29.076Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "347db68ec6991edef3e6cfecf658ad86133b818dce8b1e45146d97acf5e50187",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-SB-1198",
+      "date": "2018-12-13",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1198-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 841",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 841, 2018-12-13: yea (tally 62–47); census gate: none.",
+      "subjects": [
+        "medication abortion in-person examination"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fbe4f5a41603a2a13ececa8f29a01da970d4730ab9875f4322d427a54aa378d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0564",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-564-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 688",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 688, 2016-12-14: yea (tally 69–37); census gate: none.",
+      "subjects": [
+        "ban on sale of fetal tissue from abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bd4410579703fb84598bc0ab1d7dbfe15eaa64b663734eaedd48bea312ea78cb",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0565",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-565-2016",
+      "act": "yea",
+      "motion": "House Third Reading: Passed Roll Call # 689",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 689, 2016-12-14: yea (tally 68–39); census gate: none.",
+      "subjects": [
+        "sentencing guidelines for fetal tissue sale crime"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bcb25e921c6992290acc4c9ac281630ffd9464e95f526b9622bfeff79c9753f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "yea",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: yea (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3548a19c985f624f47f47a50d1f668e0573b1e76b14511f404029ebc06868fd2",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-SB-0357",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-357-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-357-2019 (LegiScan sponsor list): Health: abortion; fetal heartbeat protection act; enact. Creates new act..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-SB-357-2019/MI-SB-357-2019.introduced.txt",
+          "sha256": "907c537b327572b2b7490f68045e4507a48cfc747833a02dd351c2473e2e886d"
+        }
+      }
     }
   ],
   "searches": [

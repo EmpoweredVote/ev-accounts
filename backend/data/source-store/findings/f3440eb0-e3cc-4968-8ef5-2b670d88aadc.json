@@ -883,6 +883,177 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "435a3c8b0591ac8f73ccdd843f19bc3607ff83ac9f8222f19fc0789c20d77e0a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-809-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 809",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 809, 2017-04-24: yea (tally 77–54); census gate: none.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "36d3bcb91b8936d371bd9ac909e7f3f76537e0df0771e7c84f46876f8bfeaef5",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-812-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 812",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 812, 2017-04-24: yea (tally 79–53); census gate: none.",
+      "subjects": [
+        "clinic licensing standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b13b51189c48e94e31311394d6cdffc9530ff936855809dce537b507681e614e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "nay",
+      "motion": "S.F. NO. 2849",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, S.F. NO. 2849, 2018-05-10: nay (tally 48–79); census gate: none.",
+      "subjects": [
+        "ultrasound viewing offer before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "247bb35578c682c1923847fae29ef4ccd432e596a60c570ce674204efee258d9",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0223&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-223-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-223-2021 (Open States sponsor list): Fetal heartbeat detection abortion prohibition.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-223-2021/MN-SF-223-2021.introduced.txt",
+          "sha256": "fa9d94d11fa57a766fc1c5dcfc3c450f7ecc54cce84f3fddacc7faa37f9eb476"
+        }
+      }
+    },
+    {
+      "id": "df5d854f6d50b6e95d083e48e9a20c20e8c61d608c734d4ab1515d3f1c9e03d2",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2245&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2245-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-2245-2019 (Open States sponsor list): Abortion prohibition upon fetal heartbeat detection.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-2245-2019/MN-SF-2245-2019.introduced.txt",
+          "sha256": "791677a3633fe89209dd53639e87921f29529fb8fd41506db9a7a9affb0638b4"
+        }
+      }
+    },
+    {
+      "id": "48b6662199e34abe6cf4f8f76de78cc721b2e7d26960baedf9c34d36ad63dea4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-812-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-812-2017 (Open States sponsor list): Abortion performing facility licensure required, licensing fee required, and money appropriated..",
+      "subjects": [
+        "clinic licensing standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f58412cd58c6e3249ea169fb413caa3c0ac198e38ce4a3cc8710f03ca6698260",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-2849-2017 (Open States sponsor list): Ultrasound imaging viewing opportunity by patient prior to abortion.",
+      "subjects": [
+        "ultrasound viewing offer before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -937,6 +1108,20 @@
       "found": 2,
       "at": "2026-12-03T23:56:37.499Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jeff Howe\" Minnesota state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

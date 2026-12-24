@@ -524,6 +524,147 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f2dc2adfa6c87b3f4af6bb7040c8a765d02dbf21aea0c0d31fa22bc8bf90260b",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26454",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1257-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: yea (tally 60–6); census gate: near-unanimous.",
+      "subjects": [
+        "definition of abortion: excluded treatments"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "257a010638b8027eeaadef12447ade58e0ce3cf74e620284a0a154320377bc14",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26881",
+      "date": "2026-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1274-2026",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD House, Do Pass Amended, 2026-02-24: yea (tally 61–5); census gate: near-unanimous.",
+      "subjects": [
+        "ban on distributing abortion drugs or articles"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c62353dff9b2489932b381f6321ab8e11860f3c7d0106245cc104ab07653e195",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "yea",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2024-02-12: yea (tally 63–7); census gate: none.",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0fee91168d50e8beabb6b9e36ce7fb6dd646c77de9952ce2122475c8c69c9eab",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26454",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1257-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HB-1257-2026 (Open States sponsor list): amend the definition of an abortion..",
+      "subjects": [
+        "definition of abortion: excluded treatments"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4a9f62dcdc1a264c12e84685ec28244d9d4c23393adf9f8b2b3037a5c29f82d7",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/26881",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1274-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HB-1274-2026 (Open States sponsor list): prohibit the dispensing, distribution, sale, or advertisement of certain articles or things for purposes of an unlawful abortion and provide a criminal and civil penalty therefor..",
+      "subjects": [
+        "ban on distributing abortion drugs or articles"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "479b5357592cca92314dcd3f7d2d2f9b2d9e048baf307c13500cb1d452fc37d6",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HCR-6008-2024 (Open States sponsor list): Opposing an initiated measure to place the right to an abortion in the Constitution of South Dakota..",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

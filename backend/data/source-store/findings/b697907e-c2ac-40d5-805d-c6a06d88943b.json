@@ -1459,6 +1459,207 @@
           "sha256": "c59f0e01f1a663d12e51ba85d00959c308f43c946231030a25f8d19f49146ae8"
         }
       }
+    },
+    {
+      "id": "435a3c8b0591ac8f73ccdd843f19bc3607ff83ac9f8222f19fc0789c20d77e0a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-809-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 809",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 809, 2017-04-24: yea (tally 77–54); census gate: none.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "36d3bcb91b8936d371bd9ac909e7f3f76537e0df0771e7c84f46876f8bfeaef5",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0812&ssn=0&y=2017",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-812-2017",
+      "act": "yea",
+      "motion": "H.F. NO. 812",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, H.F. NO. 812, 2017-04-24: yea (tally 79–53); census gate: none.",
+      "subjects": [
+        "clinic licensing standards"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b13b51189c48e94e31311394d6cdffc9530ff936855809dce537b507681e614e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "nay",
+      "motion": "S.F. NO. 2849",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, S.F. NO. 2849, 2018-05-10: nay (tally 48–79); census gate: none.",
+      "subjects": [
+        "ultrasound viewing offer before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b28ce276ba49aa1ed11b7b87c222b2b66cfc7cdc795d60127deb99e612bf8f0c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0271&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-271-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-271-2019 (Open States sponsor list): Abortion prohibited when a fetal heartbeat is detected with certain exceptions, and penalties provided..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-271-2019/MN-HF-271-2019.introduced.txt",
+          "sha256": "0ea4c1bea86663fae5463a6b29249947982bc9ceee9a484ad8af1492305a5f14"
+        }
+      }
+    },
+    {
+      "id": "9c37f6f6dace98cf945a6420ef49c91b49563623a82a70fead16be393bbd6048",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2792&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2792-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2792-2017 (Open States sponsor list): Abortions of unborn children prohibited, and criminal penalties established..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-2792-2017/MN-HF-2792-2017.introduced.txt",
+          "sha256": "cea33f122db44fbce3fe2616f2e3dfcd9bcadfc202a5adb10d1ca3b5b0aeeaa6"
+        }
+      }
+    },
+    {
+      "id": "db4ca5168a397af22538ddd57867f38c2e79a7bc0b102aeb12f939613ff38cdc",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2898&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2898-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2898-2021 (Open States sponsor list): Abortions prohibited when fetal heartbeat is detected, and civil actions provided..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-2898-2021/MN-HF-2898-2021.introduced.txt",
+          "sha256": "1935131bebdf35317750a36a3817b4bff63fbd9db6431d8d5173d44b703bde5c"
+        }
+      }
+    },
+    {
+      "id": "0441d795e123df63ce0a9521fde4d17acc8c57f8f5295a6a556661007ec2e0ae",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0643&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-643-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-643-2021 (Open States sponsor list): Abortions prohibited when a fetal heartbeat is detected with certain exceptions, and penalties provided..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-643-2021/MN-HF-643-2021.introduced.txt",
+          "sha256": "49d69193880924800fb4e371057f9be39ca0c2a2d935e7cd64b223628c5b83f9"
+        }
+      }
+    },
+    {
+      "id": "55eb013a66927e1bfa713eb119f3bf5bf9b99c6198d2de8c482d5996a0e8bd5e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0809&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-809-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-809-2017 (Open States sponsor list): Abortion funding from state-sponsored health programs limited..",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -1499,6 +1700,20 @@
       "found": 1,
       "at": "2026-12-23T08:23:22.252Z",
       "by": "signed-papers"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Steve Drazkowski\" Minnesota state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

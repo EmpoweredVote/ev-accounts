@@ -649,6 +649,202 @@
           "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
         }
       }
+    },
+    {
+      "id": "9aa3e9ccbfb189809f678b11a1d246a7af2e63f326f9f5c463c4f5cff6c67cd3",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "yea",
+      "motion": "CS/HB 5 Passage, Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, CS/HB 5 Passage, Third Reading, 2022-02-17: yea (tally 78–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "871921447ab1854c067c471e8bfbaa3d0a0c0795778ce63227c949c36a8614c9",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "yea",
+      "motion": "SB 300 Third Reading (passed as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL Senate, SB 300 Third Reading (passed as amended), 2023-04-03: yea (tally 26–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b4971ff95b4d3d4a8a660e3e32381caac972e45dbb6e7b5fdb0090013ab7beb5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/1335",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1335-2019",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#177",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#177, 2019-04-17: yea (tally 69–44); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "acc11ec056c051407e4b425423ce55aa5b3bb38f0bda40fe8ebc8f7fec7afcdc",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/404",
+      "date": "2020-02-20",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-404-2020",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#469",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#469, 2020-02-20: yea (tally 75–43); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb318dcba2d81dc3e212a99d18cea57d43cacfb4f524215206a2b0f4f37c189e",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/235",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-235-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-235-2019 (LegiScan sponsor list): Abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-235-2019/FL-HB-235-2019.introduced.txt",
+          "sha256": "584167e4c24e89a694e86a8c17243aab25c873e0e95db131eb71beaadc65e969"
+        }
+      }
+    },
+    {
+      "id": "51312c831da2060cf3d915451e34d0b74d4b5d59f0284f38aa8336fdeb6ed5d9",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2021/351",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-351-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-351-2021 (LegiScan sponsor list): Protection of a Pain-capable Unborn Child from Abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-351-2021/FL-HB-351-2021.introduced.txt",
+          "sha256": "1dd9e8908b63a6e5e1c4e81975f859359f5a9dd248e44a7861b09686c5ce1dad"
+        }
+      }
+    },
+    {
+      "id": "2419409151a1dbb30039823a6be9ef47344ad20741b7154e8e55f71cea830811",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-5-2022 (LegiScan sponsor list): CS/HB 5 (2022), \"Reducing Fetal and Infant Mortality\", Ch. 2022-69 (2022 Regular) — 15-week gestational limit; fatal fetal abnormality exception; reporting; fetal/infant mortality review committees; tobacco program; birthing QI; appropriation.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "582ea89a0e49ae63b480939b8340dedd6eef244ebc7f02fb45c82854671674ee",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/1335",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1335-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-1335-2019 (LegiScan sponsor list): Abortion.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -752,6 +948,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Nick DiCeglie\" Florida state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

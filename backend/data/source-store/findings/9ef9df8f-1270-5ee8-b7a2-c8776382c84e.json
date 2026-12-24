@@ -1,6 +1,62 @@
 {
   "politician_id": "9ef9df8f-1270-5ee8-b7a2-c8776382c84e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "89c2ca0f0bd82f269ba2fc76c0acbdd350fae3d22569ab903ac86b9d66ad57c2",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1180&ga=110",
+      "date": "2017-05-03",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-1180-2017",
+      "act": "yea",
+      "motion": "FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN House, FLOOR VOTE: PASSAGE ON THIRD CONSIDERATION, 2017-05-03: yea (tally 69–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-1180-2017.txt",
+          "sha256": "bb7bba6caf699faaff229d56c4a86cd9cf740588077948d1e1445d88a7935b45"
+        }
+      }
+    },
+    {
+      "id": "8fd9a6f430e91061e7557b8d4ca64546715e9c7ccf5b6de79c535bbf90ac221d",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB1189&ga=110",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-1189-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-1189-2017 (LegiScan sponsor list): As enacted, enacts the \"Tennessee Infants Protection Act,\" which prohibits abortion of a viable fetus except in a medical emergency and requires testing to determine viability if a woman is at least 20 weeks pregnant. - Amends TCA Title 39, Chapter 15, Part 2..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-HB-1189-2017.txt",
+          "sha256": "9c5f772a1ab5d4fdcfe3ea3103f26512172180d76c920bb065ba1f7f4ca4e28a"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

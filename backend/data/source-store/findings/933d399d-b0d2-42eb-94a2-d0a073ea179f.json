@@ -743,6 +743,56 @@
           "sha256": "04c1278e60c82aac1aac19373727d6d047c75ef3a73b01d6b4ff1496413e8236"
         }
       }
+    },
+    {
+      "id": "4c2b341a219e806d83489bd7743ed2c830780f496126aa1d36f28434c9839731",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: nay (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8b264bff0328160d48f1d508c32116555a1304d9d7b8b77c121b4c9fb9fbf0ec",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/S405",
+      "date": "2021-05-11",
+      "date_precision": "day",
+      "instrument_id": "NC-S-405-2021",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC Senate, Second Reading, 2021-05-11: nay (tally 28–21); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

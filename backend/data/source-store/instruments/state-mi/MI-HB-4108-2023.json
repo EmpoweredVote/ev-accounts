@@ -1,0 +1,56 @@
+{
+  "id": "MI-HB-4108-2023",
+  "scope": "state:mi",
+  "title": "Health: abortion; abortion care after fetal viability; prohibit under certain circumstances. Creates new act.",
+  "urls": [
+    "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4108",
+    "https://www.legislature.mi.gov/documents/2023-2024/billintroduced/House/pdf/2023-HIB-4108.pdf",
+    "https://legislature.mi.gov/documents/2023-2024/billintroduced/House/htm/2023-HIB-4108.htm"
+  ],
+  "version": "as-filed",
+  "operative_text": "HOUSE BILL NO. 4108 February 15, 2023, Introduced by Reps. Johnsen, Fink, Rigas and Alexander and referred to the Committee on Health Policy. A bill to prohibit an abortion after fetal viability and to define fetal viability for purposes of section 28 of article I of the state constitution of 1963. THE PEOPLE OF THE STATE OF MICHIGAN ENACT: Sec. 1. (1) An abortion shall not be performed on a pregnant individual if the fetus the pregnant individual is carrying reaches fetal viability unless the abortion, in the professional judgment of an attending health care professional, is medically indicated to protect the life or physical or mental health of the pregnant individual. EMR 01681'23 2 (2) As used in this act and in section 28 of article I of the state constitution of 1963, \"fetal viability\" means the number of gestational weeks, as determined by the American College of Obstetricians and Gynecologists, when there is a significant likelihood of the fetus's sustained survival outside of the uterus without the application of extraordinary medical measures. EMR Final Page 01681'23",
+  "sponsors": [
+    {
+      "name": "Gina Johnsen",
+      "politician_id": "4cb53bd1-d40d-405f-b290-7a553cd846ea",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Andrew Fink",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Angela Rigas",
+      "politician_id": "4a80ac94-9af3-4313-bec5-a90b50a4e276",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Gregory Alexander",
+      "politician_id": "65472fdd-f8b6-4a9c-8bfd-ae5c8e38af5e",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-HB-4108-2023/MI-HB-4108-2023.introduced.txt",
+      "sha256": "6fd723e347737870f889b7510d076644ca768c5e977da252189df7a8061e418d"
+    }
+  }
+}

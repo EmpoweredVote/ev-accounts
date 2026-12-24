@@ -1131,6 +1131,102 @@
           "sha256": "ca72db0451af29c40878d0bccc2291a3d4567fc0ecd320d5f596b7e76b727078"
         }
       }
+    },
+    {
+      "id": "944e95e915df84b9e8ef84d43defa40845b4fafcd34e5c48538d85a2c99ab5b7",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1428&year=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1428-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1428-2023 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1428-2023.txt",
+          "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
+        }
+      }
+    },
+    {
+      "id": "bd3f18d65d2bae3814a2a67e9eba6f7196b8f3dc70e1825dbe17ffd8d2cf6988",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1428&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1428-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1428-2024 (Open States sponsor list): RELATING TO HEALTH CARE..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-HB-1428-2023.txt",
+          "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
+        }
+      }
+    },
+    {
+      "id": "b68350be631458ead0f58c7732396676c049463c65dfff8baddad2cff8402bb4",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=45&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-45-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-45-2026 (Open States sponsor list): SUPPORTING THE DEPARTMENT OF HEALTH'S EFFORTS TO COORDINATE THE STOCKPILING OF A THREE-YEAR SUPPLY OF MIFEPRISTONE..",
+      "subjects": [
+        "resolution: state stockpile of abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "27db0a6bcf4c4bce7971017319c9eb3aa3cbe8940e30ebedeeb984a3c233f7f2",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=44&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SR-44-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SR-44-2026 (Open States sponsor list): SUPPORTING THE DEPARTMENT OF HEALTH'S EFFORTS TO COORDINATE THE STOCKPILING OF A THREE-YEAR SUPPLY OF MIFEPRISTONE..",
+      "subjects": [
+        "resolution: state stockpile of abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

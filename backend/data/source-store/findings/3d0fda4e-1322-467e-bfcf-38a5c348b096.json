@@ -586,6 +586,399 @@
           "sha256": "32d0237a35e9c3d43a04da837935306e6db0feea0ee5e1674d82cd5a54302269"
         }
       }
+    },
+    {
+      "id": "d93fb0c671c67b04bd9312b8ac5011b5c322484da4f5457d3df52a7355525f44",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "nay",
+      "motion": "adopt SS SCS HB 126 (Senate substitute) (108-46-1)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, adopt SS SCS HB 126 (Senate substitute) (108-46-1), 2019-05-17: nay (tally 108–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "955771247c5fd14c290e1bbeb41de06a92e3973cf39048010785e8b92cd70e3f",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1266&year=2018&code=R",
+      "date": "2018-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1266-2018",
+      "act": "yea",
+      "motion": "House: HB 1266 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1266 HBs FOR THIRD READING, 2018-04-03: yea (tally 117–31); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-HB-1266-2018.txt",
+          "sha256": "cfcc562873b990bae65eabf99d236641e6196defdc4aff45de99d0ad2348f989"
+        }
+      }
+    },
+    {
+      "id": "f0515f999a5f959af8edb1d9d0651e4225c58bb4b4254e4c6b6053e027e2e6af",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "nay",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2025-05-14: nay (tally 21–11); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "f6a777e97545cec1d65b0db167765026ae3cf15318f982acfc16785691a8dcda",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1383&year=2018&code=R",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1383-2018",
+      "act": "yea",
+      "motion": "House: HB 1383 HBs 3rd READ - INFORMAL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1383 HBs 3rd READ - INFORMAL, 2018-02-26: yea (tally 113–37); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "902b7eda4e87f0f0e1189ed279ee44915016385644875e8b52c53fb0de288499",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB194&year=2017&code=R",
+      "date": "2017-04-24",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-194-2017",
+      "act": "yea",
+      "motion": "House: HB 194 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 194 HBs FOR THIRD READING, 2017-04-24: yea (tally 110–45); census gate: none.",
+      "subjects": [
+        "abortion clinic inspections, fetal tissue and consent rules"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2727ccdb942e2fd91dfc6eef83a045005ca7ed3c17652f1e2a92871edc131293",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB2285&year=2020&code=R",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-2285-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-2285-2020 (LegiScan sponsor list): Abolishes abortion in the state..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-2285-2020/MO-HB-2285-2020.introduced.txt",
+          "sha256": "a51a1fe1375a495f91f56541dfc748a69c8f5f06a9020ebaec4965e246787a74"
+        }
+      }
+    },
+    {
+      "id": "4c376a6f4700eef1d4608cb8613d6c2bb3409c94673fe4964ef7cad613c87479",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/23info/BTS_Web/Bill.aspx?SessionType=R&BillID=44730",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-356-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-356-2023 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-356-2023/MO-SB-356-2023.introduced.txt",
+          "sha256": "86a23676fe916e1760a096abcb8d1920fad190b7efb7eac2683b504a0b095579"
+        }
+      }
+    },
+    {
+      "id": "12b1b117ec52608d816ac5fcf5e066084815eafbd0801b77970e97aa4dad81bd",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=55985890",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-391-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-391-2021 (LegiScan sponsor list): Establishes the \"Abolition of Abortion in Missouri Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-391-2021/MO-SB-391-2021.comm-sub.txt",
+          "sha256": "209cc7e58702d2414d8919fd758ba1b4d65662dd48a27b78109da5426d098ef1"
+        }
+      }
+    },
+    {
+      "id": "141e4ff2906752be181bec709a5c6ef5050e8a5377c015cc7a4e64ec11258d4f",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=57091257",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-450-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-450-2021 (LegiScan sponsor list): Modifies provisions relating to abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-450-2021/MO-SB-450-2021.introduced.txt",
+          "sha256": "01300f5137f8d631fec9a9667ec45d3c001d3c20ae96280d082d61693d7f412f"
+        }
+      }
+    },
+    {
+      "id": "a87fda8a291077fcd31d01c4142e8873ba950187fb99a916e7aaae697ed3a96f",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=2899287",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-619-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-619-2025 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-619-2025/MO-SB-619-2025.introduced.txt",
+          "sha256": "45ee5e7ff7ee0e88d1f8859b6c03796b4717f28bfb8b00e53154b0ec7cada962"
+        }
+      }
+    },
+    {
+      "id": "b279e16e3437afcecab1e37b9f76ca67db21cd5fd0e743ef0176df9cc0b429e5",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/22info/BTS_Web/Bill.aspx?SessionType=R&BillID=71259881",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-699-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-699-2022 (LegiScan sponsor list): Establishes the \"Abolition of Abortion in Missouri Act\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-699-2022/MO-SB-699-2022.introduced.txt",
+          "sha256": "7ebcc095846558b59ed5acb2a3963677a8d6c465f1ca27dec286b71081a6a6a2"
+        }
+      }
+    },
+    {
+      "id": "883c4dc514d2d8e93c6e1e60a10c213a13b6e173b9d8935ce36ee23743b6ff30",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/24info/BTS_Web/Bill.aspx?SessionType=R&BillID=388",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-775-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-775-2024 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-775-2024/MO-SB-775-2024.introduced.txt",
+          "sha256": "18a210a10d33f4277e8baeaa7febe3a9ea784c9063d97bccd58799f880a6e35b"
+        }
+      }
+    },
+    {
+      "id": "a626841a21271cc661d2a05dc792673a5d8e45da34ca7e674360cea31515a99c",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=382",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SB-951-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SB-951-2026 (LegiScan sponsor list): Modifies provisions relating to the protection of unborn children.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-951-2026/MO-SB-951-2026.introduced.txt",
+          "sha256": "81c3a07dd8e95c0de9694d4fb1fcc4ae856eb656b828b08860075fdeaebcf038"
+        }
+      }
+    },
+    {
+      "id": "53a6a511f0e09c34539c68ee93adb9a832f6162ea3897f580dc58340ffbe9a2e",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/Billinformation?year=2026&billid=396",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MO-SJR-71-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SJR-71-2026 (LegiScan sponsor list): Establishes provisions relating to reproductive health care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SJR-71-2026/MO-SJR-71-2026.introduced.txt",
+          "sha256": "e46b5893a7befa8d460f50f82693fa41ba6f1a82243b94f024b82a9094343040"
+        }
+      }
+    },
+    {
+      "id": "3158e1ca52546b90a330d1b247728426709576796551973c3a816e9cc70ad3f6",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=513",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SJR-9-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SJR-9-2025 (LegiScan sponsor list): Establishes provisions relating to reproductive health care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SJR-9-2025/MO-SJR-9-2025.introduced.txt",
+          "sha256": "304cc1e83384fff1a62010f6e8f309b61266e535df5f9dc31e1c642a306597b5"
+        }
+      }
     }
   ],
   "searches": [

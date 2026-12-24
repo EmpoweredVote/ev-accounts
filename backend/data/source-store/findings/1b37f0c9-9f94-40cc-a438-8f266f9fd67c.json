@@ -447,6 +447,110 @@
           "sha256": "fd47a06014079e741334dba6c8a50f2ba8e98a15d07a3af95bad2821a8112322"
         }
       }
+    },
+    {
+      "id": "ef76710a923399f27e2cfde3c8145f5f884070643c4f9529fc693fd8e47a14f5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "House: HJRs FOR THIRD READING HCS HJR 73",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO House, House: HJRs FOR THIRD READING HCS HJR 73, 2025-04-17: yea (tally 103–51); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "682ab318d84df6321a27bd702ee0ffde6d23af7ecef0881ba1c0650f1786ebde",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 1667 & 2294",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 1667 & 2294, 2026-02-05: yea (tally 103–40); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bd363778a4a71935e69ff7706cd3ee2e63b18ef31aec8e03b85cc10eeb2c542",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB195&year=2025&code=R",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-195-2025",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 195 & 1119",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 195 & 1119, 2025-03-27: yea (tally 109–32); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a3550141ad425aca5cb0e9441dbffb3e8b65c0e0e785996018b7ed39a2ea9e02",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB742&year=2023&code=R",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-742-2023",
+      "act": "yea",
+      "motion": "House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING, 2023-03-30: yea (tally 107–43); census gate: none.",
+      "subjects": [
+        "bar on using reproductive health data in investigations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

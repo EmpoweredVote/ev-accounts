@@ -660,6 +660,134 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "f5ecf660f506b82a7142bd65e4218153213759fcfc47344dda206b6f2deaceba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "yea",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: yea (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8bbcd735a6ef1ab499144cad1f44717739fac02e0a55396d9af97fb4b434473f",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "yea",
+      "motion": "House Vote #794",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, House Vote #794, 2014-03-18: yea (tally 98–67); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "681153de558c1ba9a3c80fa9b6c7ce438977060b1afbd647a569ed088658c1ac",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/70313",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-441-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-441-2025 (LegiScan sponsor list): Georgia Prenatal Equal Protection Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-441-2025/GA-HB-441-2025.introduced.txt",
+          "sha256": "76196b76a425d0a6bc8ff1ada8f789e9203019d3196273ae2f4d5f7a775cab2e"
+        }
+      }
+    },
+    {
+      "id": "90a215bbb396d82b08e504a01926ca62019ed95b00c083bb3f8dc46eae09d970",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/64602",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-496-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-496-2023 (LegiScan sponsor list): Georgia Prenatal Equal Protection Act; enact.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-496-2023/GA-HB-496-2023.introduced.txt",
+          "sha256": "be1b48962222a403c237ceb99bae2fcac39618ef3e869b61055ca0b1d85dd875"
+        }
+      }
+    },
+    {
+      "id": "7efb4bb48489b8adc32e0dc1c2820ac9918db7a67e25d1e0f14e184f65c78045",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/69496",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-122-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-122-2025 (LegiScan sponsor list): Persons and their rights; life from the moment of conception is accorded same rights and protections guaranteed to all persons; provide.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/GA-HB-122-2025/GA-HB-122-2025.introduced.txt",
+          "sha256": "d6238c8ba5145592cdd06d1afa874ca7c270aaea18bace56e89c614bd5299c1c"
+        }
+      }
     }
   ],
   "searches": [

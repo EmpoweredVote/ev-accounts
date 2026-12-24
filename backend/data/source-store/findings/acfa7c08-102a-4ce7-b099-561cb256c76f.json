@@ -514,6 +514,53 @@
           "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
         }
       }
+    },
+    {
+      "id": "a91aa28faa37ea155135d1d47d98490c20e62ecb454d6bf99c842a7e9c5f608b",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "yea",
+      "motion": "veto override (RCS 541)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, veto override (RCS 541), 2022-04-13: yea (tally 76–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "79f67156fad5ccf9b8c8d614643c146f539a591deaf8e2948014fe21084efc64",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-3-2022 (LegiScan sponsor list): HB 3 (Humanity in Healthcare Act of 2022), Acts ch. 210 (2022 Regular Session) — Omnibus abortion bill: lowers the 'pain-capable' limit from 20 to 15 weeks (with an affirmative defense for life or serious risk of major bodily function), plus medication-abortion rules, parental consent for minors, fa.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

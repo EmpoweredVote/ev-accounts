@@ -381,6 +381,56 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5460009a100defe04bf35aac02d5b2621c8923130513182d284d1799194cc968",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-05-18",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "nay",
+      "motion": "AB 1973 Aguiar-Curry Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 1973 Aguiar-Curry Assembly Third Reading, 2026-05-18: nay (tally 53–16); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a44bbc0d1adfdfe599d4eb455b5c36c689a587cc50893b57d1ed464192883f05",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2540",
+      "date": "2026-05-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2540-2025",
+      "act": "nay",
+      "motion": "AB 2540 Stefani Assembly Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA House, AB 2540 Stefani Assembly Third Reading, 2026-05-26: nay (tally 60–18); census gate: none.",
+      "subjects": [
+        "college health centers must offer medication abortion access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

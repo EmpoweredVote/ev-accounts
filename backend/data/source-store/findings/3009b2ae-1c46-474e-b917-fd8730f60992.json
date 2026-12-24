@@ -941,6 +941,164 @@
           "sha256": "0d7674e9d9d2a3fb1b5c7c59ce7370ad6fb5e7fb98d51dffd3691a498dbeeff7"
         }
       }
+    },
+    {
+      "id": "fb5c9227e268a30c6aa85d777b76a2883e9b185cc4485e287c16cd8fff149df2",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb148.html",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-148-2019",
+      "act": "nay",
+      "motion": "pass HB 148 (RSN 1010; final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, pass HB 148 (RSN 1010; final), 2019-03-14: nay (tally 32–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9f8c39c7c94105be99cd5ccb5eb6a0f4780db40f3921cc6a3dab35b80b612821",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "nay",
+      "motion": "veto override, final passage (RSN 2353)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, veto override, final passage (RSN 2353), 2022-04-13: nay (tally 31–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "28535ad591d777abb5659666a1f9db34f1fc6a15cc12805e4e260ab09aa6defa",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/sb321.html",
+      "date": "2022-03-16",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-321-2022",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 2134",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2134, 2022-03-16: nay (tally 31–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-SB-321-2022/KY-SB-321-2022.introduced.txt",
+          "sha256": "ddee775aa2b74eed1644ae3d45f48f94d6afb4a5231e1b29f00be3e541bc7ea0"
+        }
+      }
+    },
+    {
+      "id": "1921b38437f60372509d28e67bf9dd0f4b1e81e32bd10d8f660a602d386d795f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/sb9.html",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2019",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 803",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 803, 2019-02-14: nay (tally 31–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-SB-9-2019/KY-SB-9-2019.introduced.txt",
+          "sha256": "6d7c0d2b7e82bb48d51d60d30987777394b643f4bbb62b81791841a862fa0121"
+        }
+      }
+    },
+    {
+      "id": "f1246b1ad00225b713a20d65afcceeab6eb5dd9136fff0edd0fe1e4928e1022d",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb91.html",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-91-2021",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 1835",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 1835, 2021-03-30: nay (tally 32–6); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c6e04d5612f5391e085d053b4828b972baf8699952aefabc4d0496603ae92c6",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/sb9.html",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2021",
+      "act": "nay",
+      "motion": "Senate: Third Reading RSN# 1499",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 1499, 2021-01-07: nay (tally 32–4); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

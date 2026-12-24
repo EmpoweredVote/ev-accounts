@@ -109,7 +109,130 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "748d8aa2e256c2e06f8943721a37283580c1a3accb508356d08e821e40b789b6",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2021/legislation/S1183/",
+      "date": "2021-04-06",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1183-2021",
+      "act": "yea",
+      "motion": "Read third time in full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Read third time in full –, 2021-04-06: yea (tally 28–7); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-S-1183-2021/ID-S-1183-2021.introduced.txt",
+          "sha256": "f5c0c97bf379c873938486829fa4804eabe664fcc1dba3868d32a939856e47e0"
+        }
+      }
+    },
+    {
+      "id": "181c07199a5fa7c4f6d4090f3ce7b57036470950b1bc1cb5279c8b12f8efb868",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1309/",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1309-2022",
+      "act": "yea",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Third reading: passed, 2022-03-03: yea (tally 28–6); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "659d572a0388aea4dcc99a001febdb0d151437d9016cec98920447e7c13b04c3",
+      "kind": "record",
+      "url": "http://legislature.idaho.gov/sessioninfo/2020/legislation/S1385/",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1385-2020",
+      "act": "yea",
+      "motion": "Third reading: passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Third reading: passed, 2020-03-12: yea (tally 27–7); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3ff0005f992340e04289044e49464deb3eef62cc455e8266a7b3611e325e37f0",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0521/",
+      "date": "2022-03-15",
+      "date_precision": "day",
+      "instrument_id": "ID-H-521-2022",
+      "act": "yea",
+      "motion": "Read third time in full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID Senate, Read third time in full –, 2022-03-15: yea (tally 27–7); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-521-2022/ID-H-521-2022.introduced.txt",
+          "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dave Lent\" Idaho state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    }
+  ]
 }

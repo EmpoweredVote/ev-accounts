@@ -342,6 +342,32 @@
         "fetched_at": "2026-12-03T23:41:55.276Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "c71d8be959ab25a06a74666f10bfd73720b48a6e43754f14bc75e68cc1beeae2",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5084/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5084-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MN-HF-5084-2025 (LegiScan sponsor list): Preborn child given recognized right to life, and constitutional amendment proposed..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-5084-2025/MN-HF-5084-2025.introduced.txt",
+          "sha256": "e20678762c68251814cee4afa9e303b69a4d637e42f1b76db4a1da751c984615"
+        }
+      }
     }
   ],
   "searches": [
@@ -373,6 +399,20 @@
       "found": 1,
       "at": "2026-12-03T23:41:55.276Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Bryan Lawrence\" Minnesota state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

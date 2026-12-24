@@ -46,6 +46,203 @@
         "fetched_at": "2026-10-28T16:23:22.566Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f96076099b876755fff5660ae0fba9c0b8514f51ba21d1b5fdbea460f7a858b6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1973",
+      "date": "2026-08-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1973-2025",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB1973 Aguiar-Curry et al. By Pérez, 2026-08-25: yea (tally 29–10); census gate: none.",
+      "subjects": [
+        "expands who may perform abortion, drops trimester limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "eda23280f0e565817e2e3905af403f902b66031f8d0cf3f44671544d5c0201f3",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2540",
+      "date": "2026-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2540-2025",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB2540 Stefani et al. By Menjivar",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB2540 Stefani et al. By Menjivar, 2026-08-27: yea (tally 30–9); census gate: none.",
+      "subjects": [
+        "college health centers must offer medication abortion access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bb495579d08a9ce3371d26c338ae38d46a76c107f1bc509b1f77a4dfba81e07b",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB260",
+      "date": "2025-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-260-2025",
+      "act": "yea",
+      "motion": "Assembly 3rd Reading AB260 Aguiar-Curry et al. By Limón Urgency Clause",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Assembly 3rd Reading AB260 Aguiar-Curry et al. By Limón Urgency Clause, 2025-09-09: yea (tally 30–8); census gate: none.",
+      "subjects": [
+        "shield and access for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "156213414724090e666d02062df32f0ee1dfcaa8737e448d92a326bda1074288",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2021-06-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB245 Gonzalez et al",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB245 Gonzalez et al, 2021-06-01: yea (tally 31–8); census gate: none.",
+      "subjects": [
+        "insurance cost-sharing ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "23497bdadca4fd4232255907702aa011d82a5d093d4f72d328c575bdc83cc7dd",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB320 Leyva",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB320 Leyva, 2018-01-29: yea (tally 25–13); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8436af6de8f024b92ece5e3842c4bec529505f70d2e07478cc9d3bc7739e01a0",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2022-06-20",
+      "date_precision": "day",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SCA10 Atkins et al",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SCA10 Atkins et al, 2022-06-20: yea (tally 29–8); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "009b29e7ab49d66eba3d757e6169b49744ec1a6c00ffa1fb4400ea77aeff5cc9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SR9",
+      "date": "2023-01-23",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-9-2023",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SR9 Skinner et al",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR9 Skinner et al, 2023-01-23: yea (tally 31–6); census gate: none.",
+      "subjects": [
+        "resolution urging federal right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "45f442510e9134c4e72f69de758d7d2cce7b3fbdc97884536f59aae450301f80",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-SCA-10-2021 (LegiScan sponsor list): SCA 10 (2021-22) (2021-22) — Constitutional right to reproductive freedom (lead from task line); no record collected.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

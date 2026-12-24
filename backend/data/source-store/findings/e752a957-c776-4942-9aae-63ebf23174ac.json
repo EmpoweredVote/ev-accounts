@@ -276,6 +276,56 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8706dbf43d505c93739a1df06905e09f6563e02ba63ff325a341470294df73b8",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/hb2319/",
+      "date": "2017-03-30",
+      "date_precision": "day",
+      "instrument_id": "KS-HB-2319-2017",
+      "act": "yea",
+      "motion": "Final Action - Passed;",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KS House, Final Action - Passed;, 2017-03-30: yea (tally 87–37); census gate: none.",
+      "subjects": [
+        "informed consent: physician information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4fdfa7f500f0f8263adcd7f6cb86e2018c7977c7a6ff787b86934421bd19b3b9",
+      "kind": "record",
+      "url": "https://www.kslegislature.gov/li_2018/b2017_18/measures/sb83/",
+      "date": "2017-04-04",
+      "date_precision": "day",
+      "instrument_id": "KS-SB-83-2017",
+      "act": "yea",
+      "motion": "Final Action - Passed as amended;",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "KS House, Final Action - Passed as amended;, 2017-04-04: yea (tally 125–0); census gate: near-unanimous.",
+      "subjects": [
+        "informed consent: physician information disclosure"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

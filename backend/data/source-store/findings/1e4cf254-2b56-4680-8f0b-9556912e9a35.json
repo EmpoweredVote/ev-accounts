@@ -1081,6 +1081,82 @@
           "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
         }
       }
+    },
+    {
+      "id": "4a4da899a300cced77be061f505e943ee5e3199da82d08ed13de812084981f79",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "nay",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2026-04-27: nay (tally 41–22); census gate: none.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "91b2261daf63b971e1e22009a92752b657401f5cea35ff075c907e2029719e7d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-190",
+      "date": "2023-04-01",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-190-2023",
+      "act": "nay",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2023-04-01: nay (tally 43–19); census gate: none.",
+      "subjects": [
+        "deceptive abortion advertising and pill reversal ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6dc69d53fcf0a97347dd12b13fb529ac09ded70788396749aa0881542536791f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1119",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1119-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-HB-1119-2023 (Open States sponsor list): Abolishing Abortion In Colorado.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/CO-HB-1119-2023/CO-HB-1119-2023.introduced.txt",
+          "sha256": "0f3fd3c54bed64e5461bceb2a939847b94a0c46c404d112bb4b4590365ef5ba4"
+        }
+      }
     }
   ],
   "searches": [
@@ -1157,6 +1233,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Scott Bottoms\" Colorado state representative asylum seekers border immigration: finished; 2 pages listed, 0 opened, 2 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

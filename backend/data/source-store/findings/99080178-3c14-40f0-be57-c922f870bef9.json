@@ -911,6 +911,84 @@
           "sha256": "a03c8b2375209a985e648266f77b86bf1ed4be006668d5b1c0458ac8b5da478f"
         }
       }
+    },
+    {
+      "id": "e6ca1609bd2564270292aae7eccb0ce89b16041f372c844e09e4de254dec604d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0356&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-356-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-356-2021 (Open States sponsor list): Fetal heartbeat detection abortion prohibition; penalties.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-356-2021/MN-SF-356-2021.introduced.txt",
+          "sha256": "0f24dd2e9011ccbecc6629d73ab01f98a0d81e0173bc08deaa23ac8297786f57"
+        }
+      }
+    },
+    {
+      "id": "b5b914a17135b1a9ca3b76d346361dda4a9722916d74132e6b1163a71eee556b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4109&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4109-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-4109-2017 (Open States sponsor list): Abortion prohibition upon detection of a fetal heartbeat; penalty imposition.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-4109-2017/MN-SF-4109-2017.introduced.txt",
+          "sha256": "cc4319626afa56b5817a007e103edc86f806e8a487adf11e2d5e8b8a109bb00c"
+        }
+      }
+    },
+    {
+      "id": "e06fc7ad43b03c382ab7240e7cf5a60387fb255b53a5e9cfcc91bc2a9462260d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0869&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-869-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-869-2019 (Open States sponsor list): Abortion prohibition upon heart beat detection; penalties.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-869-2019/MN-SF-869-2019.introduced.txt",
+          "sha256": "6c8d20d4e6a71b28513589e37640fa87aec038f839e944bb9ee02aa1c1378d38"
+        }
+      }
     }
   ],
   "searches": [
@@ -937,6 +1015,20 @@
       "found": 3,
       "at": "2026-12-03T23:53:21.890Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Andrew Mathews\" Minnesota state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

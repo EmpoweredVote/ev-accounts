@@ -652,6 +652,106 @@
           "sha256": "9c6e16dee5a7bad0418f3cd062acaa367b4dd8b3024c3a4f9c629868d3bbb2a9"
         }
       }
+    },
+    {
+      "id": "2fc66b45296433ed5b6b5e012f0e1bab9caad0b9e704965d8fd9d6038f378437",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=825&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-825-2021",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: yea (tally 80–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "options and alternatives counselling before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "52cee14e18f0497aeae79de1705b9d15db734d446e4f746267e8dd3b4a62b223",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=851&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-851-2021",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: yea (tally 80–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "abortion pill reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5652fce54dead15e823af8aab738db1a027540764369ce70b5a9cd7f40e93e2b",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=915&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-915-2021",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: yea (tally 77–66); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d9f94adba3ca9fcfd0bd81ce3cd60697a12ae99ba4fb57ae82c4dd7bc5d6c851",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=820&snum=129",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-820-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-820-2019 (Open States sponsor list): An Act To Prevent Discrimination In Public And Private Insurance Coverage For Pregnant Women In Maine.",
+      "subjects": [
+        "public funding and insurance coverage for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -727,6 +827,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Denise Tepler\" Maine state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

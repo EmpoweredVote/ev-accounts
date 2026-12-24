@@ -937,6 +937,31 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d509ac5b002cb8abb0e318d31207488cc5bdcf1e81bfd435ca2a4da48964d4c5",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/61731",
+      "date": "2022-03-01",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-456-2021",
+      "act": "nay",
+      "motion": "Passage By Substitute: Senate Vote #576",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA Senate, Passage By Substitute: Senate Vote #576, 2022-03-01: nay (tally 31–22); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -6,7 +6,9 @@
     "https://www.house.mo.gov/billtracking/bills191/billpdf/truly/HB0126T.pdf (truly agreed text, 'SS SCS HB 126', file header 0461S.18T)",
     "https://house.mo.gov/billtracking/bills191/jrnpdf/jrn072.pdf",
     "https://www.senate.mo.gov/19info/pdf-jrnl/DAY67.pdf",
-    "https://house.mo.gov/billtracking/bills191/sumpdf/HB0126T.pdf (official summary, lead only)"
+    "https://house.mo.gov/billtracking/bills191/sumpdf/HB0126T.pdf (official summary, lead only)",
+    "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+    "https://www.house.mo.gov/billtracking/bills191/hlrbillspdf/0461S.18T.pdf"
   ],
   "version": "enrolled",
   "operative_text": "188.026 short title + 188.056 eight-week limit: no abortion shall be performed or induced upon a woman at eight weeks gestational age or later, except in cases of medical emergency. Any person who knowingly performs or induces an abortion of an unborn child in violation of this subsection shall be guilty of a class B felony, as well as subject to suspension or revocation of his or her professional license by his or her professional licensing board.\n188.057 fourteen-week limit: no abortion shall be performed or induced upon a woman at fourteen weeks gestational age or later, except in cases of medical emergency.\n188.058 eighteen-week limit: no abortion shall be performed or induced upon a woman at eighteen weeks gestational age or later, except in cases of medical emergency.\n188.375 twenty-week 'Late-Term Pain-Capable Unborn Child Protection Act': no abortion shall be performed or induced upon a woman carrying a late-term pain-capable unborn child, except in cases of medical emergency.\nException: 'medical emergency' (188.015(7)) and its defense: \"Medical emergency\", a condition which, based on reasonable medical judgment, so complicates the medical condition of a pregnant woman as to necessitate the immediate abortion of her pregnancy to avert the death of the pregnant woman or for which a delay will create a serious risk of substantial and irreversible physical impairment of a major bodily function of the pregnant woman;\n188.017 Right to Life of the Unborn Child Act (contingent total ban): Notwithstanding any other provision of law to the contrary, no abortion shall be performed or induced upon a woman, except in cases of medical emergency.\nSection B trigger: The enactment of section 188.017 of this act shall only become effective upon notification to the revisor of statutes by an opinion by the attorney general of Missouri, a proclamation by the governor of Missouri, or the adoption of a concurrent resolution by the Missouri general assembly that:\n188.010 declaration: it is the intention of the general assembly of the state of Missouri to [grant]: (1) Defend the right to life [to] of all humans, born and unborn[, and to]; (2) Declare that the state and all of its political subdivisions are a \"sanctuary of life\" that protects pregnant women and their unborn children;\n188.026(2) findings: At conception, a new genetically distinct human being is formed;\n188.015 definitions: \"Gestational age\", length of pregnancy as measured from the first day of the woman's last menstrual period;\nSavings: severability, each section: The general assembly hereby declares that it would have passed each provision, section, subsection, sentence, clause, phrase, or word thereof\n135.630 pregnancy resource center tax credit: For all tax years beginning on or after January 1, 2021, a taxpayer shall be allowed to claim a tax credit against the taxpayer's state tax liability in an amount equal to seventy percent of the amount such taxpayer contributed to a pregnancy resource center.\n188.027 informed consent: Except in cases of medical emergency, no abortion shall be performed or induced on a woman without her voluntary and informed consent, given freely and without coercion.\n188.028 parental notice: the consenting parent or guardian of the minor has notified any other custodial parent in writing prior to the securing of the informed written consent of the minor and one parent or guardian.\n188.033 out-of-state referral materials: such abortion facility or family planning agency or its agents or employees shall also provide to such woman the printed materials produced by the department under section 188.027.\n188.038 reason bans: No person shall perform or induce an abortion on a woman if the person knows that the woman is seeking the abortion solely because of a prenatal diagnosis, test, or screening indicating Down Syndrome or the potential of Down Syndrome in an unborn child.\n188.043-188.044 malpractice and tail insurance: No person shall perform or induce an abortion on another unless such person has medical malpractice insurance with coverage amounts of at least one million dollars per occurrence and three million dollars in the annual aggregate.\n188.052 abortion report: An individual abortion report for each abortion performed or induced upon a woman shall be completed by her attending physician.\nSection C emergency clause: the repeal and reenactment of section 188.028 of this act shall be in full force and effect upon its passage and approval.",
@@ -20,6 +22,12 @@
       "name": "co-sponsors not captured",
       "role": "co",
       "version": "House and Senate bill pages (BillContent, Bill.aspx) returned HTTP 404 to WebFetch and curl; not read"
+    },
+    {
+      "name": "Nick Schroer",
+      "politician_id": "b6dd336b-81d6-488c-93db-2473ced473b8",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
     }
   ],
   "single_subject": [
@@ -40,13 +48,58 @@
       "kind": "roll-call",
       "yes": 24,
       "no": 10,
-      "body_size": 34,
-      "note": "names from: pdf text (Senate Journal Day 67, curl + pdftotext); linked voters from dataset roll call 864935 (https://www.senate.mo.gov/19info/Journals/RDay6705151250-1469.pdf#1252) by the Stage 5 ID maps",
+      "absent": 0,
+      "note": "LegiScan roll call 864935 (dataset on disk)",
       "members": [
         {
           "name": "Eric Burlison",
           "politician_id": "df39a562-e7e8-481f-a2ed-fa0d2f0c3a79",
           "vote": "yea"
+        },
+        {
+          "name": "Mike Cunningham",
+          "vote": "yea"
+        },
+        {
+          "name": "Shalonn Curls",
+          "vote": "nay"
+        },
+        {
+          "name": "Ed Emery",
+          "vote": "yea"
+        },
+        {
+          "name": "Jason Holsman",
+          "vote": "nay"
+        },
+        {
+          "name": "Denny Hoskins",
+          "politician_id": "b7318128-42e4-4285-989d-11a849f76e95",
+          "vote": "yea"
+        },
+        {
+          "name": "Andrew Koenig",
+          "vote": "yea"
+        },
+        {
+          "name": "Jamilah Nasheed",
+          "vote": "nay"
+        },
+        {
+          "name": "Jeanie Riddle",
+          "vote": "yea"
+        },
+        {
+          "name": "David Sater",
+          "vote": "yea"
+        },
+        {
+          "name": "Jill Schupp",
+          "vote": "nay"
+        },
+        {
+          "name": "Gina Walsh",
+          "vote": "nay"
         },
         {
           "name": "Mike Bernskoetter",
@@ -69,13 +122,65 @@
           "vote": "nay"
         },
         {
+          "name": "John Rizzo",
+          "vote": "nay"
+        },
+        {
+          "name": "Dave Schatz",
+          "vote": "yea"
+        },
+        {
+          "name": "Wayne Wallingford",
+          "vote": "yea"
+        },
+        {
+          "name": "Paul Wieland",
+          "vote": "yea"
+        },
+        {
+          "name": "William White",
+          "vote": "yea"
+        },
+        {
+          "name": "Richard Sifton",
+          "vote": "nay"
+        },
+        {
           "name": "Lincoln Hough",
           "politician_id": "08a9eced-e2bb-44f5-8e64-3f9b4ce75195",
           "vote": "yea"
         },
         {
-          "name": "Robert F. Onder, Jr.",
+          "name": "Gary Romine",
+          "vote": "yea"
+        },
+        {
+          "name": "Douglas Libla",
+          "vote": "yea"
+        },
+        {
+          "name": "Caleb Rowden",
+          "vote": "yea"
+        },
+        {
+          "name": "Robert Onder",
           "politician_id": "8fd53bf9-95dc-44b4-9826-192c97979fd5",
+          "vote": "yea"
+        },
+        {
+          "name": "Daniel Hegeman",
+          "vote": "yea"
+        },
+        {
+          "name": "Lauren Arthur",
+          "vote": "nay"
+        },
+        {
+          "name": "William Eigel",
+          "vote": "yea"
+        },
+        {
+          "name": "Cindy O'Laughlin",
           "vote": "yea"
         },
         {
@@ -102,648 +207,691 @@
       "kind": "roll-call",
       "yes": 108,
       "no": 46,
-      "body_size": 163,
-      "note": "names from: pdf text (House Journal Day 72, curl + pdftotext); names as printed; this is the vote to adopt the Senate substitute that precedes the 'truly agreed' vote",
+      "absent": 6,
+      "note": "LegiScan roll call 866658 (dataset on disk)",
       "members": [
         {
-          "name": "Allred",
-          "vote": "yea"
-        },
-        {
-          "name": "Anderson",
-          "vote": "yea"
-        },
-        {
-          "name": "Andrews",
-          "vote": "yea"
-        },
-        {
-          "name": "Bailey",
-          "vote": "yea"
-        },
-        {
-          "name": "Baker",
-          "vote": "yea"
-        },
-        {
-          "name": "Basye",
-          "vote": "yea"
-        },
-        {
-          "name": "Billington",
-          "vote": "yea"
-        },
-        {
-          "name": "Black 137",
-          "vote": "yea"
-        },
-        {
-          "name": "Black 7",
-          "vote": "yea"
-        },
-        {
-          "name": "Bondon",
-          "vote": "yea"
-        },
-        {
-          "name": "Bromley",
-          "vote": "yea"
-        },
-        {
-          "name": "Busick",
-          "vote": "yea"
-        },
-        {
-          "name": "Chipman",
-          "vote": "yea"
-        },
-        {
-          "name": "Christofanelli",
-          "vote": "yea"
-        },
-        {
-          "name": "Coleman 32",
-          "vote": "yea"
-        },
-        {
-          "name": "Coleman 97",
-          "vote": "yea"
-        },
-        {
-          "name": "Deaton",
-          "vote": "yea"
-        },
-        {
-          "name": "DeGroot",
-          "vote": "yea"
-        },
-        {
-          "name": "Dinkins",
-          "vote": "yea"
-        },
-        {
-          "name": "Dohrman",
-          "vote": "yea"
-        },
-        {
-          "name": "Eggleston",
-          "vote": "yea"
-        },
-        {
-          "name": "Eslinger",
-          "vote": "yea"
-        },
-        {
-          "name": "Evans",
-          "vote": "yea"
-        },
-        {
-          "name": "Falkner III",
-          "vote": "yea"
-        },
-        {
-          "name": "Fishel",
-          "vote": "yea"
-        },
-        {
-          "name": "Fitzwater",
-          "vote": "yea"
-        },
-        {
-          "name": "Francis",
-          "vote": "yea"
-        },
-        {
-          "name": "Gannon",
-          "vote": "yea"
-        },
-        {
-          "name": "Gregory",
-          "vote": "yea"
-        },
-        {
-          "name": "Grier",
-          "vote": "yea"
-        },
-        {
-          "name": "Griesheimer",
-          "vote": "yea"
-        },
-        {
-          "name": "Griffith",
-          "vote": "yea"
-        },
-        {
-          "name": "Haden",
-          "vote": "yea"
-        },
-        {
-          "name": "Haffner",
-          "vote": "yea"
-        },
-        {
-          "name": "Hannegan",
-          "vote": "yea"
-        },
-        {
-          "name": "Hansen",
-          "vote": "yea"
-        },
-        {
-          "name": "Helms",
-          "vote": "yea"
-        },
-        {
-          "name": "Henderson",
-          "vote": "yea"
-        },
-        {
-          "name": "Hicks",
-          "vote": "yea"
-        },
-        {
-          "name": "Hill",
-          "vote": "yea"
-        },
-        {
-          "name": "Houx",
-          "vote": "yea"
-        },
-        {
-          "name": "Hovis",
-          "vote": "yea"
-        },
-        {
-          "name": "Hudson",
-          "vote": "yea"
-        },
-        {
-          "name": "Hurst",
-          "vote": "yea"
-        },
-        {
-          "name": "Justus",
-          "vote": "yea"
-        },
-        {
-          "name": "Kelley 127",
-          "vote": "yea"
-        },
-        {
-          "name": "Kelly 141",
-          "vote": "yea"
-        },
-        {
-          "name": "Kidd",
-          "vote": "yea"
-        },
-        {
-          "name": "Knight",
-          "vote": "yea"
-        },
-        {
-          "name": "Kolkmeyer",
-          "vote": "yea"
-        },
-        {
-          "name": "Lovasco",
-          "vote": "yea"
-        },
-        {
-          "name": "Love",
-          "vote": "yea"
-        },
-        {
-          "name": "Lynch",
-          "vote": "yea"
-        },
-        {
-          "name": "Mayhew",
-          "vote": "yea"
-        },
-        {
-          "name": "McGaugh",
-          "vote": "yea"
-        },
-        {
-          "name": "McGirl",
-          "vote": "yea"
-        },
-        {
-          "name": "Miller",
-          "vote": "yea"
-        },
-        {
-          "name": "Morris 140",
-          "vote": "yea"
-        },
-        {
-          "name": "Morse 151",
-          "vote": "yea"
-        },
-        {
-          "name": "Muntzel",
-          "vote": "yea"
-        },
-        {
-          "name": "Murphy",
-          "vote": "yea"
-        },
-        {
-          "name": "Neely",
-          "vote": "yea"
-        },
-        {
-          "name": "O'Donnell",
-          "vote": "yea"
-        },
-        {
-          "name": "Patterson",
-          "vote": "yea"
-        },
-        {
-          "name": "Pfautsch",
-          "vote": "yea"
-        },
-        {
-          "name": "Pietzman",
-          "vote": "yea"
-        },
-        {
-          "name": "Pike",
-          "vote": "yea"
-        },
-        {
-          "name": "Plocher",
-          "vote": "yea"
-        },
-        {
-          "name": "Pogue",
-          "vote": "yea"
-        },
-        {
-          "name": "Pollitt 52",
-          "vote": "yea"
-        },
-        {
-          "name": "Pollock 123",
-          "vote": "yea"
-        },
-        {
-          "name": "Porter",
-          "vote": "yea"
-        },
-        {
-          "name": "Reedy",
-          "vote": "yea"
-        },
-        {
-          "name": "Rehder",
-          "vote": "yea"
-        },
-        {
-          "name": "Toalson Reisch",
-          "vote": "yea"
-        },
-        {
-          "name": "Remole",
-          "vote": "yea"
-        },
-        {
-          "name": "Richey",
-          "vote": "yea"
-        },
-        {
-          "name": "Riggs",
-          "vote": "yea"
-        },
-        {
-          "name": "Roberts 161",
-          "vote": "yea"
-        },
-        {
-          "name": "Roden",
-          "vote": "yea"
-        },
-        {
-          "name": "Ross",
-          "vote": "yea"
-        },
-        {
-          "name": "Runions",
-          "vote": "yea"
-        },
-        {
-          "name": "Ruth",
-          "vote": "yea"
-        },
-        {
-          "name": "Schnelting",
-          "vote": "yea"
-        },
-        {
-          "name": "Schroer",
-          "vote": "yea"
-        },
-        {
-          "name": "Sharpe",
-          "vote": "yea"
-        },
-        {
-          "name": "Shaul 113",
-          "vote": "yea"
-        },
-        {
-          "name": "Shawan",
-          "vote": "yea"
-        },
-        {
-          "name": "Shields",
-          "vote": "yea"
-        },
-        {
-          "name": "Simmons",
-          "vote": "yea"
-        },
-        {
-          "name": "Smith",
-          "vote": "yea"
-        },
-        {
-          "name": "Solon",
-          "vote": "yea"
-        },
-        {
-          "name": "Sommer",
-          "vote": "yea"
-        },
-        {
-          "name": "Spencer",
-          "vote": "yea"
-        },
-        {
-          "name": "Stacy",
-          "vote": "yea"
-        },
-        {
-          "name": "Stephens 128",
-          "vote": "yea"
-        },
-        {
-          "name": "Swan",
-          "vote": "yea"
-        },
-        {
-          "name": "Tate",
-          "vote": "yea"
-        },
-        {
-          "name": "Taylor",
-          "vote": "yea"
-        },
-        {
-          "name": "Trent",
-          "vote": "yea"
-        },
-        {
-          "name": "Veit",
-          "vote": "yea"
-        },
-        {
-          "name": "Vescovo",
-          "vote": "yea"
-        },
-        {
-          "name": "Walsh",
-          "vote": "yea"
-        },
-        {
-          "name": "Wiemann",
-          "vote": "yea"
-        },
-        {
-          "name": "Wilson",
-          "vote": "yea"
-        },
-        {
-          "name": "Wood",
-          "vote": "yea"
-        },
-        {
-          "name": "Wright",
-          "vote": "yea"
-        },
-        {
-          "name": "Mr. Speaker",
-          "vote": "yea"
-        },
-        {
-          "name": "Appelbaum",
-          "vote": "nay"
-        },
-        {
-          "name": "Bangert",
-          "vote": "nay"
-        },
-        {
-          "name": "Baringer",
-          "vote": "nay"
-        },
-        {
-          "name": "Barnes",
-          "vote": "nay"
-        },
-        {
-          "name": "Beck",
-          "vote": "nay"
-        },
-        {
-          "name": "Bland Manlove",
-          "vote": "nay"
-        },
-        {
-          "name": "Bosley",
-          "vote": "nay"
-        },
-        {
-          "name": "Brown 27",
-          "vote": "nay"
-        },
-        {
-          "name": "Brown 70",
-          "vote": "nay"
-        },
-        {
-          "name": "Burnett",
-          "vote": "nay"
-        },
-        {
-          "name": "Burns",
-          "vote": "nay"
-        },
-        {
-          "name": "Butz",
-          "vote": "nay"
-        },
-        {
-          "name": "Carpenter",
-          "vote": "nay"
-        },
-        {
-          "name": "Chappelle-Nadal",
-          "vote": "nay"
-        },
-        {
-          "name": "Clemens",
-          "vote": "nay"
-        },
-        {
-          "name": "Dogan",
-          "vote": "nay"
-        },
-        {
-          "name": "Ellebracht",
-          "vote": "nay"
-        },
-        {
-          "name": "Ellington",
-          "vote": "nay"
-        },
-        {
-          "name": "Franks Jr.",
-          "vote": "nay"
-        },
-        {
-          "name": "Gray",
-          "vote": "nay"
-        },
-        {
-          "name": "Green",
-          "vote": "nay"
-        },
-        {
-          "name": "Ingle",
-          "vote": "nay"
-        },
-        {
-          "name": "Kendrick",
-          "vote": "nay"
-        },
-        {
-          "name": "Lavender",
-          "vote": "nay"
-        },
-        {
-          "name": "Mackey",
-          "vote": "nay"
-        },
-        {
-          "name": "McCreery",
-          "vote": "nay"
-        },
-        {
-          "name": "McDaniel",
-          "vote": "nay"
-        },
-        {
-          "name": "Merideth",
-          "vote": "nay"
-        },
-        {
-          "name": "Mitten",
-          "vote": "nay"
-        },
-        {
-          "name": "Moon",
-          "vote": "nay"
-        },
-        {
-          "name": "Morgan",
-          "vote": "nay"
-        },
-        {
-          "name": "Mosley",
-          "vote": "nay"
-        },
-        {
-          "name": "Pierson Jr.",
-          "vote": "nay"
-        },
-        {
-          "name": "Price",
-          "vote": "nay"
-        },
-        {
-          "name": "Proudie",
-          "vote": "nay"
-        },
-        {
-          "name": "Quade",
-          "vote": "nay"
-        },
-        {
-          "name": "Razer",
-          "vote": "nay"
-        },
-        {
-          "name": "Roberts 77",
-          "vote": "nay"
-        },
-        {
-          "name": "Rogers",
-          "vote": "nay"
-        },
-        {
-          "name": "Sain",
-          "vote": "nay"
-        },
-        {
-          "name": "Sauls",
-          "vote": "nay"
-        },
-        {
-          "name": "Stevens 46",
-          "vote": "nay"
-        },
-        {
-          "name": "Unsicker",
-          "vote": "nay"
-        },
-        {
-          "name": "Walker",
-          "vote": "nay"
-        },
-        {
-          "name": "Washington",
-          "vote": "nay"
-        },
-        {
-          "name": "Windham",
-          "vote": "nay"
-        },
-        {
-          "name": "Carter",
+          "name": "Chris Carter",
           "vote": "absent"
         },
         {
-          "name": "Messenger",
+          "name": "Maria Chappelle-Nadal",
+          "vote": "nay"
+        },
+        {
+          "name": "Sheila Solon",
+          "vote": "yea"
+        },
+        {
+          "name": "Chrissy Sommer",
+          "vote": "yea"
+        },
+        {
+          "name": "Tracy McCreery",
+          "politician_id": "dfb23acf-0d76-4084-8c2a-90a51b5ef94e",
+          "vote": "nay"
+        },
+        {
+          "name": "Brandon Ellington",
+          "vote": "nay"
+        },
+        {
+          "name": "Judy Morgan",
+          "vote": "nay"
+        },
+        {
+          "name": "Noel Shull",
           "vote": "absent"
         },
         {
-          "name": "Roeber",
+          "name": "Rocky Miller",
+          "vote": "yea"
+        },
+        {
+          "name": "Dave Muntzel",
+          "vote": "yea"
+        },
+        {
+          "name": "Donna Pfautsch",
+          "vote": "yea"
+        },
+        {
+          "name": "Bryan Spencer",
+          "vote": "nay"
+        },
+        {
+          "name": "Nathan Walker",
+          "vote": "nay"
+        },
+        {
+          "name": "Dean Dohrman",
+          "vote": "yea"
+        },
+        {
+          "name": "Elijah Haahr",
+          "vote": "yea"
+        },
+        {
+          "name": "Jim Hansen",
+          "vote": "yea"
+        },
+        {
+          "name": "Ronald Hicks",
+          "vote": "yea"
+        },
+        {
+          "name": "Tom Hurst",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Lynch",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeff Messenger",
           "vote": "absent"
         },
         {
-          "name": "Rone",
+          "name": "Tim Remole",
+          "vote": "yea"
+        },
+        {
+          "name": "Kathryn Swan",
+          "vote": "yea"
+        },
+        {
+          "name": "Kenneth Wilson",
+          "vote": "yea"
+        },
+        {
+          "name": "David Wood",
+          "vote": "yea"
+        },
+        {
+          "name": "Elaine Gannon",
+          "vote": "yea"
+        },
+        {
+          "name": "Warren Love",
+          "vote": "yea"
+        },
+        {
+          "name": "Sonya Anderson",
+          "vote": "yea"
+        },
+        {
+          "name": "Bob Burns",
+          "vote": "nay"
+        },
+        {
+          "name": "Jon Carpenter",
+          "vote": "nay"
+        },
+        {
+          "name": "Lynn Morris",
+          "vote": "yea"
+        },
+        {
+          "name": "Robert Ross",
+          "vote": "yea"
+        },
+        {
+          "name": "Gina Mitten",
+          "vote": "nay"
+        },
+        {
+          "name": "Joe Runions",
+          "vote": "nay"
+        },
+        {
+          "name": "Glen Kolkmeyer",
+          "vote": "yea"
+        },
+        {
+          "name": "James Neely",
+          "vote": "yea"
+        },
+        {
+          "name": "Holly Thompson Rehder",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeffery Justus",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Moon",
+          "politician_id": "3d0fda4e-1322-467e-bfcf-38a5c348b096",
+          "vote": "nay"
+        },
+        {
+          "name": "Jeff Pogue",
+          "vote": "yea"
+        },
+        {
+          "name": "Bill Kidd",
+          "vote": "yea"
+        },
+        {
+          "name": "Jason Chipman",
+          "vote": "yea"
+        },
+        {
+          "name": "Shane Roden",
+          "vote": "yea"
+        },
+        {
+          "name": "Kip Kendrick",
+          "vote": "nay"
+        },
+        {
+          "name": "Deb Lavender",
+          "vote": "nay"
+        },
+        {
+          "name": "Rob Vescovo",
+          "vote": "yea"
+        },
+        {
+          "name": "Justin Hill",
+          "vote": "yea"
+        },
+        {
+          "name": "Randy Pietzman",
+          "vote": "yea"
+        },
+        {
+          "name": "Becky Ruth",
+          "vote": "yea"
+        },
+        {
+          "name": "Alan Green",
+          "vote": "nay"
+        },
+        {
+          "name": "J. Eggleston",
+          "vote": "yea"
+        },
+        {
+          "name": "Charles Basye",
+          "vote": "yea"
+        },
+        {
+          "name": "Dan Shaul",
+          "vote": "yea"
+        },
+        {
+          "name": "Don Rone",
           "vote": "absent"
         },
         {
-          "name": "Shull 16",
+          "name": "Shamed Dogan",
+          "vote": "yea"
+        },
+        {
+          "name": "John Wiemann",
+          "vote": "yea"
+        },
+        {
+          "name": "Rebecca Roeber",
           "vote": "absent"
         },
         {
-          "name": "Rowland",
+          "name": "Andrew McDaniel",
+          "vote": "yea"
+        },
+        {
+          "name": "Travis Fitzwater",
+          "vote": "yea"
+        },
+        {
+          "name": "Jack Bondon",
+          "vote": "yea"
+        },
+        {
+          "name": "Patricia Pike",
+          "vote": "yea"
+        },
+        {
+          "name": "Allen Andrews",
+          "vote": "yea"
+        },
+        {
+          "name": "Jered Taylor",
+          "vote": "yea"
+        },
+        {
+          "name": "Dean Plocher",
+          "vote": "yea"
+        },
+        {
+          "name": "Rory Rowland",
+          "vote": "nay"
+        },
+        {
+          "name": "Bruce Franks",
+          "vote": "nay"
+        },
+        {
+          "name": "Mark Ellebracht",
+          "vote": "nay"
+        },
+        {
+          "name": "Crystal Quade",
+          "vote": "nay"
+        },
+        {
+          "name": "Phil Christofanelli",
+          "vote": "yea"
+        },
+        {
+          "name": "Nick Schroer",
+          "politician_id": "b6dd336b-81d6-488c-93db-2473ced473b8",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Henderson",
+          "politician_id": "66726ca3-a0d7-4201-a0be-323f4fc041ce",
+          "vote": "yea"
+        },
+        {
+          "name": "Doug Beck",
+          "politician_id": "37f11659-587e-44ba-995f-5f6ebc5c3d6e",
+          "vote": "nay"
+        },
+        {
+          "name": "Peter Merideth",
+          "vote": "nay"
+        },
+        {
+          "name": "Bruce DeGroot",
+          "vote": "yea"
+        },
+        {
+          "name": "Sarah Unsicker",
+          "vote": "nay"
+        },
+        {
+          "name": "Steven Roberts",
+          "politician_id": "c391b4b8-5d0e-4c1c-98e0-bd03ffffa8d3",
+          "vote": "nay"
+        },
+        {
+          "name": "Alan Gray",
+          "vote": "nay"
+        },
+        {
+          "name": "Gretchen Bangert",
+          "vote": "nay"
+        },
+        {
+          "name": "Nate Tate",
+          "vote": "yea"
+        },
+        {
+          "name": "Donna Baringer",
+          "vote": "nay"
+        },
+        {
+          "name": "Jerome Barnes",
+          "vote": "nay"
+        },
+        {
+          "name": "Richard Brown",
+          "vote": "nay"
+        },
+        {
+          "name": "Rick Francis",
+          "vote": "yea"
+        },
+        {
+          "name": "David Gregory",
+          "politician_id": "fe40849d-1be7-4b67-a556-4d5b1104a5a2",
+          "vote": "yea"
+        },
+        {
+          "name": "Derek Grier",
+          "vote": "yea"
+        },
+        {
+          "name": "Thomas Hannegan",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Helms",
+          "vote": "yea"
+        },
+        {
+          "name": "Dan Houx",
+          "vote": "yea"
+        },
+        {
+          "name": "Jay Mosley",
+          "vote": "nay"
+        },
+        {
+          "name": "Tommie Pierson",
+          "vote": "nay"
+        },
+        {
+          "name": "Greg Razer",
+          "vote": "nay"
+        },
+        {
+          "name": "Cheri Toalson Reisch",
+          "vote": "yea"
+        },
+        {
+          "name": "Cody Smith",
+          "vote": "yea"
+        },
+        {
+          "name": "Dan Stacy",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Stephens",
+          "vote": "yea"
+        },
+        {
+          "name": "Martha Stevens",
+          "vote": "nay"
+        },
+        {
+          "name": "Curtis Trent",
+          "politician_id": "3d045ad5-eff2-4176-b093-b5b06bc87ec9",
+          "vote": "yea"
+        },
+        {
+          "name": "Hannah Kelly",
+          "vote": "yea"
+        },
+        {
+          "name": "Ingrid Burnett",
+          "vote": "nay"
+        },
+        {
+          "name": "Rusty Black",
+          "politician_id": "764baa13-b0d1-4f92-b58a-62228782c063",
+          "vote": "yea"
+        },
+        {
+          "name": "Sara Walsh",
+          "vote": "yea"
+        },
+        {
+          "name": "Barbara Washington",
+          "politician_id": "b9226e1d-7341-4e30-9799-88b88abcb3fd",
+          "vote": "nay"
+        },
+        {
+          "name": "Herman Morse",
+          "vote": "yea"
+        },
+        {
+          "name": "Chris Dinkins",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeff Knight",
+          "vote": "yea"
+        },
+        {
+          "name": "Peggy McGaugh",
+          "politician_id": "9fccfccb-e5fa-410a-81ca-08bc45c2bf11",
+          "vote": "yea"
+        },
+        {
+          "name": "Ann Kelley",
+          "politician_id": "7dd628b6-6b85-4ed2-94bb-7a11d93f1899",
+          "vote": "yea"
+        },
+        {
+          "name": "Jim Murphy",
+          "politician_id": "c1569edd-262e-46b2-8ce5-6e0604a2c112",
+          "vote": "yea"
+        },
+        {
+          "name": "Ben Baker",
+          "vote": "yea"
+        },
+        {
+          "name": "Adam Schnelting",
+          "politician_id": "a6b74a24-05e3-48a1-92ff-3cdf4c9b7920",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike McGirl",
+          "politician_id": "4954fcde-fc22-4f13-a860-9b654c41955d",
+          "vote": "yea"
+        },
+        {
+          "name": "Tony Lovasco",
+          "vote": "yea"
+        },
+        {
+          "name": "Mary Coleman",
+          "politician_id": "b02d011d-b872-4b4a-9aa7-8d3aed85a203",
+          "vote": "yea"
+        },
+        {
+          "name": "Robert Bromley",
+          "politician_id": "ad810aa9-b9b4-479c-9b48-1e59d0c3b3ae",
+          "vote": "yea"
+        },
+        {
+          "name": "Raychel Proudie",
+          "politician_id": "2ce1779f-771a-46fa-8f41-eb574e43cc80",
           "vote": "absent"
+        },
+        {
+          "name": "Brenda Shields",
+          "politician_id": "6a38bdd9-e732-4891-bdeb-f0c701ef61ec",
+          "vote": "yea"
+        },
+        {
+          "name": "Dottie Bailey",
+          "vote": "yea"
+        },
+        {
+          "name": "Kevin Windham",
+          "vote": "nay"
+        },
+        {
+          "name": "Aaron Griesheimer",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Haffner",
+          "vote": "yea"
+        },
+        {
+          "name": "Dave Griffith",
+          "politician_id": "297be836-9e3c-40e9-a84f-68643464eb95",
+          "vote": "yea"
+        },
+        {
+          "name": "Vic Allred",
+          "vote": "yea"
+        },
+        {
+          "name": "Ladonna Appelbaum",
+          "politician_id": "c43cb0e4-7ccb-4c9f-8dee-ff22ae528f61",
+          "vote": "nay"
+        },
+        {
+          "name": "Hardy Billington",
+          "politician_id": "36f0699e-cbc7-4030-b581-8f003f5ddf8c",
+          "vote": "yea"
+        },
+        {
+          "name": "John Black",
+          "politician_id": "9e0e14ea-411b-465b-90a9-79705f575705",
+          "vote": "yea"
+        },
+        {
+          "name": "Ashley Bland Manlove",
+          "vote": "nay"
+        },
+        {
+          "name": "Lakeysha Bosley",
+          "politician_id": "0cbbfa4a-f57b-4a42-b5e6-e43025e20bfd",
+          "vote": "nay"
+        },
+        {
+          "name": "Paula Brown",
+          "vote": "nay"
+        },
+        {
+          "name": "Danny Busick",
+          "politician_id": "b8b38e4e-00ac-4a71-844f-8c04ca4880ac",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Butz",
+          "politician_id": "356841a9-5ff2-46ba-87d7-b65f7879f6df",
+          "vote": "nay"
+        },
+        {
+          "name": "Doug Clemens",
+          "politician_id": "9a492895-17ab-41c1-932c-1e90c9643196",
+          "vote": "nay"
+        },
+        {
+          "name": "Jeff Coleman",
+          "politician_id": "6f8d05ed-3930-4f4b-a6c8-e1bb6c2cd5f0",
+          "vote": "yea"
+        },
+        {
+          "name": "Dirk Deaton",
+          "vote": "yea"
+        },
+        {
+          "name": "Karla Eslinger",
+          "vote": "yea"
+        },
+        {
+          "name": "David Evans",
+          "vote": "yea"
+        },
+        {
+          "name": "Bill Falkner",
+          "politician_id": "c14a7c63-d6da-4b03-b460-2d4c4b244999",
+          "vote": "yea"
+        },
+        {
+          "name": "Craig Fishel",
+          "vote": "yea"
+        },
+        {
+          "name": "Kent Haden",
+          "politician_id": "8ffa9a56-25d9-4c1e-a76f-935e8a50b9d1",
+          "vote": "yea"
+        },
+        {
+          "name": "Barry Hovis",
+          "politician_id": "e189a05b-cb1b-4ba7-bca5-b2de182ca953",
+          "vote": "yea"
+        },
+        {
+          "name": "Brad Hudson",
+          "politician_id": "528c1670-80b1-4ff5-bad2-de1e442c1479",
+          "vote": "yea"
+        },
+        {
+          "name": "Keri Ingle",
+          "politician_id": "5961396f-4749-4b2f-b8a6-eb1705045498",
+          "vote": "nay"
+        },
+        {
+          "name": "Ian Mackey",
+          "vote": "nay"
+        },
+        {
+          "name": "Don Mayhew",
+          "politician_id": "0dbd5181-2285-4537-a73a-4bd2722a4d97",
+          "vote": "yea"
+        },
+        {
+          "name": "Michael O'Donnell",
+          "vote": "yea"
+        },
+        {
+          "name": "Jonathan Patterson",
+          "politician_id": "7caa77ae-af1f-41c5-a7ec-8fb5d513bb43",
+          "vote": "yea"
+        },
+        {
+          "name": "Bradley Pollitt",
+          "politician_id": "8f23950c-9701-477c-b9c3-632d60f63595",
+          "vote": "yea"
+        },
+        {
+          "name": "Suzie Pollock",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeff Porter",
+          "vote": "yea"
+        },
+        {
+          "name": "Wiley Price",
+          "vote": "nay"
+        },
+        {
+          "name": "Rodger Reedy",
+          "politician_id": "d2d819ea-a2c8-4d05-85db-fca8802c2661",
+          "vote": "yea"
+        },
+        {
+          "name": "Doug Richey",
+          "vote": "yea"
+        },
+        {
+          "name": "Louis Riggs",
+          "politician_id": "019cafcc-bb0a-43dd-b34a-12c9c27ffcce",
+          "vote": "yea"
+        },
+        {
+          "name": "Lane Roberts",
+          "politician_id": "8d84d44f-a20b-4cf2-9953-42c1221441a3",
+          "vote": "yea"
+        },
+        {
+          "name": "Wes Rogers",
+          "vote": "nay"
+        },
+        {
+          "name": "Matt Sain",
+          "vote": "nay"
+        },
+        {
+          "name": "Robert Sauls",
+          "vote": "nay"
+        },
+        {
+          "name": "Gregory Sharpe",
+          "politician_id": "929f0cdd-f002-4a16-964c-dde501d01401",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeff Shawan",
+          "vote": "yea"
+        },
+        {
+          "name": "John Simmons",
+          "politician_id": "4378bec1-76bb-4263-a882-6b61a2e40521",
+          "vote": "yea"
+        },
+        {
+          "name": "Rudy Veit",
+          "politician_id": "7f0c5f91-0a9b-4308-a145-7d6ca683ca4d",
+          "vote": "yea"
+        },
+        {
+          "name": "Dale Wright",
+          "politician_id": "ef823652-f610-47a6-b1d9-5329c82ea94d",
+          "vote": "yea"
         }
       ]
     },
@@ -976,8 +1124,8 @@
     }
   ],
   "provenance": {
-    "fetched_by": "collector-C.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
   }
 }

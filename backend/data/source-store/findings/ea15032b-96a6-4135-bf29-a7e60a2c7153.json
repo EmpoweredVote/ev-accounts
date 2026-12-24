@@ -287,6 +287,58 @@
           "sha256": "d814ae14dfcc4c45223cdbba60030204499773c3386b2eafc65e75acd3f7ac1a"
         }
       }
+    },
+    {
+      "id": "a8ce2934882c21f9b67fdde793dce11b7354dc8a3131eefc8fbc727945f4bcbd",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/asm/bill/ab355",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-AB-355-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AB-355-2025 (LegiScan sponsor list): Right to bodily autonomy, elimination of certain abortion-related regulations, and coverage of abortion under certain health care coverage plans. (FE).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-AB-355-2025/WI-AB-355-2025.introduced.txt",
+          "sha256": "8e17d84fbb132b242ab555268a9f6966bf4e1857f93b5dba9b6da4eb5c3f3d8d"
+        }
+      }
+    },
+    {
+      "id": "3edf7abbee065d650e345daebfc23a2a0fa8009e9c58a3fbedc33721f51e9825",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2025/proposals/reg/sen/bill/sb271",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-271-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-271-2025 (LegiScan sponsor list): Right to bodily autonomy, elimination of certain abortion-related regulations, and coverage of abortion under certain health care coverage plans. (FE).",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-271-2025/WI-SB-271-2025.introduced.txt",
+          "sha256": "0adcdab5ef371577fbe5ee8aa27264ddbc3ce5617c240b4e0e3f01f04d1493a1"
+        }
+      }
     }
   ],
   "searches": [

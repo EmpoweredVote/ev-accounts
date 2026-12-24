@@ -1,6 +1,27 @@
 {
   "politician_id": "341e2bc1-37ef-4b18-9f64-8dae8f7e6079",
-  "findings": [],
+  "findings": [
+    {
+      "id": "db387c61acc9bde32277338e60e9fc39f5735c509b2aa307e222275f01d80b32",
+      "kind": "own-words",
+      "url": "https://komonews.com/news/local/asylum-seekers-kent-emergency-housing-city-council-meeting-refugees-encampment-city-hall-washington-state-king-county-sheriffs-office-kcso-president-joe-biden-federal-government-statement-teresa-mosqueda",
+      "date": "2024-06-05",
+      "date_precision": "day",
+      "passage": "Immigrants make our community stronger and more economically vibrant. We will not let our immigrant community be treated like a political football,",
+      "note": "Her statement, read by a staff member at an event criticizing the presidential asylum order at the border",
+      "subjects": [
+        "June 2024 border order"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +38,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Teresa Mosqueda\" King County Washington asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

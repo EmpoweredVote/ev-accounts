@@ -94,6 +94,60 @@
           "sha256": "0fea1ac19bd1535316e3469238ad471ad26f3ba8fe2e46bf56bf9ed31e900535"
         }
       }
+    },
+    {
+      "id": "9e7de1fdb6bc806b8aee3ad082dbb7aa500b3b7d6752529e028def98674e0f5a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1619&snum=131",
+      "date": "2023-06-27",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1619-2023",
+      "act": "nay",
+      "motion": "Passage to be Enacted (Roll Call No. 345)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, Passage to be Enacted (Roll Call No. 345), 2023-06-27: nay (tally 73–69); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9900a0d263616c2d20a5535e7f38efe635a953f6f8b90bf40a655dee22bb1f7b",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=780&snum=131",
+      "date": "2024-04-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-780-2023",
+      "act": "nay",
+      "motion": "Final Passage - Con Res",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, Final Passage - Con Res, 2024-04-09: nay (tally 75–65); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ME-LD-780-2023/ME-LD-780-2023.amended.txt",
+          "sha256": "9b9e7315ec04b60717009c75f00234dd44dfa9f557772795de352030747f1115"
+        }
+      }
     }
   ],
   "searches": [
@@ -193,6 +247,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Austin Theriault\" Maine state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

@@ -546,6 +546,32 @@
           "sha256": "6933ecc1981c83b3d7313eea18239a5ee7b0e3d3bd08cbb353141deb4dac3127"
         }
       }
+    },
+    {
+      "id": "ea58127440b20a87ffec44d8f998cec0bd46379bf6e1f19300acf8193cf08a75",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1334/details",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1334-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of IN-HB-1334-2025 (LegiScan sponsor list): Unborn children..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/IN-HB-1334-2025/IN-HB-1334-2025.introduced.txt",
+          "sha256": "4c1200706a2de4effbf88c0727e3f613a5cc8e5c861862945cbcf7c93b35b855"
+        }
+      }
     }
   ],
   "searches": [

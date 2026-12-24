@@ -274,6 +274,54 @@
           "sha256": "279267ee73461358ff520d5e00c4800c05abded3dd30dcd5e1578cd92c5a918f"
         }
       }
+    },
+    {
+      "id": "7fa810c189d4430246bbe115acc2dab13425c99f991567ffa52ac99866c4b717",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB3017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3017-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3017-2017 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3017-2017/OR-HB-3017-2017.introduced.txt",
+          "sha256": "9b889ac62b53ebb34a7772ecca8744bf4025bcead90dfdd6f8f34d06802377a7"
+        }
+      }
+    },
+    {
+      "id": "54d9381190ce7db2a9d0888231f4fbeae6a209def7688733379cb3d02b45f4d2",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2021R1/Measures/Overview/HB2699",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-2699-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-2699-2021 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

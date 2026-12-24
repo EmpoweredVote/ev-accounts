@@ -160,7 +160,48 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a9bd7e5d2ce7e3087aca331fb6ecc5399128b8326fd16a8ca80caa088d527edc",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0367/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ID-H-367-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of ID-H-367-2025 (LegiScan sponsor list): Adds to existing law to establish provisions regarding human personhood..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-367-2025/ID-H-367-2025.introduced.txt",
+          "sha256": "e811282f08c7cc17a8a9e4da64dc7000f07116479d30e30072682188e88fcaa6"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Dale Hawkins\" Idaho state representative asylum seekers border immigration: finished; 3 pages listed, 0 opened, 3 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
+    }
+  ]
 }

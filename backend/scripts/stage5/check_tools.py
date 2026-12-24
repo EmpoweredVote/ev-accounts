@@ -13685,6 +13685,24 @@ def two_chambers_against_the_store_finds_a_motion_taken_for_the_final_vote(t):
 
 
 @check
+def early_votes_finds_a_predecessors_vote_under_a_new_member(t):
+    """2026-12-23: Open States put the 2018 votes of older members on a senator who took office in 2024 and shares their surname."""
+    os.makedirs(f'{t}/f'); m = []
+    def person(u, n, *dates, note='MS House, passed'):
+        if n: m.append(f'{u}\tlegiscan\t{n}\tseat')
+        open(f'{t}/f/{u}.json', 'w').write(json.dumps({'findings': [{'id': f'{u}{d}', 'act': 'yea', 'date': d, 'instrument_id': 'MS-HB-1-' + d[:4], 'note': note} for d in dates]}))
+    def go():
+        open(f'{t}/ids.tsv', 'w').write('\n'.join(m) + '\n')
+        r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'early_votes.py'), '--findings', f'{t}/f', '--member-ids', f'{t}/ids.tsv', '--near', '10'], capture_output=True, text=True); return r.returncode, r.stdout + r.stderr
+    for i in range(20): person(f'old{i:02}', 15000 + i, '2016-02-01', '2024-02-01')
+    for i in range(20): person(f'new{i:02}', 25000 + i, '2024-02-01')
+    c, o = go(); assert c == 0 and '40 people judged' in o, o
+    person('noid', None, '2012-02-01'); c, o = go(); assert c == 0 and '1 with no LegiScan id' in o, o
+    person('new10', 25010, '2018-02-01', '2024-02-01'); c, o = go(); assert c == 1 and 'EARLY new10' in o and '1 listed' in o, o
+    person('new10', 25010, '2023-02-01'); c, o = go(); assert c == 0, o   # one year early is an ordinary difference
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)

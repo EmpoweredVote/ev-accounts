@@ -1192,6 +1192,186 @@
           "sha256": "c12af6479f50907a044ca1ac13942ca3f5c616d708999c6b85f6b1c7641b3680"
         }
       }
+    },
+    {
+      "id": "530f8a5768b382cfdfa4ab1d1cb8ffbdfa1aacb6b6e78d47839f99195b867fc7",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "yea",
+      "motion": "Veto override (Roll Call #380)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC House, Veto override (Roll Call #380), 2023-05-16: yea (tally 72–48); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4afd6c172b926d10f1dd324526f4561367476266af51065e56cb2e6ad02f4a2a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/S359",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "NC-S-359-2019",
+      "act": "yea",
+      "motion": "Veto Override",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NC House, Veto Override, 2019-06-05: yea (tally 67–53); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c0a0323181591f8b46b0126b0bf205518cd713d2a2132dbac79cf08a4ffde55f",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H28",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-28-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of NC-H-28-2019 (LegiScan sponsor list): Prohibit Abortions After 13 Weeks.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-28-2019/NC-H-28-2019.amended.txt",
+          "sha256": "ae20e1881eb0ce7cfa89462f608b823b60d7845e67e35312a0b6b7794c413138"
+        }
+      }
+    },
+    {
+      "id": "5c351cd3cdfd42fcb1a6065bd4e0ee280510993cf49f3dac2cf1dfac28615ef4",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H31",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-31-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of NC-H-31-2021 (LegiScan sponsor list): Detected Heartbeat/Prohibit Abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-31-2021/NC-H-31-2021.amended.txt",
+          "sha256": "54c00d4200a225c3cd61d3e4282d50ad4b3751c7e4db17cc051531cbe69588fb"
+        }
+      }
+    },
+    {
+      "id": "6a9fcc840dd33468a4ff248e206eeadacb43c87e5b011957f9c948c1021c0e2d",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H533",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-H-533-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of NC-H-533-2023 (LegiScan sponsor list): Human Life Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-533-2023/NC-H-533-2023.amended.txt",
+          "sha256": "fad7e96f53a69fb528b30c83fd37dd6828f2a76880bc03ef828aab5f6afa3b55"
+        }
+      }
+    },
+    {
+      "id": "b641eefcdd295acea781a66aec0c063f30daf6891adf5fc95edd1456d0c327ed",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2019/H603",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "NC-H-603-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-603-2019 (LegiScan sponsor list): Pain Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-603-2019/NC-H-603-2019.amended.txt",
+          "sha256": "27813b280d4f6e8c9b4ca2727c11386e8a1f4bd1998c80ff641879f41d90554a"
+        }
+      }
+    },
+    {
+      "id": "5288e8dc346cff564e74577c68d82f321f3d461ca0fb025aa601927925dd411a",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2025/H804",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "NC-H-804-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of NC-H-804-2025 (LegiScan sponsor list): Human Life Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-804-2025/NC-H-804-2025.amended.txt",
+          "sha256": "978f10bbf8ff181a6a1197b7b36b47089d91e4da9fa35c055b33e6e81f5e382e"
+        }
+      }
     }
   ],
   "searches": [
