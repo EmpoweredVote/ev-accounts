@@ -141,6 +141,46 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "246edf3e4c530ce4137f296cc615c3e2deec832d842405c1e1d19bdbb56b8260",
+      "kind": "own-words",
+      "url": "https://www.juneauempire.com/home/juneau-candidates-share-views-on-legal-abortion/",
+      "date": "2018-10-09",
+      "date_precision": "day",
+      "passage": "absolutely and unequivocally",
+      "note": "Words at a 2018 forum as a state senate candidate, saying he favors state protections for abortion rights if federal protections disappear",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ac9b1173ba9caf5c42f5e0715c72f2e9de90201b9c020f61d5fe4fda057ac13a",
+      "kind": "own-words",
+      "url": "https://www.juneauempire.com/home/juneau-candidates-share-views-on-legal-abortion/",
+      "date": "2018-10-09",
+      "date_precision": "day",
+      "passage": "a woman’s decision on whether or not to become a parent has to be her own, if she’s to be an equal person under the law.",
+      "note": "Words at a 2018 forum as a state senate candidate, on limits on abortion",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -249,6 +289,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Jesse Kiehl\" Alaska state senator abortion position ban weeks exceptions candidate questionnaire: finished; 6 pages listed, 5 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

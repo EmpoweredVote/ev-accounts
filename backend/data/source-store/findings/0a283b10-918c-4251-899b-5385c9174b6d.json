@@ -447,6 +447,47 @@
           "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
         }
       }
+    },
+    {
+      "id": "88c5b7bc68ad460dadab990bebcbb63f1c6834aae6c7d9208595c84c613cf724",
+      "kind": "record",
+      "url": "https://zeale.co/news/articles/south-dakota-clarifies-pro-life-laws-requires-schools-to-show-fetal-development-video",
+      "date": "2026-03-20",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed three abortion-related bills in 2026 (bill numbers not printed on the page) at a pregnancy resource center in Sioux Falls.",
+      "note": "signed three abortion-related bills in 2026 (bill numbers not printed on the page) at a pregnancy resource center in Sioux Falls. The page says: South Dakota Gov. Larry Rhoden, a Republican, signed a wave of new pro-life legislation March 20 to clarify the state’s existing abortion law, classify providing abortion tools to pregnant women as a felony, and require schools to show students a video depicting fetal growth and development.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c37b4766d90b45f82e5c7aa874129741b1d8248b8ef08d0ccda2c998d3e99059",
+      "kind": "own-words",
+      "url": "https://zeale.co/news/articles/south-dakota-clarifies-pro-life-laws-requires-schools-to-show-fetal-development-video",
+      "date": "2026-03-20",
+      "date_precision": "day",
+      "passage": "strengthen South Dakota’s pro-life laws",
+      "note": "Words the page gives to Rhoden about the bills he signed on March 20, 2026.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -540,6 +581,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Larry Rhoden\" South Dakota governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 4 pages listed, 1 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

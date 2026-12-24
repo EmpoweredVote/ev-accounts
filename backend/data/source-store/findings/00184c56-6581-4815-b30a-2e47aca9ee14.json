@@ -550,6 +550,87 @@
           "sha256": "972501f73f275142c58c2c1899e38c52386fddb72184fd1c39afadafc2dc6295"
         }
       }
+    },
+    {
+      "id": "da6af9be168bd9ff7a4246c8cb9a7bd95ebfe6bd85903ef987488c7eaf62685b",
+      "kind": "own-words",
+      "url": "https://choicetracker.org/tx/people/mihaela-plesa/84082688",
+      "date": "2024-08-10",
+      "date_precision": "day",
+      "passage": "I’m proud to be the only pro-choice state rep in Collin Co, endorsed by @pptxvotes, w/a 100% pro-choice voting record. I’ve introduced bills to roll back Texas’s draconian abortion laws & will keep fighting to ensure women have full autonomy over their personal medical decisions.",
+      "note": "Her social media post as Texas state representative, on her voting record and bills on state abortion laws",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "13ff88a57700c47064efbbd8109196cd7fef20af2681d2226e8644bd835181ce",
+      "kind": "record",
+      "url": "https://choicetracker.org/tx/people/mihaela-plesa/84082688",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "sponsored a Texas House bill on minors and the abortion ban, per a tracker page; no bill number or year printed",
+      "note": "sponsored a Texas House bill on minors and the abortion ban, per a tracker page; no bill number or year printed The page says: Mihaela sponsored a bill that exempts unemancipated minors from the abortion ban and removes the requirement to obtain parental consent to an abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9f45f204c788c2032d32059b5b504a9d82a22eaba9d61130b6e3b853c66f5bd",
+      "kind": "own-words",
+      "url": "https://choicetracker.org/tx/people/mihaela-plesa/84082688",
+      "date": "2024-08-13",
+      "date_precision": "day",
+      "passage": "Although the state law says termination of ectopic pregnancies isn’t considered abortion, the draconian penalties scare Texas doctors from treating those patients.",
+      "note": "Her social media post as Texas state representative, on the state abortion ban and ectopic pregnancy care",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e4198117e504fd87dc3cf71be1604ca5c5853cad7e41b14e84ac8a5ee585fce7",
+      "kind": "own-words",
+      "url": "https://plesafortexas.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She supports policies that protect reproductive healthcare, ensure families can see a doctor when they need one, and increase mental health staffing in schools and community clinics.",
+      "note": "Text of her campaign website issues page, third person",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -710,6 +791,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Mihaela Plesa\" Texas state representative abortion position ban weeks exceptions candidate questionnaire: finished; 12 pages listed, 10 opened, 2 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

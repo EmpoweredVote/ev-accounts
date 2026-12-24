@@ -422,6 +422,27 @@
         "fetched_at": "2026-12-23T13:31:20Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "43dbaa72a7994cf455da1c57706483f1c701c2d429fd593ada426d3ed575a8f9",
+      "kind": "record",
+      "url": "https://www.ijpr.org/health-and-medicine/2026-05-14/oregon-governor-signs-laws-to-backfill-planned-parenthood-funding-strengthen-shield-law",
+      "date": "2026-03",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed HB 4127 (2026) using state funds to replace Planned Parenthood's lost Medicaid funding.",
+      "note": "signed HB 4127 (2026) using state funds to replace Planned Parenthood's lost Medicaid funding. The page says: Kotek in March signed into law House Bill 4127, which would use state dollars to backfill funding Planned Parenthood has lost since July 2025",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -516,6 +537,19 @@
       "found": 1,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Tina Kotek\" Oregon governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 2 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

@@ -485,6 +485,106 @@
         "fetched_at": "2026-12-24T05:15:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "968e5e68f2fb4fa8896af9f1e2a854d3dcbbcf5a79a0a9a0cc2200c4c18bdf37",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/aug/15/democratic-senatorial-campaign-committee/pennsylvania-senate-candidate-dave-mccormick-has-n",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "I would not support a ban on abortion,",
+      "note": "Local TV interview during 2024 Senate campaign.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f9dc499d1fafec057970e50299de207d6d4203bd136043d1d541dcd6528a681",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/11/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2024-10-03",
+      "date_precision": "day",
+      "passage": "I support the three exceptions,",
+      "note": "Debate answer on exceptions for rape, incest and the mother's life.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3eea0a8b9841ecce45c51c320e57f0a214f0aecffec35e1805db614232f7050",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/11/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "very rare instances there should be exceptions for life of the mother.",
+      "note": "2022 Senate primary debate, on exceptions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "905f87a7e578dc7ba03b34bebaf5e5f2d4274c11e97417ced795530406f9239a",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/12/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2022-05",
+      "date_precision": "month",
+      "passage": "would be a huge step forward and a huge victory for the protection of life.",
+      "note": "Told Fox News in 2022 about overturning Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "28989dadeeb30b820cacedb6bdc2e887a79b4599e50d526bad1f010c99708103",
+      "kind": "own-words",
+      "url": "https://www.politifact.com/factchecks/2024/oct/11/winsenate/democratic-ad-overstates-dave-mccormicks-abortion",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "staunchly pro-life and believes life begins at conception.",
+      "note": "2022 Senate campaign website.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -538,6 +638,19 @@
       "found": 2,
       "at": "2026-12-22T23:50:45.257Z",
       "by": "claude-sonnet-search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Dave McCormick\" Pennsylvania Senate abortion position ban weeks exceptions Roe viability: finished; 8 pages listed, 4 opened, 4 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

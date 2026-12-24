@@ -586,6 +586,68 @@
         "fetched_at": "2026-12-24T10:14:30Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "36739188609310b05d490d9f1ec0f19b15f1d6aecbfdc8b9b9b7d4c81367ca3e",
+      "kind": "record",
+      "url": "https://governor.utah.gov/bills/",
+      "date": "2023-03-15",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-467-2023",
+      "act": "signed",
+      "note": "Signed HB 467 (2023) into law as governor; the governor's bill list puts it under March 15, 2023, and the legislature's page (https://le.utah.gov/~2023/bills/static/HB0467.html) prints \"Governor Signed\" for that day.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b0d0b40834b832e799571f2c33b11c823aabda6633592b1eb9139a044013517b",
+      "kind": "record",
+      "url": "https://www.ksl.com/article/50600750/utah-gov-cox-signs-abortion-clinic-ban-other-bills-into-law",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "signed",
+      "motion": "signed HB467 (stops licensing abortion clinics, requires abortions in hospitals); year not printed on page.",
+      "note": "signed HB467 (stops licensing abortion clinics, requires abortions in hospitals); year not printed on page. The page says: Utah Gov. Spencer Cox signed an additional 247 bills into law this week, including one that would ban abortion clinics in the state next year.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "27bfc6b9ff363ceb44bdb8d7a8c4bfcc541d5a77ad455c3c1278d64126c8d93b",
+      "kind": "own-words",
+      "url": "https://www.fox13now.com/news/local-news/joy-and-despair-after-cox-signs-law-banning-abortion-clinics-in-utah",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "This bill clarifies that so those abortions can continue, they will continue in a hospital setting, but there is nothing that would prevent those from continuing.",
+      "note": "Said about HB467 and abortions in cases of rape, incest, and the mother's health.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -712,6 +774,19 @@
       "found": 3,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Spencer Cox\" Utah governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 9 pages listed, 7 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

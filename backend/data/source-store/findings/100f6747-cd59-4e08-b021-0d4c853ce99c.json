@@ -1,6 +1,69 @@
 {
   "politician_id": "100f6747-cd59-4e08-b021-0d4c853ce99c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ab1762da94fcb91e472579d30e99dce538a52f540328ae2d9bdcb65ef68f64f2",
+      "kind": "own-words",
+      "url": "https://board.danecounty.gov/Supervisors/Detail/24?postId=28",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "All people who need abortions should be able to access them safely and on demand without threat of investigation, prosecution, or other harm.",
+      "note": "Supervisor's own page, on abortion ban nonenforcement.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e5558a496733e2bb28d57e64e95f8e8ba103cb2906e532d4aaf22191912928fe",
+      "kind": "record",
+      "url": "https://board.danecounty.gov/Supervisors/Detail/24?postId=28",
+      "date": "2022-05",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "published open letter signed by over 60 local officials; year inferred from the page's 2022 context.",
+      "local_record": true,
+      "note": "published open letter signed by over 60 local officials; year inferred from the page's 2022 context. The page says: On May 23, I published an open letter calling upon Wisconsin’s District Attorneys, Sheriffs, and Police Chiefs to pledge that they will not utilize the resources of their offices to investigate or prosecute individuals’ health care decisions including accessing abortion care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c0bbe248b199c819a9ad00b20598285015644649b43e5c82e55d896f30b69e1d",
+      "kind": "own-words",
+      "url": "https://board.danecounty.gov/Supervisors/Detail/24?postId=28",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am committed to sharing information for those in need of an abortion so they can access the health care they need.",
+      "note": "Supervisor's own page, after Roe v. Wade was overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +109,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Sarah Smith\" Dane County Wisconsin abortion position ban exceptions weeks candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

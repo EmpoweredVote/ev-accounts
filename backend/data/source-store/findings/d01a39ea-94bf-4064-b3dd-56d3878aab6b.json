@@ -399,6 +399,109 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "18919c6dc4350989451a3a12beba3ce12f048df01294677e3036c5bcda9d7f7b",
+      "kind": "own-words",
+      "url": "https://www.hppr.org/hppr-news/2026-04-09/pair-of-gop-anti-abortion-bills-draw-vetoes-from-democratic-kansas-governor",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "Kansans have made it clear that they want the government to stay out of women’s private health care decisions,",
+      "note": "Statement on vetoing abortion bills, citing the 2022 vote.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b649be98424c0dd3a5013d2d919543f27b26f76de8ef5eb1816d9eac709a9bff",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/2nd-abortion-regulation-bill-vetoed-by-kansas-gov-laura-kelly",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The practice of medicine should be left to licensed health professionals, not elected officials,",
+      "note": "From her 2019 veto message on an abortion medication reversal notice bill.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "66465e0556cedc345a4d2a604fcd1ea3eb97c8727a5c3993496fe040c4ac1373",
+      "kind": "record",
+      "url": "https://www.hppr.org/hppr-news/2026-04-09/pair-of-gop-anti-abortion-bills-draw-vetoes-from-democratic-kansas-governor",
+      "date": "2026-04",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "veto of House Bill 2727 (2026) on informed consent lawsuits tied to abortion.",
+      "note": "veto of House Bill 2727 (2026) on informed consent lawsuits tied to abortion. The page says: Kelly also vetoed House Bill 2727, which would amend the Woman’s Right to Know Act.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3762f12071c6d22b946e99f6f7a8412cf0183b4b2641ade7ea2be3f392372101",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/politics/kansas-governor-vetoes-ban-on-gender-affirming-care-for-minors-and-2-anti-abortion-bills",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "vetoed these two abortion-related bills in April 2024; bill numbers not printed in this passage.",
+      "note": "vetoed these two abortion-related bills in April 2024; bill numbers not printed in this passage. The page says: a measure to require more reporting from abortion providers and what she called a \"vague\" bill making it a crime to coerce someone into having an abortion",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "465d800a057eac4fa440252404c8d084c44862be139819128565c82fdb22aad1",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/politics/2nd-abortion-regulation-bill-vetoed-by-kansas-gov-laura-kelly",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "veto of abortion medication reversal measure in 2019.",
+      "note": "veto of abortion medication reversal measure in 2019. The page says: Kelly also vetoed an abortion medication \"reversal\" measure in 2019.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -524,6 +627,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Laura Kelly\" Kansas governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 6 opened, 2 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

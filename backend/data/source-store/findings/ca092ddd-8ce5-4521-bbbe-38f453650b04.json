@@ -647,6 +647,67 @@
         "fetched_at": "2026-11-08T09:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ff6c1c618294117ab5971946fe71ea5fb8b99c6fd99f102c67f8a2480263690b",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/arizonas-democratic-governor-signs-a-bill-to-repeal-1864-ban-on-most-abortions",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "passage": "This ban needs to be repealed, I said it in 2022 when Roe was overturned, and I said it again and again as governor,",
+      "note": "Said on signing repeal of the 1864 abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e8ece8cfd7c6bc8f72526e12d9076d235fd2c638a3440cdc5d85e9b03159648d",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/arizonas-democratic-governor-signs-a-bill-to-repeal-1864-ban-on-most-abortions",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "passage": "a ban that was passed by 27 men before Arizona was even a state, at a time when America was at war about the right to own slaves.",
+      "note": "Her description of the 1864 ban when signing its repeal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d3314fdbd12d24983a7c928ad897e89af65f008812053562bf0503e7e7a1e477",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/politics/arizonas-democratic-governor-signs-a-bill-to-repeal-1864-ban-on-most-abortions",
+      "date": "2024-05-02",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed bill repealing the 1864 abortion ban on May 2, 2024; bill number not printed.",
+      "note": "signed bill repealing the 1864 abortion ban on May 2, 2024; bill number not printed. The page says: Democratic Arizona Gov. Katie Hobbs has relegated a Civil War-era ban on most abortions to the past by signing a repeal bill Thursday.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -757,6 +818,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Katie Hobbs\" Arizona governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 6 pages listed, 2 opened, 4 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

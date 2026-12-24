@@ -140,6 +140,46 @@
         "fetched_at": "2026-10-31T16:08:25Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d1a7351535c5ce3a3fefd20826f5dec1f50cdf1416f92acb3abea6b603e60b35",
+      "kind": "own-words",
+      "url": "https://www.post-gazette.com/news/health/2026/07/18/dave-sunday-pennsylvania-medicaid-abortion/stories/202607180006",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I have irritated the entire political spectrum, because I am defending statutes whether you like them or not. That’s literally my job,",
+      "note": "Said about defending the state's Medicaid abortion ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2431c860323ef700b2dc343641742fea3e9ac6d6384555d0dbafaf5286b9de29",
+      "kind": "own-words",
+      "url": "https://www.post-gazette.com/news/health/2026/07/18/dave-sunday-pennsylvania-medicaid-abortion/stories/202607180006",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "follow the law regardless",
+      "note": "Pledge from his campaign, reported by a newspaper, about acting regardless of his personal feelings on abortion.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -254,6 +294,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Dave Sunday\" Pennsylvania attorney general abortion position ban weeks exceptions viability statement: finished; 7 pages listed, 6 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

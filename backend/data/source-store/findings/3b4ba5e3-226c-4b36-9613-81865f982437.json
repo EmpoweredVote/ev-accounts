@@ -252,6 +252,90 @@
         "fetched_at": "2026-10-30T22:52:22Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ef6fe31be44bb810ec068c2755694af5856f0732f264f6c6c6300f6ac9c71d7f",
+      "kind": "record",
+      "url": "https://www.mtpr.org/montana-news/2021-10-20/attorney-general-will-appeal-the-temporary-pause-on-montanas-new-abortion-laws",
+      "date": "2021-10",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "appealed a block on three abortion laws including a 20-week ban, 2021, as attorney general.",
+      "note": "appealed a block on three abortion laws including a 20-week ban, 2021, as attorney general. The page says: Knudsen filed a notice of intent Tuesday to appeal the pause on the laws while they’re litigated in court.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "48a437707e4d8dbc8be72566540815c21e048e9d912a58310bfbd6c52d28b7d2",
+      "kind": "record",
+      "url": "https://www.mtpr.org/montana-news/2024-01-19/knudsen-blocks-proposal-to-put-abortion-rights-on-the-ballot",
+      "date": "2024-01",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "office found a proposed abortion rights ballot initiative legally insufficient, 2024.",
+      "note": "office found a proposed abortion rights ballot initiative legally insufficient, 2024. The page says: Montana’s top attorney has blocked a proposed ballot initiative that would enshrine protections for abortion access in the state Constitution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2cf2ace90b7f437c6a86a13d7a835f16303a0c71e33fd86901b9cab1613d26cc",
+      "kind": "record",
+      "url": "https://www.mtpr.org/montana-news/2022-06-28/knudsen-doubles-down-on-efforts-to-end-abortion-in-montana",
+      "date": "2022-06",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "court filing in defense of new abortion laws, 2022, as attorney general.",
+      "note": "court filing in defense of new abortion laws, 2022, as attorney general. The page says: He first asked the Montana Supreme Court to overturn the state’s 1999 Armstrong precedent earlier this year.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3ce3bee406edbcdd00faacf603523aebcf52476e4e0bc0616e94309087e69030",
+      "kind": "record",
+      "url": "https://www.mtpr.org/montana-news/2021-11-17/montana-ag-joins-suit-opposing-use-of-federal-funds-for-abortion-referrals",
+      "date": "2021-11",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "filed a brief in a suit over federal funds to clinics that refer for abortion, 2021.",
+      "note": "filed a brief in a suit over federal funds to clinics that refer for abortion, 2021. The page says: Attorney General Austin Knudsen filed a brief in support of a challenge brought by Ohio’s attorney general against the Biden administration.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -332,6 +416,19 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Austin Knudsen\" Montana attorney general abortion position ban weeks exceptions viability statement: finished; 8 pages listed, 4 opened, 4 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

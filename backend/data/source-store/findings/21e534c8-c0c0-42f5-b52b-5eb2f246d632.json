@@ -233,6 +233,88 @@
         "fetched_at": "2026-12-24T12:44:15Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "aa467a10ef5b78b973213850d5e11caaafb200ca9b52a74ac0205368362eaaf7",
+      "kind": "own-words",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-signs-proclamation-enshrine-reproductive-freedom-marylands-constitution",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "passage": "Since day one of my administration, I have made clear my support for a woman’s right to choose",
+      "note": "Said at signing of proclamation adding reproductive freedom amendment to Maryland's constitution.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f6a5ee1a0c855b3ce2df46eeb680d92840929c6eccfcb57b645d2f8741ff3c89",
+      "kind": "own-words",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-signs-proclamation-enshrine-reproductive-freedom-marylands-constitution",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "passage": "In November, Marylanders voted overwhelmingly in favor of aligning Maryland’s constitution with our values. This amendment ensures that future generations of Marylanders will have the same reproductive rights Marylanders have today—no matter who is in office.",
+      "note": "Said at the proclamation signing about the 2024 constitutional amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa25c826c3b63f50c3e5e3d2a3138a4d8e19ec986d9dde21e89dc1ce8b9778a9",
+      "kind": "record",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-signs-proclamation-enshrine-reproductive-freedom-marylands-constitution",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed proclamation making the 2024 voter-approved amendment part of Maryland's constitution; no bill number printed.",
+      "note": "signed proclamation making the 2024 voter-approved amendment part of Maryland's constitution; no bill number printed. The page says: Governor Wes Moore signed a proclamation officially enshrining into Maryland’s constitution “an individual’s fundamental right to reproductive freedom.”",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1a5b2cef677a10e41fbaf1d46b8ca070ba017eaf5bccd33d2020eb56766874d2",
+      "kind": "record",
+      "url": "https://www.fox5dc.com/news/governor-moore-signs-law-to-safeguard-abortion-rights-in-maryland",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed 2023 bills shielding abortion providers from other states' penalties; no bill number printed.",
+      "note": "signed 2023 bills shielding abortion providers from other states' penalties; no bill number printed. The page says: Maryland Governor Wes Moore signed into law Wednesday a bill he says will \"safeguard\" abortion rights in the state.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -343,6 +425,19 @@
       "found": 2,
       "at": "2026-12-24T16:47:28Z",
       "by": "person-pages test, three searches with no topic word (step 3)"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Wes Moore\" Maryland governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 4 opened, 4 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

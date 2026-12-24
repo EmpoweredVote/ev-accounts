@@ -458,6 +458,11 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));
     expect(ids('House Resolution 5')).not.toContain('hr5');
   });
+  it('reads a Nebraska bill, with or without the space', () => {
+    expect(extractInstrumentIdentifiers('signed LB 574 (2023)')).toEqual(['LB 574']);
+    expect(canonicalizeInstrumentId('LB574')).toBe(canonicalizeInstrumentId('LB 574'));
+    expect(extractInstrumentIdentifiers('150 lb 5 of them, and the LB passed')).toEqual([]);
+  });
   it('reads a memorial\'s number (Washington)', () => expect(extractInstrumentIdentifiers('co-sponsored HJM 4003 (2025)')).toEqual(['HJM 4003']));
   it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
   it('passes a record row that names its bill either way', () => {

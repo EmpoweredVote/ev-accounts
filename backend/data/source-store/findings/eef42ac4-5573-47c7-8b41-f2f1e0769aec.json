@@ -431,6 +431,66 @@
         "fetched_at": "2026-12-24T09:36:55Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5c5ccc91fa3e3d940eead10f3fbdd675df4534472dc94eff3b019fc902690e6c",
+      "kind": "own-words",
+      "url": "https://www.jayjones.com/2025/09/18/new-ad-jay-jones-releases-new-ad-highlighting-jason-miyares-anti-abortion-record/",
+      "date": "2025-09-18",
+      "date_precision": "day",
+      "passage": "I’ll stop an abortion ban in Virginia",
+      "note": "Spoken by him in a campaign ad transcript when running for attorney general.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c43eebc74113b40330db87861fb3d813913bca120e12050167da077437387764",
+      "kind": "own-words",
+      "url": "https://www.jayjones.com/2025/08/26/icymi-jay-jones-hosts-reproductive-freedom-roundtable-with-planned-parenthood-advocates-of-virginia/",
+      "date": "2025-08-26",
+      "date_precision": "day",
+      "passage": "We want to make sure that women across Virginia know that we have their back, that they have the access to the healthcare that they need",
+      "note": "His words to a TV station, quoted on his campaign site after a roundtable with Planned Parenthood Advocates of Virginia.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22e70542c57a38a63840cb451f09ca2a019c556cfac3eefb0f06ec05b46e5054",
+      "kind": "own-words",
+      "url": "https://www.jayjones.com/2025/08/26/icymi-jay-jones-hosts-reproductive-freedom-roundtable-with-planned-parenthood-advocates-of-virginia/",
+      "date": "2025-08-26",
+      "date_precision": "day",
+      "passage": "Jones led a conversation on reproductive healthcare access in Virginia and the Attorney General’s role in defending abortion rights.",
+      "note": "Text of his campaign site on a roundtable he held.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -492,6 +552,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Jay Jones\" Virginia attorney general abortion position ban weeks exceptions viability statement: finished; 11 pages listed, 9 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

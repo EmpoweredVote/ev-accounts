@@ -44,6 +44,46 @@
         "fetched_at": "2026-11-16T03:45:03.434Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b3b749f606a2eb3312bdb12fbb2983e5dd70331f3fa898660503153f97b17786",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/where-ohios-candidates-for-governor-stand-on-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I do believe in choice.",
+      "note": "Interview answer on whether abortion should be restricted more in Ohio.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d6ae3f781a6f8bd8507c804e9cae782b93b5061c515a4277cc9adb025cf4c009",
+      "kind": "own-words",
+      "url": "https://www.news5cleveland.com/news/politics/ohio-politics/where-ohios-candidates-for-governor-stand-on-abortion",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The voters also weighed in on this overwhelmingly,",
+      "note": "Interview answer on whether abortion should be restricted more, referring to Issue 1 of 2023.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -88,6 +128,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Amy Acton\" Ohio candidate for governor abortion position ban weeks exceptions Roe viability: finished; 8 pages listed, 4 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }
