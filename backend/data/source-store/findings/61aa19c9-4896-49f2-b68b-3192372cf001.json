@@ -1,6 +1,27 @@
 {
   "politician_id": "61aa19c9-4896-49f2-b68b-3192372cf001",
-  "findings": [],
+  "findings": [
+    {
+      "id": "10629f73b1fcfa745ef0f0e3df299e4d87a5b67cd412a9b83c3173fe9eb63d2f",
+      "kind": "own-words",
+      "url": "https://forthe.org/interview-thrash-ntuk/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "So I’m all for as a city trying to figure out how do we rely less and less on that?",
+      "note": "Candidate interview, asked \"Do you believe fossil fuel extraction should be phased out in the city, and if so, how soon?\" Speaks of relying less on oil revenue and names no limit on drilling.",
+      "subjects": [
+        "phasing out oil extraction in Long Beach"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
