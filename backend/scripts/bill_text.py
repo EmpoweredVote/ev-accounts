@@ -5,6 +5,8 @@
   npm run bill-text --prefix backend -- has <bill>...            what the store holds (no request, writes nothing)
   npm run bill-text --prefix backend -- put <bill> --file <f> --url <official address> --version <name> [--date D]
                                                               save a copy fetched by hand or by a browser
+  npm run bill-text --prefix backend -- remake <bill>...         make the text again from our saved original, after a fix
+                                                              to this tool (no outside request)
   npm run bill-text --prefix backend -- no-changes <bill> --version <name> --note "<how the document was checked>"
 
 <bill> is STATE-KIND-NUMBER-YEAR (TX-SB-13-2023; US-HR-8-2019), a special session STATE-KIND-NUMBER-S1-YEAR.
@@ -33,7 +35,7 @@ DATASETS = [os.path.join(RESEARCH, 'legiscan-cache/datasets'), os.path.join(RESE
 GOVINFO = os.path.join(RESEARCH, 'bill-text/govinfo')
 LEGISCAN_FROM = datetime.date(2026, 12, 24)
 UA = 'EmpoweredVoteBot/1.0'
-BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/5', 2.0   # /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
+BUCKET, TOOL, PACE = 'bill-texts', 'bill-text/6', 2.0   # /6: Michigan's added words were read as struck; /5: one page address for every version (CA, IN), California's bulk XML; /4: MN, SC, KY, MA numbers and the session's year; /3: XML pieces kept apart; /2: Colorado's numbers
 MIME = {'pdf': 'application/pdf', 'html': 'text/html', 'xml': 'application/xml', 'txt': 'text/plain'}
 STATE_NAMES = dict(zip('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND '
     'OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR'.split(), [s.replace('_', ' ') for s in
@@ -99,10 +101,12 @@ def canon_years(state, start, end, special):
 
 
 def live_url(u):
-    """The address that answers today, for two moved state sites the datasets still list under the old one (checked 2026-11-14 and
-    2026-11-16, data/legislatures/ky.json and oh.json). Every other address comes back as it is."""
+    """The address that answers today, for moved state sites the datasets still list under the old one (checked 2026-11-14 and
+    2026-11-16, data/legislatures/ky.json and oh.json; Michigan and North Carolina 2026-12-23). Every other address comes back as it is."""
     m = re.fullmatch(r'https?://search-prod\.lis\.state\.oh\.us/solarapi/v1/general_assembly_(\d+)/(?:bills|resolutions)/([a-z]+\d+)/([A-Z]+)/(\d+)/[^/?]+\?format=pdf', u or '')
     if m: return f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_{m[1]}/legislation/{m[2]}/{m[4]}_{m[3]}/pdf/'
+    u = re.sub(r'^https?://(?:www\.)?legislature\.mi\.gov/', 'https://www.legislature.mi.gov/', u or '')   # http answers 404 (2026-12-23)
+    u = re.sub(r'^https?://(?:www\.)?ncga\.state\.nc\.us/', 'https://www.ncleg.gov/', u)
     return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
 
 
@@ -252,6 +256,11 @@ class LiveStore:
     def no_changes(self, doc_id, note):
         self._q("update essentials.bill_text_documents set marks_status = 'no-changes', marks_note = :'n' where id = :'i'::uuid and marks_status = 'unknown'", n=note, i=doc_id)
 
+    def remade(self, doc_id, v):
+        self._q("""update essentials.bill_text_documents t set marks_status = r.marks_status, marks_struck = r.marks_struck, marks_added = r.marks_added, marks_note = r.marks_note,
+            text_tool = r.text_tool, plain_path = r.plain_path, marked_path = r.marked_path
+            from jsonb_populate_record(null::essentials.bill_text_documents, :'d'::jsonb) r where t.id = :'i'::uuid and t.marks_status <> 'no-changes'""", d=json.dumps(v), i=doc_id)
+
 
 class FolderStore:
     """The same calls over a folder: BILL_TEXT_STORE=<dir> (tests, and dry runs that must not touch production)."""
@@ -297,6 +306,8 @@ class FolderStore:
             for x in L:
                 if x['id'] == doc_id and x['marks_status'] == 'unknown': x.update(marks_status='no-changes', marks_note=note)
             self._t('docs', save=L)
+    def remade(self, doc_id, v):
+        with self.lock: self._t('docs', save=[dict(x, **v) if x['id'] == doc_id else x for x in self._t('docs', [])])
 
 
 # ---------------------------------------------------------------- reading a document
@@ -380,6 +391,7 @@ def number_seen(c, head):
     if k == 'LD': pats += [rf'(?:L\.\s?D\.|LEGISLATIVE DOCUMENT){no}']
     if k.endswith('JR') or k.endswith('CR') or k.endswith('R'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+(?:JOINT |CONCURRENT )?(?:RESOLUTION|CONSTITUTIONAL AMENDMENT){no}"]
     if k[1:] in ('JM', 'CM', 'M'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+{ {'J': 'JOINT ', 'C': 'CONCURRENT '}.get(k[1:-1], '')}MEMORIAL{no}"]   # Idaho prints no abbreviation
+    if c['state'] in ('FL', 'NC') and k in ('H', 'S'): pats += [rf'(?<![A-Za-z]){k}[.\s]*(?:C[.\s]*|J[.\s]*)?[RM]{no}']   # one number series a chamber, resolutions and memorials included
     if c['state'] == 'SC' and (int(n) >= 3000) == (k[0] == 'H'): pats += [rf'\bBill 0*{n}(?!\d)']   # one number series: the House starts at 3000
     if c['state'] == 'MA' and k in ('HD', 'SD'): pats += [rf'\b{SPELLED[k[0]]} DOCKET, NO\.? 0*{n}(?!\d)']
     if c['state'] == 'TX': h = re.sub(r'\.A?\s?No\.A', '. No. ', h)   # a hard space that the PDF text gives as "A"
@@ -501,6 +513,22 @@ def save(store, c, version, vdate, url, blob, obtained, method, evidence, fetche
          'file_type': ftype, 'storage_path': path, 'marks_status': m['status'], 'marks_struck': m['struck'] if m['marked'] else None, 'marks_added': m['added'] if m['marked'] else None,
          'marks_note': m['note'], 'text_tool': TOOL, 'plain_path': plain, 'marked_path': marked}
     store.insert(d); return d
+
+
+def remake(store, bid):
+    """Every current copy of the bill whose text comes out different with today's tool: [(version, old marks, new marks)]. A person's "no changes" stays."""
+    b = parse_id(bid); out = []
+    for d in store.docs_for(scope_of(b['state']), b['kind'], b['number'], b['year']):
+        if d['marks_status'] == 'no-changes' or d['text_tool'] == TOOL: continue
+        blob = store.read(d['storage_path'])
+        if sha(blob) != d['sha256']: raise Stop(f'{bid}: the stored original no longer matches its fingerprint')
+        m = make_text(blob, d['file_type'], b['state']); base = d['storage_path'].rsplit('.', 1)[0]; tool = TOOL.replace('/', '-')
+        v = {'marks_status': m['status'], 'marks_struck': m['struck'] if m['marked'] else None, 'marks_added': m['added'] if m['marked'] else None, 'marks_note': m['note'],
+             'text_tool': TOOL, 'plain_path': f'{base}.{tool}.plain.txt', 'marked_path': f'{base}.{tool}.marked.txt' if m['marked'] else None}
+        store.write(v['plain_path'], m['plain'].encode(), 'text/plain')
+        if m['marked']: store.write(v['marked_path'], m['marked'].encode(), 'text/plain')
+        store.remade(d['id'], v); out.append((d['version_name'], (d['marks_struck'], d['marks_added']), (v['marks_struck'], v['marks_added'])))
+    return out
 
 
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
@@ -639,11 +667,11 @@ def write_out(store, bid, d, out, original):
 def main(argv):
     import argparse
     ap = argparse.ArgumentParser(prog='bill-text', description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['get', 'has', 'put', 'no-changes']); ap.add_argument('bills', nargs='+')
+    ap.add_argument('cmd', choices=['get', 'has', 'put', 'no-changes', 'remake']); ap.add_argument('bills', nargs='+')
     for o in ('out', 'version', 'session', 'special', 'title', 'retry-refused', 'file', 'url', 'date', 'note'): ap.add_argument('--' + o)
     for o in ('original', 'offline', 'allow-legiscan'): ap.add_argument('--' + o, action='store_true')
     a = ap.parse_args(argv)
-    need = {'get': ['out'], 'put': ['file', 'url', 'version'], 'no-changes': ['version', 'note'], 'has': []}[a.cmd]
+    need = {'get': ['out'], 'put': ['file', 'url', 'version'], 'no-changes': ['version', 'note'], 'has': [], 'remake': []}[a.cmd]
     if any(not getattr(a, n) for n in need): ap.error(f"{a.cmd} needs " + ', '.join('--' + n for n in need))
     for o in ('out', 'file'):   # npm --prefix runs from backend/, so a relative path lands in the wrong folder
         if getattr(a, o) and not os.path.isabs(getattr(a, o)): ap.error(f'--{o} must be an absolute path')
@@ -655,6 +683,7 @@ def main(argv):
             if a.cmd == 'has':
                 b = parse_id(bid); L = store.docs_for(scope_of(b['state']), b['kind'], b['number'], b['year']); bad += not L
                 print(f'{bid}: ' + ('; '.join(f"{d['session_start']}-{d['session_end']}{' special ' + d['special'] if d['special'] else ''} {d['version_name']} {d['version_date'] or ''} ({d['marks_status']})" for d in L) or 'not held')); continue
+            if a.cmd == 'remake': print(f'{bid}: ' + ('; '.join(f'{n}: struck/added {o[0]}/{o[1]} -> {w[0]}/{w[1]}' for n, o, w in remake(store, bid)) or 'nothing to remake'), flush=True); continue
             if a.cmd == 'put': d, how = put(store, bid, open(a.file, 'rb').read(), a.url, a.version, a.date, a.session, a.special, a.title, by=by); print(f"{how} {bid} {d['version_name']} marks={d['marks_status']}"); continue
             if a.cmd == 'no-changes':
                 d, _ = get(store, bid, a.version, a.session, a.special, a.title, offline=True)

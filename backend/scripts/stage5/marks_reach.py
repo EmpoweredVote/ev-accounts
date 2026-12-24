@@ -80,7 +80,7 @@ def html_counts(page):
     strike_cls, under_cls = set(), set()
     for sel, body in re.findall(r'([^{}]+)\{([^}]*)\}', css):
         names = {c.lower() for c in re.findall(r'\.([\w-]+)', sel)}
-        if re.search(r'(?i)line-through', body): strike_cls |= names
+        if re.search(r'(?i)text-decoration(?:-line)?\s*:[^;]*line-through', body): strike_cls |= names
         elif re.search(r'(?i)text-decoration[^;]*underline', body): under_cls |= names
     add_cls = ({c for c in under_cls if not re.search(r'head|title', c)} - strike_cls if strike_cls else set()) | {'blue_text', 'scinsert'}
     strike_cls |= {'scstrike'}
@@ -98,7 +98,7 @@ def html_counts(page):
             if tag in VOID: return
             a = {k.lower(): (v or '') for k, v in attrs}
             style, cls = a.get('style', '').lower(), set(a.get('class', '').lower().split())
-            kind = ('s' if tag in ('s', 'strike', 'del') or 'line-through' in style or cls & strike_cls else
+            kind = ('s' if tag in ('s', 'strike', 'del') or re.search(r'(?i)text-decoration(?:-line)?\s*:[^;]*line-through', style) or cls & strike_cls else
                     'a' if tag in ('u', 'ins') or re.search(r'text-decoration\s*:[^;]*underline', style) or cls & add_cls else '')
             inside = any(k == kind for _, k, _ in self.stack) if kind else False
             self.stack.append((tag, '' if inside else kind, len(self.text)))

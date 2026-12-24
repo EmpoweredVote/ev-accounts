@@ -60,6 +60,39 @@ class T(unittest.TestCase):
             finally: bt.DATASETS = old
         self.assertEqual(got[0]['texts'][0]['state_link'], bt.live_url(oh))
 
+    def test_remake_reads_the_saved_original_again(self):
+        """A fault in the text tool left wrong marks on saved Michigan texts (2026-12-23): remake them from the original, with no request."""
+        import tempfile
+        page = (b'<html><head><style>span.mibillstrike{text-decoration:line-through;} span.mibillnew{font-weight:bold;text-line-through:none;}</style></head><body>'
+                b'<p>HOUSE BILL NO. 4317. A bill to amend 1994 PA 451. Sec. 1. <span class=mibillnew>The supervisor shall not issue a permit.</span></p></body></html>')
+        with tempfile.TemporaryDirectory() as d:
+            st = bt.FolderStore(d); c = {'state': 'MI', 'kind': 'HB', 'number': '4317', 'start': 2019, 'end': 2020, 'special': '', 'title': 'x'}
+            row = bt.save(st, c, 'Introduced', None, 'https://www.legislature.mi.gov/a.htm', page, 'state-site', 'curl', 'test'); self.assertEqual((row['marks_struck'], row['marks_added']), (0, 1))
+            st.write('mi/old.txt', b'[-The supervisor shall not issue a permit.-]', 'text/plain')
+            st.remade(row['id'], {'marks_status': 'marks', 'marks_struck': 1, 'marks_added': 0, 'marks_note': None, 'text_tool': 'bill-text/5', 'plain_path': row['plain_path'], 'marked_path': 'mi/old.txt'})
+            n = len(bt.REQUESTS); got = bt.remake(st, 'MI-HB-4317-2019'); self.assertEqual(len(bt.REQUESTS), n)
+            self.assertEqual([(o, w) for _, o, w in got], [((1, 0), (0, 1))])
+            now = st.docs(row['bill_key'])[0]; self.assertIn('{+The supervisor shall not issue a permit.+}', st.read(now['marked_path']).decode()); self.assertEqual(now['text_tool'], bt.TOOL)
+            self.assertEqual(bt.remake(st, 'MI-HB-4317-2019'), [])   # nothing left to change
+            st.remade(row['id'], {'marks_status': 'no-changes', 'marks_struck': None, 'marks_added': None, 'marks_note': 'a person checked', 'text_tool': 'bill-text/5', 'plain_path': row['plain_path'], 'marked_path': None})
+            self.assertEqual(bt.remake(st, 'MI-HB-4317-2019'), [])   # a person's answer is never overwritten
+
+    def test_michigan_and_north_carolina_moved(self):
+        """Michigan answers 404 on http and the page on https; North Carolina's old host sends you to ncleg.gov (60 and 8 bills refused, 2026-12-23)."""
+        d = 'legislature.mi.gov/documents/2013-2014/billintroduced/House/htm/2013-HIB-4061.htm'
+        for old in ('http://www.' + d, 'http://' + d, 'https://www.' + d): self.assertEqual(bt.live_url(old), 'https://www.' + d)
+        self.assertEqual(bt.live_url('http://www.ncga.state.nc.us/Sessions/2013/Bills/Senate/HTML/S786v8.html'), 'https://www.ncleg.gov/Sessions/2013/Bills/Senate/HTML/S786v8.html')
+        self.assertEqual(bt.live_url('http://example.org/legislature.mi.gov/x'), 'http://example.org/legislature.mi.gov/x')
+
+    def test_florida_and_north_carolina_number_resolutions_with_the_bills(self):
+        """The dataset lists HR 319 of Florida as H 319, and H.R. 1083 of North Carolina as H 1083: one number series a chamber."""
+        fl = {'kind': 'H', 'number': '319', 'state': 'FL', 'start': 2018, 'end': 2018}
+        for ok in ('HR 319 2018', 'HM 319', 'HB 319', 'HCR 319', 'HJR 319'): self.assertTrue(bt.number_seen(fl, 'HOUSE OF REPRESENTATIVES ' + ok), ok)
+        for wrong in ('HR 3190', 'SR 319', 'HR 31'): self.assertFalse(bt.number_seen(fl, wrong), wrong)
+        self.assertTrue(bt.number_seen(dict(fl, kind='S', number='828'), 'Florida Senate - 2018 SJR 828'))
+        self.assertTrue(bt.number_seen(dict(fl, state='NC', number='1083'), 'H.R. 1083 GENERAL ASSEMBLY OF NORTH CAROLINA'))
+        self.assertFalse(bt.number_seen(dict(fl, state='UT'), 'HR 319'))   # elsewhere a resolution has its own series
+
     def test_a_memorial_is_known_by_its_spelled_name(self):
         """Idaho prints HOUSE JOINT MEMORIAL NO. 14 and no abbreviation: six right documents were refused (2026-12-23)."""
         c = {'kind': 'HJM', 'number': '14', 'state': 'ID', 'start': 2018, 'end': 2018}
