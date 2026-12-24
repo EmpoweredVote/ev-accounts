@@ -1,6 +1,31 @@
 {
   "politician_id": "91eedae4-9baa-4212-a912-f6926bdca8ac",
-  "findings": [],
+  "findings": [
+    {
+      "id": "955b47e79d242fcd8a1bb63fb92fb2ce87c6f0d4ac069470d263f09a9f54ff17",
+      "kind": "record",
+      "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/sZU6sHIGSdyWslBdoEAB",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun i",
+      "local_record": true,
+      "note": "voted against Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Marion County, and takes effect only if state and federal law allow it (passed 18-5) The page says: 5 NAYS: Annee, Bain, Dilk, Hart, Mowery",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +56,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Michael Dilk\" Marion County Indiana guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

@@ -3,6 +3,7 @@ import { describe, it, expect } from 'vitest';
 import {
   htmlToText,
   extractArticleText,
+  isChallengePage,
   looksLikeRealPage,
   MIN_REAL_PAGE_CHARS,
   MIN_ARTICLE_CHARS,
@@ -106,6 +107,16 @@ describe('extractArticleText (Readability)', () => {
     expect(asPdf).toBe(htmlToText(boilerplateFixture));
     // Proof it took the legacy path: legacy keeps the nav text Readability strips.
     expect(asPdf).toContain('Subscribe now');
+  });
+});
+
+describe('isChallengePage', () => {
+  it('knows a bot check from a short page that is real', () => {
+    // Ballotpedia, 2026-12-24: the whole answer. It counted as a page that loads, so a blank had to "examine" it.
+    expect(isChallengePage("JavaScript is disabled In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.")).toBe(true);
+    // A LegiScan record is short too, and it is the page.
+    expect(isChallengePage('LegiScan IN 2026 Regular Session HB1011: Matt Pierce is listed as a primary sponsor.')).toBe(false);
+    expect(isChallengePage(`${'word '.repeat(500)} enable javascript`)).toBe(false);
   });
 });
 

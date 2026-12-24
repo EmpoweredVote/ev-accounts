@@ -208,6 +208,25 @@ def state_legiscan_reads_a_texas_special_session_and_its_third_reading(t):
 
 
 @check
+def state_legiscan_reads_an_indiana_special_session(t):
+    """Indiana, abortion in-01 (2026-12-24): SB 1 of the 2022 special session is stored as IN-SB-1-2022, and only its page,
+    /legislative/2022ss1/, says which session it is. All 52 of its votes stayed unmapped, and a sponsorship would have
+    named the regular session's SB 1. A regular bill's page still names a regular bill."""
+    X, R = 'http://iga.in.gov/legislative/2022ss1/bills/senate/1/', 'http://iga.in.gov/legislative/2022/bills/senate/3/'
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [X, R]}], ncols=2)
+    os.makedirs(f'{t}/f'); os.makedirs(f'{B}/legiscan', exist_ok=True)
+    s = lambda u, i: {'kind': 'record', 'url': u, 'act': 'sponsor', 'instrument_id': i, 'note': ''}
+    v = {'kind': 'record', 'url': X, 'act': 'yea', 'instrument_id': 'IN-SB-1-2022', 'chamber': 'S', 'date': '2022-08-05', 'note': 'tally 28-19', 'motion': 'Senate concurred'}
+    json.dump({'findings': [s(X, 'IN-SB-1-2022'), v, s(R, 'IN-SB-3-2022')]}, open(f'{t}/f/a.json', 'w'))
+    json.dump([{'url': 'IN-SB-1-2022|S|2022-08-05|28-19', 'hits': [{'roll_call_id': 7, 'date': '2022-08-05', 'desc': 'Senate concurred', 'bill_url': 'https://legiscan.com/IN/bill/SB0001/2022/X1'},
+                                                                 {'roll_call_id': 8, 'date': '2022-08-05', 'desc': 'Senate concurred', 'bill_url': 'https://legiscan.com/IN/bill/SB0001/2022'}]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'IN', '--host', 'iga.in.gov', '--topic', 'tp')
+    got = sorted(r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv'))
+    assert [bool(re.search(r'/X1$', u)) for u in got if '/bill/' in u] == [True, False] and any(u.endswith('/id/7') for u in got) and len(got) == 3, got
+    assert json.load(open(f'{B}/legiscan/unmapped.json')) == []
+
+
+@check
 def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
     """Open States stores UTC, so an evening vote is filed a day late (fossil-fuels ut-01: UT HB 437 and SB 254, 2026). Such
     a vote maps to the roll call of the day before only when the finding came from Open States, that day holds exactly
@@ -658,6 +677,8 @@ def evidence_bill_anchor_reads_a_zero_padded_number(t):
     assert pat('83').search('Legislation - HB0083 Legislative Services'), 'zero-padded HB0083 must anchor HB 83'
     assert pat('83').search('House Bill 83 of 2026') and pat('1502').search('HOUSE BILL NO. 1502'), 'plain forms must still anchor'
     assert not pat('83').search('Legislation - HB10083') and not pat('83').search('HB 830'), 'another bill must not anchor'
+    # Ohio's page heads a joint resolution in words (abortion oh-01, 2026-12-24): 17 sponsors were held as not cited.
+    assert pat('5').search('Site Search House Joint Resolution 5 Summary') and not pat('5').search('House Joint Resolution 51')
     # Texas PDFs print an "A" for each space (tx-01, 2026-12-24): 121 cited bill pages had no snippet.
     for num, txt in (('1515', 'Klick, Leach, H.B.ANo.A1515 AAAAAet al.'), ('1647', 'By:AAPerry, et al. S.B.ANo.A1647 A BILL'), ('80', 'Ramos H.J.R.ANo.A80 A JOINT RESOLUTION')):
         assert pat(num).search(txt), f'Texas PDF spacing must anchor {num}'

@@ -1,6 +1,28 @@
 {
   "politician_id": "24916096-d963-5b99-8d29-a146a168d51d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "07657d8c4e16d5235139015e1baeae84d251a3029bc3276e7f5fadb8fcbc03db",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/tom-k/2020/08/03/indiana-sheriff-wont-enforce-gun-control",
+      "date": "2020-08-03",
+      "date_precision": "day",
+      "passage": "People have the right to protect themselves and their property. They have the right to keep and bear arms.",
+      "note": "Burgess on the 2020 county policy statement that county resources will not be used in a way that unlawfully infringes on the right to keep and bear arms",
+      "subjects": [
+        "Second Amendment",
+        "county gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +53,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Duane Burgess\" Johnson County Indiana guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 0 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

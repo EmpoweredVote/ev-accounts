@@ -1,6 +1,75 @@
 {
   "politician_id": "4eb3d4f6-9942-4c33-a2cc-e1b1b7fe073b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f1f50416f1d8ed7a6ae8955ae815c8a204e103d99498a319af67807310213147",
+      "kind": "record",
+      "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/sZU6sHIGSdyWslBdoEAB",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Ma",
+      "local_record": true,
+      "note": "voted for Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Marion County, and takes effect only if state and federal law allow it (passed 18-5) The page says: 18 YEAS: Adamson, Barth, Boots, Brown, Evans-E, Evans-J, Graves, Gray, Jackson, Jones, Larrison, Lewis, Mascari, McCormick, Oliver, Osili, Potts, Robinson",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9151817f0cdbc874de070d6a59e06e2934ab903b9616fb0010a723ec80795c2f",
+      "kind": "record",
+      "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/sZU6sHIGSdyWslBdoEAB",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "sponsored Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Ma",
+      "local_record": true,
+      "note": "sponsored Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Marion County, and takes effect only if state and federal law allow it The page says: The proposal, sponsored by Councillors Robinson, Osili, Adamson, Lewis, Boots and Barth",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f9c46c81a4fa6ff6ff0215d229e0040ebc54690b4ccf4a49724d4bb1ad21168",
+      "kind": "own-words",
+      "url": "https://wfyi.org/news/articles/committee-approves-proposal-to-regulate-marion-county-firearms-but-state-law-has-to-change-first",
+      "date": "2023-06-14",
+      "date_precision": "day",
+      "passage": "I implore our state legislature to remove this ban and allow our city to rule for the benefit of our people",
+      "note": "Boots at a June 14, 2023 committee meeting, on the state law that stops cities from making their own gun rules",
+      "subjects": [
+        "state preemption of local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +100,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Dan Boots\" Marion County Indiana guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

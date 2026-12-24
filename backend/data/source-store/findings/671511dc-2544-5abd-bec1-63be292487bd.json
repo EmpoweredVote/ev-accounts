@@ -1,6 +1,49 @@
 {
   "politician_id": "671511dc-2544-5abd-bec1-63be292487bd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2309aa557edd66727717e0148fb969bd8e5db1c34ded08f0fde6d2fb9ea39413",
+      "kind": "own-words",
+      "url": "https://kokomolantern.substack.com/p/lake-hoping-third-times-a-charm",
+      "date": "2022-11-03",
+      "date_precision": "day",
+      "passage": "I want to review and create common-sense legislation that targets Red Flag laws and a national networking system,” said Lake. “But I want to do so in a way that does not violate laws that truly respect the Constitutional rights of Hoosier gun-owners. Over 95 percent of Hoosiers want leaders to figure out this problem, and I know we can.",
+      "note": "Quoted in Kokomo Lantern article on her congressional campaign, on gun legislation",
+      "subjects": [
+        "red-flag orders",
+        "background checks",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "61e64ec065b821b388bd36fb723ff7b768f1e936a8b4c8f3f56ed967941bcaae",
+      "kind": "own-words",
+      "url": "https://kokomolantern.substack.com/p/lake-hoping-third-times-a-charm",
+      "date": "2022-11-03",
+      "date_precision": "day",
+      "passage": "I am a proud freedom fighter, whether that’s fighting for the 2nd Amendment, being pro-choice, or for unions and employees. I believe in Hoosiers living their best lives free from government overreach.",
+      "note": "Quoted in Kokomo Lantern article on her congressional campaign, general statement",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +73,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Martha Lake\" Howard County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

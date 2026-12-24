@@ -100,7 +100,7 @@ import {
   type PoliticianNames,
   type VerifiedRow,
 } from '../src/lib/researchVerifier.js';
-import { createVerificationFetchSession, fetchRawHtml, htmlToText } from '../src/lib/verificationFetch.js';
+import { createVerificationFetchSession, fetchRawHtml, htmlToText, isChallengePage } from '../src/lib/verificationFetch.js';
 import { createHeadingCheck } from '../src/lib/headingAttribution.js';
 import { createRevisorAuthorCheck } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
@@ -649,7 +649,8 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
   );
   const fallbackSources = ctx[0]?.sources ?? [];
   const live = new Map<string, boolean>();
-  for (const u of fallbackSources) live.set(u, (await fetcher(u)).ok);
+  // A bot check is not the page: nobody can examine it, so it is not required. The blank stays pending all the same.
+  for (const u of fallbackSources) { const p = await fetcher(u); live.set(u, p.ok && !isChallengePage(p.text)); }
   const finding = checkBlankExaminedFallback({
     row: { full_name: row.stance.full_name, topic_key: row.stance.topic_key, source_urls: row.stance.source_urls ?? [] },
     displayedValue: shown.value, fallbackSources, fetchable: (u) => live.get(u) ?? false,

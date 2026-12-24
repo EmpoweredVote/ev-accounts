@@ -378,7 +378,10 @@ NEAR_LINES = {}  # (full_name, text url) -> a second Maine sponsor line that sta
 
 def special_no(sp, url):
     """The number of a special session. Texas prints it in its bill address (LegSess=892: the 89th, second special), and a
-    store id there can carry S1 for any of them (TX-HB-144-S1-2025 is of the second; abortion tx-01, 2026-12-24)."""
+    store id there can carry S1 for any of them (TX-HB-144-S1-2025 is of the second; abortion tx-01, 2026-12-24). Indiana
+    prints it too, /legislative/2022ss1/, and there the store id names no special session at all (IN-SB-1-2022; in-01)."""
+    ind = re.search(r'iga\.in\.gov/legislative/\d{4}ss(\d)/', url or '')
+    if ind: return ind.group(1)
     m = re.search(r'LegSess=\d\d([1-9])\b', url or '') if sp else None
     return m.group(1) if m else sp
 
@@ -504,7 +507,7 @@ else:
                 own_page.append([n, u, ins, act]); continue
             # LegiScan's bill page names the session's start year (oh-01, 2026-11-06) and its own spelling of the number
             bn, yr = bill_of(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3)) if m else (None, 0)
-            ls = f"https://legiscan.com/{ST}/bill/{bn}/{yr}" + (f"/X{special_no(m.group(3), u)}" if m.group(3) else '') if m else None
+            ls = f"https://legiscan.com/{ST}/bill/{bn}/{yr}" + (f"/X{special_no(m.group(3), u)}" if special_no(m.group(3), u) else '') if m else None
             if not ls: unmapped.append([n, u, ins, f'{act}: no bill id']); continue
         else: unmapped.append([n, u, ins, f'act {act} (not a vote or authorship)']); continue
         e = {'url': ls, 'official': u, 'act': act, 'instrument': ins}

@@ -1,6 +1,73 @@
 {
   "politician_id": "9eff3a4b-375c-45fd-884e-6f144f572972",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9a65fa34fb5ddc784748d0159c41409b2ab7ef0f7b77aaa655362b5ab6b05e29",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/shreve-angers-gun-control-plan-091415036.html",
+      "date": "2023-07-19",
+      "date_precision": "day",
+      "passage": "We're not always going to agree on everything and there's a lot of great in the plan, not with respect to the gun control measures,",
+      "note": "Quoted by IndyStar on a mayoral candidate's public safety plan and its gun control measures",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "955b47e79d242fcd8a1bb63fb92fb2ce87c6f0d4ac069470d263f09a9f54ff17",
+      "kind": "record",
+      "url": "https://us-east-1-indy.graphassets.com/ActDBC5rvRWeCZlNNnLrDz/sZU6sHIGSdyWslBdoEAB",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted against Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun i",
+      "local_record": true,
+      "note": "voted against Indianapolis General Ordinance 34 of 2023 (Proposal 156), which bans semiautomatic assault weapons, sets 21 as the age to buy a gun, requires a license to carry a handgun and bans carrying a concealed gun in Marion County, and takes effect only if state and federal law allow it (passed 18-5) The page says: 5 NAYS: Annee, Bain, Dilk, Hart, Mowery",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ed789c74fe2307b49c8b106ae00a6f31479f82f318f372c617f6c2a66e713eb2",
+      "kind": "own-words",
+      "url": "https://www.ibj.com/articles/after-emotional-discussion-indy-council-approves-proposals-targeting-gun-violence",
+      "date": "2023-07-10",
+      "date_precision": "day",
+      "passage": "voting against this because I disagree with the toothless language and the policy itself, but also because it violates state statute and the state constitution",
+      "note": "Mowery at the July 10, 2023 council meeting, on voting No on the city gun ordinance",
+      "subjects": [
+        "assault weapons",
+        "minimum age",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +98,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brian Mowery\" Marion County Indiana guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }
