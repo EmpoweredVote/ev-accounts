@@ -1,6 +1,27 @@
 {
   "politician_id": "23950def-95e8-4282-b3b5-5d0a86e29b36",
-  "findings": [],
+  "findings": [
+    {
+      "id": "fe6b42c47ab9a41a540e626c6d4d67b6e1a8292c4c374a71e8f47c46fb7090ea",
+      "kind": "own-words",
+      "url": "https://wilson.house.gov/media/in-the-news/us-must-prepare-for-migrant-surge-when-covid-restrictions-end-miami-congresswoman-says",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "It is our belief these Haitians who have been deported without due process, were not apprised of their rights in their native language",
+      "note": "As head of a community group, on Haitians sent back under Title 42.",
+      "subjects": [
+        "Title 42"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
