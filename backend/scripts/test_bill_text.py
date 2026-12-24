@@ -146,6 +146,12 @@ class T(unittest.TestCase):
         self.assertTrue(go(rt, ru, c=r))   # a resolution prints no year: its long title is the proof
         with self.assertRaisesRegex(bt.Refusal, 'front of the document'): go(rt, ru, c={**r, 'title': 'RELATING TO CLIMATE.'})
 
+    def test_utah_answers_only_over_https(self):
+        """le.utah.gov stopped answering http, so every Utah text listed under http:// read as "no answer" (2026-12-24)."""
+        for old in ('http://le.utah.gov', 'http://www.le.utah.gov', 'https://le.utah.gov'):
+            self.assertEqual(bt.live_url(old + '/~2018/bills/sbillenr/SB0191.pdf'), 'https://le.utah.gov/~2018/bills/sbillenr/SB0191.pdf')
+        self.assertEqual(bt.live_url('http://example.org/le.utah.gov/x'), 'http://example.org/le.utah.gov/x')
+
     def test_texas_and_pennsylvania_moved(self):
         """Both old hosts only send you to the new one, so the reader refused 23 bills as another site's document (2026-12-23)."""
         self.assertEqual(bt.live_url('http://www.legis.state.tx.us/tlodocs/86R/billtext/pdf/HB00896I.PDF'), 'https://capitol.texas.gov/tlodocs/86R/billtext/pdf/HB00896I.PDF')
