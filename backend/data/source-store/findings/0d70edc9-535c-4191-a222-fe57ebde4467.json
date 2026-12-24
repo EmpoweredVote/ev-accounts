@@ -2255,6 +2255,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "adf9b8ff206721a977bc5f908299df6ca63680ef892983c0bec357466687a577",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AJR22",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "the Legislature condemns the insurrection and assault on our democracy on January 6, 2021",
+      "act": "sponsor",
+      "motion": "CA AJR 22 (2022): urges the January 6 committee to uncover the facts",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.624Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bfba744964a0276231187748ee941a5799fc1bbf810863259b141bc90d6c112d",
+      "kind": "own-words",
+      "url": "https://californiaglobe.com/fr/behested-bonta-leverages-trump-assassination-attempt-to-pass-lawmaker-personal-security-bill/",
+      "date": "2024-07-16",
+      "date_precision": "day",
+      "passage": "When Trump took office as President and spewed lie after lie about how the election was stolen, radicalized followers have taken it upon themselves to confront public officials, and even their family members, by any means necessary, often justifying the need for violence,",
+      "note": "Own words on AB 37, a bill this person wrote. The page prints them again in 2024.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.624Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2365,6 +2407,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AJR22",
+        "opened by script: https://californiaglobe.com/fr/behested-bonta-leverages-trump-assassination-attempt-to-pass-lawmaker-personal-security-bill/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:37:09.624Z",
+      "by": "source-collector"
     }
   ]
 }

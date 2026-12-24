@@ -1001,6 +1001,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "9d08fcd4fca3cb9515909802d9d54176f30617a7fdd934b2322aa0fc65ebcb64",
+      "kind": "record",
+      "url": "http://www.rationalohio.com/2020/12/14/ohio-representatives-who-signed-on-to-overturn-election/",
+      "date": "2020-12-10",
+      "date_precision": "day",
+      "passage": "We have seen irregularities in the vote count, unexplained statistical anomalies, as well as grave allegations of irregularities and misconduct in the swing states of Wisconsin, Michigan, Georgia and Pennsylvania.",
+      "act": "signed",
+      "motion": "Signed: letter of Ohio House members to the state's Attorney General, December 10, 2020",
+      "note": "Letter of 42 members of the Ohio House to the state's Attorney General, asking the state to join the Texas lawsuit. This page lists every signer in text and shows the letter itself as pictures; the passage was read from the pictures. A signer may hold another office now. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.626Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1170,6 +1192,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: http://www.rationalohio.com/2020/12/14/ohio-representatives-who-signed-on-to-overturn-election/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.626Z",
+      "by": "source-collector"
     }
   ]
 }

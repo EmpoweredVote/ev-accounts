@@ -1777,6 +1777,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d9ca6bb8ad5d251fd1f0ee1c31168dde072efb8e4f3c70e8a2e70d65270ee9ad",
+      "kind": "own-words",
+      "url": "https://timesofsandiego.com/politics/2020/11/07/san-diego-leaders-react-to-bidens-projected-win/",
+      "date": "2020-11-07",
+      "date_precision": "day",
+      "passage": "The PEOPLE have spoken. A son of Scranton and a daughter of immigrants together with millions have made history.",
+      "note": "Own post on the day news outlets called the race. \"Scranton\" is Joe Biden's birthplace.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.628Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1908,6 +1928,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://timesofsandiego.com/politics/2020/11/07/san-diego-leaders-react-to-bidens-projected-win/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.628Z",
+      "by": "source-collector"
     }
   ]
 }

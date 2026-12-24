@@ -120,6 +120,11 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   Also _(2026-12-23, step 23; four of four on each)_, no rung: the letter of 485 state legislators to the leaders of Congress of 2021-06-21, which calls voting in 2020 "safe, secure" and says nothing on who won;
   VA SR 91 (2021) and WA SB 5843 (2022), which only call claims of a stolen election or against the 2020 result "baseless" or "false"; VA HB 333 (2026), which bars teaching that fraud changed the 2020 result
   (people on 1 and 2 both say that); and KS SR 1706 (2025), NC S 646 (2025), VA HB 280 (2024), KY SR 38 (2023) and KY SR 50 (2024), which are about January 6 only.
+  Also _(2026-12-24, step 24; four of four on each)_, rung 1: CO SJR 25-006 (2025), which speaks of "the freely and fairly conducted 2020 presidential election"; and the letter of Colorado legislators, city officials and groups
+  to U.S. Representatives Boebert and Lamborn of 2021-01-07, which speaks of "Joe Biden's victory" and "false claims of voter fraud" that the courts rejected. No rung: the letter of 42 Ohio House members to their Attorney General
+  of 2020-12-10, which claims "irregularities in the vote count" and asks to join the Texas suit, with no word on who won; OH HR 14 and OH SR 3 (2021), which are about January 6 and call Biden only the
+  President-elect; the letter of nine California legislators to their Attorney General of September 2023, which says "Mr. Trump lost" and nothing on whether the election was fair; and the letter of 24 South Dakota
+  legislators to the Governor of 2022-08-22, which asks to keep the 2020 records.
 
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a

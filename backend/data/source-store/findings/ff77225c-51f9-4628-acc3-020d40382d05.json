@@ -2093,6 +2093,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5084199da95495dc86323ad6131df308db19ad33ceebc8723a3d8592329f44d8",
+      "kind": "own-words",
+      "url": "https://www.losangelesblade.com/2020/11/10/a-pro-equality-agenda-for-joe-biden-and-kamala-harriss-first-100-days/",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "Given both President-elect Biden and Vice President-elect Harris’s longstanding commitments to LGBTQ+ equality, our community has a lot to look forward to.",
+      "note": "Own article after the election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.628Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2224,6 +2244,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.losangelesblade.com/2020/11/10/a-pro-equality-agenda-for-joe-biden-and-kamala-harriss-first-100-days/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.628Z",
+      "by": "source-collector"
     }
   ]
 }

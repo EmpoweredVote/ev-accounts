@@ -1230,6 +1230,28 @@
           "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
         }
       }
+    },
+    {
+      "id": "c620b38eb94a19ff18b789995bc0b4274be8f6ac7f061b4acf49c26df451b00b",
+      "kind": "record",
+      "url": "https://dakotawarcollege.com/freedom-caucus-group-lists-couple-dozen-legislators-signing-demand-for-election-records-possibly-tipping-their-hand-as-to-membership/",
+      "date": "2022-08-22",
+      "date_precision": "day",
+      "passage": "such agreement should not be the basis to obstruct or abolish the inherent right of citizens to oversee their elections.",
+      "act": "signed",
+      "motion": "Signed: letter of South Dakota legislators to the Governor on 2020 election records, August 2022",
+      "note": "Letter of 24 South Dakota legislators to the Governor asking that records of the 2020 general election be kept. This page names every signer and prints one sentence of the letter. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.627Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1367,6 +1389,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://dakotawarcollege.com/freedom-caucus-group-lists-couple-dozen-legislators-signing-demand-for-election-records-possibly-tipping-their-hand-as-to-membership/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.627Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1835,6 +1835,28 @@
           "sha256": "3dbef43fb12a8e41d3781d27ada8322aa374e1d44bfbf3d72cbfb66ba430951a"
         }
       }
+    },
+    {
+      "id": "eeec8931207ec7fb7b79d7a489efb04504549e8c0a71b3e923aa0743c2c96107",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/sr3/00_IN/pdf/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "the insurrectionary mob on January 6, 2021, to threaten members of Congress and prevent the certification of Joseph R. Biden and Kamala D. Harris as President-elect and Vice President-elect of the United States",
+      "act": "sponsor",
+      "motion": "OH SR 3 (2021): condemns the January 6 attack on the U.S. Capitol",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.623Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1961,6 +1983,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/sr3/00_IN/pdf/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.623Z",
+      "by": "source-collector"
     }
   ]
 }
