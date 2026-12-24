@@ -839,6 +839,32 @@
         "fetched_at": "2026-12-24T00:47:38.442Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0dbdff1a1619e4f69027ccd70c26bcd60a91bb1bb9357ff13c3237325d3aa010",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2022-SR-0114",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-SR-114-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SR-114-2021 (LegiScan sponsor list): A resolution to urge the adoption of policies that will help lead to energy independence and lower energy costs in the United States, including ending the state's efforts to shut down Line 5..",
+      "subjects": [
+        "Urges energy independence policies, citing more domestic oil and gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:14:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SR-114-2021.introduced.txt",
+          "sha256": "c89b232c948bd308f68e80b922b63f6df09d93540d23c85af97616753db047b2"
+        }
+      }
     }
   ],
   "searches": [

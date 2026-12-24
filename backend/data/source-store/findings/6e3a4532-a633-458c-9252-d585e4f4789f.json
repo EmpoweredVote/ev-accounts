@@ -624,6 +624,32 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c9335159eb60e99e6274b98c4118930439d7379e5667f37136278205d4511858",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H635",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-635-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-635-2021 (LegiScan sponsor list): Hydraulic Fracturing/Statewide Ban.",
+      "subjects": [
+        "Bans state permits for oil and gas work using horizontal drilling and fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-635-2021.introduced.txt",
+          "sha256": "379c6242a0b61642fd7c10552f83e6a02bf041d30008006106b4bb13c0905eb0"
+        }
+      }
     }
   ],
   "searches": [

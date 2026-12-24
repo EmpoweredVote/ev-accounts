@@ -144,6 +144,32 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1c53845fa0bca73003406581e79f7a6ea66a163aff9be0c2dbc6ac29676ef2c9",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/1317",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-H-1317-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-H-1317-2026 (LegiScan sponsor list): Protection of the Eastern Gulf Test and Training Range.",
+      "subjects": [
+        "Bans facilities and pipelines supporting offshore oil and gas in state waters east of the Military Mission Line"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-H-1317-2026.introduced.txt",
+          "sha256": "1c2c3a466a96fbbc0a38af41b1235027f765467b8c080b6e097e6c9645759467"
+        }
+      }
     }
   ],
   "searches": [

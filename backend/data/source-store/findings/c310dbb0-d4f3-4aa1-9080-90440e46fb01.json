@@ -1199,6 +1199,166 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4f50e5ef64bfff0477c5cb00cad883f4657e61d79e58e707c2064ca8ac36af71",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#29",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#29, 2025-04-23: yea (tally 37–1); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "41b8de7d6d98f5178822542b373ac771d890573c8c38f03a3665f79ca71d4cca",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/237",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-H-237-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-H-237-2018 (LegiScan sponsor list): Advanced Well Stimulation Treatment.",
+      "subjects": [
+        "bans fracking, acid fracturing and matrix acidizing statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-H-237-2018.introduced.txt",
+          "sha256": "323236177a1dc2bf24c9ec3d786d84c1393038f8846376acd4cbce9da327e0e5"
+        }
+      }
+    },
+    {
+      "id": "8d255ce44bc9946c6f452fb2a8aa085f1c566ec12102bbdfa2f1ceaabf9cf320",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/239",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "FL-H-239-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-H-239-2019 (LegiScan sponsor list): Advanced Well Stimulation Treatment.",
+      "subjects": [
+        "Bans fracking, acid fracturing and matrix acidizing statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:57:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-H-239-2019.introduced.txt",
+          "sha256": "9efd8d728c90b7c51137329c35909a152ad194d23e5c641850be6740f305d2e5"
+        }
+      }
+    },
+    {
+      "id": "e16b1b9079376fb2e93d6a5681df323a8c34920186b237d111263c18e7494e0c",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/547",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "FL-H-547-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-H-547-2020 (LegiScan sponsor list): Advanced Well Stimulation Treatment.",
+      "subjects": [
+        "bans fracking, acid fracturing and matrix acidizing in oil and gas wells statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:57:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-H-547-2020.introduced.txt",
+          "sha256": "d056a8c7f7d17a808a63c08b4150d36f62c65fb81aae6797a216bfaf732287e6"
+        }
+      }
+    },
+    {
+      "id": "42eaf3a57f1ee7a5b7eb42aa26630cdb69ce554240e51ccbd8b1eef6349c55ab",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2021/283",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "FL-H-283-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-H-283-2021 (LegiScan sponsor list): State Renewable Energy Goals.",
+      "subjects": [
+        "bans all oil and gas drilling, exploration and production on state lands and waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:57:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-H-283-2021.introduced.txt",
+          "sha256": "8452c078b8f84d9d3a64d1dff642db8818f2600171bea8d742d387ffcbac0210"
+        }
+      }
+    },
+    {
+      "id": "f7b36ff4b1ceddb3c6ca53a0a558fad004099d6eed0d57f21e6f4ea11269bde5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/81",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "FL-H-81-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-H-81-2022 (LegiScan sponsor list): State Renewable Energy Goals.",
+      "subjects": [
+        "Bans all oil and gas exploration, drilling and production on state lands and waters, without exception"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:58:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-H-81-2022.introduced.txt",
+          "sha256": "836d7fdc7b97a0a965ee4a96266bbded2a98b3f0fd1a377771085ac4717cf935"
+        }
+      }
     }
   ],
   "searches": [

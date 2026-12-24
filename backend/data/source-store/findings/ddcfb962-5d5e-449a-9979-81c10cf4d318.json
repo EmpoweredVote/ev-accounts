@@ -513,6 +513,189 @@
         "fetched_at": "2026-11-06T14:01:21.308Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ef6efaf3856c82921032e9863a1ec20bacddd33e98b571ed02c694d55cc4d8e2",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-02-26",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "Passage (no motion named in the vote file)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Passage (no motion named in the vote file), 2013-02-26: nay (tally 38–10); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "416006930fb39929120efdad5829b127e4cebdf6daddab2534e9281e8d8f7461",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-02-27",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "Passage (no motion named in the vote file)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Passage (no motion named in the vote file), 2013-02-27: nay (tally 39–7); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "2343eea343e715c5ec475275f1399cf70c520ac5a731e0579660d41d5b60f036",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S76&votesToView=all",
+      "date": "2013-07-23",
+      "date_precision": "day",
+      "instrument_id": "NC-S-76-2013",
+      "act": "nay",
+      "motion": "Conference Rpt Motion 8 To Adopt",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Conference Rpt Motion 8 To Adopt, 2013-07-23: nay (tally 37–11); census gate: none.",
+      "subjects": [
+        "makes it state policy to support producing domestic energy, preferably from within the state or region",
+        "backs working with the federal government for access to offshore energy next to state waters",
+        "holds permits until rules take effect and the legislature acts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-76-2013.chaptered.txt",
+          "sha256": "55d4cc843deb8109c5bd0ab15b1f100cc677643b7b4df2764e4a58d083a09aed"
+        }
+      }
+    },
+    {
+      "id": "74526b738bc96fbe0a25130c1fbf47c43e4549d0d80b99270194fb64f4f5365a",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-21",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Second Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Second Reading, 2014-05-21: nay (tally 33–13); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "d8ce900623e084bd7a5182d8365b13a9768ce6d40c493bfacd6e6b9e4ed6c362",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-22",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Third Reading, 2014-05-22: nay (tally 35–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
+    },
+    {
+      "id": "b5eb3c0c085f2f8fdd2ae08263b8fd9e1b77c20a8f93ffe48153b804b2977446",
+      "kind": "record",
+      "url": "http://www.ncga.state.nc.us/gascripts/BillLookUp/BillLookUp.pl?Session=2013&BillID=S786&votesToView=all",
+      "date": "2014-05-29",
+      "date_precision": "day",
+      "instrument_id": "NC-S-786-2013",
+      "act": "nay",
+      "motion": "Motion 9 To Concur",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "NC Senate, Motion 9 To Concur, 2014-05-29: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "Allows permits for fracking and horizontal drilling to be issued once state rules have been in effect about 60 days",
+        "Creates a severance tax on oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T01:04:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-S-786-2013.chaptered.txt",
+          "sha256": "33c2282739c744fc32ff7fbdbe446864b51fd02ebcd3994f187255b98a32eeff"
+        }
+      }
     }
   ],
   "searches": [

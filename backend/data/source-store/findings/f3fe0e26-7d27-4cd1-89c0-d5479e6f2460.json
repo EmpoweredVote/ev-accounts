@@ -499,6 +499,32 @@
           "sha256": "a59a8cbd55e1bcd600d6b3c0136910ee8e93caa144a5a740214b0602bb12d84b"
         }
       }
+    },
+    {
+      "id": "2e45ffe4aa7259266ffdded8c05d7c58e0b0de4b875cd79730e645732c0d30d1",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/H676",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-H-676-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-676-2023 (LegiScan sponsor list): Hydraulic Fracturing/Statewide Ban.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/NC-H-676-2023.introduced.txt",
+          "sha256": "3b6db804845dd356e4f808a3884b5a8c44534c097ed835521a45da207dffa621"
+        }
+      }
     }
   ],
   "searches": [

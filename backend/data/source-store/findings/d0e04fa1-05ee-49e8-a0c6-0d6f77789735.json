@@ -1146,6 +1146,58 @@
         "fetched_at": "2026-12-23T08:23:22.235Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "58c4e645460d49a8dcdaad0f2a711c86d32bea9cfbddd145db25a97e28c60af5",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-SB-0130",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-130-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-130-2019 (LegiScan sponsor list): Natural resources; gas and oil; setback for wells near certain residential areas; modify. Amends 1994 PA 451 (MCL 324.101 - 324.90106) by adding sec. 61506d..",
+      "subjects": [
+        "In counties of 750,000 or more, no oil or gas well permit unless the well complies with local ordinances and a local public hearing is held"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:24:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SB-130-2019.introduced.txt",
+          "sha256": "d4de22f9557d32464bd4480f4c937608690222481d4d55b49b134fa2a71b0671"
+        }
+      }
+    },
+    {
+      "id": "75c3f87ebfca51e11c2581d68cb21110fa4a300ee7aec61954f78382cc084a86",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-SB-0131",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-131-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-131-2019 (LegiScan sponsor list): Natural resources; gas and oil; setback for wells near certain residential areas; modify. Amends sec. 61506b of 1994 PA 451 (MCL 324.61506b)..",
+      "subjects": [
+        "Raises the required distance between new oil and gas wells and homes from 450 to 2,000 feet in counties of 750,000 or more, with waivers allowed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:24:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SB-131-2019.introduced.txt",
+          "sha256": "cde505bf7906f185e04a030553828f69dc8642996d93e2e9340ff63d072a562f"
+        }
+      }
     }
   ],
   "searches": [
