@@ -441,6 +441,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "333e488ebcb029c049b5a78ad3e5ecaba899e5ca1c3cd62de8f88657518918ab",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/blue-state-leader-sounds-alarm-about-perfect-storm-dem-immigration-policies-decimating-public-safety-driving-up-cost",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "passage": "Ninety-nine percent of political asylum cases in our immigration courts get rejected,\" he said. \"So, the premise that these individuals will come to the commonwealth, and many of whom are good people, and that they might be able to work here, make lives here, it's not true. So, we have spent $3 billion on 99% of people who are never going to be legal residents of the Commonwealth of Massachusetts. We have lit the money on fire, and that is wrong.",
+      "note": "To a news channel, on state spending for shelter.",
+      "subjects": [
+        "asylum cases",
+        "state spending"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -521,6 +542,20 @@
       "found": 3,
       "at": "2026-11-01T01:42:41.539Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Fattman\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

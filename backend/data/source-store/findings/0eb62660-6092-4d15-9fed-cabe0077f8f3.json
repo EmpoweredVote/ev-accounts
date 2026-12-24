@@ -486,6 +486,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "875f0585734a1f6c0f8d7adb8529860bd132adc17046b2c6c05422a91f41b169",
+      "kind": "own-words",
+      "url": "https://www.ky3.com/2024/10/03/2-springfield-area-state-lawmakers-visited-southern-border/?outputType=amp",
+      "date": "2024-10-03",
+      "date_precision": "day",
+      "passage": "Not everybody coming up here is here to do harm to the United States. We know that anybody who thinks everybody would be bad thinking. But there are some that are coming up that do us harm. And that is the process that needs to be put back into place to fix",
+      "note": "To a TV station after a trip to the border.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -539,6 +559,20 @@
       "found": 1,
       "at": "2026-11-04T14:14:55.233Z",
       "by": "identity-mo-2026-11-04b"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jamie Ray Gragg\" Missouri state representative asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

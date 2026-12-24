@@ -3144,6 +3144,27 @@
           "sha256": "8aaeffb865968f99589a5de2d8bc517a7f6e7da94e80c63266c96700735bace7"
         }
       }
+    },
+    {
+      "id": "6292c07cddd9eca5a96b62ec0451e66211c41110346c3fe52231f83de20eaddf",
+      "kind": "own-words",
+      "url": "https://thebaynet.com/the-us-humanitarian-crisis-will-not-be-fixed-by-a-federal-handout/",
+      "date": "2024-01-27",
+      "date_precision": "day",
+      "passage": "The President and Congressional leaders should immediately reinstate the Remain in Mexico policy, close our borders, and thoroughly examine any foreigner seeking entry into our country",
+      "note": "Release by the delegates who wrote to the President.",
+      "subjects": [
+        "Remain in Mexico",
+        "border closing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3169,6 +3190,20 @@
       "found": 1,
       "at": "2026-11-18T16:46:28.165Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Kathy Szeliga\" Maryland state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }
