@@ -2106,6 +2106,46 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "1d818a079e35b9299270aaa648668bd62786e58fe9ea60a8a3522ae28de96d15",
+      "kind": "own-words",
+      "url": "https://morrobayca.gov/Archive.aspx?ADID=5542",
+      "date": "2021-01-14",
+      "date_precision": "day",
+      "passage": "The Morro Bay City Council joins calls for President Donald Trump’s immediate removal from office, by impeachment, for inciting violence against the government of the United States and the U.S. Capitol on January 6, 2021. Donald Trump’s bid to overturn the results of the free and fair election that he lost cannot be met with silence.",
+      "note": "Draft of a letter in the agenda of the special meeting of the Morro Bay City Council of 2021-01-14, on the impeachment of President Trump. This person was a member of the council then and wrote this text for it: the staff report on the same page says \"Council Member Addis provided suggested content for the letter, which is attached\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude",
+        "fetched_at": "2026-12-24T13:38:00.152Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7db783b738dbb0d381503f45a939df5c53391e11c83749ce1f3d92a4de3dea5d",
+      "kind": "own-words",
+      "url": "https://www.morrobayca.gov/Archive.aspx?ADID=5576",
+      "date": "2021-01-14",
+      "date_precision": "day",
+      "passage": "Council Member Addis moved the Council authorize the Mayor to send a letter to Senate and Congressional Representatives, including Representatives-elect, and that the language be updated to say that Council supports impeachment by the United States Representatives, urges the United States Senate to conduct a trial, urges the Senate to convict the President of incitement and insurrection, and urges the Senate to bar the President from holding office again.",
+      "note": "Minutes of the meeting: this person moved that the council send the letter. The motion passed 5 to 0. It says nothing on the election itself.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude",
+        "fetched_at": "2026-12-24T13:38:00.152Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2213,6 +2253,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from council papers"
+      ],
+      "places": [
+        "opened by script: https://morrobayca.gov/Archive.aspx?ADID=5542",
+        "opened by script: https://www.morrobayca.gov/Archive.aspx?ADID=5576"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:38:00.152Z",
+      "by": "claude"
     }
   ]
 }
