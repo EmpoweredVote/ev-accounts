@@ -1,6 +1,27 @@
 {
   "politician_id": "d0977350-df68-4cfe-822e-816ba13f9213",
-  "findings": [],
+  "findings": [
+    {
+      "id": "474db7b2ec1b1b163f5e7c0c1707526a124f19c7a52f3be2cc6ad1c82573f154",
+      "kind": "own-words",
+      "url": "https://www.tracipark.com",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Traci has also stood up to federal threats , including opposing offshore oil drilling under the Trump administration, to safeguard our coastlines and the communities that rely on them.",
+      "note": "Campaign site. About offshore drilling only.",
+      "subjects": [
+        "offshore oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
