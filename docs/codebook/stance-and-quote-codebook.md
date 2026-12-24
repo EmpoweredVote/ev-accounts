@@ -1,6 +1,6 @@
 # Empowered Vote — Stance & Quote Codebook
 
-**Version:** 0.6 (DRAFT, 2026-10-15). It carries rulings Q1–Q9 (design spec §9.1) and the record
+**Version:** 0.7 (DRAFT, 2026-12-24). It carries rulings Q1–Q9 (design spec §9.1) and the record
 fields (confirm-basis spec). The annex
 readings and examples are not yet ruled on. Every label records `codebook_version`.
 **Clarified 2026-09-26 (still 0.3 — no new variable, the validator got more permissive):** the
@@ -128,6 +128,12 @@ and a skill or prompt disagree, this file wins; fix the other one.
 **Authorities it consolidates:** CLAUDE.md "Compass chairs are five distinct stances"; stance-program
 spec (2026-09-23) §3, §4, §10; `research-stances` SKILL.md hard rules; `on-the-record`
 `docs/quote-curation/PRINCIPLES.md`, `audit-quotes/CHECKS.md` §4, `CASEBOOK.md`.
+**Updated 2026-12-24 (0.6 → 0.7 — V5 rewritten; ruling by Chris Andrews):** evidence comes from a person's
+**whole life**: any earlier office at any level of government, any campaign, any job. The newest evidence that
+speaks to the question comes first, because it most likely shows where the person stands now. This replaces two
+older rules: a record from another level of government was valid for that office only (V5, 2026-09-27), and an
+older statement counted only inside its election cycle (Q4). A judge's lower-court record keeps its own rule
+(2026-10-01). Labels and gold coded under 0.6 stay 0.6. Ruling: `coding.whole-career` in the rulings store.
 
 > Examples marked **[real]** are taken from rows in `inform.stance_research_review` (Season 1, June
 > 2026). The code shown is what this codebook *would* assign. It is not what was published. Several
@@ -257,13 +263,15 @@ Act. An encyclopedia page about a bill is not the person's act; at most it point
     _owed:_ whether a member's vote for a resolution that states every clause of a rung counts as
     their own words (statement class) or stays a record that cannot seat a chair at a no-lever level.
     Until ruled: code it `statement-other` and let the row go to review.
-  - A record from another level stays `pre-seating` (V5); it is not this person's act in this office.
+  - A record from an **earlier office whose level held the lever** counts like any other record (V5, ruling
+    2026-12-24): a mayor's vote as a state legislator can seat the chair. It is not an act of this office, so the
+    reasoning names the office held then.
   - **A local record supports, never seats (ruling 2026-10-22, Chris Andrews, Stage 5 ruling 1).** At
     a local level, an ordinance or resolution the person voted for or sponsored that shows which way
     they lean on the question may be cited **beside** their own words, as joint evidence (V4.2). It
     never seats a chair alone: with no own words on the question, the row is BLANK. A local law that
     only decides which level may set a rule stays `adjacent` (H12). No version bump.
-  - The election-cycle rule (V5, Q4) applies unchanged.
+  - The whole-life rule (V5, 2026-12-24) applies here too.
   - **Not** this rule: a level the topic is not asked at all (no `compass_topic_roles` row, or a
     named exclusion). That row is not coded; V6 `scope-unavailable`.
 
@@ -325,7 +333,7 @@ unevidenced chair.
 - **Pledges (Q8, ruled): `statement-answer`.**
   - The text is the group's, and the person agreed to it, which is how a questionnaire works.
   - It does **not** outrank the person's later words, because it is not a record.
-  - The election-cycle rule (V5) applies: a pledge signed three campaigns ago → review.
+  - An old pledge counts unless something newer conflicts (V5, 2026-12-24); one signed three campaigns ago → review.
 - **Lawsuits, amicus briefs, signed official letters (Q8, ruled): `record`.** The **legal claim or the
   letter's demand itself** must match the rung clause in V4. A procedural claim (standing, authority,
   a deadline) proves nothing about the policy.
@@ -616,42 +624,44 @@ chair. → `direction-only`.
 
 | Value | Definition |
 |---|---|
-| `in-term` | The act or statement dates from within a term of this office, or from the current campaign for it. **A record** (vote, sponsorship, authorship, a signed act) also counts as `in-term` when it dates from a term in **either chamber of the same legislature** (V5 ruling 2026-09-27, option B). |
-| `pre-seating` | A vote or act from before the person held a seat in this body. A record from **another level of government** (a city council, a county, Congress) is valid for that office only. |
-| `superseded-by-later` | A later passage from the same person states or acts differently. |
+| `in-term` | **The evidence counts.** An act or the person's own words from any time in their life: this office, an earlier office at any level of government, a campaign, or a job before politics (ruling 2026-12-24). The name of the value is older than the rule; it does not mean "this term". |
+| `pre-seating` | **Judges only:** a record from a lower court (see the rule below). For everyone else this value is no longer used. |
+| `superseded-by-later` | A later passage from the same person, on the same question, conflicts with this one. |
 | `undated` | No date can be established. |
 
 **Rules**
-- A **record** has no age limit if it is chair-shaped against the served rung text.
-- **Earlier chamber, same legislature (ruling 2026-09-27, option B).** A person moves between the two
-  chambers of one legislature as the same person, and what they sponsored there is often what elected
-  them to the other. So their earlier-chamber records are coded exactly like in-term records: the vote
-  ladder (V4.1), the near-unanimous rule and `superseded-by-later` all apply unchanged. Code, not the
-  coder, then checks that the earlier term is on file and that the page shows that term's chamber
-  (CONFIRM `prior-service-unverified`, `chamber-not-evidenced`). A statement is not a record: the
-  election-cycle rule below still decides it.
+- **Whole life, newest first (ruling 2026-12-24, Chris Andrews).** "earlier positions is fine but we prioritize
+  their most recent actions/words. the point of this research is to find evidence of their actions/opinions on
+  these topics across their life, but prioritize the most recent that likely show how they currently are on that
+  topic." (spelling corrected). In practice:
+  1. **Read everything, newest first.** Never drop a passage, and never leave a person blank, because it comes
+     from another office, another level of government or an earlier year. A state vote counts for a member of
+     Congress, a legislator's vote for a governor.
+  2. **When two passages conflict, the newer one governs.** The older one is `superseded-by-later`. They
+     conflict when they fall on opposite sides of the question, when the newer one takes back or replaces the
+     older one, or when the person says their view changed.
+  3. **Newer evidence that names no rung does not erase older evidence that does.** A 2025 vote on a
+     neighbouring matter leaves a 2019 vote for a named limit standing. The older act then seats the chair.
+  4. **A newer, milder act on the same side is not a conflict by itself.** A person who backed a full ban and
+     later voted for a partial one has not shown a change of mind; the furthest-act rule still decides. The
+     reasoning names both acts and their years.
+  5. **Every other test still applies** to an older act: attribution, shape, the vote ladder (V4.1), the
+     near-unanimous and multi-subject gates, and proof that the person held that office on that date. A local
+     ordinance or resolution still supports and never seats alone (V2).
+  6. **Say when and where.** The reasoning gives the year, and the office held then when it is not the current
+     one ("as a state senator in 2019").
+- **Code still sends some of these rows to a person.** CONFIRM flags `record-before-term`,
+  `prior-service-unverified` and `statement-out-of-cycle`. They mean "check the date, the office and that
+  nothing newer conflicts", not "this does not count".
   - **[real]** John Kavanagh / `school-vouchers`: co-sponsored and voted for AZ HB 2853 (2022) in the
     House; a State Senator since 2023. → `in-term`; code the act on its content.
-  - A record from a **different level** (city council → legislature, legislature → Congress) is
-    `pre-seating`: the levers differ, so the ladder may not apply at the new level (scope is a per-rung
-    question). Their **own words** from that time are statements, decided by the election-cycle rule
-    below.
-  - **A judge's record on a lower court** (ruling 2026-10-01) is `pre-seating` too: a trial court and
+  - **A judge's record on a lower court** (ruling 2026-10-01) is `pre-seating`: a trial court and
     an appellate court are different offices with different levers. It counts for the current seat
     only when the rung's lever is the same at both courts — an opinion that shows the judge's method
     of interpretation, or the judge's own sealing or access practice — and the coder names that lever
     in the note.
-  - **Candidates too (ruling 2026-09-27).** A candidate for a seat in a legislature is coded on their
-    record from either chamber of that legislature, exactly as a seated member is — a former
-    representative running for the senate, say. Earlier service comes from
-    `essentials.legislative_service` (CA_0296); CONFIRM checks it the same way.
-- **A statement follows the election cycle (Q4, ruled).** It counts only if it is from one of:
-  - the current term;
-  - the current campaign;
-  - the campaign that seated the person in *this* office.
-
-  An older statement is coded, but the row goes to review (`statement-out-of-cycle`). Code, not the
-  coder, applies this from the dates; the coder records the date it sees.
+  - **Candidates too.** A candidate is coded on their whole life in the same way. Earlier legislative service
+    comes from `essentials.legislative_service` (CA_0296); CONFIRM checks it.
 - `superseded-by-later` passages are coded but cannot support the chair. The newest evidence governs.
 - A person's position change is not an error. The closed season keeps the old chair.
 - `undated` statements cannot support a chair. `undated` records are looked up (the instrument has a

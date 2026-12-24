@@ -36,13 +36,16 @@ Your batch (politician id, office, level, state; the level decides the evidence 
 {{BATCH_LINES}}
 
 Evidence basis at each level: {{EVIDENCE_BASIS_BY_LEVEL}}. At an `own-words` level, only the person's own words
-can seat them. A **local record** (`local_record: true`) may support a local official's own words as joint
+can seat them, or a record from an earlier office whose level holds the lever. A **local record** (`local_record: true`) may support a local official's own words as joint
 evidence, but never seats anyone alone.
 
 ## How to code one person
 
 Work through the codebook in its fixed order (V1 attribution → V2 relevance → V3 evidence class → V4 shape →
-V5 time → V6 chair) for each finding, then decide the row. Apply the furthest-act rule, "an escape open to
+V5 time → V6 chair) for each finding, then decide the row. **Whole life, newest first (V5):** evidence from any
+earlier office, level of government or year counts, so never leave a person blank for that reason. Read the newest
+first; when two findings conflict, the newer one governs; give the year, and the office held then when it is not the
+current one. Apply the furthest-act rule, "an escape open to
 everyone", "a fallback does not erase a stated requirement" and every gate in the RULINGS.md parts above. A pre-filled vote's
 `gate` says which census gate it met on this topic (`none` = no gate); a gated vote cannot seat. A vote
 marked `against_bill: true` is a vote to accept a committee's report that the bill ought not to pass, which
