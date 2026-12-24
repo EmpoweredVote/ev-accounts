@@ -19,6 +19,45 @@
       "name": "Lott of the 122nd; Taylor of the 173rd; Bonner of the 72nd; Ehrhart of the 36th; and others",
       "role": "co",
       "version": "same"
+    },
+    {
+      "name": "Ed Setzler",
+      "politician_id": "e2667eb3-7e13-4416-9daa-fb0be1ef3d2b",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Jodi Lott",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Darlene Taylor",
+      "politician_id": "bfe9f13e-6fb5-4ce9-86c9-db5daf9eebfe",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Josh Bonner",
+      "politician_id": "ecfa0c48-799b-4bcb-a652-39e545d60313",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Ginny Ehrhart",
+      "politician_id": "5c7b1cf2-7e21-425a-85ea-b7823d71cfcf",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Micah Gravley",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Renee Unterman",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
     }
   ],
   "single_subject": [
@@ -38,9 +77,21 @@
       "kind": "roll-call",
       "yes": 92,
       "no": 78,
-      "body_size": 180,
-      "note": "names from: reader summary; linked voters from dataset roll call 832244 (https://www.legis.ga.gov/legislation/55445#17113) by the Stage 5 ID maps",
+      "absent": 9,
+      "note": "LegiScan roll call 832244 (dataset on disk)",
       "members": [
+        {
+          "name": "Sharon Beasley-Teague",
+          "vote": "nay"
+        },
+        {
+          "name": "Tommy Benton",
+          "vote": "yea"
+        },
+        {
+          "name": "Roger Bruce",
+          "vote": "nay"
+        },
         {
           "name": "Debbie Buckner",
           "politician_id": "c53377d9-299f-43c5-8e67-8a7e9fdc1891",
@@ -67,14 +118,54 @@
           "vote": "yea"
         },
         {
+          "name": "Matt Dollar",
+          "vote": "yea"
+        },
+        {
           "name": "Karla Drenner",
           "politician_id": "27cf42ab-382f-4b77-be62-83b1f952c5a2",
+          "vote": "nay"
+        },
+        {
+          "name": "Winfred Dukes",
+          "vote": "nay"
+        },
+        {
+          "name": "Terry England",
+          "vote": "yea"
+        },
+        {
+          "name": "Gloria Frazier",
+          "vote": "nay"
+        },
+        {
+          "name": "Patricia Gardner",
+          "vote": "nay"
+        },
+        {
+          "name": "Mike Glanton",
+          "vote": "nay"
+        },
+        {
+          "name": "Craig Gordon",
           "vote": "nay"
         },
         {
           "name": "Gerald Greene",
           "politician_id": "ddb10171-51f9-449b-a388-2ca8591cd41e",
           "vote": "absent"
+        },
+        {
+          "name": "Michele Henson",
+          "vote": "nay"
+        },
+        {
+          "name": "Penny Houston",
+          "vote": "yea"
+        },
+        {
+          "name": "Henry Howard",
+          "vote": "nay"
         },
         {
           "name": "Carolyn Hugley",
@@ -97,9 +188,21 @@
           "vote": "nay"
         },
         {
-          "name": "Chuck Martin",
+          "name": "David Knight",
+          "vote": "yea"
+        },
+        {
+          "name": "Pedro Marin",
+          "vote": "nay"
+        },
+        {
+          "name": "Charles Martin",
           "politician_id": "fd3313d0-dcf2-43e3-b697-586169380e0f",
           "vote": "nay"
+        },
+        {
+          "name": "Tom McCall",
+          "vote": "yea"
         },
         {
           "name": "Billy Mitchell",
@@ -107,7 +210,15 @@
           "vote": "nay"
         },
         {
-          "name": "Mary Margaret Oliver",
+          "name": "Greg Morris",
+          "vote": "yea"
+        },
+        {
+          "name": "Randy Nix",
+          "vote": "yea"
+        },
+        {
+          "name": "Mary Oliver",
           "politician_id": "96b4b0dd-d110-4c17-9554-f17b05d03604",
           "vote": "nay"
         },
@@ -127,6 +238,22 @@
           "vote": "yea"
         },
         {
+          "name": "Jay Powell",
+          "vote": "nay"
+        },
+        {
+          "name": "Jimmy Pruett",
+          "vote": "yea"
+        },
+        {
+          "name": "David Ralston",
+          "vote": "absent"
+        },
+        {
+          "name": "Ed Rynders",
+          "vote": "yea"
+        },
+        {
           "name": "Ed Setzler",
           "politician_id": "e2667eb3-7e13-4416-9daa-fb0be1ef3d2b",
           "vote": "yea"
@@ -137,9 +264,25 @@
           "vote": "yea"
         },
         {
+          "name": "Richard Smith",
+          "vote": "yea"
+        },
+        {
+          "name": "Calvin Smyre",
+          "vote": "nay"
+        },
+        {
+          "name": "Edward Stephens",
+          "vote": "absent"
+        },
+        {
           "name": "Ron Stephens",
           "politician_id": "20f36029-8476-41aa-a1b9-f928aab234c3",
           "vote": "absent"
+        },
+        {
+          "name": "Pam Stephenson",
+          "vote": "nay"
         },
         {
           "name": "Al Williams",
@@ -152,13 +295,47 @@
           "vote": "yea"
         },
         {
+          "name": "Andrew Welch",
+          "vote": "yea"
+        },
+        {
+          "name": "Brett Harrell",
+          "vote": "absent"
+        },
+        {
+          "name": "Hugh Williamson",
+          "politician_id": "05a68843-680e-45a9-8218-97dab0381324",
+          "vote": "yea"
+        },
+        {
           "name": "Dar'shun Kendrick",
           "politician_id": "a5d958a7-ea85-4abb-a02b-66d3fa20d2f1",
           "vote": "nay"
         },
         {
+          "name": "Kevin Cooke",
+          "vote": "yea"
+        },
+        {
+          "name": "Susan Holmes",
+          "vote": "yea"
+        },
+        {
           "name": "Rick Jasperse",
           "politician_id": "acd089c9-56c4-4440-b346-a9a03e91bf38",
+          "vote": "yea"
+        },
+        {
+          "name": "Pam Dickerson",
+          "vote": "nay"
+        },
+        {
+          "name": "Jan Tankersley",
+          "vote": "yea"
+        },
+        {
+          "name": "James Hatchett",
+          "politician_id": "e9a34a4a-13a6-4e84-8475-3e891e9317ea",
           "vote": "yea"
         },
         {
@@ -187,8 +364,16 @@
           "vote": "yea"
         },
         {
+          "name": "Terry Rogers",
+          "vote": "yea"
+        },
+        {
           "name": "Miriam Paris",
           "politician_id": "c93832ca-a995-4363-9aac-97362b6e6ab0",
+          "vote": "nay"
+        },
+        {
+          "name": "James Beverly",
           "vote": "nay"
         },
         {
@@ -202,13 +387,29 @@
           "vote": "yea"
         },
         {
+          "name": "Tom Kirby",
+          "vote": "yea"
+        },
+        {
+          "name": "Barry Fleming",
+          "vote": "yea"
+        },
+        {
           "name": "Bill Hitchens",
           "politician_id": "9846be47-2e4f-4616-baa5-60eadd2cb8c4",
           "vote": "yea"
         },
         {
+          "name": "Dale Rutledge",
+          "vote": "absent"
+        },
+        {
           "name": "Demetrius Douglas",
           "politician_id": "b8463a52-7dba-44b7-9dee-89d21271b620",
+          "vote": "nay"
+        },
+        {
+          "name": "Dexter Sharper",
           "vote": "nay"
         },
         {
@@ -217,13 +418,42 @@
           "vote": "yea"
         },
         {
+          "name": "Karen Bennett",
+          "vote": "nay"
+        },
+        {
+          "name": "Kevin Tanner",
+          "vote": "yea"
+        },
+        {
           "name": "Kimberly Alexander",
           "politician_id": "a578db38-8412-45aa-b6a5-0ba5f1f90b52",
           "vote": "nay"
         },
         {
+          "name": "Mable Thomas",
+          "vote": "nay"
+        },
+        {
+          "name": "Mandi Ballinger",
+          "vote": "yea"
+        },
+        {
+          "name": "Michael Caldwell",
+          "vote": "yea"
+        },
+        {
+          "name": "Micah Gravley",
+          "vote": "yea"
+        },
+        {
           "name": "Michael Smith",
           "politician_id": "992dc7c3-d40f-4e82-bf24-f35998de9c9c",
+          "vote": "nay"
+        },
+        {
+          "name": "Patty Bentley",
+          "politician_id": "70122a4a-afd3-4727-8d27-6ac7a1bc2dda",
           "vote": "nay"
         },
         {
@@ -237,8 +467,24 @@
           "vote": "nay"
         },
         {
+          "name": "Timothy Barr",
+          "vote": "yea"
+        },
+        {
           "name": "Trey Kelley",
           "politician_id": "02e6e5fd-b554-4411-bbe6-e274b24a35a9",
+          "vote": "yea"
+        },
+        {
+          "name": "Valencia Stovall",
+          "vote": "nay"
+        },
+        {
+          "name": "Scot Turner",
+          "vote": "yea"
+        },
+        {
+          "name": "David Stover",
           "vote": "yea"
         },
         {
@@ -262,8 +508,28 @@
           "vote": "yea"
         },
         {
+          "name": "Dave Belton",
+          "vote": "absent"
+        },
+        {
+          "name": "Wesley Cantrell",
+          "vote": "yea"
+        },
+        {
+          "name": "Heath Clark",
+          "vote": "yea"
+        },
+        {
           "name": "John Corbett",
           "politician_id": "a386c7f4-6801-4103-8755-61032e6b85e3",
+          "vote": "yea"
+        },
+        {
+          "name": "Jeff Jones",
+          "vote": "absent"
+        },
+        {
+          "name": "Dominic Lariccia",
           "vote": "yea"
         },
         {
@@ -272,7 +538,19 @@
           "vote": "yea"
         },
         {
-          "name": "Bill Werkheiser",
+          "name": "Albert Reeves",
+          "vote": "yea"
+        },
+        {
+          "name": "Erica Thomas",
+          "vote": "nay"
+        },
+        {
+          "name": "Robert Trammell",
+          "vote": "nay"
+        },
+        {
+          "name": "William Werkheiser",
           "politician_id": "0014ac97-d6e1-4ace-ac24-d8558c1b10ad",
           "vote": "yea"
         },
@@ -297,8 +575,28 @@
           "vote": "nay"
         },
         {
+          "name": "Sheri Gilligan",
+          "vote": "yea"
+        },
+        {
+          "name": "Jodi Lott",
+          "vote": "yea"
+        },
+        {
+          "name": "Marie Metze",
+          "vote": "nay"
+        },
+        {
+          "name": "Clay Pirkle",
+          "vote": "yea"
+        },
+        {
           "name": "Park Cannon",
           "politician_id": "23e4c748-3019-41a9-acb9-90eda15fed1b",
+          "vote": "nay"
+        },
+        {
+          "name": "William Boddie",
           "vote": "nay"
         },
         {
@@ -307,8 +605,17 @@
           "vote": "yea"
         },
         {
-          "name": "Sam Park",
+          "name": "Samuel Park",
           "politician_id": "0e03704f-d0a0-4a5b-9d7d-9035cc09cbee",
+          "vote": "nay"
+        },
+        {
+          "name": "Ricky Williams",
+          "politician_id": "267a7590-9ce3-4151-9d40-d0db381d664c",
+          "vote": "yea"
+        },
+        {
+          "name": "David Dreyer",
           "vote": "nay"
         },
         {
@@ -327,6 +634,10 @@
           "vote": "nay"
         },
         {
+          "name": "J Collins",
+          "vote": "yea"
+        },
+        {
           "name": "Matt Dubnik",
           "politician_id": "a3f7f9dc-ba1f-4bbc-b600-f94cda1b8710",
           "vote": "yea"
@@ -335,6 +646,18 @@
           "name": "Carl Gilliard",
           "politician_id": "19c84a45-b496-41f7-918d-8b636286ba63",
           "vote": "nay"
+        },
+        {
+          "name": "Matt Gurtler",
+          "vote": "yea"
+        },
+        {
+          "name": "Dewayne Hill",
+          "vote": "yea"
+        },
+        {
+          "name": "Don Hogan",
+          "vote": "yea"
         },
         {
           "name": "Derrick Jackson",
@@ -347,6 +670,19 @@
           "vote": "absent"
         },
         {
+          "name": "Vernon Jones",
+          "vote": "nay"
+        },
+        {
+          "name": "Brenda Lopez Romero",
+          "vote": "nay"
+        },
+        {
+          "name": "Sheila Nelson",
+          "politician_id": "8a2490a8-e99a-4540-8f45-a85c563ae031",
+          "vote": "nay"
+        },
+        {
           "name": "Mark Newton",
           "politician_id": "3a1d3974-0728-49ae-926f-587a40f45437",
           "vote": "yea"
@@ -355,6 +691,10 @@
           "name": "Jason Ridley",
           "politician_id": "97e7b5f9-94fe-4842-9b36-bd6e07cdddfa",
           "vote": "yea"
+        },
+        {
+          "name": "Renitta Shannon",
+          "vote": "nay"
         },
         {
           "name": "Deborah Silcox",
@@ -367,13 +707,29 @@
           "vote": "nay"
         },
         {
+          "name": "Teri Anulewicz",
+          "vote": "nay"
+        },
+        {
           "name": "Kasey Carpenter",
           "politician_id": "88fd133e-60e5-49a9-a7b4-7dcc2659f7b5",
           "vote": "yea"
         },
         {
+          "name": "Bee Nguyen",
+          "vote": "nay"
+        },
+        {
+          "name": "Marc Morris",
+          "vote": "yea"
+        },
+        {
           "name": "John LaHood",
           "politician_id": "8f80238e-c28a-4e4a-bd07-c71b93508962",
+          "vote": "yea"
+        },
+        {
+          "name": "Bonnie Rich",
           "vote": "yea"
         },
         {
@@ -387,9 +743,21 @@
           "vote": "nay"
         },
         {
+          "name": "Ken Pullin",
+          "vote": "yea"
+        },
+        {
           "name": "Vance Smith",
           "politician_id": "5ed1bb77-2b50-4872-bdad-c76af7fb7913",
           "vote": "yea"
+        },
+        {
+          "name": "Matthew Wilson",
+          "vote": "nay"
+        },
+        {
+          "name": "Erick Allen",
+          "vote": "nay"
         },
         {
           "name": "Jasmine Clark",
@@ -399,6 +767,10 @@
         {
           "name": "Viola Davis",
           "politician_id": "440aca35-1e90-45d5-93f5-4ce2bd101a0a",
+          "vote": "nay"
+        },
+        {
+          "name": "Becky Evans",
           "vote": "nay"
         },
         {
@@ -422,9 +794,29 @@
           "vote": "nay"
         },
         {
+          "name": "CaMia Hopson",
+          "vote": "nay"
+        },
+        {
+          "name": "Shelly Hutchinson",
+          "vote": "nay"
+        },
+        {
+          "name": "Angelika Kausche",
+          "vote": "nay"
+        },
+        {
+          "name": "Gregg Kennard",
+          "vote": "nay"
+        },
+        {
           "name": "Danny Mathis",
           "politician_id": "bffea5d3-f670-4716-bbfc-4ce802b44c41",
           "vote": "yea"
+        },
+        {
+          "name": "Donna McLeod",
+          "vote": "nay"
         },
         {
           "name": "Steven Meeks",
@@ -435,6 +827,18 @@
           "name": "Martin Momtahan",
           "politician_id": "3f7bce23-9dbe-49a5-97b5-2ce4cb4a60c2",
           "vote": "yea"
+        },
+        {
+          "name": "Beth Moore",
+          "vote": "nay"
+        },
+        {
+          "name": "Colton Moore",
+          "vote": "yea"
+        },
+        {
+          "name": "Mary Robichaux",
+          "vote": "nay"
         },
         {
           "name": "Steven Sainz",
@@ -449,6 +853,24 @@
         {
           "name": "Dale Washburn",
           "politician_id": "707ce5ae-efe9-41f2-bc93-8792a9d8c020",
+          "vote": "yea"
+        },
+        {
+          "name": "Marcus Wiedower",
+          "vote": "yea"
+        },
+        {
+          "name": "Michael Wilensky",
+          "vote": "nay"
+        },
+        {
+          "name": "Mary Williams",
+          "politician_id": "03d68da6-c1e0-4c48-b732-4cd9bc4febfd",
+          "vote": "nay"
+        },
+        {
+          "name": "Noel Williams",
+          "politician_id": "7c216769-195a-4dff-90b1-e72e6f25f4c4",
           "vote": "yea"
         },
         {
@@ -475,8 +897,8 @@
       "kind": "roll-call",
       "yes": 34,
       "no": 18,
-      "body_size": 56,
-      "note": "names from: reader summary; linked voters from dataset roll call 827227 (https://www.legis.ga.gov/legislation/55445#16947) by the Stage 5 ID maps",
+      "absent": 4,
+      "note": "LegiScan roll call 827227 (dataset on disk)",
       "members": [
         {
           "name": "Lee Anderson",
@@ -484,8 +906,16 @@
           "vote": "yea"
         },
         {
+          "name": "Ellis Black",
+          "vote": "yea"
+        },
+        {
           "name": "David Lucas",
           "politician_id": "6b522fd5-b059-4132-8702-ac6fd600efdf",
+          "vote": "nay"
+        },
+        {
+          "name": "Gloria Butler",
           "vote": "nay"
         },
         {
@@ -499,6 +929,22 @@
           "vote": "nay"
         },
         {
+          "name": "Bill Heath",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Henson",
+          "vote": "nay"
+        },
+        {
+          "name": "Jack Hill",
+          "vote": "yea"
+        },
+        {
+          "name": "Lester Jackson",
+          "vote": "absent"
+        },
+        {
           "name": "Donzella James",
           "politician_id": "4e367596-c6c9-44a3-af63-10c3670ed2af",
           "vote": "nay"
@@ -509,9 +955,34 @@
           "vote": "nay"
         },
         {
+          "name": "Jeff Mullis",
+          "vote": "yea"
+        },
+        {
           "name": "Nan Orrock",
           "politician_id": "95c803e4-4853-41aa-b9d6-b4c108e9ea52",
           "vote": "absent"
+        },
+        {
+          "name": "Valencia Seay",
+          "vote": "nay"
+        },
+        {
+          "name": "Freddie Sims",
+          "politician_id": "58abaf9d-0afa-48e1-942d-742ff678e1c3",
+          "vote": "nay"
+        },
+        {
+          "name": "Horacena Tate",
+          "vote": "absent"
+        },
+        {
+          "name": "Renee Unterman",
+          "vote": "yea"
+        },
+        {
+          "name": "Butch Miller",
+          "vote": "yea"
         },
         {
           "name": "Frank Ginn",
@@ -529,8 +1000,16 @@
           "vote": "yea"
         },
         {
+          "name": "Lindsey Tippins",
+          "vote": "yea"
+        },
+        {
           "name": "Steve Gooch",
           "politician_id": "451da69b-17a2-465b-b138-ea27e7906694",
+          "vote": "yea"
+        },
+        {
+          "name": "William Ligon",
           "vote": "yea"
         },
         {
@@ -541,6 +1020,32 @@
         {
           "name": "Ben Watson",
           "politician_id": "654e8fe4-70a9-45c0-8ffa-62480aee1f16",
+          "vote": "yea"
+        },
+        {
+          "name": "Jesse Stone",
+          "vote": "yea"
+        },
+        {
+          "name": "John Wilkinson",
+          "vote": "yea"
+        },
+        {
+          "name": "Brandon Beach",
+          "vote": "yea"
+        },
+        {
+          "name": "Michael Dugan",
+          "vote": "yea"
+        },
+        {
+          "name": "Tyler Harper",
+          "politician_id": "3ce6826c-234b-4335-958a-f6c44232c487",
+          "vote": "yea"
+        },
+        {
+          "name": "Burt Jones",
+          "politician_id": "14acb49e-85a6-4367-87fa-0a087d085912",
           "vote": "yea"
         },
         {
@@ -559,8 +1064,43 @@
           "vote": "nay"
         },
         {
+          "name": "Dean Burke",
+          "vote": "yea"
+        },
+        {
+          "name": "Bruce Thompson",
+          "vote": "yea"
+        },
+        {
           "name": "Marty Harbin",
           "politician_id": "d6036e6d-81ae-47da-9465-036f111d7f47",
+          "vote": "yea"
+        },
+        {
+          "name": "Harold Jones",
+          "politician_id": "07f1594a-b9ac-409e-b074-fc65c9316c8e",
+          "vote": "nay"
+        },
+        {
+          "name": "John Kennedy",
+          "vote": "yea"
+        },
+        {
+          "name": "Gregory Kirk",
+          "vote": "yea"
+        },
+        {
+          "name": "P.K. Martin",
+          "vote": "yea"
+        },
+        {
+          "name": "Michael Rhett",
+          "politician_id": "1295e8c6-a9a2-43aa-9eee-2113e3a21142",
+          "vote": "nay"
+        },
+        {
+          "name": "Larry Walker",
+          "politician_id": "1b14b507-4e91-4c97-aefd-1eec5bb072cf",
           "vote": "yea"
         },
         {
@@ -584,6 +1124,15 @@
           "vote": "absent"
         },
         {
+          "name": "Jennifer Jordan",
+          "vote": "nay"
+        },
+        {
+          "name": "Nikema Williams",
+          "politician_id": "acb046eb-1db6-44bf-a50b-32d16df15057",
+          "vote": "nay"
+        },
+        {
           "name": "Greg Dolezal",
           "politician_id": "a9c06c0b-b8a0-4a2c-9762-ab1f4bea97fb",
           "vote": "yea"
@@ -591,6 +1140,10 @@
         {
           "name": "Sally Harrell",
           "politician_id": "cd6e7cf0-87d8-4a0f-b3a9-3272eb69a77b",
+          "vote": "nay"
+        },
+        {
+          "name": "Zahra Karinshak",
           "vote": "nay"
         },
         {
@@ -607,8 +1160,8 @@
     }
   ],
   "provenance": {
-    "fetched_by": "collector-B.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
   }
 }

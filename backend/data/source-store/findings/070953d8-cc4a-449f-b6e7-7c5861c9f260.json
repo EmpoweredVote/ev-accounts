@@ -2073,6 +2073,53 @@
           "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
         }
       }
+    },
+    {
+      "id": "0c86eac105cdc2a227dd4b96c0544060df2e8d798a70a83a65461544b1a1c285",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2150.html",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2150-2023",
+      "act": "yea",
+      "motion": "Concurrence in House amendments / final passage (23.0137.07000), emergency clause carried",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND Senate, Concurrence in House amendments / final passage (23.0137.07000), emergency clause carried, 2023-04-19: yea (tally 42–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1fea7f74798ce8b492a9d853cfcf48a958317ec24e4cf8f33c6eeb937144b7f5",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2150.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "ND-SB-2150-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of ND-SB-2150-2023 (Open States sponsor list): SB 2150 (2023 (68th Legislative Assembly, regular)) — Near-total abortion ban (class C felony for the performer) with exceptions; repeals the 2007 trigger ban (12.1-31-12) and the heartbeat, sex-selection and genetic-abnormality, dismemberment statutes.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": []

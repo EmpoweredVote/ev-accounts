@@ -526,6 +526,31 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4ea581b164fde8fc205a4baa681620d712facc02b26d00c67f2924a4a7d86800",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "nay",
+      "motion": "Roll call on SJR 7 (passed, as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Senate, Roll call on SJR 7 (passed, as amended), 2023-04-17: nay (tally 13–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

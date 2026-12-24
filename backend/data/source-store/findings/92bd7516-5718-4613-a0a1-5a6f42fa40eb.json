@@ -258,6 +258,57 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e2b42426aceba32ae633de243e442e042e645acb36094dd0661a3409406e9746",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S20",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "NC-SB-20-2023",
+      "act": "nay",
+      "motion": "Veto override (Motion 11, Roll Call #215)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "NC Senate, Veto override (Motion 11, Roll Call #215), 2023-05-16: nay (tally 30–20); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "662dfddb9b2973cd530a8999bb5441a001947f4536ec400dae94bef4735bdebf",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2023/S848",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NC-S-848-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of NC-S-848-2023 (LegiScan sponsor list): Protect Reproductive Health.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-S-848-2023/NC-S-848-2023.amended.txt",
+          "sha256": "3f2f8ef23930f7149d0ecca2ed22c868812192d001886610875d9d2727f908fa"
+        }
+      }
     }
   ],
   "searches": [

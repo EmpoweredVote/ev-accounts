@@ -958,6 +958,317 @@
           "sha256": "277225c416cb6ed2f5c1c5a0bd29735619ab50fd96d849e79d0eb72d561ecc33"
         }
       }
+    },
+    {
+      "id": "d37a8149a135034f60e3ab7d8e6d960a8199dfd55121827a8d18d254e5fb2836",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3774&session=125&summary=B",
+      "date": "2023-02-16",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3774-2023",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC House, House: Passage Of Bill, 2023-02-16: nay (tally 77–31); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3774-2023/SC-H-3774-2023.introduced.txt",
+          "sha256": "8d21c79e578a902709070da8bad8c8a21dd233c85b27c3d7b8b3d05f2a3ab002"
+        }
+      }
+    },
+    {
+      "id": "45ae6ef96eb5d3e607a5a3af47fd6c5f97d7678625fd8824f65ac168baffd2a9",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5399&session=124&summary=B",
+      "date": "2022-08-31",
+      "date_precision": "day",
+      "instrument_id": "SC-H-5399-2021",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2022-08-31: nay (tally 67–35); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-5399-2021/SC-H-5399-2021.introduced.txt",
+          "sha256": "91519e8e8c4196b0199d0dabc59f3cd3889e0cf081498234de41b782edc86389"
+        }
+      }
+    },
+    {
+      "id": "ca565f125b5e0e3014e0b9ebbea0ccdefe531c86682b2ac5bd6d7dc545c55171",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0001&session=124&summary=B",
+      "date": "2021-02-18",
+      "date_precision": "day",
+      "instrument_id": "SC-S-1-2021",
+      "act": "nay",
+      "motion": "Passage of Bill (third reading; House Roll Call 1267)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, Passage of Bill (third reading; House Roll Call 1267), 2021-02-18: nay (tally 74–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "43e27bb88e30ad320d28ed0c50a9e77adaedfa27eca707be5275ae6cdeab9265",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0474&session=125&summary=B",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "SC-S-474-2023",
+      "act": "nay",
+      "motion": "Passage of Bill (third reading; House Roll Call 932)",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "SC House, Passage of Bill (third reading; House Roll Call 932), 2023-05-17: nay (tally 82–32); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec3e346371c09ca249ed302f74e3a23bc43cf3db269c1d5328937017daa1f96d",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3114&session=121&summary=B",
+      "date": "2015-02-12",
+      "date_precision": "day",
+      "instrument_id": "SC-H-3114-2016",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2015-02-12: nay (tally 71–22); census gate: none.",
+      "subjects": [
+        "gestational limit at 20 weeks post-fertilization"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "57601aca2f7307d425f3672aa6f619a02e0e60136083ba253559cbdca5c746ce",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4223&session=120&summary=B",
+      "date": "2014-03-20",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4223-2014",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2014-03-20: nay (tally 81–22); census gate: none.",
+      "subjects": [
+        "gestational limit at 20 weeks post-fertilization"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "25d49d688e082c102914c019911dcd0cd08c514da9c28866028c5d315542d85d",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4568&session=124&summary=B",
+      "date": "2022-05-04",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4568-2021",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2022-05-04: nay (tally 76–34); census gate: none.",
+      "subjects": [
+        "medication abortion reversal disclosure"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e12f21695d46eaa049fbb7fe3848c589ce32983617e474963f01afc4667e278a",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4760&session=126&summary=B",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4760-2025",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2026-02-05: nay (tally 76–28); census gate: none.",
+      "subjects": [
+        "medication abortion drug crimes and liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c00e6a663dd8f2790366d5cd07adcd6933d88a81b836ec0bf174aeb315d0b024",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=0102&session=119&summary=B",
+      "date": "2012-05-23",
+      "date_precision": "day",
+      "instrument_id": "SC-S-102-2012",
+      "act": "nay",
+      "motion": "House: Passage Of Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SC House, House: Passage Of Bill, 2012-05-23: nay (tally 78–33); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion in exchange plans"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f9420830978b44a03a40cc779a0967df0ccad4dbd1e144a74f486f361911aecc",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3507&session=126&summary=B",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3507-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3507-2025 (LegiScan sponsor list): Constitutional Amendment.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3507-2025/SC-H-3507-2025.introduced.txt",
+          "sha256": "82443fc591f7a58986bd243146d7c1f48d1a2514a3d58987bcee717228d8c604"
+        }
+      }
+    },
+    {
+      "id": "dae7d37387674dd17364870c2625c4de31ed749bfb1186bebf7e73adfe6becd6",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3911&session=125&summary=B",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3911-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3911-2023 (LegiScan sponsor list): Reproductive Freedom Bill of Rights Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-3911-2023/SC-H-3911-2023.introduced.txt",
+          "sha256": "d95e592af39f5c70ca31b66dd3cc88c2ae9fcbd412cd20e2f8260a5e6a18b193"
+        }
+      }
+    },
+    {
+      "id": "f40db507eccc3a4ad324a40c00840f6e6e5b71bdda951f1c80620b441ee22ea8",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=5483&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-H-5483-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-5483-2021 (LegiScan sponsor list): Reproductive Health Rights Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/SC-H-5483-2021/SC-H-5483-2021.introduced.txt",
+          "sha256": "278b3ac2495e38fdecf1d41961b33c1307d0c6fbc155736dbc8d05a5c0823b26"
+        }
+      }
     }
   ],
   "searches": [

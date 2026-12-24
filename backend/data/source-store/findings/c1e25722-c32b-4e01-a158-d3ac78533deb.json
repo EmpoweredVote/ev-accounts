@@ -1196,6 +1196,210 @@
           "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
         }
       }
+    },
+    {
+      "id": "a6ca9d0975832fd97b61a3adeb26d523712cd27b9d98fec204ae573fb1d4c5a2",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2022/5",
+      "date": "2022-02-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-5-2022",
+      "act": "nay",
+      "motion": "CS/HB 5 Passage, Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, CS/HB 5 Passage, Third Reading, 2022-02-17: nay (tally 78–39); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "e81aa11090b61a244523bbae3f633159c5d2d25300ff30767a8f41d32bb3008b",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "nay",
+      "motion": "SB 300, 1st Eng., Passage, Third Reading (final; Senate then ordered enrolled)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, SB 300, 1st Eng., Passage, Third Reading (final; Senate then ordered enrolled), 2023-04-13: nay (tally 70–40); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5db6b9ae73ae108ca1ac6535e92ae327dad3d3802cb1343f08c4ae1ae6a3e953",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2019/1335",
+      "date": "2019-04-17",
+      "date_precision": "day",
+      "instrument_id": "FL-HB-1335-2019",
+      "act": "nay",
+      "motion": "House: Third Reading RCS#177",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#177, 2019-04-17: nay (tally 69–44); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f3ddfa6e13af54477a785b8beabc9642c6576db5ad1f0ded450458a7b3ca1bc5",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2020/404",
+      "date": "2020-02-20",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-404-2020",
+      "act": "nay",
+      "motion": "House: Third Reading RCS#469",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, House: Third Reading RCS#469, 2020-02-20: nay (tally 75–43); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "85918ac4395409004becf20b6340191b6020d5ddf0e188407ebd772eaa8c27a9",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1139",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1139-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-1139-2025 (LegiScan sponsor list): Termination of Pregnancies.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-1139-2025/FL-HB-1139-2025.introduced.txt",
+          "sha256": "26feb2e9e36cd90d6a021654bc35bac9994e61e79d3afd687874dcd42701941d"
+        }
+      }
+    },
+    {
+      "id": "5472aa3636f0ca967c531b5faffbf2cb26b6c7b9fdcd2633a81789e3636c55fb",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2024/1457",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1457-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-1457-2024 (LegiScan sponsor list): Protection of the Right to an Abortion.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-1457-2024/FL-HB-1457-2024.introduced.txt",
+          "sha256": "b7f063d996735af64a1b78ded99ae74a7c24adcf6f1e7d4a1a354223c8546875"
+        }
+      }
+    },
+    {
+      "id": "b1a42e5b2c5cbee71bc35da25d04a575f75894f09d7c63f5e699d4ec7679348d",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/741",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-741-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-741-2025 (LegiScan sponsor list): Termination of Pregnancies.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-741-2025/FL-HB-741-2025.introduced.txt",
+          "sha256": "275ab55ccf44da0881f52a1109e69fd5b3d27a7d0b817f7f77e5cb8559386894"
+        }
+      }
+    },
+    {
+      "id": "4ac5a11bef48434c304e060eaddc069dbaff71a17824e06d4c924063d8ff760e",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2026/1151",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-1151-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of FL-HB-1151-2026 (LegiScan sponsor list): Health Care Autonomy.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-1151-2026/FL-HB-1151-2026.introduced.txt",
+          "sha256": "6069efd7e90fd594d5e9e8842804f6d4458602621abef2783b423ed03e5358be"
+        }
+      }
     }
   ],
   "searches": [

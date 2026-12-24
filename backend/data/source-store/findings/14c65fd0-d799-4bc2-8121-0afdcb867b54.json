@@ -528,6 +528,111 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8eb1a70bbb5f783cfdb4ebfb55bf06c44599f6a1a2d2752c183809105e4b47ba",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=3",
+      "date": "2017-12-12",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-3-2017",
+      "act": "nay",
+      "motion": "House Floor: SB 3 PN 283, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: SB 3 PN 283, FP, 2017-12-12: nay (tally 121–70); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-3-2017.txt",
+          "sha256": "a8e8a9c5d9e3ef6da3b16da42dae8b523026f1d9e301ee33afe28d5db568d167"
+        }
+      }
+    },
+    {
+      "id": "ae597626e28b0e8bbc33a4c1f2811ef6b3a2715f62d71e3090b183d09d535720",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=2050",
+      "date": "2018-04-16",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2050-2017",
+      "act": "nay",
+      "motion": "House Floor: HB 2050 PN 3034, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 2050 PN 3034, FP, 2018-04-16: nay (tally 139–56); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3bceda943fd90f4c030d9f4306e5da1eca87415f11d8d708c52ce978855ee5cc",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019-05-14",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "nay",
+      "motion": "House Floor: HB 321 PN 1404, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 321 PN 1404, FP, 2019-05-14: nay (tally 117–76); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f311cfad9a83d12e74b1ea3aaf15ba4dc0cc64246f24ff642bb2f986c188bd45",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb837",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-837-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-837-2025 (LegiScan sponsor list): In provisions relating to abortion, repealing provisions relating to short title of chapter and to legislative intent, further providing for definitions, repealing provisions relating to medical consultation and judgment, to informed consent, to parental consent, to abortion facilities, to printed information, to Commonwealth interference prohibited, to spousal notice, to determination of gestatio.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-SB-837-2025/PA-SB-837-2025.introduced.txt",
+          "sha256": "d772bc87784ec8d956ef61daac3cfb4e95d9241822f6e7bf654d0bbdd7c38f6e"
+        }
+      }
     }
   ],
   "searches": [

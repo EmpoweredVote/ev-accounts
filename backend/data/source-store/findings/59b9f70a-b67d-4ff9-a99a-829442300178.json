@@ -1023,6 +1023,154 @@
           "sha256": "144b63c07b8ac20eedf01a8849e7f6878384a555e99c4495d5f7875b95da884c"
         }
       }
+    },
+    {
+      "id": "156213414724090e666d02062df32f0ee1dfcaa8737e448d92a326bda1074288",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB245",
+      "date": "2021-06-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-245-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB245 Gonzalez et al",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB245 Gonzalez et al, 2021-06-01: yea (tally 31–8); census gate: none.",
+      "subjects": [
+        "insurance cost-sharing ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8436af6de8f024b92ece5e3842c4bec529505f70d2e07478cc9d3bc7739e01a0",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2022-06-20",
+      "date_precision": "day",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SCA10 Atkins et al",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SCA10 Atkins et al, 2022-06-20: yea (tally 29–8); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "009b29e7ab49d66eba3d757e6169b49744ec1a6c00ffa1fb4400ea77aeff5cc9",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240SR9",
+      "date": "2023-01-23",
+      "date_precision": "day",
+      "instrument_id": "CA-SR-9-2023",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SR9 Skinner et al",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SR9 Skinner et al, 2023-01-23: yea (tally 31–6); census gate: none.",
+      "subjects": [
+        "resolution urging federal right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "instrument_id": "US-HR-21-2025",
+      "act": "nay",
+      "motion": "On Passage RC# 27",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "US House, On Passage RC# 27, 2025-01-23: nay (tally 217–204); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8a5d9651a333f980c5f0a15511a5eb2664a9b0822048cd3d3544fdf60095a6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/12/all-info",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-12-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-12-2025 (LegiScan sponsor list): Women’s Health Protection Act of 2025.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-12-2025/US-HR-12-2025.introduced.txt",
+          "sha256": "ebf547bf47df6a0017f96b8ebb500ea3eac1a6966049ddfd540a418902d79511"
+        }
+      }
+    },
+    {
+      "id": "45f442510e9134c4e72f69de758d7d2cce7b3fbdc97884536f59aae450301f80",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SCA10",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CA-SCA-10-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of CA-SCA-10-2021 (LegiScan sponsor list): SCA 10 (2021-22) (2021-22) — Constitutional right to reproductive freedom (lead from task line); no record collected.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

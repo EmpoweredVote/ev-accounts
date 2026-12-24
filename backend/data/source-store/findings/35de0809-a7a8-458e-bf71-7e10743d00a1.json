@@ -1352,6 +1352,289 @@
           "sha256": "0a2cef639eae3b35995d245654b11172ead0e2ff15afc4d825df44307eca6272"
         }
       }
+    },
+    {
+      "id": "96cf47e60dd86c0b5f91c45b7308d29e49dc914dcabc21f56429d09480ee8949",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb148.html",
+      "date": "2019-02-15",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-148-2019",
+      "act": "nay",
+      "motion": "passage with House Committee Substitute 1 (RCS 44)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, passage with House Committee Substitute 1 (RCS 44), 2019-02-15: nay (tally 69–20); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "49305a82e5d64b781297426cd08e5f69b31873f31ee04154e611e5c90c9f5505",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/22RS/hb3.html",
+      "date": "2022-04-13",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-3-2022",
+      "act": "nay",
+      "motion": "veto override (RCS 541)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, veto override (RCS 541), 2022-04-13: nay (tally 76–21); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5c1f436ecc2bd1e3a611cb96335d8ae84b19a7cf3ab3b40e1b060ab2c96db037",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/sb9.html",
+      "date": "2019-03-14",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2019",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 366",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 366, 2019-03-14: nay (tally 71–19); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-SB-9-2019/KY-SB-9-2019.introduced.txt",
+          "sha256": "6d7c0d2b7e82bb48d51d60d30987777394b643f4bbb62b81791841a862fa0121"
+        }
+      }
+    },
+    {
+      "id": "39bc1c52d922d77dec1324f7193f12722bff23df8feda48dfe729ada53258b46",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/19RS/hb5.html",
+      "date": "2019-02-26",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-5-2019",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 145",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 145, 2019-02-26: nay (tally 67–25); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "81f34e3f5d4365c595161da63c7b35f7c2eac223cdd0453887bc5eff935932fc",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/hb91.html",
+      "date": "2021-02-25",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-91-2021",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 127",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 127, 2021-02-25: nay (tally 76–20); census gate: none.",
+      "subjects": [
+        "constitutional amendment: no right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "4bf8cb3615bf45ace86d1c7e51d67b5eec4c1165e77251507ec9069559e61d4f",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/20RS/sb9.html",
+      "date": "2020-04-15",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2020",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 382",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 382, 2020-04-15: nay (tally 70–16); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6e8fa3ef22d78c365b66ac1b66ec3195514bdcc1ae9bc6819c2c451874988465",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/21RS/sb9.html",
+      "date": "2021-01-09",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-9-2021",
+      "act": "nay",
+      "motion": "House: Third Reading RCS# 22",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "KY House, House: Third Reading RCS# 22, 2021-01-09: nay (tally 76–18); census gate: none.",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "cc472dcab68c8db77825cc28b702c8368feefc3f9a2bcd03d4c500efb9234a37",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/26RS/hb22.html",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-22-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-22-2026 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-22-2026/KY-HB-22-2026.introduced.txt",
+          "sha256": "706d74c4a4eceae2c7172c057086e1ce970d64c86e1bd67c1fda308cd41dd882"
+        }
+      }
+    },
+    {
+      "id": "677e9e0a1b168458e5021a65d2566a1f87e401e5388485f5f94181ee6cac04bb",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb419.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-419-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-419-2025 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-419-2025/KY-HB-419-2025.introduced.txt",
+          "sha256": "dd778f425a6b4be4a00612f32e458b2bd7365885afa74189d0879f55cd44557c"
+        }
+      }
+    },
+    {
+      "id": "08c079f7534c71c1d6f1b8b6b36a550c74d316334135bd03ce552f80c7d305f7",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/24RS/hb428.html",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-428-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-428-2024 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-428-2024/KY-HB-428-2024.introduced.txt",
+          "sha256": "8e45b5975ed6b6fb8385ed01ba61d1729f3d11ff76c50578aaff2432ef6e4bd2"
+        }
+      }
+    },
+    {
+      "id": "e3bcbb2ba789b7454159ad314060c4270abcef87f8bc0fbee6ddc58b33fa868e",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/hb518.html",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-518-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-518-2023 (LegiScan sponsor list): AN ACT relating to reproductive privacy..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-518-2023/KY-HB-518-2023.introduced.txt",
+          "sha256": "2853a08bf320e6ae752daa3b4863766147cd4d3997398bc289f1c07783f9ebeb"
+        }
+      }
     }
   ],
   "searches": [

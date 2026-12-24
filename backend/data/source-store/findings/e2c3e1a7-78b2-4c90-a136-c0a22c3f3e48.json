@@ -378,6 +378,57 @@
         "fetched_at": "2026-12-24T03:37:16.693Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8874994aaab31e95b1c3b6772a7810cb60906bc1d8f7723a273dcba1224e22e3",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H5179",
+      "date": "2020-12-28",
+      "date_precision": "day",
+      "instrument_id": "MA-H-5179-2020",
+      "act": "nay",
+      "motion": "H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MA House, H.5179 Shall this stand notwithstanding objection (Yea and Nay No. 374, 12:54 PM), 2020-12-28: nay (tally 107–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b451ff4524458deff0024b0b8083a0270ca4cbbc52b925823bfc71169c7f3464",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H3372",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-3372-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-3372-2019 (LegiScan sponsor list): Relative to pregnancy.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MA-H-3372-2019/MA-H-3372-2019.introduced.txt",
+          "sha256": "62e1b07df0f7abc5207862e72ead14544a869571ab7f1747ce662a53ed1d895f"
+        }
+      }
     }
   ],
   "searches": [

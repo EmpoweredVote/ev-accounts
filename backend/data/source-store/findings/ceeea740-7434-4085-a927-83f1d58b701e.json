@@ -846,6 +846,57 @@
           "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
         }
       }
+    },
+    {
+      "id": "6579d7571d0d9092951f4703781f3eef6b36c6a3ec417b4d2118ddf100a75c8d",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/300",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "instrument_id": "FL-SB-300-2023",
+      "act": "yea",
+      "motion": "SB 300, 1st Eng., Passage, Third Reading (final; Senate then ordered enrolled)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "FL House, SB 300, 1st Eng., Passage, Third Reading (final; Senate then ordered enrolled), 2023-04-13: yea (tally 70–40); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7a684bc3924d17616b3386ac879ba3bca40e4944ed874a6529f830ee190bd6d",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2023/7",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "FL-HB-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-HB-7-2023 (LegiScan sponsor list): Pregnancy and Parenting Support.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-HB-7-2023/FL-HB-7-2023.comm-sub.txt",
+          "sha256": "11b621d31a35b7f768cd38fcc521502b95dc6a61ecf04af21fd4a52f01dc03f2"
+        }
+      }
     }
   ],
   "searches": [

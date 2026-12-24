@@ -579,6 +579,100 @@
           "sha256": "03225a7a69001662f3469b4f870276f9aaa21cbbe938a32360e30444c7fc4a63"
         }
       }
+    },
+    {
+      "id": "f5ecf660f506b82a7142bd65e4218153213759fcfc47344dda206b6f2deaceba",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "yea",
+      "motion": "Agree to Senate substitute (House Vote #343)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, Agree to Senate substitute (House Vote #343), 2019-03-29: yea (tally 92–78); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f740d735d28eba3a8964c37daf8412ad2c7e4be77273c1e4d549ea82a9ebd266",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014-03-18",
+      "date_precision": "day",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "nay",
+      "motion": "House Vote #794",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "GA House, House Vote #794, 2014-03-18: nay (tally 98–67); census gate: none.",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "abb642d201ca241ccdfb248171b0eebc29c9c7c72829fa9024fe038ae3c01f96",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/55445",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "GA-HB-481-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-HB-481-2019 (LegiScan sponsor list): HB 481 (2019), Living Infants Fairness and Equality (LIFE) Act, Act 234 (2019-2020 Regular) — Ban on abortion once a detectable human heartbeat exists, with medical emergency, rape/incest (police report, 20 weeks) and medically futile exceptions; unborn child as natural person; child support, tax de.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ec7a5196e8f9bc7275a7c30e2a1bf5602d61887ac7f529ec51799c966d0eb0c0",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/legislation/38294",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "GA-SB-98-2014",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of GA-SB-98-2014 (LegiScan sponsor list): \"Federal Abortion Mandate Opt-out Act\".",
+      "subjects": [
+        "insurance coverage ban for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

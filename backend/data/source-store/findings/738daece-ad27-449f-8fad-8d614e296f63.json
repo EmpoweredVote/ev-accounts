@@ -883,6 +883,32 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "74a27a96c0a0cb5bbe98b63809a03a256242c91a232846f9a7d8bdfd7a28ed6d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0259&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-259-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-259-2021 (Open States sponsor list): Reproductive health rights established..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-259-2021/MN-HF-259-2021.introduced.txt",
+          "sha256": "4363df332c306442fdc43f4c7bae9bf8fb01e7edf5c52321d4b40d7693d843ae"
+        }
+      }
     }
   ],
   "searches": [

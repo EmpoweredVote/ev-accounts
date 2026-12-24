@@ -149,6 +149,82 @@
         "fetched_at": "2026-12-24T00:06:33.506Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "083fdbc6093d46ab936a8830a5d04387512889093a0d232eec06f88d2a9986be",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb591",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-591-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: nay (tally 55–39); census gate: none.",
+      "subjects": [
+        "informed consent on medication abortion and reporting"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "41ca7963d8f9039d933bca75288ee338a75b30894decf1a937d24fe6e382bef6",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb593",
+      "date": "2021-10-27",
+      "date_precision": "day",
+      "instrument_id": "WI-SB-593-2021",
+      "act": "nay",
+      "motion": "Assembly: Read a third time and concurred in",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and concurred in, 2021-10-27: nay (tally 55–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, disability, other)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7a3e64f0a477652017f6f706c9c76ba0cbbb8b0f9cebc0552e0ac01ceee5a12c",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/bill/sb75",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SB-75-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SB-75-2021 (LegiScan sponsor list): Eliminating certain abortion prohibitions..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/WI-SB-75-2021/WI-SB-75-2021.introduced.txt",
+          "sha256": "0d651d7151ca77bd6fe91c39d2393ba89803ac821f326345f71e6036dfd6d0d6"
+        }
+      }
     }
   ],
   "searches": [

@@ -971,6 +971,82 @@
           "sha256": "c4ac2a970a67480e81d7e902770f36895efca99893d8ff82831b94c5773d53dd"
         }
       }
+    },
+    {
+      "id": "7607a962103619122b443033d3dc29f7d9fee0892bbc4c4bf2812acd578a6785",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB2412&ga=114",
+      "date": "2026-04-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-2412-2025",
+      "act": "nay",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2026-04-13: nay (tally 26–6); census gate: none.",
+      "subjects": [
+        "civil penalties for abortion-drug rule violations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "6b11576867771493d86af1bb501f949e5618fa1e3e98f9b7de8a03cac85e3881",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0600&ga=113",
+      "date": "2023-03-13",
+      "date_precision": "day",
+      "instrument_id": "TN-SB-600-2023",
+      "act": "nay",
+      "motion": "FLOOR VOTE: as Amended Third Consideration",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "TN Senate, FLOOR VOTE: as Amended Third Consideration, 2023-03-13: nay (tally 27–6); census gate: none.",
+      "subjects": [
+        "local public funding ban for abortion assistance"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "25edd48b87aecccea6daef5fa0164a82b323d3b6d0674a8a5d1fe1bf6c0aed58",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB0762&ga=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-SB-762-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-SB-762-2023 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 4; Title 20; Title 39; Title 49; Title 53; Title 56; Title 63; Title 68 and Title 71, relative to reproductive health care..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/TN-SB-762-2023.txt",
+          "sha256": "80e9020c39368cf5d5a6d5b7f18c5860ca4568fc71d778db8e6b2177143993ee"
+        }
+      }
     }
   ],
   "searches": [

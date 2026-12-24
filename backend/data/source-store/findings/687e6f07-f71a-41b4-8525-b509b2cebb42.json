@@ -1017,6 +1017,56 @@
           "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
         }
       }
+    },
+    {
+      "id": "7d5a788e09830970e770f0aa4d2591e3b74c09575a1d4457e7d6f2d7d68a8d08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/80760",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2677-2024",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Third reading: passed (final), 2024-05-01: nay (tally 16–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "909b108b3c8e6981c74c93b86e58f07e9943c2fad239710e4f6a88d121cbdea6",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79014",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1366-2023",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2023-02-22: yea (tally 16–13); census gate: none.",
+      "subjects": [
+        "required alternatives-to-abortion information for pregnant patients"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

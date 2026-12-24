@@ -423,6 +423,228 @@
         "fetched_at": "2026-12-23T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1e5901458fc4ee17751daf8e4acb93dd59ab458dc9ff42d679985d6574175500",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=S&type=B&bn=3",
+      "date": "2017-12-12",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-3-2017",
+      "act": "yea",
+      "motion": "House Floor: SB 3 PN 283, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: SB 3 PN 283, FP, 2017-12-12: yea (tally 121–70); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/PA-SB-3-2017.txt",
+          "sha256": "a8e8a9c5d9e3ef6da3b16da42dae8b523026f1d9e301ee33afe28d5db568d167"
+        }
+      }
+    },
+    {
+      "id": "9f98d254e48c1a277c8ff6235a7311955d6e9451b603dc5ffe1bd0ffa06f83c2",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1500",
+      "date": "2021-06-08",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1500-2021",
+      "act": "yea",
+      "motion": "House Floor: HB 1500 PN 1563, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 1500 PN 1563, FP, 2021-06-08: yea (tally 120–83); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f5cc023a636e6693160b0138bd28467b6b7481a76b942feaefc89ab3893971c8",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=2050",
+      "date": "2018-04-16",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-2050-2017",
+      "act": "yea",
+      "motion": "House Floor: HB 2050 PN 3034, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 2050 PN 3034, FP, 2018-04-16: yea (tally 139–56); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f3c641d993d88d5d918ffe87618e4e78e3ec1278264676de3fcfb7135ee82048",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019-05-14",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "yea",
+      "motion": "House Floor: HB 321 PN 1404, FP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "PA House, House Floor: HB 321 PN 1404, FP, 2019-05-14: yea (tally 117–76); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "55c5b58dd8804c82baa9ba13aa64d38c94abcf5c63896f13bbde0ebe62e1317b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1977",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1977-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1977-2019 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination, further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/PA-HB-1977-2019/PA-HB-1977-2019.introduced.txt",
+          "sha256": "2a1d9a4bd6640a13fd964b980114fd1639a8f99e015a8cea968a78c17c4459b3"
+        }
+      }
+    },
+    {
+      "id": "adfc0dc95b32aa9db5b11060142519a7cf09506af1b51cd16025a31300172574",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=904",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-904-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-904-2021 (LegiScan sponsor list): In abortion, further providing for legislative intent, providing for fetal heartbeat examination, further providing for medical consultation and judgment, for abortion on unborn child of 24 or more weeks gestational age and for reporting..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/dec/PA-HB-904-2021.txt",
+          "sha256": "3a75ef3b5c9511fd96ebb9e337a4ab3a264f40fa1c32104cded81d3cf3b19188"
+        }
+      }
+    },
+    {
+      "id": "06553d2e8d59082433f820e18ae19b390a2b3f72eec146fa3c59f3155fa9b37b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=H&type=B&bn=1500",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1500-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-1500-2021 (LegiScan sponsor list): In abortion, further providing for definitions, for medical consultation and judgment and for reporting..",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "70d874f774a27948cb5f2aab126fe6540435b7b0a29260444e251156d65efaaa",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2017&sind=0&body=H&type=B&bn=2050",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-2050-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-2050-2017 (LegiScan sponsor list): In abortion, further providing for definitions and for medical consultation and judgment..",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ede6b5061a6199a997c576850f99c4dfb957fdd34147350ebf7059160773c77e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=321",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-321-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-321-2019 (LegiScan sponsor list): In abortion, further providing for definitions and for medical consultation and judgment..",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

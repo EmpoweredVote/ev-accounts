@@ -205,6 +205,78 @@
           "sha256": "032df0783c441f62e22e3937532b5eaae3ac9bcbefc14ed2a92866c719e98a85"
         }
       }
+    },
+    {
+      "id": "94dc69c6618840892d720da6d0c7fbd57f86b7e4db6267bf7e0ef81143b930a0",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=5917&Year=2025&Initiative=false",
+      "date": "2026-02-28",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-5917-2025",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-02-28: yea (tally 57–36); census gate: none.",
+      "subjects": [
+        "state distribution program for abortion medications"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d93d6269d0be469ea89d52d61d3eaa784ba5e18e203c2b1f1c466c61d33a8672",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=6182&Year=2025&Initiative=false",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "instrument_id": "WA-SB-6182-2025",
+      "act": "yea",
+      "motion": "House 3rd Reading & Final Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WA House, House 3rd Reading & Final Passage, 2026-03-11: yea (tally 57–36); census gate: none.",
+      "subjects": [
+        "public grant fund for abortion care"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "342b85b399ab6ed89dfabce2acf154bf5a5751c0ca735837006b632508d54b0e",
+      "kind": "record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=2182&Year=2025&Initiative=false",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "WA-HB-2182-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of WA-HB-2182-2025 (LegiScan sponsor list): Improving access to abortion medications..",
+      "subjects": [
+        "state stockpile and distribution of abortion pills"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -132,6 +132,164 @@
         "fetched_at": "2026-11-04T14:14:55.215Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7aba3ff23f4a6b041b81bdce891317422e6fd09ddf638accd0f6009d21f5ac23",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "yea",
+      "motion": "adopt SS SCS HB 126 (Senate substitute) (108-46-1)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, adopt SS SCS HB 126 (Senate substitute) (108-46-1), 2019-05-17: yea (tally 108–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "955771247c5fd14c290e1bbeb41de06a92e3973cf39048010785e8b92cd70e3f",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1266&year=2018&code=R",
+      "date": "2018-04-03",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1266-2018",
+      "act": "yea",
+      "motion": "House: HB 1266 HBs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1266 HBs FOR THIRD READING, 2018-04-03: yea (tally 117–31); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MO-HB-1266-2018.txt",
+          "sha256": "cfcc562873b990bae65eabf99d236641e6196defdc4aff45de99d0ad2348f989"
+        }
+      }
+    },
+    {
+      "id": "ef76710a923399f27e2cfde3c8145f5f884070643c4f9529fc693fd8e47a14f5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "House: HJRs FOR THIRD READING HCS HJR 73",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO House, House: HJRs FOR THIRD READING HCS HJR 73, 2025-04-17: yea (tally 103–51); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "f6a777e97545cec1d65b0db167765026ae3cf15318f982acfc16785691a8dcda",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB1383&year=2018&code=R",
+      "date": "2018-02-26",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1383-2018",
+      "act": "yea",
+      "motion": "House: HB 1383 HBs 3rd READ - INFORMAL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HB 1383 HBs 3rd READ - INFORMAL, 2018-02-26: yea (tally 113–37); census gate: none.",
+      "subjects": [
+        "parental consent for minors"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "682ab318d84df6321a27bd702ee0ffde6d23af7ecef0881ba1c0650f1786ebde",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB1667&year=2026&code=R",
+      "date": "2026-02-05",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-1667-2026",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 1667 & 2294",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 1667 & 2294, 2026-02-05: yea (tally 103–40); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5bd363778a4a71935e69ff7706cd3ee2e63b18ef31aec8e03b85cc10eeb2c542",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB195&year=2025&code=R",
+      "date": "2025-03-27",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-195-2025",
+      "act": "yea",
+      "motion": "House: HBs FOR THIRD READING HCS HBs 195 & 1119",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HBs FOR THIRD READING HCS HBs 195 & 1119, 2025-03-27: yea (tally 109–32); census gate: none.",
+      "subjects": [
+        "born-alive care duty with civil liability"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

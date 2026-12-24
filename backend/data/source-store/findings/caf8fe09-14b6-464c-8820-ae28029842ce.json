@@ -854,6 +854,85 @@
           "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
         }
       }
+    },
+    {
+      "id": "28cfad22f049d790832608f5fe6a8e25079611c0580c313a4d29cdc319b1bf71",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1500-1599/HB1510SG.pdf",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1510-2018",
+      "act": "yea",
+      "motion": "H.B. 1510 passed as amended (third reading), YEAS AND NAYS",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, H.B. 1510 passed as amended (third reading), YEAS AND NAYS, 2018-03-06: yea (tally 35–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8def612f0a8401640d70152f5b063436b8b19f8cac26b91de618f66e95159b32",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/SB/2100-2199/SB2116SG.pdf",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2116-2019",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, Passage, 2019-02-13: yea (tally 34–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-SB-2116-2019/MS-SB-2116-2019.amended.txt",
+          "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
+        }
+      }
+    },
+    {
+      "id": "96f1700b1af45bbe36b97a293a8d6f178c4f38c1c6fbdfac4d964b7e92cb1b8d",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020-06-17",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS Senate, Passage as Amended, 2020-06-17: yea (tally 33–11); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

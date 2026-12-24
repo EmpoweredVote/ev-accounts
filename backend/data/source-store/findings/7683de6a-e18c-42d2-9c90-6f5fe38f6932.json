@@ -711,6 +711,84 @@
         "fetched_at": "2026-12-24T03:37:16.693Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6d43b06cd9836d35359ee1ed6423e936cccd8f1d5d2a8e881dfa764971a04e21",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2025/bills/house/1334/details",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1334-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HB-1334-2025 (LegiScan sponsor list): Unborn children..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/IN-HB-1334-2025/IN-HB-1334-2025.introduced.txt",
+          "sha256": "4c1200706a2de4effbf88c0727e3f613a5cc8e5c861862945cbcf7c93b35b855"
+        }
+      }
+    },
+    {
+      "id": "6ccaa7ffe23db2a9608cf3a8a8ec84aa4bb2b27648acaa9488a1420e25587584",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2024/bills/house/1379/details",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1379-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HB-1379-2024 (LegiScan sponsor list): Unborn children..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/IN-HB-1379-2024/IN-HB-1379-2024.introduced.txt",
+          "sha256": "f22a1838f06fa7036a1df2d29b496a528bfcf506f5c60e135a436a67c4716ebd"
+        }
+      }
+    },
+    {
+      "id": "8f0d00d35e288e7172423e8bf05150627c7a632b43bdc6d2c4ac5ce15924859f",
+      "kind": "record",
+      "url": "https://iga.in.gov/legislative/2023/bills/house/1595/",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1595-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HB-1595-2023 (LegiScan sponsor list): Feticide..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/IN-HB-1595-2023/IN-HB-1595-2023.introduced.txt",
+          "sha256": "2cc2c3f4d83e172630647fd248ff5c7d58b53bf4b55881ce1f8d0f0e21b01a32"
+        }
+      }
     }
   ],
   "searches": [

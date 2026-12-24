@@ -2424,6 +2424,57 @@
           "sha256": "24a7ac7f40465110106c4bb58783aad1e9055a4be4f95c77d544792b45126af2"
         }
       }
+    },
+    {
+      "id": "0c86eac105cdc2a227dd4b96c0544060df2e8d798a70a83a65461544b1a1c285",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo2150.html",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2150-2023",
+      "act": "yea",
+      "motion": "Concurrence in House amendments / final passage (23.0137.07000), emergency clause carried",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ND Senate, Concurrence in House amendments / final passage (23.0137.07000), emergency clause carried, 2023-04-19: yea (tally 42–5); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "a0bfd04c38b6b7fb13b7686546e3045f697495bd39e95ce4eec8f1632505b5d2",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/67-2021/regular/bill-overview/bo1313.html",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1313-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ND-HB-1313-2021 (Open States sponsor list): Relating to promoting the commission of an abortion; to amend and reenact sections 12.1‑17.1‑02 and 12.1‑17.1‑07 of the North Dakota Century Code, relating to murder of an unborn child and exceptions for offenses against unborn children; and to provide a penalty..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ND-HB-1313-2021/ND-HB-1313-2021.introduced.txt",
+          "sha256": "4a2482740fc35ab7682b47fec60d38aec69c06e8fce93696cec7d19dca5b0bd4"
+        }
+      }
     }
   ],
   "searches": []

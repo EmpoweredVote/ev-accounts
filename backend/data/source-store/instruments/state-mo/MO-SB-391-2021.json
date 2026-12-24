@@ -1,0 +1,38 @@
+{
+  "id": "MO-SB-391-2021",
+  "scope": "state:mo",
+  "title": "Establishes the \"Abolition of Abortion in Missouri Act\"",
+  "urls": [
+    "https://www.senate.mo.gov/21info/BTS_Web/Bill.aspx?SessionType=R&BillID=55985890",
+    "https://www.senate.mo.gov/21info/pdf-bill/SCSfromResearch/SB391.pdf"
+  ],
+  "version": "other",
+  "operative_text": "0038S.05C SENATE COMMITTEE SUBSTITUTE FOR SENATE BILL NO. 391 AN ACT To repeal section 188.017, RSMo, and to enact in lieu thereof one new section relating to abortion, with existing penalty provisions. Be it enacted by the General Assembly of the State of Missouri, as follows: Section A. Section 188.017, RSMo, is repealed and one new section enacted in lieu thereof, to be known as section 188.017, to read as follows: 188.017. 1. This section shall be known and may be cited as the \"Right to Life of the Unborn Child Act\". 2. Notwithstanding any other provision of law to the contrary, no abortion shall be performed or induced upon a woman, except in cases of medical emergency. Any person who knowingly performs or induces an abortion of an unborn child in violation of this subsection shall be guilty of a class B felony, as well as subject to suspension or revocation of his or her professional license by his or her professional licensing board. A woman upon whom an abortion is performed or induced in violation of this subsection shall not be prosecuted for a conspiracy to violate the provisions of this subsection. 3. It shall be an affirmative defense for any person alleged to have violated the provisions of subsection 2 of this section that the person performed or induced an abortion because of a medical emergency. The defendant shall have the burden of persuasion that the defense is more probably true than not. [4. The enactment of this section shall only become effective upon notification to the revisor of statutes by an 1 opinion by the attorney general of Missouri, a proclamation by the governor of Missouri, or the adoption of a concurrent resolution by the Missouri general assembly that: (1) The United States Supreme Court has overruled, in whole or in part, Roe v. Wade, 410 U.S. 113 (1973), restoring or granting to the state of Missouri the authority to regulate abortion to the extent set forth in this section, and that as a result, it is reasonably probable that this section would be upheld by the court as constitutional; (2) An amendment to the Constitution of the United States has been adopted that has the effect of restoring or granting to the state of Missouri the authority to regulate abortion to the extent set forth in this section; or (3) The United States Congress has enacted a law that has the effect of restoring or granting to the state of Missouri the authority to regulate abortion to the extent set forth in this section.] 2",
+  "sponsors": [
+    {
+      "name": "Mike Moon",
+      "politician_id": "3d0fda4e-1322-467e-bfcf-38a5c348b096",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SB-391-2021/MO-SB-391-2021.comm-sub.txt",
+      "sha256": "209cc7e58702d2414d8919fd758ba1b4d65662dd48a27b78109da5426d098ef1"
+    }
+  }
+}

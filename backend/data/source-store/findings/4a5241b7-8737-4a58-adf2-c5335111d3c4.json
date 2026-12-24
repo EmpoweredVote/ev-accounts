@@ -1977,6 +1977,81 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f094ad34084149e8a9d024f2a009980c1c0bb8d73ade93a4d78934273119926c",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0930?ys=2025RS&search=True",
+      "date": "2025-03-15",
+      "date_precision": "day",
+      "instrument_id": "MD-HB-930-2025",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2025-03-15: nay (tally 31–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11acdd602714384504e5ec12d455aece2647c76bcf3e6a43719fe08f227a9dd9",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0848?ys=2025RS&search=True",
+      "date": "2025-02-28",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-848-2025",
+      "act": "nay",
+      "motion": "On Third Reading",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, On Third Reading, 2025-02-28: nay (tally 29–15); census gate: none.",
+      "subjects": [
+        "public funding for abortion access grants"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ae431a7fd9c631c0e827837b39a05892fdf3ec86d12a780916701b787a32a70d",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0975?ys=2024RS&search=True",
+      "date": "2024-03-27",
+      "date_precision": "day",
+      "instrument_id": "MD-SB-975-2024",
+      "act": "nay",
+      "motion": "Bill is on Third Reading for Final Passage.",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MD Senate, Bill is on Third Reading for Final Passage., 2024-03-27: nay (tally 33–12); census gate: none.",
+      "subjects": [
+        "security grants for abortion-providing clinics"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": []

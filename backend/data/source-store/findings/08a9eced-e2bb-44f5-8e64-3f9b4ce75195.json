@@ -184,6 +184,31 @@
         "fetched_at": "2026-11-04T14:14:55.221Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6de0a5ce2b337939de9c6d134cf209025d13f0d258f23be508e4a3044d9be0a2",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-15",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "yea",
+      "motion": "SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO Senate, SS for SCS for HB 126 read the 3rd time and passed (final Senate passage); emergency clause then adopted 24-10, 2019-05-15: yea (tally 24–10); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

@@ -1177,6 +1177,84 @@
           "sha256": "a422635d05659b86e4e623fde6005df5a957b06cad0e4ce414e0515063d31458"
         }
       }
+    },
+    {
+      "id": "f0e679e5ed082e7eeab27678ce6bb02866290891054fc4f0435caeca112b0b4c",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1271&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1271-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1271-2025 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1271-2025.txt",
+          "sha256": "8203875eb819585a303d227a8d245097e809a31daa58a722f41e3fe33c4a3155"
+        }
+      }
+    },
+    {
+      "id": "b2bc4464587a870a94efd3e6af10dbb95b2605953afe40929058eb0564952968",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1271&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1271-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1271-2026 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-1271-2026.txt",
+          "sha256": "8203875eb819585a303d227a8d245097e809a31daa58a722f41e3fe33c4a3155"
+        }
+      }
+    },
+    {
+      "id": "2d852055746fe8e6ff6d9b49b03d7cef74358d584aab344de662dbffefae0dc9",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=841&year=2022",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-841-2022",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-841-2022 (Open States sponsor list): RELATING TO THE TERMINATION OF PREGNANCY..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/HI-SB-841-2022.txt",
+          "sha256": "72b5819d23b2f00168b1d77416003f384422a0397bd4b55b2164821fd505febe"
+        }
+      }
     }
   ],
   "searches": [

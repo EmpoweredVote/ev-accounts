@@ -622,6 +622,32 @@
         "fetched_at": "2026-12-03T23:54:45.593Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "665a9ce445e4202f989d1da9dc8f652dfd7fb79669d6db5a537a06dd826e9121",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1211&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1211-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1211-2021 (Open States sponsor list): Protect Reproductive Options Act.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-1211-2021/MN-SF-1211-2021.introduced.txt",
+          "sha256": "7ef4c609f0681a5a3a5020e8a23d60757074316f0e61b01da50249e7796f50f7"
+        }
+      }
     }
   ],
   "searches": [

@@ -624,6 +624,137 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7aba3ff23f4a6b041b81bdce891317422e6fd09ddf638accd0f6009d21f5ac23",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
+      "date": "2019-05-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-126-2019",
+      "act": "yea",
+      "motion": "adopt SS SCS HB 126 (Senate substitute) (108-46-1)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, adopt SS SCS HB 126 (Senate substitute) (108-46-1), 2019-05-17: yea (tally 108–46); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ca4961ba566c5e53f2898f50fd7686f48312b20bbf8241eb2274fddaf0a4d2b5",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-05-14",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO Senate, Senate: Third Reading, 2025-05-14: yea (tally 21–11); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "a3550141ad425aca5cb0e9441dbffb3e8b65c0e0e785996018b7ed39a2ea9e02",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB742&year=2023&code=R",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-742-2023",
+      "act": "yea",
+      "motion": "House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING, 2023-03-30: yea (tally 107–43); census gate: none.",
+      "subjects": [
+        "bar on using reproductive health data in investigations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b21585ec0f53c384850fb54d42b17e009e14fd0c48d33590132c47541d18b383",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HB339&year=2019&code=R",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MO-HB-339-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-HB-339-2019 (LegiScan sponsor list): Establishes the \"Pain Capable Unborn Child Protection Act.\".",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HB-339-2019/MO-HB-339-2019.introduced.txt",
+          "sha256": "870873212f1d2c1f8dd9f5f625a47eb7d30bc31e41387fd784250f60bc347431"
+        }
+      }
+    },
+    {
+      "id": "df52af915922366780df6aa936401da2b40a4d8bf598124ae83ff062763f370a",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/25info/BTS_Web/Bill.aspx?SessionType=R&BillID=186",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MO-SJR-33-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MO-SJR-33-2025 (LegiScan sponsor list): Establishes provisions relating to reproductive health care.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-SJR-33-2025/MO-SJR-33-2025.comm-sub.txt",
+          "sha256": "6a221959f23adac59378b17e02c58a2b728623a8842647a611fc291d70888c93"
+        }
+      }
     }
   ],
   "searches": [

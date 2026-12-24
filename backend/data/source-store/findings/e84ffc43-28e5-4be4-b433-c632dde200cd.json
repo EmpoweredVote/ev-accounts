@@ -1223,6 +1223,218 @@
           "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
         }
       }
+    },
+    {
+      "id": "9f3a7e94e49ede9c9b7ace5a0fbf89fc5bbd9e3ddcda4e1424b2262b5de2ec5a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1500-1599/HB1510SG.pdf",
+      "date": "2018-03-08",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1510-2018",
+      "act": "nay",
+      "motion": "Concurred in the Senate amendment (final vote)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Concurred in the Senate amendment (final vote), 2018-03-08: nay (tally 76–34); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "df5777529698e94cefea1b02c78174be9e5af16f2eef928ba6d937e93c1abea4",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/HB/0700-0799/HB0732PS.pdf",
+      "date": "2019-02-13",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-732-2019",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-02-13: nay (tally 81–36); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-HB-732-2019/MS-HB-732-2019.amended.txt",
+          "sha256": "45aa424957d0eaceba8eebc2f2d215675f5d17004455aee9e8aea46a9a40ab94"
+        }
+      }
+    },
+    {
+      "id": "ce26821631304830c6e6faaf97d67a37e5b0e373d6fd35664d1d59604a43ff62",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2019/pdf/SB/2100-2199/SB2116SG.pdf",
+      "date": "2019-03-11",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2116-2019",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2019-03-11: nay (tally 78–37); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MS-SB-2116-2019/MS-SB-2116-2019.amended.txt",
+          "sha256": "8d5abd46a2931f2fe9223ad0e8cfdfbe4664a2e55feee3e1fb8a3f269c917206"
+        }
+      }
+    },
+    {
+      "id": "529deb67a74a06b360cd6b2df3a7cec18d556e0dcf7b4c358e77e630a1eec703",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2020/pdf/HB/1200-1299/HB1295SG.pdf",
+      "date": "2020-03-12",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1295-2020",
+      "act": "nay",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MS House, Passage as Amended, 2020-03-12: nay (tally 79–33); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex, race, disability)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "61a3124f3cca965cee574b90165d2b1d09aaa9ffb38d40c9d462edcd2793ba37",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HC/HC0024IN.pdf",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "MS-HC-24-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MS-HC-24-2024 (Open States sponsor list): Constitution; amend to provide for the right to personal reproductive decisions..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MS-HC-24-2024.txt",
+          "sha256": "aed9aa8a86c3f69d46b39393fc33fa1856190abed34ecf892d00cc729dc11500"
+        }
+      }
+    },
+    {
+      "id": "c7ae717e0edc86d04e6addc738f8ffdc912ad8482ed8c7322bb93ecbcea6c553",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HC/HC0024IN.pdf",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MS-HC-24-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MS-HC-24-2025 (Open States sponsor list): Constitution; amend to provide for the right to personal reproductive decisions..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MS-HC-24-2025.txt",
+          "sha256": "b293498838f711ee476306b7a7c48c4415f8a7550d2ce75ae38097d5fb60a6b9"
+        }
+      }
+    },
+    {
+      "id": "044644ecb788e3aa91eb38678806cc7a357b5eab1986041113bdaf5351631332",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2026/pdf/HC/HC0026IN.pdf",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "MS-HC-26-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MS-HC-26-2026 (Open States sponsor list): Constitution; amend to provide for the right to personal reproductive rights..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MS-HC-26-2026.txt",
+          "sha256": "db0b207c78f7cb15b2e04dd13acb23fff375ad8a3f8367940240299ac87132eb"
+        }
+      }
+    },
+    {
+      "id": "ad9d11fac6de5447c0f6b7689a0ece14432d83bc702c8792fc67736ff266f23a",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HC/HC0032IN.pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MS-HC-32-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MS-HC-32-2023 (Open States sponsor list): Constitution; amend to provide for the right to personal reproductive decisions..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/os/MS-HC-32-2023.txt",
+          "sha256": "840fb3b0b92d7e49d7f557fcefeb520b06479307701911b5dbc136e182331faf"
+        }
+      }
     }
   ],
   "searches": [

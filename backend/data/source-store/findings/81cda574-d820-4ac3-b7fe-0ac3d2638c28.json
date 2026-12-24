@@ -460,6 +460,154 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7fa810c189d4430246bbe115acc2dab13425c99f991567ffa52ac99866c4b717",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB3017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3017-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3017-2017 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3017-2017/OR-HB-3017-2017.introduced.txt",
+          "sha256": "9b889ac62b53ebb34a7772ecca8744bf4025bcead90dfdd6f8f34d06802377a7"
+        }
+      }
+    },
+    {
+      "id": "ae63fc67c2afbf10ba1b6f51f877df54cfb66a705f6fe275287917db666a5b44",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB3053",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3053-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3053-2019 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3053-2019/OR-HB-3053-2019.introduced.txt",
+          "sha256": "dc4a0d10de75f60087e531fd45366f5646f5b0c7670d6e0fb373070e45bfb6b7"
+        }
+      }
+    },
+    {
+      "id": "eb56431398c5989497e2e12d032e5d844ddc92e417a87525d0bf1630bd503a06",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3248",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3248-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3248-2025 (Open States sponsor list): Relating to abortion restrictions; prescribing an effective date..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-3248-2025/OR-HB-3248-2025.introduced.txt",
+          "sha256": "cf8df919ad798cdfc4f7a14eaf02795a9c04b09a3a190bd49174c8d478908189"
+        }
+      }
+    },
+    {
+      "id": "5f2f1a8aca01a234460232d0a45fdaed01de0028820e23859ad8ecc4f1ff4ca3",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020R1/Measures/Overview/HB4048",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4048-2020",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-4048-2020 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OR-HB-4048-2020/OR-HB-4048-2020.introduced.txt",
+          "sha256": "b67722861867c63c451f7eadb698463b6f3476ca66aca1eb4101e54e25bc308c"
+        }
+      }
+    },
+    {
+      "id": "effedbb9feb2eacabdb24d26bfb3a80043524100beb05c0f36050b5693d9ff4f",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB3423",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-3423-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OR-HB-3423-2019 (Open States sponsor list): Relating to abortion..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c2434babb246f2f051aac7f3ec9e0e2815c685b0c96332c96f05cbde29922b71",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4087",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "OR-HB-4087-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OR-HB-4087-2026 (Open States sponsor list): Relating to infants born alive..",
+      "subjects": [
+        "born-alive care duty"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

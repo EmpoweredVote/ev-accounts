@@ -766,6 +766,81 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "49fbd54269e4d93da40d64c1327775f7ff277ed0c45bd1d4d7464c445e5075dd",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021-02-22",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "nay",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2021-02-22: nay (tally 55–13); census gate: none.",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "bbb1f675fca5ad43c2ac3b22fb4e177d35f34b30eb2c1eaa564ff32a23a8273d",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23247",
+      "date": "2022-02-23",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1318-2022",
+      "act": "nay",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Do Pass Amended, 2022-02-23: nay (tally 62–8); census gate: none.",
+      "subjects": [
+        "telemedicine ban for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "064687b187386e23e310d331add2b2c934307e7afa3166644d35d23a90ab4ebc",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/25022",
+      "date": "2024-02-12",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6008-2024",
+      "act": "nay",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2024-02-12: nay (tally 63–7); census gate: none.",
+      "subjects": [
+        "resolution opposing constitutional right to abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

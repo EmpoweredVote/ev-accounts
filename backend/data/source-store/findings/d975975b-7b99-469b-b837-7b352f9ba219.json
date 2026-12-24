@@ -285,6 +285,53 @@
           "sha256": "6a77618e4fd962ae7a0c0ea902fc68f198008225d2f998b63fef88b8be299f8a"
         }
       }
+    },
+    {
+      "id": "61909ad4879cba9ae977bd94def51ca6c1b62056eaa234b198f977ba15fef9bf",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO House, BILL, 2026-04-27: yea (tally 41–22); census gate: none.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "85fdff39f784e2272d316b8b47c72b7b423ea298d648711bcf28051e8f6dee1e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/HB26-1335",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "CO-HB-1335-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of CO-HB-1335-2026 (Open States sponsor list): Abortion Medication Access on College Campuses.",
+      "subjects": [
+        "campus access to abortion medication"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

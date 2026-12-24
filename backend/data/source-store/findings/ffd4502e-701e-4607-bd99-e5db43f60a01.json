@@ -236,6 +236,32 @@
           "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
         }
       }
+    },
+    {
+      "id": "8ff7beece4d3a11fa2538ae06b87bc14f583f9e14d64d89e19a4acd7edb25d61",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb759.html",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "KY-HB-759-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of KY-HB-759-2025 (LegiScan sponsor list): AN ACT relating to abortion..",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/KY-HB-759-2025/KY-HB-759-2025.introduced.txt",
+          "sha256": "12efe6d796d3b2a49349d3948d53dbf23597aca25b4196df86664ee5449cbb41"
+        }
+      }
     }
   ],
   "searches": [

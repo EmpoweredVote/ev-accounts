@@ -1734,6 +1734,107 @@
           "sha256": "1ba4926504f8e325f64b36e07311dbc5232a8bb332e3e3c3e0f67e68cb64ef1d"
         }
       }
+    },
+    {
+      "id": "cc88286c5d30012ab39214ddd111e9287c239fc230536b6d249f3858097a61b4",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-23",
+      "date": "2019-04-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-23-2019",
+      "act": "nay",
+      "motion": "Senate concurred in House amendments (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH Senate, Senate concurred in House amendments (final), 2019-04-10: nay (tally 18–13); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7ee92f58ae9a203fca640f7ab1e7027d15815c54addd6bfec2f1bd7be3df4ef4",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-260",
+      "date": "2020-03-04",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-260-2019",
+      "act": "nay",
+      "motion": "Senate Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH Senate, Senate Pass, 2020-03-04: nay (tally 20–9); census gate: none.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "112ec6b3a79966f09b156acf3d0d3f86d27d9acb88423d3cec422649f59b4931",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA133-SB-27",
+      "date": "2019-03-27",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-27-2019",
+      "act": "nay",
+      "motion": "Senate Pass",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "OH Senate, Senate Pass, 2019-03-27: nay (tally 24–7); census gate: none.",
+      "subjects": [
+        "fetal remains disposition rule"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ddf0ef87dafcb7e03632c038836328282445d6fdaa08289c90ef1de0eec5a272",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SJR-7",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "OH-SJR-7-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of OH-SJR-7-2021 (Open States sponsor list): CA: Guarantee reproductive freedom.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/OH-SJR-7-2021/OH-SJR-7-2021.introduced.txt",
+          "sha256": "3dbef43fb12a8e41d3781d27ada8322aa374e1d44bfbf3d72cbfb66ba430951a"
+        }
+      }
     }
   ],
   "searches": [

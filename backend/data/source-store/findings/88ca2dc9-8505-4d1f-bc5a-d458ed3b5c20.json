@@ -655,6 +655,72 @@
           "sha256": "434570aa94f7fb4d7e02fb7fccf3c30d50b56ca728f903d59e9c2d7b0fcb4555"
         }
       }
+    },
+    {
+      "id": "34d94e2b59e647d1ed75a771aad1f35301dc91b3e04c758deb6af9dbeb7436df",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=14&year=2024",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-14-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-14-2024 (Open States sponsor list): URGING THE MEMBERS OF HAWAII'S CONGRESSIONAL DELEGATION TO MONITOR THE ALLIANCE FOR HIPPOCRATIC MEDICINE V. U.S. FOOD AND DRUG ADMINISTRATION AND TAKE ACTION TO LIMIT THE CASE FROM FURTHER RESTRICTING ACCESS TO SAFE ABORTION OPTIONS..",
+      "subjects": [
+        "resolution urging protection of abortion pill access"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f7c308b56ccca06b2d7e80e02784368aab07e21b8191e47994f678d5d019b670",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=7&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SCR-7-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SCR-7-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1c7a2c71640c951ed3329cd7cfdc42ed43737439675748c7f63412e806a089c3",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=7&year=2026",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "HI-SR-7-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SR-7-2026 (Open States sponsor list): AFFIRMING AND SUPPORTING THE REQUIREMENT THAT HOSPITALS PROVIDE LIFE-SAVING EMERGENCY CARE TO PREGNANT PEOPLE, INCLUDING REPRODUCTIVE AND ABORTION SERVICES, WHEN SUCH CARE IS MEDICALLY NECESSARY TO STABILIZE A PATIENT UNDER THE EMERGENCY MEDICAL TREATMENT AND ACTIVE LABOR ACT..",
+      "subjects": [
+        "resolution: emergency abortion care under EMTALA"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

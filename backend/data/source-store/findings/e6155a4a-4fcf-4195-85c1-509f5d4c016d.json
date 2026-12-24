@@ -712,6 +712,217 @@
           "sha256": "9c6e16dee5a7bad0418f3cd062acaa367b4dd8b3024c3a4f9c629868d3bbb2a9"
         }
       }
+    },
+    {
+      "id": "feabfc36ff2469116e3a4dede281df0a088636c57d40acba72a1e60746f975bd",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=682&snum=132",
+      "date": "2025-06-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-682-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-10: nay (tally 77–67); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ME-LD-682-2025/ME-LD-682-2025.amended.txt",
+          "sha256": "dbb5835e47d654e17824e7bb793a61fdfcce7dbb7ebd76a23705ab40f995c98f"
+        }
+      }
+    },
+    {
+      "id": "502dd7124052a417152f5ebdb74d06dbf3136b83ab7b39fa334ee6f3ee7b6f0f",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1007&snum=132",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1007-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-09: nay (tally 77–67); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "informed consent for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c965dd7dfae4b62249d486ae4ff6ba3038ec7bef0c3a9702c79a30d15d4969bd",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1154&snum=132",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1154-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-09: nay (tally 76–68); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "informed consent: perinatal hospice information"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1fcc38efc37943c242d89981f91f62bacfec0da69f1aef02364c679e0ab37153",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=538&snum=132",
+      "date": "2025-05-20",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-538-2025",
+      "act": "nay",
+      "motion": "ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, ACC MAJ OTP AS AMENDED REP, 2025-05-20: nay (tally 75–71); census gate: none.",
+      "subjects": [
+        "prescriber privacy for medication abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f69b862c23115b2479c6abe70a774e51347439a4dafd74a944dd77d0f4db52af",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=825&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-825-2021",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: nay (tally 80–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "options and alternatives counselling before abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "496b2c87d7203db5b4cbc7ecc4046df487358eaa0ea5d02ad493e7a29993abe0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=851&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-851-2021",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: nay (tally 80–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "abortion pill reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ab629280d952d37975ead706efdb3526a3a63288571781fddc587d1c15e15155",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=886&snum=132",
+      "date": "2025-06-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-886-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2025-06-09: nay (tally 78–67); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "medication abortion in-person dispensing"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2ef4015c50df5f101f0d7ec758de1cc4574d74149138622b6b6a17e72af94bf0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=915&snum=130",
+      "date": "2021-06-16",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-915-2021",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2021-06-16: nay (tally 77–66); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "public funding ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

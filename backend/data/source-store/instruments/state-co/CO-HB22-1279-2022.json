@@ -5,7 +5,8 @@
   "urls": [
     "https://leg.colorado.gov/bills/hb22-1279",
     "https://leg.colorado.gov/bill_files/97693/download",
-    "https://leg.colorado.gov/laws/session-laws/HB22-1279/67/download"
+    "https://leg.colorado.gov/laws/session-laws/HB22-1279/67/download",
+    "https://content.leg.colorado.gov/sites/default/files/documents/2022A/bills/2022a_1279_eng.pdf"
   ],
   "version": "enrolled",
   "operative_text": "Sec. 1(2) legislative declaration: the general assembly affirms the fundamental right of individual Coloradans to make their own reproductive health-care decisions.\n25-6-402(1) abortion defined: \"ABORTION\" MEANS ANY MEDICAL PROCEDURE, INSTRUMENT, AGENT, OR DRUG USED TO TERMINATE THE PREGNANCY OF AN INDIVIDUAL KNOWN OR REASONABLY BELIEVED TO BE PREGNANT WITH AN INTENTION OTHER THAN TO INCREASE THE PROBABILITY OF A LIVE BIRTH.\n25-6-402(4) reproductive health care defined: \"REPRODUCTIVE HEALTH CARE\" MEANS HEALTH CARE AND OTHER MEDICAL SERVICES RELATED TO THE REPRODUCTIVE PROCESSES, FUNCTIONS, AND SYSTEMS AT ALL STAGES OF LIFE.\n25-6-403(1) right: EVERY INDIVIDUAL HAS A FUNDAMENTAL RIGHT TO MAKE DECISIONS ABOUT THE INDIVIDUAL'S REPRODUCTIVE HEALTH CARE, INCLUDING THE FUNDAMENTAL RIGHT TO USE OR REFUSE CONTRACEPTION.\n25-6-403(2) right to abortion: A PREGNANT INDIVIDUAL HAS A FUNDAMENTAL RIGHT TO CONTINUE A PREGNANCY AND GIVE BIRTH OR TO HAVE AN ABORTION AND TO MAKE DECISIONS ABOUT HOW TO EXERCISE THAT RIGHT.\n25-6-403(3) fetal rights: A FERTILIZED EGG, EMBRYO, OR FETUS DOES NOT HAVE INDEPENDENT OR DERIVATIVE RIGHTS UNDER THE LAWS OF THIS STATE.\n25-6-404 public entity limits: A PUBLIC ENTITY SHALL NOT: (a) DENY, RESTRICT, INTERFERE WITH, OR DISCRIMINATE AGAINST AN INDIVIDUAL'S FUNDAMENTAL RIGHT\n25-6-405 application and construction: NOTHING IN THIS PART 4 MAY BE CONSTRUED TO AUTHORIZE A PUBLIC ENTITY TO BURDEN AN INDIVIDUAL'S FUNDAMENTAL RIGHTS RELATING TO REPRODUCTIVE HEALTH CARE.\n25-6-406 severability: IF ANY PROVISION OF THIS PART 4 OR THE APPLICATION THEREOF TO ANY PERSON OR CIRCUMSTANCE IS HELD INVALID\nSec. 3 safety clause: this act is necessary for the immediate preservation of the public peace, health, or s ety.",
@@ -29,6 +30,23 @@
       "name": "Act header co-sponsors: Amabile, Bacon, Benavidez, Bernett, Bird, Boesenecker, Caraveo, Cutter, Daugherty, Duran, Exum, Garnett, Gonzales-Gutierrez, Gray, Herod, Hooton, Jodeh, Kennedy, Kipp, Lindsay, Lontine, McCluskie, McCormick, McLachlan, Michaelson Jenet, Mullica, Ortiz, Ricks, Roberts, Sirota, Snyder, Sullivan, Tipper, Titone, Valdez A., Weissman, Woodrow, Young, Valdez D.; Senators Bridges, Buckner, Coleman, Danielson, Fenberg, Fields, Ginal, Hansen, Hinrichsen, Jaquez Lewis, Kolker, Lee, Pettersen, Rodriguez, Story, Winter, Zenzinger, Donovan, Moreno",
       "role": "co",
       "version": "signed act"
+    },
+    {
+      "name": "Meg Froelich",
+      "politician_id": "5dc20430-557a-44a1-8bf2-661e3378bdcf",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Daneya Esgar",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Julie Gonzales",
+      "politician_id": "e76a8f3b-27c3-4ee4-8f92-b3e5436ff3f6",
+      "role": "prime",
+      "version": "Open States sponsor list"
     }
   ],
   "single_subject": [
@@ -49,8 +67,8 @@
       "kind": "roll-call",
       "yes": 40,
       "no": 24,
-      "body_size": 65,
-      "note": "names from: page text (vote page via curl); surnames only as printed; linked voters from dataset roll call 90218729 (https://leg.colorado.gov/content/hb22-1279vote6b14cc) by the Stage 5 ID maps",
+      "absent": 1,
+      "note": "Open States bulk data, roll call 90218729",
       "members": [
         {
           "name": "Judy Amabile",
@@ -73,13 +91,33 @@
           "vote": "yea"
         },
         {
-          "name": "Andrew Boesenecker",
+          "name": "Tracey Bernett",
+          "vote": "yea"
+        },
+        {
+          "name": "Shannon Bird",
+          "vote": "yea"
+        },
+        {
+          "name": "Rod Bockenfeld",
+          "vote": "nay"
+        },
+        {
+          "name": "Andy Boesenecker",
           "politician_id": "fe0959d1-42cb-49cf-b1aa-ac9bc690a242",
           "vote": "yea"
         },
         {
           "name": "Mary Bradfield",
           "politician_id": "a6528ae0-54fa-4d1c-af06-bc8b68300d2d",
+          "vote": "nay"
+        },
+        {
+          "name": "Yadira Caraveo",
+          "vote": "yea"
+        },
+        {
+          "name": "Terri Carver",
           "vote": "nay"
         },
         {
@@ -103,7 +141,11 @@
           "vote": "yea"
         },
         {
-          "name": "Tony Exum",
+          "name": "Daneya Esgar",
+          "vote": "yea"
+        },
+        {
+          "name": "Tony Exum, Sr.",
           "politician_id": "92fbd4c0-34a6-4561-8916-fb56f5096ad0",
           "vote": "yea"
         },
@@ -113,9 +155,41 @@
           "vote": "yea"
         },
         {
+          "name": "Tim Geitner",
+          "vote": "nay"
+        },
+        {
+          "name": "Serena Gonzales-Gutierrez",
+          "vote": "yea"
+        },
+        {
+          "name": "Matt Gray",
+          "vote": "yea"
+        },
+        {
+          "name": "Ron Hanks",
+          "vote": "nay"
+        },
+        {
+          "name": "Leslie Herod",
+          "vote": "yea"
+        },
+        {
+          "name": "Richard Holtorf",
+          "vote": "nay"
+        },
+        {
+          "name": "Edie Hooton",
+          "vote": "yea"
+        },
+        {
           "name": "Iman Jodeh",
           "politician_id": "11efc6cc-462d-4c40-b511-863fbfbf55e7",
           "vote": "absent"
+        },
+        {
+          "name": "Chris Kennedy",
+          "vote": "yea"
         },
         {
           "name": "Cathy Kipp",
@@ -123,13 +197,37 @@
           "vote": "yea"
         },
         {
+          "name": "Colin Larson",
+          "vote": "nay"
+        },
+        {
           "name": "Mandy Lindsay",
           "politician_id": "dc70d9b7-b5ac-46fc-be23-c88c6aaaf040",
           "vote": "yea"
         },
         {
+          "name": "Susan Lontine",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Lynch",
+          "vote": "nay"
+        },
+        {
           "name": "Karen McCormick",
           "politician_id": "fdc82b87-9965-423a-9f4a-4c6d211336ad",
+          "vote": "yea"
+        },
+        {
+          "name": "Hugh McKean",
+          "vote": "nay"
+        },
+        {
+          "name": "Barbara McLachlan",
+          "vote": "yea"
+        },
+        {
+          "name": "Dafna Michaelson Jenet",
           "vote": "yea"
         },
         {
@@ -138,8 +236,24 @@
           "vote": "yea"
         },
         {
+          "name": "Patrick Neville",
+          "vote": "nay"
+        },
+        {
+          "name": "David Ortiz",
+          "vote": "yea"
+        },
+        {
           "name": "Rod Pelton",
           "politician_id": "543138e3-02f3-4926-bdf6-0cd126f63c2b",
+          "vote": "nay"
+        },
+        {
+          "name": "Andres Pico",
+          "vote": "nay"
+        },
+        {
+          "name": "Kim Ransom",
           "vote": "nay"
         },
         {
@@ -151,6 +265,10 @@
           "name": "Dylan Roberts",
           "politician_id": "e703958a-9cdb-4eba-92b4-ee63267cf17a",
           "vote": "yea"
+        },
+        {
+          "name": "Shane Sandridge",
+          "vote": "nay"
         },
         {
           "name": "Emily Sirota",
@@ -173,6 +291,10 @@
           "vote": "yea"
         },
         {
+          "name": "Kerry Tipper",
+          "vote": "yea"
+        },
+        {
           "name": "Brianna Titone",
           "politician_id": "5907beec-b298-40ac-8223-866780689feb",
           "vote": "yea"
@@ -183,9 +305,29 @@
           "vote": "yea"
         },
         {
+          "name": "Donald Valdez",
+          "vote": "yea"
+        },
+        {
+          "name": "Tonya Van Beber",
+          "vote": "nay"
+        },
+        {
+          "name": "Kevin Van Winkle",
+          "vote": "nay"
+        },
+        {
           "name": "Mike Weissman",
           "politician_id": "1b91349f-6a61-406e-ba75-27eedc9eb851",
           "vote": "yea"
+        },
+        {
+          "name": "Perry Will",
+          "vote": "nay"
+        },
+        {
+          "name": "Dave Williams",
+          "vote": "nay"
         },
         {
           "name": "Steven Woodrow",
@@ -196,6 +338,14 @@
           "name": "Dan Woog",
           "politician_id": "96c797fd-2601-43d2-9b1a-18510da6e219",
           "vote": "nay"
+        },
+        {
+          "name": "Mary Young",
+          "vote": "yea"
+        },
+        {
+          "name": "Alec Garnett",
+          "vote": "yea"
         },
         {
           "name": "Stephanie Luck",
@@ -221,12 +371,16 @@
       "kind": "roll-call",
       "yes": 20,
       "no": 15,
-      "body_size": 35,
-      "note": "names from: page text (vote page via curl); surnames only as printed; linked voters from dataset roll call 90218735 (https://leg.colorado.gov/content/hb22-1279vote663d7d) by the Stage 5 ID maps",
+      "absent": 0,
+      "note": "Open States bulk data, roll call 90218735",
       "members": [
         {
           "name": "Jeff Bridges",
           "politician_id": "cb0906d5-b6d5-495c-9af0-335a8ad72920",
+          "vote": "yea"
+        },
+        {
+          "name": "Janet Buckner",
           "vote": "yea"
         },
         {
@@ -235,8 +389,32 @@
           "vote": "yea"
         },
         {
+          "name": "John Cooke",
+          "vote": "nay"
+        },
+        {
+          "name": "Don Coram",
+          "vote": "nay"
+        },
+        {
           "name": "Jessie Danielson",
           "politician_id": "b71acb35-2426-41c2-9d22-f224d752cf6e",
+          "vote": "yea"
+        },
+        {
+          "name": "Kerry Donovan",
+          "vote": "yea"
+        },
+        {
+          "name": "Rhonda Fields",
+          "vote": "yea"
+        },
+        {
+          "name": "Bob Gardner",
+          "vote": "nay"
+        },
+        {
+          "name": "Joann Ginal",
           "vote": "yea"
         },
         {
@@ -245,8 +423,24 @@
           "vote": "yea"
         },
         {
+          "name": "Chris Hansen",
+          "vote": "yea"
+        },
+        {
           "name": "Nick Hinrichsen",
           "politician_id": "d360fe6c-9512-4d2f-9d44-4dd9f15c5ac0",
+          "vote": "yea"
+        },
+        {
+          "name": "Dennis Hisey",
+          "vote": "nay"
+        },
+        {
+          "name": "Chris Holbert",
+          "vote": "nay"
+        },
+        {
+          "name": "Sonya Jaquez Lewis",
           "vote": "yea"
         },
         {
@@ -260,8 +454,33 @@
           "vote": "yea"
         },
         {
+          "name": "Pete Lee",
+          "vote": "yea"
+        },
+        {
           "name": "Larry Liston",
           "politician_id": "ca912826-ca11-4023-9450-e50e5e9b293f",
+          "vote": "nay"
+        },
+        {
+          "name": "Paul Lundeen",
+          "vote": "nay"
+        },
+        {
+          "name": "Dominick Moreno",
+          "vote": "yea"
+        },
+        {
+          "name": "Brittany Pettersen",
+          "politician_id": "3142051c-9ded-4883-95fc-4af1de6e6eec",
+          "vote": "yea"
+        },
+        {
+          "name": "Kevin Priola",
+          "vote": "nay"
+        },
+        {
+          "name": "Bob Rankin",
           "vote": "nay"
         },
         {
@@ -270,21 +489,50 @@
           "vote": "yea"
         },
         {
+          "name": "Ray Scott",
+          "politician_id": "b539ec45-dbec-45fe-98b3-5599d48df8e4",
+          "vote": "nay"
+        },
+        {
           "name": "Cleave Simpson",
           "politician_id": "796e99ba-29f5-4f30-9e0e-a36b6f05e78a",
+          "vote": "nay"
+        },
+        {
+          "name": "Jim Smallwood",
+          "vote": "nay"
+        },
+        {
+          "name": "Jerry Sonnenberg",
           "vote": "nay"
         },
         {
           "name": "Tammy Story",
           "politician_id": "2ea31dcf-55f2-4a7c-a257-8a2674e0dcf5",
           "vote": "yea"
+        },
+        {
+          "name": "Faith Winter",
+          "vote": "yea"
+        },
+        {
+          "name": "Rob Woodward",
+          "vote": "nay"
+        },
+        {
+          "name": "Rachel Zenzinger",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Fenberg",
+          "vote": "yea"
         }
       ]
     }
   ],
   "provenance": {
-    "fetched_by": "collector-F.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
   }
 }

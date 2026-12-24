@@ -1,0 +1,34 @@
+{
+  "id": "UT-HB-65-2020",
+  "scope": "state:ut",
+  "title": "Abortion Amendments",
+  "urls": [
+    "https://le.utah.gov/~2020/bills/static/HB0065.html",
+    "https://le.utah.gov/~2020/bills/hbillint/HB0065.pdf"
+  ],
+  "version": "other",
+  "operative_text": "the pregnancy is the result of rape or incest [reported to law enforcement agencies, [...] verifies that the incident described in Subsection (3)(b)(iii)(A) has been reported to law enforcement;",
+  "sponsors": [
+    {
+      "name": "Jen Dailey-Provost",
+      "politician_id": "633a3500-8458-4719-bd0e-38c161321707",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
+  }
+}

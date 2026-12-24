@@ -1351,6 +1351,379 @@
           "sha256": "cde505bf7906f185e04a030553828f69dc8642996d93e2e9340ff63d072a562f"
         }
       }
+    },
+    {
+      "id": "e6292cd2f1b8d91327ba639a87f2eb4e6a0f016af80debc4f583f11745ea508b",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4949",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4949-2023",
+      "act": "yea",
+      "motion": "Passed (immediate passage; amendments defeated, incl. Sen. Albert amendment)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Passed (immediate passage; amendments defeated, incl. Sen. Albert amendment), 2023-11-07: yea (tally 20–17); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9720fc0936a5ff09697b4191871c6a35e9de0d2bb19bfe8f63fba3f9af1726c7",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0593",
+      "date": "2023-10-26",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-593-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading: Passed Roll Call # 595",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 595, 2023-10-26: yea (tally 20–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-SB-593-2023/MI-SB-593-2023.introduced.txt",
+          "sha256": "f3248bdb3bccb21a095a75efe7171409b75dd56b0239063d96c087e9e36887d3"
+        }
+      }
+    },
+    {
+      "id": "20ad4ef1ce95d0939f20d71cef87e8e4275f47629cab378e61a5aaebc0a92537",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-HB-4955",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4955-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading: Passed Roll Call # 667",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 667, 2023-11-07: yea (tally 20–17); census gate: none.",
+      "subjects": [
+        "conforming amendments after abortion ban repeal"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f4a3e302b4cff266052842880f8ecf189e20b95625552355c36b1b9ec399a618",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-SB-1198",
+      "date": "2018-12-13",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1198-2017",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 841",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 841, 2018-12-13: nay (tally 62–47); census gate: none.",
+      "subjects": [
+        "medication abortion in-person examination"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "329e0a2c3f9dd9d97039ab9dec6efce3939cff129465c8c06c46b3ae7bb3b836",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "yea",
+      "motion": "Concurred in House substitute (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Concurred in House substitute (final), 2023-11-07: yea (tally 20–17); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8eefcdb163f634b47956050b1312d101a335c0bbfde412130810048f988fc59a",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023-11-07",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading: Roll Call: Roll Call # 658",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Roll Call: Roll Call # 658, 2023-11-07: yea (tally 20–17); census gate: none.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "fc8a0fa8d3cac123add194fb12c26010a213cec918160a92bc90d19b2892d46d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0564",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-564-2016",
+      "act": "nay",
+      "motion": "House Third Reading: Passed Roll Call # 688",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 688, 2016-12-14: nay (tally 69–37); census gate: none.",
+      "subjects": [
+        "ban on sale of fetal tissue from abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b2ec9410260a4e8012542fcff82ecdab21f0db40cb4859c26c0add0f1bd790ae",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0565",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-565-2016",
+      "act": "nay",
+      "motion": "House Third Reading: Passed Roll Call # 689",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI House, House Third Reading: Passed Roll Call # 689, 2016-12-14: nay (tally 68–39); census gate: none.",
+      "subjects": [
+        "sentencing guidelines for fetal tissue sale crime"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "3403c2817fddd65ab107c87636573d40a2dc6378ff5ef62989b086151680ba2a",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0093",
+      "date": "2023-03-08",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-93-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading: Passed Roll Call # 42",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 42, 2023-03-08: yea (tally 20–18); census gate: none.",
+      "subjects": [
+        "repeal of ban on selling abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "1e00b162c64ee55dda561437deb40abfe3314530b67381bb0a649debe95d9dfa",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0593",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-593-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-593-2023 (LegiScan sponsor list): Health: abortion; reproductive health act; create. Creates new act & repeals (See bill)..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-SB-593-2023/MI-SB-593-2023.introduced.txt",
+          "sha256": "f3248bdb3bccb21a095a75efe7171409b75dd56b0239063d96c087e9e36887d3"
+        }
+      }
+    },
+    {
+      "id": "572845147de2feed300be2340cda1bd759180fea126d21de1b44d123c7583f98",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-SB-0622",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-622-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-622-2019 (LegiScan sponsor list): Health: abortion; reproductive health act; create. Creates new act..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-SB-622-2019/MI-SB-622-2019.introduced.txt",
+          "sha256": "850d0000909643103c5ecbf2410816f27f74fb19546bbf5fea8536aa37272bcc"
+        }
+      }
+    },
+    {
+      "id": "9565a403a49c9ffef8ebfd9915fffaf3b2701195e8d1bc5fcb1e14e3e780161c",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-SB-0732",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-732-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-732-2021 (LegiScan sponsor list): Health: abortion; reproductive health act; create. Creates new act..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-SB-732-2021/MI-SB-732-2021.introduced.txt",
+          "sha256": "0de4e786bd603e2e3b2e58d2e165afea5a17aab09c47539347a767a0ab7fb20a"
+        }
+      }
+    },
+    {
+      "id": "9010770ab1d56a2fbab04c5c30fd9ec34c25ae727a0971e5ef2d727666400070",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0474",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-474-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-SB-474-2023 (LegiScan sponsor list): SB 474 (2023) — Public health code amendments removing abortion-specific rules and repealing waiting period and other sections; companion to HB 4949.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "11b36ff5147cba5fe2c31e36beebaebd2941d2ca463bc7116271771458a35fd1",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0477",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-477-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-SB-477-2023 (LegiScan sponsor list): Higher education: other; prohibition on offering referrals for abortion services in pregnant and parenting student services offices; eliminate. Amends sec. 5 of 2004 PA 500 (MCL 390.1595). TIE BAR WITH: HB 4949'23.",
+      "subjects": [
+        "repeal of abortion referral ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "9c35a949bc3ba2e10e56f3817f0724ced96ae92d2786f2dff946be466bb97ca6",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0093",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-93-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-SB-93-2023 (LegiScan sponsor list): Health: abortion; penalties for the sale of drugs or medicine to procure a miscarriage; modify. Repeals sec. 15 of 1931 PA 328 (MCL 750.15)..",
+      "subjects": [
+        "repeal of ban on selling abortion drugs"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

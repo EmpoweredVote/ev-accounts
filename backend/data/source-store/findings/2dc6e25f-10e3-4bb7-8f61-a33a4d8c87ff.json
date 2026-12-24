@@ -55,6 +55,28 @@
           "sha256": "9c6e16dee5a7bad0418f3cd062acaa367b4dd8b3024c3a4f9c629868d3bbb2a9"
         }
       }
+    },
+    {
+      "id": "d9f94adba3ca9fcfd0bd81ce3cd60697a12ae99ba4fb57ae82c4dd7bc5d6c851",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=820&snum=129",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-820-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-820-2019 (Open States sponsor list): An Act To Prevent Discrimination In Public And Private Insurance Coverage For Pregnant Women In Maine.",
+      "subjects": [
+        "public funding and insurance coverage for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

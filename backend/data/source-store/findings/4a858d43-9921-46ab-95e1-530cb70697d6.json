@@ -63,6 +63,150 @@
         "fetched_at": "2026-11-17T22:56:39.917Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "898289dbf3ffbc2bab892a40682be0aa58b6c49e572f387a9564624560e397d2",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22149",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1110-2021",
+      "act": "yea",
+      "motion": "Do Pass",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass, 2021-03-03: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "reason-based ban (Down syndrome)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "2c5b7ab6516d1558855c9e6409a316532dd048e06d23733f774ded170e88553f",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2021-03-03: yea (tally 34–1); census gate: near-unanimous.",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f4423198e30720a4d0092c77dfcf8693cf458abc3d1785785a088936aa9605dc",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/23247",
+      "date": "2022-03-02",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1318-2022",
+      "act": "yea",
+      "motion": "Do Pass Amended",
+      "gate_by_topic": {
+        "abortion": "near-unanimous"
+      },
+      "note": "SD Senate, Do Pass Amended, 2022-03-02: yea (tally 32–2); census gate: near-unanimous.",
+      "subjects": [
+        "telemedicine ban for medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0816df7705c74e24ab27810469e29f28251cf2adb0498c390e1a92914f19d541",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=110&Session=2018",
+      "date": "2018-02-06",
+      "date_precision": "day",
+      "instrument_id": "SD-SB-110-2018",
+      "act": "yea",
+      "motion": "Do Pass Amended - 2018",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "SD Senate, Do Pass Amended - 2018, 2018-02-06: yea (tally 26–8); census gate: none.",
+      "subjects": [
+        "mandatory pre-abortion counselling content"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "5b63dd6d0dac14faa2a480c65400cbe758be54c5f9dda0ceb74658a2054de329",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/21932",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1130-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HB-1130-2021 (Open States sponsor list): establish requirements for the presentation of a written statement regarding the discontinuance of a drug-induced abortion..",
+      "subjects": [
+        "medication abortion reversal information requirement"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d7fdaaf13d07a08ed51a812cd77a44b4e2becd1ee2e9befa32f6276b25c0c70a",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=110&Session=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-110-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SB-110-2018 (Open States sponsor list): establish certain findings pertaining to pre-abortion counseling practices by abortion providers in South Dakota and to amend provisions regarding mandatory third-party pre-abortion counseling..",
+      "subjects": [
+        "mandatory pre-abortion counselling content"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

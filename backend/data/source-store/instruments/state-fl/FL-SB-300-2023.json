@@ -4,7 +4,8 @@
   "title": "SB 300 (2023), \"Heartbeat Protection Act\" (pregnancy and parenting support), Ch. 2023-21 (2023 Regular) — 6-week gestational limit with rape/incest/trafficking exception; pregnancy and parenting support program; telehealth/in-person abortion pill rules; state-funds travel ban; $30M appropriations",
   "urls": [
     "https://www.flsenate.gov/Session/Bill/2023/300",
-    "https://www.flsenate.gov/Session/Bill/2023/300/BillText/er/PDF"
+    "https://www.flsenate.gov/Session/Bill/2023/300/BillText/er/PDF",
+    "https://www.flsenate.gov/Session/Bill/2023/300/BillText/er/HTML"
   ],
   "version": "enrolled",
   "operative_text": "Sec 1: short title: This act may be cited as the “Heartbeat Protection Act.”\nSec 2: state funds may not pay for out-of-state abortion travel (s. 286.31): Any person, governmental entity, or educational institution may not expend state funds as defined in s. 215.31 in any manner for a person to travel to another state to receive services that are intended to support an abortion as defined in s. 390.011, unless:\nSec 3: pregnancy and parenting support program (s. 381.96): The department shall contract with the network for the management and delivery of pregnancy and parenting support services and wellness services to eligible clients.\nSec 4: limit (s. 390.0111(1)): A physician may not knowingly perform or induce a termination of pregnancy if the physician determines the gestational age of the fetus is more than 6 weeks unless one of the following conditions is met:\nSec 4(1)(a): Two physicians certify in writing that, in reasonable medical judgment, the termination of the pregnancy is necessary to save the pregnant woman’s life or avert a serious risk of substantial and irreversible physical impairment of a major bodily function of the pregnant woman other than a psychological condition.\nSec 4(1)(b): The physician certifies in writing that, in reasonable medical judgment, there is a medical necessity for legitimate emergency medical procedures for termination of the pregnancy to save the pregnant woman’s life or avert a serious risk of imminent substantial and irreversible physical impairment of a major bodily function of the pregnant woman other than a psychological condition, and another physician is not available for consultation.\nSec 4(1)(c) fatal fetal abnormality: The pregnancy has not progressed to the third trimester and two physicians certify in writing that, in reasonable medical judgment, the fetus has a fatal fetal abnormality.\nSec 4(1)(d) rape, incest, human trafficking: The pregnancy is the result of rape, incest, or human trafficking and the gestational age of the fetus is not more than 15 weeks as determined by the physician.\nSec 4(2): physician only, in person, no telehealth (s. 390.0111(2)): A physician may not use telehealth as defined in s. 456.47 to perform an abortion, including, but not limited to, medical abortions.\nSec 4(10): penalties (s. 390.0111(10)): Any person who willfully performs, or actively participates in, a termination of pregnancy in violation of the requirements of this section or s. 390.01112 commits a felony of the third degree\nSec 5: repeal of viability section: Section 390.01112, Florida Statutes, is repealed.\nSec 6: clinic rules (s. 390.012): The agency may develop and enforce rules pursuant to ss. 390.011-390.018 and part II of chapter 408 for the health, care, and treatment of persons in abortion clinics and for the safe operation of such clinics.\nSec 7: telehealth (s. 456.47(2)(f)): A telehealth provider may not use telehealth to perform an abortion, including, but not limited to, medical abortions as defined in s. 390.011.\nSec 8: appropriations: the sum of $25 million in recurring funds from the General Revenue Fund is appropriated to the Department of Health for the purpose of implementing s. 381.96, Florida Statutes.\nSec 9: effective date conditioned on court decision: this act shall take effect 30 days after any of the following occurs: a decision by the Florida Supreme Court holding that the right to privacy enshrined in s. 23, Article I of the State Constitution does not include a right to abortion;",
@@ -23,6 +24,23 @@
       "name": "Yarborough",
       "role": "co",
       "version": "bill page"
+    },
+    {
+      "name": "Erin Grall",
+      "politician_id": "0d0fd8d2-a5d5-485d-8f27-a0e35f538964",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Joe Gruters",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Clay Yarborough",
+      "politician_id": "6061a8a6-edaf-44cb-85c3-7415c76bb4de",
+      "role": "co",
+      "version": "LegiScan sponsor list"
     }
   ],
   "single_subject": [
@@ -42,8 +60,8 @@
       "kind": "roll-call",
       "yes": 26,
       "no": 13,
-      "body_size": 40,
-      "note": "names from: pdf text; linked voters from dataset roll call 1291167 (https://www.flsenate.gov/Session/Bill/2023/300/Vote/SenateVote_s00300e1018.PDF) by the Stage 5 ID maps",
+      "absent": 1,
+      "note": "LegiScan roll call 1291167 (dataset on disk)",
       "members": [
         {
           "name": "Ed Hooper",
@@ -56,13 +74,21 @@
           "vote": "yea"
         },
         {
-          "name": "Darryl Ervin Rouson",
+          "name": "Darryl Rouson",
           "politician_id": "4865aa8c-9633-4076-bf9f-0fc46a10a3a4",
+          "vote": "nay"
+        },
+        {
+          "name": "Geraldine Thompson",
           "vote": "nay"
         },
         {
           "name": "Ben Albritton",
           "politician_id": "ed486139-a261-42b2-bdb7-f23de601161e",
+          "vote": "yea"
+        },
+        {
+          "name": "Dennis Baxley",
           "vote": "yea"
         },
         {
@@ -76,6 +102,10 @@
           "vote": "yea"
         },
         {
+          "name": "Douglas Broxson",
+          "vote": "yea"
+        },
+        {
           "name": "Gayle Harrell",
           "politician_id": "9dc80dbc-694b-4113-b7b7-ebe8e456622a",
           "vote": "yea"
@@ -86,7 +116,27 @@
           "vote": "yea"
         },
         {
-          "name": "Shevrin D. \"Shev\" Jones",
+          "name": "Keith Perry",
+          "vote": "yea"
+        },
+        {
+          "name": "Linda Stewart",
+          "vote": "nay"
+        },
+        {
+          "name": "Travis Hutson",
+          "vote": "yea"
+        },
+        {
+          "name": "Victor Torres",
+          "vote": "absent"
+        },
+        {
+          "name": "Bobby Powell",
+          "vote": "nay"
+        },
+        {
+          "name": "Shevrin Jones",
           "politician_id": "cd892637-c28b-472a-878e-f2fdf1b98935",
           "vote": "nay"
         },
@@ -96,13 +146,22 @@
           "vote": "yea"
         },
         {
-          "name": "Danny Burgess",
+          "name": "Daniel Burgess",
           "politician_id": "6f4464b5-5567-499d-9de8-354e39ba73a7",
           "vote": "yea"
         },
         {
           "name": "Jay Trumbull",
           "politician_id": "53be24b6-030b-426a-af2b-9297f1b50261",
+          "vote": "yea"
+        },
+        {
+          "name": "Blaise Ingoglia",
+          "politician_id": "8c7b61e3-709d-42f5-acf1-0c6a7e328f0a",
+          "vote": "yea"
+        },
+        {
+          "name": "Bryan Avila",
           "vote": "yea"
         },
         {
@@ -114,6 +173,11 @@
           "name": "Joe Gruters",
           "politician_id": "8fdbeb73-19d0-470e-b7ed-5b4b3bef1995",
           "vote": "yea"
+        },
+        {
+          "name": "Lauren Book",
+          "politician_id": "0fcf4e26-04f1-5057-9dc8-51a42fa3c6c2",
+          "vote": "nay"
         },
         {
           "name": "Erin Grall",
@@ -131,22 +195,22 @@
           "vote": "nay"
         },
         {
-          "name": "Tina Scott Polsky",
+          "name": "Tina Polsky",
           "politician_id": "69578e2e-7ec6-4321-ad0c-c16ba1d29641",
           "vote": "nay"
         },
         {
-          "name": "Tom A. Wright",
+          "name": "Tommy Wright",
           "politician_id": "95ff6d76-ad35-4597-9868-22ee1cfd0775",
           "vote": "yea"
         },
         {
-          "name": "Jason W. B. Pizzo",
+          "name": "Jason Pizzo",
           "politician_id": "20c6fffd-e45a-463d-b36b-531a58de253c",
           "vote": "nay"
         },
         {
-          "name": "Ana Maria Rodriguez",
+          "name": "Ana Rodriguez",
           "politician_id": "3393ed39-cb14-4861-8277-3a61c4923bed",
           "vote": "yea"
         },
@@ -181,6 +245,11 @@
           "vote": "yea"
         },
         {
+          "name": "Jay Collins",
+          "politician_id": "ee966041-d44a-4c05-b7ae-d8d22bfb93a7",
+          "vote": "yea"
+        },
+        {
           "name": "Corey Simon",
           "politician_id": "17acea85-81e9-4679-8a29-06db76cc7ead",
           "vote": "nay"
@@ -194,8 +263,8 @@
       "kind": "roll-call",
       "yes": 70,
       "no": 40,
-      "body_size": 120,
-      "note": "names from: pdf text; linked voters from dataset roll call 1300260 (https://www.flsenate.gov/Session/Bill/2023/300/Vote/HouseVote_s00300e1107.PDF) by the Stage 5 ID maps",
+      "absent": 9,
+      "note": "LegiScan roll call 1300260 (dataset on disk)",
       "members": [
         {
           "name": "Kelly Skidmore",
@@ -203,13 +272,59 @@
           "vote": "nay"
         },
         {
-          "name": "Bruce Hadley Antone",
+          "name": "Thad Altman",
+          "vote": "yea"
+        },
+        {
+          "name": "Bruce Antone",
           "politician_id": "699f614e-8ab8-4edf-9670-dae54992ccac",
           "vote": "nay"
         },
         {
-          "name": "Ralph E. Massullo, Jr.",
+          "name": "Paul Renner",
+          "vote": "yea"
+        },
+        {
+          "name": "Cyndi Stevenson",
+          "vote": "absent"
+        },
+        {
+          "name": "Ralph Massullo",
           "politician_id": "5945cf3f-73e7-4e6d-b8bc-4d41467d4a96",
+          "vote": "yea"
+        },
+        {
+          "name": "Michael Grant",
+          "vote": "yea"
+        },
+        {
+          "name": "Sam Killebrew",
+          "vote": "nay"
+        },
+        {
+          "name": "David Silvers",
+          "politician_id": "34b3870e-e941-5be7-b8bc-a93e2afae16a",
+          "vote": "nay"
+        },
+        {
+          "name": "Bobby Payne",
+          "vote": "yea"
+        },
+        {
+          "name": "Bob Rommel",
+          "vote": "yea"
+        },
+        {
+          "name": "Patricia Hawkins-Williams",
+          "vote": "nay"
+        },
+        {
+          "name": "Randy Fine",
+          "politician_id": "a5a58bc3-e654-4a35-8418-84e1ba57506f",
+          "vote": "yea"
+        },
+        {
+          "name": "Chuck Clemons",
           "vote": "yea"
         },
         {
@@ -218,13 +333,21 @@
           "vote": "absent"
         },
         {
-          "name": "Thomas J. \"Tom\" Leek",
+          "name": "Tom Leek",
           "politician_id": "13b58346-046a-457f-b3af-05727a94ee2f",
           "vote": "yea"
         },
         {
+          "name": "Rick Roth",
+          "vote": "nay"
+        },
+        {
           "name": "Stan McClain",
           "politician_id": "b9ead145-1e46-4862-ad41-42adb8008403",
+          "vote": "yea"
+        },
+        {
+          "name": "Daniel Perez",
           "vote": "yea"
         },
         {
@@ -233,34 +356,54 @@
           "vote": "yea"
         },
         {
-          "name": "Tyler I. Sirois",
+          "name": "Tyler Sirois",
           "politician_id": "937bc5a2-b2d7-4a16-ba4b-543cf9fb0054",
           "vote": "yea"
         },
         {
-          "name": "Anna V. Eskamani",
+          "name": "Anna Eskamani",
           "politician_id": "24293096-f120-4914-ab83-d6670ad3efcd",
           "vote": "nay"
         },
         {
-          "name": "William Cloud \"Will\" Robinson, Jr.",
+          "name": "Josie Tomkow",
+          "vote": "yea"
+        },
+        {
+          "name": "Will Robinson",
           "politician_id": "98bf23d2-2e74-4877-9a14-f992bd5523a6",
           "vote": "yea"
         },
         {
-          "name": "Robert Charles \"Chuck\" Brannan, III",
+          "name": "Chuck Brannan",
           "politician_id": "b6112569-5c2a-47e4-9538-7e2f960e93db",
           "vote": "absent"
         },
         {
-          "name": "Robert Alexander \"Alex\" Andrade",
+          "name": "Alex Andrade",
           "politician_id": "4695be3f-52c2-4483-9ca7-8b150e444802",
           "vote": "yea"
         },
         {
-          "name": "Susan L. Valdés",
+          "name": "Tommy Gregory",
+          "vote": "yea"
+        },
+        {
+          "name": "Susan Valdes",
           "politician_id": "5d552dfc-c52d-45ec-8988-73152ebaf403",
           "vote": "nay"
+        },
+        {
+          "name": "Joseph Casello",
+          "vote": "nay"
+        },
+        {
+          "name": "Spencer Roach",
+          "vote": "yea"
+        },
+        {
+          "name": "Juan Fernandez-Barquin",
+          "vote": "yea"
         },
         {
           "name": "Dotie Joseph",
@@ -268,19 +411,27 @@
           "vote": "absent"
         },
         {
-          "name": "Tobin Rogers \"Toby\" Overdorf",
+          "name": "Mike Beltran",
+          "vote": "yea"
+        },
+        {
+          "name": "Toby Overdorf",
           "politician_id": "6de37c78-a6f2-49be-b46f-66e12cac451a",
           "vote": "yea"
         },
         {
-          "name": "Dianne \"Ms Dee\" Hart-Lowman",
+          "name": "Dianne Hart",
           "politician_id": "aa064415-4979-4472-884d-0086dd47d80e",
           "vote": "nay"
         },
         {
-          "name": "Michael \"Mike\" Gottlieb",
+          "name": "Michael Gottlieb",
           "politician_id": "130eca48-e5c4-4839-a154-ed07103d7988",
           "vote": "nay"
+        },
+        {
+          "name": "Melony Bell",
+          "vote": "yea"
         },
         {
           "name": "Wyman Duggan",
@@ -298,6 +449,10 @@
           "vote": "yea"
         },
         {
+          "name": "Mike Caruso",
+          "vote": "nay"
+        },
+        {
           "name": "James Buchanan",
           "politician_id": "54684c30-9330-493f-af1a-57b993d5b5e9",
           "vote": "yea"
@@ -308,7 +463,7 @@
           "vote": "nay"
         },
         {
-          "name": "Randall Scott \"Randy\" Maggard",
+          "name": "Randy Maggard",
           "politician_id": "277e6919-bcdf-43c6-9d28-79e6551e68a6",
           "vote": "yea"
         },
@@ -343,17 +498,17 @@
           "vote": "yea"
         },
         {
-          "name": "Kristen Aston Arrington",
+          "name": "Kristen Arrington",
           "politician_id": "c58dc5e8-768c-47b8-ba0f-5a0434cbc060",
           "vote": "nay"
         },
         {
-          "name": "Tom Fabricio",
+          "name": "Thomas Fabricio",
           "politician_id": "1445a71f-736e-4e9d-91bd-ef01803e83d4",
           "vote": "yea"
         },
         {
-          "name": "Alex Rizo",
+          "name": "Alejandro Rizo",
           "politician_id": "99f2bf7f-e5be-40d9-acf8-0ca1002a1d2f",
           "vote": "yea"
         },
@@ -373,9 +528,13 @@
           "vote": "yea"
         },
         {
-          "name": "Michele K. Rayner",
+          "name": "Michele Rayner-Goolsby",
           "politician_id": "d89e41dc-7008-407a-a89c-398550a1691a",
           "vote": "nay"
+        },
+        {
+          "name": "Fred Hawkins",
+          "vote": "yea"
         },
         {
           "name": "John Snyder",
@@ -398,9 +557,13 @@
           "vote": "yea"
         },
         {
-          "name": "Marie Paule Woodson",
+          "name": "Marie Woodson",
           "politician_id": "c2e03f0c-06e4-458d-b0d0-0bb7d518e6fa",
           "vote": "nay"
+        },
+        {
+          "name": "Jenna Persons-Mulicka",
+          "vote": "yea"
         },
         {
           "name": "Adam Botana",
@@ -408,7 +571,7 @@
           "vote": "yea"
         },
         {
-          "name": "Keith L. Truenow",
+          "name": "Keith Truenow",
           "politician_id": "d85694be-7fa4-4d8f-be72-3e32304c9b4f",
           "vote": "yea"
         },
@@ -418,14 +581,18 @@
           "vote": "nay"
         },
         {
-          "name": "Kevin D. Chambliss",
+          "name": "Kevin Chambliss",
           "politician_id": "bab5c75a-ea6d-43b4-8e43-2d1c9afc27b8",
           "vote": "nay"
         },
         {
-          "name": "Demi Busatta",
+          "name": "Demi Busatta Cabrera",
           "politician_id": "178f4afd-2890-43e0-9c60-8f57eaacbabf",
           "vote": "yea"
+        },
+        {
+          "name": "Christopher Benjamin",
+          "vote": "nay"
         },
         {
           "name": "Fiona McFarland",
@@ -433,7 +600,7 @@
           "vote": "absent"
         },
         {
-          "name": "Angela \"Angie\" Nixon",
+          "name": "Angela Nixon",
           "politician_id": "27e67fa0-83e9-441c-8bfa-cef994b74eeb",
           "vote": "nay"
         },
@@ -443,7 +610,7 @@
           "vote": "yea"
         },
         {
-          "name": "James Vernon \"Jim\" Mooney, Jr.",
+          "name": "Jim Mooney",
           "politician_id": "1ac0e1e4-568a-4f9b-bbaf-57e4a3fc59b2",
           "vote": "absent"
         },
@@ -473,9 +640,13 @@
           "vote": "nay"
         },
         {
-          "name": "Jervonte \"Tae\" Edmonds",
+          "name": "Jervonte Edmonds",
           "politician_id": "0c2ab5cc-33ee-4251-ba6b-0130fe93dc67",
           "vote": "nay"
+        },
+        {
+          "name": "Joel Rudman",
+          "vote": "yea"
         },
         {
           "name": "Hillary Cassel",
@@ -483,12 +654,16 @@
           "vote": "nay"
         },
         {
-          "name": "Johanna López",
+          "name": "Johanna Lopez",
           "politician_id": "03e7ab40-a2d6-42c0-a888-a8df7f8e9b1e",
           "vote": "nay"
         },
         {
-          "name": "Jennifer \"Rita\" Harris",
+          "name": "Vicki Lopez",
+          "vote": "nay"
+        },
+        {
+          "name": "Jennifer Harris",
           "politician_id": "2e78ebeb-6d16-476d-9429-5b712c0b9942",
           "vote": "nay"
         },
@@ -508,9 +683,17 @@
           "vote": "nay"
         },
         {
-          "name": "Ashley Viola Gantt",
+          "name": "Ashley Gantt",
           "politician_id": "8da5c265-03bd-491d-8587-14b831425747",
           "vote": "nay"
+        },
+        {
+          "name": "Alina Garcia",
+          "vote": "yea"
+        },
+        {
+          "name": "Kevin Steele",
+          "vote": "yea"
         },
         {
           "name": "Chase Tramont",
@@ -518,12 +701,12 @@
           "vote": "yea"
         },
         {
-          "name": "Bradford Troy \"Brad\" Yeager",
+          "name": "Brad Yeager",
           "politician_id": "48d0f08c-d6ec-4108-8579-20095e400b20",
           "vote": "yea"
         },
         {
-          "name": "Douglas Michael \"Doug\" Bankson",
+          "name": "Doug Bankson",
           "politician_id": "fd19a616-33c1-4029-8153-25678b34af6b",
           "vote": "yea"
         },
@@ -533,18 +716,26 @@
           "vote": "yea"
         },
         {
-          "name": "Fabián Basabe",
+          "name": "Katherine Waldron",
+          "vote": "nay"
+        },
+        {
+          "name": "Fabian Basabe",
           "politician_id": "c5ac64a3-d03d-49b0-a3f6-228acb3085d7",
           "vote": "absent"
         },
         {
-          "name": "Shane G. Abbott",
+          "name": "Shane Abbott",
           "politician_id": "ceeea740-7434-4085-a927-83f1d58b701e",
           "vote": "yea"
         },
         {
-          "name": "Daniel Antonio \"Danny\" Alvarez",
+          "name": "Daniel Alvarez",
           "politician_id": "9bfbf4ca-07c0-41e1-b9ba-aaa9972d83a2",
+          "vote": "yea"
+        },
+        {
+          "name": "Carolina Amesty",
           "vote": "yea"
         },
         {
@@ -553,7 +744,7 @@
           "vote": "yea"
         },
         {
-          "name": "Robert A. \"Robbie\" Brackett",
+          "name": "Robert Brackett",
           "politician_id": "94f486d9-0497-4ff8-a050-3e61c5cf4397",
           "vote": "yea"
         },
@@ -578,7 +769,7 @@
           "vote": "nay"
         },
         {
-          "name": "Philip Wayne \"Griff\" Griffitts, Jr.",
+          "name": "Philip Griffitts",
           "politician_id": "679e1990-8733-49a7-8524-96b438a509c4",
           "vote": "yea"
         },
@@ -598,12 +789,16 @@
           "vote": "yea"
         },
         {
-          "name": "Juan Carlos Porras",
+          "name": "Juan Porras",
           "politician_id": "59bfd2f8-7c66-4ed8-90be-b5cb4132ea11",
           "vote": "yea"
         },
         {
-          "name": "Taylor Michael Yarkosky",
+          "name": "John Temple",
+          "vote": "yea"
+        },
+        {
+          "name": "Taylor Yarkosky",
           "politician_id": "24354c2d-00b0-4511-b34b-6b7a8d4c1703",
           "vote": "yea"
         },
@@ -618,12 +813,12 @@
           "vote": "yea"
         },
         {
-          "name": "Gallop Franklin, II",
+          "name": "Gallop Franklin",
           "politician_id": "01256ec1-e8cf-4f7c-b54d-fa4f90a2ce3d",
           "vote": "nay"
         },
         {
-          "name": "Rachel Saunders Plakon",
+          "name": "Rachel Plakon",
           "politician_id": "9cf797b4-6efc-4825-838e-dfb91839cd28",
           "vote": "yea"
         },
@@ -633,7 +828,7 @@
           "vote": "yea"
         },
         {
-          "name": "Paula A. Stark",
+          "name": "Paula Stark",
           "politician_id": "13274ce4-cdef-425a-bee7-ae38696d3357",
           "vote": "absent"
         }
@@ -641,8 +836,8 @@
     }
   ],
   "provenance": {
-    "fetched_by": "collector-B.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api"
   }
 }

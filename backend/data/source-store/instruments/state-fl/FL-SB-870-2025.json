@@ -1,0 +1,50 @@
+{
+  "id": "FL-SB-870-2025",
+  "scope": "state:fl",
+  "title": "Termination of Pregnancies",
+  "urls": [
+    "https://www.flsenate.gov/Session/Bill/2025/870",
+    "https://www.flsenate.gov/Session/Bill/2025/870/BillText/Filed/HTML"
+  ],
+  "version": "as-filed",
+  "operative_text": "Florida Senate - 2025 SB 870 5-00587-25 2025870__ A bill to be entitled An act relating to termination of pregnancies; amending s. 390.0111, F.S.; prohibiting physicians from knowingly performing or inducing a termination of pregnancy after determining that the fetus is sustainable outside the womb through standard medical measures, with exceptions; revising exceptions; providing an effective date. Be It Enacted by the Legislature of the State of Florida: Section 1. Subsection (1) of section 390.0111, Florida Statutes, is amended to read: 390.0111 Termination of pregnancies.— (1) TERMINATION {+DURING VIABILITY+} [-AFTER GESTATIONAL AGE OF 6-] [-WEEKS-]; WHEN ALLOWED.—A physician may not knowingly perform or induce a termination of pregnancy if the physician determines {+that the fetus is sustainable outside the womb through standard+} {+medical measures,+} [-the gestational age of the fetus is more than-] [-6 weeks-] unless one of the following conditions is met: (a) Two physicians certify in writing that, in reasonable medical judgment, the termination of the pregnancy is necessary to save the pregnant woman’s life or avert a serious risk of substantial and irreversible physical impairment of a major bodily function of the pregnant woman other than a psychological condition. (b) The physician certifies in writing that, in reasonable medical judgment, there is a medical necessity for legitimate emergency medical procedures for termination of the pregnancy to save the pregnant woman’s life or avert a serious risk of imminent substantial and irreversible physical impairment of a major bodily function of the pregnant woman other than a psychological condition, and another physician is not available for consultation. (c) [-The pregnancy has not progressed to the third trimester-] [-and-] Two physicians certify in writing that, in reasonable medical judgment, the fetus has a fatal fetal abnormality. [-(d) The pregnancy is the result of rape, incest, or human-] [-trafficking and the gestational age of the fetus is not more-] [-than 15 weeks as determined by the physician. At the time the-] [-woman schedules or arrives for her appointment to obtain the-] [-abortion, she must provide a copy of a restraining order, police-] [-report, medical record, or other court order or documentation-] [-providing evidence that she is obtaining the termination of-] [-pregnancy because she is a victim of rape, incest, or human-] [-trafficking. If the woman is 18 years of age or older, the-] [-physician must report any known or suspected human trafficking-] [-to a local law enforcement agency. If the woman is a minor, the-] [-physician must report the incident of rape, incest, or human-] [-trafficking to the central abuse hotline as required by s.-] [-39.201.-] Section 2. This act shall take effect July 1, 2025.",
+  "sponsors": [
+    {
+      "name": "Tracie Davis",
+      "politician_id": "efbbfe32-705f-454c-b5ad-2c893a94e1d8",
+      "role": "prime",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Kristen Arrington",
+      "politician_id": "c58dc5e8-768c-47b8-ba0f-5a0434cbc060",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    },
+    {
+      "name": "Carlos Smith",
+      "politician_id": "c310dbb0-d4f3-4aa1-9080-90440e46fb01",
+      "role": "co",
+      "version": "LegiScan sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+    "fetched_at": "2026-12-24T04:03:26.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/FL-SB-870-2025/FL-SB-870-2025.introduced.txt",
+      "sha256": "72dc33db7a57ec880d4801a0558d6888368e2a8251f1c13ba8f1e4d3e6afaf8c"
+    }
+  }
+}

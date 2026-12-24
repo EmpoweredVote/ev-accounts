@@ -400,6 +400,60 @@
         "fetched_at": "2026-11-12T21:23:45.863Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "376370762d52d5153f9740eb8f7512ce953526707d11643fc47cc1051574b3f6",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HJR73&year=2025&code=R",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "instrument_id": "MO-HJR-73-2025",
+      "act": "nay",
+      "motion": "House: HJRs FOR THIRD READING HCS HJR 73",
+      "gate_by_topic": {
+        "abortion": "multi-subject"
+      },
+      "note": "MO House, House: HJRs FOR THIRD READING HCS HJR 73, 2025-04-17: nay (tally 103–51); census gate: multi-subject.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MO-HJR-73-2025/MO-HJR-73-2025.comm-sub.txt",
+          "sha256": "362c28b127079d7929b2847e11b7d3f4706d9bc77e95530898c4d4ec822948a1"
+        }
+      }
+    },
+    {
+      "id": "e339a99d0bffaddced0da9e96d8953a1892b2769f91cbf54060aac4383a0fa3d",
+      "kind": "record",
+      "url": "https://house.mo.gov/Bill.aspx?bill=HB742&year=2023&code=R",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HB-742-2023",
+      "act": "nay",
+      "motion": "House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MO House, House: HABs FOR THIRD READING - HCS HB 10 HABs FOR THIRD READING, 2023-03-30: nay (tally 107–43); census gate: none.",
+      "subjects": [
+        "bar on using reproductive health data in investigations"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

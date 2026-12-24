@@ -218,6 +218,195 @@
           "sha256": "a57be8e34128af79f72841d1977e8d198b41db7121bc6a3e1d9eb5d9e7c948cc"
         }
       }
+    },
+    {
+      "id": "484afe2c0ac69a5707ddd47ffd940155ffe6937b03a894bf9e5d3a59c908c903",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2021/legislation/H0366/",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "ID-H-366-2021",
+      "act": "nay",
+      "motion": "Read Third Time in Full – Previously Read in Full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Read Third Time in Full – Previously Read in Full –, 2021-04-16: nay (tally 53–16); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-366-2021/ID-H-366-2021.introduced.txt",
+          "sha256": "a4d69310453f45afc61d41e9440b80ec88c5f25c8374451dbac26d95e07cbc8d"
+        }
+      }
+    },
+    {
+      "id": "8be45e0623652b3402319e18acaa03f9f7aff5c67cb7a6c35820459058ebeb52",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1309/",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1309-2022",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Third reading: passed (final), 2022-03-14: nay (tally 51–14); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "46b0634d25578062b6fef33077c6584147bbaa1a0e256e3527e40a2518446f0f",
+      "kind": "record",
+      "url": "http://legislature.idaho.gov/sessioninfo/2020/legislation/S1385/",
+      "date": "2020-03-18",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1385-2020",
+      "act": "nay",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Third reading: passed (final), 2020-03-18: nay (tally 49–18); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "ee8e1280589ec3c82eca807620c63e8a80413fa3013a33e2faf3dc5171dfd0fa",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/H0521/",
+      "date": "2022-02-10",
+      "date_precision": "day",
+      "instrument_id": "ID-H-521-2022",
+      "act": "nay",
+      "motion": "Read Third Time in Full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Read Third Time in Full –, 2022-02-10: nay (tally 56–12); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-521-2022/ID-H-521-2022.introduced.txt",
+          "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
+        }
+      }
+    },
+    {
+      "id": "9f414fdfd8699aa08f2f5b7b3f274ba340fc1eb8bbcd91e400e0addd2090a38a",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2022/legislation/S1358/",
+      "date": "2022-03-14",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1358-2022",
+      "act": "nay",
+      "motion": "Read Third Time in Full –",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "ID House, Read Third Time in Full –, 2022-03-14: nay (tally 50–14); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-S-1358-2022/ID-S-1358-2022.introduced.txt",
+          "sha256": "a34e8ccaada07c4b7590354f7b9288090decd55236f8e1f8df2995c0ed60f447"
+        }
+      }
+    },
+    {
+      "id": "f455ffde30af6d43028d61b4336d60edd291b6d974b5f2c7b591be6b1d3497db",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0360/",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ID-H-360-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of ID-H-360-2025 (LegiScan sponsor list): Amends and repeals existing law to remove provisions regarding abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-360-2025/ID-H-360-2025.introduced.txt",
+          "sha256": "04864b05c10460a715094de11ba8abff0aacc4d74e495666b86b97e818f7767f"
+        }
+      }
+    },
+    {
+      "id": "23202e1397f67685fd373fdfe45cc1650b48cc10f979c6aeee835d318ac72abe",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2024/legislation/H0721/",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "ID-H-721-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of ID-H-721-2024 (Open States sponsor list): ABORTION – Amends and repeals existing law to remove provisions regarding abortion..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/ID-H-721-2024/ID-H-721-2024.introduced.txt",
+          "sha256": "15c0860120812bd1282f4218cc696051c92723f6204a2f19d3ffa216e471aea6"
+        }
+      }
     }
   ],
   "searches": [
