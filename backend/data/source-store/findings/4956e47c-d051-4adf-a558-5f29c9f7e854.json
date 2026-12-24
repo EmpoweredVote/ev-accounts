@@ -2883,6 +2883,66 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d1aacd32260f770eeb13f2cffefe45d42df80565b7b433ff90eeb8d3b2dc942a",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50094788/utah-legislator-seeks-to-impeach-ag-reyes-for-involvement-in-election-fraud-petition",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "undermine our country's election results",
+      "note": "The words of Stoddard about what the Attorney General tried to do. From a statement on opening a bill to impeach the Utah Attorney General, who had joined the Texas lawsuit over the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0f9f796ae28211fa68e183e671a1d89539a6e5b1a670badaa467ee515c72d112",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50094788/utah-legislator-seeks-to-impeach-ag-reyes-for-involvement-in-election-fraud-petition",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "He has put the aims of special interest groups above the voters who elected him.",
+      "note": "From a statement on opening a bill to impeach the Utah Attorney General, who had joined the Texas lawsuit over the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88905c8d8df9c100abd719400f9b0cfb4c17fcee6b13393be28e265d380d14c5",
+      "kind": "own-words",
+      "url": "https://kcpw.org/blog/local-news/2021-01-26/stoddard-reyes-impeachment/",
+      "date": "2021-01-26",
+      "date_precision": "day",
+      "passage": "“ties to RAGA and their involvement in the domestic terror attack on our Nation’s Capitol [and] his work to undermine our election process and results.”",
+      "note": "Own post on opening the bill file, quoted by a radio station.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2978,6 +3038,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.ksl.com/article/50094788/utah-legislator-seeks-to-impeach-ag-reyes-for-involvement-in-election-fraud-petition",
+        "opened by script: https://kcpw.org/blog/local-news/2021-01-26/stoddard-reyes-impeachment/"
+      ],
+      "found": 3,
+      "at": "2026-12-24T08:33:59.676Z",
+      "by": "source-collector"
     }
   ]
 }

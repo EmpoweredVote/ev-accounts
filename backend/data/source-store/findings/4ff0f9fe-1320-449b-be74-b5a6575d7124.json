@@ -342,6 +342,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "8feb8248db89377a0f48a8ff6e976ea5d9ba16c92246158cb4d2efe890a93c10",
+      "kind": "own-words",
+      "url": "https://ohiohouse.gov/members/meredith-r-lawson-rowe/news/rep-lawson-rowe-ohio-republicans-place-new-burdens-on-voters-by-adding-unnecessary-hurdles-to-the-voting-process-139814",
+      "date": "2025-11-21",
+      "date_precision": "day",
+      "passage": "Despite Secretary of State Frank LaRose confirming that only 0.0005% of ballots in the 2020 election were affected by potential fraud—less than 27 out of nearly 6 million votes—this bill creates unnecessary barriers for voters.",
+      "note": "Own press release against Ohio Senate Bill 293; the numbers are about ballots in Ohio.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -503,6 +523,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://ohiohouse.gov/members/meredith-r-lawson-rowe/news/rep-lawson-rowe-ohio-republicans-place-new-burdens-on-voters-by-adding-unnecessary-hurdles-to-the-voting-process-139814"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:59.676Z",
+      "by": "source-collector"
     }
   ]
 }

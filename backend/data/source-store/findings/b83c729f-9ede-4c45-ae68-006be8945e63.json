@@ -1093,6 +1093,26 @@
           "sha256": "dd1c249169116d37a26902ba3b82f7c936fe6f55f086382a52bf4650bb689af6"
         }
       }
+    },
+    {
+      "id": "a06128aa00f12a3d8c7eec88690d42836c1e761bba4914df4f89a50c8f64a860",
+      "kind": "own-words",
+      "url": "https://survivalblog.com/2021/11/16/survivalblogs-news-american-redoubt-220/",
+      "date": "2021-11",
+      "date_precision": "month",
+      "passage": "“In a day and age of ever-increasing societal moral rot, it is certainly possible and highly likely that voter fraud occurred in the last election cycle. While the national debate on forensic audits and voter integrity continues to make the headlines, many are searching for answers and solutions from government to address problems and discrepancies in our election system.”",
+      "note": "Own introductory note to a video \"Idaho Voter Integrity\", quoted by a weblog.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.677Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1150,6 +1170,19 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://survivalblog.com/2021/11/16/survivalblogs-news-american-redoubt-220/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:59.677Z",
+      "by": "source-collector"
     }
   ]
 }

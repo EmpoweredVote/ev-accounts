@@ -436,6 +436,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f824ff9e0e9ee935adf37afb36895af430f21388cb250edfa9e131d81b5730e0",
+      "kind": "own-words",
+      "url": "https://salinapost.com/posts/33c904d2-daa4-4be1-9579-7144c08488a5",
+      "date": "2024-01-06",
+      "date_precision": "day",
+      "passage": "I was lied to. You were lied to. America was lied to. The election was not stolen or rigged. While the outcome was not what many Republicans hoped for - the facts do not support the repeated claims of the election being stolen or rigged.",
+      "note": "Own column, headed \"By STEVEN HOWE, Kansas State Rep.\", about the 2020 election and January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.675Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f54a72304709715649356127cb1b6d930deb329bf491c0a5dfe0db9fbd35aedc",
+      "kind": "own-words",
+      "url": "https://salinapost.com/posts/eadd4e4e-bed9-4d2c-81d5-f67355e1840f",
+      "date": "2024-10-26",
+      "date_precision": "day",
+      "passage": "In my column I took the former President to task for his repeated and false claims that the 2020 election was “stolen” and the events leading up to January 6.",
+      "note": "Own later column, on having voted for Trump in 2024; \"my column\" is the one of January 2024.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.675Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -590,6 +630,20 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://salinapost.com/posts/33c904d2-daa4-4be1-9579-7144c08488a5",
+        "opened by script: https://salinapost.com/posts/eadd4e4e-bed9-4d2c-81d5-f67355e1840f"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:33:59.675Z",
+      "by": "source-collector"
     }
   ]
 }
