@@ -704,6 +704,68 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7b3d1fb2954bd7196c01d060b5c803e17cc5abe17088b4ccc58595195dd70e12",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/column-mlks-life-should-inspire-us-to-disagree-peacefully",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "Ingroup loyalty? Loyalty to what? A president determined to create the perception that his re-election was stolen rather than leave the White House as a loser?",
+      "note": "Own column on January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "54f0a8243d61837748ca6b588e074cc8b1a68da5f62432b127349c6e9aa15c97",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/column-mlks-life-should-inspire-us-to-disagree-peacefully",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "This mob of aberrant renegades may have seen themselves as warriors for truth, justice and the American way. They were more than free with their insults, they grossly misrepresented the motives of tens of thousands of honorable election officials, and they certainly used their values as weapons, e.g., beating Capitol police with handheld flagpoles flying the red, white and blue.",
+      "note": "Same column.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b5558361de98d9ec48089ee2759ec9b65878038ad9913c6d22575d4e64288e24",
+      "kind": "record",
+      "url": "https://gophouse.org/posts/bipartisan-legislators-tisdel-mcmorrow-together-denounce-violence-vandalism",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Self-government demands a shared commitment to truth and respect for the rule of law. The electoral college has chosen a new administration.",
+      "act": "signed",
+      "motion": "Joint statement: Mark Tisdel and Mallory McMorrow on the violence at the U.S. Capitol, January 7, 2021",
+      "note": "Joint statement of two legislators, both named at its head.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -746,6 +808,20 @@
       "found": 1,
       "at": "2026-10-28T22:55:46.337Z",
       "by": "identity-mi-2026-10-28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://gophouse.org/posts/column-mlks-life-should-inspire-us-to-disagree-peacefully",
+        "opened by script: https://gophouse.org/posts/bipartisan-legislators-tisdel-mcmorrow-together-denounce-violence-vandalism"
+      ],
+      "found": 3,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
     }
   ]
 }

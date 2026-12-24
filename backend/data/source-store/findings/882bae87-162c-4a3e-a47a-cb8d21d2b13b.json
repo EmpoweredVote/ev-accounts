@@ -1103,6 +1103,26 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5afaaff30a5372d8e0464f48529104c5265aab67fbddaf8ce14183e9c7916c86",
+      "kind": "own-words",
+      "url": "https://gophouse.org/posts/representative-posthumus-official-vote-record-june-15-17",
+      "date": "2021-06-18",
+      "date_precision": "day",
+      "passage": "This bill bolsters the authority of poll challengers and address some of the issues brought to light during the 2020 presidential election. By ensuring poll challengers have a full understanding of where their authority begins and ends, and providing official credentials, the mess we saw at the TCF Center in 2020 will never happen again.",
+      "note": "Own published reason for a vote on a bill.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.442Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1168,6 +1188,19 @@
       "found": 14,
       "at": "2026-10-28T23:02:54.716Z",
       "by": "source-collector-wave3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://gophouse.org/posts/representative-posthumus-official-vote-record-june-15-17"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:47:38.442Z",
+      "by": "haiku-method-a"
     }
   ]
 }

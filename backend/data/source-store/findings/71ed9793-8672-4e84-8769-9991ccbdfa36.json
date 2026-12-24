@@ -1,6 +1,27 @@
 {
   "politician_id": "71ed9793-8672-4e84-8769-9991ccbdfa36",
-  "findings": [],
+  "findings": [
+    {
+      "id": "40db8e4c6247045747a8d94f1454f6816e38c1cbc599a182ff4c64b49ceb8188",
+      "kind": "own-words",
+      "url": "https://www.judiciary.senate.gov/download/janice-winfrey-detroit-mi?download=1",
+      "date": "2022-08",
+      "date_precision": "month",
+      "passage": "During the 2020 Presidential Election, our Commander in Chief of the United States, President Trump made boisterous false allegations of voter fraud, insisting that the election was stolen. Consequently, state and local officials from both parties, poll workers and election staff were and still find themselves under attack today.",
+      "note": "Written testimony of the Detroit city clerk to a U.S. Senate committee. The clerk ran the 2020 election in Detroit.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "haiku-method-a",
+        "fetched_at": "2026-12-24T00:47:38.443Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -19,6 +40,19 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words and signed papers, from one search by name and the caucus press offices"
+      ],
+      "places": [
+        "opened by script: https://www.judiciary.senate.gov/download/janice-winfrey-detroit-mi?download=1"
+      ],
+      "found": 1,
+      "at": "2026-12-24T00:47:38.443Z",
+      "by": "haiku-method-a"
     }
   ]
 }
