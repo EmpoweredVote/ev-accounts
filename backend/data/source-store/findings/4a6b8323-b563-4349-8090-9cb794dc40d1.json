@@ -26,6 +26,26 @@
         "fetched_at": "2026-10-29T23:15:37.091Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "cfecf37d3b8a3f8f1faef55f5fe99c542a0ef33535160ee53d1af350dc4e56b2",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/702790-alina-garcia-j-c-planas-vie-to-become-miami-dades-first-voter-chosen-supervisor-of-elections/",
+      "date": "2024-10-30",
+      "date_precision": "day",
+      "passage": "Asked by the Miami Herald whether she believes Trump lost the 2020 election, Garcia equivocated. She called the elections in Florida and Miami-Dade “fair, transparent” and quickly reported, but said she could not speak to elections conducted elsewhere. She told the outlet in February that while elections are largely fair and accurate, “people don’t always feel they’re fair … and perception is very important.”",
+      "note": "A news report on the race for supervisor of elections. The words between quotation marks are those of the person; the rest is the reporter.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T11:08:52.514Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -78,6 +98,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://floridapolitics.com/archives/702790-alina-garcia-j-c-planas-vie-to-become-miami-dades-first-voter-chosen-supervisor-of-elections/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T11:08:52.514Z",
+      "by": "source-collector"
     }
   ]
 }
