@@ -103,6 +103,61 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "28864d355d34b68581c1ac9e997a3f72748169a472b9385a95bb2f07b7399ebd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/1153",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1153-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-12-17",
+      "note": "co sponsor of US-HR-1153-2015 (cosponsor 2015-12-17): HR 1153 (114th Congress): Asylum Reform and Border Protection Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that statements are probably true",
+        "Makes it easier to find someone firmly resettled in another country and so barred from asylum",
+        "Recognizes persecution over home schooling as a ground for asylum, with a yearly cap"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr1153ih.xml",
+          "sha256": "868d1d11b396fa0a079af67fb5d983fed579f0c4c12c622853a7e1236a53b561"
+        }
+      }
+    },
+    {
+      "id": "47443e05f3898d9e191e0750d361dee830bd79d38284fe388d7791fa62a351b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/114th-congress/house-bill/191",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "US-HR-191-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2015-01-12",
+      "note": "co sponsor of US-HR-191-2015 (cosponsor 2015-01-12): HR 191 (114th Congress): Repeal Executive Amnesty Act of 2015.",
+      "subjects": [
+        "Raises the credible fear screening standard by requiring that the person's statements are more likely than not true",
+        "Removes special asylum provisions for unaccompanied children"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + govinfo bill text (border-security Stage 5 federal sponsors)",
+        "fetched_at": "2026-12-04T21:35:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-border-security/stage5/saved/BILLS-114hr191ih.xml",
+          "sha256": "3bb6ab795550b02f7689d51933cd151be3280eeb10ee911dadb16fe00291b99b"
+        }
+      }
     }
   ],
   "searches": [
