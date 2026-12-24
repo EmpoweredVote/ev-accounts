@@ -2797,6 +2797,26 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "633ce8d71f375795e36a60497ee2f185bdc706eda380efd0e8aa272c98e33ce6",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "I do not believe the last presidential election was stolen, and I believe that these dangerous conspiracy theories are undermining our democracy.",
+      "note": "The question was: \"Do you believe the last presidential election was stolen?\" Written answer to a Voice of OC candidate questionnaire of 2022, so the last presidential election is that of 2020. Candidate for the State Senate then.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -2930,6 +2950,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://voiceofoc.org/2022/10/oc-voters-are-picking-new-state-representatives-what-do-the-candidates-say/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
     }
   ]
 }
