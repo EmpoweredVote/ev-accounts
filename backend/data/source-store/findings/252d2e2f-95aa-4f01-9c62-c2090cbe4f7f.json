@@ -136,6 +136,32 @@
           "sha256": "35114fe1f622a657d2fac12d795729fb7df0287b3c6e7631c429413cc7ae28e6"
         }
       }
+    },
+    {
+      "id": "de9d5ee27be509092cddc12aa232c6157a1d1db9670f8b06c2be72554854f2ba",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-HB-5179",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5179-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-5179-2019 (LegiScan sponsor list): Health: abortion; reproductive health act; create. Creates new act. TIE BAR WITH: SB 0623'19, HB 5180'19, SB 0624'19, HB 5181'19, SB 0625'19, HB 5182'19, SB 0626'19, HB 5183'19, SB 0627'19, HB 5184'19, SB 0628'19, HB 5185'19.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MI-HB-5179-2019/MI-HB-5179-2019.introduced.txt",
+          "sha256": "0c73eef9b94f5d5db8d18c18193a2fee2b3adaf0f1dea82159a7ed64a304a6ea"
+        }
+      }
     }
   ],
   "searches": [

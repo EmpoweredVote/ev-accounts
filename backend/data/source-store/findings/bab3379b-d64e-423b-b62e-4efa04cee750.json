@@ -1,6 +1,32 @@
 {
   "politician_id": "bab3379b-d64e-423b-b62e-4efa04cee750",
-  "findings": [],
+  "findings": [
+    {
+      "id": "23497bdadca4fd4232255907702aa011d82a5d093d4f72d328c575bdc83cc7dd",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB320 Leyva",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB320 Leyva, 2018-01-29: yea (tally 25–13); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "border-security",

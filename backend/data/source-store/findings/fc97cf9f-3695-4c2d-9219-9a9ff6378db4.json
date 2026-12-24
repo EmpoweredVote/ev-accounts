@@ -1,6 +1,32 @@
 {
   "politician_id": "fc97cf9f-3695-4c2d-9219-9a9ff6378db4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "810b3fcb6722917be16f6c94f3f7cf566814b4a35e258ae4ea032bf8275823de",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB320",
+      "date": "2018-01-29",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2017",
+      "act": "nay",
+      "motion": "Senate 3rd Reading SB320 Leyva",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB320 Leyva, 2018-01-29: nay (tally 25–13); census gate: none.",
+      "subjects": [
+        "public university health centers must offer medication abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

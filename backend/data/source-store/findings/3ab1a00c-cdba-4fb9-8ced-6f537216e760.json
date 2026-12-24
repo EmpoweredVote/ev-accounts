@@ -1,6 +1,82 @@
 {
   "politician_id": "3ab1a00c-cdba-4fb9-8ced-6f537216e760",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a0dacbf59591db3c4ffb1988d456c277b34647b6c10e130a97eadc91a2f3191d",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-SB-1198",
+      "date": "2018-11-29",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-1198-2017",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 633",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 633, 2018-11-29: nay (tally 25–12); census gate: none.",
+      "subjects": [
+        "medication abortion in-person examination"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "47ccf183653ef5e774696655b05a564e70182a3919dad0c33b84f394cd78debe",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0564",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-564-2016",
+      "act": "nay",
+      "motion": "Senate Third Reading: Roll Call # 806",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Roll Call # 806, 2016-12-14: nay (tally 26–11); census gate: none.",
+      "subjects": [
+        "ban on sale of fetal tissue from abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "96f0f85c6b68a089716948ee354ced4c025ce04a81df2359c61708ae1c8a2d44",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2015-SB-0565",
+      "date": "2016-12-14",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-565-2016",
+      "act": "nay",
+      "motion": "Senate Third Reading: Roll Call # 807",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Roll Call # 807, 2016-12-14: nay (tally 26–11); census gate: none.",
+      "subjects": [
+        "sentencing guidelines for fetal tissue sale crime"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

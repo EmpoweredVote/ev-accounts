@@ -2769,6 +2769,28 @@
           "sha256": "6ff81909e11dccd5efdd1cf7a8262aa94b218e4754ccbe7a5c18cf028f356676"
         }
       }
+    },
+    {
+      "id": "f4825e1e6dd8f6c1d4aa992824c959dc32e3fb6ed960f86054b19616049abe86",
+      "kind": "record",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0829&ga=113",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "TN-HB-829-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of TN-HB-829-2023 (LegiScan sponsor list): AN ACT to amend Tennessee Code Annotated, Title 4; Title 20; Title 39; Title 49; Title 53; Title 56; Title 63; Title 68 and Title 71, relative to reproductive health care..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T15:56:57.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

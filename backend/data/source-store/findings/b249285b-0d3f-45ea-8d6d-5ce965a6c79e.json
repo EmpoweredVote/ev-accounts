@@ -25,6 +25,31 @@
         "fetched_at": "2026-12-24T07:50:00.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "740a7e2bc21abefb8d6c8672adeda626aa49d60e1b4b386b1acc3fcc9ba8bf6f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2013/proposals/reg/asm/bill/ab217",
+      "date": "2013-06-13",
+      "date_precision": "day",
+      "instrument_id": "WI-AB-217-2014",
+      "act": "yea",
+      "motion": "Assembly: Read a third time and passed",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "WI House, Assembly: Read a third time and passed, 2013-06-13: yea (tally 58–39); census gate: none.",
+      "subjects": [
+        "reason-based ban (sex)"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
