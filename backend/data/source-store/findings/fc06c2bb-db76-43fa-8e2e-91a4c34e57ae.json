@@ -3242,6 +3242,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "69b00b648309aedf8af88ce4a86ced49b6ed936968d439517a91431bebf75f30",
+      "kind": "own-words",
+      "url": "https://marylandreporter.com/2023/07/08/long-time-republican-legislator-shares-his-views-on-donald-trump-and-recent-indictments/",
+      "date": "2023-07-08",
+      "date_precision": "day",
+      "passage": "Shortly after the election, I spoke out publicly and stated that Mr. Trump had the right to pursue legal remedies in connection with an election that he alleged had been stolen through massive fraud. I urged people to accord to Mr. Trump the opportunity to pursue his claims in the courts. After his team had filed about 50 lawsuits and had lost every single one of them, however, I spoke out publicly a second time and stated that it was now time for Mr. Trump to concede defeat and congratulate Mr. Biden as the winner. Mr. Trump failed to do this and instead urged his followers to descend on Washington to fight on his behalf. On January 6, 2021, Mr. Trump sat silently, closeted in the White House for hours, while his supporters mounted a violent attack on the U. S. Capitol, breached the perimeter of the building and sought to prevent the Congress from certifying Mr. Biden as the winner of the election. The following day, I sent out a third message condemning Mr. Trump’s conduct as totally unacceptable and warranting censure at the very least.",
+      "note": "Own commentary, sent as an email to constituents and republished by a news site.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:20:05.338Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -3258,6 +3278,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://marylandreporter.com/2023/07/08/long-time-republican-legislator-shares-his-views-on-donald-trump-and-recent-indictments/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:20:05.338Z",
+      "by": "source-collector"
     }
   ]
 }

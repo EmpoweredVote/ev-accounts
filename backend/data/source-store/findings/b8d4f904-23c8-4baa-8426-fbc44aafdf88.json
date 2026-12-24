@@ -1,6 +1,29 @@
 {
   "politician_id": "b8d4f904-23c8-4baa-8426-fbc44aafdf88",
-  "findings": [],
+  "findings": [
+    {
+      "id": "37d43a9226b59f308ced5d9e49df7acf809b2d45fb23ffdf11d34209190a83fc",
+      "kind": "own-words",
+      "url": "https://www.ipm.org/2022-03-29/meet-the-democrats-running-for-monroe-county-sheriff",
+      "date": "2022-03-29",
+      "date_precision": "day",
+      "passage": "“We have a tremendous issue with the mentally ill,” he said. “There’s no way that now we could know if a person who has a weapon is mentally ill or not, and that’s serious for us.”",
+      "note": "Sheriff candidate forum remarks on HEA 1296 removing handgun permit checks",
+      "subjects": [
+        "permitless carry",
+        "carry permits",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +54,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ruben Marte\" Monroe County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

@@ -1,6 +1,32 @@
 {
   "politician_id": "ae98bb89-54f6-51d4-a668-0d52b3b79882",
-  "findings": [],
+  "findings": [
+    {
+      "id": "432eb60af41eb0d939d7c8d600b946dedfccb2e2726c912817d347fbf3ce2c50",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2017/bills/house/1071/",
+      "date": "2017-04-21",
+      "date_precision": "day",
+      "instrument_id": "IN-HB-1071-2017",
+      "act": "yea",
+      "motion": "floor vote, IN Senate: conference committee report, 38-12",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Indiana Senate: yea on IN-HB-1071-2017, 2017-04-21 (final vote, conference committee report, 38-12). IN-HB-1071-2017 lets a person protected by a civil protection order carry a handgun without a license for up to 60 days, and tells the state police to speed up that person's license application. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +56,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ron Grooms\" Clark County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 0 opened, 1 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

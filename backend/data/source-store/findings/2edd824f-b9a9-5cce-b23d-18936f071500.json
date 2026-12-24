@@ -1,6 +1,70 @@
 {
   "politician_id": "2edd824f-b9a9-5cce-b23d-18936f071500",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b2b0aa89053ddaddb4ae124bd8853c66463254bf76bd354556b70cc1a359d9c0",
+      "kind": "own-words",
+      "url": "https://abc57.com/news/local-law-enforcement-discuss-effects-of-hb-1296-which-eliminates-handgun-permits",
+      "date": "2022-03-11",
+      "date_precision": "day",
+      "passage": "The removal of the current gun permit process takes away an additional level of safety for our officers to be able to identify those who have legally gone through the gun permit process versus those who haven’t. At this time, I ask that Governor Eric Holcomb veto HB 1296 until further discussion with our Indiana lawmakers and police administrators can be conducted.",
+      "note": "Written statement asking the governor to veto HB 1296, the permitless handgun carry bill",
+      "subjects": [
+        "permitless carry",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c9a078593de6dd5fa0af2e87c5fcf59ed1489ca7978392aee441ff8d0936850",
+      "kind": "own-words",
+      "url": "https://abc57.com/news/local-law-enforcement-discuss-effects-of-hb-1296-which-eliminates-handgun-permits",
+      "date": "2022-03-11",
+      "date_precision": "day",
+      "passage": "First, I want to be clear that I support the second amendment and the right of our St. Joseph County citizens to bear arms and protect themselves. However, we need to be realistic to the fact that our founding fathers didn’t foresee the multiple acts of senseless violence and the mental health/substance abuse crises that are plaguing our communities throughout this country.",
+      "note": "Written statement on HB 1296 about the Second Amendment",
+      "subjects": [
+        "Second Amendment",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fb23d0907ff3bae612c0df44102ba7f567f1d69c31820259275bf4a775ca241b",
+      "kind": "own-words",
+      "url": "https://abc57.com/news/st-joseph-county-sheriff-candidates-face-off-in-first-debate",
+      "date": "2018-09-27",
+      "date_precision": "day",
+      "passage": "We definitely need to make sure that we don’t allow guns to get in the wrong person or people’s hands,",
+      "note": "Sheriff candidate debate answer on gun control",
+      "subjects": [
+        "who may have a gun",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +94,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"William Redman\" St. Joseph County Indiana guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

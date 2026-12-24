@@ -269,6 +269,66 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0e0ccef875aa436ef8294ee317d2321eeac114109cca9ba2c5a840eda2da9cc8",
+      "kind": "own-words",
+      "url": "https://lynnjournal.com/2020/11/25/guest-op-ed-thank-you-to-our-elected-officials/",
+      "date": "2020-11-25",
+      "date_precision": "day",
+      "passage": "The foundation of our democracy depends on our ability to conduct free and fair elections. This year’s election was faced with a wide range of challenges that were both unprecedented and daunting. Despite these obstacles, we were able to live up to the highest standards of elections because of an engaged electorate and the many people who make elections work on the ground level.",
+      "note": "Own article in a local newspaper, \"Thank You to Our Elected Officials\", November 25, 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:20:05.338Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "885877b4d8c7c212897c6c30719d458a20394587d18597ff1826ec44510f7f19",
+      "kind": "own-words",
+      "url": "https://lynnjournal.com/2020/11/25/guest-op-ed-thank-you-to-our-elected-officials/",
+      "date": "2020-11-25",
+      "date_precision": "day",
+      "passage": "President-elect Joe Biden made history, securing nearly 79 million votes—more than anyone to ever run for the U.S. presidency.",
+      "note": "Own article in a local newspaper, \"Thank You to Our Elected Officials\", November 25, 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:20:05.338Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b334e6a0143f5f52e93887f823ceb28faa20fc45f044934317ca95f822ae0dd2",
+      "kind": "own-words",
+      "url": "https://lynnjournal.com/2020/11/25/guest-op-ed-thank-you-to-our-elected-officials/",
+      "date": "2020-11-25",
+      "date_precision": "day",
+      "passage": "Despite the many baseless claims made by President Trump, one thing is very clear: the election was not stolen from him. In fact, his own DHS Cybersecurity and Infrastructure Security Agency stated that the 2020 election “was the most secure in history” and that “there is no evidence” that voting systems were compromised. The President’s calls to stop the counting of votes, unsubstantiated claims of voter fraud, and groundless lawsuits are un-American.",
+      "note": "Own article in a local newspaper, \"Thank You to Our Elected Officials\", November 25, 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T09:20:05.338Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -423,6 +483,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://lynnjournal.com/2020/11/25/guest-op-ed-thank-you-to-our-elected-officials/"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:20:05.338Z",
+      "by": "source-collector"
     }
   ]
 }
