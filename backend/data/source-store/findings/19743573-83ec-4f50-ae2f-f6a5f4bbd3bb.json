@@ -141,6 +141,28 @@
           "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
         }
       }
+    },
+    {
+      "id": "a17bd304c1e928b0703193330c50960222cbf24b77ebf9107767e9ada6fd1123",
+      "kind": "record",
+      "url": "https://www.thebluealaskan.com/far-right-anchorage-politician-stages-photo-op-with-big-liar/",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "East Anchorage Assemblyman Forrest Dunbar proposed an amendment to an amendment that would have added language affirming that President-elect Joe Biden had won the 2020 presidential election fairly.",
+      "act": "other",
+      "motion": "Proposed an amendment in the Anchorage Assembly, January 12, 2021, to a resolution on the attack on the Capitol",
+      "note": "The text of the amendment was not found; two news sites with opposite views describe it in the same way. The other (Must Read Alaska, 2021) writes that Dunbar \"wanted the resolution to state that Joe Biden won the election fairly, but his amendment was voted down\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "e33-search",
+        "fetched_at": "2026-12-24T10:39:49.442Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -245,6 +267,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.thebluealaskan.com/far-right-anchorage-politician-stages-photo-op-with-big-liar/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T10:39:49.442Z",
+      "by": "e33-search"
     }
   ]
 }
