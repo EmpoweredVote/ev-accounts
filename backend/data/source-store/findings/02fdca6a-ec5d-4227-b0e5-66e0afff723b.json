@@ -740,6 +740,35 @@
           "sha256": "d34499369afc0b31894988bfa0a7a0439de7d26cbc89f4f500b5dff7b4740241"
         }
       }
+    },
+    {
+      "id": "36500e512c19e5e5c24d59b69dc1de159a2395c48864630ef2d66c77e1cf59a5",
+      "kind": "record",
+      "url": "http://legislature.idaho.gov/sessioninfo/2017/legislation/H0301/",
+      "date": "2017-03-23",
+      "date_precision": "day",
+      "instrument_id": "ID-H-301-2017",
+      "act": "yea",
+      "motion": "Legislature Rules Suspended (2/3 Vote Read in full as required) –",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ID Senate, Legislature Rules Suspended (2/3 Vote Read in full as required) –, 2017-03-23: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "adds setback requirements for oil and gas wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "stored bill record (sponsors, votes), member matched by name and seat; fossil-fuels Stage 5, step 8",
+        "fetched_at": "2026-12-24T00:32:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/ID-H-301-2017.engrossed.txt",
+          "sha256": "538f473857579dbc102a296938e0c56e4d08d4e844e957a06800a12d689fe7d1"
+        }
+      }
     }
   ],
   "searches": [
