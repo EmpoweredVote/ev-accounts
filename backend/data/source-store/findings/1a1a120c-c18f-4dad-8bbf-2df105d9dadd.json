@@ -1,6 +1,27 @@
 {
   "politician_id": "1a1a120c-c18f-4dad-8bbf-2df105d9dadd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7786f4183d70e2531f4fd236a340c905844e54ba27ab2943143ce8303f7ecd01",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/",
+      "date": "2022-10-13",
+      "date_precision": "day",
+      "passage": "Do you believe the 2020 Presidential Election was absent of widespread fraud and fairly won by Joe Biden? Yes",
+      "note": "Written answer of Kathy Plomer to a candidate questionnaire of the Sentinel (Aurora, Colorado). The page prints the question and then the answer, \"Yes\".",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.571Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -55,6 +76,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://sentinelcolorado.com/uncategorized/colorado-votes-2022-statewide-school-board-seat-split-on-what-basics-should-be/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.571Z",
+      "by": "source-collector"
     }
   ]
 }

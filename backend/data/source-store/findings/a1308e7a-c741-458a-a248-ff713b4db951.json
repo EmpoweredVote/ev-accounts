@@ -703,6 +703,26 @@
         "fetched_at": "2026-12-24T08:06:28.425Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "5c5a1b6f50a50282c2c08701cbf92555f8ce5ef93dda5e54fe335afddcad97ec",
+      "kind": "own-words",
+      "url": "https://coloradotimesrecorder.com/2024/01/defamation-felony-defendants-rally-for-trump-in-co-springs/58751/",
+      "date": "2024-01",
+      "date_precision": "month",
+      "passage": "“I believe that there was some collusion that went on within the [2020] election,” she said. “I only say that because I went door-to-door, and I talked to people, and I met people who got double ballots, triple ballots, four or five ballots. I asked them, ‘What did you do with those ballots?’ I was just an observer, but they all had different answers. Do I think things happened? I do. Do I think was it completely stolen? And, you know, I don’t know, but I think it’ll come out in the pudding.”",
+      "note": "Said to a reporter at a rally in Colorado Springs in January 2024.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -798,6 +818,19 @@
       "found": 2,
       "at": "2026-12-24T08:06:28.425Z",
       "by": "haiku search by name, step 28"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://coloradotimesrecorder.com/2024/01/defamation-felony-defendants-rally-for-trump-in-co-springs/58751/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.572Z",
+      "by": "source-collector"
     }
   ]
 }

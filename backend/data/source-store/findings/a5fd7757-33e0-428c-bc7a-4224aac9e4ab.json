@@ -1,6 +1,88 @@
 {
   "politician_id": "a5fd7757-33e0-428c-bc7a-4224aac9e4ab",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d82863279bb10d00f5f78c0d418997d85b824d48c54b59f9383fdd437c92ae3a",
+      "kind": "own-words",
+      "url": "https://www.readyforfreddie.com/news/i-slept-on-it-and-now-im-awake",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "passage": "Contact your legislators and tell them to support HB1233, Safe Storage in Cars. Rep. Hemmer and Sen. Yarbro are working to reduce the epidemic of guns easily stolen from cars in Tennessee. And tell them to oppose SB1325, arming teachers.",
+      "note": "Own campaign post after the Covenant School shooting; urges support for a vehicle safe storage bill and opposition to a bill arming teachers",
+      "subjects": [
+        "safe storage",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5c2272c294fa77a3d7dda2114144968585f8cb709d50cad9af78a26d5fa8a67b",
+      "kind": "own-words",
+      "url": "https://www.readyforfreddie.com/news/i-slept-on-it-and-now-im-awake",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "passage": "Ultimately, as a country, we probably need to be prepared to go further than we've historically been willing to. I know some of my friends on the right or in libertarian spaces are going to disagree with me. The good news is, we can still make progress together even if we disagree on all of the proposals I would personally be comfortable supporting.",
+      "note": "Own campaign post after the Covenant School shooting; on going further on gun violence policy",
+      "subjects": [
+        "general gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "101972bf763efe9189ef5fea1b0671fd8700444f97855fe080cb9b0efa048e01",
+      "kind": "own-words",
+      "url": "https://www.readyforfreddie.com/news/i-slept-on-it-and-now-im-awake",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "passage": "I'm interested in saving lives. And doing nothing is not accomplishing that. Doing more to prevent gun violence would.",
+      "note": "Own campaign post after the Covenant School shooting",
+      "subjects": [
+        "general gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a9edf300c89b62ece6ebb40effb4bb85f4d649162f74aad662b01b594d77c502",
+      "kind": "own-words",
+      "url": "https://www.readyforfreddie.com/news/i-slept-on-it-and-now-im-awake",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "passage": "Support Brady, Giffords, and Everytown.",
+      "note": "Own campaign post; lists gun safety groups to support",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -34,6 +116,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Freddie O'Connell\" Nashville Tennessee guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

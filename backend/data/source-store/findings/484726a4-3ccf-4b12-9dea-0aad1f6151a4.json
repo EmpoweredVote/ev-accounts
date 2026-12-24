@@ -1,6 +1,28 @@
 {
   "politician_id": "484726a4-3ccf-4b12-9dea-0aad1f6151a4",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9f5cb4f88367f8f73d6e9f377c363ebab696b4562daf53392efab57cab1bfd7a",
+      "kind": "own-words",
+      "url": "https://pagetwo.completecolorado.com/?p=18119",
+      "date": "2022-09-02",
+      "date_precision": "day",
+      "passage": "JeffCo Open Space, or any other district, chooses to prohibit concealed weapons within their boundaries, we will respect their right to do so and enforce the law as it is written.",
+      "note": "Quoted from Jeffco Transcript on enforcing local district bans on concealed carry",
+      "subjects": [
+        "carrying a gun",
+        "sheriff enforcement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +53,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Regina Marinelli\" Jefferson County Colorado guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

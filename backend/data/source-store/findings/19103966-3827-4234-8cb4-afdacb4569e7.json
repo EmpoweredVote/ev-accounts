@@ -1483,6 +1483,28 @@
         "fetched_at": "2026-12-24T05:37:09.628Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8c58437a92c7ca0c2dfb52da81716e0fbdd89da2e53a2a81110cd11a9d9ca1b0",
+      "kind": "record",
+      "url": "https://dakotafreepress.com/2021/01/01/27-sd-republican-legislators-call-on-congress-to-steal-election-for-loser-trump/",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "We further urge the rejection of any Electoral College votes from the aforementioned States prior to the completion of the forensic audit to ensure only legal votes have been cast.",
+      "act": "signed",
+      "motion": "Signed: letter of South Dakota legislators to their members of Congress, December 8, 2020",
+      "note": "Letter of 27 South Dakota legislators and legislators-elect to their members of Congress, about six named states. It cites \"serious problems that have surfaced in the 2020 Presidential Election\" and gives a number of \"votes in question\" for each state. The page shows the letter and its list of names as a picture; the passage was read from the picture. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.568Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1627,6 +1649,19 @@
       ],
       "found": 1,
       "at": "2026-12-24T05:37:09.628Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://dakotafreepress.com/2021/01/01/27-sd-republican-legislators-call-on-congress-to-steal-election-for-loser-trump/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:57:12.568Z",
       "by": "source-collector"
     }
   ]

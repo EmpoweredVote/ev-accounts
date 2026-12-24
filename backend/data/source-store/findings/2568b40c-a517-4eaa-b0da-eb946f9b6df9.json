@@ -22,6 +22,30 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b691324768b0d9fcdd1fcd4639a187e0e3a36e621f028d65f5ab5c2d0947506e",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2011/roll852.xml",
+      "date": "2011-11-16",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "floor vote, U.S. House, on passage of H.R. 822 (roll call 852)",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the U.S. House: yea on H.R. 822 (National Right-to-Carry Reciprocity Act of 2011), 2011-11-16. The bill was to amend title 18, United States Code, to provide a national standard in accordance with which nonresidents of a State may carry concealed firearms in the State. Cast in Congress before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -53,6 +77,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shelley Berkley\" Las Vegas Nevada guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

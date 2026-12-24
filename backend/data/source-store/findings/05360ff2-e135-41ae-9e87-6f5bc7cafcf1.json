@@ -51,6 +51,106 @@
         "fetched_at": "2026-12-24T05:37:09.614Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "69998c7dd29866a68213f1b20f201d791b682069ff5b9175bd75274496af6cbb",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-SB-215",
+      "date": "2022-03-02",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-215-2021",
+      "act": "nay",
+      "motion": "floor vote, OH House",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Ohio House: nay on OH-SB-215-2021, 2022-03-02. SB215 (134th Legislature (2021-2022)): Regards concealed handgun licensee duties Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "31c8d80261eba7c3b3e3e13d65ece0c48d491feb7ccd4fb183f07645b6601ace",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA134-HB-227",
+      "date": "2021-11-17",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-227-2021",
+      "act": "nay",
+      "motion": "floor vote, OH House",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Ohio House: nay on OH-HB-227-2021, 2021-11-17. HB227 (134th Legislature (2021-2022)): Regards concealed weapons and concealed carry without license Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "c48b4d2c82b4ffbeea2f267aa055a246fd1730e4e89c7d8afe41e1ba5d8e40da",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb170",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-170-2023",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Ohio House: co-sponsor on OH-HB-170-2023, 2023. HB170 (135th Legislature (2023-2024)): Enact Extreme Risk Protection Order Act Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "abf6ed07eb814b23a95528ab9d770b896085a0f3af2fc457b0b47268ce98e0fa",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb309",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-309-2023",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Ohio House: co-sponsor on OH-HB-309-2023, 2023. HB309 (135th Legislature (2023-2024)): Regards firearms transfers, criminal background checks Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -95,6 +195,21 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.614Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tavia Galonski\" Summit Ohio guns gun safety gun rights position candidate questionnaire: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

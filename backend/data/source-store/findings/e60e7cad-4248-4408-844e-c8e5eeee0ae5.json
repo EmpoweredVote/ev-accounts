@@ -228,6 +228,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "da48e7f808789cf3686fc42d163bdf85122dad945c8ce5425d8a39b3d8dca14e",
+      "kind": "own-words",
+      "url": "https://churchvoterguides.org/senate-district-9/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "After the 2020 election, I saw many irregularities (to include my daughter’s affiliation change without her consent). I began investigating Colorado’s election system and process. My research identified multiple vulnerabilities and irregularities.",
+      "note": "Own written answer to a voter guide of a church group for the 2022 election for the State Senate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "29f7875e2cc551344edf6cd989b8dd20ce23b5a96698333a1027c5b1dd3a3071",
+      "kind": "own-words",
+      "url": "https://churchvoterguides.org/senate-district-9/",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "After the 2020 election, and seeing the overwhelming irregularities and vulnerabilities, the massive over-reach from our government, the removal of our freedoms, and the invasion of our borders, I knew I had to engage, and continue to fight and defend the Constitution.",
+      "note": "Own written answer to a voter guide of a church group for the 2022 election for the State Senate.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:57:12.572Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -310,6 +350,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://churchvoterguides.org/senate-district-9/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:57:12.572Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1,6 +1,88 @@
 {
   "politician_id": "780270d9-b8ad-417e-aea5-f462e3635374",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d3c64c0a8ae9ee486ca516edc5bba757587b9b3d4540b0b622bac4b3d9e8cd46",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/stl-county-council-chairwoman-discusses-gun-violence-in-area",
+      "date": "2023-08-08",
+      "date_precision": "day",
+      "passage": "I don't know the legislature is for state or federal level when it came to open-carry, but I don't believe that anybody expected to see teenagers walking down the street with automatic rifles.",
+      "note": "KMOX interview, on open carry and plans for county gun legislation",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9768348a1d35dd081a0fbc13e5670524bd40c76e6d2058af16baa71a4b4d33e9",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/stl-county-council-chairwoman-discusses-gun-violence-in-area",
+      "date": "2023-08-08",
+      "date_precision": "day",
+      "passage": "I don't have time for that, the community doesn't have time for that because we have real issues with automatic guns in the hands of teenagers.",
+      "note": "KMOX interview, responding to a colleague's Second Amendment statement",
+      "subjects": [
+        "Second Amendment",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f94f99a9dcda5577beab432cb1df4091b91c01f28d89456e7705eb6e0b904e85",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/stl-county-council-chairwoman-discusses-gun-violence-in-area",
+      "date": "2023-08-08",
+      "date_precision": "day",
+      "passage": "I'm not going to allow this conversation to turn into (a debate about second amendments right,",
+      "note": "KMOX interview, on framing of the county gun debate",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cefe9b1844fd95aa6099edf8dcd9847793ef9faae1aad8fb5ed14806c63af55f",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/stl-county-council-chairwoman-discusses-gun-violence-in-area",
+      "date": "2023-08-08",
+      "date_precision": "day",
+      "passage": "I feel that there something that we should be doing,",
+      "note": "KMOX interview, on the county addressing gun violence",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +113,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shalonda Webb\" St. Louis County Missouri guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }
