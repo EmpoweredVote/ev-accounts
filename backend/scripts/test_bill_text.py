@@ -113,6 +113,15 @@ class T(unittest.TestCase):
         self.assertEqual(bt.live_url('http://www.ncga.state.nc.us/Sessions/2013/Bills/Senate/HTML/S786v8.html'), 'https://www.ncleg.gov/Sessions/2013/Bills/Senate/HTML/S786v8.html')
         self.assertEqual(bt.live_url('http://example.org/legislature.mi.gov/x'), 'http://example.org/legislature.mi.gov/x')
 
+    def test_texas_and_pennsylvania_moved(self):
+        """Both old hosts only send you to the new one, so the reader refused 23 bills as another site's document (2026-12-23)."""
+        self.assertEqual(bt.live_url('http://www.legis.state.tx.us/tlodocs/86R/billtext/pdf/HB00896I.PDF'), 'https://capitol.texas.gov/tlodocs/86R/billtext/pdf/HB00896I.PDF')
+        pa = '://www.legis.state.pa.us/%s?txtType=PDF&sessYr=2021&sessInd=0&billBody=H&billTyp=B&billNbr=%s&pn=2121'
+        for old in ('http' + pa % ('CFDOCS/Legis/PN/Public/btCheck.cfm', '1872'), 'https' + pa % ('cfdocs/legis/PN/Public/btCheck.cfm', '1872')):
+            self.assertEqual(bt.live_url(old), 'https://www.palegis.us/legislation/bills/text/PDF/2021/0/HB1872/PN2121')
+        short = 'http://www.legis.state.pa.us/cfdocs/legis/PN/Public/btCheck.cfm?billNbr=5'
+        self.assertEqual(bt.live_url(short), short)   # an address with parts missing stays as it is
+
     def test_florida_and_north_carolina_number_resolutions_with_the_bills(self):
         """The dataset lists HR 319 of Florida as H 319, and H.R. 1083 of North Carolina as H 1083: one number series a chamber."""
         fl = {'kind': 'H', 'number': '319', 'state': 'FL', 'start': 2018, 'end': 2018}
