@@ -1029,6 +1029,46 @@
         "fetched_at": "2026-12-24T05:37:09.627Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "8d0537c7306668cb6d9cccc97aba517ce25bd393667488f1629f3fdd8cd68a16",
+      "kind": "own-words",
+      "url": "https://sdnewswatch.org/stories/as-lawmakers-raise-questions-election-officials-in-south-dakota-defend-states-electoral-system",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "“The point I’m coming from is that in the 2020 election … I had concerns with the way elections were being carried out,”",
+      "note": "Interview on a letter that asked South Dakota officials to preserve the records of the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fb50af2b807794f2d19fd1f4d1aed95a8cf4780c260a7b4db30c690101c0c024",
+      "kind": "own-words",
+      "url": "https://sdnewswatch.org/stories/as-lawmakers-raise-questions-election-officials-in-south-dakota-defend-states-electoral-system",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "“Some states were worse than others, but it just caused folks here in South Dakota to look into it a little more.”",
+      "note": "The next sentence of the same quotation, on how the 2020 election was carried out.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1124,6 +1164,19 @@
       ],
       "found": 2,
       "at": "2026-12-24T05:37:09.627Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://sdnewswatch.org/stories/as-lawmakers-raise-questions-election-officials-in-south-dakota-defend-states-electoral-system"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:33:59.676Z",
       "by": "source-collector"
     }
   ]

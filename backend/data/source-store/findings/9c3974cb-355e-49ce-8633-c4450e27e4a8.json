@@ -259,6 +259,46 @@
         "fetched_at": "2026-12-23T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "12ff25968c439b72622ecc6342f6ebac18fa538169f27a86b3d9306c31da702c",
+      "kind": "own-words",
+      "url": "https://www.kpcw.org/local-news/2021-01-11/rob-bishop-weighs-in-on-the-election-his-retirement-and-capitol-mob-assault",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "Could there have been some manipulation of the election? Possibly. But there is no firm evidence of it.”",
+      "note": "Radio interview, said on why he would not have voted against the electoral votes; member of Congress until January 2021, now in the Utah House.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b6020b5abf48274fd776650610dab7d038490f84bb9b3e04475d53d8365a22d0",
+      "kind": "own-words",
+      "url": "https://www.kpcw.org/local-news/2021-01-11/rob-bishop-weighs-in-on-the-election-his-retirement-and-capitol-mob-assault",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "“Certification is the responsibility of the state’s and you take the state’s word for it. But the other issue was, should there be some mechanism to go in there and look at what actually did take place in case there is some kind of irregularity that needs to be fixed going forward? And that's why whether one voted yes or no on Wednesday, you can justify it because there's basically two different questions that were being asked. Is there anything wrong with trying to investigate what actually took place? No, there's nothing wrong with that.”",
+      "note": "The same interview, on the votes of January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T08:33:59.676Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -433,6 +473,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.kpcw.org/local-news/2021-01-11/rob-bishop-weighs-in-on-the-election-his-retirement-and-capitol-mob-assault"
+      ],
+      "found": 2,
+      "at": "2026-12-24T08:33:59.676Z",
+      "by": "source-collector"
     }
   ]
 }
