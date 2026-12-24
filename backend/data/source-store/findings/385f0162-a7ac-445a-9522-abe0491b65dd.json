@@ -1,6 +1,28 @@
 {
   "politician_id": "385f0162-a7ac-445a-9522-abe0491b65dd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7b986e06a1aaa37a446efda0d85454474d634f994bdcb8104ad0fa3ff396f62f",
+      "kind": "own-words",
+      "url": "https://en.cibercuba.com/node/315565",
+      "date": "2025-11-26",
+      "date_precision": "day",
+      "passage": "I appreciate that the Trump administration is protecting our border and expelling criminals, but we must also ensure that families with clean records and asylum seekers under legal protection are not detained or deported without the ability to defend themselves",
+      "note": "Press conference at Miami's Freedom Tower on border protection and asylum seekers with legal protection",
+      "subjects": [
+        "asylum seekers",
+        "border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +40,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"René Garcia\" Miami-Dade County Florida asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

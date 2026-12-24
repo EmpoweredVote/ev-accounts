@@ -1351,6 +1351,27 @@
           "sha256": "cde505bf7906f185e04a030553828f69dc8642996d93e2e9340ff63d072a562f"
         }
       }
+    },
+    {
+      "id": "2d2caccbf565ffeabcbe23be3c1d0038bafab0358c39107c017b653355e9f67d",
+      "kind": "own-words",
+      "url": "https://senatedems.com/geiss/?p=5887",
+      "date": "2021-10-20",
+      "date_precision": "day",
+      "passage": "has issued the following statement after offering a resolution today that calls on the U.S. Centers for Disease Control and Prevention (CDC) to review and rescind an order that has sent asylum seekers from Haiti back to their country, which is in turmoil: “The humanitarian crisis in Haiti has been, and remains, a grave concern due to compounded tragedies of violence, political upheaval, and natural disasters. If we are to advance as a nation, we must continue to sharpen and refine our policies, especially when it comes to people yearning for a better life for themselves and their families. In this time of great upheaval, we must reassert ourselves as a global power rooted in kindness, humanitarianism, and justice.",
+      "note": "Senate press statement on her resolution asking the CDC to rescind its March 2020 order that sent Haitian asylum seekers back",
+      "subjects": [
+        "Title 42",
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1482,6 +1503,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Erika Geiss\" Michigan state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }
