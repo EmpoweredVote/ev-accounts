@@ -1333,6 +1333,47 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "cd160b0bace1091e091973cd2cacc91a7196a635968d88428d16ebde9cf19858",
+      "kind": "own-words",
+      "url": "https://indianasenatedemocrats.org/taylor-statement-on-gov-holcomb-deploying-indiana-national-guard-to-texas-border-for-political-stunt/",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "I am very disappointed that Governor Holcomb has decided to cave to political gamesmanship and use Hoosier citizens and asylum seekers as his pawns. Individuals trying to seek asylum deserve real and thoughtful immigration reform solutions—not this disgraceful game.",
+      "note": "Statement on the governor sending National Guard members to the Texas border.",
+      "subjects": [
+        "asylum seekers",
+        "National Guard"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ebc5baab5e69be498dac4b8aa188f89a5905fff08f42ce655736757ae98d568a",
+      "kind": "own-words",
+      "url": "https://indianasenatedemocrats.org/taylor-statement-on-gov-holcomb-deploying-indiana-national-guard-to-texas-border-for-political-stunt/",
+      "date": "2024-02-09",
+      "date_precision": "day",
+      "passage": "Instead of encouraging his party members in Washington to support the bipartisan effort to secure our southern border, he has decided to use state resources to put our citizens in danger for political expediency. Legitimizing this politically driven farce is a waste of time and resources, especially when we know Republicans in DC killed their OWN bill to support a solution at the southern border.",
+      "note": "Same statement.",
+      "subjects": [
+        "2024 Senate border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1507,6 +1548,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Greg Taylor\" Indiana state senator asylum seekers border immigration: finished; 3 pages listed, 2 opened, 1 would not open; 2 passages of own words kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T06:47:52Z",
+      "by": "border-security search of everyone, part 4"
     }
   ]
 }

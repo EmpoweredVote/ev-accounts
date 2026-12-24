@@ -1,6 +1,47 @@
 {
   "politician_id": "d7169049-314d-4545-ad82-e7d2817bbab2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5c25311b79cedf2b8538fa607548b1dbf4ea499a0758e75ffa5221de04451113",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50663903/how-utah-adopted-the-most-inclusive-in-state-tuition-policy-in-the-nation-for-refugees",
+      "date": "2023-01",
+      "date_precision": "month",
+      "passage": "I had to apply for political asylum here. I was lucky because my political asylum process took four months. That was very, very, very unusual because that process takes 10 years, seven years, eight years, 12 years. During that time, you are from nowhere. You are in a legal limbo. You are here, but at the same time, you are not here,",
+      "note": "To a newspaper, on the speaker's own asylum case.",
+      "subjects": [
+        "asylum process"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dbfd4cff8ed05d2f24fdc89746b4b76f51879cb56df6d9a7db1740becab38472",
+      "kind": "own-words",
+      "url": "https://CSMonitor.com/USA/2024/0307/How-one-Utah-city-bucks-the-divide-over-immigration",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "I want to see the border secure",
+      "note": "To a newspaper, on newcomers.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,47 @@
 {
   "politician_id": "71dd7378-972e-47a2-88fe-59b63b6f90f9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3a6c4af09039e827e4101f05ae5e7a7e1caab6ad8dc28e9ba7c2fac8af89dcc7",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/city-manager-says-organized-effort-230140268.html?fr=sycsrp_catchall",
+      "date": "2023-05",
+      "date_precision": "month",
+      "passage": "This is essentially human trafficking,",
+      "note": "At a city council meeting, on asylum seekers brought to the city by others.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e441b3a515413f3faaa963dd0c6a73ca45b7d0b327de2324c9b2a6c1ce1f7ebc",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/city-manager-says-organized-effort-230140268.html?fr=sycsrp_catchall",
+      "date": "2023-05",
+      "date_precision": "month",
+      "passage": "Any decent human being wouldn't drop off an animal where it wasn't able to obtain basic needs, let alone people.",
+      "note": "Same meeting.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T06:47:52Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
