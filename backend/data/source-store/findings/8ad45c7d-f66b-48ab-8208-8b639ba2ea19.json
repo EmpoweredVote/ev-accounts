@@ -51,6 +51,106 @@
         "fetched_at": "2026-12-24T05:37:09.627Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "b199e011ec314e4fe5bd6799e9d1b6593ce0218396773093f2d16ad0c8cb302c",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9405",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-38-2019",
+      "act": "sponsor",
+      "motion": "main sponsor",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the South Dakota House: main sponsor on SD-SB-38-2019, 2019. SB38 (2019 Regular): provide for the carrying of a concealed pistol without a permit. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "27a75683776d7338149e7d7626d84a304de3978910307d031b4ebe155989c567",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9724",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SD-HB-1041-2019",
+      "act": "sponsor",
+      "motion": "main sponsor",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the South Dakota House: main sponsor on SD-HB-1041-2019, 2019. HB1041 (2019 Regular): provide for the carrying of a concealed pistol without a permit. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "56521f25f9275276c955ada93f270d2ed65745c074e9e51204480c0eaace89d5",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/8755",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SB-104-2018",
+      "act": "sponsor",
+      "motion": "co-sponsor",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the South Dakota House: co-sponsor on SD-SB-104-2018, 2018. SB104 (2018 Regular): repeal and revise certain provisions relating to the requirements for a permit to carry a concealed pistol. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "0747b6f18373e23cca5c6ef76b4660ab66f2f944efea8f279492119dbc52fd12",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/9590",
+      "date": "2019-02-25",
+      "date_precision": "day",
+      "instrument_id": "SD-HB-1173-2019",
+      "act": "nay",
+      "motion": "floor vote, SD House",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the South Dakota House: nay on SD-HB-1173-2019, 2019-02-25. HB1173 (2019 Regular): permit the possession of firearms by certain employees. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -96,6 +196,21 @@
       "found": 1,
       "at": "2026-12-24T05:37:09.627Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Drew Dennert\" Brown County South Dakota guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "0e20c278-31ec-43bf-80dd-cc3682b2fdb8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "64ece194cceca32419a29741f5010ac851fa37fdf4c0b008641c8247b8673d9a",
+      "kind": "own-words",
+      "url": "https://ohiodems.org/?p=2624",
+      "date": "2022-10-27",
+      "date_precision": "day",
+      "passage": "Ohio can do better. We can elect Nan Whaley, Greg Landsman and Ohio Democrats up and down the ballot who will look out for us and our loved ones. Who will keep their promises to ‘do something’ to combat gun violence. And who will finally stand up to the gun lobby once and for all,",
+      "note": "Quoted as party chair at an event on state gun bills, including permitless carry; calls for action on gun violence",
+      "subjects": [
+        "general gun policy",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +52,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Elizabeth Walters\" Summit Ohio guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

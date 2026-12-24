@@ -1,6 +1,88 @@
 {
   "politician_id": "9ae00e7b-5758-4195-9381-3f9a44e6cb2a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8aefd04082ff999904722f83e4d553cdf00cfa5d3bb9f2cc207d07c003a9d3d9",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/tomknighton/2023/08/09/st-louis-gun-control-3-n73436",
+      "date": "2023-08-09",
+      "date_precision": "day",
+      "passage": "Any attempt to curtail the gun rights of law-abiding citizens in Missouri is a direct assault on our Second Amendment. As a steadfast defender of our constitutional rights, I remain unwavering in my commitment to our right to self-defense. I will always stand firm against any attempts that seek to undermine the ability of Missourians to protect themselves and their loved ones as efforts to prevent constitutional carry would.",
+      "note": "Statement to FOX 2 opposing proposed county gun legislation",
+      "subjects": [
+        "Second Amendment",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2d7c0aeebf8ba7d86cfcfa8af53031ae922d78c116e0bf576159268bc7e03cfb",
+      "kind": "own-words",
+      "url": "https://bearingarms.com/tomknighton/2023/08/09/st-louis-gun-control-3-n73436",
+      "date": "2023-08-09",
+      "date_precision": "day",
+      "passage": "Our focus must lie in the enforcement of existing laws and the removal of dangerous, criminal elements from our streets. That is why I will continue to champion our dedicated police officers and work tirelessly to secure the resources they require to ensure the safety of our community.",
+      "note": "Same statement, on enforcing existing laws instead of new ones",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "02201d730e1e91d304dec09ca3f34e9b44d9792e0c77b7b8f3f525d96412873e",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/stl-county-councilman-wants-better-gun-laws-enforcements",
+      "date": "2023-08-09",
+      "date_precision": "day",
+      "passage": "We have a society that isn't going to pay attention to no matter what law you make of limiting their gun use,",
+      "note": "KMOX interview, on a proposed county open-carry permit measure",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5d8a5784a9d835194b533c543efdf8afb964c3a75bae7a2120a3b9b67009d1ae",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/kmox/news/local/stl-county-councilman-wants-better-gun-laws-enforcements",
+      "date": "2023-08-09",
+      "date_precision": "day",
+      "passage": "The people I think (Webb) is trying to put the pressure on aren't going to pay attention to a law that she or the city makes when it comes to illegal use of weapons.",
+      "note": "KMOX interview, on a proposed county gun measure",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +113,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mark Harder\" St. Louis County Missouri guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

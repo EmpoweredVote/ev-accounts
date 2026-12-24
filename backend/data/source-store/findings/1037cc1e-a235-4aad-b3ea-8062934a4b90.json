@@ -1,6 +1,28 @@
 {
   "politician_id": "1037cc1e-a235-4aad-b3ea-8062934a4b90",
-  "findings": [],
+  "findings": [
+    {
+      "id": "19ee3d81928e57a12c8f5f24539aae80358e76a3fca1d615248f2778ae5f1b9b",
+      "kind": "own-words",
+      "url": "https://www.nashvillescene.com/news/citylimits/nashville-banner-issues-guns/article_0638e414-909c-11ef-92cd-671c39b61501.html",
+      "date": "2024-10-23",
+      "date_precision": "day",
+      "passage": "While reassuring the right to bear arms, mandatory background checks are essential for public safety. It is a common-sense measure that supports responsible gun ownership,",
+      "note": "Written answer to a Nashville Banner candidate questionnaire for state House District 50; supports mandatory background checks",
+      "subjects": [
+        "background checks",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +53,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jennifer Frensley Webb\" Nashville Tennessee guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

@@ -1,6 +1,32 @@
 {
   "politician_id": "810d225e-dd05-4763-ba02-9522e4d496e3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cf45dac62eaad7ac4688ce213e1c8ce113c7a931d9858690b5595d2287962325",
+      "kind": "record",
+      "url": "https://www.senate.mo.gov/16info/Journals/VDay0109141-30.pdf",
+      "date": "2016-09-14",
+      "date_precision": "day",
+      "instrument_id": "MO-SB-656-2016",
+      "act": "yea",
+      "motion": "floor vote, MO Senate: that SB 656 be passed, the objections of the Governor notwithstanding",
+      "gate_by_topic": {
+        "gun-policy": "pre-seating"
+      },
+      "note": "As a member of the Missouri Senate: yea on MO-SB-656-2016, 2016-09-14 (veto override, 24-6). SB 656 lets people carry a hidden gun without a permit. Cast in a state legislature before the present local office; census gate: pre-seating (another level of government).",
+      "subjects": [
+        "state gun bill, earlier office"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +57,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Bob Dixon\" Greene County Missouri guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }

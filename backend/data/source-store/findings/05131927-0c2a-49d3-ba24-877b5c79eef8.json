@@ -1,6 +1,95 @@
 {
   "politician_id": "05131927-0c2a-49d3-ba24-877b5c79eef8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6f9dc51883af2a1c27f9955047962e32ad5067d0d347aeace7f9517c1c1644c6",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/votes/board-bill.cfm?bbid=16317",
+      "date": "2023-11-17",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (final passage, 12-0)",
+      "local_record": true,
+      "note": "voted for St. Louis Board Bill 107, which bans open carry of guns in public in the city and takes effect only if the state gives the city back its power to regulate guns (final passage, 12-0) The page says: Shameem Clark Hubbard Aye",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "496c7ebb4374c0973e8a4003d3d32fe40a783036438c645bd1b49ba1ce6895c8",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=14249",
+      "date": "2023-07-20",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "co-sponsored St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit",
+      "local_record": true,
+      "note": "co-sponsored St. Louis Board Bill 29, which bans openly carrying a gun in the city without a concealed carry permit The page says: Co-Sponsors: Shameem ClarkHubbard",
+      "subjects": [
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3cc28db31637aba6c24bedbd4bd3b2017ec4d1ba8a1f1bd3f472a035ed3cd6a8",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=16329",
+      "date": "2023-09-29",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "main sponsor of St. Louis Board Bill 119, which makes it a city offense for people already barred by state law, such as people convicted of a felony, to have a gun (not passed)",
+      "local_record": true,
+      "note": "main sponsor of St. Louis Board Bill 119, which makes it a city offense for people already barred by state law, such as people convicted of a felony, to have a gun (not passed) The page says: Primary Sponsors: Shameem Clark Hubbard",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "262f6de9551df304d2e67d1991f6d92146d3613ecb8d0a7a7a72d0db671dd18b",
+      "kind": "record",
+      "url": "https://www.stlouis-mo.gov/government/city-laws/board-bills/boardbill.cfm?BBId=16330",
+      "date": "2023-09-29",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "main sponsor of St. Louis Board Bill 120, which makes it a city offense to give a gun to a minor without a parent's consent or to someone barred by state law from having one (not passed)",
+      "local_record": true,
+      "note": "main sponsor of St. Louis Board Bill 120, which makes it a city offense to give a gun to a minor without a parent's consent or to someone barred by state law from having one (not passed) The page says: Primary Sponsors: Shameem Clark Hubbard",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T08:33:54.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +119,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Shameem Clark Hubbard\" St. Louis Missouri guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T08:33:54.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 3"
     }
   ]
 }
