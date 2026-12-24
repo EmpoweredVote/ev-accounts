@@ -25,6 +25,226 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "97272db1c5d766276ef2da7014d49b31154c5b0354835a9ebe6315631798598d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB179",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-179-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-179-2021, AK House member, named on the official bill page as \"Johnson\"; date the bill was introduced.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-HB179-A.html",
+          "sha256": "1cc32b5f2d21aa77471dca82340e3498514d83c908b0acbf766050472b9cb284"
+        }
+      }
+    },
+    {
+      "id": "728661ff550fb990719d2254463dffccbe6086d13d3e5222a79c82f576f8c131",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=SB136",
+      "date": "2022-05-17",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-136-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor from the other chamber of AK-SB-136-2021, AK House member, named on the official bill page as \"Johnson\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-SB136-A.html",
+          "sha256": "b20be21a675e3ae846e529e0a7c14c898842b4d5f61555313ede8ddc2398bfff"
+        }
+      }
+    },
+    {
+      "id": "f8c99698d027bf98dd532b5d422b4e27d7655ba0865eea751da49c50d8fc0997",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB61",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-61-2023, AK House member, named on the official bill page as \"D.Johnson\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "c4593bbaceb0e4aa655b72a710c965df4f9b0aacebafba4aabc48b8149d85fe0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=00982",
+      "date": "2023-05-08",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12, 2023-05-08: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "32e1de0a0705fa8930eb807a90f96487608d03e3ecc152ba47fb9ff927865006",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=01162",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Concur, agreed to the Senate version, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Concur, agreed to the Senate version, yeas 28 nays 12, 2023-05-17: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "9f346f7e0632e7d78afa92f531752dbce7feed51b5e737f8e9ded99a0083d70d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR3",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HJR-3-2023, AK House member, named on the official bill page as \"D.Johnson\"; date the page shows the name added.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "fb7e25adb48fff67875a545ef34fc71f4e2210b6e56de33d46e11412e5a1dcc6",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HJR%20%203&Page=00786",
+      "date": "2023-04-19",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "House Third Reading Final Passage, passed, yeas 26 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Third Reading Final Passage, passed, yeas 26 nays 12, 2023-04-19: yea (tally 26–12); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "fcccdca8c097d0e025df22e7beddde003a213269bd66ac444642f866255cd3ac",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HJR%20%203&Page=03136",
+      "date": "2024-05-13",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "yea",
+      "motion": "House Concur, agreed to the Senate version, yeas 32 nays 7",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Concur, agreed to the Senate version, yeas 32 nays 7, 2024-05-13: yea (tally 32–7); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
     }
   ],
   "searches": [

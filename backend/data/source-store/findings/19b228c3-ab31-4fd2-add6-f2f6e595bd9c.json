@@ -25,6 +25,33 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7740d9a94dd4c43af8f05733224d5822753689cd57771c158274561150eb3729",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB143",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-143-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-143-2025, AK House member, named on the official bill page as \"Underwood\"; date the page shows the name added.",
+      "subjects": [
+        "ban on gun-owner lists",
+        "card codes for gun sellers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/34-HB143-A.html",
+          "sha256": "e6e0d774420edf2278d7304004a051b9fa38b4c09e5145e097d43df9f8f83687"
+        }
+      }
     }
   ],
   "searches": [

@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import fixture from './__fixtures__/officialRecords.json' with { type: 'json' };
-import { formatOfficialLine, isOfficialHost, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
+import { formatOfficialLine, formatSignedLine, isOfficialHost, loadOfficialRecords, membersFor, officialLinesFor, parseOfficialLine, verifyOfficialLine,
   type OfficialMember, type OfficialRecord, type OfficialRecordsFile, type OfficialSide } from './officialRecordEvidence.js';
 import { verifyEvidence } from './researchVerifier.js';
 
@@ -196,5 +196,40 @@ describe('official lines in verifyEvidence', () => {
       expect(await second('S.B. 921 history: 03/28/2023 Passed', { url: 'https://example.com/h' })).toBe('page-date');
       expect(await second('S.B. 921 history: 03/28/2023 Passed', { sha256: sha('x') })).toBe('page-date');
     });
+  });
+});
+
+/* The words are Idaho's own bill pages for S 1374 of 2024 and H 206 of 2019. */
+describe('a governor\'s signature on a saved official page', () => {
+  const U = 'https://legislature.idaho.gov/sessioninfo/2024/legislation/S1374/';
+  const S1374 = '03/22 Reported delivered to Governor at 4:40 p.m. on 03/21/24 03/27 Signed by Governor on 03/27/24 Session Law Chapter 206 Effective: 07/01/2024';
+  const H206 = 'Delivered to Governor at 10:15 a.m. on April 1, 2019 Reported Signed by Governor on April 2, 2019 Session Law Chapter 273';
+  const go = async (o: { text?: string; bill?: string; date?: string; line?: string; terms?: { state: string; start: string | null; end: string | null }[]; hash?: string } = {}) => {
+    const text = o.text ?? S1374;
+    const r = { state: 'ID', session: '2024 Regular Session', bill: 'S1374', chamber: 'Senate', date: o.date ?? '2024-03-27', act: 'signed',
+      url: U, file: 'p', sha256: o.hash ?? sha(text), printed: [], roster: '' } as OfficialRecord;
+    const L = await load({ f: { version: 1, records: [r], rosters: {} }, pages: { p: text } });
+    const who = { fullName: 'Brad Little', lastName: 'Little', politicianId: PARKER, governorTerms: o.terms ?? [{ state: 'ID', start: '2019-01-07', end: null }] };
+    return { v: check(verifyOfficialLine(o.line ?? formatSignedLine(r), U, L, who)), lines: officialLinesFor(L, who) };
+  };
+  it('accepts the governor of that day, and writes the same line it accepts', async () => {
+    const r = await go();
+    expect(r.v).toBe('verified');
+    expect(r.lines).toEqual([{ url: U, line: 'Official record ID 2024 Regular Session S1374: Signed by the Governor on 2024-03-27.' }]);
+    expect((await go({ text: H206, date: '2019-04-02' })).v).toBe('verified');
+  });
+  it.each([
+    ['a governor of another state', { terms: [{ state: 'TX', start: '2019-01-07', end: null }] }, 'governor-then'],
+    ['someone who took office later', { terms: [{ state: 'ID', start: '2024-03-28', end: null }] }, 'governor-then'],
+    ['a term with no start date', { terms: [{ state: 'ID', start: null, end: null }] }, 'governor-then'],
+    ['someone who was never governor', { terms: [] }, 'governor-then'],
+    ['the day it was delivered, not signed', { date: '2024-03-21' }, 'page-date'],
+    ['a page with no signature', { text: S1374.replace('Signed by Governor on', 'Vetoed by Governor on') }, 'page-date'],
+    ['a page signed by the Speaker', { text: S1374.replace('Signed by Governor', 'Signed by Speaker') }, 'page-date'],
+    ['a changed page', { hash: 'x' }, 'page-hash'],
+    ['another bill', { line: 'Official record ID 2024 Regular Session S1375: Signed by the Governor on 2024-03-27.' }, 'record-match'],
+  ])('refuses %s', async (_, o, why) => {
+    const r = await go(o); expect(r.v).toBe(why);
+    if (why !== 'record-match') expect(r.lines).toEqual([]);
   });
 });

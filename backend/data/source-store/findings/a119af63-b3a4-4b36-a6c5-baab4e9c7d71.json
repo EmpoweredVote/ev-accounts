@@ -40,6 +40,90 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7b79e329536b5c3c93e8b252cab74899daf81671c156e4cf88291c05e6591f88",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HB61",
+      "date": "2023-04-12",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-61-2023, AK House member, named on the official bill page as \"Allard\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "c4593bbaceb0e4aa655b72a710c965df4f9b0aacebafba4aabc48b8149d85fe0",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=00982",
+      "date": "2023-05-08",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Third Reading Final Passage Reconsideration, passed, yeas 28 nays 12, 2023-05-08: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "32e1de0a0705fa8930eb807a90f96487608d03e3ecc152ba47fb9ff927865006",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=H&Bill=HB%20%2061&Page=01162",
+      "date": "2023-05-17",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "yea",
+      "motion": "House Concur, agreed to the Senate version, yeas 28 nays 12",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK House, House Concur, agreed to the Senate version, yeas 28 nays 12, 2023-05-17: yea (tally 28–12); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
     }
   ],
   "searches": [

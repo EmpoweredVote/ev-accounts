@@ -25,6 +25,93 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "476d6f506889e91f7044af6d9319121449fe4d8be67150e66d0c34f69c19df5d",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0376/",
+      "date": "2025-03-13",
+      "date_precision": "day",
+      "instrument_id": "ID-H-376-2025",
+      "act": "nay",
+      "motion": "House Third Reading, passed, yeas 56 nays 10",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 56 nays 10, 2025-03-13: nay (tally 56–10); census gate: none.",
+      "subjects": [
+        "hidden guns at private or ticketed events on public property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-376-2025.introduced.txt",
+          "sha256": "d2d317bad36f991a432d73c3c49ebeed18cdd86de7aa814d733c197640d90a1a"
+        }
+      }
+    },
+    {
+      "id": "9ddc34e8ee2e54273e2f7c0bff487a6065d96b31a10f210991b93d83e5c2c148",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0048/",
+      "date": "2025-02-20",
+      "date_precision": "day",
+      "instrument_id": "ID-H-48-2025",
+      "act": "nay",
+      "motion": "House Third Reading, passed, yeas 65 nays 2",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 65 nays 2, 2025-02-20: nay (tally 65–2); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-48-2025.introduced.txt",
+          "sha256": "3a8ce974e33d9eda6d83b192babddfb709a16d7b9482b163b7f0ae27ebfa5b3c"
+        }
+      }
+    },
+    {
+      "id": "c1424308d3f0dd9be39c895b24ffe3db2c7a511020210cca91cd646786f9798f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0573/",
+      "date": "2026-02-13",
+      "date_precision": "day",
+      "instrument_id": "ID-H-573-2026",
+      "act": "yea",
+      "motion": "House Third Reading, passed, yeas 68 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID House, House Third Reading, passed, yeas 68 nays 0, 2026-02-13: yea (tally 68–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-573-2026.introduced.txt",
+          "sha256": "d5c9b5a734c63d256b00b8e7b9d53cfd79f376f44c4a8479912d917495e8df28"
+        }
+      }
     }
   ],
   "searches": [

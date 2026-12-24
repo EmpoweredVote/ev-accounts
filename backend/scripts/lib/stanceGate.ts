@@ -27,7 +27,7 @@ import { BLANK_REASONS } from '../../src/lib/blankReasons.js';
 import { namesPartyTagOrColour } from '../../src/lib/partyLabels.js';
 import { isRollCallXmlUrl, parseRollCallLine } from '../../src/lib/rollCallEvidence.js';
 import { isLegiscanUrl, parseLegiscanLine } from '../../src/lib/legiscanEvidence.js';
-import { isOfficialHost, parseOfficialLine } from '../../src/lib/officialRecordEvidence.js';
+import { isOfficialHost, parseOfficialLine, parseSignedLine } from '../../src/lib/officialRecordEvidence.js';
 import { isIgaRollCallUrl, parseIgaRollCallLine } from '../../src/lib/igaRollCallEvidence.js';
 import { isMaRollCallUrl, parseMaRollCallLine } from '../../src/lib/maRollCallEvidence.js';
 import { isStateRollCallUrl, parseStateRollCallLine } from '../../src/lib/stateRollCallEvidence.js';
@@ -398,7 +398,7 @@ export function checkStanceRow(
       if (isRollCallXmlUrl(url) && parseRollCallLine(e.snippet)) continue;
       if (isLegiscanUrl(url) && parseLegiscanLine(e.snippet)) continue;
       // A saved official vote or sponsor list (officialRecordEvidence.ts): the verifier refuses it without the page.
-      if (isOfficialHost(url) && parseOfficialLine(e.snippet)) continue;
+      if (isOfficialHost(url) && (parseOfficialLine(e.snippet) ?? parseSignedLine(e.snippet))) continue;
       if (isIgaRollCallUrl(url) && parseIgaRollCallLine(e.snippet)) continue;
       if (isMaRollCallUrl(url) && parseMaRollCallLine(e.snippet)) continue;
       // A legislature's own roll-call page (le.utah.gov svotes.jsp; stateRollCallEvidence.ts), Open States runs.
@@ -479,7 +479,7 @@ export function checkStanceRow(
     const loose = (t: string) => t.replace(/^([hs])b(?=\d)/, '$1');
     // An official record line names its bill in a field of its own ("H179" in Idaho, "HD815" in Massachusetts).
     const lineBill = (e: EvidenceRow): string[] => {
-      const line = isOfficialHost(e.source_url.trim()) ? parseOfficialLine(e.snippet) : null;
+      const line = isOfficialHost(e.source_url.trim()) ? parseOfficialLine(e.snippet) ?? parseSignedLine(e.snippet) : null;
       return line ? [line.bill] : [];
     };
     const snippetIdentifierSet = new Set(

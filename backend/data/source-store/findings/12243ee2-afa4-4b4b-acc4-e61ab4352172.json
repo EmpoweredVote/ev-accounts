@@ -25,6 +25,32 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b41f42b232c36cdbd60d59638fa0577eaf1b76f87ef0e34cabaa656d02cd2648",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=SB136",
+      "date": "2021-05-10",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-136-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-SB-136-2021, AK Senate member, named on the official bill page as \"Costello\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-SB136-A.html",
+          "sha256": "b20be21a675e3ae846e529e0a7c14c898842b4d5f61555313ede8ddc2398bfff"
+        }
+      }
     }
   ],
   "searches": [

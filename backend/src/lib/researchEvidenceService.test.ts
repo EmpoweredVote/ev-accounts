@@ -828,7 +828,9 @@ describe('validStoredSpan (I6)', () => {
     const url = 'https://mgaleg.maryland.gov/2024RS/bills/sb/sb0493f.pdf';
     const sponsor = 'Official record MD 2024 Regular Session SB493 (Senate): "Doe" (Jane Doe, District 17) is listed as a sponsor.';
     const vote = 'Official record MD 2024 Regular Session SB493 (Senate, 2024-03-01): "Doe" (Jane Doe, District 17) voted Yea.';
-    for (const line of [sponsor, vote]) {
+    // Governor Little's approval (id-s92, 2026-12-24) was refused: the verifier knew the signature line and this rule did not.
+    const signed = 'Official record MD 2024 Regular Session SB493: Signed by the Governor on 2024-04-25.';
+    for (const line of [sponsor, vote, signed]) {
       expect(validStoredSpan(line, line, url)).toBe(line);
       expect(validStoredSpan(line, line)).toBeNull();                                // no URL
       expect(validStoredSpan(line, line, 'https://a.example/sb0493f.pdf')).toBeNull(); // not an official site
