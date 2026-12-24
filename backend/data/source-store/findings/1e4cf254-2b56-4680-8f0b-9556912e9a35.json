@@ -1157,6 +1157,26 @@
           "sha256": "0f3fd3c54bed64e5461bceb2a939847b94a0c46c404d112bb4b4590365ef5ba4"
         }
       }
+    },
+    {
+      "id": "628aa9e0e7f4a55dc19765e2b40553d992889761a22305e6907948a6d8b86196",
+      "kind": "own-words",
+      "url": "https://sentinelcolorado.com/state-and-region-news/colorado-news-state-and-region-news/gop-gubernatorial-candidates-clash-on-budget-election-security-in-debate/",
+      "date": "2026-05-15",
+      "date_precision": "day",
+      "passage": "When asked if Joe Biden won the election, Bottoms answered “no,” while Kirkmeyer said “yes.”",
+      "note": "One-word answer in a debate, quoted by the news page. The question was about the 2020 presidential election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.628Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1247,6 +1267,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://sentinelcolorado.com/state-and-region-news/colorado-news-state-and-region-news/gop-gubernatorial-candidates-clash-on-budget-election-security-in-debate/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.628Z",
+      "by": "source-collector"
     }
   ]
 }

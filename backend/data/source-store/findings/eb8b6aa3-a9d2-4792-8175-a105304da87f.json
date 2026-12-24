@@ -243,6 +243,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "04eaa2790eb42091ab880ab25a9bb06cbccc8f969b13953788da8a40043deebf",
+      "kind": "own-words",
+      "url": "https://californiaglobe.com/fr/sen-wieners-bill-to-strip-nonprofit-status-from-groups-that-participated-in-jan-6-insurrection/",
+      "date": "2022-08-26",
+      "date_precision": "day",
+      "passage": "On January 6, 2021, pro-Trump extremists and insurrectionists – incited by the ‘Big Lie’ (the fraudulent notion that the 2020 election was stolen) and then-President Donald Trump – breached the United States Capitol. Five people were killed and hundreds were injured as a result of this insurrection. A variety of individuals and organizations – including nonprofits participated in the events on January 6th. Nonprofits raised millions of tax-free dollars off the ‘Big Lie’ that the 2020 presidential election was stolen.",
+      "note": "Own words on SB 834, a bill this person wrote.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.628Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -350,6 +370,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://californiaglobe.com/fr/sen-wieners-bill-to-strip-nonprofit-status-from-groups-that-participated-in-jan-6-insurrection/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.628Z",
+      "by": "source-collector"
     }
   ]
 }
