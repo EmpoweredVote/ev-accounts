@@ -1086,6 +1086,61 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "7bf2949164b02f644ffb6a0d1f0d1b6b6b1eba062d5b1b66bdea6b59b080d9e8",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "nay",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: nay (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "76c375d0cffadf1f12f8928580cec40a3e0f0098f5bfd5cb1966586e2c0cdf5f",
+      "kind": "record",
+      "url": "http://www.in.gov/apps/lsa/session/billwatch/billinfo?year=2013&session=1&request=getBill&doctype=HB&docno=1209",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1209-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HB-1209-2013 (LegiScan sponsor list): Environmental review of hydraulic fracturing..",
+      "subjects": [
+        "Requires state approval of an environmental compliance plan before fracking begins or expands a well's production area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:35:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HB-1209-2013.introduced.txt",
+          "sha256": "e85c3410ba9ce403e024ad1f22d38feacdd2947a1bdd24922493fb0ae9eef858"
+        }
+      }
     }
   ],
   "searches": [

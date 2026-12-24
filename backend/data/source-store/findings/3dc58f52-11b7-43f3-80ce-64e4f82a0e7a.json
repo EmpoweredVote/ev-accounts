@@ -1000,6 +1000,35 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3bd265456e6f6d7bf5965592299f5ecd9585b5f5b16c6e4457d1c68ad3f4a935",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "yea",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: yea (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
     }
   ],
   "searches": [

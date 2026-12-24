@@ -1648,8 +1648,8 @@ function readKansas(bodies: string[], r: KsVoteRef): KsVoteRecord | { refused: s
     const sub = [...html.matchAll(/<p class="list-hero-sub">([^<]*)<\/p>/g)];
     if (sub.length !== 1) return fail('the page prints no one question');
     question = htmlText(sub[0][1]).replace(/;$/, '');
-    const crumbs = [...html.matchAll(/<li class="breadcrumbs-item"><a href="\/([^/"]+)\/bills\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
-    const hero = [...html.matchAll(/gavel<\/span>\s*<a href="\/([^/"]+)\/bills\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
+    const crumbs = [...html.matchAll(/<li class="breadcrumbs-item"><a href="\/([^/"]+)\/(?:bills|resolutions)\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
+    const hero = [...html.matchAll(/gavel<\/span>\s*<a href="\/([^/"]+)\/(?:bills|resolutions)\/([A-Za-z]+\d+)\/">([^<]*)<\/a>/g)];
     if (crumbs.length !== 1 || hero.length !== 1 || crumbs[0][1] !== r.prefix || hero[0][1] !== r.prefix || crumbs[0][2] !== hero[0][2]) return fail('the page does not name one bill of this session');
     const b = ksBill(crumbs[0][2]);
     if (!b || ksBill(crumbs[0][3]) !== b || ksBill(hero[0][3]) !== b) return fail(`a bill the reader cannot read: ${crumbs[0][2]}`);

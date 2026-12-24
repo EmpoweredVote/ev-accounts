@@ -1386,6 +1386,113 @@
           "sha256": "baa62399bbd8b821967ea0e9dd64ec3ea364c237f49fcf7de803c4f9af0119ed"
         }
       }
+    },
+    {
+      "id": "3bd265456e6f6d7bf5965592299f5ecd9585b5f5b16c6e4457d1c68ad3f4a935",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014-02-26",
+      "date_precision": "day",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "yea",
+      "motion": "House - First reading: adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "IN House, House - First reading: adopted, 2014-02-26: yea (tally 79–14); census gate: none.",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
+    },
+    {
+      "id": "368be3d62507e1014440bf91380446745e5cba226754bb6f65b4e30bf5ce405a",
+      "kind": "record",
+      "url": "http://www.in.gov/apps/lsa/session/billwatch/billinfo?year=2013&session=1&request=getBill&doctype=HB&docno=1375",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "IN-HB-1375-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HB-1375-2013 (LegiScan sponsor list): Repeal of petroleum severance tax..",
+      "subjects": [
+        "Repeals the state severance tax on petroleum taken from the land after June 30, 2013"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:35:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HB-1375-2013.introduced.txt",
+          "sha256": "b6248ea43eb67a0d4403b062d16c95d2ad1d2839ea444d19cb6cf490ea5a0f09"
+        }
+      }
+    },
+    {
+      "id": "263a138f5e3cd74251e071703369f81fbb13552f9ec34eddc5dd8799ee0c41c9",
+      "kind": "record",
+      "url": "http://www.in.gov/apps/lsa/session/billwatch/billinfo?year=2013&session=1&request=getBill&doctype=HR&docno=0047",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "IN-HR-47-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HR-47-2013 (LegiScan sponsor list): Urging national policy makers to increase U.S. energy security..",
+      "subjects": [
+        "urges federal tax, regulatory and access policies that support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:35:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-47-2013.introduced.txt",
+          "sha256": "069fb6b602bd35b31aaf75b44aaedd8d8d0b1d7c5937eef2832bec13bee0e75d"
+        }
+      }
+    },
+    {
+      "id": "728027d2b555fae1b42dd32da11dad6cfa27ff1fbd0b46fb19a5bc035b2f6417",
+      "kind": "record",
+      "url": "http://iga.in.gov/legislative/2014/resolutions/house/simple/21",
+      "date": "2014",
+      "date_precision": "year",
+      "instrument_id": "IN-HR-21-2014",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of IN-HR-21-2014 (LegiScan sponsor list): A HOUSE RESOLUTION urging national policy makers to adopt an energy approach that increases United States energy security, achieves North American energy independence, ensures the availability of needed pipelines and infrastructure, stimulates the United States economy, and creates American jobs..",
+      "subjects": [
+        "urges the President to make tax, regulatory and access policies support developing natural resources"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:29:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/IN-HR-21-2014.amended.txt",
+          "sha256": "0dde4b1ad1936885ca9f9174c1d584d61ee3a2d01c4210dec131ff2fa3931813"
+        }
+      }
     }
   ],
   "searches": [

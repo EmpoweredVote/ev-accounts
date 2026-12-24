@@ -60,6 +60,23 @@ class T(unittest.TestCase):
             finally: bt.DATASETS = old
         self.assertEqual(got[0]['texts'][0]['state_link'], bt.live_url(oh))
 
+    def test_a_memorial_is_known_by_its_spelled_name(self):
+        """Idaho prints HOUSE JOINT MEMORIAL NO. 14 and no abbreviation: six right documents were refused (2026-12-23)."""
+        c = {'kind': 'HJM', 'number': '14', 'state': 'ID', 'start': 2018, 'end': 2018}
+        self.assertTrue(bt.number_seen(c, 'IN THE HOUSE OF REPRESENTATIVES HOUSE JOINT MEMORIAL NO. 14 BY WAYS AND MEANS COMMITTEE'))
+        self.assertTrue(bt.number_seen(dict(c, kind='SJM', number='102'), 'IN THE SENATE SENATE JOINT MEMORIAL NO. 102'))
+        for wrong in ('HOUSE JOINT MEMORIAL NO. 144', 'SENATE JOINT MEMORIAL NO. 14', 'HOUSE CONCURRENT MEMORIAL 14', 'HOUSE JOINT RESOLUTION NO. 14'): self.assertFalse(bt.number_seen(c, wrong), wrong)
+
+    def test_a_memorial_that_prays_has_the_words_of_a_bill(self):
+        """Arizona's memorials say "Your memorialist prays" and need not hold enact, section or resolve (SCM 1001 of 2015)."""
+        self.assertTrue(bt.BILL_WORDS.search('Your memorialist, the Senate of the State of Arizona, prays: 1. That the President not designate a monument.'))
+        self.assertFalse(bt.BILL_WORDS.search('Meetings and agendas. Find a legislator. Contact us.'))
+
+    def test_an_idaho_amendment_is_not_taken_for_the_bill(self):
+        u = 'https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2023/legislation/'
+        L = [{'type': t, 'state_link': u + f} for t, f in (('Introduced', 'H0120.pdf'), ('Engrossed', 'H0120E1.pdf'), ('Amendment', 'H0120A1.pdf'))]
+        self.assertEqual(bt.wanted(L, None)['state_link'], u + 'H0120E1.pdf')
+
     def test_an_amendment_is_not_taken_for_the_bill(self):
         ky = ['https://apps.legislature.ky.gov/recorddocuments/bill/18RS/SB249/bill.pdf', 'https://apps.legislature.ky.gov/recorddocuments/bill/18RS/SB249/SCA1.pdf']
         co = ['https://content.leg.colorado.gov/sites/default/files/documents/2024A/bills/2024a_159_01.pdf', 'https://content.leg.colorado.gov/sites/default/files/2024a_sb159_s_agr_001.pdf']
