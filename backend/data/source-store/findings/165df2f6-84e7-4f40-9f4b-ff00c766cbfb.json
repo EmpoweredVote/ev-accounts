@@ -1,6 +1,28 @@
 {
   "politician_id": "165df2f6-84e7-4f40-9f4b-ff00c766cbfb",
-  "findings": [],
+  "findings": [
+    {
+      "id": "84706e24e0a3ae8c07500a55276466865c9759472d2855e2130b180efd64b79f",
+      "kind": "own-words",
+      "url": "https://www.kentreporter.com/news/asylum-seekers-return-to-kent-hotel-after-testifying-to-county-committee/",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "We have a worker shortage and they could go to work,",
+      "note": "Phone interview with Kent Reporter on letting asylum seekers work while waiting for court hearings",
+      "subjects": [
+        "asylum seekers",
+        "work permits"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -17,6 +39,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Sarah Perry\" King County Washington asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

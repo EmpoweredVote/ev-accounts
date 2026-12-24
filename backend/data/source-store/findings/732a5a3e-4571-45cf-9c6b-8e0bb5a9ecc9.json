@@ -994,6 +994,69 @@
       }
     },
     {
+      "id": "a6608bc718d719a6cebe75f2a689baf9b8216a6cd9be33072008a4d72c6ced3a",
+      "kind": "own-words",
+      "url": "https://www.senatorjimrunestad.com/runestad-detroit-news-op-ed-ignoring-immigration-laws-impacts-residents/",
+      "date": "2024-01-18",
+      "date_precision": "day",
+      "passage": "Culpability for this crisis rests with the Biden administration, which has essentially opened our borders, and with the Whitmer administration, which has opened up our state coffers to people who entered the country illegally. Rather than incentivizing more migrants to settle in Michigan and compete with our own poor for scarce resources, our state leadership should be at the vanguard of the effort to persuade President Biden to control our borders, enforce our immigration laws, and halt the abuse of our asylum policies.",
+      "note": "Detroit News op-ed under his name, on federal border policy and asylum",
+      "subjects": [
+        "asylum",
+        "open border"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0c8915936503c4fee8a50b4902af0d8cf754a5a2dda1fb89a92219add91ecd8e",
+      "kind": "own-words",
+      "url": "https://www.senatorjimrunestad.com/runestad-detroit-news-op-ed-ignoring-immigration-laws-impacts-residents/",
+      "date": "2024-01-18",
+      "date_precision": "day",
+      "passage": "Under policies put in place by the Biden administration, these laws have been rendered meaningless. Since Jan. 20, 2021, there have been essentially no deterrents or penalties for entering the United States illegally, remaining here illegally, or abusing our asylum policies.",
+      "note": "Detroit News op-ed under his name, on penalties for illegal entry and asylum use",
+      "subjects": [
+        "asylum",
+        "illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "26f86d9bd5e9eac233b656e229ca7471334048a77cb4985d333169e22388c7a0",
+      "kind": "own-words",
+      "url": "https://www.senatorjimrunestad.com/runestad-detroit-news-op-ed-drivers-license-bills-would-make-immigration-crisis-worse/",
+      "date": "2023-12-08",
+      "date_precision": "day",
+      "passage": "That is especially true with regard to immigration policy — considering some 6.2 million people have crossed our border illegally since Jan. 20, 2021, and many of them have been allowed to remain here as they pursue frivolous asylum claims. It is not coincidental that the surge of new illegal immigration began at the same moment Biden’s presidency did. It is the direct and predictable result of policies and incentives that his administration put in place from day one.",
+      "note": "Detroit News op-ed under his name, on border crossings and asylum claims",
+      "subjects": [
+        "asylum",
+        "illegal crossing"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    },
+    {
       "id": "f0fbb08cbd833b8ff8add72ad70e537350aced3bb90e3c7936a7a11efb2f7779",
       "kind": "record",
       "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2023-SB-0593",
@@ -1173,6 +1236,20 @@
       "found": 1,
       "at": "2026-12-23T21:25:15.927Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jim Runestad\" Michigan state senator asylum seekers border immigration: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages of own words kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }

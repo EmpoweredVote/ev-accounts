@@ -1,6 +1,27 @@
 {
   "politician_id": "7a1c5c1c-9ea7-4770-b44b-f6891ba718fa",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cd440ef5aedcc1b80bcf713e52b028ca4731c558c4d35d16687495f7c540126b",
+      "kind": "own-words",
+      "url": "https://sltrib.com/news/2024/02/17/nine-venezuelan-family-members",
+      "date": "2024-02-17",
+      "date_precision": "day",
+      "passage": "that we are playing with people’s lives like that, that we don’t have a solution across the country for this sort of crisis.",
+      "note": "Said to a newspaper about a family of asylum seekers sent to Salt Lake City without a plan.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T04:03:19Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +37,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Alejandro Puy\" Salt Lake City Utah asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:03:19Z",
+      "by": "border-security search of everyone, part 2"
     }
   ]
 }
