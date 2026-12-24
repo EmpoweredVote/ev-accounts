@@ -465,6 +465,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e1931544f59855a97a0709e2485213e5cd0be3a70cefb38b595053736f026bc1",
+      "kind": "own-words",
+      "url": "https://news.wfsu.org/wfsu-local-news/2022-10-03/loranne-ausley-corey-simon-square-off-before-lively-tiger-bay-crowd",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "She asked him if he thought President Biden had been legitimately elected.“The election is done, President Biden is the president and we are worse for it.” [Fineout: “But do you think he was legitimately elected?”] “The election is done, President Biden is the president and I believe we are the worse for it.”",
+      "note": "Answer at a candidate forum, asked twice whether Biden was legitimately elected. The bracketed line is the moderator's.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T07:36:30.592Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0eba61240ea71d067a71b0fcbfe4a699e9ea8b388ae528e494d19f12a9bae072",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/560914-abortion-2020-among-differences-spotlighted-in-first-loranne-ausley-corey-simon-debate/",
+      "date": "2022-10-03",
+      "date_precision": "day",
+      "passage": "“I saw, like a lot of people saw, at the 11th hour where screen started going up at polling places and people didn’t want them to see their ballots being counted and all of these things that happen on Election Night, and then the national media gets out there and you all push this story that the Democratic Party sends you, and then folks are then put in a position to now have to choose, ‘Well, I don’t really believe the media but I guess I should believe them in this instance,'” Simon said. “It’s imperative that you all, as the media, tell the truth and not be so quick to be first but to be right, and that will restore our faith back in our election system, that will restore our faith in the media,” Simon continued. “But as long as you all come from a partisan position and you’re all looking to have your name at the top of the byline, our folks are going to continue to distrust the words that you put out there. And so the onus is on you all to tell the truth.”",
+      "note": "Said to a reporter after the same forum, on why the question was not answered with yes. \"Election Night\" is that of 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T07:36:30.592Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -581,6 +621,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://news.wfsu.org/wfsu-local-news/2022-10-03/loranne-ausley-corey-simon-square-off-before-lively-tiger-bay-crowd",
+        "opened by script: https://floridapolitics.com/archives/560914-abortion-2020-among-differences-spotlighted-in-first-loranne-ausley-corey-simon-debate/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T07:36:30.592Z",
+      "by": "source-collector"
     }
   ]
 }
