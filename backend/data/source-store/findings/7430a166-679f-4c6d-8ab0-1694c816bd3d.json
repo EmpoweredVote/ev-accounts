@@ -966,6 +966,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3d57dee6038ea7300f83fc27180d179507084db286e959fde2a3d1a6b23ea5b9",
+      "kind": "record",
+      "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4250",
+      "date": "2025-03-18",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Michigan House Bill 4250 (2025), public library freedom to read act",
+      "note": "As a state representative. The bill text is not on file; its title covers public libraries. A release of the two sponsors says it sets \"standard procedures for challenging the removal of books\" in public and district libraries.",
+      "subjects": [
+        "public libraries"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-11-01T08:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

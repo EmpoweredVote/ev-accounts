@@ -981,6 +981,51 @@
           "sha256": "da244fc9205b042744c371dfabc0dc7e563c23d17d6898f545ede97bf5c56ec8"
         }
       }
+    },
+    {
+      "id": "2513b205ee7e6a1fafd23fb1a5ce6dd5bb3b698f4be11d106a00d22bec2b6b43",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Ghazala_Hashmi#Campaign_themes",
+      "date": "2025-05-05",
+      "date_precision": "day",
+      "passage": "When they tried to ban books, I wrote and passed the bill to protect our schools.",
+      "note": "Written answer to a candidate survey, for lieutenant governor, on work as a state senator. The page says the answers were sent in on May 5, 2025.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-24T04:47:45Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ebd57811eee6f4db1676f1d0563c37b8ed2a68f8d161c28d9fad669b7c83507",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+sum+SB235",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "VA-SB-235-2024",
+      "act": "sponsor",
+      "motion": "sponsor; vetoed by the governor on March 8, 2024",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "As a state senator.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-10-30T23:02:04Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

@@ -581,6 +581,72 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f7d95f869145730f52f3a9ae60f2d652aa957d8c836949695d3cf773a1983f0d",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/text/politics/2026-02-26/arizona-gov-katie-hobbs-vetoed-these-bills-in-2026",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Knowledge is power, not a weapon, and at a time when literacy rates are on the decline nationwide, I will not support legislation that deprives our children of the resources they need to reach their full potential,",
+      "note": "Veto letter as governor on House Bill 2008 (2026), on dues of school libraries to library groups.",
+      "subjects": [
+        "library groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 12)",
+        "fetched_at": "2026-12-23T08:14:20Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6a99feeca2482f175f1f7577dd64cffcc8894d954f3abd8afc3fc45c08f4d0c5",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/79820?SessionId=128",
+      "date": "2024-06-18",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1007-2024",
+      "act": "vetoed",
+      "motion": "vetoed as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: vetoed by the governor on June 18, 2024.",
+      "subjects": [
+        "sexually explicit materials in schools"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2024-12-29T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b299525f36f2db3672d2519a2220ee44674952fe9342d54fd3faa483791ce882",
+      "kind": "record",
+      "url": "https://www.kjzz.org/text/politics/2026-02-26/arizona-gov-katie-hobbs-vetoed-these-bills-in-2026",
+      "date": "2026-04-07",
+      "date_precision": "day",
+      "act": "vetoed",
+      "motion": "Arizona House Bill 2008 (2026), School libraries; professional associations; prohibitions: vetoed as governor",
+      "note": "A radio station says the bill would have barred school libraries from paying dues to library groups with public money.",
+      "subjects": [
+        "library groups"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-11-08T09:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

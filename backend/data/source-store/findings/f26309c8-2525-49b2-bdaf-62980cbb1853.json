@@ -334,6 +334,52 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a29ed56ebb909b96fb75665c45ab0073080283098dfe9bd7a78b330c30aee032",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202320240AB1078&version=20230AB107893CHP",
+      "date": "2023-09-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1078-2023",
+      "act": "signed",
+      "motion": "signed into law as governor, chapter 229",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The printed law says: \"Approved by Governor September 25, 2023.\"",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2024-12-29T09:00:00Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "99048820de4785290e2532d75ae3702752790be55ddaf0f35a888d4e9d4f56ed",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202320240AB1825",
+      "date": "2024-09-29",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "California Assembly Bill 1825 (2024), California Freedom to Read Act: signed into law as governor, chapter 941",
+      "note": "The legislature's own history of the bill: approved by the governor on September 29, 2024. The bill text is not on file.",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2024-12-29T09:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

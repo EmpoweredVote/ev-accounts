@@ -271,6 +271,27 @@
         "fetched_at": "2026-12-22T15:26:29Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f7045e719440e22e98af21602e8f160b6d8482c32a27632a18e4c8f20aa2f613",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/S2726",
+      "date": "2026-08-10",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Massachusetts Senate Bill 2726 (2025-2026), Regarding free expression: signed into law as governor, chapter 189 of the Acts of 2026",
+      "note": "The legislature's own history of the bill: signed by the governor on August 10, 2026. The final text is not on file. A state representative who was at the signing writes that it keeps \"book bans out of schools and libraries\".",
+      "subjects": [
+        "book bans"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-10-25T08:00:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

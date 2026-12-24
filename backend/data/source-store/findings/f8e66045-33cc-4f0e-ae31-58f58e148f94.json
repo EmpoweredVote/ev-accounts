@@ -181,6 +181,56 @@
         "fetched_at": "2026-12-23T08:13:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "21ab86a03652fa5ae503deba187476bf246c7f498e8123afce0c750f709a4921",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12595/Overview",
+      "date": "2025-06-11",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-416-2025",
+      "act": "vetoed",
+      "motion": "vetoed as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: vetoed by the governor on June 11, 2025.",
+      "subjects": [
+        "bars removing school library books because of their ideas, viewpoint or authors"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-11-20T01:13:28Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55acb0d15b6d6b06c64f8498dd8c58c6204fa1e45f68bb436533287c96d0023d",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12653/Overview",
+      "date": "2025-06-02",
+      "date_precision": "day",
+      "instrument_id": "NV-AB-445-2025",
+      "act": "vetoed",
+      "motion": "vetoed as governor",
+      "gate_by_topic": {
+        "education-library-books": "none"
+      },
+      "note": "The legislature's own history of the bill: vetoed by the governor on June 2, 2025.",
+      "subjects": [
+        "protects library staff"
+      ],
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages step 12: the bill's own history in the legislature data set on disk",
+        "fetched_at": "2026-11-20T01:13:28Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [

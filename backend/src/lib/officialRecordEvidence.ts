@@ -10,7 +10,7 @@
  *   Official record ID 2024 Regular Session S1374: Signed by the Governor on 2024-03-27.
  *
  * The third kind is a governor's signature (Idaho, 2026-12-24). A bill page prints "Signed by Governor on 03/27/24" and
- * never a name, so an office check stands in for the name check, as on LegiScan's pages (legiscanEvidence.ts): the
+ * never a name (a Maryland chapter law ends "Approved by the Governor, April 25, 2024"), so an office check stands in for the name check, as on LegiScan's pages (legiscanEvidence.ts): the
  * person must hold a dated term as governor of that state that covers the day. Its record has act `signed`, prints no
  * names and names no roster; the saved page must print the signature and that day together.
  *
@@ -208,9 +208,9 @@ async function dateProblem(r: OfficialRecord, date: string, text: string, read: 
 }
 
 /** Does the page print a governor's signature on this day? The day must stand right after the words, not elsewhere on the page. */
-const printsSignature = (text: string, date: string): boolean => {
+export const printsSignature = (text: string, date: string): boolean => {
   const t = text.replace(/\s+/g, ' ');
-  return [...t.matchAll(/signed by (?:the )?governor(?: on)? /gi)].some((m) => {
+  return [...t.matchAll(/(?<!\bnot )\b(?:signed|approved) by (?:the )?governor(?: on|,)? /gi)].some((m) => {
     const rest = t.slice(m.index + m[0].length);
     const day = /^(?:\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|\d{4}-\d{2}-\d{2}|[A-Z][a-z]+\.? \d{1,2}, \d{4})/.exec(rest);
     return !!day && printsDate(day[0], date);
