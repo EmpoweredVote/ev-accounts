@@ -460,6 +460,152 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4e2d1d062d10f6943ced224f44a84f9b086e7a196f2551c766546f165d0e90a1",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2017R1/Measures/Overview/HB2711",
+      "date": "2017-04-25",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2711-2017",
+      "act": "nay",
+      "motion": "Third reading. Carried by Helm. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Helm. Passed., 2017-04-25: nay (tally 32–26); census gate: none.",
+      "subjects": [
+        "Pauses fracking for oil and gas statewide until the end of 2027"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:38.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2711-2017.engrossed.txt",
+          "sha256": "09791614c787e6dfa197fd86e1362a5362fd6fdeca16c40cb55f0c040227c2f8"
+        }
+      }
+    },
+    {
+      "id": "73473a5485a0a0d43f2bc69c3d59e67e5c26213484e3ef886ed7f2bfca0909c4",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-03-18",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "nay",
+      "motion": "Third reading. Carried by Fahey. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Fahey. Passed., 2019-03-18: nay (tally 42–12); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "d1dd6c947696dfb8e69a7d7aa1699c94c0ad96cd865e442bca421a38c3641186",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/HB2623",
+      "date": "2019-06-05",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-2623-2019",
+      "act": "nay",
+      "motion": "House concurred in Senate amendments and repassed bill.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, House concurred in Senate amendments and repassed bill., 2019-06-05: nay (tally 40–19); census gate: none.",
+      "subjects": [
+        "Bans fracking for oil and gas statewide until January 2, 2025"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-2623-2019.enrolled.txt",
+          "sha256": "e4ab8c3ac6666241c04a1dfdad1044f7df8afb28db64c84b83e676098beaa420"
+        }
+      }
+    },
+    {
+      "id": "73a2014a9aab9905ce0d8468c5a4b22d2d7dbc33f81735ba0081bdc5622b4617",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2019R1/Measures/Overview/SB256",
+      "date": "2019-03-19",
+      "date_precision": "day",
+      "instrument_id": "OR-SB-256-2019",
+      "act": "yea",
+      "motion": "Third reading. Carried by Gomberg, Smith DB. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Third reading. Carried by Gomberg, Smith DB. Passed., 2019-03-19: yea (tally 47–8); census gate: none.",
+      "subjects": [
+        "Bars state leasing in the territorial sea for oil and gas exploration, development or production",
+        "Bars state leasing in the territorial sea for activities that support drilling in adjacent federal waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-SB-256-2019.enrolled.txt",
+          "sha256": "b94112cecf9ef64fb89dfe7e428b9453a5d7fd679f57105542730327c483e971"
+        }
+      }
+    },
+    {
+      "id": "7da3823eb4a30c2d3e21f76a98ef162dfc863d205eae7facfd306966ee66b61c",
+      "kind": "record",
+      "url": "https://olis.oregonlegislature.gov/liz/2020S2/Measures/Overview/HB4302",
+      "date": "2020-08-10",
+      "date_precision": "day",
+      "instrument_id": "OR-HB-4302-2020",
+      "act": "yea",
+      "motion": "Rules suspended. Third reading. Carried by Reardon. Passed.",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OR House, Rules suspended. Third reading. Carried by Reardon. Passed., 2020-08-10: yea (tally 34–23); census gate: none.",
+      "subjects": [
+        "Resets well permit fees, including a higher yearly renewal fee after the first renewal"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OR-HB-4302-2020.enrolled.txt",
+          "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
+        }
+      }
     }
   ],
   "searches": [

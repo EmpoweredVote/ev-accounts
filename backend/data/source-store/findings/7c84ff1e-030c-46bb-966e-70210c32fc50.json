@@ -343,6 +343,58 @@
           "sha256": "277225c416cb6ed2f5c1c5a0bd29735619ab50fd96d849e79d0eb72d561ecc33"
         }
       }
+    },
+    {
+      "id": "01046df11aa640c168fb12d5a50bc00b3843bce726e2633dcbfc02fcecf62618",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4788&session=122&summary=B",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4788-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4788-2017 (LegiScan sponsor list): Off-Shore Drilling.",
+      "subjects": [
+        "Declares opposition to offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:44:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-4788-2017.introduced.txt",
+          "sha256": "df00b4d053668b39ef9941b9529af7ffd91ecb35f10f792218b1ec16b2b8bda2"
+        }
+      }
+    },
+    {
+      "id": "2c34512f02d32398502908869a7dfde4b4811558161fb9ce06fc86002ee82e08",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3087&session=123&summary=B",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "SC-H-3087-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-3087-2019 (LegiScan sponsor list): Offshore oil.",
+      "subjects": [
+        "bars state and local approval of facilities that support offshore seismic testing or bring offshore oil and gas ashore"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:42:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-H-3087-2019.introduced.txt",
+          "sha256": "1ae226e8f488664ba325cfcc968f3187d93c1f99113aa181867e08b8182ed1fe"
+        }
+      }
     }
   ],
   "searches": [

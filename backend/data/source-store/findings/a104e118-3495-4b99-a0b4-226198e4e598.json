@@ -454,6 +454,36 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6df6f80b1ebbc165ee4839f121796fa72709fc6b17cd0d99b67edd7a31cffd40",
+      "kind": "record",
+      "url": "https://www.house.mo.gov/Bill.aspx?bill=HR3737&year=2022&code=R",
+      "date": "2022-03-30",
+      "date_precision": "day",
+      "instrument_id": "MO-HR-3737-2022",
+      "act": "nay",
+      "motion": "House: HR 3737 HOUSE RESOLUTIONS",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "MO House, House: HR 3737 HOUSE RESOLUTIONS, 2022-03-30: nay (tally 93–42); census gate: multi-subject.",
+      "subjects": [
+        "Urges the president to rescind all drilling bans, which the recitals say include the Arctic National Wildlife Refuge ban",
+        "Urges an end to the cancellation of oil lease sales, including the Gulf of Mexico sale in the recitals"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/MO-HR-3737-2022.introduced.txt",
+          "sha256": "fd47a06014079e741334dba6c8a50f2ba8e98a15d07a3af95bad2821a8112322"
+        }
+      }
     }
   ],
   "searches": [

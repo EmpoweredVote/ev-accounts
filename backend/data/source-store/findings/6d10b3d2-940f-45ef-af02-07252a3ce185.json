@@ -615,6 +615,89 @@
         "fetched_at": "2026-12-23T08:23:22.250Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "7dc4239a17212badbde68dbb9b1a867bfd07becff7f41eec2e42943c93b21f4c",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4956&session=119&summary=B",
+      "date": "2012-04-25",
+      "date_precision": "day",
+      "instrument_id": "SC-H-4956-2011",
+      "act": "yea",
+      "motion": "House: Passage Of Joint Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SC House, House: Passage Of Joint Resolution, 2012-04-25: yea (tally 63–38); census gate: none.",
+      "subjects": [
+        "Asks the president to lift the 2010 ban on offshore drilling exploration",
+        "Asks federal agencies to speed up oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/SC-H-4956-2011.comm-sub.txt",
+          "sha256": "eac6992c8968c3fc27503d4a1523a35ed6469b647570341ed01f10c1b0a53379"
+        }
+      }
+    },
+    {
+      "id": "1a1106bc3c5b22a8aa427c618a8387af9938c2045ddbc92cd53115e86c3d38f3",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=4956&session=119&summary=B",
+      "date": "2011",
+      "date_precision": "year",
+      "instrument_id": "SC-H-4956-2011",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-H-4956-2011 (LegiScan sponsor list): Offshore drilling.",
+      "subjects": [
+        "Asks the president to lift the 2010 ban on offshore drilling exploration",
+        "Asks federal agencies to speed up oil and gas permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:16:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/SC-H-4956-2011.comm-sub.txt",
+          "sha256": "eac6992c8968c3fc27503d4a1523a35ed6469b647570341ed01f10c1b0a53379"
+        }
+      }
+    },
+    {
+      "id": "8f01dc87098d7631b954b8b4cd071e0dc5a2b67132779d7dc60dda1aa68e33b8",
+      "kind": "record",
+      "url": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1150&session=124&summary=B",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SC-S-1150-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of SC-S-1150-2021 (LegiScan sponsor list): Petroleum and natural gas.",
+      "subjects": [
+        "Encourages domestic oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T03:46:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-11/SC-S-1150-2021.introduced.txt",
+          "sha256": "412262f8550cdcf53168b4bb6da5b49d59b49e03b55c3ff523a5ed5f92a660c5"
+        }
+      }
     }
   ],
   "searches": [

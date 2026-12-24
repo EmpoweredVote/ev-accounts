@@ -420,6 +420,13 @@ def unnumbered_draft(c, f, url, listed):
     return bool(re.search(rf"\b{c['start'] % 100:02d} RS BR \d+", f[:300])) and (ot.title_share(c['title'], f) or 0) >= 0.8
 
 
+def missouri_heading(c, f):
+    """Missouri's title on file is a summary line the bill does not print. Its heading ties it to one session instead: the Assembly's number and FIRST or SECOND REGULAR SESSION."""
+    if c['state'] != 'MO' or c['special']: return False
+    session = r'(?i)\b%s\s+REGULAR\s+SESSION\b' % ('FIRST' if c['start'] % 2 else 'SECOND')
+    return bool(re.search(session, f[:1500])) and bool(re.search(rf"(?i)\b{98 + (c['start'] - 2015) // 2}(?:ST|ND|RD|TH)\s+GENERAL\s+ASSEMBLY\b", f[:1500]))
+
+
 def check_identity(c, blob, ftype, text, url, session_proof=None):
     """Raise Refusal unless the document is this bill. Returns the evidence in words."""
     f = ot.flat(text); low = f.lower()
@@ -437,7 +444,7 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
         if m and (int(m[1]), m[2].upper()) != (leg, c['special'] or 'R'): raise Refusal('wrong-document', f'the page is session {m[1]}({m[2]}), the bill is {leg}({c["special"] or "R"})')
     shares = [s for s in (ot.title_share(c['title'], f), ot.title_share(c['title2'], f)) if s is not None]
     share = max(shares, default=None)
-    if share is not None and share < ot.TITLE_SHARE and c['state'] != 'MI':   # Michigan's title on file is a catchline the text does not print
+    if share is not None and share < ot.TITLE_SHARE and c['state'] != 'MI' and not missouri_heading(c, f):   # Michigan's title on file is a catchline the text does not print
         raise Refusal('wrong-document', f'only {share:.0%} of the title words are in the text')
     if not session_proof:   # nothing ties this document to one session: it must say the year itself (the same number comes back every session)
         yrs = {str(y) for y in range(c['start'], c['end'] + 1)}; two = {y[2:] for y in yrs}
