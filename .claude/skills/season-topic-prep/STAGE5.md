@@ -951,7 +951,10 @@ built by code from the findings' own URLs. The summary is the profile's paragrap
 and the reference list is its `sources`. It has **no direction marker and no effect on the compass**: a person with
 no rung keeps an empty spoke. A `doesnt-fit` summary ends with one more sentence, with no marker, saying in plain words
 why the evidence does not place the person (`"why": true`; Chris Andrews, 2026-12-22): the reason comes from the code's
-open note, the lint requires it, and both checkers judge it (rule 12). Design, the seven writing rules (§5), the check (§6) and storage (§7):
+open note, the lint requires it, and both checkers judge it (rule 12). A **seated** person's summary names any act or
+statement that could point to another rung and says in the same sentence why it weighed less, without naming a rung
+(Chris Andrews, 2026-12-23; rule 3 of the writer and checker templates; it replaces "nothing may point to the other
+side" in the design). Design, the seven writing rules (§5), the check (§6) and storage (§7):
 `docs/superpowers/specs/2026-11-22-position-summaries-and-local-officials-design.md`. Rulings: RULINGS.md, "Position
 summaries". Everything is written to the **draft** season; voters see it when the season opens, and a blank
 (`value = 0`) shows its summary only when it is a checked summary (its `summary_sha256` matches the stored text).
