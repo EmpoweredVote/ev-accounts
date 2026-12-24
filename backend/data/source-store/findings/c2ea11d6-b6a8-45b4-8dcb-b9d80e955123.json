@@ -1,6 +1,27 @@
 {
   "politician_id": "c2ea11d6-b6a8-45b4-8dcb-b9d80e955123",
-  "findings": [],
+  "findings": [
+    {
+      "id": "947653503073fff9b414230c44a4dfb4ac64946570392dd1fbc97997c349e074",
+      "kind": "own-words",
+      "url": "https://www.votepauladavis.com/#:~:text=Defend%20the%202nd%20Amendment",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Defend the 2nd Amendment",
+      "note": "Own campaign site for the state house, in a list of what the candidate will do.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T09:39:18Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

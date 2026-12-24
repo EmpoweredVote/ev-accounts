@@ -1,6 +1,27 @@
 {
   "politician_id": "3b0bc7b5-c1c3-4e78-b92c-cd1e71cd3aab",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b9f9d80b7491ffd5930d836d427cfd86c155aaa665c0856847dcdca885358aa6",
+      "kind": "own-words",
+      "url": "https://www.fcnp.com/2019/05/24/f-c-council-member-letty-hardi-announces-re-election-bid/",
+      "date": "2019-05-24",
+      "date_precision": "day",
+      "passage": "4 years ago, we didn’t yet have a more restrictive gun ordinance, bikeshare, pedestrian improvements, an expanded Mt. Daniel, new restaurants, downtown tree lights, new public parking spaces, a Miller House, curbside composting, updated parks, pinwheel gardens, recognition of Indigenous People’s Day or Hispanic Heritage Month…there is a lot to be proud of",
+      "note": "Own announcement of a second run for city council, in a list of changes in the first term.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:00:26Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

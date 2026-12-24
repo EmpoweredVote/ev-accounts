@@ -1,6 +1,27 @@
 {
   "politician_id": "7fe71f7e-5e4c-5e2a-ad68-4b946af96d3c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "940eb15f23c4f59f2ae367d672028fc88c8b36edfc8ed1c003ee887cd0bd8056",
+      "kind": "own-words",
+      "url": "https://www.janesauterforidaho.com/#:~:text=I%20will%20work%20to%20protect",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I will work to protect the unborn, defend the Second Amendment, support law enforcement",
+      "note": "Own campaign site, after winning a seat in the state house.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T08:26:16Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

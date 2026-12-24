@@ -1,6 +1,27 @@
 {
   "politician_id": "aa82a1c2-781b-5691-85fa-1eb0ad73859b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f13cbcc2bbc52faaa664fd030e0940d1daacc160143bfb7515bc3f6726f6bc71",
+      "kind": "own-words",
+      "url": "https://voteforvarnadore.com/#:~:text=A%20staunch%20supporter%20of%20the",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A staunch supporter of the Second Amendment and individual liberty, Jordan will fight every day to preserve the freedoms that make Florida strong.",
+      "note": "Own campaign site for the state house, in the third person.",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T07:27:20Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

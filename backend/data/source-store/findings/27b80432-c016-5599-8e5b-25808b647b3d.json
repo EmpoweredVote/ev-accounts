@@ -1,6 +1,28 @@
 {
   "politician_id": "27b80432-c016-5599-8e5b-25808b647b3d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f8dbafdfa7949fbd8e68742d9fdd76237c58a676ea1b8e7caf97f878fb2ef911",
+      "kind": "record",
+      "url": "https://www.indianahouserepublicans.com/members/general/ben-smaltz/",
+      "date": "2010-01-26",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Indiana House Bill 1068 (2010), to protect the personal data of gun owners: the House passed it with an amendment by Yarde",
+      "note": "A release on the state house caucus site, as a state representative. Only this description of the bill is on file. The page says: Rep. Yarde Contributes to Final House Version of Law STATEHOUSE-House Bill 1068, which will protect personal statistics about gun owners, passed the Indiana House today with an amendment from Rep. Dave Yarde.",
+      "subjects": [
+        "gun owner records"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T09:36:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

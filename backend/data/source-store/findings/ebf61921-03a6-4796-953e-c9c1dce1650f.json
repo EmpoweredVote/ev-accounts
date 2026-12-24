@@ -1,6 +1,28 @@
 {
   "politician_id": "ebf61921-03a6-4796-953e-c9c1dce1650f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e2a543a99e01ae9ddca0d587f35e16f56640ac317eb39bb15312dc34a57af4f1",
+      "kind": "record",
+      "url": "https://senado.pr.gov/document_vault/diario_sesiones/040626.pdf",
+      "date": "2026-04-06",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Puerto Rico Senate Resolution 477 (2026), ordering a study of access to guns for emergency medical technicians",
+      "note": "Senate journal, as a senator. In English: orders a Senate committee to study whether to authorize, regulate or make easier access to guns for emergency medical technicians. The page says: Por la señora Barlucea Rodríguez: “Para ordenar a la Comisión de Seguridad Pública y Asuntos del Veterano del Senado de Puerto Rico realizar una investigación exhaustiva sobre la viabilidad jurídica, reglamentaria y de política pública de autorizar, regular o facilitar el acceso a armas de fuego por parte de los técnicos de emergencias médicas",
+      "subjects": [
+        "guns for emergency workers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T05:03:24Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,47 @@
 {
   "politician_id": "6aa4243e-fc21-4a1d-acdd-3889d5c79301",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4dd9faaae7ec306bedb137ccc48b83d1d0189f2db2fab5e0c622f669f699c4e3",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections-news/durham-city-council-at-large-shanetta-burris/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Guns are far too accessible to our youth. We need to implement strategies that will ensure that young people are not able to purchase illegal firearms.",
+      "note": "Written answer to a newspaper questionnaire, as a candidate for city council.",
+      "subjects": [
+        "access to guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:05:12Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf7f0e5f0c09a1b2e9858d70f27917ff1f059e2148d38bc616c788d7ff1352d5",
+      "kind": "own-words",
+      "url": "https://indyweek.com/news/elections-news/durham-city-council-at-large-shanetta-burris/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "It is my belief that the root causes of gun violence can be attributed to income disparities, accessibility of firearms, an under-resourced social safety net, prolonged exposure to gun violence, and hopelessness.",
+      "note": "Same questionnaire, on the causes of gun violence.",
+      "subjects": [
+        "access to guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:05:12Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

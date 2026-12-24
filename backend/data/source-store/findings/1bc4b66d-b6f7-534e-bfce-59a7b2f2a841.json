@@ -1,6 +1,27 @@
 {
   "politician_id": "1bc4b66d-b6f7-534e-bfce-59a7b2f2a841",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f7aacf2cc810c3291e0832548b33530b7be57945711432cce09471330b333449",
+      "kind": "own-words",
+      "url": "https://www.markproctortn.com/#:~:text=Mark%20Proctor%20has%20been%20named",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Mark Proctor has been named a 2026 Gun Sense Candidate by Moms Demand Action in recognition of his commitment to preventing gun violence and building safer communities.",
+      "note": "Own campaign site for the state house, in the third person.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T10:31:33Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

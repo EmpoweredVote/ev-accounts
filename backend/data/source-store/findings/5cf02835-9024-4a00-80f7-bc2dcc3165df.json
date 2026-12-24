@@ -1,6 +1,28 @@
 {
   "politician_id": "5cf02835-9024-4a00-80f7-bc2dcc3165df",
-  "findings": [],
+  "findings": [
+    {
+      "id": "6a2eb3446e98bdc364793beca7380127b1462f4270c4e1aba5a33ca28cc6020c",
+      "kind": "own-words",
+      "url": "https://www.timmcosker.com/priorities",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "To attack gun violence, we need the resources to track and staff appropriately in affected neighborhoods. We need the ability to enforce current gun laws - to crack down on illegal guns, better enforce and regulate gun shows, eliminate ghost guns, and ensure thorough background checks.",
+      "note": "Own campaign site for city council.",
+      "subjects": [
+        "background checks",
+        "ghost guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T02:58:07Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
