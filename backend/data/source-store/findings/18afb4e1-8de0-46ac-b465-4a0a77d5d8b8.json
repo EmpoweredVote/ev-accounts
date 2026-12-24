@@ -175,6 +175,81 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b68581209b48c79831df5b57c0f692d221e539e2f5efef9947d6b41c289e9663",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1279",
+      "date": "2022-03-23",
+      "date_precision": "day",
+      "instrument_id": "CO-HB22-1279-2022",
+      "act": "yea",
+      "motion": "Third reading, Bill",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO Senate, Third reading, Bill, 2022-03-23: yea (tally 20–15); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "8a52c98679acf6d59514b840a99a4c57902e3974101d45fbe982c3e67d8acc68",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb21-142",
+      "date": "2021-03-30",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-142-2021",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO Senate, BILL, 2021-03-30: yea (tally 19–15); census gate: none.",
+      "subjects": [
+        "publicly funded abortion: provider and site rules eased"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7ac844f696ae74e7f466c93ac42a629465a11a3b2c725197ee64ab9cd28cd88a",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb23-190",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-190-2023",
+      "act": "yea",
+      "motion": "BILL",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "CO Senate, BILL, 2023-03-22: yea (tally 22–13); census gate: none.",
+      "subjects": [
+        "deceptive abortion advertising and pill reversal ban"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [

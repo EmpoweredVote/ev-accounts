@@ -787,6 +787,28 @@
           "sha256": "ab703291058952840d2f094c8cb2514b194649d2f020a9a336401a1851d7db7c"
         }
       }
+    },
+    {
+      "id": "c6b4b5e8f7908c8dee39c05c25dc0938dc62bceb4b446925de3d2b13482fa4a7",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84479",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2653-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2653-2026 (LegiScan sponsor list): Abortion; repeals..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T15:56:57.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
