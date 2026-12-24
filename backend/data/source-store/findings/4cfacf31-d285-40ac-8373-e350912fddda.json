@@ -4141,6 +4141,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "adf9b8ff206721a977bc5f908299df6ca63680ef892983c0bec357466687a577",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AJR22",
+      "date": "2022-01-05",
+      "date_precision": "day",
+      "passage": "the Legislature condemns the insurrection and assault on our democracy on January 6, 2021",
+      "act": "sponsor",
+      "motion": "CA AJR 22 (2022): urges the January 6 committee to uncover the facts",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.624Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1e7a0b73958802c66555df0efc8a1efc9b56f2731dc672a1eb8ef4f4959031f2",
+      "kind": "own-words",
+      "url": "https://a23.asmdc.org/press-releases/20210106-assemblymember-berman-condemns-violent-siege-united-states-capitol",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Today we saw our nation's Capitol come under attack, an attempted coup to disrupt one of the foundational bedrocks of our democracy - the peaceful transition of power after a free and fair election.",
+      "note": "Own statement on the day of the attack on the U.S. Capitol.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.624Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -4281,6 +4323,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AJR22",
+        "opened by script: https://a23.asmdc.org/press-releases/20210106-assemblymember-berman-condemns-violent-siege-united-states-capitol"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:37:09.624Z",
+      "by": "source-collector"
     }
   ]
 }

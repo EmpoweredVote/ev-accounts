@@ -1783,6 +1783,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "620d3a9834c3499e84a4c3e3304c18b9ce03f27704f67e145b9c5c29aea0ede0",
+      "kind": "record",
+      "url": "https://californiaglobe.com/fr/nine-state-lawmakers-send-letter-to-ag-bonta-urging-him-to-seek-court-removal-of-trump-from-2024-primary-ballot/",
+      "date": "2023-09",
+      "date_precision": "month",
+      "passage": "interrupt the certification of the 2020 Presidential election that Mr. Trump lost,",
+      "act": "signed",
+      "motion": "Signed: letter of California legislators to the state Attorney General, September 2023",
+      "note": "Letter of nine California legislators to the state Attorney General on the 2024 ballot, quoted in this news report, which names every signer. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.627Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1918,6 +1940,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://californiaglobe.com/fr/nine-state-lawmakers-send-letter-to-ag-bonta-urging-him-to-seek-court-removal-of-trump-from-2024-primary-ballot/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.627Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1038,6 +1038,28 @@
           "sha256": "575d9d4c65845557b93d0bad7591bee9361435ae9b30ad1efc03121663f67746"
         }
       }
+    },
+    {
+      "id": "ecbbe3697c406cd00a79a6c0e693c6cc5652eeb9fb716631e5a26039254dd34c",
+      "kind": "record",
+      "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "condemn the efforts of the insurrectionary mob on January 6, 2021, to threaten members of Congress and prevent the certification of the electors to declare Joseph R. Biden and Kamala D. Harris as President-Elect and Vice President-Elect of the United States",
+      "act": "sponsor",
+      "motion": "OH HR 14 (2021): condemns the January 6 attack on the U.S. Capitol",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.623Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1181,6 +1203,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://search-prod.lis.state.oh.us/api/v2/general_assembly_134/legislation/hr14/00_IN/pdf/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.623Z",
+      "by": "source-collector"
     }
   ]
 }

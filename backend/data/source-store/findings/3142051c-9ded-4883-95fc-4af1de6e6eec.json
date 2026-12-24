@@ -1640,6 +1640,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "89b926f5207d3923943467c200e015dc01c9ec97f64fd0abd5ef2a1d8e9a39b8",
+      "kind": "record",
+      "url": "https://www.coloradopolitics.com/wp-content/uploads/2021/01/dd8d9dd5b1935bc53bcfdeaed3add425.pdf",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "You and President Trump attempted to overturn the November 2020 elections after dozens of judges, the U.S. Supreme Court, and even the President’s own Attorney General rejected the false and outrageous claims that have fomented the violence we saw yesterday. You are directly responsible for the destruction and mayhem that engulfed the U.S. Capitol and American democracy yesterday. Never in our history has such a baseless attempt to subvert the will of the voters been allowed to fester into violence inside the United States Capitol.",
+      "act": "signed",
+      "motion": "Signed: letter to Colorado Representatives Boebert and Lamborn, January 7, 2021",
+      "note": "Letter of Colorado legislators, city officials and groups to two members of Congress, printed in full with all names in this file. Its first sentence speaks of \"Joe Biden's victory\". This signer was a state senator then. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.626Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1765,6 +1787,19 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.coloradopolitics.com/wp-content/uploads/2021/01/dd8d9dd5b1935bc53bcfdeaed3add425.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.626Z",
+      "by": "source-collector"
     }
   ]
 }
