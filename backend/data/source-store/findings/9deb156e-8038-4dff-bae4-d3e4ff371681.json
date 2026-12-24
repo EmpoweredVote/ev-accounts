@@ -1,6 +1,29 @@
 {
   "politician_id": "9deb156e-8038-4dff-bae4-d3e4ff371681",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3c0f738f624b43d389a199cb5afa1c8095b604a6891c651f6effd1c0d1848a3e",
+      "kind": "own-words",
+      "url": "https://www.gabriannagratzolforsenatedistrict11.org/about-1",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’m a founding board member of a nonprofit created for left leaning individuals who own firearms and want to protect second amendment rights in a way that prioritizes safety, equity, and responsible legislation around firearms.",
+      "note": "About page of the campaign site for State Senate District 11, on a firearm owners' nonprofit",
+      "subjects": [
+        "Second Amendment",
+        "gun legislation",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -100,6 +123,21 @@
       "found": 0,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches with no topic word (own site; questionnaires; interviews and opinion pieces): finished; robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T16:47:28Z",
+      "by": "person-pages test, three searches with no topic word (step 3)"
     }
   ]
 }

@@ -62,6 +62,27 @@
         "fetched_at": "2026-12-23T22:05:16.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8cd8a2aa1097e0058ab8702a1608cdde30dece227629180d5c0161daa1a940aa",
+      "kind": "own-words",
+      "url": "https://www.blayneosborn.com/#issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Voter ID & Election Integrity Fighting to protect every legal vote and ensure secure elections in Nevada.",
+      "note": "Campaign site, Assembly District 39; heading and text on voter ID and election integrity",
+      "subjects": [
+        "voter ID",
+        "election security"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages test, three searches with no topic word (step 3)",
+        "fetched_at": "2026-12-24T16:47:28Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -176,6 +197,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID",
+        "proof of citizenship",
+        "voting rights"
+      ],
+      "places": [
+        "three searches with no topic word (own site; questionnaires; interviews and opinion pieces): finished; robots.txt respected; 1 passages kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T16:47:28Z",
+      "by": "person-pages test, three searches with no topic word (step 3)"
     }
   ]
 }
