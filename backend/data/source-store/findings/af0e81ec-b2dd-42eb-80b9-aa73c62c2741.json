@@ -231,6 +231,48 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5466f127c5eac5a1eec3f673fde12a0500a5cbdae66291101f12337a9fb1f2a6",
+      "kind": "own-words",
+      "url": "https://www.doi.gov/pressreleases/department-interior-and-west-virginia-sign-agreement-expanding-state-oversight-coal",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "Coal mining is woven into the fabric of our state and has powered our communities, our economy, and this nation for generations. By expanding West Virginia’s regulatory authority, we are accelerating our 50 by 50 energy initiative to make West Virginia a national energy powerhouse.",
+      "note": "Quoted on state taking over coal mining regulation on federal lands in West Virginia.",
+      "subjects": [
+        "coal mining",
+        "federal lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "32cec043a4150b0e069c8d70746b03984d7fe42aaa66f3ed26f264b474e7891f",
+      "kind": "own-words",
+      "url": "https://www.doi.gov/pressreleases/department-interior-and-west-virginia-sign-agreement-expanding-state-oversight-coal",
+      "date": "2026-02-18",
+      "date_precision": "day",
+      "passage": "This amended agreement helps unleash West Virginia’s energy potential and strengthens our ability to lead",
+      "note": "Quoted on amended agreement giving state coal permitting authority on federal lands.",
+      "subjects": [
+        "coal mining",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -288,6 +330,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Patrick Morrisey\" West Virginia governor oil gas coal drilling permits statement: finished",
+        "search 2 \"Patrick Morrisey\" public lands drilling fracking coal mining governor said: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

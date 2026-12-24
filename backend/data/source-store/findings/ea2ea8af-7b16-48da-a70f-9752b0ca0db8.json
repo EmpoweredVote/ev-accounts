@@ -192,6 +192,47 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "97271e62c8db4700f78910b88a11c474f29129ec83ec24ef53b8c7eccecfabb7",
+      "kind": "own-words",
+      "url": "https://www.axios.com/local/denver/2024/04/30/jared-polis-colorado-oil-and-gas-deal-2024-election",
+      "date": "2024-04-30",
+      "date_precision": "day",
+      "passage": "would take Colorado in the wrong direction.",
+      "note": "Quoted on ballot proposals restricting fossil fuel production in Colorado.",
+      "subjects": [
+        "oil and gas restrictions"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "03c231c042bf7206505ec15362bffee86acecd7118b5c81ab53afb39edc7c7a8",
+      "kind": "record",
+      "url": "https://bouldercounty.gov/news/new-legislation-protects-county-owned-minerals/",
+      "date": "2024-05-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "SB24-185 (Colorado)",
+      "note": "A county release on the signing. The law stops operators from pooling oil and gas owned by local governments without consent.",
+      "subjects": [
+        "drilling without the owner's consent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -241,6 +282,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jared Polis\" Colorado governor oil gas drilling permits statement: finished",
+        "search 2 \"Jared Polis\" public lands drilling fracking governor said: finished",
+        "6 pages listed, 5 opened, 1 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

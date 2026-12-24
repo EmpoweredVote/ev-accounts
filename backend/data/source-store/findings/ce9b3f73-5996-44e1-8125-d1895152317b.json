@@ -1,6 +1,27 @@
 {
   "politician_id": "ce9b3f73-5996-44e1-8125-d1895152317b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a75c5808d9e3dee699560ce143414b695a4590d89a8a3a6cf910efdc9b7b6794",
+      "kind": "own-words",
+      "url": "https://www.gov.ca.gov/2026/01/23/west-coast-governors-united-against-trumps-disastrous-offshore-drilling-plan/",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "The economic, environmental, and community risks of expanded offshore drilling are simply too great.",
+      "note": "Quoted in the governor's release, from formal comments on the federal offshore leasing plan.",
+      "subjects": [
+        "offshore drilling off California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -70,6 +91,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wade Crowfoot\" California Secretary for Natural Resources oil gas drilling energy production: finished",
+        "0 pages listed, 0 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

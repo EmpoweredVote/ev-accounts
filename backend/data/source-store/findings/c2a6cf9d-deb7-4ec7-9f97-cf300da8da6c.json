@@ -86,6 +86,88 @@
         "fetched_at": "2026-12-23T13:48:20.044Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e542771a211aec68e262aea37c54df02fc3386a6b6e18ee97dc6795effdfa43b",
+      "kind": "own-words",
+      "url": "https://gov.louisiana.gov/index.cfm/newsroom/detail/4893",
+      "date": "2025-06-24",
+      "date_precision": "day",
+      "passage": "the continued exploration, development, and responsible production of oil and gas resources remain critical to sustaining and :expanding Louisiana's economic prosperity,",
+      "note": "Clause in their executive order JML 25-072 on Louisiana energy production. Signed paper.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cb25686b64d6d1fd672e2e158bab53777abb21ab6ee2b8ff45c5d7b3e17fc593",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/FINAL%20Joint%20Letter%20to%20Biden%20on%20American%20Energy%20Innovation%206.3.24.pdf",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Increase the number and quality of onshore and offshore lease sales for all forms of energy production (including petroleum development on the National Petroleum Reserve – Alaska (NPR-A); where such leasing is consistent with all federal and state laws;",
+      "note": "Joint letter of 20 governors to the president, June 3, 2024; signed by name. Part of a list of requests to the federal government.",
+      "subjects": [
+        "more oil and gas lease sales",
+        "drilling in the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf8345c3c78a81df23ddd5e8cac7a0d4c47816d67fdafc3ed409dc80d558df2d",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/FINAL%20Joint%20Letter%20to%20Biden%20on%20American%20Energy%20Innovation%206.3.24.pdf",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Expedite approval of federal drilling permits, which can take over a year on federal lands as opposed to less than two weeks on private lands;",
+      "note": "Joint letter of 20 governors to the president, June 3, 2024; signed by name. Part of a list of requests to the federal government.",
+      "subjects": [
+        "faster federal drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c284e087b23752d4f7a5435e81dad6730b5302abe0893f7e7d7f379a08f74ae0",
+      "kind": "own-words",
+      "url": "https://www.hydesmith.senate.gov/sites/default/files/2026-02/OSCGC_DPP_Comment_Letter_2026_0.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "We believe the current and expanded areas in the Draft Proposed Program will lead to a more prosperous and secure future for our citizens.",
+      "note": "Letter of the Outer Continental Shelf Governors Coalition on the federal offshore leasing plan; signed by name.",
+      "subjects": [
+        "offshore oil and gas leasing",
+        "new offshore leasing areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -161,6 +243,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Jeff Landry\" Louisiana governor oil gas drilling permits statement: finished",
+        "search 2 \"Jeff Landry\" offshore drilling fracking governor said: finished",
+        "7 pages listed, 4 opened, 3 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

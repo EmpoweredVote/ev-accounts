@@ -45,6 +45,26 @@
         "fetched_at": "2026-11-13T01:27:26.617Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d2a55887efa9c28173314503e0e6359d4c9de071c333fbe92ef71a9cdc30633c",
+      "kind": "own-words",
+      "url": "https://www.sco.ca.gov/eo_pressrel_27432.html",
+      "date": "2026-03-16",
+      "date_precision": "day",
+      "passage": "We cannot in good conscience sit idle to such action and allow the President, or any individual acting under direction of the President, to flout California laws and legal systems to commandeer oil pipelines and facilities",
+      "note": "Release on the federal order to restart the Sable offshore oil operation. About who decides, state or federal, more than about drilling.",
+      "subjects": [
+        "restarting offshore oil operations in California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -149,6 +169,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Malia Cohen\" California Controller oil gas drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

@@ -45,6 +45,89 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "de66d43e7282589b74ef9f373629c07d8e6c26fe67bb985ef4ea453e7e2fee98",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/louisiana-attorney-general-liz-murrill-004854342.html",
+      "date": "2025-01-18",
+      "date_precision": "day",
+      "passage": "Two weeks before Inauguration Day, Biden purported to ban virtually all oil and gas leasing along the Lower 48 States' coastline and a significant portion along Alaska's coastline. The ban is blatantly illegal! If upheld, it would dramatically harm our economy and livelihood. I will always defend Louisiana and American energy.",
+      "note": "Statement on their lawsuit against the federal offshore leasing withdrawal.",
+      "subjects": [
+        "offshore drilling",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22422da8cf102632f1b7a5ffa8d37db7f7fcaf74aec6c3c2d39abe46f3d1856c",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/louisiana-ag-hopeful-takes-aim-at-biden-energy-agenda/",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "passage": "The government’s approach to the fossil fuel industry, to energy production and sustainable energy are, I think, extremely flawed",
+      "note": "Interview remarks on federal fossil fuel and energy production policy.",
+      "subjects": [
+        "federal limits",
+        "energy production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4d0f15c1002de53161506be340404824b541f007cb37f94d8f251f9470e9681a",
+      "kind": "own-words",
+      "url": "https://www.eenews.net/articles/louisiana-ag-hopeful-takes-aim-at-biden-energy-agenda/",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "passage": "I think it’s flatly wrong to attack an entire industry because somebody in Washington, D.C., thinks that’s what ought to happen",
+      "note": "Interview remarks on federal action against the fossil fuel industry.",
+      "subjects": [
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aab4bfd4c80c2d160fdddf44b9fcba67fe5cd05acb3a7a815728c9fd4edeaee5",
+      "kind": "record",
+      "url": "https://www.yahoo.com/news/louisiana-leads-lawsuit-against-biden-124715316.html",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Lawsuit against the federal withdrawal of offshore waters from oil and gas leasing",
+      "note": "Filed as attorney general, with other states.",
+      "subjects": [
+        "offshore areas closed to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -80,6 +163,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Liz Murrill\" Louisiana Attorney General oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }
