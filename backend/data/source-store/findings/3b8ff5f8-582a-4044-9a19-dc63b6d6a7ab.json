@@ -1379,6 +1379,124 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "fb33047b41e4b34d4e038345caf16a4791d98469acdc12cdef364b86542dcd1e",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2023-05-04: nay (tally 23–12); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "ba405962c9a62a8ba63e2e517c342b5e98b1960e067b1d55edbedf21a8d456df",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-04-27",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2022-04-27: nay (tally 39–25); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "7dd7629e921ae6df8b6b9af4e8d1577ce3d4cb07f544c486c40aa45e0749cc8d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "nay",
+      "motion": "House Senate Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Senate Amendments - REPASS, 2022-05-11: nay (tally 41–24); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "6dd6f6485c95e482222ee6e13e8b79d8df05f2473c1ef5ab5d96ac81c6e64ac8",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "nay",
+      "motion": "House Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO House, House Third Reading - BILL, 2019-03-29: nay (tally 36–28); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
     }
   ],
   "searches": [

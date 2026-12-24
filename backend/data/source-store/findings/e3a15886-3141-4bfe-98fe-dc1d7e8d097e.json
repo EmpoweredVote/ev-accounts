@@ -667,6 +667,37 @@
           "sha256": "6a67cb1c674b760caca09d10a2f09338cb86304e326c0b91cf22beec96fba52c"
         }
       }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
     }
   ],
   "searches": [

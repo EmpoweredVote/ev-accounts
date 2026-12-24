@@ -625,6 +625,90 @@
         "fetched_at": "2026-12-23T18:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6a7ebe7ac45c9f9ff6d50a21da701b801c9ead14414357ad9d8898e72a4a31cc",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo2252.html",
+      "date": "2017-01-30",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2252-2017",
+      "act": "nay",
+      "motion": "Senate Second reading, failed to pass, yeas 0 nays 45",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ND Senate, Senate Second reading, failed to pass, yeas 0 nays 45, 2017-01-30: nay (tally 0–45); census gate: none.",
+      "subjects": [
+        "Extends the property tax exemption to oil and gas saltwater disposal wells and equipment"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:31:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-SB-2252-2017.introduced.txt",
+          "sha256": "8acf706cfe1313a4293e079e007cb2febacab61627ccee0735f406f94e771d7d"
+        }
+      }
+    },
+    {
+      "id": "54668ab022357c746b64ee96f19da92b7b62cf4558d114d28454cbc91e964ab5",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo2331.html",
+      "date": "2017-02-07",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2331-2017",
+      "act": "nay",
+      "motion": "Senate Second reading, failed to pass, yeas 4 nays 40",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ND Senate, Senate Second reading, failed to pass, yeas 4 nays 40, 2017-02-07: nay (tally 4–40); census gate: none.",
+      "subjects": [
+        "Requires developers to test soil and inventory and test nearby water wells before drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/ND-SB-2331-2017.introduced.txt",
+          "sha256": "bf953678d1f30a6c33d0725ed1787fddbdab72cad4fd9b30f85bb379f738dc1a"
+        }
+      }
+    },
+    {
+      "id": "a602a71c01ec8758d4a242de29a3b9420c800d7da94df0b65d29947a2f2dc879",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo3027.html",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ND-HCR-3027-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of ND-HCR-3027-2017 (Open States sponsor list): HCR3027 (65th Legislative Assembly (2017-2018)): A concurrent resolution directing the Legislative Management to consider studying the estimated fiscal impact to the state of refracturing existing oil wells..",
+      "subjects": [
+        "asks for a study of the fiscal impact of refracturing and possible tax incentives for it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HCR-3027-2017.introduced.txt",
+          "sha256": "a4d2cc604925280957158aaf85aca48e3efbe66d9a07e594c112002b08509712"
+        }
+      }
     }
   ],
   "searches": [

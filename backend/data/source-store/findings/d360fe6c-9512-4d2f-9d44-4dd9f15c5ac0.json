@@ -1386,6 +1386,65 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "593b95c48ec036dd1f9724f2b5d9457f13509631e884acb18f8b7755cddfd3f3",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb23-1242",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1242-2023",
+      "act": "yea",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2023-05-04: yea (tally 23–12); census gate: none.",
+      "subjects": [
+        "Requires operators to report water use at each oil and gas well every month",
+        "Calls for new rules to cut fresh water use and increase recycling of produced water in oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:13:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-HB-1242-2023.engrossed.txt",
+          "sha256": "b61ae57abd5337605992f38994254140023d8ce9adea53c1739a167d6d1b9463"
+        }
+      }
+    },
+    {
+      "id": "4ab8c102529add3fe55e73c973fe857c53d508752ade14e4d5ec53beb575781d",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "yea",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2022-05-11: yea (tally 20–15); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
     }
   ],
   "searches": [

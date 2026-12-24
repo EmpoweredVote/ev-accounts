@@ -509,6 +509,65 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "98a895bcf032b219b3dabfffe75989d5051c6cf4f1182a6b7f3bb2e37a3db0bf",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/hb22-1348",
+      "date": "2022-05-11",
+      "date_precision": "day",
+      "instrument_id": "CO-HB-1348-2022",
+      "act": "nay",
+      "motion": "Senate Third Reading - BILL",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate Third Reading - BILL, 2022-05-11: nay (tally 20–15); census gate: none.",
+      "subjects": [
+        "requires disclosure of chemicals used in underground oil and gas operations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/CO-HB-1348-2022.introduced.txt",
+          "sha256": "0e1fe4d6292839bec9e707b645a59ca7599f8bf3a49146a9dc2b29aca99bdacd"
+        }
+      }
+    },
+    {
+      "id": "1f019a801e3e481c9da43995e4528c7488e3f77869728250b6ef789424d3780f",
+      "kind": "record",
+      "url": "https://leg.colorado.gov/bills/sb19-181",
+      "date": "2019-04-03",
+      "date_precision": "day",
+      "instrument_id": "CO-SB-181-2019",
+      "act": "nay",
+      "motion": "Senate House Amendments - REPASS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "CO Senate, Senate House Amendments - REPASS, 2019-04-03: nay (tally 19–16); census gate: none.",
+      "subjects": [
+        "Requires the state commission to protect health, safety and the environment from oil and gas operations",
+        "Requires study of alternate sites for oil and gas facilities proposed near populated areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:14:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/CO-SB-181-2019.engrossed.txt",
+          "sha256": "a5ea8771861d5a595d70fc4beeb0f5253a2737a7ee7d10ab7b0ed99c6f3d8da2"
+        }
+      }
     }
   ],
   "searches": [

@@ -1,6 +1,93 @@
 {
   "politician_id": "d022a889-8d86-5d74-9930-6f8f6197fabd",
-  "findings": [],
+  "findings": [
+    {
+      "id": "de6974a4fece9cac09b45524b08d1bb9f0741581294a1e3ca4e5e8a11e8836a9",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo1243.html",
+      "date": "2017-01-27",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1243-2017",
+      "act": "yea",
+      "motion": "House Second reading, failed to pass, yeas 32 nays 56",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ND House, House Second reading, failed to pass, yeas 32 nays 56, 2017-01-27: yea (tally 32–56); census gate: none.",
+      "subjects": [
+        "Lets a legislative committee void rules that cost the oil and gas industry more than $500,000",
+        "Requires the commission to specifically approve the estimated cost of expensive oil and gas rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/ND-HB-1243-2017.introduced.txt",
+          "sha256": "afd0314b009388e14cf734d2694d4ff16c3f716ae55cb9bdfec2cd63b15e866d"
+        }
+      }
+    },
+    {
+      "id": "3c7ab5d38c1596b659e01c0bdaf6e6ac475c32361a64af5e371694e204d2e327",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo3027.html",
+      "date": "2017-04-04",
+      "date_precision": "day",
+      "instrument_id": "ND-HCR-3027-2017",
+      "act": "yea",
+      "motion": "House Second reading, adopted yeas 92 nays 0",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND House, House Second reading, adopted yeas 92 nays 0, 2017-04-04: yea (tally 92–0); census gate: near-unanimous.",
+      "subjects": [
+        "asks for a study of the fiscal impact of refracturing and possible tax incentives for it"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:42.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HCR-3027-2017.introduced.txt",
+          "sha256": "a4d2cc604925280957158aaf85aca48e3efbe66d9a07e594c112002b08509712"
+        }
+      }
+    },
+    {
+      "id": "4718b332bc3dba5d79388d6566d23a08057cba49790233e637caf076b5838727",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/65-2017/regular/bill-overview/bo1243.html",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ND-HB-1243-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of ND-HB-1243-2017 (Open States sponsor list): HB1243 (65th Legislative Assembly (2017-2018)): A BILL for an Act amend and reenact subsection 1 of section 28‑32‑18 and section 54‑17‑05 of the North Dakota Century Code, relating to administrative rules that would impose a fiscal impact on the oil and gas industry..",
+      "subjects": [
+        "Lets a legislative committee void rules that cost the oil and gas industry more than $500,000",
+        "Requires the commission to specifically approve the estimated cost of expensive oil and gas rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:15:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/ND-HB-1243-2017.introduced.txt",
+          "sha256": "afd0314b009388e14cf734d2694d4ff16c3f716ae55cb9bdfec2cd63b15e866d"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -524,6 +524,95 @@
           "sha256": "b78809d0bcdc923a47019ca47c91c066a3db71d8b2fcbad249f86bad73825ea5"
         }
       }
+    },
+    {
+      "id": "1e8436bdc0c29df1fc815bfa6b653c96c0e473e079d9e648844b13aa3e32bab5",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/25RS/hb196.html",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "instrument_id": "KY-HB-196-2025",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 3487",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 3487, 2025-03-12: yea (tally 30–7); census gate: none.",
+      "subjects": [
+        "Cuts the number of emergency technicians required on small coal mine shifts"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/KY-HB-196-2025.introduced.txt",
+          "sha256": "1aa3e92eb41afae8b9123049ac0e4506da0cec430d7ada052d658b1e18ec3d71"
+        }
+      }
+    },
+    {
+      "id": "2ce0519af99fdaa64912a1889af77c94c0bbea37793e36d8fc313dfe7392f7ff",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-07",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 2553",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2553, 2023-03-07: yea (tally 30–6); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
+    },
+    {
+      "id": "3d24926865991fb4299dc2e2de1c84e5130d31905cb4fa6934bd44ca1d9533ce",
+      "kind": "record",
+      "url": "https://apps.legislature.ky.gov/record/23RS/sb226.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "KY-SB-226-2023",
+      "act": "yea",
+      "motion": "Senate: Third Reading RSN# 2736",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "KY Senate, Senate: Third Reading RSN# 2736, 2023-03-29: yea (tally 31–6); census gate: multi-subject.",
+      "subjects": [
+        "Extends one-stop environmental permitting to surface coal mines on request",
+        "Sets specific time periods for the state to act on surface coal mine permit applications"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:25:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/KY-SB-226-2023.chaptered.txt",
+          "sha256": "73d80b7cf1335d36533abe6edfa66b0c4bc852a52fb41c365e86f0662fea96ad"
+        }
+      }
     }
   ],
   "searches": [

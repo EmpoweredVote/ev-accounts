@@ -646,6 +646,123 @@
           "sha256": "f4b9499a1028bffb7d3ddf43a5de79f2b0a0995f8e0efd245e41a12a8091adc1"
         }
       }
+    },
+    {
+      "id": "654f60b56fe40a707b9efe5c82df77791a23944a459782eadf82b21ab8c94168",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2025-11-19",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "Senate Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH Senate, Senate Passed, 2025-11-19: nay (tally 25–8); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "62cc04da8c31fc2047faa4927f1efe505d242d18ff6b70d6dd03ddb97def133b",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "yea",
+      "motion": "Senate Concurred in House amendments",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Concurred in House amendments, 2026-06-10: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "2efff8f9657d05a41c9b5f7c20d6aa3cb86693ff2a8ee75598575a2e43f3f907",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/sr121",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "instrument_id": "OH-SR-121-2023",
+      "act": "yea",
+      "motion": "Senate Adopted",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "OH Senate, Senate Adopted, 2024-04-24: yea (tally 32–0); census gate: near-unanimous.",
+      "subjects": [
+        "praises natural gas and its industry and urges investment in gas infrastructure"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:30:22.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SR-121-2023.introduced.txt",
+          "sha256": "be2c9900e7fa39122205211cdb39f5851c5f5f85520f0ed16d30273c9e572572"
+        }
+      }
+    },
+    {
+      "id": "fa80ed20269f54258aa6eaef387ed18485e7c9fc727743aa38b6a89433c645ce",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb132",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "OH-SB-132-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-SB-132-2025 (Open States sponsor list): SB132 (136th Legislature (2025-2026)): Enact the PRESERVE Act.",
+      "subjects": [
+        "bans permits and leases for taking oil or gas from under state land by horizontal well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-SB-132-2025.introduced.txt",
+          "sha256": "1ba4926504f8e325f64b36e07311dbc5232a8bb332e3e3c3e0f67e68cb64ef1d"
+        }
+      }
     }
   ],
   "searches": [

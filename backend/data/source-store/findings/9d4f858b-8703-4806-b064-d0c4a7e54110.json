@@ -472,6 +472,63 @@
           "sha256": "ee2f179e0b87be9fc069c5dbd35a2ec477f4a44e3c2c44b14ba5f8926446afe8"
         }
       }
+    },
+    {
+      "id": "5e9ba7ecb371c368051b1ed39106e2c84195bfc7f510c5fbaa0c86d66ad5a3ec",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/136/sb219",
+      "date": "2026-06-03",
+      "date_precision": "day",
+      "instrument_id": "OH-SB-219-2025",
+      "act": "nay",
+      "motion": "House Passed",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "OH House, House Passed, 2026-06-03: nay (tally 63–30); census gate: none.",
+      "subjects": [
+        "Sets a deadline for state agencies to sign oil and gas leases on state land",
+        "Lengthens the optional extension of state oil and gas leases from three to five years",
+        "Lets permit holders appeal permit conditions and bars others from intervening"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-22T20:15:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/OH-SB-219-2025.enrolled.txt",
+          "sha256": "e740d94783e6c1b311ecf125c47b0e053340a0735956c346b24424680dbf78da"
+        }
+      }
+    },
+    {
+      "id": "50ebe5783d27096f8ab1f9fcc045166fd2c1a631e58da70ffbf3f702626f85c8",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/135/hb43",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-43-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-43-2023 (Open States sponsor list): HB43 (135th Legislature (2023-2024)): Ban taking, removal of oil or natural gas from or under Lake Erie.",
+      "subjects": [
+        "bans state permits and leases for oil and gas under Lake Erie"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:22:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-43-2023.introduced.txt",
+          "sha256": "5a8169cb6167c86748b2b660c8b54bbb74e7e6f132c2c5250b47c432661223c9"
+        }
+      }
     }
   ],
   "searches": [

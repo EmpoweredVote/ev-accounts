@@ -526,6 +526,240 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "71d65b28dca4a254800f5270b5f16c64a4852a9b119f28a9ed46c28c957c32eb",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1279.html",
+      "date": "2025-04-21",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1279-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 45 nays 2",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 45 nays 2, 2025-04-21: yea (tally 45–2); census gate: near-unanimous.",
+      "subjects": [
+        "continues tax breaks for coal, including an exemption from the coal severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1279-2025.introduced.txt",
+          "sha256": "7528a7e15de17248289a3c8bd239dceca00c3ff0fc9a47e526648050deb78019"
+        }
+      }
+    },
+    {
+      "id": "2c26ce783beac0d0d6bfd7d50e1c81afee0874aa2ebe7798fc1210c9e1894838",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1279.html",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1279-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 44 nays 2",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 44 nays 2, 2025-05-02: yea (tally 44–2); census gate: near-unanimous.",
+      "subjects": [
+        "continues tax breaks for coal, including an exemption from the coal severance tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:37.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1279-2025.introduced.txt",
+          "sha256": "7528a7e15de17248289a3c8bd239dceca00c3ff0fc9a47e526648050deb78019"
+        }
+      }
+    },
+    {
+      "id": "bf5b86df572208107fbde7f30881a252dd237a4c164dc10aeb6711655f8a28b1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1286.html",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1286-2023",
+      "act": "yea",
+      "motion": "Senate Second reading, passed, yeas 36 nays 10",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ND Senate, Senate Second reading, passed, yeas 36 nays 10, 2023-03-22: yea (tally 36–10); census gate: none.",
+      "subjects": [
+        "Ends the higher oil extraction tax rate triggered by high prices for wells outside reservations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:32:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1286-2023.introduced.txt",
+          "sha256": "30a4e5d5c71c925f099d8bfe2ff0135e4149b09000e49f4f980ca165379719fb"
+        }
+      }
+    },
+    {
+      "id": "75a03cd5691b4889a1c263e188b2d9ef6b0721a47e55852cf8c65057fe03a8eb",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1427.html",
+      "date": "2023-03-20",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1427-2023",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 42 nays 5",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 42 nays 5, 2023-03-20: yea (tally 42–5); census gate: none.",
+      "subjects": [
+        "cuts the oil extraction tax rate for restimulated wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:34:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1427-2023.introduced.txt",
+          "sha256": "fa344f3e18147832e4c0bef80ef54e400f4efb853cc55e383e9e993ce22b026b"
+        }
+      }
+    },
+    {
+      "id": "594b98f3c379153e20ef57d4563d5b0e0c432d3b51c35563101f2007697720e1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1483.html",
+      "date": "2025-03-31",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1483-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 42 nays 3",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 42 nays 3, 2025-03-31: yea (tally 42–3); census gate: near-unanimous.",
+      "subjects": [
+        "Expands a reduced oil extraction tax rate for new wells outside the Bakken and Three Forks formations"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:35:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1483-2025.introduced.txt",
+          "sha256": "8fdfc7560899be49d5d02169e73bf66c7e50d4279df15793725627f05d5e77b9"
+        }
+      }
+    },
+    {
+      "id": "efaefff388ff26d4d8bf7d0e258777ae463f139097a890b369e63fe706c0f31b",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/68-2023/regular/bill-overview/bo1511.html",
+      "date": "2023-03-29",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1511-2023",
+      "act": "yea",
+      "motion": "Senate Second reading, passed as amended, yeas 44 nays 2",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed as amended, yeas 44 nays 2, 2023-03-29: yea (tally 44–2); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts coal used as a processing feedstock from severance tax, up to one million tons a year"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:33:04.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-HB-1511-2023.introduced.txt",
+          "sha256": "001469df766cc501df7434e3eeebb8791c84f8fdd3436fc77bc1c2647e529190"
+        }
+      }
+    },
+    {
+      "id": "97bb5a8032fe81866189156b802834fbb32d54fd3ab0982309f8f587bf1970a1",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2397.html",
+      "date": "2025-02-04",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2397-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed, yeas 46 nays 0, Emergency clause carried",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed, yeas 46 nays 0, Emergency clause carried, 2025-02-04: yea (tally 46–0); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts early oil from new development incentive wells from the extraction tax",
+        "Exempts gas from certain enhanced oil recovery projects from the production tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:35:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-SB-2397-2025.introduced.txt",
+          "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
+        }
+      }
+    },
+    {
+      "id": "ee2c2006fbcfd3da388359f51f57738e36c1abb79ad26ebcebcc22cc6d66d78e",
+      "kind": "record",
+      "url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo2397.html",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "instrument_id": "ND-SB-2397-2025",
+      "act": "yea",
+      "motion": "Senate Second reading, passed, yeas 42 nays 4",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "ND Senate, Senate Second reading, passed, yeas 42 nays 4, 2025-05-01: yea (tally 42–4); census gate: near-unanimous.",
+      "subjects": [
+        "Exempts early oil from new development incentive wells from the extraction tax",
+        "Exempts gas from certain enhanced oil recovery projects from the production tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-23T23:35:09.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/ND-SB-2397-2025.introduced.txt",
+          "sha256": "d64a8f307bbe9c3ded90a9f786d9be53ad330a30bc0ff25c9b3c7f73af668857"
+        }
+      }
     }
   ],
   "searches": [

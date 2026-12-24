@@ -730,6 +730,61 @@
         "fetched_at": "2026-12-23T13:48:20.051Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fcc6db26a4913531c81341a389623330d87b0169b0d91c5551dd231eda8861a2",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2018-06-06",
+      "date_precision": "day",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "yea",
+      "motion": "Senate pass_300",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "OH Senate, Senate pass_300, 2018-06-06: yea (tally 32–1); census gate: near-unanimous.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
+    },
+    {
+      "id": "699dd0742d0b4b56b8c208d4937cf37a45f23f5143378bf2c531af03e0f703dd",
+      "kind": "record",
+      "url": "https://www.legislature.ohio.gov/legislation/legislation-summary?id=GA132-HB-430",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "OH-HB-430-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of OH-HB-430-2017 (Open States sponsor list): HB430 (132st Legislature (2017-2018)): Expand sales tax exemption for oil and gas production property.",
+      "subjects": [
+        "Expands a sales and use tax exemption for property used to produce oil and gas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-23T23:29:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-7/OH-HB-430-2017.introduced.txt",
+          "sha256": "72545faf0089b472addd8d503ce0332d4e985f45d6a17129573f4292a650ac67"
+        }
+      }
     }
   ],
   "searches": [
