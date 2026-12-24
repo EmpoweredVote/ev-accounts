@@ -125,6 +125,12 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   of 2020-12-10, which claims "irregularities in the vote count" and asks to join the Texas suit, with no word on who won; OH HR 14 and OH SR 3 (2021), which are about January 6 and call Biden only the
   President-elect; the letter of nine California legislators to their Attorney General of September 2023, which says "Mr. Trump lost" and nothing on whether the election was fair; and the letter of 24 South Dakota
   legislators to the Governor of 2022-08-22, which asks to keep the 2020 records.
+  Also _(2026-12-24, step 25; four of four on each)_, rung 1: the joint statement of elected prosecutors of 2021-01-08, which speaks of "the results of a fair and free election"; the Detroit City Council
+  resolution of 2021-01-12, which "Recognizes President-Elect Joe Biden won the 2020 election fairly"; the joint statement of nine Milwaukee County supervisors of 2021-01-06, which speaks of "debunked conspiracy
+  theorizing around election fraud" and of a mob that "tried to overturn the will of the American voters"; the joint statement of two Mecklenburg County commissioners of 2021-01-07, which speaks of "the result of our
+  free and fair election"; and the Berkeley City Council resolution of 2021-03-09, which speaks of "baseless, evidence-free allegations" and of states "won by President-elect Joseph R. Biden". No rung: the joint
+  statement of Wisconsin legislators of 2022-01-06, which speaks of "lies about election fraud"; and, by three of four, Anne Arundel County Resolution 5-21 (2021), which says Trump lost the "certified results" and
+  speaks of "a free and fair election" only in general.
 
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a
