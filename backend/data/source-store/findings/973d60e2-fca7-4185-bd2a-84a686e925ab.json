@@ -254,6 +254,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "f941f74538dd20015376ee440d58d2c781a3adbe1ffc39373a2c3428b3030c53",
+      "kind": "own-words",
+      "url": "https://mb.ntd.com/massachusetts-lawmakers-approve-9-month-shelter-cap-for-illegal-immigrants-republicans-call-the-measure-useless_981149.html",
+      "date": "2024-03-22",
+      "date_precision": "day",
+      "passage": "I think it's an absolute disgrace—an absolute disgrace, the relinquishing of their authority and watching their partners in government struggle with this and seeing the impact it's having on this Commonwealth and multiple other jurisdictions throughout the country.",
+      "note": "In the state Senate, after Congress rejected the 2024 Senate border bill.",
+      "subjects": [
+        "2024 Senate border bill"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -327,6 +347,20 @@
       "found": 3,
       "at": "2026-11-01T01:36:38.894Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"John Velis\" Massachusetts state senator asylum seekers border immigration: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

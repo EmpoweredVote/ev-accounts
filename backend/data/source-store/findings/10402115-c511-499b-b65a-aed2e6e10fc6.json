@@ -2,32 +2,44 @@
   "politician_id": "10402115-c511-499b-b65a-aed2e6e10fc6",
   "findings": [
     {
-      "id": "3c3cd688d1f3ae9a11d7102eee6220426291416599e2f1d9d192c1613bd747c1",
-      "kind": "record",
-      "url": "https://www.palegis.us/legislation/bills/2021/sb565",
-      "date": "2021-11-16",
-      "date_precision": "day",
-      "instrument_id": "PA-SB-565-2021",
-      "act": "nay",
-      "motion": "FP (final passage, page prints 'FP')",
-      "gate_by_topic": {
-        "gun-policy": "none"
-      },
-      "note": "PA House, FP (final passage, page prints 'FP'), 2021-11-16: nay (tally 107–92); census gate: none.",
+      "id": "3a3546764f87e83b217b6f04d106912516fdf7f2f8ad0fd0c7239045a76a74f9",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/democratic-candidate-apologizes-past-pro-police-pro-gun-posts-key-battleground-race",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "We need common-sense laws: universal background checks, closing the gun show loophole, and enforcing waiting periods so dangerous people don’t get their hands on guns,",
+      "note": "Campaign page words quoted in a news article on gun laws",
       "subjects": [
-        "carry a gun without a licence"
+        "background checks",
+        "waiting periods"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "T2 (source-collector subagent, gun-policy Stage 1, 2026-10-29)",
-        "fetched_at": "2026-10-29T23:30:09.001Z",
-        "method": "webfetch",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-gun-policy/stage1/raw/T2-docs/PA_SB565_PN1212.pdf",
-          "sha256": "8599bf5e56d8378a456fd36d933e5a05733e1a059d642ddb6883c809f6226568"
-        }
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f7b1119c87fcc7d9d159c2a9f142dc033d5028ae1b8b9519b6afcb5a312941a6",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/democratic-candidate-apologizes-past-pro-police-pro-gun-posts-key-battleground-race",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "This wouldn’t change things for responsible gun owners, but it would for kids who are afraid to go to school.",
+      "note": "Campaign page words quoted in a news article, on effect of proposed gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -83,6 +95,21 @@
       "found": 0,
       "at": "2026-10-27T01:00:42.068Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Bob Brooks\" Pennsylvania Congress guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 2 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

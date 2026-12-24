@@ -1,6 +1,89 @@
 {
   "politician_id": "8feee56c-d748-4ad8-9c4c-01a363bf1fc1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b4cc711a12418b9f0f462e078d284f9131bba864db2878fae648635e107e14df",
+      "kind": "own-words",
+      "url": "https://www.joseforda.com/meet-jos%C3%A9",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "A hallmark of José’s leadership style has been community partnerships, bringing in advocates and survivors of sexual assault to develop a host of reforms that have a led to doubling the conviction rate for family violence crimes, partnering with the City of Austin and Travis County to develop a firearm surrender protocol, and working with community groups to increase services for mental health and substance use treatment.",
+      "note": "Campaign site bio citing a firearm surrender protocol",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6eecb24ad6720e8353222964521edc9d621456ab9c5de8305f6e72a3d7a79811",
+      "kind": "own-words",
+      "url": "https://districtattorney.traviscountytx.gov/wp-content/uploads/2026/07/GUN-VIOLENCE-FOUR-POINT-PLAN-1.pdf",
+      "date": "2026-06-26",
+      "date_precision": "day",
+      "passage": "TCDA announced a firearm surrender protocol in 2021 to seize guns from those accused of a family violence offense who are legally prohibited from possessing a firearm.",
+      "note": "DA office update on its gun violence plan, firearm surrender in family violence cases",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f6e80cc894ad753e8b97380fdb57ceb40f649f3292e4a1fb8a7abf9614cfc048",
+      "kind": "own-words",
+      "url": "https://districtattorney.traviscountytx.gov/wp-content/uploads/2022/11/pr-211116-new-TCDAO_Gun_Strategy_with_Foreword.pdf",
+      "date": "2021-11-16",
+      "date_precision": "day",
+      "passage": "Take guns out of the hands of those at high risk for committing an act of gun violence in an intimate partner relationship.",
+      "note": "DA office gun violence strategy paper, one of four strategy points",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9f2d9b9e97ef222198c8a49b9b5e43d7f6d643c6700bab60f93c8dd47d75df8a",
+      "kind": "record",
+      "url": "https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf",
+      "date": "2021-01-08",
+      "date_precision": "day",
+      "passage": "the sitting president incited a mob to defy the results of a fair and free election in an attempted coup",
+      "act": "signed",
+      "motion": "Signed: joint statement of elected prosecutors on the attack on the U.S. Capitol, January 8, 2021",
+      "note": "Joint statement of elected prosecutors, printed in full with every signer and office in this file. A signer may hold another office now. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.260Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +113,34 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"José Garza\" Travis County Texas guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.dallascounty.org/Assets/uploads/docs/district-attorney/press-release/2021/010821-FJP-Joint-Statement-on-Capitol-Attack.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.260Z",
+      "by": "stage5-step25"
     }
   ]
 }

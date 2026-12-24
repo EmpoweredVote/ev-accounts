@@ -1,6 +1,91 @@
 {
   "politician_id": "a0ab39a0-2b52-4b76-84fe-833cf87857d2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b210d017857ff0341d4221ccb5af7388300ebab34edcb5b3f96436c2c235a735",
+      "kind": "record",
+      "url": "https://ajc.com/neighborhoods/dekalb/dekalb-ordinance-would-mandate-safe-storage-of-guns/NGUBRAYBPNGSDPG5Z5WAMZ7M74",
+      "date": "2021-12-08",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "introduced a county ordinance requiring safe storage of firearms",
+      "local_record": true,
+      "note": "introduced a county ordinance requiring safe storage of firearms The page says: DeKalb Commissioner Ted Terry (center) introduced Tuesday local legislation that would mandate the safe storage of firearms.",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "09ea249e2165631a0ef57e67625504e05cd34eb2a23bac094cf6e916927d320a",
+      "kind": "own-words",
+      "url": "https://ajc.com/neighborhoods/dekalb/dekalb-ordinance-would-mandate-safe-storage-of-guns/NGUBRAYBPNGSDPG5Z5WAMZ7M74",
+      "date": "2021-12-08",
+      "date_precision": "day",
+      "passage": "“This is a policy that works,” Terry said. “We have to do it across the country, but we’re not waiting. We’re taking action now.”",
+      "note": "Remarks at press event introducing the safe storage ordinance",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e2178e162f90217b1e87bf62eb0f8a9e1fbbe05e6bb00360bd928b7786c5b729",
+      "kind": "own-words",
+      "url": "https://decaturish.com/2021/12/dekalb-county-commissioner-ted-terry-introducing-gun-storage-legislation/",
+      "date": "2021-12-06",
+      "date_precision": "day",
+      "passage": "The Oxford High School shooting in Oakland County, Michigan highlights the increased urgency for state, county and local elected officials, school board members and community advocates to push for passage of common-sense gun safety measures now, including measures promoting the secure storage of firearms,",
+      "note": "Press release from his office announcing safe storage legislation",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c3f034e9aeef8ff7fe9e5fbc55b7f2dd80b3e30f516ce46dde55452eda03dc17",
+      "kind": "own-words",
+      "url": "https://decaturish.com/2021/12/dekalb-county-commissioner-ted-terry-introducing-gun-storage-legislation/",
+      "date": "2021-12-06",
+      "date_precision": "day",
+      "passage": "Safe storage laws promote responsible gun-owning practices by requiring gun owners to store their firearms unloaded and locked when unattended.",
+      "note": "Same press release, describing safe storage laws",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +101,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Edward Terry\" DeKalb County Georgia asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Edward Terry\" DeKalb County Georgia guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

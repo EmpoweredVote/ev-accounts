@@ -409,6 +409,32 @@
           "sha256": "777285581e8b7207bd801725fa7aa83ddfd1259ae65439374297df0c86a4de17"
         }
       }
+    },
+    {
+      "id": "45a34e1407023c1554823659621b0a6b25d68e2b79ba89a575c3943335964ded",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=H&type=B&bn=1656",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-1656-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-HB-1656-2023 (LegiScan sponsor list): In development, further providing for well permits..",
+      "subjects": [
+        "bans new wells for injecting oil and gas waste fluids"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:47:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1656-2023.introduced.txt",
+          "sha256": "c70ecc283ee73e9564997a967c6bd25d36871f0797a95268c1277da99e456923"
+        }
+      }
     }
   ],
   "searches": [
@@ -526,6 +552,20 @@
       "found": 0,
       "at": "2026-12-23T16:16:35.625Z",
       "by": "leg-trial"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Charity Grimm Krupa\" Pennsylvania state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

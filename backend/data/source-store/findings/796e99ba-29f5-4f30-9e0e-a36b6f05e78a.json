@@ -1448,6 +1448,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e70ce418e6c9d93b3d7db2d59c7c147002ca29ad1b87d7bb0d9403984748ee06",
+      "kind": "own-words",
+      "url": "https://www.coloradosenaterepublicans.com/colorado-senate-republicans-respond-to-events-in-washington-d-c/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "The efforts to disrupt the process and the potential certification of the States electoral college votes will not succeed. True patriots can solve disagreements without violence and insults, we have to do better than this. Peaceful transfer of power is what we all should expect and demand. Election integrity is paramount to a stable democracy. Obviously, there are opportunities for reflection, review and strengthening of voting processes across the country. We have to improve the confidence in the systems for all voting Americans.",
+      "note": "Own statement on the day of the attack on the U.S. Capitol.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.628Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1532,6 +1552,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.coloradosenaterepublicans.com/colorado-senate-republicans-respond-to-events-in-washington-d-c/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.628Z",
+      "by": "source-collector"
     }
   ]
 }

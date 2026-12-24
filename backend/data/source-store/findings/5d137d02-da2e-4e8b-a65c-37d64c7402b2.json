@@ -849,6 +849,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "814e0d36f490b0f63a578fa7d874ad561a9f3c76aea119d81435697c6a181189",
+      "kind": "record",
+      "url": "https://www.legis.ga.gov/api/legislation/document/20232024/220877",
+      "date": "2024-01-08",
+      "date_precision": "day",
+      "passage": "domestic terrorists attacked the United States capitol to overturn the results of the 2020 presidential election and stop the peaceful transfer of power",
+      "act": "sponsor",
+      "motion": "GA HR 767 (2024): remembers the people killed or hurt on January 6",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.259Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1002,6 +1024,33 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Billy Mitchell\" Georgia state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.legis.ga.gov/api/legislation/document/20232024/220877"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.259Z",
+      "by": "stage5-step25"
     }
   ]
 }

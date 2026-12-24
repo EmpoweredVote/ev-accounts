@@ -421,6 +421,229 @@
           "sha256": "d772bc87784ec8d956ef61daac3cfb4e95d9241822f6e7bf654d0bbdd7c38f6e"
         }
       }
+    },
+    {
+      "id": "7dd3cae53232f9caf12e2efe5ac0acceaf5801e4dbbc0832bbc2b1410349906f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1557",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1557-2019",
+      "act": "yea",
+      "motion": "Senate Floor: HB 1557 PN 2193, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: HB 1557 PN 2193, FINAL PASSAGE, 2019-09-25: yea (tally 46–3); census gate: near-unanimous.",
+      "subjects": [
+        "removes the one-year cap on extensions that delay covering idle coal refuse areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1557-2019.introduced.txt",
+          "sha256": "4d696b8fc597f7d9174cf1098935f9885ae410ddf749f7e18efa9b174e7c9a59"
+        }
+      }
+    },
+    {
+      "id": "ecd4f79a47e80d253fcd6f097372d56035eb0761e50f5212676ef6132756d400",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1191, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1191, FINAL PASSAGE, 2019-09-25: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b0e419ac6e558ae191e0ad6d8ea0ea8c2571c2965f38f943a4f7b77d55b416e7",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS, 2019-10-29: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b6eafee1adebedbcd00f260fb42cfb9c7486aba43a5a26ed29231901cb18ebcf",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2019-10-21",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "nay",
+      "motion": "Senate Floor: SB 790 PN 1051, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1051, FINAL PASSAGE, 2019-10-21: nay (tally 26–23); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "2f064b39ef763a0e6bd63cbbcd94a1da819e8dc22eb390505967bbbad62083ea",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "nay",
+      "motion": "Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS, 2020-11-17: nay (tally 29–19); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "a4a74b37c2f2f9ee43da0ffafbf61cd6c084e28bb7d00e7323dbba23bda0f50b",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=650",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-650-2021 (LegiScan sponsor list): In development, further providing for well location restrictions..",
+      "subjects": [
+        "Bars new wells within 5,000 feet of a school or hospital, and lengthens other well setbacks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:00:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-650-2021.introduced.txt",
+          "sha256": "de4840dfe4fbc5b28370a629e2da39df02d1c2727cc745061ee866a48a45d068"
+        }
+      }
+    },
+    {
+      "id": "256ee1e2760eebe398becff60eb464622b225fedf3f76b0ff472319d54e38d75",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2023&sind=0&body=S&type=B&bn=950",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-950-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-950-2023 (LegiScan sponsor list): In development, further providing for well permits..",
+      "subjects": [
+        "bans new wells for injecting oil and gas waste fluids"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:54:40.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-950-2023.introduced.txt",
+          "sha256": "6a62640d8cb3297570074fef8fd7b4c78e269342173da4ce1c4114e947e65d57"
+        }
+      }
+    },
+    {
+      "id": "6a22245aafc2f291031b545c4601029a70432ed45dc524b4cec9e48f8b24889d",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/sb970",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-970-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of PA-SB-970-2025 (LegiScan sponsor list): In development, further providing for well permits..",
+      "subjects": [
+        "Bans drilling or altering wells to inject oil and gas waste fluids for disposal or storage"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:54:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-970-2025.introduced.txt",
+          "sha256": "741621a72aaed9469f1260efd97793de4fd4a1510fc5162fb6b2808817eafa64"
+        }
+      }
     }
   ],
   "searches": [
@@ -569,6 +792,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Katie Muth\" Pennsylvania state senator asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

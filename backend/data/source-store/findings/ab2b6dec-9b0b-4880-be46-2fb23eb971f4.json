@@ -602,6 +602,230 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "7dd3cae53232f9caf12e2efe5ac0acceaf5801e4dbbc0832bbc2b1410349906f",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=H&type=B&bn=1557",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-HB-1557-2019",
+      "act": "yea",
+      "motion": "Senate Floor: HB 1557 PN 2193, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: HB 1557 PN 2193, FINAL PASSAGE, 2019-09-25: yea (tally 46–3); census gate: near-unanimous.",
+      "subjects": [
+        "removes the one-year cap on extensions that delay covering idle coal refuse areas"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:34.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-1557-2019.introduced.txt",
+          "sha256": "4d696b8fc597f7d9174cf1098935f9885ae410ddf749f7e18efa9b174e7c9a59"
+        }
+      }
+    },
+    {
+      "id": "ecd4f79a47e80d253fcd6f097372d56035eb0761e50f5212676ef6132756d400",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-09-25",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1191, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1191, FINAL PASSAGE, 2019-09-25: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "b0e419ac6e558ae191e0ad6d8ea0ea8c2571c2965f38f943a4f7b77d55b416e7",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=694",
+      "date": "2019-10-29",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-694-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "PA Senate, Senate Floor: SB 694 PN 1284, CONCUR IN HOUSE AMENDMENTS, 2019-10-29: yea (tally 49–0); census gate: near-unanimous.",
+      "subjects": [
+        "Waives the 330-foot location requirement at unit lines crossed by a conservation well"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:11:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-694-2019.introduced.txt",
+          "sha256": "24d27aa4a21165905f0a2722877034a6ab157600414f437a9fe872ca9c440410"
+        }
+      }
+    },
+    {
+      "id": "84eca57d18be30bbd57c34234cf3d10f456d05ff2e8599439584186fc81ed7cb",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2019-10-21",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 790 PN 1051, FINAL PASSAGE",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1051, FINAL PASSAGE, 2019-10-21: yea (tally 26–23); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "f5c9452dfe29939f67249f49a206c1e8c53ca977185a4c62e2f0531d2381c6cc",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2019&sind=0&body=S&type=B&bn=790",
+      "date": "2020-11-17",
+      "date_precision": "day",
+      "instrument_id": "PA-SB-790-2019",
+      "act": "yea",
+      "motion": "Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "PA Senate, Senate Floor: SB 790 PN 1446, CONCUR IN HOUSE AMENDMENTS, 2020-11-17: yea (tally 29–19); census gate: none.",
+      "subjects": [
+        "Sets up a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:11:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-790-2019.amended.txt",
+          "sha256": "d428e773abe47433c47690cdd5cca0cc0fcabb46c7206ad26f5af4c7ff78286d"
+        }
+      }
+    },
+    {
+      "id": "c0dc74abffdde4485ac43f43ed4d6a653c3bcd55bc16fbc7b847716b5491ba19",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=1219",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-1219-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-1219-2021 (LegiScan sponsor list): In administrative provisions, providing for definitions, for coal-powered plants, for regulations, for natural gas and coal permit database, for natural gas and coal permit review procedure and for withdrawal from Regional Greenhouse Gas Initiative; in development relating to oil and gas, further providing for well permits and providing for leases in State parks and forests; and making an editorial change..",
+      "subjects": [
+        "Voids the 2015 executive order and bars the Governor from imposing a moratorium on oil and gas leasing in State parks and forests",
+        "Sets a 45-day limit on gas and coal permit reviews, with late applications deemed approved if properly certified"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:52:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-1219-2021.introduced.txt",
+          "sha256": "c22d80bc7c089963031e1ffc394b107bd52d67d9739e671ce75f16d79bc160c9"
+        }
+      }
+    },
+    {
+      "id": "16639ebaed82c9ba0b07e2f58e2b3a70b2d06d1c6674569fe33299bf0b9f352e",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=B&bn=534",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SB-534-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SB-534-2021 (LegiScan sponsor list): Relating to conventional wells and the development of oil, gas and coal; imposing powers and duties on the Department of Environmental Protection; and providing for preliminary provisions, for general requirements, for underground gas storage, for enforcement and remedies, for related funds, parties and activities and for miscellaneous provisions..",
+      "subjects": [
+        "Creates a separate law for conventional oil and gas wells, with optimal development as a stated purpose"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T06:00:17.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SB-534-2021.introduced.txt",
+          "sha256": "68cfc330a1e39ef76a12b8ed546a8560ec664f0aef90c5e33ec9cb1af2854e71"
+        }
+      }
+    },
+    {
+      "id": "d170a6c164e8bae044d4b719a55bbd0ec907cbcb0dbd97181dd6615d8b844094",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=R&bn=256",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SR-256-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SR-256-2021 (LegiScan sponsor list): Urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress, including actions that result in the continued operation of existing oil and natural gas pipelines, the construction of new pipelines and the end of restrictions on developing our nations onshore and offshore oil and natural gas resources..",
+      "subjects": [
+        "Urges the President to resume federal lease sales and prepare a new five-year offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:01:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SR-256-2021.introduced.txt",
+          "sha256": "9ce753995891152b588a4b1267f7b7433d70879cefe888936c90746d64070f77"
+        }
+      }
     }
   ],
   "searches": [
@@ -805,6 +1029,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Joe Pittman\" Pennsylvania state senator asylum seekers border immigration: finished; 4 pages listed, 3 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

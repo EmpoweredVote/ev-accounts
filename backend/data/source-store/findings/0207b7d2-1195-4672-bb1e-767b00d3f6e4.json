@@ -665,6 +665,28 @@
           "sha256": "fc09aa1ef68cc63ef321bd29c5ae030de02c1fd977d50f08817c25ab7f671944"
         }
       }
+    },
+    {
+      "id": "8e3abad6b7442e6e701933dda2647a5941331a69336dc1ba9106628d602bbcb0",
+      "kind": "record",
+      "url": "https://urbanmilwaukee.com/pressrelease/supervisors-denounce-anti-democratic-coup-attempt-in-washington-d-c/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Trump’s egregious lies and debunked conspiracy theorizing around election fraud has incited a group of his supporters to storm the Capitol causing massive destruction and violence, and most importantly, threatening the peaceful transition of power that is central to our democracy. “Today is the saddest moment for American democracy since the Civil War. The United States Congress was in the process of performing its constitutionally delegated duty of reporting the results of the November election when a mob, inspired by the president, stormed the Capitol building and tried to overturn the will of the American voters.",
+      "act": "signed",
+      "motion": "Signed: joint statement of Milwaukee County supervisors on the attack on the U.S. Capitol, January 6, 2021",
+      "note": "Joint statement of nine Milwaukee County supervisors, printed in full with every signer on this page. A signer may hold another office now. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.261Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -731,6 +753,33 @@
       "found": 2,
       "at": "2026-11-10T22:15:40.355Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Ryan Clancy\" Wisconsin assembly member asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://urbanmilwaukee.com/pressrelease/supervisors-denounce-anti-democratic-coup-attempt-in-washington-d-c/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.261Z",
+      "by": "stage5-step25"
     }
   ]
 }

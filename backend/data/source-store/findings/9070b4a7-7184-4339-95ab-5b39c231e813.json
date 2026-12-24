@@ -160,6 +160,26 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5e3e2da2db452792e73412711e695c060037dce2e509b1ca76e8c69bce21a179",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Idaho_House_of_Representatives_District_3B_candidate_surveys,_2022",
+      "date": "2022-04",
+      "date_precision": "month",
+      "passage": "I am a strong supporter of 2nd Amendment rights and believe that our 2A rights coupled with a strong support of law enforcement lead to a safe and strong community.",
+      "note": "Own answer to Ballotpedia 2022 candidate survey; general statement on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -176,6 +196,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jordan Redman\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

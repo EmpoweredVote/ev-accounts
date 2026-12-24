@@ -246,6 +246,68 @@
           "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
         }
       }
+    },
+    {
+      "id": "1dbcd16941e865517ac5e83107b37464be2e60869ac9aeb4e18ad36af73de218",
+      "kind": "record",
+      "url": "https://blog.idahoreports.idahoptv.org/2024/03/08/senate-committee-introduce-new-guns-in-school-bill",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "sponsor of Senate bill on carrying guns in schools under district policy",
+      "note": "sponsor of Senate bill on carrying guns in schools under district policy The page says: The Senate State Affairs Committee introduced a new version of a bill Friday that would allow anyone with an enhanced carry license to carry a gun in a school, so long as they’re following school district policy. Sponsor Sen. Jim Guthrie, R-McCammon, said the bill is more restrictive than a similar bill that passed the House earlier this session.",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fe81871bb26eaeb473635cfec98408ecf809cae6c330b60c57c624ae78d32f7c",
+      "kind": "own-words",
+      "url": "https://blog.idahoreports.idahoptv.org/2024/03/08/senate-committee-introduce-new-guns-in-school-bill",
+      "date": "2024-03-08",
+      "date_precision": "day",
+      "passage": "“This provides local control,” Guthrie told the committee.",
+      "note": "Told Senate committee about his school gun carry bill",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d432b759509fac81ee5a0fb02b4b740e90bfbb1c0d17eba28647e0734e7186a4",
+      "kind": "record",
+      "url": "https://nraila.org/articles/20240311/idaho-new-school-carry-bill-s-1418-gun-control",
+      "date": "2024-03-11",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "introduced S 1418 on school employee carry, as reported by gun-rights group",
+      "note": "introduced S 1418 on school employee carry, as reported by gun-rights group The page says: On Friday, Senate State Affairs Chairman Guthrie introduced his own version of H 415 - Senate Bill 1418,",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -262,6 +324,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jim Guthrie\" Idaho state senator guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

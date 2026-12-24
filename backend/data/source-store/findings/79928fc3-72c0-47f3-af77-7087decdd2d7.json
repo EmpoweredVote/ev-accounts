@@ -326,6 +326,32 @@
         "fetched_at": "2026-12-23T08:23:22.248Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "d170a6c164e8bae044d4b719a55bbd0ec907cbcb0dbd97181dd6615d8b844094",
+      "kind": "record",
+      "url": "https://www.legis.state.pa.us/cfdocs/billinfo/bill_history.cfm?syear=2021&sind=0&body=S&type=R&bn=256",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "PA-SR-256-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-SR-256-2021 (LegiScan sponsor list): Urging the President of the United States to consider the current geopolitical tensions and support policies and take measures to ensure America's long-term energy affordability, security, leadership and progress, including actions that result in the continued operation of existing oil and natural gas pipelines, the construction of new pipelines and the end of restrictions on developing our nations onshore and offshore oil and natural gas resources..",
+      "subjects": [
+        "Urges the President to resume federal lease sales and prepare a new five-year offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T06:01:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-SR-256-2021.introduced.txt",
+          "sha256": "9ce753995891152b588a4b1267f7b7433d70879cefe888936c90746d64070f77"
+        }
+      }
     }
   ],
   "searches": [
@@ -489,6 +515,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Devlin Robinson\" Pennsylvania state senator asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

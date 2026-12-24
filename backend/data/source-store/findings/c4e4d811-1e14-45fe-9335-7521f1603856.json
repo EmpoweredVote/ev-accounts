@@ -3073,6 +3073,26 @@
           "sha256": "8aaeffb865968f99589a5de2d8bc517a7f6e7da94e80c63266c96700735bace7"
         }
       }
+    },
+    {
+      "id": "b82f168bd5e5df27f20e3bd54c302a957a2b68cfb8c0fa9569fd6d6787e1074f",
+      "kind": "own-words",
+      "url": "https://thebaynet.com/the-us-humanitarian-crisis-will-not-be-fixed-by-a-federal-handout/",
+      "date": "2024-01-27",
+      "date_precision": "day",
+      "passage": "The lack of focus on the humanitarian crisis created by the millions of immigrants who have crossed our southern border is nonsensical. Instead of asking the President to carry out his constitutional duties to control immigration, these governors are asking for a federal handout, which is like bailing out a sinking boat with a coffee cup.",
+      "note": "Release by the delegates who wrote to the President.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -3102,6 +3122,20 @@
       "found": 0,
       "at": "2026-11-18T16:46:11.177Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Matthew Morgan\" Maryland state representative asylum seekers border immigration: finished; 1 pages listed, 0 opened, 1 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

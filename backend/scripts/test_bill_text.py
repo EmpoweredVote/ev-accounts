@@ -146,12 +146,19 @@ class T(unittest.TestCase):
         self.assertTrue(go(rt, ru, c=r))   # a resolution prints no year: its long title is the proof
         with self.assertRaisesRegex(bt.Refusal, 'front of the document'): go(rt, ru, c={**r, 'title': 'RELATING TO CLIMATE.'})
 
+    def test_utah_answers_only_over_https(self):
+        """le.utah.gov stopped answering http, so every Utah text listed under http:// read as "no answer" (2026-12-24)."""
+        for old in ('http://le.utah.gov', 'http://www.le.utah.gov', 'https://le.utah.gov'):
+            self.assertEqual(bt.live_url(old + '/~2018/bills/sbillenr/SB0191.pdf'), 'https://le.utah.gov/~2018/bills/sbillenr/SB0191.pdf')
+        self.assertEqual(bt.live_url('http://example.org/le.utah.gov/x'), 'http://example.org/le.utah.gov/x')
+
     def test_texas_and_pennsylvania_moved(self):
         """Both old hosts only send you to the new one, so the reader refused 23 bills as another site's document (2026-12-23)."""
         self.assertEqual(bt.live_url('http://www.legis.state.tx.us/tlodocs/86R/billtext/pdf/HB00896I.PDF'), 'https://capitol.texas.gov/tlodocs/86R/billtext/pdf/HB00896I.PDF')
         pa = '://www.legis.state.pa.us/%s?txtType=PDF&sessYr=2021&sessInd=0&billBody=H&billTyp=B&billNbr=%s&pn=2121'
         for old in ('http' + pa % ('CFDOCS/Legis/PN/Public/btCheck.cfm', '1872'), 'https' + pa % ('cfdocs/legis/PN/Public/btCheck.cfm', '1872')):
             self.assertEqual(bt.live_url(old), 'https://www.palegis.us/legislation/bills/text/PDF/2021/0/HB1872/PN2121')
+        self.assertEqual(bt.live_url('http' + pa % ('CFDOCS/Legis/PN/Public/btCheck.cfm', '351')), 'https://www.palegis.us/legislation/bills/text/PDF/2021/0/HB0351/PN2121')   # HB351 answers 404
         short = 'http://www.legis.state.pa.us/cfdocs/legis/PN/Public/btCheck.cfm?billNbr=5'
         self.assertEqual(bt.live_url(short), short)   # an address with parts missing stays as it is
 
@@ -362,6 +369,15 @@ class T(unittest.TestCase):
         self.plant(cand('/private/x'))
         with self.assertRaisesRegex(bt.Stop, 'robots'): bt.get(self.s, self.ID)
         self.assertEqual(H.hits, [])
+
+    def test_pennsylvania_printings_go_by_printer_number(self):   # Open States lists the newest first, undated, all "Introduced" (2026-12-24)
+        u = 'https://www.palegis.us/legislation/bills/text/PDF/2019/0/SB0694/PN'
+        L = [{'type': 'Introduced', 'date': '', 'state_link': u + n} for n in ('1284', '1191', '0832')]
+        L.append({'type': 'Amended', 'date': '', 'state_link': 'http://www.legis.state.pa.us/CFDOCS/Legis/HA/Public/HaCheck.cfm?txtType=PDF&sYear=2019&sInd=0&body=S&type=B&bn=0694&pn=1191&aYear=2019&an=03308'})
+        last, first = bt.wanted(L, None), bt.wanted(L, 'introduced')
+        self.assertEqual((last['state_link'][-4:], last['type']), ('1284', 'Amended'))
+        self.assertEqual((first['state_link'][-4:], first['type']), ('0832', 'Introduced'))
+        self.assertEqual(bt.wanted(L, 'amended')['state_link'][-4:], '1284')
 
     def test_a_new_version_is_a_new_row(self):
         self.plant(cand('/plain', typ='Introduced', date='2023-01-10')); bt.get(self.s, self.ID)

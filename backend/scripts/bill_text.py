@@ -102,18 +102,19 @@ def canon_years(state, start, end, special):
 
 def live_url(u):
     """The address that answers today, for moved state sites the datasets still list under the old one (checked 2026-11-14 and
-    2026-11-16, data/legislatures/ky.json and oh.json; Michigan, North Carolina, Minnesota, Texas and Pennsylvania 2026-12-23). Every other address comes back as it is."""
+    2026-11-16, data/legislatures/ky.json and oh.json; Michigan, North Carolina, Minnesota, Texas and Pennsylvania 2026-12-23; Utah 2026-12-24). Every other address comes back as it is."""
     m = re.fullmatch(r'https?://search-prod\.lis\.state\.oh\.us/solarapi/v1/general_assembly_(\d+)/(?:bills|resolutions)/([a-z]+\d+)/([A-Z]+)/(\d+)/[^/?]+\?format=pdf', u or '')
     if m: return f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_{m[1]}/legislation/{m[2]}/{m[4]}_{m[3]}/pdf/'
     u = re.sub(r'^https?://(?:www\.)?legislature\.mi\.gov/', 'https://www.legislature.mi.gov/', u or '')   # http answers 404 (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?ncga\.state\.nc\.us/', 'https://www.ncleg.gov/', u)
     u = re.sub(r'^https?://(?:www\.)?malegislature\.gov/Document/Bill/(\d+)/(?:House|Senate)/([HS]\d+)\.pdf$', r'https://malegislature.gov/Bills/\1/\2.pdf', u, flags=re.I)   # the old address answers with the home page (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?legis\.state\.tx\.us/tlodocs/', 'https://capitol.texas.gov/tlodocs/', u)   # the old host only redirects (2026-12-23)
+    u = re.sub(r'^https?://(?:www\.)?le\.utah\.gov/', 'https://le.utah.gov/', u)   # http does not answer any more (2026-12-24)
     pa = re.match(r'https?://(?:www\.)?legis\.state\.pa\.us/cfdocs/legis/pn/public/btcheck\.cfm\?(.+)', u, re.I)   # so does Pennsylvania's
     if pa:
         q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(pa[1]).items()}
         if all(q.get(k, '').isalnum() for k in ('sessyr', 'sessind', 'billbody', 'billtyp', 'billnbr', 'pn')):
-            return f"https://www.palegis.us/legislation/bills/text/PDF/{q['sessyr']}/{q['sessind']}/{q['billbody']}{q['billtyp']}{int(q['billnbr'])}/PN{q['pn'].zfill(4)}"
+            return f"https://www.palegis.us/legislation/bills/text/PDF/{q['sessyr']}/{q['sessind']}/{q['billbody']}{q['billtyp']}{int(q['billnbr']):04d}/PN{q['pn'].zfill(4)}"
     m = re.fullmatch(r'https?://www\.revisor\.mn\.gov/bills/text\.php\?number=([A-Z]+)(\d+)&version=(\w+)&session=ls(\d+)&session_year=(\d+)&session_number=(\d+)&type=resolution&format=pdf', u)
     if m: return f'https://www.revisor.mn.gov/bills/{m[4]}/{m[5]}/{m[6]}/{m[1]}/{m[2]}/versions/{m[3]}/pdf/'   # the old address of a resolution answers 404 (2026-12-23)
     return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
@@ -563,12 +564,24 @@ def remake(store, bid):
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
 
 
-AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$')   # one amendment, never the bill
+AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$|legis\.state\.pa\.us/.*/[hs]acheck\.cfm\?')   # one amendment, never the bill
+
+
+PA_PRINT = re.compile(r'palegis\.us/legislation/bills/text/.*/PN(\d+)$')
+
+
+def by_print(texts):
+    """Pennsylvania's printings in order. Its printer's numbers only go up; Open States lists the newest first, undated, and calls every one Introduced."""
+    n = [PA_PRINT.search(t['state_link']) for t in texts]
+    if not texts or not all(n): return texts
+    L = [t for _, t in sorted(zip((int(m[1]) for m in n), texts), key=lambda x: x[0])]
+    return [L[0]] + [dict(t, type='Amended') if t.get('type') == 'Introduced' and t['state_link'] != L[0]['state_link'] else t for t in L[1:]]
 
 
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
-    texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky and Colorado list them beside the bill's versions, last
+    texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky, Colorado and Pennsylvania list them beside the bill's versions, last
+    texts = by_print(texts)
     if not version:
         L = [t for t in texts if is_final(t.get('type'))] or texts
         return L[-1] if L else None

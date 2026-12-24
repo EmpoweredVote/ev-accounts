@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-24T04:52:50.063Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "07fe3b2c8a60602d4d320faa569107be939a2817cd82be31c2a6fc25831e647d",
+      "kind": "own-words",
+      "url": "https://marnivonwilpert.com/issues",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She believes that everyone deserves to live free from the fear of gun violence, and that belief has guided her work both in the courtroom and on the City Council. Marni wrote the first law in California banning the sale of untraceable ghost guns — and won her lawsuit when the gun lobby sued her. She’ll keep fighting to pass gun violence prevention laws that protect our communities and put our safety first, including banning assault weapons and high-capacity magazines, requiring universal background checks, closing loopholes that allow dangerous individuals to access firearms, cracking down on illegal gun trafficking, strengthening red flag laws, and holding gun manufacturers accountable when their products are used to harm our communities.",
+      "note": "Campaign site issues page on gun violence: ghost guns, assault weapons, magazines, background checks, red flag laws",
+      "subjects": [
+        "assault weapons ban",
+        "background checks",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ea51e79e4492e8c3d464d3764f3793ccbb7155db61b7c004ded859587e697ef",
+      "kind": "own-words",
+      "url": "https://www.advocate.com/politics/bisexual-woman-challenges-darrell-issa",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Issa wants to demonize immigrants, tear apart government, and undo every gun safety law. That’s not who we are.",
+      "note": "Quoted in an Advocate interview contrasting herself with her opponent on gun safety laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -51,6 +93,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Marni von Wilpert\" California Congress guns gun safety gun rights position candidate questionnaire: finished; 6 pages listed, 6 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

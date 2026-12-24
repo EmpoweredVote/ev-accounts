@@ -783,6 +783,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "b24d14fad4b5e71b323dd2277b00ba243a3c9302ed96e93de32bd989deef3ef1",
+      "kind": "own-words",
+      "url": "https://katu.com/news/nation-world/virginia-dems-float-giving-illegal-migrant-kids-healthcare-perverse-incentives-immigration-southern-border-crisis-ghazala-hashmi-glen-sturtevant",
+      "date": "2024-02-08",
+      "date_precision": "day",
+      "passage": "Because of President Biden's open-border policy, every state is now a border state – including Virginia",
+      "note": "Against a state bill on health care for children.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -865,6 +885,20 @@
       "found": 0,
       "at": "2026-12-22T22:55:52.667Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Glen Sturtevant\" Virginia state senator asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

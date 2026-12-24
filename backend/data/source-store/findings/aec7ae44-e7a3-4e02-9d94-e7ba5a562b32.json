@@ -1257,6 +1257,28 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "164cbe962431fd7ef8562c46ff9116603cdb4a94f871bbf9a34fc618589d002c",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2021-2022/resolutionintroduced/House/pdf/2022-HIR-0241.pdf",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "disrupted a joint session of Congress duly assembled to count the electoral ballots cast in the 2020 presidential election",
+      "act": "sponsor",
+      "motion": "MI HR 241 (2022): condemns a party committee for calling January 6 \"legitimate political discourse\"",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.259Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1405,6 +1427,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.legislature.mi.gov/documents/2021-2022/resolutionintroduced/House/pdf/2022-HIR-0241.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.259Z",
+      "by": "stage5-step25"
     }
   ]
 }

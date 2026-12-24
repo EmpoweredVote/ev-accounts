@@ -701,6 +701,27 @@
           "sha256": "6a221959f23adac59378b17e02c58a2b728623a8842647a611fc291d70888c93"
         }
       }
+    },
+    {
+      "id": "39e4867af5eae82a931df04254d73dcdf003fd500d23b81eec39991f7864089a",
+      "kind": "own-words",
+      "url": "https://www.senate.mo.gov/Media/newsDetails?id=173",
+      "date": "2022-05-05",
+      "date_precision": "day",
+      "passage": "First, he put the woefully unprepared vice-president in charge of the border. Then, he fought the Remain in Mexico policy. Now, he is trying to spike Title 42 when it is really the last line of defense against an open border policy. Missouri isn’t backing down in this fight. Our attorney general just won a temporary restraining order over the president’s planned suspension of Title 42, meaning the policy will remain in place until further court proceedings can take place. On top of that, the attorney general also successfully fought in court to reinstate the Remain in Mexico policy, which requires asylum seekers to remain in Mexico while their asylum is considered.",
+      "note": "Own weekly column.",
+      "subjects": [
+        "Title 42",
+        "Remain in Mexico"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -756,6 +777,20 @@
       "found": 4,
       "at": "2026-11-04T14:14:55.221Z",
       "by": "identity-mo-2026-11-04b"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rick Brattin\" Missouri state senator asylum seekers border immigration: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

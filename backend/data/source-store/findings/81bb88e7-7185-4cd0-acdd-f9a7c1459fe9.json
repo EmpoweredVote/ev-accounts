@@ -358,6 +358,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "a10f3f635d10fc82bdf97a63cf6e2824bd653a6d48ccb87c6070df76587ff92c",
+      "kind": "record",
+      "url": "https://www.palegis.us/legislation/bills/2025/hb43",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "PA-HB-43-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of PA-HB-43-2025 (LegiScan sponsor list): In development, further providing for well permits..",
+      "subjects": [
+        "Requires well operators to publish newspaper notice of permit filings for four weeks"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T05:50:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/PA-HB-43-2025.introduced.txt",
+          "sha256": "82fef35c6d7be96f67fc27a75c72bac626fbd7d8717b4fbfeceb180226868003"
+        }
+      }
     }
   ],
   "searches": [
@@ -523,6 +549,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Jose Giral\" Pennsylvania state representative asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

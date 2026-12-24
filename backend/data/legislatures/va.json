@@ -35,7 +35,9 @@
     "marks": "Saved texts of some versions carry no change marks (\"NOT KNOWN\"): open the original before saying a bill changes nothing."
   },
   "quirks": [
-    "A legislator with two periods of service can have two Open States ids; the map must hold both (CA_0784, CA_0785)."
+    "A legislator with two periods of service can have two Open States ids; the map must hold both (CA_0784, CA_0785).",
+    "Texts the bulk list calls \"Introduced\" can be the enrolled text (the address ends in ER, as in +ful+SB106ER; ten such rows were in the bill-text store on 2026-12-24). Read the address, not the label, before a text places a sponsor. The bill as filed is +ful+<bill>+pdf with no suffix.",
+    "A chapter number starts again in a special session. The Open States link for HB 1257 (2022 regular session) opens chapter 17 of the regular session, a law on another subject; the bill became chapter 17 of the 2022 special session (session code 222, not 221)."
   ],
   "reader_access": {
     "lis.virginia.gov": "open"

@@ -126,6 +126,28 @@
           "sha256": "0de4e786bd603e2e3b2e58d2e165afea5a17aab09c47539347a767a0ab7fb20a"
         }
       }
+    },
+    {
+      "id": "18ae371c6412cc89218e1334d29591c4b70f2c06739efd3de95e51636e5a45d5",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2019-2020/resolutionadopted/Senate/htm/2020-SAR-0151.htm",
+      "date": "2020-11-12",
+      "date_precision": "day",
+      "passage": "we recognize all of the clerks, their staff, and election workers in Michigan who made the November 3, 2020 general election possible under unprecedented circumstances.",
+      "act": "sponsor",
+      "motion": "MI SR 151 (2020): thanks clerks and election workers for the November 2020 election",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.259Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -157,6 +179,34 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Marshall Bullock\" Michigan State Board of Education Member guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.legislature.mi.gov/documents/2019-2020/resolutionadopted/Senate/htm/2020-SAR-0151.htm"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.259Z",
+      "by": "stage5-step25"
     }
   ]
 }

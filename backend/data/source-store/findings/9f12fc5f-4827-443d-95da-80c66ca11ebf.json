@@ -1141,6 +1141,28 @@
           "sha256": "0c73eef9b94f5d5db8d18c18193a2fee2b3adaf0f1dea82159a7ed64a304a6ea"
         }
       }
+    },
+    {
+      "id": "1c501014e313733b788576fdc80840cef6a9a1509d78c9cda52a1eb7fa770eed",
+      "kind": "record",
+      "url": "https://www.legislature.mi.gov/documents/2021-2022/concurrentresolutionintroduced/House/pdf/2021-HICR-0010.pdf",
+      "date": "2021",
+      "date_precision": "year",
+      "passage": "duly assembled for the purpose of counting the electoral ballots cast in the 2020 presidential election",
+      "act": "sponsor",
+      "motion": "MI HCR 10 (2021): asks for a committee on the part Michigan residents had in the January 6 attack",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "stage5-step25",
+        "fetched_at": "2026-12-24T06:20:34.259Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1290,6 +1312,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.legislature.mi.gov/documents/2021-2022/concurrentresolutionintroduced/House/pdf/2021-HICR-0010.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T06:20:34.259Z",
+      "by": "stage5-step25"
     }
   ]
 }

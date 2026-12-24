@@ -1199,6 +1199,26 @@
           "sha256": "ce76c7809e6b730e579848efcf21ef1a6dce88a0295db7c14a700315c1a0875e"
         }
       }
+    },
+    {
+      "id": "6ac4b4410dc1dc89d93434bb06d62e8f37867c360dbbab268425fc726769bc8b",
+      "kind": "own-words",
+      "url": "https://cardinalnews.org/?p=19557",
+      "date": "2022-08-16",
+      "date_precision": "day",
+      "passage": "Biden encouraged migrants to ‘surge’ to the border, and they listened. Why should Virginians be asked to help while the Biden administration and Democrat party refuse to secure the border?",
+      "note": "Email to a newspaper, on a request to refuse help to Washington, D.C.",
+      "subjects": [
+        "border security"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1376,6 +1396,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Wren Williams\" Virginia state representative asylum seekers border immigration: finished; 1 pages listed, 1 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }
