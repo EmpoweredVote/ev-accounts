@@ -72,6 +72,8 @@ Each session ends with `close_state.py` (tools README), then the Season 3 tracke
   official page. On a motion to accept a report **against** a bill, a No keeps the bill alive: say so in those words.
 - **Search each person once per topic per season.** Everyone on the roster gets an own-words search, including
   people a vote on file already places: a vote saves the record search, not the own-words search.
+  Before leaving someone out because another person won the seat, match winners whose race row has no politician id by
+  name within the same government: gun-policy had left out 12 re-elected officials as "seat won by ?" (2026-12-24).
 - **Searching and coding are separate passes.** The searcher saves what it finds and decides nothing; the coder
   reads only the saved findings.
 - **Subagents.** Stage 5 runs searchers and coders as subagents, unlike research-stances STEP 1, because no one can
