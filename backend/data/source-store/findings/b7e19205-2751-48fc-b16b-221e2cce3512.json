@@ -1,6 +1,27 @@
 {
   "politician_id": "b7e19205-2751-48fc-b16b-221e2cce3512",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c199a0f5e45c1730eeba211afd60ca99793f70cc451bd0fd12db4ab5e1ff39df",
+      "kind": "own-words",
+      "url": "https://www.adn.com/alaska-news/anchorage/2022/03/16/anchorage-assembly-candidate-qas-do-you-acknowledge-the-results-of-the-2020-presidential-election-what-are-your-thoughts-on-what-took-place-on-jan-6-2021-in-the-us-capitol/",
+      "date": "2022-03-16",
+      "date_precision": "day",
+      "passage": "Yes, Joe Biden won the 2020 presidential election. The insurrection at the U.S. Capitol on Jan. 6, 2021, was a violent and deadly attack on our democracy.",
+      "note": "Written answer to a newspaper that asked every candidate: \"Do you acknowledge the results of the 2020 presidential election?\" and about January 6. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.099Z",
+        "method": "browser"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +67,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.adn.com/alaska-news/anchorage/2022/03/16/anchorage-assembly-candidate-qas-do-you-acknowledge-the-results-of-the-2020-presidential-election-what-are-your-thoughts-on-what-took-place-on-jan-6-2021-in-the-us-capitol/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.099Z",
+      "by": "source-collector"
     }
   ]
 }

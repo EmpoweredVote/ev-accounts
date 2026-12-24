@@ -548,6 +548,26 @@
         "fetched_at": "2026-12-24T23:55:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "88b70b2f8767b3621717ba3590542bcbcade783e46c95ee83635b726ad093016",
+      "kind": "own-words",
+      "url": "https://www.mediaite.com/media/tv/yes-or-no-jake-tapper-grills-mississippi-governor-for-a-direct-answer-on-whether-he-accepts-biden-is-the-legitimate-president/",
+      "date": "2021-03-07",
+      "date_precision": "day",
+      "passage": "As you said, every election has questions and this one was no different. Joe Biden is the duly-elected president of the United States. He was certified by all 50 states either having won or loss, and he lost my state by 20 points, but he was certified in each of the individual states and certified by the U.S. Congress and he is the duly-elected president.",
+      "note": "Television interview. Asked: \"Yes or no, do you accept that the 2020 presidential election was free and fair? Obviously, every election has some questions, but I'm talking about free and fair legitimately-elected Joe Biden. Yes or no?\" Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.100Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -690,6 +710,19 @@
       "found": 1,
       "at": "2026-12-24T23:55:00.000Z",
       "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://www.mediaite.com/media/tv/yes-or-no-jake-tapper-grills-mississippi-governor-for-a-direct-answer-on-whether-he-accepts-biden-is-the-legitimate-president/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:15:52.100Z",
+      "by": "source-collector"
     }
   ]
 }

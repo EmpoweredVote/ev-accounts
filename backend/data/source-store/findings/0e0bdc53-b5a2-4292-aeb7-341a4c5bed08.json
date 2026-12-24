@@ -2887,6 +2887,46 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2fe91f7324a922cf849dc6da1873228fe107a8374ac511b71d47955e0484a3fb",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/2020/11/10/leading-md-republicans-largely-align-with-trump-on-election-outcome/",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "The President has the right to challenge the results and there is a legal process for that. At the same time Senator Biden has the right to think he has won. In due time we all will know who won and I encourage everyone to be respectful of people on both sides.",
+      "note": "From an email to the paper about the result, one week after the vote and before any state certified. Minority leader of the House of Delegates then. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
+    },
+    {
+      "id": "0bda7847491ed1804de2fdb943e86d71bf6b31239a70b5a3d936da6f99d7ae12",
+      "kind": "own-words",
+      "url": "https://marylandmatters.org/2020/11/10/leading-md-republicans-largely-align-with-trump-on-election-outcome/",
+      "date": "2020-11-10",
+      "date_precision": "day",
+      "passage": "I don't know if there was election fraud but if there was it should be investigated. All legal votes must be counted.",
+      "note": "Same email. Read with the runner on 2026-12-24.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T23:15:52.098Z",
+        "method": "browser"
+      }
     }
   ],
   "searches": [
@@ -2927,6 +2967,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words on pages opened with the runner"
+      ],
+      "places": [
+        "opened with the runner: https://marylandmatters.org/2020/11/10/leading-md-republicans-largely-align-with-trump-on-election-outcome/"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:15:52.098Z",
+      "by": "source-collector"
     }
   ]
 }

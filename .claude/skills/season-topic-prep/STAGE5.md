@@ -1237,6 +1237,9 @@ gaps, and a person can open them (Chris Andrews, 2026-12-24). So every topic end
      joint statement answered for several people at a time.
    - Read what the draft already holds for each person first. The page may already be cited, and a full statement may hold a
      sentence the cited article left out.
+   - Before leaving a page with words, take a picture that shows **each quoted paragraph and who says it**, and compare the
+     copied words with it. On 2026-12-24 only 8 of 24 quotes could be confirmed later, because the pictures showed the headline.
+     A quote with no such picture fails the quote check and stays off the voter page.
    - Page gone: try its archive.org copy once. Page behind a sign-in: search once for the person's own words on a site that
      is free to read (an official's own news room first), before closing the row.
    - A blanket yes from the runner covers opening and reading. It never covers a name that is not on the paper.
