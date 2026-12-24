@@ -1,6 +1,50 @@
 {
   "politician_id": "d7231b36-c27c-45b3-8458-2f604582b108",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7ca310e81d946f2849bdf15f1647516d86fcb7616b4cac67310768b1e965567c",
+      "kind": "record",
+      "url": "https://eagenda.collincountytx.gov/docs/2019/CC/20191125_2417/2457%5FCommissioners%20Court%20Minutes%2011%2D25%2D2019%2Epdf",
+      "date": "2019-11-25",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted for a Collin County resolution \"reaffirming our support for the Second Amendment\", which restates the oath of office and names no gun law (county court minutes, 5-0, all five members present, Hill made the motion)",
+      "local_record": true,
+      "note": "voted for a Collin County resolution \"reaffirming our support for the Second Amendment\", which restates the oath of office and names no gun law (county court minutes, 5-0, all five members present, Hill made the motion) The page says: A motion was made to approve the item. (Time: 2:23 p.m.) Motion by: Commissioner Judge Hill Second by: Commissioner Darrell Hale",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5ae487c45f39c222d15d3eef4304aaab65b688fb83de4a82943ea167c90fd9d2",
+      "kind": "own-words",
+      "url": "https://www.audacy.com/krld/articles/news/collin-county-commissioners-support-second-amendment",
+      "date": "2019-11-25",
+      "date_precision": "day",
+      "passage": "He has said by executive order he will...if he were to be elected president...he would just decide to take your liberty, to take my liberty.",
+      "note": "Hill on a presidential candidate's proposal for a mandatory buyback of AR-15 and AK-47 rifles, the reason Hill gave for the county resolution",
+      "subjects": [
+        "assault weapons",
+        "gun confiscation"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +74,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Chris Hill\" Collin County Texas guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "514359d4-4be4-4da7-b3ed-a3bb2b6f6b53",
-  "findings": [],
+  "findings": [
+    {
+      "id": "43aa6ff910bdd8942417db2516e963f1447ae7ed50589ac59401bfe920563471",
+      "kind": "own-words",
+      "url": "https://news.yahoo.com/south-bend-large-candidates-talk-104009679.html?fr=sycsrp_catchall",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "passage": "Common-sense gun reform is critical to reducing gun violence, but these decisions are outside local jurisdiction.",
+      "note": "Candidate answer in South Bend at-large council candidate Q&A on local gun violence",
+      "subjects": [
+        "gun safety laws",
+        "local authority"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +52,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rachel Tomas Morgan\" South Bend Indiana guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }

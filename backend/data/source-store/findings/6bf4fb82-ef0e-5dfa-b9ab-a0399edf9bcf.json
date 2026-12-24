@@ -1,6 +1,27 @@
 {
   "politician_id": "6bf4fb82-ef0e-5dfa-b9ab-a0399edf9bcf",
-  "findings": [],
+  "findings": [
+    {
+      "id": "40e49e7e2c7567881c320e0c4321a6a0f18829daac0e5e6d1723f79b08612568",
+      "kind": "own-words",
+      "url": "https://duboiscountyfreepress.com/dubois-county-sheriff-shows-support-for-gun-rights-sanctuary",
+      "date": "2021-04-19",
+      "date_precision": "day",
+      "passage": "I support the Second Amendment. I support this resolution",
+      "note": "Kleinhelter, asking the county commissioners to pass a Second Amendment Sanctuary resolution",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 4",
+        "fetched_at": "2026-12-24T09:16:23.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +51,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Tom Kleinhelter\" Dubois County Indiana guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T09:16:23.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 4"
     }
   ]
 }
