@@ -1238,31 +1238,6 @@
       }
     },
     {
-      "id": "843fa925464080b6a36b3f05a11a50c5754ad0aa6402f88f915d22236aec6747",
-      "kind": "record",
-      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
-      "date": "2018-05-10",
-      "date_precision": "day",
-      "instrument_id": "MN-SF-2849-2017",
-      "act": "yea",
-      "motion": "S.F. NO. 2849",
-      "gate_by_topic": {
-        "abortion": "none"
-      },
-      "note": "MN House, S.F. NO. 2849, 2018-05-10: yea (tally 48–79); census gate: none.",
-      "subjects": [
-        "ultrasound viewing offer before abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
-        "fetched_at": "2026-12-24T04:03:26.000Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "74a27a96c0a0cb5bbe98b63809a03a256242c91a232846f9a7d8bdfd7a28ed6d",
       "kind": "record",
       "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0259&ssn=0&y=2021",
@@ -1308,6 +1283,57 @@
         "fetched_by": "source-collector",
         "fetched_at": "2026-12-24T04:20:28.005Z",
         "method": "webfetch"
+      }
+    },
+    {
+      "id": "25a5109fe1fa525c66956ef4608eb9b3a2bb42c65e7ba437203155ccedd30fd3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=HF91&version=0&session=ls93&session_year=2023&session_number=0&format=pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-91-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-91-2023 (Open States sponsor list): Abortion regulating statutes repealed, sex offenses repealed, statutes governing the sale of articles and information and prohibiting advertisements repealed, limitation removed on performance of abortions at birth centers, language stricken regarding medical assistance coverage of abortion, limitation removed on MinnesotaCare coverage of abortion, and conforming changes made..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T11:40:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-91-2023/MN-HF-91-2023.introduced.txt",
+          "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
+        }
+      }
+    },
+    {
+      "id": "d94f9fbc06b2190d1f777fd554a513e7c63cb68301ff74f95e1326f2ace393ff",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Passage, 2018-05-10: nay (tally 79–48); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
       }
     }
   ],

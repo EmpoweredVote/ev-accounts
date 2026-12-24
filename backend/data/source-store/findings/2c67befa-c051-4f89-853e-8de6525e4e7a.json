@@ -2898,31 +2898,6 @@
       }
     },
     {
-      "id": "843fa925464080b6a36b3f05a11a50c5754ad0aa6402f88f915d22236aec6747",
-      "kind": "record",
-      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
-      "date": "2018-05-10",
-      "date_precision": "day",
-      "instrument_id": "MN-SF-2849-2017",
-      "act": "yea",
-      "motion": "S.F. NO. 2849",
-      "gate_by_topic": {
-        "abortion": "none"
-      },
-      "note": "MN House, S.F. NO. 2849, 2018-05-10: yea (tally 48–79); census gate: none.",
-      "subjects": [
-        "ultrasound viewing offer before abortion"
-      ],
-      "topic_keys": [
-        "abortion"
-      ],
-      "provenance": {
-        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
-        "fetched_at": "2026-12-24T04:03:26.000Z",
-        "method": "api"
-      }
-    },
-    {
       "id": "c58f5eeba14733c004c513107040d0222e1b2088b410c6e99283f6dcf10d63cf",
       "kind": "record",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/21/all-info",
@@ -3109,6 +3084,31 @@
       "note": "co sponsor of US-H-R-8297-2022 (LegiScan sponsor list): H.R. 8297 (Ensuring Access to Abortion Act of 2022; printed short title 'Ensuring Women's Right to Reproductive Freedom Act') (117th Congress, 2022) — Bars State-law interference with interstate travel for, providers of, and movement of FDA-approved drugs for, lawful abortion services; sets no gesta.",
       "subjects": [
         "protection of interstate travel for abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T04:03:26.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "d94f9fbc06b2190d1f777fd554a513e7c63cb68301ff74f95e1326f2ace393ff",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2849&ssn=0&y=2018",
+      "date": "2018-05-10",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-2849-2017",
+      "act": "nay",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "MN House, Passage, 2018-05-10: nay (tally 79–48); census gate: none.",
+      "subjects": [
+        "abortion rules that name no time limit"
       ],
       "topic_keys": [
         "abortion"

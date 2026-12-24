@@ -833,6 +833,32 @@
           "sha256": "8d26608472a75209312fad18af3058bd7fb293ed8a7fa0c28ba064f09b2a8887"
         }
       }
+    },
+    {
+      "id": "1b50843560c89b8de8ecb396d867cf3f24eec89aabaa593c086459b9e49bdd7e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=SF70&version=0&session=ls93&session_year=2023&session_number=0&format=pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-70-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-70-2023 (Open States sponsor list): Repealing certain abortion provisions.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T11:40:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-SF-70-2023/MN-SF-70-2023.introduced.txt",
+          "sha256": "9c226c3af79d67af632107baf583f1e6f9091925078bb20dbc3356b808fb1d1b"
+        }
+      }
     }
   ],
   "searches": [

@@ -1765,6 +1765,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "25a5109fe1fa525c66956ef4608eb9b3a2bb42c65e7ba437203155ccedd30fd3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/text.php?number=HF91&version=0&session=ls93&session_year=2023&session_number=0&format=pdf",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-91-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-91-2023 (Open States sponsor list): Abortion regulating statutes repealed, sex offenses repealed, statutes governing the sale of articles and information and prohibiting advertisements repealed, limitation removed on performance of abortions at birth centers, language stricken regarding medical assistance coverage of abortion, limitation removed on MinnesotaCare coverage of abortion, and conforming changes made..",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T11:40:58.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/MN-HF-91-2023/MN-HF-91-2023.introduced.txt",
+          "sha256": "4a506585da5e640b3efb201f2b523c003428ab74b6595717ac0d0058de17b9a6"
+        }
+      }
     }
   ],
   "searches": [
