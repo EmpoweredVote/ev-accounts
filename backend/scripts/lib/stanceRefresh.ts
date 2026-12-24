@@ -102,6 +102,21 @@ export function planRefresh(stored: StoredContext, proposed: ProposedContext): R
   };
 }
 
+const quotations = (r: string | null): string => ((r ?? '').replace(/[“”]/g, '"').match(/"[^"]*"/g) ?? [])
+  .map((q) => q.slice(1, -1).replace(/[’‘]/g, "'").replace(/[.,;:\s]+$/, '')).filter(Boolean).sort().join('\u0000');
+
+/**
+ * `--text-only`: keep the stored sources and evidence exactly as they are and change the reasoning alone. Only when
+ * the new reasoning quotes the same passages as the stored one (`allowed` = ladder wording, which is ours and may be
+ * added); otherwise the plan comes back as it was, and the policy leaves the row alone.
+ */
+export function textOnlyPlan(p: RefreshPlan, allowed: string[] = []): RefreshPlan {
+  const ours = new Set(allowed.map((a) => quotations(`"${a}"`)));
+  const own = (r: string | null) => quotations(r).split('\u0000').filter((q) => !ours.has(q)).join('\u0000');
+  if (!p.changed.includes('reasoning') || own(p.oldReasoning) !== own(p.reasoning)) return p;
+  return { ...p, changed: ['reasoning'], sources: p.oldSources, add: [], change: [], remove: [] };
+}
+
 type Client = Queryable;
 
 export interface ApplyRefreshArgs {
