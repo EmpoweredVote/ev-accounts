@@ -1,6 +1,28 @@
 {
   "politician_id": "5b2a514f-ea4b-4476-bf45-0d221a138d3a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0e553ab1fc377f339a6dcc83b63d05faf7f0cd609bc28fd5743f303890829cca",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/matt-mclaughlin-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "12.​ Gun Violence Prevention. Will you vote YES to protect the 2024 gun safety bill on the ballot in November 2026? YES",
+      "note": "Own answer to Progressive Massachusetts 2026 questionnaire as candidate for State Senator, Second Middlesex; on the 2024 state gun safety law ballot question",
+      "subjects": [
+        "gun safety laws",
+        "ballot measure"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 9 pages listed, 3 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

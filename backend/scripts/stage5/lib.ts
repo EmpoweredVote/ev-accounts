@@ -87,9 +87,10 @@ export function verifiableWindow(pageText: string, names: WindowNames, size = 30
  * date, the ruling, and each cited page with the verifier's verdicts on it, so the record says why no source shows.
  */
 export function unverifiableNote(
-  evidence: { url: string; snippets?: { verdict?: string }[] }[] | null, today = new Date().toISOString().slice(0, 10),
+  evidence: { url: string; snippets?: { verdict?: string }[]; hand_opened?: { opened_on: string } }[] | null, today = new Date().toISOString().slice(0, 10),
 ): string {
   const pages = (evidence ?? []).map((e) => {
+    if (e.hand_opened) return `${e.url} (old source, checked by hand on ${e.hand_opened.opened_on})`;
     const vs = [...new Set((e.snippets ?? []).map((s) => s.verdict ?? 'no verdict'))];
     return `${e.url} (${vs.join(', ') || 'no snippet'})`;
   });
@@ -103,8 +104,9 @@ export function unverifiableNote(
  * one page can never vouch for another (sc-01, 2026-11-11: Joe White's iVoterGuide answer sits ~25,000 characters
  * below his name, past the verifier's 500-character rule; the runner checked the page by hand).
  */
-export function handCheckedUrl(evidence: { url: string }[] | null): string {
-  const urls = [...new Set((evidence ?? []).map((e) => e.url.trim()).filter(Boolean))];
+export function handCheckedUrl(evidence: { url: string; hand_opened?: unknown }[] | null): string {
+  // A hand-opened old source is a record of what was read, not a page the row cites.
+  const urls = [...new Set((evidence ?? []).filter((e) => !e.hand_opened).map((e) => e.url.trim()).filter(Boolean))];
   if (urls.length !== 1) {
     throw new Error(`--hand-checked needs a row that cites exactly one page; this one cites ${urls.length}`
       + (urls.length ? `: ${urls.join('; ')}` : ''));

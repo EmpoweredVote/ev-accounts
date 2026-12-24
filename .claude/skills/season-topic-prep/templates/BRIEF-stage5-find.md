@@ -77,7 +77,8 @@ Search to find, fetch to cite: every URL you save was fetched by you, and the pa
 `curl -sL <url>` of that page and copy from the HTML text. Never copy a passage from a summary. A search
 result snippet is a lead, never a source. **A bill's own text** comes from `npm run bill-text --prefix {{WORKTREE}}/backend --
 get <STATE-KIND-NUMBER-YEAR> --out <your output folder>` (our saved copy first), never a fetch or a `curl`. Fetching manners: one page at a time; no loops, no scripts, no wget. A
-blocked page is a gap, never "nothing": list it in `places` as `blocked: <url>`.
+blocked page is a gap, never "nothing": list it in `places` as `blocked: <url> <the page's title as the search showed it> (<why>)`. A person
+opens the best of these by hand at the end (STAGE5.md section 9), and the title is what they choose by.
 
 ## What to save
 

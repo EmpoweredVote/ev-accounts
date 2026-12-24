@@ -1,6 +1,27 @@
 {
   "politician_id": "50fbc861-94d1-5c49-86c5-0c706af4118c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "71eca22c1e6ee595e0e5be70e28978fc55f96911814e285e691c773e49d5331c",
+      "kind": "own-words",
+      "url": "https://stoneforidaho.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "He is a proud defender of the Second Amendment and believes the right to keep and bear arms is fundamental to personal liberty and self-reliance. As an outdoorsman, Grayson understands Idaho’s deep traditions of hunting, recreation, and personal responsibility — and will oppose any attempt to weaken those rights.",
+      "note": "the person's own campaign site for the live 2026 race, in the third person",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -98,6 +119,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 13 pages listed, 7 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

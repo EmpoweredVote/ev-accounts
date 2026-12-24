@@ -148,6 +148,32 @@
         "fetched_at": "2026-12-24T06:20:34.259Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "01efa85464744bf0d23ce2ecc3a9f43b93e550105f99ad76c4f4b4c79004956b",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-SB-0011",
+      "date": "2021-03-04",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-11-2021",
+      "act": "nay",
+      "motion": "Senate Third Reading: Passed Roll Call # 42",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MI Senate, Senate Third Reading: Passed Roll Call # 42, 2021-03-04: nay (tally 20–15); census gate: none.",
+      "subjects": [
+        "concealed pistol licenses must still be issued during declared emergencies",
+        "renewal licensing and fingerprinting continue in emergencies"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -207,6 +233,21 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.259Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 16 pages listed, 14 opened and read, 2 not (refused, robots.txt, gone or skipped); no words of the person on gun laws"
+      ],
+      "found": 0,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

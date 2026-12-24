@@ -1,6 +1,69 @@
 {
   "politician_id": "9e9c0393-0df6-4c19-af92-522b6f1afd14",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d873183afae828b7f4fb3fb696e88c0cba60dfb201b888cfde2596a12fc63a77",
+      "kind": "own-words",
+      "url": "https://vote4anthony.helpjuice.com/issues/what%E2%80%99s-your-position-on-the-second-amendment",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "passage": "Countries that lose gun rights lose freedom very quickly. For this reason, I fully support gun rights and will never compromise. I specifically support concealed carry reciprocity as it's the best way to overcome Democrat's anti-gun activism in New York State.",
+      "note": "Campaign site issue page for U.S. House NY-21, on gun rights and concealed carry reciprocity",
+      "subjects": [
+        "gun rights",
+        "permit reciprocity"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f277574bb2f57e2307da36fe83917647d16079fc8ebd611a41333351f6835fca",
+      "kind": "own-words",
+      "url": "https://vote4anthony.helpjuice.com/issues/do-you-support-concealed-carry-reciprocity",
+      "date": "2025-02-11",
+      "date_precision": "day",
+      "passage": "Yes, I support concealed carry reciprocity as it's the best way to overcome the Democrats' anti-gun activism in New York State.",
+      "note": "Campaign site issue page for U.S. House NY-21, on concealed carry reciprocity",
+      "subjects": [
+        "permit reciprocity",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6cf7a1c19f9a53c1d2dc1be7899b1557c1251048c4927576e182a4bb2f339e88",
+      "kind": "own-words",
+      "url": "https://vote4anthony.helpjuice.com/issues/what%E2%80%99s-your-position-on-the-second-amendment",
+      "date": "2025-03-24",
+      "date_precision": "day",
+      "passage": "I'm a big fan of the 2nd Amendment because it protects us from government tyranny which was seen as a legitimate concern over the last 8 years.",
+      "note": "Campaign site issue page for U.S. House NY-21, on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +79,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 16 pages listed, 11 opened and read, 5 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

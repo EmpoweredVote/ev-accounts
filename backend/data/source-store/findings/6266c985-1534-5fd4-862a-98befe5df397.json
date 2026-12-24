@@ -1,6 +1,68 @@
 {
   "politician_id": "6266c985-1534-5fd4-862a-98befe5df397",
-  "findings": [],
+  "findings": [
+    {
+      "id": "56819b5310f2485f893aa4fc34f466893fe0e0e18e29d271c87f44547d532f76",
+      "kind": "own-words",
+      "url": "https://compassknox.com/2024/09/26/election-2024-state-house-district-18/",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "“The other side doesn’t want to create or allow the environment to have a conversation, and that’s a shame,” Goldberg said. “It’s almost a Wild, Wild West mentality where an 18-year-old can go into a gun store and get a gun and carry it on his or her hip, open or concealed, with no care for what the laws are.”",
+      "note": "2024 State House District 18 candidate, quoted by Compass, on gun laws, minimum age and carry",
+      "subjects": [
+        "minimum age",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f45f9924a9e0bcaa4be0efe0ea38f8a0cecdf370c092e2bb569ce404b47a6e86",
+      "kind": "own-words",
+      "url": "https://compassknox.com/2024/09/26/election-2024-state-house-district-18/",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "common-sense gun laws",
+      "note": "2024 State House District 18 candidate, quoted phrase in Compass on what gun laws he supports",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c7c1c70449957f37d8cf6cb59ef26e0f440dbca27fcfd69a51f4cd85dd3510d8",
+      "kind": "own-words",
+      "url": "https://compassknox.com/2024/09/26/election-2024-state-house-district-18/",
+      "date": "2024-09-26",
+      "date_precision": "day",
+      "passage": "“He called the session and then he just said, ‘Hey, you guys figure it out,’” Goldberg said. “It was just too much.”",
+      "note": "2024 State House District 18 candidate, quoted by Compass on the governor's special session on gun safety",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +164,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 13 pages listed, 5 opened and read, 8 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

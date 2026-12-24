@@ -1,6 +1,47 @@
 {
   "politician_id": "e5457dd7-f236-57df-9ae2-9f57e4324298",
-  "findings": [],
+  "findings": [
+    {
+      "id": "dca9c6557fd8e6a06dd49c6de4329b9949c97bd1acee1d442a7b31aaa57a949c",
+      "kind": "own-words",
+      "url": "https://scrippsnews.com/stories/tennessee-woman-who-was-denied-an-abortion-is-running-for-office/",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "keep guns out of schools,",
+      "note": "As candidate for State House District 75, one of her campaign issues",
+      "subjects": [
+        "guns in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "19b4305690c3012dda1d04a44cee40782b08d22b8772173a4173d82ea28772f0",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Allie_Phillips#Campaign_themes",
+      "date": "2023",
+      "date_precision": "year",
+      "passage": "Reproductive rights, Firearm Safety, Public school funding, expanding Medicaid, veteran assistance, affordable housing, paid parental leave, affordable childcare, LGBT rights, and raising minimum wage.",
+      "note": "Ballotpedia candidate survey answer listing policy areas she is passionate about",
+      "subjects": [
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +143,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 20 pages listed, 6 opened and read, 14 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

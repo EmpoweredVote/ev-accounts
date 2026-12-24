@@ -13760,6 +13760,37 @@ def early_votes_finds_a_predecessors_vote_under_a_new_member(t):
 
 
 @check
+def check_unread_pages_lists_what_could_not_be_read_and_keeps_what_is_done(t):
+    """2026-12-24: 10,895 `blocked:` notes stood in the store and nobody was ever shown one of them."""
+    os.makedirs(f'{t}/store'); os.makedirs(f'{t}/codes'); os.makedirs(f'{t}/saved'); tsv = f'{t}/unread.tsv'
+    def person(i, topic, *places): json.dump(dict(politician_id=i, findings=[], searches=[dict(topic_key=topic, places=list(places))]), open(f'{t}/store/{i}.json', 'w'))
+    person('a' * 36, 'bikes', 'blocked: https://www.paper.com/where-ann-stands-on-bike-lanes/ (403)', 'https://read.com/bike-lanes', 'web search: bike lanes')
+    person('b' * 36, 'bikes', 'blocked: http://paper.com/where-ann-stands-on-bike-lanes', 'blocked: https://ballotpedia.org/Bob_bike_lanes')
+    person('c' * 36, 'other', 'blocked: https://paper.com/bike-lanes-other-topic')
+    person('d' * 36, 'bikes', 'blocked: https://paper.com/dee-on-bike-lanes'); json.dump(dict(outcome='seated', value=1), open(f"{t}/codes/{'d' * 36}.json", 'w'))
+    open(f'{t}/roster.tsv', 'w').write('politician_id\tname\tstate\n' + ''.join(f'{x * 36}\t{n}\tUT\n' for x, n in (('a', 'Ann'), ('b', 'Bob'), ('d', 'Dee'))))
+    U = ['https://news.com/bike-lanes-shut', 'https://news.com/bike-lanes-thin', 'https://news.com/bike-lanes-read', 'https://news.com/a-parade', 'https://news.com/voters-guide']
+    json.dump([dict(politician_id='a' * 36, pages=[dict(url=u, why='Story', date='2021') for u in U])], open(f'{t}/p1.json', 'w')); json.dump(U[:1], open(f'{t}/closed.json', 'w'))
+    for u, n in ((U[1], 20), (U[2], 900)): open(f'{t}/saved/' + hashlib.sha256(u.encode()).hexdigest()[:24], 'w').write('x' * n)
+    open(f'{t}/leads.tsv', 'w').write('state\twho\tlead\nUT\tBob\ta radio talk on bike lanes, not found\n')
+    args = ['list', '--topic', 'bikes', '--words', 'bike lanes?', '--out', tsv, '--store', f'{t}/store', '--codes', f'{t}/codes', '--roster', f'{t}/roster.tsv',
+            '--pages', f'{t}/p*.json', '--saved', f'{t}/saved', '--closed', f'{t}/closed.json', '--leads', f'{t}/leads.tsv']
+    rows = lambda: list(csv.DictReader(open(tsv), delimiter='\t'))
+    run('unread_pages.py', *args); R = rows(); by = {r['url']: r for r in R}
+    assert R[0]['priority'] == '0' and 'radio talk' in R[0]['title'], R[0]
+    one = [r for r in R if 'where-ann' in r['url']]; assert len(one) == 1 and one[0]['who'] == 'Ann; Bob' and one[0]['priority'] == '1', one   # one page, two people, once
+    assert by[U[0]]['why_not_read'].startswith('the site bars') and by[U[1]]['why_not_read'].startswith('gave our script') and U[2] not in by, sorted(by)
+    assert by[U[3]]['priority'] == '3' and by['https://ballotpedia.org/Bob_bike_lanes']['priority'] == '3', R
+    assert not [u for u in by if 'other-topic' in u or 'dee-on' in u or 'read.com' in u], sorted(by)
+    run('unread_pages.py', 'done', tsv, '--n', one[0]['n'], '--result', 'words', '--note', 'copied'); left = run('unread_pages.py', 'next', tsv, '--n', '9').stdout
+    assert '3 still to open' in left and 'where-ann' not in left and 'parade' not in left and 'voters-guide' not in left, left
+    more = run('unread_pages.py', 'next', tsv, '--n', '9', '--all').stdout; assert '4 still to open' in more and 'voters-guide' in more and 'parade' not in more, more
+    for i in 'ab': json.dump(dict(outcome='seated', value=2), open(f'{t}/codes/{i * 36}.json', 'w'))
+    run('unread_pages.py', *args); assert [r['note'] for r in rows() if r['result'] == 'words'] == ['copied'], rows()   # on a rung now, still on the list as done
+    p = run('unread_pages.py', 'list', '--topic', 'typo', '--words', 'x', '--out', f'{t}/no.tsv', '--store', f'{t}/store', ok=False); assert p.returncode == 2 and 'NOTHING LISTED' in p.stderr, p
+
+
+@check
 def check_run_left_the_default_scorecard_alone(t):
     """Final review I6: no check may create or change the real scorecard (scorecard.py's default --out). Runs last."""
     from_ = SCORECARD_BEFORE; now = file_state(SCORECARD_DEFAULT)

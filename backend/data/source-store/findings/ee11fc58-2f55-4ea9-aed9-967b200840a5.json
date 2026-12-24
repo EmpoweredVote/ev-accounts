@@ -140,6 +140,89 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "918345917df633bc88849a65765af0bdcd52611efacefa2f6ca5b72a38876912",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/philadelphia-district-attorney-discusses-what-needs-to-be-done-to-curb-gun-violence",
+      "date": "2023-07-05",
+      "date_precision": "day",
+      "passage": "I think there are several that might, serious background checks. This is an individual who had a conviction from a case that originated in 2003. I think a red flag law, because we know that there's a significant history of mental health, although we don't have all the details, that there was bizarre behavior in advance of this mass shooting. If there was a pathway for people to report it, they might have done so, as he was, at least in his residence, walking around with guns and a bulletproof vest, saying unusual things.",
+      "note": "PBS NewsHour interview as Philadelphia DA, on laws that might have prevented a mass shooting",
+      "subjects": [
+        "background checks",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fd87200a826b6df5e6bb186167a32ae8426de9ae36e57843e8ba2a28e8ddb36a",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/philadelphia-district-attorney-discusses-what-needs-to-be-done-to-curb-gun-violence",
+      "date": "2023-07-05",
+      "date_precision": "day",
+      "passage": "Well, the city has tried and will continue to try to go after gun manufacturers. That has been almost impossible. I think the opportunity here is, because we're talking about parts manufacturers, the parts being used for ghost guns. Ghost guns are usually about 80 percent plastic, about 20 percent metal. And they represent a giant loophole in both federal and state law. Basically, what people do is, they buy two different sets of parts. And then they go into basement, put them together. The minute they're assembled in the basement, it's a crime. But we nevertheless have a world where you can get around all sorts of gun regulation, not that we have enough. We don't.",
+      "note": "PBS NewsHour interview as Philadelphia DA, on the city's lawsuit against ghost gun parts makers",
+      "subjects": [
+        "ghost guns",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6a71790f7f5e8fe0477a2da6cc7d4f51280c5163725d674e349317a688561394",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/philadelphia-district-attorney-discusses-what-needs-to-be-done-to-curb-gun-violence",
+      "date": "2023-07-05",
+      "date_precision": "day",
+      "passage": "But just to speak more broadly, we have a country that has more guns than people. It's absurd the level of violence and the level of people being armed that we have. And the only answer the NRA has is, well, it's really dangerous out there. Make save yourself safe. How? Buy another gun. This is insanity.",
+      "note": "PBS NewsHour interview as Philadelphia DA, general statement on gun prevalence",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f9588edb538548a04c1e890cfce3fa66ba6447bda0fb6995c380ae675a0ed68d",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/show/philadelphia-district-attorney-discusses-what-needs-to-be-done-to-curb-gun-violence",
+      "date": "2023-07-05",
+      "date_precision": "day",
+      "passage": "We just know that it is more important to go after shooters than to act like anyone who possesses a gun, but failed to get a permit to carry it, is equally dangerous.",
+      "note": "PBS NewsHour interview as Philadelphia DA, on prosecuting carrying without a permit",
+      "subjects": [
+        "carry permits",
+        "enforcement priorities"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -210,6 +293,21 @@
       "found": 2,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "miss test, five searches (known person, mixed in as a control): finished"
+      ],
+      "found": 4,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

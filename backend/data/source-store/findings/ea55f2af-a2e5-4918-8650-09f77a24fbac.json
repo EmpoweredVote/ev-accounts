@@ -1,6 +1,90 @@
 {
   "politician_id": "ea55f2af-a2e5-4918-8650-09f77a24fbac",
-  "findings": [],
+  "findings": [
+    {
+      "id": "9f151dae920f36cc3d4f5bfa374b847e1725687325135e4a5814540bb4b007f3",
+      "kind": "own-words",
+      "url": "https://repcroke.com/?p=1937",
+      "date": "2021-09-28",
+      "date_precision": "day",
+      "passage": "“Too many Illinoisans die each year from senseless gun violence and we need to be doing everything in our power to keep people safe and prevent more guns from flooding into our communities,” said State Representative Margaret Croke. “In its ruling in Texas, the Supreme Court allowed citizens to take civil action against anyone in violation of the law. Our state has the opportunity to employ this same logic to hold gun manufacturers, importers, and dealers accountable for their actions and stop preventable tragedies from taking the lives of more Illinoisans.”",
+      "note": "As State Representative, press release on her office site about her bill HB4156 letting residents sue gun manufacturers, importers and dealers",
+      "subjects": [
+        "gun maker liability",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "667169c93577120c7351d332eb309ebf03cc3e3528d8ea81c0bcd3faf067df78",
+      "kind": "own-words",
+      "url": "https://repcroke.com/?p=1937",
+      "date": "2021-09-28",
+      "date_precision": "day",
+      "passage": "Today, State Representative Margaret Croke (IL-12) introduced HB4156, a bill to protect Illinoisans from gun violence and hold those putting more guns onto our streets accountable.",
+      "note": "as State Representative, introduced HB4156 (Protecting Heartbeats Act) allowing civil suits against gun manufacturers, importers and dealers",
+      "subjects": [
+        "gun maker liability"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e953706727c91fc3424fd63776a9a94fdefffc6bf59b55a48d951cda1787c0b7",
+      "kind": "record",
+      "url": "https://lrb.ilga.gov/ftp/legislation/104/BillStatus/XML/10400SB0008.xml",
+      "date": "2025-05-27",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "as State Representative, added as House co-sponsor of SB 8, the Safe Gun Storage Act",
+      "note": "as State Representative, added as House co-sponsor of SB 8, the Safe Gun Storage Act The page says: 5/27/2025HouseAdded Alternate Co-Sponsor Rep. Margaret Croke",
+      "subjects": [
+        "safe storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "81819b69a870af4f7c0b3709df6fca59b1216f4ae80099f58c586b241448a03d",
+      "kind": "own-words",
+      "url": "https://www.repcroke.com/?p=1498",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Margaret has a wealth of knowledge on Illinois’ unique issues; that’s why she’s a strong advocate for sensible gun control measures, ethics reform and transparency in government, and fair taxation.",
+      "note": "Biography on her State Representative office site, general stance on gun control",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +100,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 31 pages listed, 24 opened and read, 7 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }
