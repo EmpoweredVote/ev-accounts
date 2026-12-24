@@ -1,0 +1,44 @@
+{
+  "politician_id": "de376cfa-1fad-48d5-81bc-7ecc6820bee3",
+  "findings": [
+    {
+      "id": "aad6930aa9eca8446fb1496f3095af7fe18dc1e4cd1c2ea0c9adcd4cb8d84e1b",
+      "kind": "record",
+      "url": "https://my.ilga.gov/House/Members/Details/3272",
+      "date": "2026-02",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "Illinois General Assembly member page lists Ford as chief sponsor of a bill on firearm exceptions for judges",
+      "note": "Illinois General Assembly member page lists Ford as chief sponsor of a bill on firearm exceptions for judges The page says: HB5620 La Shawn K. Ford FIREARM EXCEPTIONS-JUDGES H Referred to Rules Committee 2/13/2026",
+      "subjects": [
+        "who may have a gun",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"La Shawn Ford\" Illinois Congress guns gun safety gun rights position candidate questionnaire: finished; 9 pages listed, 8 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

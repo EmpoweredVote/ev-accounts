@@ -84,6 +84,70 @@
         "fetched_at": "2026-12-23T22:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d001b492eab9180b140bb727f62b7f245d2d43f3d77de49212e8ab4655e44888",
+      "kind": "record",
+      "url": "https://cdapress.com/news/2021/may/11/idaho-governor-signs-bill-halt-biden-moves-gun-law/",
+      "date": "2021-05",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed law barring Idaho entities from enforcing federal gun actions",
+      "note": "signed law barring Idaho entities from enforcing federal gun actions The page says: Idaho Gov. Brad Little has signed legislation aimed at thwarting a half-dozen executive actions by President Joe Biden to combat gun violence.",
+      "subjects": [
+        "federal gun law enforcement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f1cfc2b07b932d3564405569f17ab3d5f64e11380ce028f0a45aa69262b6b9b",
+      "kind": "record",
+      "url": "https://nraila.org/articles/20200327/idaho-governor-little-signs-permitless-carry-expansion-legislation-into-law",
+      "date": "2020-03",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed HB 516 expanding permitless concealed carry to nonresidents",
+      "note": "signed HB 516 expanding permitless concealed carry to nonresidents The page says: On Wednesday, Governor Brad Little signed important self-defense legislation, House Bill 516.",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4549022d7791e931cb356eeb364c0c90eba8fd328c72da26da816376c7116968",
+      "kind": "record",
+      "url": "https://everytown.org/press/idaho-moms-demand-action-everytown-criticize-governor-littles-decision-to-sign-dangerous-gun-bill/",
+      "date": "2019-04-04",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed HB 206 on permitless carry for ages 18-20 in cities",
+      "note": "signed HB 206 on permitless carry for ages 18-20 in cities The page says: today criticized Gov. Brad Little for signing HB 206, dangerous legislation that will allow 18-20-year-olds to carry concealed, loaded handguns in Idaho cities without getting a permit, or completing gun safety training.",
+      "subjects": [
+        "permitless carry",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -126,6 +190,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brad Little\" Idaho Governor guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

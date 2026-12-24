@@ -1,6 +1,68 @@
 {
   "politician_id": "6a7ee146-c824-451a-85a8-2fb4a91c4231",
-  "findings": [],
+  "findings": [
+    {
+      "id": "d4837ab896952934acffd38df59b9e2fd91e7d580a92d7665d11a1edbccfb5d2",
+      "kind": "own-words",
+      "url": "https://wdet.org/?p=132689",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "passage": "It baffles me — the idea that an 18-year-old can’t buy cigarettes, an 18-year-old can’t go to the bar and buy a drink, but he can walk into a gun shop and buy an assault rifle,",
+      "note": "Radio interview remark on the age to buy an assault rifle",
+      "subjects": [
+        "minimum age",
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "77b74be941e1886d78a0173a76e7a23bd59926b2fa4ff338ab2f0edf146c0c0f",
+      "kind": "own-words",
+      "url": "https://wdet.org/?p=132689",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "passage": "And then the story is, well he likes to go hunting. The name of it is ‘assault rifle’ not ‘hunting rifle’ – there is a difference.",
+      "note": "Radio interview remark distinguishing assault rifles from hunting rifles",
+      "subjects": [
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4a6049b5c7cdb64a0f126a78eabe6a498643e52db4802139932b1bd30a2317ff",
+      "kind": "own-words",
+      "url": "https://wdet.org/?p=132689",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "passage": "I carried a gun for 50 years. The gun itself is not always the problem. But if you spice it up so much that you allow it to be the problem, and make it to be a fascination for kids and others, we’ve really gone down the wrong road.",
+      "note": "Radio interview remark on guns and gun regulation",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +93,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Warren Evans\" Wayne County Michigan guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 3 opened, 1 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

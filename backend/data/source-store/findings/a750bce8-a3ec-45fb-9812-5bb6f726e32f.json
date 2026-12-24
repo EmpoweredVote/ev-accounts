@@ -20,6 +20,47 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b911fc4b108f7fc320d72fa55f03b202a4f30c0e439327bada60aa2acda3c4df",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/2753/race/8173/election/1075",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "What restrictions on gun ownership are needed to protect public safety? Only preventing violent criminals from possessing firearms.",
+      "note": "Voter guide questionnaire answer on gun restrictions",
+      "subjects": [
+        "who may have a gun",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "416b344e8ec867fedf4ecfb8373b4bdb822615ffc234b0be1e001c27d1093189",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/2753/race/8173/election/1075",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
+      "note": "Voter guide questionnaire answer on lawsuits against gun dealers and makers",
+      "subjects": [
+        "gun industry liability"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -79,6 +120,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"John Fleming\" Louisiana Treasurer guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 2 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

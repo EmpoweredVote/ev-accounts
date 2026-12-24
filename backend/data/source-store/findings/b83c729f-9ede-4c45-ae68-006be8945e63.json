@@ -433,6 +433,26 @@
           "sha256": "cfed110c45cd134d9ddec4c7a97857d29525e700065654f8df7ab1e411935ce4"
         }
       }
+    },
+    {
+      "id": "305d9cbf3c4395d03e38d7b449ef3cdee3f5c18f230b04e4d853c21789e98060",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Heather_Scott_(Idaho)",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "We need to maintain and defend our clearly worded second amendment and protect Idahoans' privacy.",
+      "note": "Own answer to Ballotpedia candidate survey, year not shown; general statement on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -462,6 +482,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Heather Scott\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

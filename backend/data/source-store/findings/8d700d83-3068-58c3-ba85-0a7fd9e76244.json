@@ -1,6 +1,68 @@
 {
   "politician_id": "8d700d83-3068-58c3-ba85-0a7fd9e76244",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2ac7587a51d509c6e4062b7ee71046dcba026b3cd291eda95ca9cbb91c438c2b",
+      "kind": "own-words",
+      "url": "https://mrawson.vercel.app/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Defend the Second Amendment Championed Second Amendment rights and fought unconstitutional restrictions at the state and university level. As an officer in the Florida Guard and lifelong gun owner, Marshall knows these rights aren't negotiable. Marshall has forwarded your Second Amendment rights against compromised legislatures and universities.",
+      "note": "Campaign website issue section on the Second Amendment and gun restrictions",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9dda06f5f39a35dd1ab2a0289e5cf4e166bc7e2bab37098e02e34a05c03a6a6b",
+      "kind": "own-words",
+      "url": "https://alachuachronicle.com/north-central-florida-dog-hunters-association-backs-marshall-rawson/",
+      "date": "2025-08-21",
+      "date_precision": "day",
+      "passage": "As your next State Representative, I pledge to aggressively move conservation measures forward, champion our 2nd Amendment rights, and wage war against constitutional amendments that threaten our moral framework and traditional way of life here in Florida,",
+      "note": "Campaign press release announcing a hunting group's endorsement; pledge on Second Amendment rights",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d7792420642cf17475966c338785562f85a131300e295b54e3fb3f422fccc6e1",
+      "kind": "own-words",
+      "url": "https://mrawson.vercel.app/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "■ Defend life, the Second Amendment, and our constitutional rights",
+      "note": "Campaign website list of reasons for running",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -89,6 +151,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Marshall Rawson\" Florida state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

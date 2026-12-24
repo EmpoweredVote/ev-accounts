@@ -25,6 +25,46 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "be7a98d82361732d35c43c8861a33e006b5dca2834970fc8cc2a962600d24e28",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70715/race/15047/election/914",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "What restrictions on gun ownership are needed to protect public safety? Enforce the currently laws",
+      "note": "iVoterGuide questionnaire answer on gun ownership restrictions",
+      "subjects": [
+        "gun laws general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bda737446e1beffd2b5e3503164398bb5b285454d3c6f6f45c5d0fa5c2a9256a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/70715/race/15047/election/914",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Disagree",
+      "note": "iVoterGuide questionnaire answer on suits against gun dealers and makers",
+      "subjects": [
+        "gun industry liability"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -112,6 +152,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Will Stapp\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

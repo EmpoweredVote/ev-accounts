@@ -86,6 +86,107 @@
         "fetched_at": "2026-12-23T13:48:20.044Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "74e856624c0851c54af81792b01e40cc20c4310669d4cadbb79743596238f662",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/2nd-amendment/2023/09/20/exclusive-ag-jeff-landry-says-louisiana-will-adopt-constitutional-carry-when-hes-governor/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "The current Gov. of this state has vetoed constitutional carry but we’re going in and passing that.",
+      "note": "Interview as governor candidate on permitless carry",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "24921e31c08d951a82a7a9160a8b2b1dd1f825d4279776c7bf59817ae1c60f79",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/2nd-amendment/2023/09/20/exclusive-ag-jeff-landry-says-louisiana-will-adopt-constitutional-carry-when-hes-governor/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "I support further strengthening the right of our citizens, their ability to exercise the Second Amendment of the constitution, and I will be focused on any way that we can strengthen that at the state level.",
+      "note": "Interview on gun rights at state level",
+      "subjects": [
+        "Second Amendment",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "160e862bdfde3c92fdc4212ae9bce1c64c8d30d917704a75e3002332096a46ed",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/2nd-amendment/2023/09/20/exclusive-ag-jeff-landry-says-louisiana-will-adopt-constitutional-carry-when-hes-governor/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "The problems are not the guns, the problems are cultural. The problems are broken families, the problems are poor educational opportunities, the problems are not supporting programs that teach the proper use and handling of firearms.",
+      "note": "Interview on causes of gun crime",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "70ae1312a757a2d7af953486b41ab1e2696308d5820004c21fd0517a09431dad",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/2nd-amendment/2023/09/20/exclusive-ag-jeff-landry-says-louisiana-will-adopt-constitutional-carry-when-hes-governor/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "Those that blame the gun are the first ones that would put an iPhone in a kid’s hand rather than give him love and guidance.",
+      "note": "Interview remark on blaming guns",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2b267830b518ef8d1e8c643addcf6a4a451f160db13af9798d411a9b8486958d",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/2nd-amendment/2023/09/20/exclusive-ag-jeff-landry-says-louisiana-will-adopt-constitutional-carry-when-hes-governor/",
+      "date": "2023-09-20",
+      "date_precision": "day",
+      "passage": "I’m a lifetime member of the NRA and I believe in the mission. Look, we’ve got a number of gun rights organizations out there, and the NRA’s been the leader in that space. and to have their endorsement speaks volumes about my record defending the Second Amendment.",
+      "note": "Interview on gun rights group endorsement",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -161,6 +262,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jeff Landry\" Louisiana Governor guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

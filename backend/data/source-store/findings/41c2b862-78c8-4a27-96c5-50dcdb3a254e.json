@@ -208,6 +208,50 @@
         "fetched_at": "2026-12-24T02:54:31Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3ac2cf34f707155d4e5f6f6e04617e5ee711822629445cfdb8f73d83bdc1f15f",
+      "kind": "own-words",
+      "url": "https://www.goldwaterinstitute.org/wp-content/uploads/2024/04/AzCDLs-Complaint-Seeking-Declaratory-Injunctive-Relief240426.pdf",
+      "date": "2022-08-02",
+      "date_precision": "day",
+      "passage": "Supervisor Christy, in 9 opposition, “commented that the resolution … was an attempt to insert a new angle into 10 efforts to eliminate guns, gun usage and sales, gun purchases and shows and gun 11 hobbyists” and that it “would not only affect gun shows and sales, but gun purchases 12 made in legal stores, including target ranges, recreational target competitions and hunting 13 sports.”",
+      "note": "Meeting minutes quoted in lawsuit complaint; his remarks opposing resolution calling for repeal of state firearm preemption law",
+      "subjects": [
+        "firearm preemption",
+        "gun shows"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "74ffa1aca1b9917e931133bab7ea2f089f142f3fd5216fa2e9069d902502a158",
+      "kind": "record",
+      "url": "https://www.nraila.org/articles/20220801/az-pima-county-board-of-supervisors-to-consider-resolution-calling-for-repeal-of-the-state-firearm-preemption-statute",
+      "date": "2022-08",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "voted against Resolution 2022-44 calling for repeal of Arizona's firearm preemption statute",
+      "local_record": true,
+      "note": "voted against Resolution 2022-44 calling for repeal of Arizona's firearm preemption statute The page says: On August 2nd, the Pima County Board of Supervisors approved the resolution on a 3-2 vote with Supervisors Scott, Grijalva and Heinz supporting, and Supervisors Bronson and Christy opposing.",
+      "subjects": [
+        "firearm preemption",
+        "repealing gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -265,6 +309,21 @@
       "found": 2,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Steve Christy\" Pima County Arizona guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

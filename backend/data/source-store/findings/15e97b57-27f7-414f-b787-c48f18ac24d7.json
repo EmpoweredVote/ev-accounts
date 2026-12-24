@@ -1,6 +1,28 @@
 {
   "politician_id": "15e97b57-27f7-414f-b787-c48f18ac24d7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1967cd0f341d52f380061c2d58b03d45ab256dd052dada754d565dd4ea815b33",
+      "kind": "record",
+      "url": "https://noticel.com/ultima-hora/20231008/fortaleza-devolvio-enmiendas-a-la-ley-de-armas-tras-oposicion-de-armeros/",
+      "date": "2023-10-08",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "named as steering the Puerto Rico gun law amendments bill in the Senate",
+      "note": "named as steering the Puerto Rico gun law amendments bill in the Senate The page says: el proyecto que pastorearon en la Cámara el representante popular Luis “Narmito” Ortiz Lugo y en el Senado el senador Thomas Rivera Schatz",
+      "subjects": [
+        "gun law amendments"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -133,6 +155,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Thomas Rivera Schatz\" Puerto Rico state senator armas de fuego Ley de Armas posición candidato: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -261,6 +261,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "3de2880455a94f3a101bfcdad6e6f564febd1d44b9a1dd9663e80ced67f53cfa",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/light/government-politics/2026-11-04/democrat-lauren-book-returns-to-florida-legislature-with-state-senate-district-30-victory",
+      "date": "2026-11",
+      "date_precision": "month",
+      "passage": "\"I'm proud of what we've accomplished together — strengthening protections for children, passing historic bipartisan gun safety legislation, eliminating the sales tax on diapers, and making a real difference in the lives of Florida families — but there's still so much more to do.\"",
+      "note": "Quoted in WLRN report on her state Senate District 30 win, listing gun safety legislation among accomplishments",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -354,6 +374,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Lauren Book\" Florida state senator guns gun safety gun rights position candidate questionnaire: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }
