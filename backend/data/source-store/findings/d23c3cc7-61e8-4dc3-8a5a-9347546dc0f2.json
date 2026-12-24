@@ -131,6 +131,28 @@
         "fetched_at": "2026-12-23T19:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "dbc9dc50515f60d115de8a3ce72c9ad5a455b2d3165220c038f0ac6b19921742",
+      "kind": "own-words",
+      "url": "https://www.governor.state.nm.us/2023/06/02/release-governor-applauds-biden-administration-decision-to-create-buffer-around-chaco-canyon/",
+      "date": "2023-06-02",
+      "date_precision": "day",
+      "passage": "President Biden, Secretary Haaland, and the Bureau of Land Management made history today by protecting the Greater Chaco Landscape. This decision speaks loud and clear: tribal voices must be involved, must be heard and must be valued. Thousands of archaeological sites too important to be put at risk by mining and drilling are now protected for generations to come.",
+      "note": "Statement on the federal 10-mile buffer ending new oil and gas leasing near Chaco Culture National Theirtorical Park.",
+      "subjects": [
+        "Chaco Canyon",
+        "leasing ban",
+        "drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -179,6 +201,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Michelle Lujan Grisham\" New Mexico governor oil gas drilling permits statement: finished",
+        "search 2 \"Michelle Lujan Grisham\" public lands drilling fracking governor said: finished",
+        "5 pages listed, 3 opened, 2 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

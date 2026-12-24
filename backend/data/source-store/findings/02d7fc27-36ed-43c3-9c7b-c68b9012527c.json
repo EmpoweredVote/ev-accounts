@@ -20,6 +20,69 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b7708c0989468a2d2b4164ca968411650130ea825280cf20b9ddcf0b737bf6ca",
+      "kind": "own-words",
+      "url": "https://sosmt.gov/secretary-christi-jacobsen-supports-logging-oil-and-gas-projects-estimated-at-more-than-1-2-million/",
+      "date": "2025-06",
+      "date_precision": "month",
+      "passage": "Oil and natural gas production also continues to be essential for revenue stemming from our state lands. Together, these initiatives strengthen our commitment to investing in our schools and other trusts.",
+      "note": "Press release on their Land Board votes approving oil and gas projects on state trust land.",
+      "subjects": [
+        "oil and gas production",
+        "state lands"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ea397511675081fe49326ed677f3b5638393b5e872b2112f545c54c4987b1b85",
+      "kind": "own-words",
+      "url": "https://sosmt.gov/more-than-just-a-resource-secretary-christi-jacobsen-highlights-significance-of-coal-industry-at-montana-coal-council-convention/",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "Under President Trump’s leadership, America has a renewed focus on energy independence, unleashing domestic production, reducing reliance on foreign sources, and putting American workers first. That spirit is alive and well here in Montana, where your industry continues to deliver the power that drives our state, and this nation, forward.",
+      "note": "Speech to the Montana Coal Council convention on coal and domestic production.",
+      "subjects": [
+        "coal",
+        "domestic production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f101fed62d79d315c9ea19a6176531219e823b31b80ab9a21e88cacd2b9814c6",
+      "kind": "record",
+      "url": "https://sosmt.gov/secretary-christi-jacobsen-supports-logging-oil-and-gas-projects-estimated-at-more-than-1-2-million/",
+      "date": "2025-06",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "Land Board motions to approve oil and gas projects on state trust land (June 2025)",
+      "note": "The office's own release. Made as a member of the state Land Board.",
+      "subjects": [
+        "oil and gas projects on state land"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -79,6 +142,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Christi Jacobsen\" Montana Secretary of State oil gas coal drilling energy production: finished",
+        "3 pages listed, 2 opened, 1 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     },
     {
       "topic_key": "gun-policy",

@@ -1,6 +1,27 @@
 {
   "politician_id": "cc22dcef-3490-4ea1-9a0e-f9cb8c57bc37",
-  "findings": [],
+  "findings": [
+    {
+      "id": "5fdd35bbddc68bad2503a4eb6e12567b6d571069bed5be48e90fb0ad5caafda9",
+      "kind": "own-words",
+      "url": "https://tulsaflyer.org/2026/06/10/government/post/kim-david-congress/",
+      "date": "2026-06-10",
+      "date_precision": "day",
+      "passage": "If it’s energy that’s giving me any donations for this congressional race, it’s because I’m so outspoken on supporting fossil fuels and Oklahoma energy",
+      "note": "Told a reporter about their support for fossil fuels in their congressional race.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -47,6 +68,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Kim David\" Oklahoma Corporation Commissioner oil gas drilling energy production: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     },
     {
       "topic_key": "gun-policy",

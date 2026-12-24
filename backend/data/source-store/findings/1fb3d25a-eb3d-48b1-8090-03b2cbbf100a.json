@@ -1080,6 +1080,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "0a327ab5199755dbec4cd27d6bcd95165baca330e6deb7c5f8f2f59e3fda1a2c",
+      "kind": "own-words",
+      "url": "https://ncpoliticalnews.com/news/cooper-vetoes-bill-blocking-ag-from-entering-collusive-lawsuit-settlements",
+      "date": "2021-09-29",
+      "date_precision": "day",
+      "passage": "This was 41 days before the 2020 election,” he added. “A million absentee ballots had been requested; 225,000 people had already voted in this election. This settlement agreement changed the rules of the game in the middle of an election.",
+      "note": "Own words on a change to North Carolina's absentee ballot rules in 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.219Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1158,6 +1178,19 @@
       ],
       "found": 3,
       "at": "2026-11-05T23:59:12.537Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://ncpoliticalnews.com/news/cooper-vetoes-bill-blocking-ag-from-entering-collusive-lawsuit-settlements"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:56:42.219Z",
       "by": "source-collector"
     }
   ]

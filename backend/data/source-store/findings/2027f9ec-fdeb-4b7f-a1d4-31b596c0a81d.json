@@ -793,6 +793,63 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4d690c81c205ce4ab2b3fab2b33d01e9def6da57a8d9f24187e02ac8e14f3011",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22486",
+      "date": "2021-03-03",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6010-2021",
+      "act": "yea",
+      "motion": "Concurred in Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "SD Senate, Concurred in Resolution, 2021-03-03: yea (tally 32–3); census gate: near-unanimous.",
+      "subjects": [
+        "Urges the president to revoke the order halting new oil and gas development on federal lands and waters",
+        "Encourages development of domestic fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-HCR-6010-2021.enrolled.txt",
+          "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
+        }
+      }
+    },
+    {
+      "id": "0c42d4b608ece6751228428f5b047666eb1958e025ea713c4858e677f7ea37e2",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22486",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "SD-HCR-6010-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-HCR-6010-2021 (Open States sponsor list): Calling on President Joe Biden and the United States Congress to prevent the enactment of energy policies that negatively impact the State of South Dakota..",
+      "subjects": [
+        "Urges the president to revoke the order halting new oil and gas development on federal lands and waters",
+        "Encourages development of domestic fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-HCR-6010-2021.enrolled.txt",
+          "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
+        }
+      }
     }
   ],
   "searches": [

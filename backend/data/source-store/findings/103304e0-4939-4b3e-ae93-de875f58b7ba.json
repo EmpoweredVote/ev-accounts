@@ -1,6 +1,91 @@
 {
   "politician_id": "103304e0-4939-4b3e-ae93-de875f58b7ba",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c354f6f7f42a0eb1a1cf7b7da65e9304fbbe0fbb8fef60d328282f70f2f261b2",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/api/assembly/68-2023/testimony/HNATRES-2097-20230303-21843-F-CHRISTMANN_RANDY.pdf",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "passage": "Scenic designation might create restrictions on oil and gas development, and the one in Dunn County might create further restrictions to power plants in Mercer County.",
+      "note": "Testimony on a bill about federal river designations and oil and gas development.",
+      "subjects": [
+        "oil and gas development",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f85b95cd9e6282b764250c92bfd42f8d8808ce2e3f05fa43b10e935c9e11b4e0",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/api/assembly/68-2023/testimony/HNATRES-2097-20230303-21843-F-CHRISTMANN_RANDY.pdf",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "passage": "The Interior Department is currently delaying mine plan approval on several tracts of federal coal in North Dakota and it is not clear if approval will ever be granted.",
+      "note": "Testimony on federal coal mine plan approvals.",
+      "subjects": [
+        "coal mining",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "17e8e263135c459c04a674c92a0325c0ee2e396ded2fbceaadbe72f83f29dd9f",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/api/assembly/68-2023/testimony/HNATRES-2097-20230303-21843-F-CHRISTMANN_RANDY.pdf",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "passage": "Over the past decade, surface coal mining companies in North Dakota have had an extremely difficult time obtaining approval to mine federal coal.",
+      "note": "Testimony on federal coal leasing.",
+      "subjects": [
+        "coal mining",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f4b2fdd6e81c028b6ce057cfce41a6e01533c68bb9b6b9fabc0f1e357313a5b",
+      "kind": "own-words",
+      "url": "https://ndlegis.gov/api/assembly/68-2023/testimony/HNATRES-2097-20230303-21843-F-CHRISTMANN_RANDY.pdf",
+      "date": "2023-03-03",
+      "date_precision": "day",
+      "passage": "As you can see, the federal government’s war against fossil fuel industries is being waged on multiple fronts and they have a history of using their powers capriciously.",
+      "note": "Testimony on federal limits on fossil fuel industries.",
+      "subjects": [
+        "federal limits",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -57,6 +142,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Randy Christmann\" North Dakota Public Service Commissioner oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

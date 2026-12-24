@@ -296,6 +296,59 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "87879cb8eb4cfbdddbb2570cede1e10d5a0d1814f73138517757096e9071c8a6",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/190/H427",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MA-H-427-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-427-2017 (LegiScan sponsor list): Relative to a moratorium on hydraulic fracturing.",
+      "subjects": [
+        "Pauses fracking statewide from 2018 through 2026"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-427-2017.introduced.txt",
+          "sha256": "36b68cb3495ba54d1a54d8c6c4996b1b012e0dfd94a4c7f1014aaa6a53cbeb39"
+        }
+      }
+    },
+    {
+      "id": "3f75a6da6f30b995733604ae08ae2d9f92edce076a4fe9b3fe898e99afa74818",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/H2852",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2852-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MA-H-2852-2019 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore drilling and oil and gas leasing in state waters",
+        "Bars renewing or extending existing oil and gas permits and leases in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:10:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-2852-2019.introduced.txt",
+          "sha256": "9ff1be6a20b8038e28f7a91496a7b9bbafdd9f39d3cc4336a41d1962abc7947d"
+        }
+      }
     }
   ],
   "searches": [

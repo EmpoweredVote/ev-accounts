@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-23T13:48:20.044Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0090d2ab33b996a3c4e75f383ba946da0fc3cfb98b3d4803874a7f697a51ac26",
+      "kind": "own-words",
+      "url": "https://ca.news.yahoo.com/gop-candidates-ky-state-treasurer-153806086.html",
+      "date": "2023-05-04",
+      "date_precision": "day",
+      "passage": "I'm interested in preventing what I consider to be the woke interests in directing the application of funds toward woke objectives, and in particular, the movements that tell us we cannot mine coal or drill natural gas",
+      "note": "Campaign interview on state investments and coal mining and gas drilling.",
+      "subjects": [
+        "coal mining",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c4f811e2f0a0c0456eb2f68f949373f8734f3f21d21c9676bd15aa9a35991045",
+      "kind": "own-words",
+      "url": "https://sigmapi.org/?p=15581",
+      "date": "",
+      "date_precision": "unknown",
+      "passage": "My position on fossil fuels is to enhance their value to Kentucky and the United States—it is the most reliable and cheapest form of energy.",
+      "note": "Interview on their position on fossil fuels and coal.",
+      "subjects": [
+        "coal",
+        "fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -152,6 +194,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Mark Metcalf\" Kentucky Treasurer oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

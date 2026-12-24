@@ -723,6 +723,63 @@
         "fetched_at": "2026-12-24T04:09:33.280Z",
         "method": "api"
       }
+    },
+    {
+      "id": "e3389c635b10aac3134ffd64721853758022e8d3098a864a6c0b0980f9016c46",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=SCR8&Session=2018",
+      "date": "2018-02-01",
+      "date_precision": "day",
+      "instrument_id": "SD-SCR-8-2018",
+      "act": "yea",
+      "motion": "Adopt Resolution - 2018",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SD Senate, Adopt Resolution - 2018, 2018-02-01: yea (tally 29–5); census gate: none.",
+      "subjects": [
+        "Asks Congress to release wilderness study areas",
+        "Asks federal agencies not to designate wilderness without the legislature's approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:25:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-SCR-8-2018.enrolled.txt",
+          "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
+        }
+      }
+    },
+    {
+      "id": "922e19c8e2dbf9a31ac7605ecf19883665c7f23251351529edc2dbc0faa8bbb9",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Legislative_Session/Bills/Bill.aspx?Bill=SCR8&Session=2018",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "SD-SCR-8-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of SD-SCR-8-2018 (Open States sponsor list): Requesting federal natural resource agencies to refrain from designating wilderness areas in South Dakota without approval of the Legislature..",
+      "subjects": [
+        "Asks Congress to release wilderness study areas",
+        "Asks federal agencies not to designate wilderness without the legislature's approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:25:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-SCR-8-2018.enrolled.txt",
+          "sha256": "bc16a61a75ca013980d7679ed737e33506d608fc23d649c16d46656db6796d0f"
+        }
+      }
     }
   ],
   "searches": [

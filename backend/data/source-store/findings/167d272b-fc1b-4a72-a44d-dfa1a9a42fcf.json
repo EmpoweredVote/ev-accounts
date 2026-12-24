@@ -298,6 +298,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "d8beff7cb03dd1996b66e8241e748cca5993888bbb417258296835cf3594fd0f",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/188/House/H695",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MA-H-695-2013",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-H-695-2013 (LegiScan sponsor list): Preventing the disposal of hydraulic fracturing wastewater.",
+      "subjects": [
+        "Bans collecting, storing, disposing of or treating fracking wastewater"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:20:27.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-H-695-2013.introduced.txt",
+          "sha256": "a97ffc312e310ee0f1317665841a6195d9982548b362940d731b46abdd1d41c9"
+        }
+      }
     }
   ],
   "searches": [

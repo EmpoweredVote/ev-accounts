@@ -1,6 +1,27 @@
 {
   "politician_id": "26dbe16a-9dff-42c0-939f-5b5e529063ca",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e9acbaa1681279637b9d753ef5a011c64e8dc3135b325d501f136c80407d8856",
+      "kind": "own-words",
+      "url": "https://www.nithyaforthecity.com/climate",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "End neighborhood oil drilling for good.",
+      "note": "Campaign site, from our stored quotes. On 2026-12-23 the page answered 404 and no archive copy loaded, so the words could not be read again.",
+      "subjects": [
+        "ending oil drilling in neighborhoods"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

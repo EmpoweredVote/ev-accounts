@@ -1,6 +1,29 @@
 {
   "politician_id": "116aace8-9440-498b-bf1d-ebb196727c85",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ee85341bac6de46873350cd3ed232c2bed3c3255c3d311ac68917d87a4ebeb69",
+      "kind": "record",
+      "url": "https://berkeleyca.gov/sites/default/files/city-council-meetings/2026-03-10%20Annotated%20Agenda%20-%20Council.pdf",
+      "date": "2026-03-10",
+      "date_precision": "day",
+      "instrument_id": "CA-BERKELEY-RES-72156-2026",
+      "act": "sponsor",
+      "local_record": true,
+      "note": "City resolution to the federal government against new oil and gas leasing on about 1.6 million acres of public land in California, and for an end to new lease sales on California public lands. Added as co-sponsor at the meeting. Adopted on the consent calendar, so only the authors and sponsors have a record. The full resolution was not read, only the agenda text.",
+      "subjects": [
+        "new oil and gas leasing on public land in California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

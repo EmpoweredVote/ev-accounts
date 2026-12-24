@@ -101,6 +101,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "518c1391cd6e8fbeef6e0b103f9462bcecc14066fafe7c9fd0ccf50b7d27322c",
+      "kind": "own-words",
+      "url": "https://www.themainewire.com/2022/10/amid-heating-cost-crisis-janet-mills-opposes-drilling-for-more-oil/",
+      "date": "2022-10-27",
+      "date_precision": "day",
+      "passage": "I don’t think the answer to the crisis here is to give them more money or to drill for more oil",
+      "note": "Said to students at a rally in Orono about heating costs and more oil drilling.",
+      "subjects": [
+        "oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -158,6 +178,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Janet Mills\" Maine governor oil gas drilling permits statement: finished",
+        "search 2 \"Janet Mills\" offshore drilling fracking governor said: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

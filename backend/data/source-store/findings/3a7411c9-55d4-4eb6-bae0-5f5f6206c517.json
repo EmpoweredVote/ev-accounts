@@ -230,6 +230,26 @@
           "sha256": "dc39a0600a5e9f473e11526393e515c5fb0af1870ef544c3d2b9ecf0ef5a8171"
         }
       }
+    },
+    {
+      "id": "bf246efc390655bad47edceb7537cd6deb6695baa48979309c67c69604edc271",
+      "kind": "own-words",
+      "url": "https://senatedfl.mn/senator-doron-clark-votes-to-condemn-president-trumps-pardons-of-insurrectionists/",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "passage": "These insurrectionists were not ‘patriots,’ as the President claims. They attempted to overturn a democratic election. That is treason.",
+      "note": "Own statement on the pardons of people convicted over January 6.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -336,6 +356,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/senator-doron-clark-votes-to-condemn-president-trumps-pardons-of-insurrectionists/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }

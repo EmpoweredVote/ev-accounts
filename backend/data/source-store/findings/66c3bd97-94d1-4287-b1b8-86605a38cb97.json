@@ -362,6 +362,26 @@
           "sha256": "371bd2d3d191953070e70cd4d11d213b64e44d4907ab8cf180b8e4d94c1c0787"
         }
       }
+    },
+    {
+      "id": "f0c3953089186940ccdcf30045f97c167b839bbbe9d5baa55578dac01c2d188d",
+      "kind": "own-words",
+      "url": "https://www.gov.ca.gov/wp-content/uploads/2026/01/CA-OR-WA-Offshore-Drilling-Letter_1.23.26.pdf",
+      "date": "2026-01-23",
+      "date_precision": "day",
+      "passage": "we strongly urge BOEM to remove all proposed oil and gas lease sales from the Pacific Region in the 11th National OCS Leasing Program.",
+      "note": "Joint letter of the governors of California, Oregon and Washington; signed by name. About waters off the West Coast only.",
+      "subjects": [
+        "offshore oil and gas leasing off the West Coast"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -441,6 +461,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Tina Kotek\" Oregon governor oil gas drilling permits statement: finished",
+        "search 2 \"Tina Kotek\" offshore drilling fracking governor said: finished",
+        "3 pages listed, 2 opened, 1 would not open"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

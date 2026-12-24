@@ -20,6 +20,109 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "5f3170bc54df9378d228426bff905a558423fb49e12d049afb8191e488cfa25c",
+      "kind": "own-words",
+      "url": "https://www.rrc.texas.gov/about-us/commissioners/wayne-christian/christian-press-room/?p=2025",
+      "date": "2025-01-21",
+      "date_precision": "day",
+      "passage": "His executive orders will grow U.S. fossil fuel production by incentivizing new investments and unleashing new areas of production, which will lead to more energy, cheaper costs and a more secure nation.",
+      "note": "Statement on the President's executive orders supporting energy production.",
+      "subjects": [
+        "fossil fuel production",
+        "new areas of production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7ade1a8efb5b19d05139e8f2f0f5cae7e36ea946b0e5bd8001fcbb055b08a5b7",
+      "kind": "own-words",
+      "url": "https://www.rrc.texas.gov/about-us/commissioners/wayne-christian/christian-press-room/?p=2025",
+      "date": "2025-01-21",
+      "date_precision": "day",
+      "passage": "To my fellow Texans, I hope you’re ready to ‘drill, baby, drill’ and reap the benefits that increased production will do for the State and your individual lives.",
+      "note": "Same statement on increased oil and gas production.",
+      "subjects": [
+        "drilling",
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "db3a8ff817cb8e1be9f9e610cdad5c1e8154abbdab4db077f1694087c5b69be2",
+      "kind": "own-words",
+      "url": "https://rrc.texas.gov/news/040323-christian-statement-on-production-cuts",
+      "date": "2023-04-03",
+      "date_precision": "day",
+      "passage": "Mr. President, as I said in February, Texas and other states can make up these production cutbacks. Unleash U.S. oil producers and give the industry the support it needs for the sake of all Americans.",
+      "note": "Statement on Saudi oil production cuts, about U.S. oil production.",
+      "subjects": [
+        "oil production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d2895b473066705a235ce7006b595d340411b934c9186aa3a4ab631ffe916788",
+      "kind": "own-words",
+      "url": "https://rrc.texas.gov/about-us/commissioners/wayne-christian/christian-press-room/?p=2023",
+      "date": "2023-02-10",
+      "date_precision": "day",
+      "passage": "Mr. President — I commit to you today that if you stop your war against domestic oil and gas production, Texas can make up this 500,000-barrel difference and more.",
+      "note": "Statement on Russian production cuts, about Texas producing more oil.",
+      "subjects": [
+        "oil production",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eb646768107bf3eea26a7e852e50a5c293254f58c92c3c90494e8727ad38e3df",
+      "kind": "own-words",
+      "url": "https://rrc.texas.gov/news/031822-christian-russia-ukraine-op-ed",
+      "date": "2022-03-18",
+      "date_precision": "day",
+      "passage": "As Biden shuts the spigot off on Russian oil and gas, he needs to turn the American one on full blast.",
+      "note": "Op-ed calling for more U.S. oil and gas production.",
+      "subjects": [
+        "oil and gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -73,6 +176,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Wayne Christian\" Texas Railroad Commissioner oil gas drilling energy production: finished",
+        "5 pages listed, 5 opened, 0 would not open"
+      ],
+      "found": 5,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     },
     {
       "topic_key": "gun-policy",

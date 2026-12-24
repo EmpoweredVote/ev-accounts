@@ -1048,6 +1048,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "093a8c8c23faea0b531318b2c0f9df0d2bd984f19e226ec50c4047daa6236d7d",
+      "kind": "own-words",
+      "url": "https://www.mississippifreepress.org/felony-disenfranchisement-early-voting-congressional-elections-msleg-voting-bills-roundup/",
+      "date": "2025-02-12",
+      "date_precision": "day",
+      "passage": "We saw our Republican Party lose the Presidential Election in 2020 while we shunned and ignored in-person early voting. However, our Republican Party embraced and promoted in-person early voting in 2024, and we won big,",
+      "note": "Own post, printed on this page, about a bill on early voting.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.012Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1092,6 +1112,19 @@
       "found": 6,
       "at": "2026-11-05T23:52:51.754Z",
       "by": "identity-ms-2026-11-05"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.mississippifreepress.org/felony-disenfranchisement-early-voting-congressional-elections-msleg-voting-bills-roundup/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.012Z",
+      "by": "source-collector"
     }
   ]
 }

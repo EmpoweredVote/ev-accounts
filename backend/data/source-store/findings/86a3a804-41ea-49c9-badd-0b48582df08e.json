@@ -148,6 +148,48 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3bc1c24f82c11f8e86c74873114b4699672358a8623cbbf106fb40ecfeac1adc",
+      "kind": "own-words",
+      "url": "https://nbcmontana.com/news/local/judge-orders-us-to-resume-oil-lease-sales-in-north-dakota",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "much-needed access to oil and gas during these difficult times of high inflation and threats to our energy security",
+      "note": "Quoted in AP on a ruling ordering resumed federal oil and gas lease sales in North Dakota.",
+      "subjects": [
+        "federal oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "003ec60db7eddd2f0c7aeb7b6053e0912add7184dd6276ec8d06b931fa5d4771",
+      "kind": "own-words",
+      "url": "https://attorneygeneral.nd.gov/north-dakota-files-lawsuit-challenging-blms-amendments-to-the-states-resource-management-plan/",
+      "date": "2025-02-25",
+      "date_precision": "day",
+      "passage": "The long-term negative impacts of this rule on traditional energy development in North Dakota, and on private mineral owners, cannot be overstated",
+      "note": "On the BLM resource management plan amendments limiting oil, gas and coal development in North Dakota.",
+      "subjects": [
+        "federal land limits",
+        "coal mining",
+        "oil and gas development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -212,6 +254,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Drew Wrigley\" North Dakota Attorney General oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

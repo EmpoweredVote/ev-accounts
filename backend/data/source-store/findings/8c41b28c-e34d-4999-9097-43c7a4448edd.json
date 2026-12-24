@@ -1448,6 +1448,28 @@
           "sha256": "45aa424957d0eaceba8eebc2f2d215675f5d17004455aee9e8aea46a9a40ab94"
         }
       }
+    },
+    {
+      "id": "66ef82d1fcc33718690c8b52c41e19e2991a6d2fdffd547e3931226dcb50e845",
+      "kind": "record",
+      "url": "https://magnoliatribune.com/2020/12/19/thirty-ms-house-republicans-call-for-investigation-into-election-fraud/",
+      "date": "2020-12-18",
+      "date_precision": "day",
+      "passage": "The alleged Biden victory margin in Nevada is 33,596 votes yet the number of ballots in question is more than three times that.",
+      "act": "signed",
+      "motion": "Signed: letter of Mississippi House members to their members of Congress, December 18, 2020",
+      "note": "Letter of members of the Mississippi House to their members of Congress. This page lists every signer in text and shows the letter itself as pictures; the passage was read from the pictures. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.003Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1490,6 +1512,19 @@
       "found": 10,
       "at": "2026-11-05T23:52:51.744Z",
       "by": "identity-ms-2026-11-05"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://magnoliatribune.com/2020/12/19/thirty-ms-house-republicans-call-for-investigation-into-election-fraud/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.003Z",
+      "by": "source-collector"
     }
   ]
 }
