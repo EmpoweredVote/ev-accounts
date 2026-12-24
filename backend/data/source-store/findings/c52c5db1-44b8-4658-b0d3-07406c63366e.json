@@ -889,6 +889,58 @@
           "sha256": "0d651d7151ca77bd6fe91c39d2393ba89803ac821f326345f71e6036dfd6d0d6"
         }
       }
+    },
+    {
+      "id": "6af2632d8ffbc616a5aa5ba5f312d0469822e96d27e7f1da311716feb505956f",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/asm/joint_resolution/ajr113",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-AJR-113-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-AJR-113-2021 (LegiScan sponsor list): Recognizing the importance of oil and natural gas pipelines for Wisconsin and its economy..",
+      "subjects": [
+        "States support for more development of North American oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:12.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-AJR-113-2021.introduced.txt",
+          "sha256": "8854b16e2493604538a7c2db3e896e140b47c93d4ffd1a96b55435935719f2c0"
+        }
+      }
+    },
+    {
+      "id": "537f8f7dffa5b4228e6d22098dc716dc68c025d5ff7bfd5d60a2ca376c6650b7",
+      "kind": "record",
+      "url": "https://docs.legis.wisconsin.gov/2021/proposals/reg/sen/joint_resolution/sjr90",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "WI-SJR-90-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of WI-SJR-90-2021 (LegiScan sponsor list): Recognizing the importance of oil and natural gas pipelines for Wisconsin and its economy..",
+      "subjects": [
+        "Voices support for increased oil development and delivery"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:12:31.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/WI-SJR-90-2021.introduced.txt",
+          "sha256": "e53ae1ddc7d68e4e034397e5bf7a2152fee41ac027781218cab7641c2c9bf1a8"
+        }
+      }
     }
   ],
   "searches": [

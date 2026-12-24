@@ -565,6 +565,26 @@
           "sha256": "4363df332c306442fdc43f4c7bae9bf8fb01e7edf5c52321d4b40d7693d843ae"
         }
       }
+    },
+    {
+      "id": "a40f8ccf399f0f438f5444b17fe2efb4b610e2ba116e54cf687494398bb4780f",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15271/30893",
+      "date": "2021-01-12",
+      "date_precision": "day",
+      "passage": "It was an attack on our democracy and an attempt to undermine a free and fair election, sparked by inflammatory rhetoric and the spread of misinformation.",
+      "note": "Own update to voters on January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -672,6 +692,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://www.house.mn.gov/members/profile/news/15271/30893"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }

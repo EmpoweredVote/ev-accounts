@@ -1863,6 +1863,33 @@
           "sha256": "9ccd707baa2a8c217e50a4e04ea88b12928c4a527e7943f6c5a9f0dde5ef98f8"
         }
       }
+    },
+    {
+      "id": "85243d5b21383fe4d6ce4d4d33958a0205bdc49b2f96b0c0c95ba835cb96fbf4",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2780&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-2780-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-2780-2020 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state waters",
+        "Bars permits for facilities tied to offshore drilling in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:59.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-2780-2020.introduced.txt",
+          "sha256": "1a0b148bd9fb7441c58771e651f6422dec07af597d35aa093e6ecaa7b1394e8d"
+        }
+      }
     }
   ],
   "searches": [

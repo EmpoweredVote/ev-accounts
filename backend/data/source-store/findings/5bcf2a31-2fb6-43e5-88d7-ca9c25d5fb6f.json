@@ -1,6 +1,88 @@
 {
   "politician_id": "5bcf2a31-2fb6-43e5-88d7-ca9c25d5fb6f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ed48bde845531853c94f821c2ded29954e774b909759775cf67acd8976b6c585",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=1wbrjc25WP8",
+      "date": "2026-04-06",
+      "date_precision": "day",
+      "passage": "We have to allow drilling to occur. We have to stop importing 80% of our oil.",
+      "note": "CBS interview, asked how to bring gas prices down and keep refineries. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "more oil drilling in California"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "4e1e23e0ccc1a634d43f24622d0ad0299fd0ea31ba742300ede9c6803836802b",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=1wbrjc25WP8",
+      "date": "2026-04-06",
+      "date_precision": "day",
+      "passage": "We take away the regulations. We allow the drilling to happen here.",
+      "note": "CBS interview. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "more oil drilling in California",
+        "looser rules on drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "f0e1d804f52c3f58d89bc490ce33e7ad32451c6e81781689d0c7c43c49d82eb9",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=UUOsiG5tkDU",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "passage": "Absolutely.",
+      "note": "Governor debate. The question: a bill to seek an increase in oil production in Kern County, sign it or veto it. A later debate (2026-05-15, https://www.youtube.com/watch?v=-_LHkpd7PcM, about 58:09) asked about more drilling off the California coast; our transcript puts a \"Yes\" after this person's name is called but labels it as another speaker. Watch that part before coding: it decides between rungs. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "more oil production in Kern County"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    },
+    {
+      "id": "585714ac5de576890dc2c4d7d91ea0d83aa1cf7cd916691f6a44f3c8efe21b62",
+      "kind": "own-words",
+      "url": "https://www.youtube.com/watch?v=qRNZ0kuA49k",
+      "date": "2026-04-23",
+      "date_precision": "day",
+      "passage": "forcing our refineries out of the state, forcing our oil companies from drilling in our state.",
+      "note": "Governor debate. Blames state policy for less drilling. From our own meeting transcript; check the words against the video before a quote is shown.",
+      "subjects": [
+        "state limits on oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "unrecorded"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",

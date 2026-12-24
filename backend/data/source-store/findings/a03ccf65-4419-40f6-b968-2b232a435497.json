@@ -2543,6 +2543,85 @@
           "sha256": "17f1c6dbcdbfffdc0f2cc7714f229f3b3ed12c6f583336ab10504f938fbc30e1"
         }
       }
+    },
+    {
+      "id": "97ad9ba937b89ae865a63c6a3f2fad54c9d579e2960aa5d89401aead68db2482",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=57&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-57-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-57-2020 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:23:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-57-2020.introduced.txt",
+          "sha256": "1deb49b97e49a8d64fd3d58caba180c5f04123ac4d0879c206d448489c21d868"
+        }
+      }
+    },
+    {
+      "id": "ef6be89ad06ac9efde0b3b488fccb6e524a70273d186b17e6de5bb5b700cf9d3",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=1006&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-1006-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-1006-2021 (Open States sponsor list): RELATING TO NATURAL RESOURCES..",
+      "subjects": [
+        "Bans offshore drilling for oil, gas or minerals in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:24:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-1006-2021.introduced.txt",
+          "sha256": "0f73f8703829798b19431bf022a514612ab74027f2cc2075c8ed1b257c417162"
+        }
+      }
+    },
+    {
+      "id": "989656f87b91ba157964e4c836a7d5f7a954cbaa63a83c30c8e4f5a5dc44cf7f",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=370&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-370-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-370-2021 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state waters",
+        "Bars permits for facilities tied to offshore drilling in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:13:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-370-2021.introduced.txt",
+          "sha256": "4f2bd530020b334f7c67577f142372597d4cfdebc7bd28c2eb125b54fce43593"
+        }
+      }
     }
   ],
   "searches": [

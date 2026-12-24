@@ -268,6 +268,26 @@
         "fetched_at": "2026-11-19T22:30:38.223Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "720774c2e7f340c02a48a4f5c22f81d4ac9e14215a691b1957777382654180e2",
+      "kind": "own-words",
+      "url": "https://senatedfl.mn/senator-judy-seeberger-votes-to-condemn-president-trumps-pardons-of-insurrectionists/",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "passage": "These people had been found guilty of violent acts in an attempt to overthrow the results of a democratic election. This was not ‘patriotism,’ as the President has claimed. This was treason.",
+      "note": "Own statement on the pardons of people convicted over January 6.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -399,6 +419,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/senator-judy-seeberger-votes-to-condemn-president-trumps-pardons-of-insurrectionists/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }

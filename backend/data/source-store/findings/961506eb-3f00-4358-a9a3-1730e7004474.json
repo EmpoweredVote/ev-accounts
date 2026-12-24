@@ -393,6 +393,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "6c9a4eb7f80c89274543cb924682d3cb6ef265a33fbce8f080d74442b210ee31",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/191/S448",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MA-S-448-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MA-S-448-2019 (LegiScan sponsor list): Protecting our coasts from offshore drilling.",
+      "subjects": [
+        "Bans offshore oil and gas drilling and leasing in state waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:14:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/MA-S-448-2019.introduced.txt",
+          "sha256": "6aed59a35826681e9ceb97ee93b50ea391dfbc58d5412d2946953be4cd61a720"
+        }
+      }
     }
   ],
   "searches": [

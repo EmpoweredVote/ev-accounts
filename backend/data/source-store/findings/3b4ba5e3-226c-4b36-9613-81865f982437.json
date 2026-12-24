@@ -45,6 +45,47 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "44c9234ac7dfb2cddeb0460cdedbf63431cb30d6af2715952cd619773b8b54ae",
+      "kind": "own-words",
+      "url": "https://dojmt.gov/?p=83250",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "passage": "This rule will make oil and gas development more expensive ultimately reducing production in Montana,",
+      "note": "Statement on a lawsuit against a federal BLM oil and gas flaring rule.",
+      "subjects": [
+        "oil and gas production",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9b83df93ffd8714a4abf663d8152807b9783d5a707fa047d4e452eb3c75798a0",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/MTAG/bulletins/313f593",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "passage": "Recent events have made it strikingly obvious that more domestic energy development is needed to prevent future economic hardship for Americans.",
+      "note": "Letter to President Biden calling for more domestic energy development. Signed paper.",
+      "subjects": [
+        "domestic energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -82,6 +123,20 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Austin Knudsen\" Montana Attorney General oil gas coal drilling energy production: finished",
+        "4 pages listed, 3 opened, 1 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

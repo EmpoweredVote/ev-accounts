@@ -1039,6 +1039,36 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1db501ba6465de143fb363d64cc5a65bdc6a4b0af6b556cf747bd1b623f16136",
+      "kind": "record",
+      "url": "https://sdlegislature.gov/Session/Bill/22486",
+      "date": "2021-02-24",
+      "date_precision": "day",
+      "instrument_id": "SD-HCR-6010-2021",
+      "act": "nay",
+      "motion": "Adopt Resolution",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "SD House, Adopt Resolution, 2021-02-24: nay (tally 60–7); census gate: none.",
+      "subjects": [
+        "Urges the president to revoke the order halting new oil and gas development on federal lands and waters",
+        "Encourages development of domestic fossil fuels"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:11:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/SD-HCR-6010-2021.enrolled.txt",
+          "sha256": "307237985743b6918163f4a15e1b2d2dd626b2ce250bf061b23475b69df83fe3"
+        }
+      }
     }
   ],
   "searches": [

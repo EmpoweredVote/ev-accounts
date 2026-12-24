@@ -124,6 +124,28 @@ class T(unittest.TestCase):
         self.assertEqual(bt.live_url('http://www.ncga.state.nc.us/Sessions/2013/Bills/Senate/HTML/S786v8.html'), 'https://www.ncleg.gov/Sessions/2013/Bills/Senate/HTML/S786v8.html')
         self.assertEqual(bt.live_url('http://example.org/legislature.mi.gov/x'), 'http://example.org/legislature.mi.gov/x')
 
+    def test_massachusetts_2013_address_moved(self):
+        """The 188th General Court's listed addresses send you to the home page (5 bills refused, 2026-12-23)."""
+        for old in ('http://www.malegislature.gov/Document/Bill/188/House/H707.pdf', 'https://malegislature.gov/Document/Bill/188/House/H707.pdf'):
+            self.assertEqual(bt.live_url(old), 'https://malegislature.gov/Bills/188/H707.pdf')
+        self.assertEqual(bt.live_url('https://malegislature.gov/Bills/191/H785.pdf'), 'https://malegislature.gov/Bills/191/H785.pdf')
+
+    def test_hawaii_number_is_stamped_on_paper(self):
+        """Hawaii's PDF is a scan: the number is hand-stamped and the text layer loses it ("S B N O 11 so"). Its listed address names the bill and the year (22 bills refused, 2026-12-23)."""
+        c = {'state': 'HI', 'kind': 'SB', 'number': '2780', 'start': 2020, 'end': 2020, 'special': '', 'title': 'RELATING TO OFFSHORE DRILLING.', 'title2': ''}
+        text = 'S B N O 11 so THE SENATE THIRTIETH LEGISLATURE, 2020 STATE 0F HAWAII A BILL FOR AN ACT RELATING TO OFFSHORE DRILLING. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF HAWAII: SECTION 1.' + FILL
+        u = 'https://data.capitol.hawaii.gov/sessions/session2020/bills/SB2780_.PDF'
+        def go(t=text, u=u, listed='listed', c=c): return bt.check_identity(c, t.encode(), 'pdf', t, u, listed)
+        self.assertTrue(go())
+        self.assertTrue(go(u=u.replace('SB2780_.PDF', 'SB2780_CD1_.PDF')))
+        for bad in ({'u': u.replace('2780', '2781')}, {'u': u.replace('session2020', 'session2018')}, {'listed': None}, {'u': 'https://example.org/sessions/session2020/bills/SB2780_.PDF'},
+                    {'t': text.replace('RELATING TO OFFSHORE DRILLING', 'RELATING TO HOUSING')}, {'t': text.replace('LEGISLATURE, 2020', 'LEGISLATURE, 2018')}):
+            with self.assertRaisesRegex(bt.Refusal, 'front of the document'): go(**bad)
+        r = {**c, 'kind': 'HCR', 'number': '57', 'title': 'DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION.'}
+        rt = 'STATE OF HAWAII H .C. R. NO. HOUSE CONCURRENT RESOLUTION ' + r['title'] + ' WHEREAS, x; BE IT RESOLVED' + FILL; ru = u.replace('SB2780', 'HCR57')
+        self.assertTrue(go(rt, ru, c=r))   # a resolution prints no year: its long title is the proof
+        with self.assertRaisesRegex(bt.Refusal, 'front of the document'): go(rt, ru, c={**r, 'title': 'RELATING TO CLIMATE.'})
+
     def test_texas_and_pennsylvania_moved(self):
         """Both old hosts only send you to the new one, so the reader refused 23 bills as another site's document (2026-12-23)."""
         self.assertEqual(bt.live_url('http://www.legis.state.tx.us/tlodocs/86R/billtext/pdf/HB00896I.PDF'), 'https://capitol.texas.gov/tlodocs/86R/billtext/pdf/HB00896I.PDF')

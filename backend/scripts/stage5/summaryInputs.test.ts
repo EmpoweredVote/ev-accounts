@@ -96,6 +96,19 @@ describe('writer prompt', () => {
 });
 
 describe('checker prompt', () => {
+  // Chris, 2026-12-23: a placed person's summary names the evidence that could point to another rung and says why it
+  // weighed less. Rule 3 used to fail exactly that sentence. A mention with no true reason still fails.
+  it('rule 3 wants evidence for another position with its reason, and still fails it without one', () => {
+    const T = join(__dirname, '../../../.claude/skills/season-topic-prep/templates');
+    const flat = (f: string) => readFileSync(join(T, f), 'utf8').replace(/\s+/g, ' ');
+    const checker = flat('stage5-summary-checker.md'); const writer = flat('stage5-summary-writer.md');
+    for (const t of [checker, writer]) expect(t).not.toContain('nothing may point to the other side');
+    expect(checker).toContain('could point to another position, and says why it weighed less');
+    expect(checker).toContain('With no reason, or with a reason the findings contradict or do not show, it fails');
+    expect(writer).toContain('say in the same sentence why it weighed less');
+    expect(seatLine({ outcome: 'seated', value: 3 }, '1,2,3/4,5')).toContain('only with the reason it weighed less');
+  });
+
   it("contains the summary, every cited finding's full note and URL, the outcome and the sides", () => {
     const fs = [finding(1, { note: 'A long note about HB 1 that must appear whole, including its last words.' }),
       finding(2, { kind: 'own-words', act: undefined, instrument_id: undefined, motion: undefined, passage: 'I back red flag laws.', url: 'https://example.com/speech' }),

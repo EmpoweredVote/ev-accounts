@@ -1352,6 +1352,58 @@
           "sha256": "12530512dddecb1802c9a8552acc0f7da402b7ac58bc175bb47083248043bce8"
         }
       }
+    },
+    {
+      "id": "9cde1219139e57f92fd822c66ee379015f729d14b3880ee2721e487ecc55297d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=67&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-67-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-67-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:20:51.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-67-2021.introduced.txt",
+          "sha256": "7795adabe7e36dddea8886c5039bc2ffd1384b23ab1071b8d0b9090d42b75821"
+        }
+      }
+    },
+    {
+      "id": "690476285f21e7c95c692dd1814e469d7f2cbf8e98a4e67642a42c2f80cf3011",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=55&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-55-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-55-2021 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for ending new investment and subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HR-55-2021.introduced.txt",
+          "sha256": "708276736e667857123f8143c55da0eeb048aead7e6c5a12905944e0fde37e61"
+        }
+      }
     }
   ],
   "searches": [

@@ -128,3 +128,13 @@ ruled:
   does not move. Before this a person had one rewrite.
 - **Date and source:** 2026-12-22, Chris Andrews, in conversation, after ranked-choice batch `rcv-bills-01`, where a
   script read the "V" in "Sam C. Mims, V" as the surname and a near-unanimous reason was given to the one No voter.
+- **Ruling 11, a placed person's summary names the evidence for another rung:** 2026-12-23, Chris Andrews, approving
+  three governors on the asylum topic: "make sure we indicate the evidence that might push them to another rung (like
+  DeSantis) as part of the summary." So a seated person's summary names the act or statement that could point to
+  another position, on either side, with its citation, and says in the same sentence why it weighed less. No rung is
+  named. It replaces "nothing may point to the other side" (rule 3 of the writer and checker templates). A mention
+  with no reason, or with a reason the findings do not show, still fails; the opening line stays true of the whole
+  record; a seated record is not called mixed. Tested 2026-12-23 on 14 summaries, two checks each: the one good
+  summary passed, and all five bad ones about direction failed (no reason, a false reason, a one-sided opening line,
+  a seated record called mixed, a flipped side). A later opposite vote named in the same sentence was accepted as the
+  reason, which is right.

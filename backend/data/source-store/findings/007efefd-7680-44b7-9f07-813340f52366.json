@@ -704,6 +704,48 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4da443885f1892cb2e806a993f102d7d5e9cc6b4434adbb6a7f34b067f1b6ba0",
+      "kind": "record",
+      "url": "https://content.govdelivery.com/attachments/MNHOUSEDFL/2021/01/07/file_attachments/1641963/Pursuant%20to%20Article%20IV.pdf",
+      "date": "2021-01",
+      "date_precision": "month",
+      "passage": "we the undersigned members of the Minnesota House of Representatives register our protest and dissent against eight members of the Minnesota House of Representatives for their endorsement of a seditious, unfounded, and divisive lawsuit brought by the State of Texas in a vain attempt to nullify the fair, lawful, and appropriate election of President-elect Joseph Biden and Vice-President-elect Kamala Harris.",
+      "act": "signed",
+      "motion": "Signed: protest and dissent of Minnesota House members, January 2021",
+      "note": "Written protest of members of the Minnesota House against eight other members. The file is linked from the January 7, 2021 update of one of the signers. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.005Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "251ce02caecbe9d27c60e4e3e95cd3ad38ccdf0d4dcb04cb2b92008688066d9c",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15271/30854",
+      "date": "2021-01-07",
+      "date_precision": "day",
+      "passage": "Earlier this week, I authored a protest and dissent letter objecting to Minnesota House members who endorsed a Texas lawsuit to nullify legitimate election results. Elected officials have a responsibility to call out disinformation and baseless conspiracy theories like those that fueled the violent actions we saw yesterday.",
+      "note": "Own update to voters.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.005Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -811,6 +853,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://content.govdelivery.com/attachments/MNHOUSEDFL/2021/01/07/file_attachments/1641963/Pursuant%20to%20Article%20IV.pdf",
+        "opened by script: https://www.house.mn.gov/members/profile/news/15271/30854"
+      ],
+      "found": 2,
+      "at": "2026-12-24T04:20:28.005Z",
+      "by": "source-collector"
     }
   ]
 }

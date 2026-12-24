@@ -614,6 +614,68 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d79fbd831beeb26a6e12fe5e9f730fa3348fb6b1bc827c29dd608cf68e4f7a88",
+      "kind": "own-words",
+      "url": "https://senatedfl.mn/senate-dfl-announces-2021-legislative-priorities/",
+      "date": "2021-02-17",
+      "date_precision": "day",
+      "passage": "That system held true, and despite COVID-19 and horrifying attacks on the freedom of our elections, Minnesotans have confidence that the 2020 election was free, fair, and secure,",
+      "note": "Own statement in a caucus release.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.010Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "92c922398aa4507b2b55376064c78d64926a0ab2b72f70dd31511e84ea20fcdc",
+      "kind": "own-words",
+      "url": "https://senatedfl.mn/senator-carlson-statement-on-violence-in-washington-dc/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Elected officials, public figures, and others who push forward these reckless, unsubstantiated, and disproven claims of election fraud have contributed to the instability and violence we see before us. The results of our 2020 Presidential Election are settled. The United States Congress must certify those results and a peaceful transfer of power be put into place.",
+      "note": "Own statement on January 6, 2021.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.010Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "67e2fa5baf4eb6fe95b030374e31b11ec15ee4c7a8db931e4f49966184c8f963",
+      "kind": "record",
+      "url": "https://senatedfl.mn/joint-statement-from-dfl-senators-on-security-and-administration-of-the-2020-election/",
+      "date": "2020-12-08",
+      "date_precision": "day",
+      "passage": "We owe it to these patriots in every one of our districts, to debunk conspiracy theories and rumors that anything fraudulent or untoward occurred. Free, fair, and transparent elections are the foundation of a strong democracy. Minnesotans should be confident that the 2020 Election was conducted with the utmost integrity, and that the results accurately and faithfully reflect their will.",
+      "act": "signed",
+      "motion": "Joint statement: four Minnesota senators on the 2020 election, December 8, 2020",
+      "note": "Joint statement of four senators on the elections committee, each named at its head. It is about how Minnesota ran the 2020 presidential election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.010Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -731,6 +793,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/senate-dfl-announces-2021-legislative-priorities/",
+        "opened by script: https://senatedfl.mn/senator-carlson-statement-on-violence-in-washington-dc/",
+        "opened by script: https://senatedfl.mn/joint-statement-from-dfl-senators-on-security-and-administration-of-the-2020-election/"
+      ],
+      "found": 3,
+      "at": "2026-12-24T04:20:28.010Z",
+      "by": "source-collector"
     }
   ]
 }

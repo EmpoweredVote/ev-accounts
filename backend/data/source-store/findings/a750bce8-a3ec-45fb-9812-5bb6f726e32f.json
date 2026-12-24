@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d191a923dc840ce9f591c9587b3e2b7605257c262deea26c9a48bafb03f2c65",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/1184301",
+      "date": "2023-09-28",
+      "date_precision": "day",
+      "passage": "Firstly, state and federal governments should make drilling and traditional energy production accessible through widely available leasing onshore and offshore, while respecting the environment. Secondly, permitting should be fast-tracked so that capital flow into production will be abundant, and costs at the pump will be low once again.",
+      "note": "Op-ed written by them as a candidate for state treasurer on leasing and permitting.",
+      "subjects": [
+        "leasing",
+        "permitting",
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "502a153fa7b49560eac10bb2b852f57f4a7743ac097f4f982e5d6fe3e6404b35",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/1184301",
+      "date": "2023-09-28",
+      "date_precision": "day",
+      "passage": "Upon taking office, he immediately put a moratorium on oil and gas leases;",
+      "note": "Op-ed by them describing the federal oil and gas lease moratorium.",
+      "subjects": [
+        "federal leasing limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -79,6 +121,20 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"John Fleming\" Louisiana Treasurer oil gas drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

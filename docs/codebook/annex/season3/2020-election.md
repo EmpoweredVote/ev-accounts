@@ -113,6 +113,13 @@ word for word from it (checked by script, 130 of 130), so a measure listed here 
   statement of three members of the Assembly elections committee of 2022-03-01, which says "Joe Biden won the 2020 Election" and nothing on whether it was fair.
   Also, _(2026-12-23; four of four on each)_, Michigan: HR 118 (2025), which argues that one county's vote to certify the 2020 result was not done properly, and HR 165 (2023), which objects to the
   charges against 16 people who signed another list of electors. Neither says who won in the sponsors' own voice.
+  Also _(2026-12-23, step 22; four of four on each)_, rung 1: the letter of 84 Maryland legislators to U.S. Representative Andy Harris of 2021-01-11, "the legitimate, free, and fair election that selected Joe Biden"; and
+  the protest of Minnesota House members of January 2021, "the fair, lawful, and appropriate election of President-elect Joseph Biden". Rung 3: the letter of Mississippi House members to their members of Congress of
+  2020-12-18, which calls Biden's margin "alleged" and set against a larger number of ballots in question. No rung: the letter of Minnesota legislators to the Attorney General of Texas of 2020-12-10, which claims broken rules
+  only; TX HB 241, HB 26, HB 17 and SB 88 (2021), which order an audit and give no finding; and MD SB 962 (2026), which only calls the claims of a stolen election "false".
+  Also _(2026-12-23, step 23; four of four on each)_, no rung: the letter of 485 state legislators to the leaders of Congress of 2021-06-21, which calls voting in 2020 "safe, secure" and says nothing on who won;
+  VA SR 91 (2021) and WA SB 5843 (2022), which only call claims of a stolen election or against the 2020 result "baseless" or "false"; VA HB 333 (2026), which bars teaching that fraud changed the 2020 result
+  (people on 1 and 2 both say that); and KS SR 1706 (2025), NC S 646 (2025), VA HB 280 (2024), KY SR 38 (2023) and KY SR 50 (2024), which are about January 6 only.
 
 **Records that pick no rung:**
 - A vote to object to a state's electoral votes, with no stated reason → `direction-only` _(ruled 2026-12-22)_. With a

@@ -354,6 +354,26 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "91399c6b2c4359a18ba2e6abf51f1c42bdf172c89f853b425b9b35b981420760",
+      "kind": "own-words",
+      "url": "https://themissouritimes.com/may-price-was-a-scapegoat-in-wake-of-house-censure/",
+      "date": "2021-01-18",
+      "date_precision": "day",
+      "passage": "This assault on our most sacred Capitol, the center of Democracy for America, based on an untruth or an unsubstantiated claim that the election was somehow stolen. … It’s absurd, and I think true Americans will understand that this was terrorism — this was no protest.",
+      "note": "Own words in an interview.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.012Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -452,6 +472,19 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://themissouritimes.com/may-price-was-a-scapegoat-in-wake-of-house-censure/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.012Z",
+      "by": "source-collector"
     }
   ]
 }

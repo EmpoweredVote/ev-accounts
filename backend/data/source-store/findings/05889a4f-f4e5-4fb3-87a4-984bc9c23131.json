@@ -280,6 +280,68 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "5fb7de2bedee600ceba69781cfe0e9317356cf5c1c276c604ecd14b03079e8fd",
+      "kind": "own-words",
+      "url": "https://governor.nc.gov/june-16-2025-letter-governor-stein-and-governor-mcmaster-re-maintaining-trump-moratorium-offshore",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "to urge you to maintain the existing moratorium on offshore oil and gas exploration, development, and production off our coasts",
+      "note": "Joint letter with SC governor to the federal ocean energy bureau on the offshore leasing program. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ba162f3e283113a1b7a01cc9496b6ea069941fd8b1ce7729c81a69329d8f467",
+      "kind": "own-words",
+      "url": "https://governor.nc.gov/june-16-2025-letter-governor-stein-and-governor-mcmaster-re-maintaining-trump-moratorium-offshore",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "Because of the significant risks associated with offshore oil and gas exploration, development and production off the Carolina coasts, every North Carolina and South Carolina coastal municipality has passed a resolution opposing offshore drilling and seismic testing.",
+      "note": "Joint letter on offshore oil and gas off the Carolina coasts. Signed paper.",
+      "subjects": [
+        "offshore drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "473ddbd03dd1a65e27fe1e521778856dae0801ce512e056cd87468cc4ef5c720",
+      "kind": "own-words",
+      "url": "https://governor.nc.gov/june-16-2025-letter-governor-stein-and-governor-mcmaster-re-maintaining-trump-moratorium-offshore",
+      "date": "2025-06-16",
+      "date_precision": "day",
+      "passage": "We ask you to respect the wishes of our states and our coastal communities and re-affirm President Trump’s decision to protect our coastlines and the industries they support.",
+      "note": "Joint letter closing request on offshore leasing. Signed paper.",
+      "subjects": [
+        "offshore drilling",
+        "federal leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -429,6 +491,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Josh Stein\" North Carolina governor oil gas drilling permits statement: finished",
+        "search 2 \"Josh Stein\" offshore drilling fracking governor said: finished",
+        "7 pages listed, 7 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

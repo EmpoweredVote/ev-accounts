@@ -283,6 +283,68 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f4b47b856539cf32d1ff2a654c9ac491ffc40fd65fd0ff830e5b9e375e9e8818",
+      "kind": "own-words",
+      "url": "https://radio.wpsu.org/2026-06-12/garrity-lays-out-plan-to-unleash-the-commonwealths-natural-gas-industry",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "passage": "And done right, we can create more than 200,000 jobs and $6 billion in revenue for state and local communities, allowing us to drill and frack our way out of the $5 billion hole we find ourselves in today.",
+      "note": "Speech to the Marcellus Shale Coalition on their natural gas plan.",
+      "subjects": [
+        "fracking",
+        "natural gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cf0034293f948b8bcacd2d3a468e63d4d23088ce22549767d81fa668245c9750",
+      "kind": "own-words",
+      "url": "https://radio.wpsu.org/2026-06-12/garrity-lays-out-plan-to-unleash-the-commonwealths-natural-gas-industry",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "passage": "to lift the outdated ban on new drilling sites.",
+      "note": "Speech quoted on an executive order they would sign on their first day as governor. The page says there is no statewide ban, but new leases in state forests and drilling in state parks are stopped.",
+      "subjects": [
+        "drilling sites",
+        "fracking"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "22b170002cf524a15b7ed349f776c11b9473d2c8df80e397c408f4afea8e4b4c",
+      "kind": "own-words",
+      "url": "https://radio.wpsu.org/2026-06-12/garrity-lays-out-plan-to-unleash-the-commonwealths-natural-gas-industry",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "passage": "unleash Pennsylvania’s natural gas industry.",
+      "note": "Their words describing their plan, announced in speech to the Marcellus Shale Coalition.",
+      "subjects": [
+        "natural gas production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -391,6 +453,20 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Stacy Garrity\" Pennsylvania Treasurer oil gas coal drilling energy production: finished",
+        "5 pages listed, 4 opened, 1 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

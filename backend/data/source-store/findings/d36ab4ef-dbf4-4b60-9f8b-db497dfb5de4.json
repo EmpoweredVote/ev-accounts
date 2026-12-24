@@ -84,6 +84,68 @@
         "fetched_at": "2026-12-23T22:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "cb25686b64d6d1fd672e2e158bab53777abb21ab6ee2b8ff45c5d7b3e17fc593",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/FINAL%20Joint%20Letter%20to%20Biden%20on%20American%20Energy%20Innovation%206.3.24.pdf",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Increase the number and quality of onshore and offshore lease sales for all forms of energy production (including petroleum development on the National Petroleum Reserve – Alaska (NPR-A); where such leasing is consistent with all federal and state laws;",
+      "note": "Joint letter of 20 governors to the president, June 3, 2024; signed by name. Part of a list of requests to the federal government.",
+      "subjects": [
+        "more oil and gas lease sales",
+        "drilling in the National Petroleum Reserve in Alaska"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "bf8345c3c78a81df23ddd5e8cac7a0d4c47816d67fdafc3ed409dc80d558df2d",
+      "kind": "own-words",
+      "url": "https://oklahoma.gov/content/dam/ok/en/governor/documents/FINAL%20Joint%20Letter%20to%20Biden%20on%20American%20Energy%20Innovation%206.3.24.pdf",
+      "date": "2024-06-03",
+      "date_precision": "day",
+      "passage": "Expedite approval of federal drilling permits, which can take over a year on federal lands as opposed to less than two weeks on private lands;",
+      "note": "Joint letter of 20 governors to the president, June 3, 2024; signed by name. Part of a list of requests to the federal government.",
+      "subjects": [
+        "faster federal drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0ee6fa192b86ff93dd5672ca01f18575b10b980865af125cf49f13ad8b10528d",
+      "kind": "own-words",
+      "url": "https://gov.idaho.gov/pressrelease/25-governors-stand-up-for-american-energy-independence-in-light-of-russia-ukraine-conflict/",
+      "date": "2022-03-04",
+      "date_precision": "day",
+      "passage": "By removing his bans on new oil and gas development on federal lands, building the Keystone XL pipeline, and reinstating regulatory reforms to streamline energy permitting, we can protect our national energy security",
+      "note": "Joint statement of 25 governors to the president; named among the signatories.",
+      "subjects": [
+        "oil and gas development on federal land",
+        "faster energy permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -126,6 +188,21 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Brad Little\" Idaho governor oil gas drilling permits statement: finished",
+        "search 2 \"Brad Little\" public lands drilling fracking governor said: finished",
+        "4 pages listed, 4 opened, 0 would not open"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

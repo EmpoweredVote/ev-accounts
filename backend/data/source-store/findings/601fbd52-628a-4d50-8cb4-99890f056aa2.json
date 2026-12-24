@@ -1,6 +1,27 @@
 {
   "politician_id": "601fbd52-628a-4d50-8cb4-99890f056aa2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cb8463c2bdd6abbcc987f21355ef4b77dd3e609c9480be5af1e00b41508c7df0",
+      "kind": "own-words",
+      "url": "https://www.longbeach.gov/district3/councilpolicy/",
+      "date": "2023-05-23",
+      "date_precision": "day",
+      "passage": "this item requested the City Auditor to evaluate the fiscal impacts of Long Beach’s transition away from oil by assessing asset retirement obligations and revenue losses",
+      "note": "Official office page. An audit request about money; it does not say whether drilling should go on.",
+      "subjects": [
+        "cost of the city's move away from oil"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -257,6 +257,47 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "191b8f469380436522e36a0931fa646ff8757ca7ee5a8f6ed4e86cf4d61946b4",
+      "kind": "own-words",
+      "url": "https://ago.wv.gov/Documents/4.9%20Coal%20Executive%20Orders%20Letter.pdf",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "And ending mistakes like the Jewell Moratorium shows that America is no longer content to squander its coal-driven energy superiority.",
+      "note": "Joint letter praising the end of the federal coal leasing moratorium. Signed paper.",
+      "subjects": [
+        "coal leasing",
+        "federal limits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ac99e660cf0013632ad469bd0f7b29326ddfbde6585f6792c0c54359fff44fc1",
+      "kind": "own-words",
+      "url": "https://ago.wv.gov/Documents/4.9%20Coal%20Executive%20Orders%20Letter.pdf",
+      "date": "2025-04-09",
+      "date_precision": "day",
+      "passage": "Your executive order “reinvigorating America’s beautiful clean coal” promises to reverse course on the past administration’s destructive anti-coal policies.",
+      "note": "Joint letter on the coal executive order. Signed paper.",
+      "subjects": [
+        "coal production"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 14 search",
+        "fetched_at": "2026-12-24T05:13:20.455Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -363,6 +404,20 @@
       "found": 0,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "season": 3,
+      "subjects": [
+        "drilling and mining for oil, gas and coal"
+      ],
+      "places": [
+        "search 1 \"Russell Coleman\" Kentucky Attorney General oil gas coal drilling energy production: finished",
+        "2 pages listed, 2 opened, 0 would not open"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:13:20.455Z",
+      "by": "fossil-fuels Stage 5 step 14 search"
     }
   ]
 }

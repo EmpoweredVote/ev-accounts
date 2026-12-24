@@ -1636,6 +1636,70 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "1c5b785fbb56c9f929a8590e4b087742afc2d17b06a6939e7ff33705bc2fb86a",
+      "kind": "record",
+      "url": "https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB280+pdf",
+      "date": "2024-01-05",
+      "date_precision": "day",
+      "passage": "the attack on the United States Capitol on January 6, 2021, constitutes an insurrection",
+      "act": "sponsor",
+      "motion": "VA HB 280 (2024): people convicted over January 6 may not hold positions of public trust",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "153b4074c730580adc733098703cfbc0a526a04f9881c766432f13d91ad1ce05",
+      "kind": "record",
+      "url": "https://lis.blob.core.windows.net/files/1194504.PDF",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Not state, suggest, or present as credible a statement or suggestion that there was extensive election fraud that could have changed or actually changed the results of the 2020 presidential election",
+      "act": "sponsor",
+      "motion": "VA HB 333 (2026): how schools may teach about January 6",
+      "note": "The measure this person sponsored or cosponsored, from the official list of sponsors. The same text was read once for every signer.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a224c21eff5601d0e55d34ef4b68f97d6ccdfdcb1fb86a130c72eaf6d0d6e94",
+      "kind": "own-words",
+      "url": "https://royalexaminer.com/bill-to-require-factual-teaching-about-u-s-capitol-attack-clears-virginia-general-assembly/",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "passage": "There is real concern that the President of the United States is trying to rewrite the history of January 6, (that is) borne out by the fact there’s a whitehouse.gov site that presents a false history of what happened that day,” House Bill 333 sponsor Del. Dan Helmer, D-Fairfax, said to the Mercury earlier during the session. “We just want to make sure that if school boards choose to teach on January 6, that they’re not presenting the false narrative that is out there.",
+      "note": "Own words on House Bill 333, which this person sponsored.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:56:42.218Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1718,6 +1782,21 @@
       ],
       "found": 8,
       "at": "2026-10-30T15:14:17.545Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://lis.virginia.gov/cgi-bin/legp604.exe?241+ful+HB280+pdf",
+        "opened by script: https://lis.blob.core.windows.net/files/1194504.PDF",
+        "opened by script: https://royalexaminer.com/bill-to-require-factual-teaching-about-u-s-capitol-attack-clears-virginia-general-assembly/"
+      ],
+      "found": 3,
+      "at": "2026-12-24T04:56:42.218Z",
       "by": "source-collector"
     }
   ]

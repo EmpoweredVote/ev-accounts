@@ -239,6 +239,28 @@
           "sha256": "4d604309d947bc1259e5eda2f1c2b7226c4d0be500451b3fd4b33041a72708bd"
         }
       }
+    },
+    {
+      "id": "978cde363d2d94ae01634d505d9d8df999dad6c23ce0d2b3443647f918365b5c",
+      "kind": "record",
+      "url": "https://senatedfl.mn/senator-omar-fateh-and-senator-jen-mcewen-release-open-letter-denouncing-the-ongoing-violence-in-washington-d-c/",
+      "date": "2021-01-06",
+      "date_precision": "day",
+      "passage": "Since Donald J. Trump lost his reelection as President, GOP leaders, charlatans and alt-right grifters have pushed a false narrative that the presidential election was rigged against them.",
+      "act": "signed",
+      "motion": "Open letter: Omar Fateh and Jen McEwen on the violence at the U.S. Capitol, January 6, 2021",
+      "note": "Open letter of two senators, both named at its head.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T04:20:28.011Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -349,6 +371,19 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://senatedfl.mn/senator-omar-fateh-and-senator-jen-mcewen-release-open-letter-denouncing-the-ongoing-violence-in-washington-d-c/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T04:20:28.011Z",
+      "by": "source-collector"
     }
   ]
 }
