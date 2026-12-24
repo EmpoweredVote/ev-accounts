@@ -41,6 +41,47 @@
         "fetched_at": "2026-12-24T05:55:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "04d434d4b774a32b520516b3b0422f1b749f85d18689882a3fd9560490338db6",
+      "kind": "own-words",
+      "url": "https://www.bmrb.org/wp-content/uploads/2025/08/Ruthzee-Louijeune-BMRB-Dorchester-Reporter-2025-Candidate-Questionnaire.pdf",
+      "date": "2025-08",
+      "date_precision": "month",
+      "passage": "We need to continue the‬ ‭collection and analysis of gun violence data to target our resources effectively,‬ ‭and we should focus on closing loopholes and codifying recent federal rule‬ ‭changes into Massachusetts law to stem the flow of illegal guns into our‬ ‭neighborhoods.",
+      "note": "BMRB/Dorchester Reporter 2025 candidate questionnaire, Boston City Council at-large, on closing loopholes and codifying federal gun rules in state law",
+      "subjects": [
+        "gun laws",
+        "illegal guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d6cc0be64fabc19d81ecca50e30e56cd27d18d9124abe7eec7232815de7e71b6",
+      "kind": "own-words",
+      "url": "https://www.ruthzeeforboston.com/issues/safety",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Address gun violence throughout the City of Boston. The Councilor co-sponsored an order for a hearing on gun violence prevention, while also assessing the city’s support to families and individuals post-shooting.",
+      "note": "campaign site says she co-sponsored a council order for a hearing on gun violence prevention, Boston City Council",
+      "subjects": [
+        "gun violence prevention"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -87,6 +128,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 21 pages listed, 18 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

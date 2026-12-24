@@ -211,6 +211,68 @@
         "fetched_at": "2026-12-22T23:50:45.227Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "997e8379517954d1b7db60bc3c0216118c1946504b8c32be9555a2f1805acd16",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2026-10-28/who-is-abdul-el-sayed-michigan-us-senate-race",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "Then you think about universal background checks, the idea that we should just know who's getting a gun and what circumstances they're getting them in. Things like red flag laws, right? So that somebody who might have a higher probability of using a gun to do something dangerous – somebody who's credibly been involved in domestic violence, for example – that those folks aren't able to just go and get a gun and do the worst thing.",
+      "note": "Interview transcript as U.S. Senate candidate, on background checks and red-flag laws",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aad8986514a278f0c96120b28fa15c65781c1fdf657b934321a47836478f79d2",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2026-10-28/who-is-abdul-el-sayed-michigan-us-senate-race",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "And that means that maybe some guns might not be the best option. And we've got to be really thoughtful about whether or not they need to continue to be for sale, the guns that are designed to kill a lot of people very quickly.",
+      "note": "Interview transcript as U.S. Senate candidate, on sale of certain guns",
+      "subjects": [
+        "gun type ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9064d24444da029e2e646014c60f52f545f0948ac67661fd557a021fca6cf3a4",
+      "kind": "own-words",
+      "url": "https://www.michiganpublic.org/politics-government/2026-10-28/who-is-abdul-el-sayed-michigan-us-senate-race",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "The Second Amendment guarantees the right to bear arms, but it doesn't mean any gun for anyone, anywhere, anytime. That that was never the intent of the framers of the Constitution.",
+      "note": "Interview transcript as U.S. Senate candidate, on the scope of the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -356,6 +418,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "miss test, five searches (known person, mixed in as a control): finished"
+      ],
+      "found": 3,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }
