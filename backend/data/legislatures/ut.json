@@ -53,7 +53,7 @@
     "The link check needs hand links for members whose data name is a nickname (Jim, Mike, Tom).",
     "The sponsor cover must match names inside this state's roster only (pass the scoped roster).",
     "A bill's text list (texts[].state_link) mixes full texts with floor-amendment sheets (HB0133.Hamd.2.pdf, one page) and comparison PDFs (\"CP HB0133 To HB0133S01.pdf\", AP_ ones). Do not take the last listed version as the bill: for a House-passed substitute amended on the floor, the full as-amended bill is the AV_<bill>_<date>.pdf file.",
-    "Old text links in the bulk data are http:// and fail; use https://.",
+    "Old text links in the bulk data are http:// and fail; use https://. The bill-text command does this itself since 2026-12-24.",
     "Enrolled PDFs from 2024 run to 150 MB (allow a long download). Some 2024 enrolled PDFs are \"Microsoft: Print To PDF\" files with no fonts (the words are drawn as outlines), so no text can be read from them; read the last earlier version and say so.",
     "Roll-call motions read \"House passed 2nd/3rd reading\", \"Senate passed 2nd & 3rd readings/suspension\", \"<Chamber> failed\", \"<Chamber> concurs with Senate amendment\" and \"... Conference Committee - Final Passage\"; committee votes say \"Committee:\".",
     "A special-session bill's store id puts the session before the year (UT-SR-902-S1-2021); the store refuses UT-SR-902-2021-S1.",
