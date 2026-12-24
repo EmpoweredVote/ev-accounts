@@ -183,6 +183,27 @@
         "fetched_at": "2026-11-01T01:54:58.502Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "fec770d59bfd313fd9cd3f1bcacdb07c2dccf53d627c3f31cc1375d4eb6ef1ff",
+      "kind": "record",
+      "url": "https://malegislature.gov/Bills/194/H2715",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MA-H-2715-2025",
+      "act": "sponsor",
+      "note": "Co-sponsor of MA-H-2715-2025, An Act relative to firearms features: takes two features out of the definition of assault-style firearm. Named under \"Co-sponsors and original petitioners\" on the official bill page.",
+      "subjects": [
+        "ban on assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 28 (2026-12-23)",
+        "fetched_at": "2026-12-24T03:37:16.693Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
