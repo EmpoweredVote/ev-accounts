@@ -242,6 +242,13 @@ describe('checker prompt', () => {
     expect(markersOf([finding(7, { against_bill: true } as never)], () => 1)[0].line).toContain('vote (yea, against_bill: a vote AGAINST the bill)');
   });
 
+  it('does not gate an act from an earlier office, except on a judicial topic (codebook 0.7, V5)', () => {
+    const at = (topic: string) => markersOf([finding(8, { gate_by_topic: { [topic]: 'pre-seating' } } as never)], () => 1)[0];
+    expect(at(TOPIC).line).not.toContain('GATED');
+    expect(at(TOPIC).gatedOnly).toBe(false);
+    expect(at('judicial-interpretation').line).toContain('GATED: pre-seating');
+  });
+
   it("puts the bill reading's subject lines before the stored excerpt, and drops a line that names a rung", () => {
     const dir = mkdtempSync(join(tmpdir(), 'subjects-'));
     writeFileSync(join(dir, 'subjects.json'), JSON.stringify({ 'XX-HB-1-2024': ['ends the permit to carry', 'rung 5 repeal'], 'XX-HB-2-2024': ['on the ladder'], 'XX-HB-3-2024': 'not a list' }));

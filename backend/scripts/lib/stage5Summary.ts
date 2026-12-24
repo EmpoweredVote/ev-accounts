@@ -230,7 +230,12 @@ const SUBJECT_ONLY = [
  */
 const POSITION_WORDS = /\b(?:in (?:support|favou?r) of|(?:his|her|their) (?:support|backing|opposition|position|stance)|(?:support(?:s|ed)?|back(?:s|ed)?|favou?r(?:s|ed)?|champion(?:s|ed)?|opposed) (?:the|a|an|this|that|bills?|measures?|legislation)\b)/i;
 const OTHER_VOTERS = /\b(?:everyone|everybody|nearly|almost|all|unanimous(?:ly)?|members|senators|representatives|legislators|lawmakers|colleagues)\b[^.;]{0,30}$/i;
-const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
+/**
+ * The gates a finding carries. `pre-seating` gates only a judicial topic: since codebook 0.7 (V5, 2026-12-24) an act
+ * from an earlier office counts for everyone else, so a finding saved under the older rule must not void the lean.
+ */
+export const gatesOf = (f: Finding) => [...new Set(Object.entries(f.gate_by_topic ?? {})
+  .filter(([topic, g]) => g && g !== 'none' && (g !== 'pre-seating' || topic.startsWith('judicial-'))).map(([, g]) => g))];
 
 /**
  * Two of the checker's rules that need no judgement (checker rules 8 and 10), refused by code:

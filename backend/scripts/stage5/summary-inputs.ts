@@ -19,7 +19,7 @@ import type { Finding } from '../lib/sourceStore.js';
 import { fillTemplate } from '../lib/stage5Template.js';
 import { usableCoderDraft, type CoderSummary } from '../lib/stage5CoderSummary.js';
 import { Stage5CodeSchema, type Stage5Code } from '../lib/stage5Code.js';
-import type { SummaryCheck } from '../lib/stage5Summary.js';
+import { gatesOf, type SummaryCheck } from '../lib/stage5Summary.js';
 import { REPO, STORE, coderSummariesDir, coderSummariesOn, displayName, instrumentIndex, instrumentTexts, parseArgs, readPersonFindings, readRosters } from './coder-io.js';
 
 const TEMPLATES = join(REPO, '.claude/skills/season-topic-prep/templates');
@@ -248,7 +248,6 @@ export interface MarkerFacts { ref: number; findings: Finding[]; line: string; g
 
 const SPONSOR_ACTS = new Set(['sponsor', 'author']);
 const VOTE_ACTS = new Set(['yea', 'nay', 'abstain']);
-const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
 
 /**
  * The cited findings of one sentence, grouped by marker number, with the facts a script can read exactly: whether each
