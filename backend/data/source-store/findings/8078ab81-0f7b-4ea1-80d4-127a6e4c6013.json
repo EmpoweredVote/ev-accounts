@@ -70,22 +70,22 @@
       }
     },
     {
-      "id": "5e871ad7b6967c0ee5c3d65ef86edf663f35bbcee5dad983f72c50b4f025a894",
+      "id": "ae1d823e2a8d5689f40f7312dcf0f10beea891149302e0b5d6cb2899c6d657a4",
       "kind": "own-words",
-      "url": "https://ballotpedia.org/Mark_Tedford#Campaign_themes",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Strong families, shared values, and individual freedoms are the foundation of a strong country. I’ll defend our constitutional rights, parental rights, religious liberty, and the conservative values that hold our nation and community together. Protect the unborn Defend the Second Amendment Stand for parental rights",
-      "note": "Campaign text quoted on Ballotpedia listing defending the Second Amendment among priorities",
+      "url": "https://www.tedfordforcongress.com/#comp-mphguwjk",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I’ll defend our constitutional rights, parental rights, religious liberty, and the conservative values that hold our nation and community together. Protect the unborn Defend the Second Amendment",
+      "note": "Own campaign site for Congress, 2026. No gun law is named.",
       "subjects": [
-        "Second Amendment"
+        "gun policy"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
-        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
         "method": "curl"
       }
     }
@@ -269,6 +269,20 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

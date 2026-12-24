@@ -22,6 +22,2836 @@
         "fetched_at": "2026-12-24T05:37:09.625Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "0c9ff3ff985a07bd217ba193c6ac5e514b563a833ea07341cc283c6880816cb1",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB165",
+      "date": "2019-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-165-2019",
+      "act": "yea",
+      "motion": "AB 165 Gabriel Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 165 Gabriel Assembly Third Reading, 2019-05-23: yea (tally 72–0); census gate: near-unanimous.",
+      "subjects": [
+        "police training on gun violence restraining orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-05-16, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-165-2019.amended-2019-05-16.html",
+          "sha256": "801cf8584beb4a655bbf415f92e506183f1f41669fc3d90c623a67ce975168db"
+        }
+      }
+    },
+    {
+      "id": "3875f600f4122070d6a3a21264965bf0a3a29307126b058943912a0baefbfb1f",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB172",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-172-2019",
+      "act": "yea",
+      "motion": "SB 172 Portantino Senate Third Reading By Gabriel",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 172 Portantino Senate Third Reading By Gabriel, 2019-09-11: yea (tally 52–22); census gate: none.",
+      "subjects": [
+        "criminal storage of any firearm, loaded or not",
+        "temporary loans and suicide-prevention transfers without a dealer",
+        "10-year gun ban after storage convictions",
+        "gun storage rules at care facilities"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-06, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-172-2019.amended-2019-09-06.html",
+          "sha256": "79aa958d3817c66d52019ce40092c0b6d49eedb24a015fe42354120ce18047e7"
+        }
+      }
+    },
+    {
+      "id": "e6a644988fd12418bff96f55c9dde7429c34b21f45b7919270d44a018cdbb662",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1292",
+      "date": "2019-04-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1292-2019",
+      "act": "yea",
+      "motion": "AB 1292 Bauer-Kahan Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1292 Bauer-Kahan Consent Calendar Second Day Regular Session, 2019-04-08: yea (tally 73–0); census gate: near-unanimous.",
+      "subjects": [
+        "exemptions for turning found guns in to police",
+        "trustees may transfer trust guns to dealers",
+        "firearm safety certificate and return-of-gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-06-19, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1292-2019.amended-2019-06-19.html",
+          "sha256": "41ddf0c488f591d8078c3de608b70bb53ec6aa0768d8e3b06324c97212bca658"
+        }
+      }
+    },
+    {
+      "id": "396a8f7bde548e08f5c927220b120e495c0bc71939b9b4f4782c66d1c6d39ea8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1292",
+      "date": "2019-07-01",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1292-2019",
+      "act": "yea",
+      "motion": "AB 1292 Bauer-Kahan Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1292 Bauer-Kahan Concurrence in Senate Amendments, 2019-07-01: yea (tally 77–0); census gate: near-unanimous.",
+      "subjects": [
+        "exemptions for turning found guns in to police",
+        "trustees may transfer trust guns to dealers",
+        "firearm safety certificate and return-of-gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-06-19, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1292-2019.amended-2019-06-19.html",
+          "sha256": "41ddf0c488f591d8078c3de608b70bb53ec6aa0768d8e3b06324c97212bca658"
+        }
+      }
+    },
+    {
+      "id": "5da3c40941a491fac405c3865cb1f6e0c807e5d6e390d403a9cb255f3e6c983a",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1200",
+      "date": "2018-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1200-2018",
+      "act": "yea",
+      "motion": "SB 1200 Skinner Senate Third Reading By GIPSON",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, SB 1200 Skinner Senate Third Reading By GIPSON, 2018-08-31: yea (tally 64–1); census gate: near-unanimous.",
+      "subjects": [
+        "no court fees for gun violence restraining orders",
+        "hearing within 21 days of a temporary emergency order",
+        "court sends surrender receipts to the state Department of Justice"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-08-20, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1200-2018.amended-2018-08-20.html",
+          "sha256": "749a89ede0beb323b1fdfa22e903b5558e9378259f44d6f390011243469c15eb"
+        }
+      }
+    },
+    {
+      "id": "c32998a089ee22f06137c516501e8fbb42cdb930c0e7fe91e8c12e77d3e76a8e",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1346",
+      "date": "2018-08-31",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1346-2018",
+      "act": "yea",
+      "motion": "SB 1346 Jackson Senate Third Reading By GABRIEL",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1346 Jackson Senate Third Reading By GABRIEL, 2018-08-31: yea (tally 57–19); census gate: none.",
+      "subjects": [
+        "ban on bump stocks and burst triggers",
+        "wider definition of multiburst trigger activator"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-08-20, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1346-2018.amended-2018-08-20.html",
+          "sha256": "d994cda92bda0895089a63597473eb093fad07ffe7f1fbe0bd8ed787677693c6"
+        }
+      }
+    },
+    {
+      "id": "59205716d19264c7b61ff7c42c15e00fb22cfa87f86eb473c352b7e1e26f5230",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB264",
+      "date": "2021-09-02",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-264-2021",
+      "act": "yea",
+      "motion": "SB 264 Min Senate Third Reading By Ting",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 264 Min Senate Third Reading By Ting, 2021-09-02: yea (tally 51–21); census gate: none.",
+      "subjects": [
+        "no gun, precursor part or ammunition sales at the OC Fair and Event Center"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-08-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-264-2021.amended-2021-08-30.html",
+          "sha256": "3b5f59bb1aa4b412ccb0fc41c4e33c128d29101583ed45dbfd4125a2b8ee3efa"
+        }
+      }
+    },
+    {
+      "id": "2d0bcae723e24fbed7a032a03f3cba3fc3d966ef6a75c398da52f629433d0ca6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2571",
+      "date": "2022-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2571-2022",
+      "act": "yea",
+      "motion": "AB 2571 Bauer-Kahan Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2571 Bauer-Kahan Assembly Third Reading, 2022-05-23: yea (tally 48–16); census gate: none.",
+      "subjects": [
+        "no firearm marketing attractive to minors",
+        "no use of minors' data to market guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Chaptered 2022-06-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2571-2022.chaptered-2022-06-30.html",
+          "sha256": "caa844944b3eb7cc1ac8cf19014b2ebb04697d2d1c8aa7fe846931503d5ed8e9"
+        }
+      }
+    },
+    {
+      "id": "f9dfd76320eb15b54dab18247ed159bb703f5aca5cf094ec81bbcd1414d31004",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2571",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2571-2022",
+      "act": "yea",
+      "motion": "AB 2571 Bauer-Kahan Concurrence - Urgency Added",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2571 Bauer-Kahan Concurrence - Urgency Added, 2022-06-30: yea (tally 57–15); census gate: none.",
+      "subjects": [
+        "no firearm marketing attractive to minors",
+        "no use of minors' data to market guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Chaptered 2022-06-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2571-2022.chaptered-2022-06-30.html",
+          "sha256": "caa844944b3eb7cc1ac8cf19014b2ebb04697d2d1c8aa7fe846931503d5ed8e9"
+        }
+      }
+    },
+    {
+      "id": "6140a0d93647667ad45803714c01652fe55eddeb84f13a9b0dcc2c3e89e72c20",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB918",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-918-2022",
+      "act": "yea",
+      "motion": "SB 918 Portantino Third Reading Urgency By Jones-Sawyer",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 918 Portantino Third Reading Urgency By Jones-Sawyer, 2022-08-30: yea (tally 52–21); census gate: none.",
+      "subjects": [
+        "concealed-carry license without good-cause test, age 21, 16-hour training",
+        "list of places where licensees may not carry",
+        "firearm bans in airports, state buildings and near schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Introduced 2022-02-03, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-918-2022.introduced-2022-02-03.html",
+          "sha256": "01b3be6577a45d935cf52d314b55461e6c597e8523580bb261f4148be287a9f3"
+        }
+      }
+    },
+    {
+      "id": "30842f05d07dc3452f95ee32da17eeec0f4976a017d04043c104e6b29901843e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB918",
+      "date": "2022-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-918-2022",
+      "act": "yea",
+      "motion": "SB 918 Portantino Third Reading Urgency By Jones-Sawyer",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 918 Portantino Third Reading Urgency By Jones-Sawyer, 2022-09-01: yea (tally 53–23); census gate: none.",
+      "subjects": [
+        "concealed-carry license without good-cause test, age 21, 16-hour training",
+        "list of places where licensees may not carry",
+        "firearm bans in airports, state buildings and near schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Introduced 2022-02-03, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-918-2022.introduced-2022-02-03.html",
+          "sha256": "01b3be6577a45d935cf52d314b55461e6c597e8523580bb261f4148be287a9f3"
+        }
+      }
+    },
+    {
+      "id": "54aef06bc2c881f33e494d0f08f1194fbae515277330071f738b3b636d768c85",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB311",
+      "date": "2022-01-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-311-2022",
+      "act": "yea",
+      "motion": "AB 311 Ward Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 311 Ward Assembly Third Reading, 2022-01-31: yea (tally 51–22); census gate: none.",
+      "subjects": [
+        "no gun, ammunition or precursor-part sales at Del Mar Fairgrounds"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-22, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-311-2022.amended-2022-06-22.html",
+          "sha256": "d383e9f116e67af9fd7636b061740b0d6096db70081637f4eb2ae192f45a22d5"
+        }
+      }
+    },
+    {
+      "id": "d2ae9764240ccf42e04cb3d0c9267c38cf5e16acd5002d8fa9a9e49bb4cb8d95",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB311",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-311-2022",
+      "act": "yea",
+      "motion": "AB 311 Ward Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 311 Ward Concurrence in Senate Amendments, 2022-06-29: yea (tally 56–18); census gate: none.",
+      "subjects": [
+        "no gun, ammunition or precursor-part sales at Del Mar Fairgrounds"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-22, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-311-2022.amended-2022-06-22.html",
+          "sha256": "d383e9f116e67af9fd7636b061740b0d6096db70081637f4eb2ae192f45a22d5"
+        }
+      }
+    },
+    {
+      "id": "b3c9162292d27b6972338b38db89c51fdcff5cdbfd4738d2abf216a92e424a7f",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_880&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-880-2016",
+      "act": "yea",
+      "motion": "SB 880 Hall Senate Third Reading By JONES-SAWYER",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 880 Hall Senate Third Reading By JONES-SAWYER, 2016-06-30: yea (tally 44–30); census gate: none.",
+      "subjects": [
+        "assault weapon definition tied to fixed vs detachable magazines",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-05-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-880-2016.amended-2016-05-17.html",
+          "sha256": "28430c78237b3c8bf7cfcf75eadc7690b5b5588440e16224cb829e864f8d4cd7"
+        }
+      }
+    },
+    {
+      "id": "a299faeb5d8a284d0885935939d6cd1b34ccb731c282eb187127411398644d48",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1446&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1446-2016",
+      "act": "yea",
+      "motion": "SB 1446 Hancock Senate Third Reading By LOW",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1446 Hancock Senate Third Reading By LOW, 2016-06-30: yea (tally 44–31); census gate: none.",
+      "subjects": [
+        "possessing a large-capacity magazine is an infraction from July 1, 2017",
+        "owners must remove, sell, destroy or surrender such magazines",
+        "exceptions for retired peace officers, museums, old firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-03-28, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1446-2016.amended-2016-03-28.html",
+          "sha256": "dade83d714356d08978c8a1651c0df38f6102ed5bf2d5997dbf52125dba0c6ca"
+        }
+      }
+    },
+    {
+      "id": "0a6de4893385121d710ecc66087f6dc5811d15ee866fbf1066e68b776a907347",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB915",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-915-2022",
+      "act": "yea",
+      "motion": "SB 915 Min Senate Third Reading By Bennett",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 915 Min Senate Third Reading By Bennett, 2022-06-27: yea (tally 50–22); census gate: none.",
+      "subjects": [
+        "no firearm or ammunition sales on state property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-06, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-915-2022.amended-2022-06-06.html",
+          "sha256": "0d343fa4dc2e7b3e24b60cdc404f93c96d63a0853b7c7917fa2f1cd5900a0fdd"
+        }
+      }
+    },
+    {
+      "id": "4cf928fe89ca91b37ea2d12d23d1218b33b4525522a6d2d87c20c910c1fca917",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB424",
+      "date": "2017-09-11",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-424-2017",
+      "act": "yea",
+      "motion": "AB 424 MCCARTY Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 424 MCCARTY Concurrence in Senate Amendments, 2017-09-11: yea (tally 44–27); census gate: none.",
+      "subjects": [
+        "no school-authority permission to carry guns in school zones",
+        "school shooting sports and hunter education exempted"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2017-08-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-424-2017.amended-2017-08-30.html",
+          "sha256": "caa4ee7b08bf73490b6c7ec2d494885dc3f659ba2c4e7473828dae7774edbbe8"
+        }
+      }
+    },
+    {
+      "id": "b6a630513c90b230ad1711c1f9bd68f811d4a6710ccaaa5b8a0f68f11e6517ce",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB61",
+      "date": "2019-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-61-2019",
+      "act": "yea",
+      "motion": "SB 61 Portantino Senate Third Reading By Maienschein",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 61 Portantino Senate Third Reading By Maienschein, 2019-09-13: yea (tally 55–22); census gate: none.",
+      "subjects": [
+        "minimum age 21 to buy a semiautomatic centerfire rifle from a dealer",
+        "one handgun or semiautomatic rifle purchase per 30 days"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-06, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-61-2019.amended-2019-09-06.html",
+          "sha256": "bf18858ee6a3b69982554e97b6a486abb09a7319cabcadc09e5804d695dbb80f"
+        }
+      }
+    },
+    {
+      "id": "1e268b615aaddbc5801f35db318f544b041d04c1a8ab1aadcb2843423f1a7000",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB164",
+      "date": "2019-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-164-2019",
+      "act": "yea",
+      "motion": "AB 164 Cervantes Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 164 Cervantes Assembly Third Reading, 2019-05-23: yea (tally 78–0); census gate: near-unanimous.",
+      "subjects": [
+        "gun ban under out-of-state protective orders",
+        "crime of buying or having a gun while under such an order"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-05-16, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-164-2019.amended-2019-05-16.html",
+          "sha256": "de885bdd72bad6eff1319163c880165a501b168ae663bbf91138e931bad3f0d8"
+        }
+      }
+    },
+    {
+      "id": "dc18d447bd98177252c2d58aaf1cbea9834162391fdb9d5a10344b0ee7f30d54",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB3129",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-3129-2018",
+      "act": "yea",
+      "motion": "AB 3129 RUBIO Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 3129 RUBIO Assembly Third Reading, 2018-05-30: yea (tally 45–16); census gate: none.",
+      "subjects": [
+        "gun ban after certain misdemeanor convictions",
+        "changes which misdemeanor convictions trigger the ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-07-02, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-3129-2018.amended-2018-07-02.html",
+          "sha256": "c6ca9cdbf5dc93c665dd3ffd3abbc50fe74f13a84915071b3c7f07b5ea9ad53c"
+        }
+      }
+    },
+    {
+      "id": "6a34e4a4c1168b6cbb98d07e9f7edd035f6b99106008a2d8aae2fda23d237a09",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB3129",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-3129-2018",
+      "act": "yea",
+      "motion": "AB 3129 RUBIO Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 3129 RUBIO Concurrence in Senate Amendments, 2018-08-27: yea (tally 53–19); census gate: none.",
+      "subjects": [
+        "gun ban after certain misdemeanor convictions",
+        "changes which misdemeanor convictions trigger the ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-07-02, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-3129-2018.amended-2018-07-02.html",
+          "sha256": "c6ca9cdbf5dc93c665dd3ffd3abbc50fe74f13a84915071b3c7f07b5ea9ad53c"
+        }
+      }
+    },
+    {
+      "id": "24fdf99e61aa5beaa3d9fa951fc44d53085f6de37f232344b43bbce9e7cb4e81",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1057",
+      "date": "2021-05-13",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1057-2021",
+      "act": "yea",
+      "motion": "AB 1057 Petrie-Norris Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1057 Petrie-Norris Consent Calendar Second Day Regular Session, 2021-05-13: yea (tally 75–0); census gate: near-unanimous.",
+      "subjects": [
+        "firearm definition includes frames, receivers and precursor parts",
+        "gun violence restraining orders cover precursor parts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-08-26, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1057-2021.amended-2021-08-26.html",
+          "sha256": "6c08da5b17da4cec6d770b94bf83ea5b98310f13e404b6ba96a4b999f64f73e6"
+        }
+      }
+    },
+    {
+      "id": "18c7f8923dcfdd841bd53003f510b255ddae8218d89dc4252441b42d4af46a0f",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1057",
+      "date": "2021-09-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1057-2021",
+      "act": "yea",
+      "motion": "AB 1057 Petrie-Norris Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1057 Petrie-Norris Concurrence in Senate Amendments, 2021-09-08: yea (tally 75–0); census gate: near-unanimous.",
+      "subjects": [
+        "firearm definition includes frames, receivers and precursor parts",
+        "gun violence restraining orders cover precursor parts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-08-26, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1057-2021.amended-2021-08-26.html",
+          "sha256": "6c08da5b17da4cec6d770b94bf83ea5b98310f13e404b6ba96a4b999f64f73e6"
+        }
+      }
+    },
+    {
+      "id": "79921f5098934dadcc7eb19086fe8abb1f740ff2343590bb8265553b27656297",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2103",
+      "date": "2018-04-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2103-2018",
+      "act": "yea",
+      "motion": "AB 2103 GLORIA Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2103 GLORIA Assembly Third Reading, 2018-04-30: yea (tally 57–20); census gate: none.",
+      "subjects": [
+        "concealed carry license training course rules",
+        "published live-fire standards",
+        "no upfront payment for training"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-08-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2103-2018.amended-2018-08-17.html",
+          "sha256": "89862ebc65291c108a1178719e1b2ab45a5ff8278673f2b3ae24a0c7b63db212"
+        }
+      }
+    },
+    {
+      "id": "202d1b30a22f45f4035c07c31f363aade2db3d54b3aa8830e1ca5a2e6f90a58a",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2103",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2103-2018",
+      "act": "yea",
+      "motion": "AB 2103 GLORIA Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2103 GLORIA Concurrence in Senate Amendments, 2018-08-27: yea (tally 61–16); census gate: none.",
+      "subjects": [
+        "concealed carry license training course rules",
+        "published live-fire standards",
+        "no upfront payment for training"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-08-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2103-2018.amended-2018-08-17.html",
+          "sha256": "89862ebc65291c108a1178719e1b2ab45a5ff8278673f2b3ae24a0c7b63db212"
+        }
+      }
+    },
+    {
+      "id": "fda1de9b853c0336301beeacfee3e6c89cbbd34cc464224a0cf1b41d6acdfd69",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1223",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-1223-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list (author / coauthor)",
+      "note": "co sponsor of CA-AB-1223-2021 (LegiScan sponsor list (author / coauthor)): AB1223 (2021-2022): Firearms and ammunition: excise tax..",
+      "subjects": [
+        "10% tax on handgun sales, 11% on long guns, parts and ammunition",
+        "money goes to gun-violence prevention programs",
+        "local gun taxes still allowed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-05-28, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1223-2021.amended-2021-05-28.html",
+          "sha256": "7d8a06966efe4844f86c6982570afad2743b8aef12530f0775073efa58f7eb08"
+        }
+      }
+    },
+    {
+      "id": "b2d2cb367c3a111985ed78fa632ec12358a5c63dde7be19404d5b782c5f5e143",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1223",
+      "date": "2021-06-03",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1223-2021",
+      "act": "yea",
+      "motion": "AB 1223 Levine Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1223 Levine Assembly Third Reading, 2021-06-03: yea (tally 46–20); census gate: none.",
+      "subjects": [
+        "10% tax on handgun sales, 11% on long guns, parts and ammunition",
+        "money goes to gun-violence prevention programs",
+        "local gun taxes still allowed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-05-28, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1223-2021.amended-2021-05-28.html",
+          "sha256": "7d8a06966efe4844f86c6982570afad2743b8aef12530f0775073efa58f7eb08"
+        }
+      }
+    },
+    {
+      "id": "c28bf691012bc3ae88bdc0e4bce034217a3445f38927bdbbceb4c4e728ef68c3",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2888",
+      "date": "2018-05-21",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2888-2018",
+      "act": "yea",
+      "motion": "AB 2888 TING Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2888 TING Assembly Third Reading, 2018-05-21: yea (tally 48–25); census gate: none.",
+      "subjects": [
+        "who can request a gun violence restraining order",
+        "removes mental health workers from the list of petitioners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-04-18, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2888-2018.amended-2018-04-18.html",
+          "sha256": "e64637ecb85fb445b15cb543e8721bf8e04fe0bd697245968a929335d3696b01"
+        }
+      }
+    },
+    {
+      "id": "55ea8108a31e08eb69140f7d5a499096e63d27c8a451061c2587c2e98c4d0c07",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB61",
+      "date": "2019-05-06",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-61-2019",
+      "act": "yea",
+      "motion": "AB 61 Ting Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 61 Ting Assembly Third Reading, 2019-05-06: yea (tally 54–17); census gate: none.",
+      "subjects": [
+        "employers, coworkers and school staff can petition for gun violence restraining orders",
+        "gun removal orders: who may file"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-08-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-61-2019.amended-2019-08-30.html",
+          "sha256": "4af390cb0a133047d4d741541c3199ece3d024bc9caf51ffaeabef109f930834"
+        }
+      }
+    },
+    {
+      "id": "2625232a280c52badaea2a27d5b12b0e0306f72f9834fa6d09cf4e8edb5a0e79",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB61",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-61-2019",
+      "act": "yea",
+      "motion": "AB 61 Ting Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 61 Ting Concurrence in Senate Amendments, 2019-09-09: yea (tally 57–18); census gate: none.",
+      "subjects": [
+        "employers, coworkers and school staff can petition for gun violence restraining orders",
+        "gun removal orders: who may file"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-08-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-61-2019.amended-2019-08-30.html",
+          "sha256": "4af390cb0a133047d4d741541c3199ece3d024bc9caf51ffaeabef109f930834"
+        }
+      }
+    },
+    {
+      "id": "9b2618d9eb9cdcebcee19370e130bf9f11ee376404914420b8280459c7cbe69c",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB669",
+      "date": "2021-05-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-669-2021",
+      "act": "yea",
+      "motion": "AB 669 Lackey Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 669 Lackey Assembly Third Reading, 2021-05-27: yea (tally 60–13); census gate: none.",
+      "subjects": [
+        "unsafe-handgun ban exemption for county probation departments",
+        "live-fire qualification every three months"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-05-06, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-669-2021.amended-2021-05-06.html",
+          "sha256": "2ca794247c0646856614d249f8760685d29c67e8e4de3da167acf28ff2e8cf3c"
+        }
+      }
+    },
+    {
+      "id": "6453f0180718fe9811d0cfe5d82b3d95eba0de875b5f8ecf50d549ed94f6a424",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1009",
+      "date": "2019-05-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1009-2019",
+      "act": "yea",
+      "motion": "AB 1009 Gabriel Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1009 Gabriel Consent Calendar Second Day Regular Session, 2019-05-09: yea (tally 76–0); census gate: near-unanimous.",
+      "subjects": [
+        "firearm transfer and import reports go in by mail or the online reporting system",
+        "up to $20 surcharge on mailed reports",
+        "drops the Justice Department fee for processing dealer record of sale"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-08-13, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1009-2019.amended-2019-08-13.html",
+          "sha256": "6341292acd4520e605b651a0cb85294f5fe16998cb63500591f39f5f36b1b798"
+        }
+      }
+    },
+    {
+      "id": "b1e974e8c98f14bff852c5e933eeb3aad41ece3acb0e684206ee3f503cbfc24c",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1009",
+      "date": "2019-08-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1009-2019",
+      "act": "yea",
+      "motion": "AB 1009 Gabriel Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1009 Gabriel Concurrence in Senate Amendments, 2019-08-22: yea (tally 61–3); census gate: near-unanimous.",
+      "subjects": [
+        "firearm transfer and import reports go in by mail or the online reporting system",
+        "up to $20 surcharge on mailed reports",
+        "drops the Justice Department fee for processing dealer record of sale"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-08-13, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1009-2019.amended-2019-08-13.html",
+          "sha256": "6341292acd4520e605b651a0cb85294f5fe16998cb63500591f39f5f36b1b798"
+        }
+      }
+    },
+    {
+      "id": "fc86b4bec9fd7d905ab1711ca0fa7d28fcc72bf66ad2b2ff6fda24e2b0685dc8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB893",
+      "date": "2019-04-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-893-2019",
+      "act": "yea",
+      "motion": "AB 893 Gloria Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 893 Gloria Assembly Third Reading, 2019-04-25: yea (tally 52–22); census gate: none.",
+      "subjects": [
+        "no firearm or ammunition sales at Del Mar Fairgrounds",
+        "ends gun shows at the fairgrounds"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-06, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-893-2019.amended-2019-09-06.html",
+          "sha256": "6d3652588575375c8d912d9f7a8cceb7c2fe0daad082f9897de8a5dca5f134b3"
+        }
+      }
+    },
+    {
+      "id": "bf46ac0dff44e4f76c05d5dd7ad21e323ad6a7446e61a5569c9e2de728bdef10",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB893",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-893-2019",
+      "act": "yea",
+      "motion": "AB 893 Gloria Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 893 Gloria Concurrence in Senate Amendments, 2019-09-11: yea (tally 55–21); census gate: none.",
+      "subjects": [
+        "no firearm or ammunition sales at Del Mar Fairgrounds",
+        "ends gun shows at the fairgrounds"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-06, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-893-2019.amended-2019-09-06.html",
+          "sha256": "6d3652588575375c8d912d9f7a8cceb7c2fe0daad082f9897de8a5dca5f134b3"
+        }
+      }
+    },
+    {
+      "id": "2b1567f13a40494f2584c43b30a28a974690c630fe27e17614bfbbd17cb082a7",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1100",
+      "date": "2018-08-28",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1100-2018",
+      "act": "yea",
+      "motion": "SB 1100 Portantino Senate Third Reading By BONTA",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1100 Portantino Senate Third Reading By BONTA, 2018-08-28: yea (tally 47–30); census gate: none.",
+      "subjects": [
+        "minimum age 21 to buy any firearm from a dealer",
+        "age 21 for homemade firearm serial numbers",
+        "ban on assembling unsafe handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-08-23, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1100-2018.amended-2018-08-23.html",
+          "sha256": "eed9edd047033b912768d1e7c4c50b95a582a3e044283595601c223747835eca"
+        }
+      }
+    },
+    {
+      "id": "036232d5602489df5c42198249885d6813f5b27f6b723ee218b370581562b848",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB2617",
+      "date": "2020-06-10",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2617-2020",
+      "act": "yea",
+      "motion": "AB 2617 Gabriel Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 2617 Gabriel Assembly Third Reading, 2020-06-10: yea (tally 76–0); census gate: near-unanimous.",
+      "subjects": [
+        "penalty for owning guns while under a gun violence restraining order",
+        "out-of-state orders count only if based on clear and convincing evidence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2020-07-28, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2617-2020.amended-2020-07-28.html",
+          "sha256": "7a754f46851436c402faa1288a9b874a7da8f3c7554e37e0e83a67480e1b34c3"
+        }
+      }
+    },
+    {
+      "id": "8267e3daa455280a22c576c34780c825e783f80ad8eeaaf10e68bc8861b390c9",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB2617",
+      "date": "2020-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2617-2020",
+      "act": "yea",
+      "motion": "AB 2617 Gabriel Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 2617 Gabriel Concurrence in Senate Amendments, 2020-08-30: yea (tally 73–0); census gate: near-unanimous.",
+      "subjects": [
+        "penalty for owning guns while under a gun violence restraining order",
+        "out-of-state orders count only if based on clear and convincing evidence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2020-07-28, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2617-2020.amended-2020-07-28.html",
+          "sha256": "7a754f46851436c402faa1288a9b874a7da8f3c7554e37e0e83a67480e1b34c3"
+        }
+      }
+    },
+    {
+      "id": "bf22ea76e786e3910756b5ff39d92c4f1da926df60363aba2592182c89340a33",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB340",
+      "date": "2019-05-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-340-2019",
+      "act": "yea",
+      "motion": "AB 340 Irwin Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 340 Irwin Assembly Third Reading, 2019-05-23: yea (tally 66–1); census gate: near-unanimous.",
+      "subjects": [
+        "gun-violence pilot program reporting",
+        "armed prohibited persons enforcement results"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-05, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-340-2019.amended-2019-09-05.html",
+          "sha256": "a2d66650468e86fa7a486376a0aa061035f66d93b3d4b13b425e8293d911aeab"
+        }
+      }
+    },
+    {
+      "id": "62952beb35ad832826c6ec627e0acc42edba521def602467b77e30576667862a",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB340",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-340-2019",
+      "act": "yea",
+      "motion": "AB 340 Irwin Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 340 Irwin Concurrence in Senate Amendments, 2019-09-10: yea (tally 74–0); census gate: near-unanimous.",
+      "subjects": [
+        "gun-violence pilot program reporting",
+        "armed prohibited persons enforcement results"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-05, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-340-2019.amended-2019-09-05.html",
+          "sha256": "a2d66650468e86fa7a486376a0aa061035f66d93b3d4b13b425e8293d911aeab"
+        }
+      }
+    },
+    {
+      "id": "cb04e9f5cff96a4a47da88fed204224c66d1af357b1a0808fbe8192875155b3e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1191",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1191-2021",
+      "act": "yea",
+      "motion": "AB 1191 McCarty Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1191 McCarty Assembly Third Reading, 2021-06-02: yea (tally 69–0); census gate: near-unanimous.",
+      "subjects": [
+        "annual state report on recovered crime guns by dealer, manufacturer and place",
+        "analysis of firearm tracing data"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-08-26, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1191-2021.amended-2021-08-26.html",
+          "sha256": "9149fb06c40708b6c8fa9575187f7304e1bae7127c600888551c2d5947301815"
+        }
+      }
+    },
+    {
+      "id": "fcdcdc451004404639c674c1251c5438ee56c07d65f1fcd32f4b30d984e0ba86",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1191",
+      "date": "2021-09-07",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1191-2021",
+      "act": "yea",
+      "motion": "AB 1191 McCarty Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1191 McCarty Concurrence in Senate Amendments, 2021-09-07: yea (tally 65–0); census gate: near-unanimous.",
+      "subjects": [
+        "annual state report on recovered crime guns by dealer, manufacturer and place",
+        "analysis of firearm tracing data"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-08-26, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1191-2021.amended-2021-08-26.html",
+          "sha256": "9149fb06c40708b6c8fa9575187f7304e1bae7127c600888551c2d5947301815"
+        }
+      }
+    },
+    {
+      "id": "7deabde957d6090ac3812e8e361ac28947139da7c94cb4e55d5a247d5e0d2624",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2551",
+      "date": "2022-05-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2551-2022",
+      "act": "yea",
+      "motion": "AB 2551 McCarty Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 2551 McCarty Assembly Third Reading, 2022-05-09: yea (tally 63–0); census gate: near-unanimous.",
+      "subjects": [
+        "notify local police when a prohibited person tries to buy a gun",
+        "notify police of prohibited ammunition purchase attempts",
+        "notify county mental health of attempts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-22, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2551-2022.amended-2022-06-22.html",
+          "sha256": "33affffb85de1c011aa80c88c8ec57a33cccf8f73a8c53dbd8c6eb74ae34cdcd"
+        }
+      }
+    },
+    {
+      "id": "0361fd3cc55a2e0ccc0efcb0addc6bce36924d32b10619dc94de86b052ea07fb",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2551",
+      "date": "2022-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2551-2022",
+      "act": "yea",
+      "motion": "AB 2551 McCarty Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 2551 McCarty Concurrence in Senate Amendments, 2022-06-30: yea (tally 78–0); census gate: near-unanimous.",
+      "subjects": [
+        "notify local police when a prohibited person tries to buy a gun",
+        "notify police of prohibited ammunition purchase attempts",
+        "notify county mental health of attempts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-22, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2551-2022.amended-2022-06-22.html",
+          "sha256": "33affffb85de1c011aa80c88c8ec57a33cccf8f73a8c53dbd8c6eb74ae34cdcd"
+        }
+      }
+    },
+    {
+      "id": "93e612004965e7fab6aac8e9b85c3effeb98730cb8c1542c2e1de800915b36cb",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB736",
+      "date": "2017-06-01",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-736-2017",
+      "act": "yea",
+      "motion": "AB 736 GIPSON Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 736 GIPSON Assembly Third Reading, 2017-06-01: yea (tally 49–29); census gate: none.",
+      "subjects": [
+        "civil fines of $500 to $5,000 for firearms dealer violations"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2017-03-27, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-736-2017.amended-2017-03-27.html",
+          "sha256": "0c6fd8a3c555a4b9bfe36a8076e9c351161794e73019a767592a43ad4a314207"
+        }
+      }
+    },
+    {
+      "id": "f266512fa94c9194d5e7e103a6e5ad88ef57978042eacb1f44eee709ada46994",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB376",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-376-2019",
+      "act": "yea",
+      "motion": "SB 376 Portantino Senate Third Reading By Bauer-Kahan",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 376 Portantino Senate Third Reading By Bauer-Kahan, 2019-09-10: yea (tally 57–19); census gate: none.",
+      "subjects": [
+        "dealer-licence threshold: fewer than six firearm transactions and 50 firearms a year",
+        "charity auction and raffle firearms must go through a licensed dealer",
+        "manufacturer licence needed at 50 firearms a year",
+        "exemptions for gun buyback and storage transfers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-06, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-376-2019.amended-2019-09-06.html",
+          "sha256": "c8ade460678de43d0b4a751f737a38a779df6a52eb00ff48d37ea862e2920e65"
+        }
+      }
+    },
+    {
+      "id": "a8752cb61304bb678d1838a8b7818e0a3ee5b302a15859c09176c0d6ed1c1902",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2526",
+      "date": "2018-05-03",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2526-2018",
+      "act": "yea",
+      "motion": "AB 2526 RUBIO Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 2526 RUBIO Consent Calendar Second Day Regular Session, 2018-05-03: yea (tally 71–0); census gate: near-unanimous.",
+      "subjects": [
+        "officers may request emergency gun-removal orders orally",
+        "written petition only when time permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Enrolled 2018-08-16, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2526-2018.enrolled-2018-08-16.html",
+          "sha256": "d068417e04432b647f58717a0c80fe6449146fcfa19d2fb54679efea55509e69"
+        }
+      }
+    },
+    {
+      "id": "7775777e7f33a73396eeea9cd85fb6846df228391b53eab3ed6e4055c4ce0dfb",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB1177",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1177-2018",
+      "act": "yea",
+      "motion": "SB 1177 Portantino Senate Third Reading By SANTIAGO",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1177 Portantino Senate Third Reading By SANTIAGO, 2018-08-27: yea (tally 47–30); census gate: none.",
+      "subjects": [
+        "one firearm purchase per 30 days instead of one handgun",
+        "exemptions for hunting licensees and nonprofit auctions",
+        "dealer warning sign updated"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-06-14, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1177-2018.amended-2018-06-14.html",
+          "sha256": "da25bc02825e96ccf19b65c772d9378e6497111b9e0b9a3cb975a298fc7c5a09"
+        }
+      }
+    },
+    {
+      "id": "2fe2de3104383616bf48e5a4ffaf5605dbf068c880e4aa5029bc021685146cd4",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB2061",
+      "date": "2020-06-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2061-2020",
+      "act": "yea",
+      "motion": "AB 2061 Limón Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 2061 Limón Assembly Third Reading, 2020-06-08: yea (tally 60–3); census gate: near-unanimous.",
+      "subjects": [
+        "state inspections of gun show dealers and ammunition vendors"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2020-05-04, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2061-2020.amended-2020-05-04.html",
+          "sha256": "ff3a8449b35b707116b8e6a564762629913d0ba4ce6d331805021958d5c4d541"
+        }
+      }
+    },
+    {
+      "id": "17fcd09370213a23ac6935e410718927604fe2b6b889163d3b541263d7002f20",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1769",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1769-2022",
+      "act": "yea",
+      "motion": "AB 1769 Bennett Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1769 Bennett Assembly Third Reading, 2022-05-25: yea (tally 53–19); census gate: none.",
+      "subjects": [
+        "no gun or ammunition sales at Ventura County fairgrounds"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Introduced 2022-02-02, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1769-2022.introduced-2022-02-02.html",
+          "sha256": "7f77c035990d96653097ea22ab9b4c6212e0b258ef0ef34a42c32c783aee67fd"
+        }
+      }
+    },
+    {
+      "id": "f55dcc3fd798a3b13db0c67ea2f0e8b48b1597b2cc4bafe72746c9051c495bd4",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2016",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list (author / coauthor)",
+      "note": "co sponsor of CA-AB-1135-2016 (LegiScan sponsor list (author / coauthor)): AB 1135 (Levine) (2015-16) — Bullet-button / easily changeable magazine rule for military-style assault weapons (class ban expansion).",
+      "subjects": [
+        "broader assault weapon definition (no fixed magazine)",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-10-29T23:15:37.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "06a0401ff36aed8e94d40e717996dd643754c37c6f31540ea475b8578f49be9a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2015-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "yea",
+      "motion": "AB 1135 AGRI. Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1135 AGRI. Consent Calendar Second Day Regular Session, 2015-05-22: yea (tally 74–0); census gate: near-unanimous.",
+      "subjects": [
+        "broader assault weapon definition (no fixed magazine)",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-10-29T23:15:37.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "321f025b11a4056c27d2caf131553d23d08b5f223480ab07effbeddae88578db",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "yea",
+      "motion": "AB 1135 LEVINE Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1135 LEVINE Concurrence in Senate Amendments, 2016-06-30: yea (tally 46–30); census gate: none.",
+      "subjects": [
+        "broader assault weapon definition (no fixed magazine)",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-10-29T23:15:37.091Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0e5cfd586555e7b9f429593443c016a75a31e2d0f7baff891b3ccf8484b0b423",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB452",
+      "date": "2022-01-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-452-2022",
+      "act": "yea",
+      "motion": "AB 452 Friedman Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 452 Friedman Assembly Third Reading, 2022-01-27: yea (tally 66–1); census gate: near-unanimous.",
+      "subjects": [
+        "yearly school notice to parents on firearm storage laws",
+        "state model notice language"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-27, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-452-2022.amended-2022-06-27.html",
+          "sha256": "ffb304a9a7c0d50439c527bd4de07976d7d3060d88e4899a5d82ef2726ac119a"
+        }
+      }
+    },
+    {
+      "id": "18d26d11da049268a20563bbc25f5ab49e6c85c7cac7da378f3139cc10364d5a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB452",
+      "date": "2022-08-11",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-452-2022",
+      "act": "yea",
+      "motion": "AB 452 Friedman Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 452 Friedman Concurrence in Senate Amendments, 2022-08-11: yea (tally 73–0); census gate: near-unanimous.",
+      "subjects": [
+        "yearly school notice to parents on firearm storage laws",
+        "state model notice language"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-27, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-452-2022.amended-2022-06-27.html",
+          "sha256": "ffb304a9a7c0d50439c527bd4de07976d7d3060d88e4899a5d82ef2726ac119a"
+        }
+      }
+    },
+    {
+      "id": "c600ea7116d6afd2bd6e8e9f1690aeeb73837b68aee9a4569a8ee34f7d294ee2",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB7",
+      "date": "2017-04-20",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-7-2017",
+      "act": "yea",
+      "motion": "AB 7 GIPSON Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 7 GIPSON Assembly Third Reading, 2017-04-20: yea (tally 44–29); census gate: none.",
+      "subjects": [
+        "crime of carrying unloaded long guns in public",
+        "penalties for open carry of firearms that are not handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2017-09-07, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-7-2017.amended-2017-09-07.html",
+          "sha256": "d52c293c231ed1f353418df603ab80bbd7df87b15f735412ca6517658cede153"
+        }
+      }
+    },
+    {
+      "id": "2453b105a882e04b1a14901e6c5c76eac2c2bedbdb471d54e28b57eaeb01b98f",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB7",
+      "date": "2017-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-7-2017",
+      "act": "yea",
+      "motion": "AB 7 Gipson Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 7 Gipson Concurrence in Senate Amendments, 2017-09-13: yea (tally 43–32); census gate: none.",
+      "subjects": [
+        "crime of carrying unloaded long guns in public",
+        "penalties for open carry of firearms that are not handguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2017-09-07, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-7-2017.amended-2017-09-07.html",
+          "sha256": "d52c293c231ed1f353418df603ab80bbd7df87b15f735412ca6517658cede153"
+        }
+      }
+    },
+    {
+      "id": "1385f3b4bf75ba211d0029288842e80770cd554e063948c144fe7af9dc00c95a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2156",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2156-2022",
+      "act": "yea",
+      "motion": "AB 2156 Wicks Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2156 Wicks Assembly Third Reading, 2022-05-25: yea (tally 54–16); census gate: none.",
+      "subjects": [
+        "state license needed to manufacture more than three firearms a year",
+        "state license needed to 3D-print firearms or precursor parts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-03-23, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2156-2022.amended-2022-03-23.html",
+          "sha256": "6409a87d52e41b44613dd53ae166fc52ed1b952917efae9589e7e886e7ac92b5"
+        }
+      }
+    },
+    {
+      "id": "ccd33f679bf2dce67530ef34346aae86c0e90751115bf74d9673fa6819a4e28b",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB1327",
+      "date": "2022-06-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1327-2022",
+      "act": "yea",
+      "motion": "SB 1327 Hertzberg Senate Third Reading By TING",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "CA Assembly, SB 1327 Hertzberg Senate Third Reading By TING, 2022-06-27: yea (tally 52–21); census gate: multi-subject.",
+      "subjects": [
+        "private lawsuits, $10,000 minimum damages, over assault weapons, .50 rifles and unserialized guns",
+        "dealers barred from selling any firearm to under-21s, with exceptions",
+        "loser pays when suing to block a gun law",
+        "cities may regulate guns more strictly unless state law says otherwise"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-23, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1327-2022.amended-2022-06-23.html",
+          "sha256": "d67273b574de5103669ecb6bc6bff8057c717c760d94781a2678778c8f7080b6"
+        }
+      }
+    },
+    {
+      "id": "d1f57cbafab4279999b06ad6b2e56bc2abc15c3abfa2fbb2a1acbe27983231d0",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB18",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-18-2018",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list (author / coauthor)",
+      "note": "prime sponsor of CA-AB-18-2018 (LegiScan sponsor list (author / coauthor)): AB18 (2019-2020): Firearms and ammunition: excise tax..",
+      "subjects": [
+        "$25 excise tax on each new firearm sold by a retailer",
+        "excise tax on ammunition sales (rate left blank)",
+        "tax revenue funds gun-violence intervention grants"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-08-26, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-18-2018.amended-2019-08-26.html",
+          "sha256": "06c3dd247bea865771b85db4ff503ce1b249b9fb2f6ee0ac859e902372af86db"
+        }
+      }
+    },
+    {
+      "id": "ec8c83f9a0dfc38c028822502edbf6b613336e5005541bf20af005e7f2754933",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1621",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1621-2022",
+      "act": "yea",
+      "motion": "AB 1621 Gipson Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1621 Gipson Assembly Third Reading, 2022-05-25: yea (tally 63–0); census gate: near-unanimous.",
+      "subjects": [
+        "serial numbers required on all firearms and frame/receiver parts from 2024",
+        "sale of unserialized precursor parts banned",
+        "CNC gun-making machines limited to licensed makers",
+        "30-day one-purchase limit covers parts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-22, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1621-2022.amended-2022-06-22.html",
+          "sha256": "2f31360cfe01198d023e8a593c7d48d0e796677952efa9240e63664463788ac2"
+        }
+      }
+    },
+    {
+      "id": "90fe4ec3dbb917d2c09a0ad41d8bc24abbe4ccb96ef6d5105282158aef52eb80",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1621",
+      "date": "2022-06-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1621-2022",
+      "act": "yea",
+      "motion": "AB 1621 Gipson Concurrence - Urgency Added",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1621 Gipson Concurrence - Urgency Added, 2022-06-29: yea (tally 62–14); census gate: none.",
+      "subjects": [
+        "serial numbers required on all firearms and frame/receiver parts from 2024",
+        "sale of unserialized precursor parts banned",
+        "CNC gun-making machines limited to licensed makers",
+        "30-day one-purchase limit covers parts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-22, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1621-2022.amended-2022-06-22.html",
+          "sha256": "2f31360cfe01198d023e8a593c7d48d0e796677952efa9240e63664463788ac2"
+        }
+      }
+    },
+    {
+      "id": "98eda2ffde39e8fba97212b9ce2459f52de06f6bf35f6405dd96e9ec417f7b71",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2552",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2552-2022",
+      "act": "yea",
+      "motion": "AB 2552 McCarty Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2552 McCarty Assembly Third Reading, 2022-05-25: yea (tally 57–14); census gate: none.",
+      "subjects": [
+        "gun show inspections of at least half of shows each year",
+        "firearm precursor parts covered by gun show sale rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-27, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2552-2022.amended-2022-06-27.html",
+          "sha256": "e3fe803f443262d82f47de6ff1abbdd2d018a8f60eca3c327c3133c9920cb3ba"
+        }
+      }
+    },
+    {
+      "id": "3ceaaf612d119c91f900d9925a9f24343a0e569c5f2bc0b46aaad8eb31a2a0bc",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2552",
+      "date": "2022-08-23",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2552-2022",
+      "act": "yea",
+      "motion": "AB 2552 McCarty Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2552 McCarty Concurrence in Senate Amendments, 2022-08-23: yea (tally 58–13); census gate: none.",
+      "subjects": [
+        "gun show inspections of at least half of shows each year",
+        "firearm precursor parts covered by gun show sale rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-06-27, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2552-2022.amended-2022-06-27.html",
+          "sha256": "e3fe803f443262d82f47de6ff1abbdd2d018a8f60eca3c327c3133c9920cb3ba"
+        }
+      }
+    },
+    {
+      "id": "8c18a325f561f7826bc9bc9c0d549ac5b97195b1e893466e2ca324926477249a",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB339",
+      "date": "2019-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-339-2019",
+      "act": "yea",
+      "motion": "AB 339 Irwin Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 339 Irwin Assembly Third Reading, 2019-05-22: yea (tally 68–1); census gate: near-unanimous.",
+      "subjects": [
+        "police policies on gun violence restraining orders",
+        "seizure and removal of firearms under restraining orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-08-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-339-2019.amended-2019-08-30.html",
+          "sha256": "281e69ed884685f2d4a5dc8d473f2efc78b99d51d56acb864b000499b64cf576"
+        }
+      }
+    },
+    {
+      "id": "4a36416e5466de1bd841b1550cd168bda4daeb6c022b1269b6880c316e65007a",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB339",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-339-2019",
+      "act": "yea",
+      "motion": "AB 339 Irwin Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 339 Irwin Concurrence in Senate Amendments, 2019-09-10: yea (tally 72–0); census gate: near-unanimous.",
+      "subjects": [
+        "police policies on gun violence restraining orders",
+        "seizure and removal of firearms under restraining orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-08-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-339-2019.amended-2019-08-30.html",
+          "sha256": "281e69ed884685f2d4a5dc8d473f2efc78b99d51d56acb864b000499b64cf576"
+        }
+      }
+    },
+    {
+      "id": "567204dd647d1df5c209d7c83ad5a19d12b2209bb6ed4be8a16b40e0f535e48b",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180SB221",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-221-2018",
+      "act": "yea",
+      "motion": "SB 221 Wiener Senate Third Reading By TING",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 221 Wiener Senate Third Reading By TING, 2018-08-27: yea (tally 44–31); census gate: none.",
+      "subjects": [
+        "no gun or ammunition sales at the Cow Palace"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-05-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-221-2018.amended-2018-05-17.html",
+          "sha256": "4903ee19a4a02dd0cbee09c0ab6580cebc128d844bf8c864f88852b01b6b08f0"
+        }
+      }
+    },
+    {
+      "id": "44477826289c30f9ff6519276206957678e6907fa978b0e7687306b431e67741",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB320",
+      "date": "2021-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-320-2021",
+      "act": "yea",
+      "motion": "SB 320 Eggman Senate Third Reading By Blanca Rubio",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, SB 320 Eggman Senate Third Reading By Blanca Rubio, 2021-09-09: yea (tally 79–0); census gate: near-unanimous.",
+      "subjects": [
+        "firearm and ammunition relinquishment under domestic violence protective orders",
+        "courts must check and record compliance",
+        "relinquished guns entered in the state firearms database"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-08-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-320-2021.amended-2021-08-30.html",
+          "sha256": "e9233ccd66c2f43cec31bdacb420cbda608484d54015ad746f3e55114f2edfd2"
+        }
+      }
+    },
+    {
+      "id": "7b38b68795adadc8788b3e46833e07429b9de5e62e2b816ae8ebb4b72f8970bf",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB2847",
+      "date": "2020-06-11",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2847-2020",
+      "act": "yea",
+      "motion": "AB 2847 Chiu Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2847 Chiu Assembly Third Reading, 2020-06-11: yea (tally 52–20); census gate: none.",
+      "subjects": [
+        "new pistols need chamber load indicator and magazine disconnect",
+        "microstamping required on new semiautomatic pistols",
+        "roster removal of 3 older pistols per new one added"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2020-07-02, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2847-2020.amended-2020-07-02.html",
+          "sha256": "35cc3d98f7199c2cd2c3d167bbc3cbe321a236451f3142625456e29d092db405"
+        }
+      }
+    },
+    {
+      "id": "7643c4d2ac05f0a0e22f6572793c699e693b3499aeb550b9425ccc1066ad4161",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB2847",
+      "date": "2020-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2847-2020",
+      "act": "yea",
+      "motion": "AB 2847 Chiu Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2847 Chiu Concurrence in Senate Amendments, 2020-08-30: yea (tally 52–19); census gate: none.",
+      "subjects": [
+        "new pistols need chamber load indicator and magazine disconnect",
+        "microstamping required on new semiautomatic pistols",
+        "roster removal of 3 older pistols per new one added"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2020-07-02, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2847-2020.amended-2020-07-02.html",
+          "sha256": "35cc3d98f7199c2cd2c3d167bbc3cbe321a236451f3142625456e29d092db405"
+        }
+      }
+    },
+    {
+      "id": "7c4144e154109a279a3ee215b7ee537e91902e727d4b985a8154206d2044d35d",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB914",
+      "date": "2020-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-914-2020",
+      "act": "yea",
+      "motion": "SB 914 Portantino Senate Third Reading By Gabriel",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 914 Portantino Senate Third Reading By Gabriel, 2020-08-30: yea (tally 53–19); census gate: none.",
+      "subjects": [
+        "Department of Justice checks hunting licenses for under-21 firearm buyers",
+        "minors may be loaned firearms for lawful sport",
+        "firearm precursor part approval start date moved to July 1, 2022"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2020-08-25, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-914-2020.amended-2020-08-25.html",
+          "sha256": "9b758480d31f0f4bf36d1a62fe0d93f2eaa63ad623ae1b13bec20c54e2785ddf"
+        }
+      }
+    },
+    {
+      "id": "c45c87783412cec462c4fd448cb1566caf439f3286d680c6732450befd662e7e",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB538",
+      "date": "2021-09-08",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-538-2021",
+      "act": "yea",
+      "motion": "SB 538 Rubio Senate Third Reading By Blanca Rubio",
+      "gate_by_topic": {
+        "gun-policy": "multi-subject"
+      },
+      "note": "CA Assembly, SB 538 Rubio Senate Third Reading By Blanca Rubio, 2021-09-08: yea (tally 78–0); census gate: multi-subject.",
+      "subjects": [
+        "gun violence restraining order petitions can be e-filed by July 2023",
+        "remote appearance at gun violence restraining order hearings",
+        "no fees for these filings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2021-05-25, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-538-2021.amended-2021-05-25.html",
+          "sha256": "d40c4b18f99df57ccca1805a79e841f147a2b96f1065e63807358f921929b2cf"
+        }
+      }
+    },
+    {
+      "id": "0b72a060b044b7ab3efb7930ba8a6ce9012d877366dd629c5c7626065b80eaa8",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB521",
+      "date": "2019-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-521-2019",
+      "act": "yea",
+      "motion": "AB 521 Berman Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 521 Berman Assembly Third Reading, 2019-05-22: yea (tally 64–3); census gate: near-unanimous.",
+      "subjects": [
+        "firearm-injury prevention training for health care providers",
+        "annual report on the program"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-05-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-521-2019.amended-2019-05-30.html",
+          "sha256": "ede3ff1a5affd40a5f32c9be276616f91032830ec123e016bb781f6fad0280e2"
+        }
+      }
+    },
+    {
+      "id": "8b370ef17b0c643235ea111a9c36d2294ecca65542c5fa3bb8f4d0c0a5cf2fb1",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB521",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-521-2019",
+      "act": "yea",
+      "motion": "AB 521 Berman Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 521 Berman Concurrence in Senate Amendments, 2019-09-10: yea (tally 71–2); census gate: near-unanimous.",
+      "subjects": [
+        "firearm-injury prevention training for health care providers",
+        "annual report on the program"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-05-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-521-2019.amended-2019-05-30.html",
+          "sha256": "ede3ff1a5affd40a5f32c9be276616f91032830ec123e016bb781f6fad0280e2"
+        }
+      }
+    },
+    {
+      "id": "ea63b8171690ca8aab44297c4426ff686bafe193a9c1833bce072a4c5541e000",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1235&sess=1516&house=S",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1235-2016",
+      "act": "yea",
+      "motion": "SB 1235 De Leon Senate Third Reading By MCCARTY",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 1235 De Leon Senate Third Reading By MCCARTY, 2016-06-30: yea (tally 46–30); census gate: none.",
+      "subjects": [
+        "licensed ammunition vendors only",
+        "Justice Department approval for each ammunition purchase from July 2019",
+        "ammunition sales in person or through a vendor"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Enrolled 2016-06-30, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-1235-2016.enrolled-2016-06-30.html",
+          "sha256": "23a837706bdbdd8cd5ac3f2b29b7d483b650e8f92d36e9eaa7a7d87daa2d1124"
+        }
+      }
+    },
+    {
+      "id": "ff1cf6162a3609f05ab228fc9136864ae947bd6afcef2b5bfdad627619f14ecf",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB12",
+      "date": "2019-04-08",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-12-2019",
+      "act": "yea",
+      "motion": "AB 12 Irwin Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 12 Irwin Assembly Third Reading, 2019-04-08: yea (tally 53–13); census gate: none.",
+      "subjects": [
+        "restraining order that removes guns lasts one to five years",
+        "law enforcement agency may petition and renew",
+        "one hearing request per year to end the order"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-05, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-12-2019.amended-2019-09-05.html",
+          "sha256": "ad1f346053403fc6104ff6f90f323b11534002c5d5c69ba20a91d7a7250ed2a5"
+        }
+      }
+    },
+    {
+      "id": "cc641c4dea2fb2dcb9b8ec5c695b5bea91f8ba739b4d92b5752618b677b72a5b",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB12",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-12-2019",
+      "act": "yea",
+      "motion": "AB 12 Irwin Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 12 Irwin Concurrence in Senate Amendments, 2019-09-10: yea (tally 59–15); census gate: none.",
+      "subjects": [
+        "restraining order that removes guns lasts one to five years",
+        "law enforcement agency may petition and renew",
+        "one hearing request per year to end the order"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-09-05, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-12-2019.amended-2019-09-05.html",
+          "sha256": "ad1f346053403fc6104ff6f90f323b11534002c5d5c69ba20a91d7a7250ed2a5"
+        }
+      }
+    },
+    {
+      "id": "bcea363e9fd62c30fdba901bd20442da8d12fba1c82d69879db6376d6fc4c4f6",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_707&sess=1516&house=S",
+      "date": "2015-09-01",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-707-2015",
+      "act": "yea",
+      "motion": "SB 707 Wolk Senate Third Reading By DODD",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, SB 707 Wolk Senate Third Reading By DODD, 2015-09-01: yea (tally 54–24); census gate: none.",
+      "subjects": [
+        "license holders may carry within 1,000 feet of a school but not on grounds",
+        "no carry on college campuses by license holders",
+        "ammunition on school grounds only in locked container in vehicle"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2015-08-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-SB-707-2015.amended-2015-08-17.html",
+          "sha256": "aca3751d78ea2b45091f6d97f0e09c84205c5aa5a8f7b5f218189690492c42ea"
+        }
+      }
+    },
+    {
+      "id": "1b6b8058ea4068d28f14467fb17bb86a43690d60eaf3ee1d0cf6e56292a3bf66",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1968",
+      "date": "2018-05-29",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1968-2018",
+      "act": "yea",
+      "motion": "AB 1968 LOW Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1968 LOW Assembly Third Reading, 2018-05-29: yea (tally 64–1); census gate: near-unanimous.",
+      "subjects": [
+        "lifetime gun ban after repeat 72-hour mental-health holds",
+        "court hearing to restore gun rights, petition again after five years"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-08-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1968-2018.amended-2018-08-17.html",
+          "sha256": "50ce00083d55a682c17a3326ff9c894fa82b9fea5c2ad649ad2b00bbd260a437"
+        }
+      }
+    },
+    {
+      "id": "60ed21d2cd75033ff2f0b58cf79c8ef993526bcacea18629d5c8992571b0108d",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1968",
+      "date": "2018-08-27",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1968-2018",
+      "act": "yea",
+      "motion": "AB 1968 LOW Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1968 LOW Concurrence in Senate Amendments, 2018-08-27: yea (tally 68–0); census gate: near-unanimous.",
+      "subjects": [
+        "lifetime gun ban after repeat 72-hour mental-health holds",
+        "court hearing to restore gun rights, petition again after five years"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-08-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1968-2018.amended-2018-08-17.html",
+          "sha256": "50ce00083d55a682c17a3326ff9c894fa82b9fea5c2ad649ad2b00bbd260a437"
+        }
+      }
+    },
+    {
+      "id": "d031b80d2e43f630c32a0ff7a0a2678dfb6c031f70e7aae9afb3cf1a40ad2685",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB1927",
+      "date": "2018-05-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1927-2018",
+      "act": "yea",
+      "motion": "AB 1927 BONTA Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1927 BONTA Assembly Third Reading, 2018-05-30: yea (tally 66–0); census gate: near-unanimous.",
+      "subjects": [
+        "state study of a voluntary list to block your own gun purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-05-25, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1927-2018.amended-2018-05-25.html",
+          "sha256": "48abcac523a90f8d584d80724beda70ed0015b75ef26ae93ec9c0439bfb2f80b"
+        }
+      }
+    },
+    {
+      "id": "f049c7d36ca8dff89cadd25331fc5872aea67d97953c52125bfe67f47f951e76",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB879",
+      "date": "2019-05-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-879-2019",
+      "act": "yea",
+      "motion": "AB 879 Gipson Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 879 Gipson Assembly Third Reading, 2019-05-28: yea (tally 45–21); census gate: none.",
+      "subjects": [
+        "licensed vendors and background checks for firearm precursor parts",
+        "minimum age 21 to buy firearm precursor parts",
+        "prohibited persons barred from possessing precursor parts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-06-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-879-2019.amended-2019-06-17.html",
+          "sha256": "e76b9b7806f208698f469417a29c3170ed48a63fc75bb1f30664e059fe6cbf82"
+        }
+      }
+    },
+    {
+      "id": "b86c779a4ce1b835ce083f4737a845e571ba1faa3760252f1ba6a158e9a4dfbd",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB879",
+      "date": "2019-09-09",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-879-2019",
+      "act": "yea",
+      "motion": "AB 879 Gipson Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 879 Gipson Concurrence in Senate Amendments, 2019-09-09: yea (tally 52–21); census gate: none.",
+      "subjects": [
+        "licensed vendors and background checks for firearm precursor parts",
+        "minimum age 21 to buy firearm precursor parts",
+        "prohibited persons barred from possessing precursor parts"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-06-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-879-2019.amended-2019-06-17.html",
+          "sha256": "e76b9b7806f208698f469417a29c3170ed48a63fc75bb1f30664e059fe6cbf82"
+        }
+      }
+    },
+    {
+      "id": "15b3017370dd42adce62c16d78ff9193f89ecc66708a06e7dc115857877685e0",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1511&sess=1516&house=A",
+      "date": "2015-04-16",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1511-2016",
+      "act": "yea",
+      "motion": "AB 1511 INS. Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1511 INS. Consent Calendar Second Day Regular Session, 2015-04-16: yea (tally 79–0); census gate: near-unanimous.",
+      "subjects": [
+        "loans of firearms exempt from dealer transfer only between close family",
+        "loaned handgun must be registered to the lender"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-05-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1511-2016.amended-2016-05-17.html",
+          "sha256": "19fc5b467e3fba393f88376f186243627841db3e15417284948f762eda4256c4"
+        }
+      }
+    },
+    {
+      "id": "6770472b5e969329d8bdb7c71cd23432d5d562a1d51818d574d8438ea2703793",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=ab_1511&sess=1516&house=A",
+      "date": "2016-06-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1511-2016",
+      "act": "yea",
+      "motion": "AB 1511 SANTIAGO Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1511 SANTIAGO Concurrence in Senate Amendments, 2016-06-30: yea (tally 43–31); census gate: none.",
+      "subjects": [
+        "loans of firearms exempt from dealer transfer only between close family",
+        "loaned handgun must be registered to the lender"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2016-05-17, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1511-2016.amended-2016-05-17.html",
+          "sha256": "19fc5b467e3fba393f88376f186243627841db3e15417284948f762eda4256c4"
+        }
+      }
+    },
+    {
+      "id": "a61e210f9a6b51c99d1f608c3bbe0b31ef55e8961de539513abf0e4095f07bab",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1669",
+      "date": "2019-05-28",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1669-2019",
+      "act": "yea",
+      "motion": "AB 1669 Bonta Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1669 Bonta Assembly Third Reading, 2019-05-28: yea (tally 49–22); census gate: none.",
+      "subjects": [
+        "gun show and event rules extended to ammunition",
+        "ID required to possess a gun or ammunition at a gun show",
+        "per-purchase firearm fees changed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-06-20, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1669-2019.amended-2019-06-20.html",
+          "sha256": "d21286242f1d1e374ba06ea021b567b72173af37ae707a853c30fe1cf0a663b1"
+        }
+      }
+    },
+    {
+      "id": "08be15851237c5ccee9539582fbd5fa086903858709f27506467adbeee29fbc6",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1669",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1669-2019",
+      "act": "yea",
+      "motion": "AB 1669 Bonta Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1669 Bonta Concurrence in Senate Amendments, 2019-09-10: yea (tally 49–23); census gate: none.",
+      "subjects": [
+        "gun show and event rules extended to ammunition",
+        "ID required to possess a gun or ammunition at a gun show",
+        "per-purchase firearm fees changed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2019-06-20, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1669-2019.amended-2019-06-20.html",
+          "sha256": "d21286242f1d1e374ba06ea021b567b72173af37ae707a853c30fe1cf0a663b1"
+        }
+      }
+    },
+    {
+      "id": "b8d7681f27c49621815f39c6d62f18af424e9143e6167e8334f961135b225a55",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201720180AB2382",
+      "date": "2018-05-31",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2382-2018",
+      "act": "yea",
+      "motion": "AB 2382 GIPSON Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2382 GIPSON Assembly Third Reading, 2018-05-31: yea (tally 45–29); census gate: none.",
+      "subjects": [
+        "firearm precursor parts sold only through licensed vendors",
+        "no sales of precursor parts to under 21",
+        "prohibited persons barred from precursor parts",
+        "sale records kept in a state database"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2018-05-25, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2382-2018.amended-2018-05-25.html",
+          "sha256": "18bf81ea415066b63b10076df82f59852e2929540664bb279d957e79013cb73f"
+        }
+      }
+    },
+    {
+      "id": "e1b596f2de31cbf3c5b15ca659d91f3399becbac8713306fffc88a8cf92584ae",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1594",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-1594-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list (author / coauthor)",
+      "note": "co sponsor of CA-AB-1594-2022 (LegiScan sponsor list (author / coauthor)): AB1594 (2021-2022): Firearms: civil suits..",
+      "subjects": [
+        "gun industry must use reasonable controls against illegal sales",
+        "lawsuits against gun industry by victims and public attorneys",
+        "ban on abnormally dangerous gun products"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-05-23, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1594-2022.amended-2022-05-23.html",
+          "sha256": "441fe74d673d69fffe179aa8248297905ab009b1b9cdeffdfd308e1162bb4f42"
+        }
+      }
+    },
+    {
+      "id": "fd84237ae97bbbe4bd5dc15f46c3dd957a350ab8613475a1f9102a48c9006acc",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB1594",
+      "date": "2022-05-26",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1594-2022",
+      "act": "yea",
+      "motion": "AB 1594 Ting Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1594 Ting Assembly Third Reading, 2022-05-26: yea (tally 50–20); census gate: none.",
+      "subjects": [
+        "gun industry must use reasonable controls against illegal sales",
+        "lawsuits against gun industry by victims and public attorneys",
+        "ban on abnormally dangerous gun products"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-05-23, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1594-2022.amended-2022-05-23.html",
+          "sha256": "441fe74d673d69fffe179aa8248297905ab009b1b9cdeffdfd308e1162bb4f42"
+        }
+      }
+    },
+    {
+      "id": "3e14f3be2d025fe31d424077f1b01b11935b70fb5d5ea7d8f1030f2280f469d6",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2870",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "CA-AB-2870-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list (author / coauthor)",
+      "note": "co sponsor of CA-AB-2870-2022 (LegiScan sponsor list (author / coauthor)): AB2870 (2021-2022): Firearms: gun violence restraining orders..",
+      "subjects": [
+        "who can petition for gun violence restraining orders",
+        "dating partners and co-parents may petition",
+        "classmates removed from petitioners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-08-11, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2870-2022.amended-2022-08-11.html",
+          "sha256": "4f61dafa7372cdb231e147bba63d4c8e1c65b0a8ba92ad92957bfe50c4b56287"
+        }
+      }
+    },
+    {
+      "id": "c27cb24a597971cb99d243171fddeec3873628a53055a255073b82d266979097",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2870",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2870-2022",
+      "act": "yea",
+      "motion": "AB 2870 Santiago Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 2870 Santiago Consent Calendar Second Day Regular Session, 2022-05-25: yea (tally 73–0); census gate: near-unanimous.",
+      "subjects": [
+        "who can petition for gun violence restraining orders",
+        "dating partners and co-parents may petition",
+        "classmates removed from petitioners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-08-11, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2870-2022.amended-2022-08-11.html",
+          "sha256": "4f61dafa7372cdb231e147bba63d4c8e1c65b0a8ba92ad92957bfe50c4b56287"
+        }
+      }
+    },
+    {
+      "id": "5db4a63be10e9d93a085fc909e417d71d939a94a1ae8d94505eedb78466c911a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220AB2870",
+      "date": "2022-08-30",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-2870-2022",
+      "act": "yea",
+      "motion": "AB 2870 Santiago Concurrence in Senate Amendments",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 2870 Santiago Concurrence in Senate Amendments, 2022-08-30: yea (tally 63–14); census gate: none.",
+      "subjects": [
+        "who can petition for gun violence restraining orders",
+        "dating partners and co-parents may petition",
+        "classmates removed from petitioners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Amended 2022-08-11, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-2870-2022.amended-2022-08-11.html",
+          "sha256": "4f61dafa7372cdb231e147bba63d4c8e1c65b0a8ba92ad92957bfe50c4b56287"
+        }
+      }
+    },
+    {
+      "id": "393810f7629f66580045d54198c28647d1fc494ea5cfc84ffed943d1aff01724",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200AB1297",
+      "date": "2019-05-13",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1297-2019",
+      "act": "yea",
+      "motion": "AB 1297 McCarty Assembly Third Reading",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Assembly, AB 1297 McCarty Assembly Third Reading, 2019-05-13: yea (tally 48–21); census gate: none.",
+      "subjects": [
+        "local concealed-carry license fee must cover reasonable costs",
+        "removes $100 cap on local license fee"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check, California); operative text read by a Sonnet fill agent from the official leginfo.legislature.ca.gov text (Introduced 2019-02-22, via LegiScan getBillText); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-13T00:19:36.330153Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-1297-2019.introduced-2019-02-22.html",
+          "sha256": "8503247b77426fc2dcd0398f922feee742aa5caff2eb561efa292dafc4ed96f7"
+        }
+      }
     }
   ],
   "searches": [
@@ -81,6 +2911,20 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 94,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }
