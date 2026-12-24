@@ -1238,6 +1238,248 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0b3172c9ad1043c69245bf0d0c4208f10756e806a7bcc94a66ac04b1bb384800",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-06",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "nay",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 723",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 723, 2018-12-06: nay (tally 58–51); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "397455fb529d3c3db3452ee994d71f8f6fb36d65267fbc219cf11b12277e638f",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-21",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "nay",
+      "motion": "House Third Reading: Roll Call # 1034",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 1034, 2018-12-21: nay (tally 56–49); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "6e911e7927ea192d08727d60f830f552064e3b3ef4475bde9b5bd829d3c8ef8a",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2016-HB-5258",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5258-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-5258-2015 (LegiScan sponsor list): Natural resources; gas and oil; conditions for authorizing oil and gas wells near residential areas; modify. Amends sec. 61506b of 1994 PA 451 (MCL 324.61506b)..",
+      "subjects": [
+        "Raises the distance between new wells and homes from 450 to 2,000 feet in counties of 750,000 or more, with waivers possible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:10:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-5258-2015.introduced.txt",
+          "sha256": "ee5d2ab7ed5e1737e813821a9a3ab695ae7bd12b1aa78c7a1784cecde6b5bc60"
+        }
+      }
+    },
+    {
+      "id": "1bb15e61a0b78177b3c7740a8ef77d68b8dae19c2df8fcef20e1ec799bc03fd3",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2016-HB-5366",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5366-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-5366-2015 (LegiScan sponsor list): Natural resources; gas and oil; hydraulic fracturing; suspend issuance of new or modified permits until advisory committee recommendations on hydraulic fracturing are implemented. Amends 1994 PA 451 (MCL 324.101 - 324.90106) by adding sec. 61505b..",
+      "subjects": [
+        "bans permits for high-volume hydraulic fracturing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:10:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-5366-2015.introduced.txt",
+          "sha256": "75b6e52e274d3e069c2a3fb8231d0ed8db0919b2c1ba67afe8a559501b1fa17f"
+        }
+      }
+    },
+    {
+      "id": "0dfb8a4d58a508ce3d82f778867b6e94fdce641e9301eab36401503d8c9f3044",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2016-HB-5369",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5369-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-5369-2015 (LegiScan sponsor list): Natural resources; gas and oil; setback requirements for oil and gas wells; modify. Amends sec. 61506b of 1994 PA 451 (MCL 324.61506b)..",
+      "subjects": [
+        "Bars new oil and gas wells within 5,000 feet of homes, schools, child care facilities, hospitals and public parks, and ends waivers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:10:52.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-5369-2015.introduced.txt",
+          "sha256": "a4b93e839907399a94501292c1d6cee725f348833b6214c37aaa56a81162396f"
+        }
+      }
+    },
+    {
+      "id": "20b693de1ac79508327f8f74d9e27c017ff4611f291abdd9fb41d3c679e0f674",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2016-HB-5371",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5371-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-5371-2015 (LegiScan sponsor list): Natural resources; gas and oil; hydraulic fracturing; require notice and an opportunity for a public hearing prior to authorizing. Amends secs. 1301 & 61525 of 1994 PA 451 (MCL 324.1301 & 324.61525)..",
+      "subjects": [
+        "Requires a local public hearing on request before a fracking well decision",
+        "Requires the state to consider local governments' comments on drilling permits"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:11:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-5371-2015.introduced.txt",
+          "sha256": "eb22636092a68a569abe3feb0e3fb2e362a1da5dc706cf2665d080798188706d"
+        }
+      }
+    },
+    {
+      "id": "5334e3e10a74370cd56950092eaef392c8e14ac7ade6e6b62fa76c77efbd6232",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2016-HB-5373",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-5373-2015",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of MI-HB-5373-2015 (LegiScan sponsor list): Water; conservation; water withdrawals associated with oil and gas production; require use of the assessment tool and update the assessment tool to consider impacts from hydraulic fracturing. Amends secs. 32706a & 32727 of 1994 PA 451 (MCL 324.32706a & 324.32727)..",
+      "subjects": [
+        "Makes the state water withdrawal tool account for fracking water use",
+        "Drops part 615 from the list of activities exempt from water withdrawal rules"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:11:18.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-5373-2015.introduced.txt",
+          "sha256": "3a90add43c6a65e43e37d8b0d8774fde198bc0245196a6307eb33c425e47e014"
+        }
+      }
+    },
+    {
+      "id": "58c4e645460d49a8dcdaad0f2a711c86d32bea9cfbddd145db25a97e28c60af5",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-SB-0130",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-130-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-130-2019 (LegiScan sponsor list): Natural resources; gas and oil; setback for wells near certain residential areas; modify. Amends 1994 PA 451 (MCL 324.101 - 324.90106) by adding sec. 61506d..",
+      "subjects": [
+        "In counties of 750,000 or more, no oil or gas well permit unless the well complies with local ordinances and a local public hearing is held"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:24:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SB-130-2019.introduced.txt",
+          "sha256": "d4de22f9557d32464bd4480f4c937608690222481d4d55b49b134fa2a71b0671"
+        }
+      }
+    },
+    {
+      "id": "75c3f87ebfca51e11c2581d68cb21110fa4a300ee7aec61954f78382cc084a86",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2019-SB-0131",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MI-SB-131-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SB-131-2019 (LegiScan sponsor list): Natural resources; gas and oil; setback for wells near certain residential areas; modify. Amends sec. 61506b of 1994 PA 451 (MCL 324.61506b)..",
+      "subjects": [
+        "Raises the required distance between new oil and gas wells and homes from 450 to 2,000 feet in counties of 750,000 or more, with waivers allowed"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:24:16.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SB-131-2019.introduced.txt",
+          "sha256": "cde505bf7906f185e04a030553828f69dc8642996d93e2e9340ff63d072a562f"
+        }
+      }
     }
   ],
   "searches": [

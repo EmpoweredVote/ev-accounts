@@ -743,6 +743,62 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b0baf878211b06d15f418348116f2311fccb2e861dbb22918923943d5f18fc98",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2025/1143",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "instrument_id": "FL-H-1143-2025",
+      "act": "yea",
+      "motion": "House: Third Reading RCS#101",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL House, House: Third Reading RCS#101, 2025-04-16: yea (tally 116–0); census gate: near-unanimous.",
+      "subjects": [
+        "Bans oil and gas drilling, exploration and production within 10 miles of a national estuarine research reserve in certain rural counties",
+        "Requires a balancing test of harm to natural resources before permits near shores and water bodies"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-1143-2025.enrolled.txt",
+          "sha256": "66ecf76953289ec48ab7362ff0bf806807d8364ef99740f91b7923e5b5f78bb5"
+        }
+      }
+    },
+    {
+      "id": "cff6dd711eb5215b2c11175aedf2d06f71b585f991677a146ef84cea59e0e41f",
+      "kind": "record",
+      "url": "https://www.flsenate.gov/Session/Bill/2021/333",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "FL-H-333-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-H-333-2021 (LegiScan sponsor list): Everglades Protection Area.",
+      "subjects": [
+        "bans oil and gas drilling permits and structures in the Everglades Protection Area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-22T20:14:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts/FL-H-333-2021.introduced.txt",
+          "sha256": "f38d018590bc0d9147f4f798b3f9c19366fe9bdbaa8d4a947f2d46bc0ac9b371"
+        }
+      }
     }
   ],
   "searches": [

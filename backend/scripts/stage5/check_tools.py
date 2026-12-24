@@ -12937,6 +12937,24 @@ def html_marked_reads_michigan_bold_new_words_as_added(t):
 
 
 @check
+def a_style_that_says_no_line_through_strikes_nothing(t):
+    """Michigan's pages since 2019 define span.mibillnew with `text-line-through:none`. Any "line-through" counted as a
+    strike, so added words showed as removed and MI-HB-4317-2019, a new limit on drilling, read as its repeal
+    (2026-12-23). Both detectors must read the property, not the word."""
+    sys.path.insert(0, TOOLS)
+    import importlib; br = importlib.import_module('bill_readers'); importlib.reload(br); mr = importlib.import_module('marks_reach'); importlib.reload(mr)
+    page = ('<html><head><style>span.mibillstrike{font-weight:normal;text-decoration:line-through;} '
+            'span.mibillnew{font-weight:bold;text-decoration:none;text-line-through:none;}</style></head>'
+            '<body><p>within <span class=mibillstrike>450</span> <span class=mibillnew>1,000</span> feet</p></body></html>')
+    assert page.count('text-line-through:none') == 1
+    got = br.html_marked(page); assert '[-450-]' in got and '{+1,000+}' in got, got
+    assert mr.html_counts(page) == (0, 1), mr.html_counts(page)   # this detector does not read bold as added
+    inline = '<p>a <span style="text-line-through:none">kept</span> <span style="text-decoration-line: line-through">cut</span> word</p>'
+    got = br.html_marked(inline); assert got == 'a kept [-cut-] word', got
+    assert mr.html_counts(inline) == (0, 1), mr.html_counts(inline)
+
+
+@check
 def official_text_tx_page_title_gate_refuses_a_bill_the_body_only_names(t):
     """The body of HB 1040 (a saved copy with a clause naming H.J.R. No. 3 near its top) passes the text gate for
     TX-HJR-3-2025; the page-title gate ("89(R) HB 1040") is the one that refuses it."""

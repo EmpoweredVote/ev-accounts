@@ -995,6 +995,116 @@
         "fetched_at": "2026-12-23T21:25:15.926Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1d1e09b7be5499891b2b9f40b4fb437bdb56b1d230e4e3768a11eb9d57a137fe",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-06",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 723",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 723, 2018-12-06: yea (tally 58–51); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "f10bec03443ccd42d8339bf1b30cf924ba62d53e7325c7bf5b5bf3d7185c7e60",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2018-HB-6485",
+      "date": "2018-12-21",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-6485-2017",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 1034",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 1034, 2018-12-21: yea (tally 56–49); census gate: none.",
+      "subjects": [
+        "Clarifies, back to 2012, that exploration and development costs are not among the production expenses removed from taxable income, so they can stay deductible"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:16:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-6485-2017.enrolled.txt",
+          "sha256": "5af130801df90de5b9697b3c75c703a58d94530f30a2072ca37e2bdf263cdd7e"
+        }
+      }
+    },
+    {
+      "id": "78cf27ec32884e9c983b21c05bc957f56f43c5ff4566de8716406c1051c8d4f7",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-SR-0067",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-SR-67-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SR-67-2021 (LegiScan sponsor list): A resolution to oppose the suspension of all oil and gas leases in the Arctic National Wildlife Refuge..",
+      "subjects": [
+        "Opposes the federal suspension of oil and gas leases in the Arctic refuge"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SR-67-2021.introduced.txt",
+          "sha256": "11779567d9028a69bd98c13e954590e063413075001660faa8892f2b14320b63"
+        }
+      }
+    },
+    {
+      "id": "0dbdff1a1619e4f69027ccd70c26bcd60a91bb1bb9357ff13c3237325d3aa010",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2022-SR-0114",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-SR-114-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SR-114-2021 (LegiScan sponsor list): A resolution to urge the adoption of policies that will help lead to energy independence and lower energy costs in the United States, including ending the state's efforts to shut down Line 5..",
+      "subjects": [
+        "Urges energy independence policies, citing more domestic oil and gas drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:14:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SR-114-2021.introduced.txt",
+          "sha256": "c89b232c948bd308f68e80b922b63f6df09d93540d23c85af97616753db047b2"
+        }
+      }
     }
   ],
   "searches": [

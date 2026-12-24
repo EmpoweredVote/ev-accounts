@@ -790,6 +790,180 @@
           "sha256": "62bcb5d70f3b16f45ad74dc1ca6d3f24180a597ac956a3e4266123b37437e728"
         }
       }
+    },
+    {
+      "id": "d0f7e4b331f942cd41c0aaf373879e05579cedca5c8e5e6a2afab3a99712f39c",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/HB/1300-1399/HB1350SG.pdf",
+      "date": "2018-03-06",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1350-2018",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage as Amended, 2018-03-06: yea (tally 50–1); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled oil and gas wells from 2018 to 2022"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:55:36.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1350-2018.comm-sub.txt",
+          "sha256": "9e146acf7d18fdef74e4fbb6beb5800556d03034e74147967e08fdbeb8e1e64f"
+        }
+      }
+    },
+    {
+      "id": "23a171fb15dc3cebf4c8d88ff67f470f8f22cb97da1d8cc36336a9b63c3b0f5f",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2018/pdf/SB/2800-2899/SB2858PS.pdf",
+      "date": "2018-02-06",
+      "date_precision": "day",
+      "instrument_id": "MS-SB-2858-2018",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2018-02-06: yea (tally 51–0); census gate: near-unanimous.",
+      "subjects": [
+        "extends the reduced severance tax on oil and gas from horizontally drilled wells to 2023"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-SB-2858-2018.introduced.txt",
+          "sha256": "e17adc6a03c4cc751b602b23b9ca3c4d9a8120a750ab2fd3a6adf4544949e7fb"
+        }
+      }
+    },
+    {
+      "id": "5f55cf9daa3c5065c00e4d647b4727be0361fd2d277fac98acf27d4810769b5e",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2021/pdf/HC/HC0039SG.pdf",
+      "date": "2021-03-22",
+      "date_precision": "day",
+      "instrument_id": "MS-HC-39-2021",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2021-03-22: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "Urges the president to end the pause on offshore oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:08.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HC-39-2021.introduced.txt",
+          "sha256": "b65332e1a5c102bdb5afde6a0d3dfbf5c908482aab91e8336fc936234dc9d0bd"
+        }
+      }
+    },
+    {
+      "id": "2630f294872f6a0b43c31b67d6fdd443d1a60d922690442ed2eebf7793f82171",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2023/pdf/HB/0300-0399/HB0383SG.pdf",
+      "date": "2023-03-02",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-383-2023",
+      "act": "yea",
+      "motion": "Passage",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage, 2023-03-02: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "Extends the reduced severance tax rate for horizontally drilled wells to 2028"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:56:01.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-383-2023.introduced.txt",
+          "sha256": "84457d583b86dc992e70830a16cdc0493cb366ba3bf2f80b0a03ec18a4f2490a"
+        }
+      }
+    },
+    {
+      "id": "fe175973cde25d376d2bd94b4e218ab283fb59debc76a185d266ac953736a88d",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-16",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Passage as Amended",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Passage as Amended, 2024-04-16: yea (tally 50–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
+    },
+    {
+      "id": "c02328d842a37e124f8f99613af19f68ef911eb1053e2180717b6a4edaad5dfa",
+      "kind": "record",
+      "url": "https://billstatus.ls.state.ms.us/documents/2024/pdf/HB/1700-1799/HB1764SG.pdf",
+      "date": "2024-04-29",
+      "date_precision": "day",
+      "instrument_id": "MS-HB-1764-2024",
+      "act": "yea",
+      "motion": "Adopt Conference Report",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "MS Senate, Adopt Conference Report, 2024-04-29: yea (tally 52–0); census gate: near-unanimous.",
+      "subjects": [
+        "sets a 4.5 percent sales tax rate for oil and gas equipment and materials, below the general 7 percent rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MS-HB-1764-2024.introduced.txt",
+          "sha256": "e78f7cb5deb862e9a326de175a3ff5fba78de55e10d7392ef0c53a3caca97db4"
+        }
+      }
     }
   ],
   "searches": [

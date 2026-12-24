@@ -1,6 +1,88 @@
 {
   "politician_id": "8afa684f-24de-56b0-9e08-9195ed27aada",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e90a70e9ffaccd3407b96bc0e57ba7d6cd17bc1c9d1c06a8e4a035d5a3a3368b",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/550",
+      "date": "2018-02-08",
+      "date_precision": "day",
+      "instrument_id": "FL-S-550-2018",
+      "act": "yea",
+      "motion": "Senate: Third Reading RCS#7",
+      "gate_by_topic": {
+        "fossil-fuels": "near-unanimous"
+      },
+      "note": "FL Senate, Senate: Third Reading RCS#7, 2018-02-08: yea (tally 28–0); census gate: near-unanimous.",
+      "subjects": [
+        "Supports indefinitely extending the federal ban on oil and gas leasing in the eastern Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-550-2018.introduced.txt",
+          "sha256": "5db1e845e9a03dcf26c23363d1d0109daa9527b8d37ff0cf663864060a912ffe"
+        }
+      }
+    },
+    {
+      "id": "aa9472564a0980b00199452e73cd912d8219b5efac61b9e4c54f930e978a8fcb",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/462",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-S-462-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-S-462-2018 (LegiScan sponsor list): Advanced Well Stimulation Treatment.",
+      "subjects": [
+        "Bans fracking and similar advanced well stimulation treatments statewide"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:00:02.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-462-2018.introduced.txt",
+          "sha256": "5eb1b6b3dd18245812a5b827b3573c24254b59975e9e46f33b77a6e3b9289228"
+        }
+      }
+    },
+    {
+      "id": "7c3f6674ae819bb64d8a7e6b9c7f51f49b284cdb2d3073f68c6e7e64b8c5716e",
+      "kind": "record",
+      "url": "http://www.flsenate.gov/Session/Bill/2018/550",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "FL-S-550-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of FL-S-550-2018 (LegiScan sponsor list): Gulf of Mexico Range Complex.",
+      "subjects": [
+        "Supports indefinitely extending the federal ban on oil and gas leasing in the eastern Gulf"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/FL-S-550-2018.introduced.txt",
+          "sha256": "5db1e845e9a03dcf26c23363d1d0109daa9527b8d37ff0cf663864060a912ffe"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

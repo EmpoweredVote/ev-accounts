@@ -977,6 +977,145 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a6f768b8290fb506ba62ed644622f93813c6404a730a6c8149729439b20097a6",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2014-02-13",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 42",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 42, 2014-02-13: yea (tally 85–25); census gate: none.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "6ae5aa0a0665db26fc1ca7054cf697022300ed72abaf5a2f24343a7bd678c400",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2014-03-20",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 133",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 133, 2014-03-20: yea (tally 82–28); census gate: none.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "e3bd1c7ca01f20119ba4df961d6f10949f40087265aa2a3650779b301a39e25b",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-SCR-0006",
+      "date": "2013-03-05",
+      "date_precision": "day",
+      "instrument_id": "MI-SCR-6-2013",
+      "act": "yea",
+      "motion": "House Third Reading: Roll Call # 18",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "MI House, House Third Reading: Roll Call # 18, 2013-03-05: yea (tally 88–20); census gate: none.",
+      "subjects": [
+        "supports more North American oil development in general terms"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:06:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SCR-6-2013.engrossed.txt",
+          "sha256": "77623d7f71123082e967ddf4d0858c8a3089dc13e9c8d752abb84e152ffcb953"
+        }
+      }
+    },
+    {
+      "id": "0dc04e8b9fe822dd419586d615b65ca20574ea27183e8b4e2e29b030263e73a5",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2013-HB-4885",
+      "date": "2013",
+      "date_precision": "year",
+      "instrument_id": "MI-HB-4885-2013",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-HB-4885-2013 (LegiScan sponsor list): Taxation; severance; tax on production of oil and gas produced by enhanced recovery projects; reduce. Amends sec. 3 of 1929 PA 48 (MCL 205.303) & adds sec. 11a. TIE BAR WITH: HB 5254'14, HB 5255'14.",
+      "subjects": [
+        "cuts the severance tax to 4 percent for oil and gas from carbon dioxide recovery projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:04:41.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-HB-4885-2013.chaptered.txt",
+          "sha256": "1062edf50670243741d63cfa3f140bf921aefb697dfe6a14b8f32965a0b1c3ef"
+        }
+      }
+    },
+    {
+      "id": "78cf27ec32884e9c983b21c05bc957f56f43c5ff4566de8716406c1051c8d4f7",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-SR-0067",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MI-SR-67-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of MI-SR-67-2021 (LegiScan sponsor list): A resolution to oppose the suspension of all oil and gas leases in the Arctic National Wildlife Refuge..",
+      "subjects": [
+        "Opposes the federal suspension of oil and gas leases in the Arctic refuge"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T01:15:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-9/MI-SR-67-2021.introduced.txt",
+          "sha256": "11779567d9028a69bd98c13e954590e063413075001660faa8892f2b14320b63"
+        }
+      }
     }
   ],
   "searches": [

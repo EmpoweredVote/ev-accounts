@@ -336,7 +336,7 @@ def _change_classes(s):
     for css in re.findall(r'(?is)<style[^>]*>(.*?)</style\s*>', s):
         for sel, body in re.findall(r'([^{}]+)\{([^}]*)\}', css):
             names = {c.lower() for c in re.findall(r'\.([\w-]+)', sel)}
-            if re.search(r'(?i)line-through', body): struck |= names
+            if re.search(r'(?i)text-decoration(?:-line)?\s*:[^;]*line-through', body): struck |= names   # the property: Michigan's added words say text-line-through:none
             elif re.search(r'(?i)text-decoration[^;]*underline', body): under |= names
             elif re.search(r'(?i)font-weight\s*:\s*(?:bold|[6-9]00)\b', body):
                 # an inline bold class: Michigan prints added words as span.mibillnew {font-weight:bold} (11 of 27 MI
@@ -376,7 +376,7 @@ def html_marked(s):
             a = {k.lower(): (v or '') for k, v in attrs}
             style, cls = a.get('style', '').lower(), set(a.get('class', '').lower().split())
             skip = tag in hidden or 'sr-only' in cls
-            st = tag in ('s', 'strike', 'del') or 'line-through' in style or bool(cls & strike_cls) or 'scstrike' in cls
+            st = tag in ('s', 'strike', 'del') or bool(re.search(r'(?i)text-decoration(?:-line)?\s*:[^;]*line-through', style)) or bool(cls & strike_cls) or 'scstrike' in cls
             ad = not st and (tag in ('u', 'ins') or bool(re.search(r'text-decoration\s*:[^;]*underline', style)) or bool(cls & add_cls)
                              or 'blue_text' in cls or 'scinsert' in cls)   # California's blue_text italics; South Carolina's scinsert
             self.stack.append((tag, skip, st, ad))
