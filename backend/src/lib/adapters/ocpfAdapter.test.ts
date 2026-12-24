@@ -10,7 +10,7 @@ vi.mock('../db.js', () => ({ pool: { query: (...args: unknown[]) => poolQueryMoc
 process.env.OCPF_MIN_INTERVAL_MS = '0';
 
 import {
-  assertOcpfRunHealthy, createOcpfAdapter, ocpfMaxWindow, ocpfWindows, OCPF_PAGE_SIZE_CEILING, parseOcpfAmount, retryAfterMs,
+  assertOcpfRunHealthy, createOcpfAdapter, OcpfSourceError, recordOcpfSourceFailure, ocpfMaxWindow, ocpfWindows, OCPF_PAGE_SIZE_CEILING, parseOcpfAmount, retryAfterMs,
 } from './ocpfAdapter.js';
 import type { PoliticianSource } from '../campaignFinanceService.js';
 
@@ -181,14 +181,81 @@ describe('ocpfAdapter pageSize — OCPF refuses more than 50,000', () => {
   });
 });
 
-describe('assertOcpfRunHealthy — a run where every source failed exits non-zero', () => {
-  it('throws when all sources failed', () => {
-    expect(() => assertOcpfRunHealthy({ sources: 20, failed: 20 })).toThrow(/all 20 source/);
+describe('assertOcpfRunHealthy — a run where more than half the sources failed exits non-zero', () => {
+  it('throws when more than half failed, naming the count', () => {
+    expect(() => assertOcpfRunHealthy({ sources: 20, failed: 20 })).toThrow(/20 of 20 source/);
+    expect(() => assertOcpfRunHealthy({ sources: 20, failed: 11 })).toThrow(/11 of 20 source.*more than half/);
+    expect(() => assertOcpfRunHealthy({ sources: 3, failed: 2 })).toThrow();
+    expect(() => assertOcpfRunHealthy({ sources: 1, failed: 1 })).toThrow();
   });
-  it('passes a partial failure and a clean run', () => {
+  it('passes exactly half, a smaller failure, a clean run and an empty run', () => {
+    expect(() => assertOcpfRunHealthy({ sources: 20, failed: 10 })).not.toThrow();
     expect(() => assertOcpfRunHealthy({ sources: 20, failed: 3 })).not.toThrow();
     expect(() => assertOcpfRunHealthy({ sources: 20, failed: 0 })).not.toThrow();
     expect(() => assertOcpfRunHealthy({ sources: 0, failed: 0 })).not.toThrow();
+  });
+});
+
+describe('ocpf failure messages — every failure names the HTTP status, the cpfId and the window', () => {
+  beforeEach(() => vi.stubGlobal('fetch', vi.fn()));
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('an HTTP failure carries the status, cpfId, window and the server reason', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({
+      status: 503, text: async () => 'Service   Unavailable',
+    }) as unknown as Response));
+    const err = await createOcpfAdapter().fetch(source('15710')).catch((e: unknown) => e);
+    expect(err).toBeInstanceOf(OcpfSourceError);
+    expect((err as OcpfSourceError).httpStatus).toBe(503);
+    // The first window is the open-ended "before 1995" one.
+    expect((err as Error).message).toBe(
+      '[ocpfAdapter] HTTP 503 for cpfId=15710 window=…–12/31/1994: Service Unavailable'
+    );
+  });
+
+  it('a network error says there was no HTTP status, and still names cpfId and window', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => { throw new TypeError('fetch failed'); }));
+    await expect(createOcpfAdapter().fetch(source('15710'))).rejects.toThrow(
+      '[ocpfAdapter] no HTTP status for cpfId=15710 window=…–12/31/1994: fetch error: fetch failed'
+    );
+  });
+
+  it('the per-source timeout firing BETWEEN windows names the window it stopped at', async () => {
+    // Before 2026-12 this left as the bare abort reason, with no cpfId or window.
+    vi.stubGlobal('fetch', mockOcpf({ 2000: 5 }));
+    const controller = new AbortController();
+    const adapter = createOcpfAdapter() as unknown as {
+      fetchStream: (ps: PoliticianSource, onBatch: () => Promise<void>, signal?: AbortSignal) => Promise<unknown>;
+    };
+    const err = await adapter.fetchStream(source('15710'), async () => {
+      controller.abort(new Error('[ocpf] per-source timeout (600000ms): source=src-1'));
+    }, controller.signal).catch((e: unknown) => e);
+    // The abort fired while 2000-Q1 was being written; the check before the next window caught
+    // it, so the window named is 2000-Q2, the first one NOT read.
+    expect((err as Error).message).toBe(
+      '[ocpfAdapter] no HTTP status for cpfId=15710 window=04/01/2000–06/30/2000: ' +
+      '[ocpf] per-source timeout (600000ms): source=src-1'
+    );
+  });
+});
+
+describe('recordOcpfSourceFailure — a failed source never leaves errors NULL', () => {
+  beforeEach(() => poolQueryMock.mockReset().mockResolvedValue({ rows: [], rowCount: 1 }));
+
+  it('sets errors to at least 1, keeps an existing reason, and targets this attempt only', async () => {
+    const at = new Date('2026-12-01T04:00:00.000Z');
+    await recordOcpfSourceFailure('src-1', 'all', at, '[ocpfAdapter] HTTP 429 for cpfId=15710 window=x: y');
+    expect(poolQueryMock).toHaveBeenCalledTimes(1);
+    const [sql, params] = poolQueryMock.mock.calls[0] as [string, unknown[]];
+    const flat = sql.replace(/\s+/g, ' ');
+    expect(flat).toContain('errors = GREATEST(COALESCE(errors, 0), 1)');
+    expect(flat).toContain("status = 'failed'");
+    expect(flat).toContain("notes = CASE WHEN COALESCE(notes, '') = '' THEN $1 ELSE notes END");
+    // Not "status = 'running'" alone — that never matched the row runIngestion had already failed.
+    expect(flat).toContain("status IN ('running', 'failed')");
+    expect(flat).toContain("adapter_name = 'ocpf'");
+    expect(flat).toContain('started_at >= $4');
+    expect(params).toEqual(['[ocpfAdapter] HTTP 429 for cpfId=15710 window=x: y', 'src-1', 'all', at.toISOString()]);
   });
 });
 
