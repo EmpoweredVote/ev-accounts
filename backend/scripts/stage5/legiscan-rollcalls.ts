@@ -32,7 +32,8 @@ const q = async (op: string, p: Record<string, string>) => {
   if (!memo.has(k)) memo.set(k, await legiscanQuery(key, op, p));
   return memo.get(k);
 };
-const sessions: any[] = (await q('getSessionList', { state: st })).sessions;
+// No page to look up: ask nothing (2026-12-23, an empty plan cost one live call on a day when none was allowed).
+const sessions: any[] = pages.length ? (await q('getSessionList', { state: st })).sessions : [];
 const out: any[] = [];
 for (const pg of pages) {
   const cands = sessionsForYear(sessions, pg.year);
