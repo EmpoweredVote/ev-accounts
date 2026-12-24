@@ -5,6 +5,11 @@ A **clean session** is the `claude -p` command in [ladder-wording-test.md](ladde
 
 1. **Sort titles with clean readers, not keywords.** If a keyword filter shortens the list, run it on the topic's known laws first. If it
    drops one, do not use it. (A hand-written filter dropped six known laws.)
+   **Congress: list every bill first, never the most-signed ones.** Gun-policy read only the voted bills and the 40 with
+   the most signers, and missed 154 bills with a rung (DE-135). Take the BILLSTATUS and BILLS bulk files from govinfo.gov, fresh on the day. Scan titles, summaries
+   and subjects, then scan the full texts as a second check: that check found 154 bills the title scan had missed, before any sorting. Include
+   H.Res. and S.Res. Refresh the signers of bills already in the table too. Worked scripts: `research/s3-prep-gun-policy/stage5/recode-s77/tools/`.
+   Give the readers the topic's scope line with the rulings. Left out there, both readers put a gun-tax bill on a rung.
 2. **Match the bill, not the number.** Use state, session, special session, chamber and number, then compare the title. (Texas SB 13 of
    2023 also exists in a special session, as a leave bill.)
 3. **Read the version they voted on.** Get every text with `bill-text -- get` ([SOURCE-STORE.md](../SOURCE-STORE.md) "Bill texts"), never your own fetch. List each version's date beside each floor vote and fetch the one voted on, for every bill with a
