@@ -233,6 +233,70 @@
         "fetched_at": "2026-12-23T13:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "070efe1cda632cc294a7598d3df77c29daa925ee30e2e8a20b4101e1a69a4e6e",
+      "kind": "own-words",
+      "url": "https://www.alabamaag.gov/attorney-general-steve-marshall-calls-out-biden-administration-refusal-to-allow-new-domestic-oil-gas-production-in-time-of-crisis/",
+      "date": "2022-03-08",
+      "date_precision": "day",
+      "passage": "I sued President Biden over his illegal reversals of oil and gas drilling permits on public lands as well as his blocking of construction of the Keystone XL pipeline.",
+      "note": "Alabama attorney general, press release on the federal pause on new oil and gas leases on public lands.",
+      "subjects": [
+        "federal oil and gas leasing",
+        "no pause on new leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aab4bfd4c80c2d160fdddf44b9fcba67fe5cd05acb3a7a815728c9fd4edeaee5",
+      "kind": "record",
+      "url": "https://www.yahoo.com/news/louisiana-leads-lawsuit-against-biden-124715316.html",
+      "date": "2025-01-17",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Lawsuit against the federal withdrawal of offshore waters from oil and gas leasing",
+      "note": "Joined as Alabama attorney general; Louisiana led. The page names the states, not each attorney general.",
+      "subjects": [
+        "offshore areas closed to leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a69fe61a223d7752964d57b8912674ebedc55c0260b58bf527cea74f90f891dc",
+      "kind": "record",
+      "url": "https://www.texasattorneygeneral.gov/sites/default/files/images/executive-management/2021/139-Memorandum%20Ruling%20re%20Motion%20for%20PI.pdf",
+      "date": "2021-03-24",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Multistate lawsuit against the federal pause on new oil and gas leases on public lands and offshore waters",
+      "note": "Alabama was a plaintiff while this person was its attorney general. The link is the court order of 2021-06-15, which names the states and gives the filing date.",
+      "subjects": [
+        "no pause on new leases",
+        "federal oil and gas leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 17 (head)",
+        "fetched_at": "2026-12-24T06:32:28.291Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
