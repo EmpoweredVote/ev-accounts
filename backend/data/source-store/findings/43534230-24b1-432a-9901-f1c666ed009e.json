@@ -1,6 +1,27 @@
 {
   "politician_id": "43534230-24b1-432a-9901-f1c666ed009e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "15af6015600338fe05f561fc45c0dbedeacc10529b14fd11122c782b646cd6e8",
+      "kind": "own-words",
+      "url": "https://sigtrib.com/?p=61467",
+      "date": "2021-01-19",
+      "date_precision": "day",
+      "passage": "“January 6 was meant to be a day when the routine procedure of counting electoral ballots and certifying the election of President-Elect Joe Biden was to take place,",
+      "note": "Said in the Long Beach council meeting in which the council asked for a resolution against the attack on the U.S. Capitol; quoted by the Signal Tribune. The council member went on: \"It was anything but routine.\"",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +66,19 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://sigtrib.com/?p=61467"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
     }
   ]
 }

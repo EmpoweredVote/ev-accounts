@@ -2763,6 +2763,35 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "03da6079d501b1fbb73a238b277c374da6e35de86e706fae2188a201c1ab7776",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2021/journal/s0018.pdf",
+      "date": "2021-02-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-60-2021",
+      "act": "yea",
+      "motion": "Final Passage (3rd Reading)",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "UT Senate, third reading and final passage of 3rd Sub. H.B. 60, 2021-02-05: yea (tally 22–6). The Senate Journal, Day 18, lists Weiler in the affirmative; census gate: none.",
+      "subjects": [
+        "carry a concealed gun without a permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 37 (2026-12-24): official Senate Journal",
+        "fetched_at": "2026-12-24T11:45:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s98/journal/2021-s0018.pdf",
+          "sha256": "5ce92b49fadc67fc67b0b15564b2822a4dc92890dfa189c4af8dede66f370295"
+        }
+      }
     }
   ],
   "searches": [

@@ -20,6 +20,46 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "936f1b3116a4c294d8691aa11f383e68e5f2d894977ca74e8cdc54a64a4e411e",
+      "kind": "own-words",
+      "url": "https://www.ksmu.org/show/sense-of-community/2024-09-24/talking-election-integrity-with-greene-county-clerk-shane-schoeller-part-1",
+      "date": "2024-09-11",
+      "date_precision": "day",
+      "passage": "But when you're creating situations where there are narratives out there that can't be proven — that, in my opinion, is not helpful, and we need to avoid that, and we need to use the things that are in place. Because we believe in the rule of law, then let's use a system in place that allows the rule of law to be followed. And if someone has went against the rule of law, then you do the necessary steps to hold them accountable, but without having concrete evidence, I don't think that's a wise thing by anyone to do.",
+      "note": "Radio interview (KSMU, recorded 2024-09-11, published 2024-09-24), printed as questions and answers. The question was about threats by Trump against election officials, \"citing false claims about skullduggery in 2020\" (the words of the interviewer), and whether that language concerns the county clerk.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T11:38:17.481Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b99afd1b118e9bb7892539b646dc7d853a657a505153d229865651b83bcabe86",
+      "kind": "own-words",
+      "url": "https://thefulcrum.us/civic-engagement-education/election-integrity-faces-of-democracy",
+      "date": "2025-04-02",
+      "date_precision": "day",
+      "passage": "Another example is that after the 2020 election, someone posted on social media that they were helping with the election in Greene County and threw away ballots for a particular presidential candidate. We had to go to the media and let them know that it was a bogus account. If you don't quickly act when a claim of such false nature gets put out, that can quickly become a story on its own. We've had to work to make sure people understand the law versus what you've read through social media stories.",
+      "note": "Interview by Issue One, printed as questions and answers. The question was how election misconceptions, conspiracy theories and lies affect the daily work.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T11:38:17.481Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -70,6 +110,20 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.ksmu.org/show/sense-of-community/2024-09-24/talking-election-integrity-with-greene-county-clerk-shane-schoeller-part-1",
+        "opened by script: https://thefulcrum.us/civic-engagement-education/election-integrity-faces-of-democracy"
+      ],
+      "found": 2,
+      "at": "2026-12-24T11:38:17.481Z",
+      "by": "source-collector"
     }
   ]
 }

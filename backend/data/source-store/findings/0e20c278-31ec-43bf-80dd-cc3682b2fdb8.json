@@ -21,6 +21,28 @@
         "fetched_at": "2026-12-24T08:33:54.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e2dc732d27ae0dd906484867811e4e686b320faa08f214d752ddc27305c1f7ad",
+      "kind": "record",
+      "url": "https://council.summitoh.net/files-legislation/27518/file/2020-408.pdf",
+      "date": "2020-12-07",
+      "date_precision": "day",
+      "passage": "This Council and Executive commend the Summit County Board of Elections staff and booth workers on their outstanding job managing their many responsibilities, enabling this county to hold a successful 2020 General Election.",
+      "act": "yea",
+      "motion": "Voted yes: Summit County (OH) Resolution 2020-408, December 7, 2020, commending the county board of elections for the 2020 General Election \"without incident\"; adopted 11 to 0",
+      "note": "The resolution is a scanned page; the passage was read from the picture. It speaks of the vote in one county (283,705 ballots, \"the most cast in any presidential election in the history of Summit County\"). It does not name a candidate, say who won, or answer claims about the result. The vote is printed on the resolution and in the minutes of the meeting.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T11:38:17.482Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -67,6 +89,19 @@
       "found": 1,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://council.summitoh.net/files-legislation/27518/file/2020-408.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T11:38:17.482Z",
+      "by": "source-collector"
     }
   ]
 }

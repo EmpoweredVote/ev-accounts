@@ -20,6 +20,46 @@
         "fetched_at": "2026-12-23T16:47:37.024Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "ede7500256d43d95a088fcebc74058916e4ce28a5355a27ac26760bbb1b2e269",
+      "kind": "own-words",
+      "url": "https://www.hjnews.com/tremonton/box-elder-clerk-defends-integrity-of-local-elections/article_4c8cfe34-798c-5e70-8e53-3cfc41e7322b.html",
+      "date": "2022-06-08",
+      "date_precision": "month",
+      "passage": "“There’s been such distrust throughout the country,” she said, “and there’s a few that believe it (election fraud) could have been in Utah — but there’s nothing to substantiate it.”While acknowledging that voter fraud exists, she said the rare instances in which it is found shouldn’t be construed as an indictment of the entire system.“Even if it’s not in our state, if one person does something wrong, it kind of gives us all a black eye,” she said.",
+      "note": "A news report of June 2022 on the primary election in Box Elder County, about \"claims of fraud\" and doubt \"especially since the 2020 election\" (words of the reporter). The words between quotation marks are those of the person; the rest is the reporter, among it \"she said the rare instances\" of voter fraud do not indict the whole system.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T11:38:17.481Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "03d4584f207ac449ad84e299f3c7d6ef9fc80208819eb3737a79b2e1a5a30171",
+      "kind": "own-words",
+      "url": "https://www.hjnews.com/tremonton/box-elder-clerk-defends-integrity-of-local-elections/article_4c8cfe34-798c-5e70-8e53-3cfc41e7322b.html",
+      "date": "2022-06-08",
+      "date_precision": "month",
+      "passage": "“The biggest concern has been with the vote by mail,” Young said. “People saying ballot boxes are stuffed, or people aren’t being verified. We do verify everyone’s ID when they register. Every single person is verified.”",
+      "note": "Same report. The sentence before it, by the reporter, says that some of the doubt in the county comes from claims about the 2020 presidential result and some from voting by mail. The words between quotation marks are those of the person.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T11:38:17.481Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -79,6 +119,19 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.hjnews.com/tremonton/box-elder-clerk-defends-integrity-of-local-elections/article_4c8cfe34-798c-5e70-8e53-3cfc41e7322b.html"
+      ],
+      "found": 2,
+      "at": "2026-12-24T11:38:17.481Z",
+      "by": "source-collector"
     }
   ]
 }

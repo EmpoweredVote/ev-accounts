@@ -66,6 +66,9 @@
  *   with --auto-push, or on --season open. After the season is read, --auto needs it to be the draft one
  *   (assertDraftSeason), and a draft season named by uuid needs --yes or --auto too. The output prints
  *   `ALLOWED BY: yes "<words>"` or `ALLOWED BY: auto: <set> <sha256 of the log>`. The open season is unchanged.
+ * --hand-opened <manifest.json> (ruling 2026-12-24; DRAFT season only, else exit 2): a blank's old-rung sources that a
+ *   person opened and saved by hand are taken as examined and never requested (scripts/lib/handOpenedPages.ts). A bad
+ *   entry, or a listed address that the batch itself cites, exits 2. Rungs are checked as always.
  * Exit: 0 ok, 1 --apply finished with row errors, 2 usage / unreadable / refused batch.
  *
  * Idempotent: re-running the same batch is safe. Stance writes are season-aware
@@ -105,6 +108,7 @@ import { createHeadingCheck } from '../src/lib/headingAttribution.js';
 import { createRevisorAuthorCheck } from '../src/lib/mnRevisorAuthors.js';
 import { markHumanSaved } from '../src/lib/humanSavedCopy.js';
 import { loadHumanSavedCopies } from './lib/humanSavedCopies.js';
+import { examineOldSources, handOpenedCited, loadHandOpenedPages } from './lib/handOpenedPages.js';
 import { withOtrTranscripts } from '../src/lib/otrTranscript.js';
 import { createLegiscanRecordFetcher, withLegiscanRecords } from '../src/lib/legiscanEvidence.js';
 import { loadGovernorTerms } from '../src/lib/governorTerms.js';
@@ -220,6 +224,13 @@ if (!existsSync(topicsPath)) {
   process.exit(2);
 }
 
+// Old source pages a person opened by hand (draft blanks only); the season's status is checked once it is read.
+let handOpened: ReturnType<typeof loadHandOpenedPages> = new Map();
+if (flag('--hand-opened')) {
+  if (SEASON_SPEC === 'open') { console.error('ERROR: --hand-opened is for blanks in a draft season only'); process.exit(2); }
+  try { handOpened = loadHandOpenedPages(opt('--hand-opened') ?? ''); } catch (e) { console.error(`ERROR: ${(e as Error).message}`); process.exit(2); }
+}
+
 // ---------------------------------------------------------------- load CSVs
 const stancesPath = join(DIR, 'stances.csv');
 const evidencePath = join(DIR, 'evidence.csv');
@@ -252,6 +263,11 @@ if (existsSync(evidencePath)) {
 if (allStances.some((s) => s.source_urls === undefined)) {
   console.error(`ERROR: ${stancesPath} has no source_urls column — it was written by an older stance-gate. Re-run scripts/stance-gate.ts --dir ${DIR}`);
   process.exit(2);
+}
+
+{
+  const cited = handOpenedCited(handOpened, [...allStances.flatMap((s) => s.source_urls ?? []), ...evidenceRows.map((e) => e.source_url)]);
+  if (cited.length) { console.error(`ERROR: --hand-opened lists address(es) this batch cites, which would be requested: ${cited.join(' ')}`); process.exit(2); }
 }
 
 // value=null rows are an explicit "insufficient evidence" signal: skip verification,
@@ -459,6 +475,9 @@ try {
   if (ALLOWANCE.auto) { // --auto writes the draft season only
     try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--auto: ${(e as Error).message}`); }
   }
+  if (handOpened.size) {
+    try { assertDraftSeason(season); } catch (e) { throw new SeasonTargetError(`--hand-opened: ${(e as Error).message}`); }
+  }
   if (APPLY && season.status === 'draft' && !ALLOWANCE.recorded) {
     throw new SeasonTargetError(`season ${season.number} is a draft: --apply needs the runner's --yes "<words>" or --auto <auto_yes.py log>; nothing written`);
   }
@@ -633,6 +652,7 @@ const displayed = new Map<string, { value: number; season: number }>();
 // row already cites was fetched above and is not fetched again.
 const isBlankRow = (s: StanceRow) => s.value === 0 && Boolean(s.blank_reason);
 let fallbackFindings = 0;
+const checkedByHand = new Map<VerifiedRow, Awaited<ReturnType<typeof examineOldSources>>['byHand']>();
 for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.stance))) {
   const pid = idByName.get(row.stance.full_name) ?? null;
   const tid = topicIdByKey.get(normTopic(row.stance.topic_key)) ?? null;
@@ -648,9 +668,15 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
     [pid, tid, shown.season],
   );
   const fallbackSources = ctx[0]?.sources ?? [];
-  const live = new Map<string, boolean>();
   // A bot check is not the page: nobody can examine it, so it is not required. The blank stays pending all the same.
-  for (const u of fallbackSources) { const p = await fetcher(u); live.set(u, p.ok && !isChallengePage(p.text)); }
+  const { live, byHand } = await examineOldSources(fallbackSources, handOpened, async (u) => {
+    const p = await fetcher(u);
+    return p.ok && !isChallengePage(p.text);
+  });
+  if (byHand.length) {
+    checkedByHand.set(row, byHand);
+    for (const h of byHand) console.log(`  CHECKED BY HAND (${h.opened_on})  ${row.stance.full_name}  ${h.url}`);
+  }
   const finding = checkBlankExaminedFallback({
     row: { full_name: row.stance.full_name, topic_key: row.stance.topic_key, source_urls: row.stance.source_urls ?? [] },
     displayedValue: shown.value, fallbackSources, fetchable: (u) => live.get(u) ?? false,
@@ -781,6 +807,7 @@ writeFileSync(join(DIR, 'publish-report.json'), JSON.stringify(decided.map((d) =
   ...(isBlankRow(d.row.stance) ? { blank_reason: d.row.stance.blank_reason } : {}),
   action: d.decision.action, reasons: reasonsOf(d),
   ...(fallbackFindingFor(d) ? { blank_unexamined_fallback: fallbackFindingFor(d) } : {}),
+  ...(checkedByHand.has(d.row) ? { checked_by_hand: checkedByHand.get(d.row) } : {}),
   displayed_value: (d.pid && d.tid ? displayed.get(`${d.pid} ${d.tid}`) : undefined) ?? null,
   verified_sources: d.row.verifiedSources.map((s) => s.url), failed_urls: failedUrls(d.row),
   // Only on rows that go to inform.stance_research_review: true = a `pending` row the admin
@@ -979,6 +1006,7 @@ if (!APPLY) {
         servedRevisionId: bundleServedByKey.get(normTopic(row.stance.topic_key)) ?? null,
         // I2: why this row is in the queue, so the reviewer can see it.
         queueReasons: reasonsOf(d),
+        handOpened: checkedByHand.get(row),
       }), { columns: reviewColumns });
       if (!wrote) {
         // I1: this batch's row for the pair was already resolved or rejected by a person.
