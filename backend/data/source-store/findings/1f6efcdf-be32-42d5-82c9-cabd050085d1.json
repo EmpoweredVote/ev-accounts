@@ -1995,6 +1995,110 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "97ad9ba937b89ae865a63c6a3f2fad54c9d579e2960aa5d89401aead68db2482",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=57&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-57-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-57-2020 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:23:45.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-57-2020.introduced.txt",
+          "sha256": "1deb49b97e49a8d64fd3d58caba180c5f04123ac4d0879c206d448489c21d868"
+        }
+      }
+    },
+    {
+      "id": "3a305604deb6b1117e49080d6a8be8c53417b313c5858cb4de08318488f9c8c0",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=42&year=2020",
+      "date": "2020",
+      "date_precision": "year",
+      "instrument_id": "HI-HR-42-2020",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HR-42-2020 (Open States sponsor list): DECLARING A CLIMATE EMERGENCY AND REQUESTING STATEWIDE COLLABORATION TOWARD AN IMMEDIATE JUST TRANSITION AND EMERGENCY MOBILIZATION EFFORT TO RESTORE A SAFE CLIMATE..",
+      "subjects": [
+        "Calls for barring further investment or subsidies in coal, oil and gas projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:24:10.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HR-42-2020.introduced.txt",
+          "sha256": "fa896740318b8073c7774aa27bf9e0b8cb0d2773eb2c174c97524263b02413a3"
+        }
+      }
+    },
+    {
+      "id": "3cf8898f3e61924cb8ffa9d5692258936761d47a1fd785c35a128730c0418487",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1227&year=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "HI-HB-1227-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HB-1227-2021 (Open States sponsor list): RELATING TO NATURAL RESOURCES..",
+      "subjects": [
+        "Bans offshore drilling for oil, gas or minerals in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:22:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HB-1227-2021.introduced.txt",
+          "sha256": "694a3eb0cb1ff16d15c658fab6eb186855c35db808267bb11f0d8dfd51d8f597"
+        }
+      }
+    },
+    {
+      "id": "b4342fa9748ab56513156ba8a6084b55947abecd1bc0a84783e4b8e32d6e9228",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=210&year=2025",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "HI-HCR-210-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-HCR-210-2025 (Open States sponsor list): URGING THE STATE TO REJECT ENERGY SOURCES FOUND TO BE HARMFUL OR DESTABILIZING TO OUR CLIMATE SYSTEM AND ENVIRONMENT AND TO COMMIT TO RENEWABLE ENERGY AND THE VALUES OF HAWAII'S RESIDENTS..",
+      "subjects": [
+        "Urges the state to ensure no investment in new fossil fuel projects"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:23:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-HCR-210-2025.introduced.txt",
+          "sha256": "7748765e844fa61f443dffb14141e94e5aefcdb428568232472781b2b5768749"
+        }
+      }
     }
   ],
   "searches": [
