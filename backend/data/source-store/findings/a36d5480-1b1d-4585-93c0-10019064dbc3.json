@@ -1,0 +1,62 @@
+{
+  "politician_id": "a36d5480-1b1d-4585-93c0-10019064dbc3",
+  "findings": [
+    {
+      "id": "44932bfdc735007bb11dc6c6c743b6bdf9797f37d695dbbbd9433a516a81c0ee",
+      "kind": "own-words",
+      "url": "https://newson6.com/story/62a2a45a1046470705feb37f/oklahoma-senatorial-candidates-discuss-gun-legislation",
+      "date": "2022-06-09",
+      "date_precision": "day",
+      "passage": "Now is not the time for Republicans or anybody else to bend on our Second Amendment rights.",
+      "note": "Senate candidate remarks after mass shootings, on Second Amendment rights",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3b119d37e2e4ef80e4a60b0e0d997b7533ce5ca2955afa5651dfe8eb866d197a",
+      "kind": "own-words",
+      "url": "https://newson6.com/story/62a2a45a1046470705feb37f/oklahoma-senatorial-candidates-discuss-gun-legislation",
+      "date": "2022-06-09",
+      "date_precision": "day",
+      "passage": "Are we creating a soft target where people know they aren’t armed,",
+      "note": "Senate candidate remarks after mass shootings, on people being unarmed",
+      "subjects": [
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"T. Shannon\" Oklahoma Lieutenant Governor guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 2 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

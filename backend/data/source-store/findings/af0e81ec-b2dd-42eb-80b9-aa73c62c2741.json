@@ -273,6 +273,131 @@
         "fetched_at": "2026-12-24T05:13:20.455Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "e88d479690f90b0b2417f5944461c7ce9f685545aada8cc42309f6001bd220f5",
+      "kind": "own-words",
+      "url": "https://www.nssf.org/articles/nssf-profile-qa-west-virginia-gov-patrick-morrisey/",
+      "date": "2025-08-28",
+      "date_precision": "day",
+      "passage": "As Attorney General, I proudly led the charge for Constitutional carry, expanded reciprocity agreements to 38 states, and stood up in courtrooms across the country against unconstitutional gun control laws.",
+      "note": "NSSF Q&A answer on his record on carry and reciprocity",
+      "subjects": [
+        "permitless carry",
+        "reciprocity"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "74c52fbb3f9557689c77188dd4fe17c5a4cae8f6f5f4505c6b48aa303d629ae5",
+      "kind": "record",
+      "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-legislation-defending-second-amendment-rights",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "governor's office lists bill he signed on gun rights during emergencies",
+      "note": "governor's office lists bill he signed on gun rights during emergencies The page says: Senate Bill 270, which prohibits the government from suspending gun rights during declared emergencies or disaster responses.",
+      "subjects": [
+        "gun rights",
+        "emergency powers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35d89ef83c29b86af41408be13fdc511d6a6a5606c21847fd336addd1110d21f",
+      "kind": "own-words",
+      "url": "https://www.nssf.org/articles/nssf-profile-qa-west-virginia-gov-patrick-morrisey/",
+      "date": "2025-08-28",
+      "date_precision": "day",
+      "passage": "House Bill 2164: This law allows for West Virginia school security personnel to be armed in both public and private schools so they can step up and save lives should hostile actors threaten our children.",
+      "note": "NSSF Q&A, on signed bill allowing armed school security personnel",
+      "subjects": [
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35d8900bd061b9607d24781026f60b78b674e49a1ff777ee29463dffda5914be",
+      "kind": "own-words",
+      "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-legislation-defending-second-amendment-rights",
+      "date": "2025-04-25",
+      "date_precision": "day",
+      "passage": "The bills I signed today further enshrine West Virginia’s strong support for the Second Amendment.",
+      "note": "Governor's office release on signing three gun-related bills",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7c8b844f8769b79f068a7cb611f7d7de4543b74912590034ce48c1e3f057902e",
+      "kind": "own-words",
+      "url": "https://patrickmorrisey.com/?p=539",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Morrisey is currently leading the national coalition of 25 states against the Biden Administration’s so-called pistol brace rule, which would transform millions of Americans into felons. He previously led the way for constitutional carry and has increased the number of states where West Virginia has gun reciprocity to 38.",
+      "note": "Campaign site issues page on pistol brace rule, carry and reciprocity",
+      "subjects": [
+        "pistol braces",
+        "permitless carry",
+        "reciprocity"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "54427b7f9055993761a4ea3af5f0f3514617e4bfb7203549b0cf0f73471d321a",
+      "kind": "own-words",
+      "url": "https://www.nssf.org/articles/nssf-profile-qa-west-virginia-gov-patrick-morrisey/",
+      "date": "2025-08-28",
+      "date_precision": "day",
+      "passage": "That freedom we hold so dear includes our God-given right to bear arms and, as your governor, I consider it my solemn duty to safeguard this right.",
+      "note": "NSSF Q&A answer on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -345,6 +470,21 @@
       "found": 2,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Patrick Morrisey\" West Virginia Governor guns gun safety gun rights position candidate questionnaire: finished; 6 pages listed, 6 opened, 0 would not open; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

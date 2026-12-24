@@ -102,6 +102,128 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b76315bf41ff1d0aa3a18006044081d68462b721047dfa026f8e4051092f5f7e",
+      "kind": "record",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-01-24/idaho-lawmakers-armed-teachers-volunteers-school",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "sponsored bill letting school staff carry concealed guns on campus",
+      "note": "sponsored bill letting school staff carry concealed guns on campus The page says: The bill from Rep. Ted Hill (R-Eagle) and the National Rifle Association would only require a staff member or educator to hold an enhanced concealed weapons license and to notify the school’s principal and district superintendent that they’re carrying a gun.",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a26faa1ae837465e0c05e9cbfa97623f9e59010e6f50158782de1235292b6cd0",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-01-24/idaho-lawmakers-armed-teachers-volunteers-school",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "passage": "You can’t sit back and passively hope it’s going to be OK. This allows people to step up and defend.",
+      "note": "Committee remark on his bill for armed school staff",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d17f2cea3a41872c933a133ded787415ca4a6b2a94afe4d6d0c847e37fb4a91b",
+      "kind": "own-words",
+      "url": "https://cdapress.com/news/2025/feb/18/idaho-lawmaker-says-schools-are-soft-target-as-gop-tries-once-more-to-arm-teachers",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "passage": "Is it, (attackers) hate children? Or is it a soft target? I think the reality is, it’s a soft target.",
+      "note": "House committee remark introducing revised bill to arm school employees",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7f7afc07792952bb744e9fa7b1baf23afa823ac546ba474511ce128e081b24ae",
+      "kind": "own-words",
+      "url": "https://cdapress.com/news/2025/feb/18/idaho-lawmaker-says-schools-are-soft-target-as-gop-tries-once-more-to-arm-teachers",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "passage": "Because everybody’s armed. If people think you’re armed, it makes a difference. People are polite.",
+      "note": "House committee remark on armed citizens, supporting school carry bill",
+      "subjects": [
+        "carrying a gun",
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "aaa9bc691033113cdfe17bb047c3368e81681d9ea6657eceafadc168ff01fafb",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-01-24/idaho-lawmakers-armed-teachers-volunteers-school",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "passage": "A lot of people are not going to like this, the people that are scared of guns, that guns are going to jump up and shoot them,",
+      "note": "Committee remark on his armed school staff bill",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4633fe972e414137e548feaefc422897ddee88ac21bc3bf08a3c5123f7453e61",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2024-01-24/idaho-lawmakers-armed-teachers-volunteers-school",
+      "date": "2024-01-24",
+      "date_precision": "day",
+      "passage": "Focus on the [20 dead kids] stacked up in a classroom. We can stop that.",
+      "note": "Committee remark on his armed school staff bill",
+      "subjects": [
+        "carrying in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -118,6 +240,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Ted Hill\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 6 passages or acts kept"
+      ],
+      "found": 6,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

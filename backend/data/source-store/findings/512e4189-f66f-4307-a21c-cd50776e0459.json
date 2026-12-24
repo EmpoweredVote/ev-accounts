@@ -24,85 +24,25 @@
       }
     },
     {
-      "id": "b84fcbaf0f7ea01a55d41f566b7f733c6949c6a6931ebc51c42fd77543221376",
+      "id": "5085e845ea5999c28ed55a0b04bebea331e3762c3d690427428e22f3df9891ad",
       "kind": "record",
-      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SJR19",
-      "date": "2025-05-18",
-      "date_precision": "day",
-      "instrument_id": "AK-SJR-19-2025",
-      "act": "yea",
-      "motion": "House (H) PASSED Y38 N2 #1302",
-      "gate_by_topic": {
-        "fossil-fuels": "near-unanimous"
-      },
-      "note": "AK House, House (H) PASSED Y38 N2 #1302, 2025-05-18: yea (tally 38–2); census gate: near-unanimous.",
+      "url": "https://juneauempire.com/news/ban-on-gun-limits-during-emergencies-passes-house",
+      "date": "2023-05",
+      "date_precision": "month",
+      "act": "nay",
+      "motion": "Juneau Empire reports her vote against HB 26, barring firearm restrictions during disaster declarations",
+      "note": "Juneau Empire reports her vote against HB 26, barring firearm restrictions during disaster declarations The page says: Hannan and Juneau Democratic Rep. Andi Story voted against the bill.",
       "subjects": [
-        "Urges Congress to give Alaska 90 percent of federal oil and gas lease revenue from the Arctic refuge and the petroleum reserve"
+        "gun rights",
+        "emergency firearm restrictions"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
-        "fetched_at": "2026-12-24T05:56:21.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-SJR-19-2025.openstates.txt",
-          "sha256": "9f45f4979e665116e5faaae33c0989de64433c7bbcd2018d5e778d2a39fb1d84"
-        }
-      }
-    },
-    {
-      "id": "2556cde14587d1ba85da73a4adf43201f4ae09f2ebfbdd28bde4008eafb514fa",
-      "kind": "record",
-      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=HJR20",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "AK-HJR-20-2023",
-      "act": "sponsor",
-      "motion": "co sponsor, Open States sponsor list",
-      "note": "co sponsor of AK-HJR-20-2023 (Open States sponsor list): Urging withdrawal of proposed Bureau of Land Management regulations affecting the National Petroleum Reserve in Alaska; and urging meaningful engagement with tribes, local governments, and affected communities..",
-      "subjects": [
-        "Urges withdrawal of a proposed federal rule restricting development in the petroleum reserve"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
-        "fetched_at": "2026-12-24T05:56:21.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-20-2023.openstates.txt",
-          "sha256": "b2b614ae115a8bfc4905530d5cfa79c8a9439ebb2e89e794e4c143adb01c71ac"
-        }
-      }
-    },
-    {
-      "id": "c75740021fdc2ee1d85f2ff9ec5d3ed3ab8a7093086cfa1a7ab7b849fee71ebb",
-      "kind": "record",
-      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HJR27",
-      "date": "2025",
-      "date_precision": "year",
-      "instrument_id": "AK-HJR-27-2025",
-      "act": "sponsor",
-      "motion": "co sponsor, Open States sponsor list",
-      "note": "co sponsor of AK-HJR-27-2025 (Open States sponsor list): Supporting a comprehensive energy and economic strategy for the state; urging the federal government to disburse previously appropriated funds for energy and infrastructure projects; affirming the principle of energy equity and committing to a future-oriented energy strategy for the state; encouraging state agencies to aggressively pursue opportunities to develop and process critical minerals; directing state agencies to coordinate energy and economic planning; and championing a unified voice in support of the state's full development potential..",
-      "subjects": [
-        "Commits to a strategy that includes producing fossil fuels along with renewables and critical minerals",
-        "Urges federal support and permitting coordination for developing the state's natural gas"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
-        "fetched_at": "2026-12-24T05:56:21.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/AK-HJR-27-2025.openstates.txt",
-          "sha256": "dbc97a82144ef3f5baf19f31a63e7edfabafb79852789b5d96df47b530282a1c"
-        }
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -193,6 +133,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andi Story\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

@@ -622,58 +622,25 @@
       }
     },
     {
-      "id": "90b4ac83a048a7054cd9cc30756abc3ef1a65db10a5959e74459ad8db6bf22d8",
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
       "kind": "record",
-      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=87R&Bill=SB367",
-      "date": "2021-05-24",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
       "date_precision": "day",
-      "instrument_id": "TX-SB-367-2021",
-      "act": "yea",
-      "motion": "Read 3rd time RV#1398",
-      "gate_by_topic": {
-        "fossil-fuels": "none"
-      },
-      "note": "TX House, Read 3rd time RV#1398, 2021-05-24: yea (tally 92–51); census gate: none.",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
       "subjects": [
-        "Makes drilling permit applicants in large counties disclose a past well blowout at an adjacent site"
+        "the result of the 2020 presidential election"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "2020-election"
       ],
       "provenance": {
-        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
-        "fetched_at": "2026-12-24T05:45:09.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SB-367-2021.engrossed.txt",
-          "sha256": "dc07d141ea8eb295f5eb86f6fe5802e3643dc42602412d63b7be96abbd1ea66c"
-        }
-      }
-    },
-    {
-      "id": "bb1031a80c908abbcc3fcc365e8d62e153cd6c06b01807a21852bc8a12e63437",
-      "kind": "record",
-      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=88R&Bill=HB1194",
-      "date": "2023",
-      "date_precision": "year",
-      "instrument_id": "TX-HB-1194-2023",
-      "act": "sponsor",
-      "motion": "prime sponsor, LegiScan sponsor list",
-      "note": "prime sponsor of TX-HB-1194-2023 (LegiScan sponsor list): Relating to the requirement of a public hearing on certain applications for a permit to drill an oil or gas well..",
-      "subjects": [
-        "Bars approval of new wells within 1,500 feet of schools and child-care facilities unless a public hearing is held and comments are considered"
-      ],
-      "topic_keys": [
-        "fossil-fuels"
-      ],
-      "provenance": {
-        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
-        "fetched_at": "2026-12-24T05:45:41.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-HB-1194-2023.introduced.txt",
-          "sha256": "bb55778ccb27e4bcc807313c725569a75feb6ccf767ccf79947f509bdc6665f8"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.617Z",
+        "method": "webfetch"
       }
     }
   ],
@@ -764,6 +731,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.617Z",
+      "by": "source-collector"
     }
   ]
 }

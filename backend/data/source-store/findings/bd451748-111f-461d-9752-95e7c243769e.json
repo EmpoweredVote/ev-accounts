@@ -488,6 +488,26 @@
           "sha256": "6116d61ed568076b51ff66ad2875f1e59a1e1c954f0eabc694dc74862b6169da"
         }
       }
+    },
+    {
+      "id": "ca9a25e5a36fcca558c9027b16948ae7b044c9e9712ac8e1bcdb4bbaa8a644a1",
+      "kind": "own-words",
+      "url": "https://bdc2020-php8.o0bc.com/news/local-news/2022/09/23/marthas-vineyard-migrants-dylan-fernandes-julian-cyr",
+      "date": "2022-09-23",
+      "date_precision": "day",
+      "passage": "We must ensure the safety of asylum seekers who come to this country seeking security and a better life.",
+      "note": "Statement after migrants were flown to Martha's Vineyard.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5 search of everyone, part 3",
+        "fetched_at": "2026-12-24T05:55:00Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -573,6 +593,20 @@
       "found": 2,
       "at": "2026-11-01T01:46:22.093Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Julian Cyr\" Massachusetts state senator asylum seekers border immigration: finished; 2 pages listed, 2 opened, 0 would not open; 1 passages of own words kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
     }
   ]
 }

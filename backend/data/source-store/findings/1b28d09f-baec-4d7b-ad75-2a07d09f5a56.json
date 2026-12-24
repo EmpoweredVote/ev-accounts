@@ -1,6 +1,47 @@
 {
   "politician_id": "1b28d09f-baec-4d7b-ad75-2a07d09f5a56",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7bf430aa3bea3b16e1c1d7ef51f7368f0efe3123a4fe29d5027e8abb1df0a74b",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Kyle_Evans_Gay#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Delaware has what it takes to be a national leader on gun violence prevention. If elected, I will strengthen the historic progress we’ve made on preventing senseless gun violence in our communities",
+      "note": "Ballotpedia candidate survey answer listing key campaign messages",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "429a6edf6f40282abf8cf64f94feb9e738ad4862b81744b8f91dcdcee378bf1e",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Kyle_Evans_Gay#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Since then, I’ve worked hard to advocate and pass legislation to promote the ideals I campaigned on, including abortion access, voting rights, gun safety, and investment in childcare and education.",
+      "note": "Ballotpedia candidate survey answer describing her Senate record",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -49,6 +90,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kyle Evans Gay\" Delaware Lieutenant Governor guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

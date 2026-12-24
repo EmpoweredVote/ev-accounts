@@ -1,6 +1,93 @@
 {
   "politician_id": "b27e2c51-799a-45f8-ac0d-77d9668a0d6c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "54b9f660edc2f80ea737a601b8a3f870036ad642329007493d56f643fd6db970",
+      "kind": "own-words",
+      "url": "https://hsta.org/?p=19705",
+      "date": "2023-03-01",
+      "date_precision": "day",
+      "passage": "I still feel this bill is way too broad",
+      "note": "Said at council committee on amended Bill 57 on carrying guns in sensitive places",
+      "subjects": [
+        "carry in sensitive places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ac272e5179cfdb355e41a5637ba58a2af8846a7cab7bbebe472022819338f2c",
+      "kind": "record",
+      "url": "https://hsta.org/?p=19705",
+      "date": "2023-03-01",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "proposed an amendment to Bill 57 removing some sensitive places from the carry ban",
+      "local_record": true,
+      "note": "proposed an amendment to Bill 57 removing some sensitive places from the carry ban The page says: The Blangiardi administration opposed Councilmember Andria Tupola’s proposed amendment that removed some areas from protection. The council did not approve her amendment.",
+      "subjects": [
+        "carry in sensitive places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "10f7b4709cc809cc1b18fde26f8757b93d4852286a03385f9937c07d1cb452f3",
+      "kind": "record",
+      "url": "https://hsta.org/?p=19705",
+      "date": "2023-03-01",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted in committee against the amended Bill 57",
+      "local_record": true,
+      "note": "voted in committee against the amended Bill 57 The page says: Councilmembers Augie Tulba and Val Okimoto joined Tupola in opposing the amended bill.",
+      "subjects": [
+        "carry in sensitive places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0f79fddb3ffd145185c75426a5830f1d2436a338dd8e063431c6ca54d8e777e9",
+      "kind": "record",
+      "url": "https://staradvertiser.com/?p=1207186",
+      "date": "2022-11-30",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "voted no on first reading of Bill 57 on gun-free sensitive places",
+      "local_record": true,
+      "note": "voted no on first reading of Bill 57 on gun-free sensitive places The page says: City Council Bill 57, introduced by Mayor Rick Blangiardi’s administration, passed first reading 6-2 with Council members Augie Tulba and Andria Tupola voting “no” and Council member Heidi Tsuneyoshi absent.",
+      "subjects": [
+        "carry in sensitive places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -16,6 +103,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Andria Tupola\" Honolulu Hawaii asylum seekers border immigration: finished; 0 pages listed, 0 opened, 0 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andria Tupola\" Honolulu Hawaii guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

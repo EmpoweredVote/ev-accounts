@@ -138,6 +138,46 @@
         "fetched_at": "2026-12-23T08:30:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "809edbc517f022db789d059f84f4cb1fd624443d7e709985a03731ed24aeca53",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Idaho_House_of_Representatives_District_21B_candidate_surveys,_2022",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I believe in the 2nd Amendment right to bear arms, the right to life of the unborn, and the right to religious freedom. I will work passionately to protect our rights.",
+      "note": "Own answer to Ballotpedia 2022 candidate survey; general statement on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6aa274f6fd113df0479946077793099e5fda31879f40fb64f25f31573652df68",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Idaho_House_of_Representatives_District_21B_candidate_surveys,_2022",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I am pro-life, pro-second amendment and pro-liberty.",
+      "note": "Own answer to Ballotpedia 2022 candidate survey; general statement",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -154,6 +194,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Jeff Ehlers\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

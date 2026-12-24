@@ -22,6 +22,70 @@
         "fetched_at": "2026-12-23T18:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ba927b903f52ad1d4d20c4b4cc541846f0c3fd8c7b434cba836cbf2b49722a84",
+      "kind": "own-words",
+      "url": "https://nraila.org/articles/20231217/nebraska-nebraska-ag-deems-omaha-lincoln-s-executive-orders-illegal",
+      "date": "2023-12-15",
+      "date_precision": "day",
+      "passage": "municipalities lack the authority to regulate the possession of firearms and certain weapons in quintessential public spaces, such as parks, trails, and sidewalks…",
+      "note": "Formal AG opinion on Omaha and Lincoln orders barring guns in outdoor public spaces",
+      "subjects": [
+        "where guns may be carried",
+        "local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "36b3b09248ee55d5b8eb36f81df6f37c970d3b2ac6d195dd7472a5ce67464fb1",
+      "kind": "record",
+      "url": "https://ago.nebraska.gov/node/2543",
+      "date": "2026-04-14",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "AG office site, joined an amicus brief on lawsuits described as threatening Second Amendment rights",
+      "note": "AG office site, joined an amicus brief on lawsuits described as threatening Second Amendment rights The page says: AG Hilgers Joins Amicus Brief Pushing Back Against Overreaching Lawsuits That Threaten 2nd Amendment Rights",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e9f8713b62aa2ce24c0a4e9ba7318f6aeae3a79b91b12a03f2d9e65757971041",
+      "kind": "record",
+      "url": "https://ago.nebraska.gov/node/2389",
+      "date": "2025-04-23",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "AG office site, Opinion 25-002 on restored firearm rights when buying a handgun",
+      "note": "AG office site, Opinion 25-002 on restored firearm rights when buying a handgun The page says: Recognition of Foreign Pardons and Other Restorations of Firearms Rights in the Context of the Purchase of a Handgun",
+      "subjects": [
+        "who may have a gun",
+        "permit to buy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -59,6 +123,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mike Hilgers\" Nebraska Attorney General guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

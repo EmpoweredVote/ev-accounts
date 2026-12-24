@@ -1,6 +1,48 @@
 {
   "politician_id": "4ea7d0e3-9d3d-4f7b-bfeb-e609e0586ea9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "20c80d53381b37c898ad13370d51d90dfbd4491a3167c5f355fe17099f004911",
+      "kind": "own-words",
+      "url": "https://americas1stfreedom.org/content/philadelphia-law-enforcement-can-t-keep-track-of-its-own-firearms",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "How would you be able to tell who can legally carry a gun and who can’t if you eliminate a permit to carry a concealed weapon?",
+      "note": "Television interview quoted in an Oct 2023 article, on a state proposal to carry without a permit",
+      "subjects": [
+        "permitless carry",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2cd0ab4455af8d32d971be28673c7406c98751b55764944dd420cf20ef1e240e",
+      "kind": "own-words",
+      "url": "https://americas1stfreedom.org/content/philadelphia-law-enforcement-can-t-keep-track-of-its-own-firearms",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "You want everybody walking around the streets with guns?",
+      "note": "Same television interview, on a state proposal to carry without a permit",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -18,6 +60,35 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "border-security",
+      "season": 3,
+      "subjects": [
+        "asylum",
+        "border immigration"
+      ],
+      "places": [
+        "search 1 \"Rochelle Bilal\" Philadelphia Pennsylvania asylum seekers border immigration: finished; 2 pages listed, 1 opened, 1 would not open; no words of the person on asylum at the border"
+      ],
+      "found": 0,
+      "at": "2026-12-24T05:55:00Z",
+      "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Rochelle Bilal\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

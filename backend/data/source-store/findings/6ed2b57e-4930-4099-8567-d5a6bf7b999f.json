@@ -992,32 +992,25 @@
       }
     },
     {
-      "id": "6363123f0cb3d547cce552428cfcd45bb78b386f6ecaf7d2cc5453f75c1af219",
+      "id": "58682ee3e442316373fe7cdaf943727757d57e4c07044258d41773e71a89190a",
       "kind": "record",
-      "url": "http://www.legis.state.tx.us/BillLookup/History.aspx?LegSess=85R&Bill=SCR26",
-      "date": "2017-05-24",
+      "url": "https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf",
+      "date": "2021-06-21",
       "date_precision": "day",
-      "instrument_id": "TX-SCR-26-2017",
-      "act": "yea",
-      "motion": "Adopted RV#1769",
-      "gate_by_topic": {
-        "fossil-fuels": "near-unanimous"
-      },
-      "note": "TX House, Adopted RV#1769, 2017-05-24: yea (tally 141–4); census gate: near-unanimous.",
+      "passage": "This expansion of safe, secure voting led to an election with historic turnout.",
+      "act": "signed",
+      "motion": "Signed: letter of state legislators to the leaders of Congress on voting laws, June 21, 2021",
+      "note": "Letter of state legislators to the leaders of Congress, asking for national voting laws, printed in full with all names in this file. The sentence is about voting in 2020. A signer may have held another office then. The same text was read once for every signer.",
       "subjects": [
-        "urges federal officials to review and possibly revise, delegate or eliminate rules on the oil and gas industry"
+        "the result of the 2020 presidential election"
       ],
       "topic_keys": [
-        "fossil-fuels"
+        "2020-election"
       ],
       "provenance": {
-        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
-        "fetched_at": "2026-12-24T05:45:28.000Z",
-        "method": "api",
-        "saved_copy": {
-          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-13/TX-SCR-26-2017.enrolled.txt",
-          "sha256": "c67933bd9cef00a5a3f639b30da89db787e237557af680a609327717974894eb"
-        }
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T05:37:09.615Z",
+        "method": "webfetch"
       }
     }
   ],
@@ -1101,6 +1094,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "signed papers and press archives of the state legislature, November 2020 to February 2021 (not a search by name)"
+      ],
+      "places": [
+        "opened by script: https://blogforarizona.net/wp-content/uploads/2021/06/6.21-State-Lawmaker-Letter-re-Voting-Rights_TMF.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:37:09.615Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1,6 +1,27 @@
 {
   "politician_id": "9f4d16c7-958f-5732-be31-a07d2a7ee56b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1eb8e81402936d5be7d70c4297a191a7e61d11d305618b73d7d72a56ffdc1b1e",
+      "kind": "own-words",
+      "url": "https://www.kivitv.com/news/political/elections/idaho-house-district-8-seat-b-candidate-q-a-may-primary-election",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I am 100% pro-life, pro-Second Amendment with an A rating from the NRA, pro-law enforcement, and pro-family.",
+      "note": "Own answer in KIVI primary candidate Q&A; general statement on the Second Amendment",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -83,6 +104,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brian Beckley\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }
