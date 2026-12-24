@@ -104,6 +104,26 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "85c27cc6fb63a086b85a10ebe573bf60191bb0fb00f12236dd74dc9d6d5d930e",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2022/10/voters-in-costa-mesa-irvine-dana-point-and-much-of-south-oc-are-picking-a-new-county-rep-what-do-the-candidates-say/",
+      "date": "2022-10",
+      "date_precision": "month",
+      "passage": "“No.”",
+      "note": "The question was: \"Do you believe the last presidential election was stolen?\" Written answer to a Voice of OC candidate questionnaire of 2022, so the last presidential election is that of 2020. County supervisor and candidate. The same answer stands in the questionnaire of June 2022.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-24T12:54:47.809Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -151,6 +171,19 @@
       "found": 5,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name and from a candidate questionnaire"
+      ],
+      "places": [
+        "opened by script: https://voiceofoc.org/2022/10/voters-in-costa-mesa-irvine-dana-point-and-much-of-south-oc-are-picking-a-new-county-rep-what-do-the-candidates-say/"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:54:47.809Z",
+      "by": "source-collector"
     }
   ]
 }

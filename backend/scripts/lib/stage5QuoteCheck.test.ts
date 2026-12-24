@@ -31,6 +31,13 @@ describe('passageOnPage', () => {
   it('fails an empty passage', () => {
     expect(passageOnPage('   ', page)).toBe(false);
   });
+  it('finds words round a link that stands inside quote marks, whose tags pageText turns into spaces', () => {
+    const t = pageText('<p>documentaries (D’Souza’s “<a href="https://x.org/m">2000 Mules</a>”), eyewitness accounts</p>');
+    expect(t).toContain('“ 2000 Mules ”');
+    expect(passageOnPage('documentaries (D’Souza’s “2000 Mules”), eyewitness accounts', t)).toBe(true);
+    expect(passageOnPage('documentaries (D’Souza’s “2001 Mules”), eyewitness accounts', t)).toBe(false);
+    expect(passageOnPage('documentaries (D’Souza’s 2000 Mules), eyewitness accounts', t)).toBe(false);
+  });
 });
 
 describe('namesParty', () => {
