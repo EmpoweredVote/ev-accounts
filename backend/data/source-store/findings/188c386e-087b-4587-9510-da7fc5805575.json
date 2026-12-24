@@ -1053,6 +1053,229 @@
         "fetched_at": "2026-12-23T21:31:12.599Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f5bca38da1248b06d8c48ca743dfe040fdc8a49c335d5500e9bde5177c27dae8",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015-03-03",
+      "date_precision": "day",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2015-03-03: yea (tally 20–10); census gate: none.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "8e3f96257d989eec3f584b2471a6f38c4ecd8cd62fad7966b489118edc5b9b46",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/69612",
+      "date": "2018-04-19",
+      "date_precision": "day",
+      "instrument_id": "AZ-HB-2003-2018",
+      "act": "yea",
+      "motion": "Senate - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ Senate, Senate - Third Reading, 2018-04-19: yea (tally 18–12); census gate: none.",
+      "subjects": [
+        "Widens a narrow coal-refining exemption so cities cannot tax any sale of coal, as part of wider coal sales tax relief"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:26:19.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HB-2003-2018.chaptered.txt",
+          "sha256": "772f73c55f912fa19789b76754750f17ed84428151fff98ae50ff3d11837567e"
+        }
+      }
+    },
+    {
+      "id": "a3cb59ee1ed0de0669df8b1fcc578a82ec0448b7e1566bd2ad93d9c014da16a3",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019-02-14",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2019-02-14: yea (tally 31–29); census gate: none.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "da8423a5c9187d543477e888a14850a5174d2ef95a8d526dd5dafc8317e12c08",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "AZ House, House - Third Reading, 2024-02-28: yea (tally 31–28); census gate: none.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
+    },
+    {
+      "id": "50b425c4539991e6d64384f53e2fadc2e225eb93617876b6f8e33f62f126fd25",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/84873",
+      "date": "2026-06-12",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1336-2026",
+      "act": "yea",
+      "motion": "House - Third Reading",
+      "gate_by_topic": {
+        "fossil-fuels": "multi-subject"
+      },
+      "note": "AZ House, House - Third Reading, 2026-06-12: yea (tally 51–3); census gate: multi-subject.",
+      "subjects": [
+        "lengthens state land exploration permits, defined to cover oil and gas, from one-year terms capped at five years to five-year terms capped at ten"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5); operative_text holds only the parts around the reader quotes, the whole bill is the saved copy",
+        "fetched_at": "2026-12-24T00:27:55.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SB-1336-2026.chaptered.txt",
+          "sha256": "3dabb8c482f252180132dd26f605dfdbd50597333f1717c12cb7d118416763b8"
+        }
+      }
+    },
+    {
+      "id": "cfb9ed34cbde9792046824c1bf98e4d2fe5a80d6e71344abc6befd5c1057cdc3",
+      "kind": "record",
+      "url": "http://www.azleg.gov/DocumentsForBill.asp?Session_ID=114&Bill_Number=SCM1001",
+      "date": "2015",
+      "date_precision": "year",
+      "instrument_id": "AZ-SCM-1001-2015",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-SCM-1001-2015 (LegiScan sponsor list): National monument designation; opposition.",
+      "subjects": [
+        "Asks the President not to designate a monument that the text says would restrict mining and energy development"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:31:32.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-SCM-1001-2015.enrolled.txt",
+          "sha256": "8c694436c4b408823d36436dceb114ff94d211910e9693c8ea324678a44c105c"
+        }
+      }
+    },
+    {
+      "id": "0043fddff6ecf87b9b3944a686023aacda95931de3b03a3256f8374dea954eda",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/71621",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCM-2005-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HCM-2005-2019 (LegiScan sponsor list): National monument designation; opposition.",
+      "subjects": [
+        "Asks Congress not to create a national monument that would close the land to mining and mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:43.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2005-2019.enrolled.txt",
+          "sha256": "cbe30397e908befdee5efe82d3edd402a63c26c653f3cbe5a60a2b3b4b049fd3"
+        }
+      }
+    },
+    {
+      "id": "58a47e9efc419f139b9845e5cdf2d10fb671f983b60ad22f5186d2097a588f43",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "AZ-HCM-2006-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, LegiScan sponsor list",
+      "note": "prime sponsor of AZ-HCM-2006-2024 (LegiScan sponsor list): Federal lands; natural resources; permission.",
+      "subjects": [
+        "Asks Congress to bar new federal land designations and mineral withdrawals in Arizona without congressional, state and county approval"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan copy on disk (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T00:26:57.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-8/AZ-HCM-2006-2024.enrolled.txt",
+          "sha256": "3dee7915e8d984d2ce465c47861c0085f84df388e9dc129157c062e6d4bb762e"
+        }
+      }
     }
   ],
   "searches": [

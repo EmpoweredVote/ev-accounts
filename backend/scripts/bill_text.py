@@ -365,6 +365,9 @@ def make_text(blob, ftype, state):
 SPELLED = {'H': 'HOUSE', 'S': 'SENATE', 'A': 'ASSEMBLY', 'L': 'LEGISLATIVE'}
 
 
+BILL_WORDS = re.compile(r'(?i)enact|amend|section|sec\.|resolv|repeal|congress disapproves|memorialists?,')
+
+
 def number_seen(c, head):
     """The bill's own number in the front of the document, in any of the ways legislatures print it."""
     k, n = c['kind'], c['number']; h = re.sub(r'\s+', ' ', head)
@@ -376,6 +379,7 @@ def number_seen(c, head):
         pats = [rf"(?<![A-Za-z])(?:{dotted}|{SPELLED[k[0]]} {full.get(k[1:], 'BILL')})\s*(?:{yy})[A-Z]?-0*{n}(?!\d)"]
     if k == 'LD': pats += [rf'(?:L\.\s?D\.|LEGISLATIVE DOCUMENT){no}']
     if k.endswith('JR') or k.endswith('CR') or k.endswith('R'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+(?:JOINT |CONCURRENT )?(?:RESOLUTION|CONSTITUTIONAL AMENDMENT){no}"]
+    if k[1:] in ('JM', 'CM', 'M'): pats += [rf"\b{SPELLED.get(k[0], '#')}\s+{ {'J': 'JOINT ', 'C': 'CONCURRENT '}.get(k[1:-1], '')}MEMORIAL{no}"]   # Idaho prints no abbreviation
     if c['state'] == 'SC' and (int(n) >= 3000) == (k[0] == 'H'): pats += [rf'\bBill 0*{n}(?!\d)']   # one number series: the House starts at 3000
     if c['state'] == 'MA' and k in ('HD', 'SD'): pats += [rf'\b{SPELLED[k[0]]} DOCKET, NO\.? 0*{n}(?!\d)']
     if c['state'] == 'TX': h = re.sub(r'\.A?\s?No\.A', '. No. ', h)   # a hard space that the PDF text gives as "A"
@@ -395,7 +399,7 @@ def check_identity(c, blob, ftype, text, url, session_proof=None):
     if len(f) < ot.MIN_CHARS: raise Refusal('error-page', f'only {len(f)} characters of text (an error page or an empty script page)')
     hit = [w for w in ot.BLOCKED if w in low[:3000]]
     if hit: raise Refusal('error-page', f'reads as a block or error page ({hit[0]!r})')
-    if not re.search(r'(?i)enact|amend|section|sec\.|resolv|repeal|congress disapproves', f): raise Refusal('wrong-document', 'no words of a bill (enact, amend, section, resolved, Congress disapproves)')
+    if not BILL_WORDS.search(f): raise Refusal('wrong-document', 'no words of a bill (enact, amend, section, resolved, memorialist, Congress disapproves)')
     tm = re.search(r'(?is)<title[^>]*>(.*?)</title>', raw[:20000])   # Minnesota prints its site menu first: the page's title names the bill
     front = (html.unescape(tm[1]) + ' | ' if tm else '') + f[:4000]
     draft = not number_seen(c, front) and unnumbered_draft(c, f, url, session_proof)
@@ -502,7 +506,7 @@ def save(store, c, version, vdate, url, blob, obtained, method, evidence, fetche
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
 
 
-AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$')   # one amendment, never the bill
+AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|legislature\.idaho\.gov/.*/[hs][a-z]*\d+a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$')   # one amendment, never the bill
 
 
 def wanted(texts, version):

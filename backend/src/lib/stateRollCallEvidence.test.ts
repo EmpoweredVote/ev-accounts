@@ -1264,6 +1264,17 @@ describe('state roll-call pages — reading Kansas', () => {
     expect(stateRollCallLinesFor(KS_H23, h23, 'Blew', 'Tory Marie Blew')[0]).toMatch(/: Tory Blew voted Yea\.$/);
   });
 
+  it('reads a vote on a resolution, which the current site files under /resolutions/ and not /bills/', () => {
+    // SCR 1603 of 2023-2024 (2026-12-23): all three of its votes were refused, "the page does not name one bill of this session"
+    const bill = ksPage('ks-2026-senate-vote_407_HB2535');
+    const res = bill.split('/b2025_26/bills/HB2535/">HB 2535').join('/b2025_26/resolutions/SCR1603/">SCR 1603');
+    expect(res.split('/resolutions/SCR1603/').length - 1).toBe(2); // the tamper applied to both places the page names it
+    const url = KS_S26.replace('HB2535', 'SCR1603');
+    expect(ksRender(url, res).split('\n')[0]).toBe('Kansas Senate vote vote_407_SCR1603 (2025-2026), SCR 1603, 2026-04-11.');
+    // the two places must still name the same measure
+    expect(ksWhy(url, tamper(res, '/resolutions/SCR1603/">SCR 1603', '/resolutions/SCR1604/">SCR 1604'))).toMatch(/does not name one bill/);
+  });
+
   it('refuses a vote on a motion, and knows which questions are votes on the bill', () => {
     expect(ksWhy(KS_S17_MOTION, ksPage('ks-2017-senate-je_20170601142214_051767'))).toMatch(/^the question is not a vote on the bill/);
     for (const q of ['Final Action - Passed as amended', 'Emergency Final Action - Not passed', 'Conference Committee Report was adopted',
