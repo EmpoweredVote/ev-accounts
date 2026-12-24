@@ -1,6 +1,89 @@
 {
   "politician_id": "5d4f74d3-6712-428f-927e-3f05a8fd77c1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f0414f6d7c4edddb5ccbdfdb55ded7e51ec3fa6d6c98882b2efc9481f01f4cd0",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2024/09/08/safer-gun-laws-will-only-come-through-the-ballot-box/",
+      "date": "2024-09-08",
+      "date_precision": "day",
+      "passage": "None of those roles come with the power or ability to reverse the state’s decision allowing kids to carry guns on our college campuses, allowing folks to carry guns without a permit. Nor to do anything about the state’s decision to block universal background checks, safe storage measures, or laws (adopted by half of all states) to temporarily confiscate guns in dangerous situations.",
+      "note": "Opinion column by him as Atlanta City Council member after Apalachee High School shooting; on campus carry, permitless carry, background checks, safe storage and red-flag laws",
+      "subjects": [
+        "permitless carry",
+        "background checks",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "35124215ab595ea8d89386bd8d5e7a92e6c8e729b298838af6800593805b3536",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2024/09/08/safer-gun-laws-will-only-come-through-the-ballot-box/",
+      "date": "2024-09-08",
+      "date_precision": "day",
+      "passage": "A harsh truth came into a greater – and more painful – focus after Wednesday’s tragedy at Apalachee High School: State leaders are not going to fix our lax, dangerous, and deadly gun laws.",
+      "note": "Opinion column by him; on Georgia state gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "0c5a7f5d025f9447734eb1cbb0aaa1a76cb9f752c6ab24ea8757a2b667d6454d",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2024/09/08/safer-gun-laws-will-only-come-through-the-ballot-box/",
+      "date": "2024-09-08",
+      "date_precision": "day",
+      "passage": "State leaders are failing us on gun laws – they have chosen inaction while lives are literally on the line.",
+      "note": "Opinion column by him; on state legislature and gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d5ba86e16405a73fdbbaf67275afd47586048d7fd2eeb66a657442303efce03e",
+      "kind": "own-words",
+      "url": "https://roughdraftatlanta.com/2024/09/08/safer-gun-laws-will-only-come-through-the-ballot-box/",
+      "date": "2024-09-08",
+      "date_precision": "day",
+      "passage": "Our state needs gun laws that make us safer. The only way we will get them is through the ballot box.",
+      "note": "Opinion column by him; closing on state gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +128,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 5 pages listed, 4 opened and read, 1 not (refused, robots.txt, gone or skipped); 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

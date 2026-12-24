@@ -1,6 +1,69 @@
 {
   "politician_id": "c4695cd1-c251-4c00-ab4e-b84a898b9661",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2db63329a0d5e61e2fc0e10446663b4a71777621f839f4a53b997d314c4d0b47",
+      "kind": "own-words",
+      "url": "https://couriertexas.com/2025/12/23/tejano-icon-bobby-pulido-says-trump-duped-south-texas-now-hes-running-for-congress/",
+      "date": "2025-12-23",
+      "date_precision": "day",
+      "passage": "When you ask the bank for a loan, they ask for references because they don’t trust your word. When you go to buy a gun, they shouldn’t just take your word for it. We need more effective legislation to keep guns out of the hands of the troubled people who are committing these atrocities.",
+      "note": "Interview as congressional candidate, on checks when buying a gun",
+      "subjects": [
+        "background checks",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2f4ef400d6e66d31eca566a5adb2f8a3d06c10d4df7aaeb1814635abc35938e2",
+      "kind": "own-words",
+      "url": "https://couriertexas.com/2025/12/23/tejano-icon-bobby-pulido-says-trump-duped-south-texas-now-hes-running-for-congress/",
+      "date": "2025-12-23",
+      "date_precision": "day",
+      "passage": "I have an arsenal of weapons. I’m not one of those Republicans who wants to pose with my arsenal—I don’t believe in that—but I do own a lot of firearms. I don’t think we need more gun control; we need more effective gun control.",
+      "note": "Interview as congressional candidate, on gun control",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "1d224bd671176fb104291bc86d528c9d7203aac1e7475e7c3ff7df9aca13d3e4",
+      "kind": "own-words",
+      "url": "https://couriertexas.com/2025/12/23/tejano-icon-bobby-pulido-says-trump-duped-south-texas-now-hes-running-for-congress/",
+      "date": "2025-12-23",
+      "date_precision": "day",
+      "passage": "In South Texas, it’s not if you own a gun—it’s how many guns you have. You can’t come out trying to ban certain things; people don’t like that here. I have to reassure people that I’m not gonna take away their guns.",
+      "note": "Interview as congressional candidate, on gun bans and gun ownership",
+      "subjects": [
+        "gun bans",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +79,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 17 pages listed, 10 opened and read, 7 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }

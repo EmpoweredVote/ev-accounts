@@ -1,6 +1,134 @@
 {
   "politician_id": "21664fc0-3333-4b49-bd27-852e8ed9804c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "729f1e67059f664e27d6b840352b68df80ed6ea736b41c82aa852cce044d1aa8",
+      "kind": "own-words",
+      "url": "https://drpanforcongress.com/home",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Dr. Pan is committed to keeping our communities safe and has taken on the NRA by fighting for common-sense gun safety laws. In Congress he’ll work to institute universal background checks and a ban on assault weapons.",
+      "note": "the person's own campaign site for the live 2026 race, in the third person",
+      "subjects": [
+        "background checks",
+        "assault weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "de9d12207716168522221fe75f0f43bf34ad629395a718742f0f1e49b0bf9327",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202120220SB918",
+      "date": "2022-04-18",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-918-2022",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB918 Portantino",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB918 Portantino, 2022-04-18: yea (tally 28–6); census gate: none.",
+      "subjects": [
+        "concealed-carry license without good-cause test, age 21, 16-hour training",
+        "list of places where licensees may not carry",
+        "firearm bans in airports, state buildings and near schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "552008db08e28a6f06573093b18cd0c6408570a87cf72897c0fb231c57199e06",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_880&sess=1516&house=S",
+      "date": "2016-05-19",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-880-2016",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB880 Hall",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB880 Hall, 2016-05-19: yea (tally 24–14); census gate: none.",
+      "subjects": [
+        "assault weapon definition tied to fixed vs detachable magazines",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "881de4a75256a363fdaf4844d4b0e053554c298e41f01efbfa128b4e20138631",
+      "kind": "record",
+      "url": "http://www.leginfo.ca.gov/cgi-bin/postquery?bill_number=sb_1446&sess=1516&house=S",
+      "date": "2016-05-19",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-1446-2016",
+      "act": "yea",
+      "motion": "Senate 3rd Reading SB1446 Hancock",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Senate 3rd Reading SB1446 Hancock, 2016-05-19: yea (tally 22–15); census gate: none.",
+      "subjects": [
+        "possessing a large-capacity magazine is an infraction from July 1, 2017",
+        "owners must remove, sell, destroy or surrender such magazines",
+        "exceptions for retired peace officers, museums, old firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "b630d36f166d1a1aa81e0a067ab86a51f54c076a712cd91f75a14eeae5cb72d6",
+      "kind": "record",
+      "url": "http://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=201920200SB61",
+      "date": "2019-09-13",
+      "date_precision": "day",
+      "instrument_id": "CA-SB-61-2019",
+      "act": "yea",
+      "motion": "Unfinished Business SB61 Portantino",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "CA Senate, Unfinished Business SB61 Portantino, 2019-09-13: yea (tally 28–11); census gate: none.",
+      "subjects": [
+        "minimum age 21 to buy a semiautomatic centerfire rifle from a dealer",
+        "one handgun or semiautomatic rifle purchase per 30 days"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)",
+        "fetched_at": "2026-12-24T12:56:53Z",
+        "method": "api"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +144,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "five searches (own site; questionnaires; interviews; votes and letters; earlier offices): finished; 16 pages listed, 10 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:56:53Z",
+      "by": "gun-policy Stage 5 miss test, five searches (steps 38 and 39)"
     }
   ]
 }
