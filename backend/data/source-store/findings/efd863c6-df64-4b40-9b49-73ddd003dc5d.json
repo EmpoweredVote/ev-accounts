@@ -4053,6 +4053,58 @@
           "sha256": "1558ea794a2c4cae755c64cf4cf54238271c5fc9529c4150fd1cb369fe593c6c"
         }
       }
+    },
+    {
+      "id": "72383011b48c16e11e9f5e1c591fb49d8568a17e9adfeba35c95e378c85ecf55",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/68",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-68-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-07",
+      "note": "co sponsor of US-HJRES-68-2017 (cosponsor 2017-02-07): HJRES 68 (115th Congress): Providing for congressional disapproval under chapter 8 of title 5 of the United States Code of a rule submitted by the Bureau of Land Management relating to standards for measurement and reporting of gas removed or sold from Federal and Indian lands and areas subject to communitization agreements.",
+      "subjects": [
+        "Cancels the federal rule on measuring gas from federal and Indian leases"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:55:23.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HJRES-68-2017.introduced.txt",
+          "sha256": "32375ee50cf1335b112181409cfd179b5d85900ef9dbb6412d2e0920d790de9d"
+        }
+      }
+    },
+    {
+      "id": "cf46af39b6b82337cc7d0318c698193b5456478234be3bd541d7ee1f34e65b43",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/71",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-71-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-02-14",
+      "note": "co sponsor of US-HJRES-71-2017 (cosponsor 2017-02-14): HJRES 71 (115th Congress): Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Office of Natural Resources Revenue of the Department of the Interior relating to consolidated Federal oil and gas and Federal and Indian coal valuation reform.",
+      "subjects": [
+        "Cancels the federal rule on valuing oil, gas and coal for royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:55:30.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HJRES-71-2017.introduced.txt",
+          "sha256": "b0728ca6e7237cbf006998a2fe438435ce783fc63a4826ce9eaa299aaf6d024d"
+        }
+      }
     }
   ],
   "searches": [

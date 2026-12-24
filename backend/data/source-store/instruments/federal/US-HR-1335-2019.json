@@ -1,0 +1,71 @@
+{
+  "id": "US-HR-1335-2019",
+  "scope": "federal",
+  "title": "HR 1335 (116th Congress): Safe COAST Act",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/house-bill/1335",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/1/hr/BILLS-116hr1335ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 HR 1335 IH: Safe Coasts, Oceans, And Seaside Towns Act U.S. House of Representatives 2019-02-25 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. I 116th CONGRESS 1st Session H. R. 1335 IN THE HOUSE OF REPRESENTATIVES February 25, 2019 Ms. Barragán (for herself, Mr. Price of North Carolina, and Mr. Crist) introduced the following bill; which was referred to the Committee on Natural Resources A BILL To provide that the production safety systems rule and the well control rule in section 250 of title 30, Code of Federal Regulations, shall have the same force and effect of law as if such rules had been enacted by an Act of Congress, and for other purposes. 1. Short title This Act may be cited as the Safe Coasts, Oceans, And Seaside Towns Act or the Safe COAST Act. 2. Force and effect of production safety systems rule and the well control rule Subparts D, E, F, G, H, and Q of section 250 of title 30, Code of Federal Regulations (as in effect on January 1, 2018), shall have the same force and effect of law as if such subparts had been enacted by an Act of Congress. 3. Study on BSEE offshore oil and gas operations inspection program The Secretary of the Interior shall contract with the National Academies of Sciences, Engineering, and Medicine to complete, not later than 21 months after the date of the enactment of this Act, the study entitled Review and Update of Bureau of Safety and Environmental Enforcement Offshore Oil and Gas Operations Inspection Program that the Secretary of the Interior had previously contracted with the National Academies of Sciences, Engineering, and Medicine to complete.",
+  "sponsors": [
+    {
+      "name": "Nanette Diaz Barragán",
+      "politician_id": "5bd54ac0-c8b9-486c-844c-ecc4313e5de7",
+      "role": "prime",
+      "version": "introduced 2019-02-25"
+    },
+    {
+      "name": "DAVID PRICE",
+      "role": "co",
+      "version": "cosponsor 2019-02-25"
+    },
+    {
+      "name": "Charlie Crist",
+      "role": "co",
+      "version": "cosponsor 2019-02-25"
+    },
+    {
+      "name": "Vern Buchanan",
+      "politician_id": "8ee77a4f-4653-45d4-ab9c-15061ff4ecbb",
+      "role": "co",
+      "version": "cosponsor 2019-05-01"
+    },
+    {
+      "name": "Francis Rooney",
+      "role": "co",
+      "version": "cosponsor 2019-05-01"
+    },
+    {
+      "name": "Jared Huffman",
+      "politician_id": "960e5acd-c847-4c8b-9a00-980483647849",
+      "role": "co",
+      "version": "cosponsor 2019-05-20"
+    },
+    {
+      "name": "Debbie Wasserman Schultz",
+      "politician_id": "097623b0-3063-4943-a13c-89d213ca5829",
+      "role": "co",
+      "version": "cosponsor 2019-05-20"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+    "fetched_at": "2026-12-24T14:57:13.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-HR-1335-2019.introduced.txt",
+      "sha256": "29494b4538410887d201cf7f4dac4d3191e48f6fb38e15308c82d40e794763be"
+    }
+  }
+}

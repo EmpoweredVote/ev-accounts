@@ -2369,6 +2369,84 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "222d2b8aadee476b6f6f56ff4573de1cc6ddd7b69f24b125ce03e1dede9c0353",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/3802",
+      "date": "2022",
+      "date_precision": "year",
+      "instrument_id": "US-S-3802-2022",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2022-03-10",
+      "note": "co sponsor of US-S-3802-2022 (cosponsor 2022-03-10): S 3802 (117th Congress): Big Oil Windfall Profits Tax Act.",
+      "subjects": [
+        "Puts a per-barrel windfall profits tax on large crude oil producers and importers"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:56:50.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-3802-2022.introduced.txt",
+          "sha256": "008eab5d28d20ba5d9c6d18385c0030515996fe901db26019b4750ca2167cf1c"
+        }
+      }
+    },
+    {
+      "id": "02af1941d656d929a18810eb5ade63e8f75698d10cf41ed95c9341b6380daae5",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/1710",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-1710-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-02-27",
+      "note": "co sponsor of US-S-1710-2017 (cosponsor 2018-02-27): S 1710 (115th Congress): Close Big Oil Tax Loopholes Act.",
+      "subjects": [
+        "Limits the deduction for drilling costs"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:57:20.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-1710-2017.introduced.txt",
+          "sha256": "f026ede8ec7f1c72039faf382369205b592e2c71d0e931534065f27c86e4687e"
+        }
+      }
+    },
+    {
+      "id": "531b8cbf37f027c514e769a143af1403f2557cca2a485b07187054dae1083fd3",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/1167",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-1167-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-04-15",
+      "note": "co sponsor of US-S-1167-2021 (cosponsor 2021-04-15): S 1167 (117th Congress): End Polluter Welfare Act of 2021.",
+      "subjects": [
+        "Ends the tax credit for oil and gas from marginal wells"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:58:46.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-1167-2021.introduced.txt",
+          "sha256": "38274900933ccd7c1e31532e908779e7150885ac8b0e3f946201c18f605f08be"
+        }
+      }
     }
   ],
   "searches": [

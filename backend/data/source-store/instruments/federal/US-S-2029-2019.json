@@ -1,0 +1,38 @@
+{
+  "id": "US-S-2029-2019",
+  "scope": "federal",
+  "title": "S 2029 (116th Congress): A bill to amend the Internal Revenue Code of 1986 to permanently extend the Indian coal production tax credit, and for other purposes",
+  "urls": [
+    "https://www.congress.gov/bill/116th-congress/senate-bill/2029",
+    "https://www.govinfo.gov/bulkdata/BILLS/116/1/s/BILLS-116s2029is.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "116 S2029 IS: To amend the Internal Revenue Code of 1986 to permanently extend the Indian coal production tax credit, and for other purposes. U.S. Senate 2019-06-27 text/xml EN Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain. II 116th CONGRESS 1st Session S. 2029 IN THE SENATE OF THE UNITED STATES June 27, 2019 Mr. Daines introduced the following bill; which was read twice and referred to the Committee on Finance A BILL To amend the Internal Revenue Code of 1986 to permanently extend the Indian coal production tax credit, and for other purposes. 1. Permanent extension of Indian coal production tax credit (a) In general Section 45(e)(10) of the Internal Revenue Code of 1986 is amended— (1) in subparagraph (A), by striking the applicable dollar amount per ton of Indian coal and all that follows and inserting the following: $4.00 per ton of Indian coal—(i) produced by the taxpayer at an Indian coal production facility, and (ii) sold (either directly by the taxpayer or after sale or transfer to one or more related persons) to an unrelated person during such taxable year., and (2) by striking subparagraph (B) and inserting the following: (B) Inflation adjustment In the case of any calendar year after 2018, the dollar amount in subparagraph (A) shall be equal to the product of such dollar amount and the inflation adjustment factor determined under paragraph (2)(B) for the calendar year, except that such paragraph shall be applied by substituting 2017 for 1992.. (b) Definition of Indian coal Subparagraph (A) of section 45(c)(9) of the Internal Revenue Code of 1986 is amended to read as follows: (A) In general The term Indian coal means coal which is produced from coal reserves which are— (i) owned or controlled by an Indian tribe, (ii) owned or controlled by an enrolled member of an Indian tribe, or (iii) held in trust by the United States for the benefit of an Indian tribe or its members.. (c) Effective date The amendments made by this section shall apply to coal produced and sold after January 1, 2018.",
+  "sponsors": [
+    {
+      "name": "Steve Daines",
+      "politician_id": "24109768-01ad-4bab-b833-b7bc1d8f437d",
+      "role": "prime",
+      "version": "introduced 2019-06-27"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.7",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+    "fetched_at": "2026-12-24T14:54:32.000Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-2029-2019.introduced.txt",
+      "sha256": "a99e791c75387d8ef3896b5644041206c50df00150a0bb67f9b7aed94d0db813"
+    }
+  }
+}

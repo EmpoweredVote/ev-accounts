@@ -2355,6 +2355,84 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c2dd92c3033be8d42584818f01877608a41968bd08f0be5faaf07838574bd5e9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-bill/975",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-S-975-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-04-27",
+      "note": "co sponsor of US-S-975-2017 (cosponsor 2017-04-27): S 975 (115th Congress): A bill to amend the Internal Revenue Code of 1986 to permanently extend the Indian coal production tax credit.",
+      "subjects": [
+        "Makes the per-ton tax credit for Indian coal production permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:54:25.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-975-2017.introduced.txt",
+          "sha256": "c652849a7f0aa6c9f58a3fb2bd18fa0226e6c2a17161cc4de77baa66ff179537"
+        }
+      }
+    },
+    {
+      "id": "512553424a9a48a02979ded5878059ab06a042db8c8969c85af364c990bb6978",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/senate-joint-resolution/29",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-SJRES-29-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-03-02",
+      "note": "co sponsor of US-SJRES-29-2017 (cosponsor 2017-03-02): SJRES 29 (115th Congress): A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the final rule of the Office of Natural Resources Revenue of the Department of the Interior relating to consolidated Federal oil and gas and Federal and Indian coal valuation reform.",
+      "subjects": [
+        "Cancels the federal rule on valuing oil, gas and coal for royalties"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:54:54.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-SJRES-29-2017.introduced.txt",
+          "sha256": "7bcacf04fc312d225d517ee7852087a339a697b5c97dc2d00a0f3b1f2ec6a584"
+        }
+      }
+    },
+    {
+      "id": "467deabb8c9249a3d91b0e56aa3fbf9e23e0e9ac4dacd41ed88e084cc774e2f4",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/224",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-S-224-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-23",
+      "note": "co sponsor of US-S-224-2025 (cosponsor 2025-01-23): S 224 (119th Congress): Promoting Domestic Energy Production Act.",
+      "subjects": [
+        "Lets drillers deduct intangible drilling costs when computing income for the corporate minimum tax"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T15:01:14.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-224-2025.introduced.txt",
+          "sha256": "f7914dfe4caaa374a82227437ab751e2c4f41f3de6a09ef521ac6e13582f396f"
+        }
+      }
     }
   ],
   "searches": [

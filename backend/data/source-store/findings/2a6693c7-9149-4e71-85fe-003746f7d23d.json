@@ -1224,6 +1224,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "53dffbebb0d3e240299f3a3956773959769679f3619a39903b512ee1b52184bb",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/senate-bill/624",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-S-624-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2021-09-22",
+      "note": "co sponsor of US-S-624-2021 (cosponsor 2021-09-22): S 624 (117th Congress): Fair Returns for Public Lands Act of 2021.",
+      "subjects": [
+        "Raises the onshore oil and gas royalty rate"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk (sponsors, dates) + shared bill-text store (fossil-fuels Stage 5, step 20)",
+        "fetched_at": "2026-12-24T14:59:15.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/read-20/texts/US-S-624-2021.introduced.txt",
+          "sha256": "21e351466085d3e28674f7eed3cbf3c9c8451ca8804b5eb203208128ba5017dc"
+        }
+      }
     }
   ],
   "searches": [
