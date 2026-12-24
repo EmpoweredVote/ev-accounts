@@ -4755,6 +4755,32 @@
           "sha256": "924a7a0ec0ebf0aee860d6723cc2ace36bfde16bb1425f0632404be5a60acdf0"
         }
       }
+    },
+    {
+      "id": "06a0401ff36aed8e94d40e717996dd643754c37c6f31540ea475b8578f49be9a",
+      "kind": "record",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
+      "date": "2015-05-22",
+      "date_precision": "day",
+      "instrument_id": "CA-AB-1135-2016",
+      "act": "yea",
+      "motion": "AB 1135 AGRI. Consent Calendar Second Day Regular Session",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "CA Assembly, AB 1135 AGRI. Consent Calendar Second Day Regular Session, 2015-05-22: yea (tally 74–0); census gate: near-unanimous.",
+      "subjects": [
+        "broader assault weapon definition (no fixed magazine)",
+        "registration of newly covered assault weapons by 2018"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29)",
+        "fetched_at": "2026-10-29T23:15:37.091Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": []

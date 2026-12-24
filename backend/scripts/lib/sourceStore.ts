@@ -534,6 +534,19 @@ function checkFile(file: string, schema: z.ZodType, problems: { file: string; er
   }
 }
 
+/** A finding fetched after this must have a plain address; the ten older ones have a clean twin or no use. */
+const PLAIN_ADDRESS_FROM = '2026-12-24T08:30:00.000Z';
+
+/** New findings whose address holds a space: a note typed after it ("… (403 via curl)"), or a space not written %20. The summary writer refuses these. */
+function addressProblems(root: string): { file: string; error: string }[] {
+  return walkJson(join(root, 'findings')).flatMap((f) => {
+    let findings: { id?: string; url?: string; provenance?: { fetched_at?: string } }[];
+    try { findings = JSON.parse(readFileSync(f, 'utf8')).findings ?? []; } catch { return []; }
+    return findings.filter((x) => /\s/.test(x.url ?? '') && (x.provenance?.fetched_at ?? '') >= PLAIN_ADDRESS_FROM)
+      .map((x) => ({ file: relative(root, f), error: `finding ${(x.id ?? '').slice(0, 12)}: the address holds a space (${x.url}); write the plain address, %20 for a space, and put remarks in the note` }));
+  });
+}
+
 /** Check every file in the store against its schema. Returns one entry per problem file (or line). */
 export function validateStore(root: string): { file: string; error: string }[] {
   const problems: { file: string; error: string }[] = [];
@@ -541,6 +554,7 @@ export function validateStore(root: string): { file: string; error: string }[] {
   for (const f of walkJson(join(root, 'people'))) checkFile(f, PersonSourcesSchema, problems, root);
   for (const f of walkJson(join(root, 'jurisdictions'))) checkFile(f, JurisdictionSchema, problems, root);
   for (const f of walkJson(join(root, 'findings'))) checkFile(f, PersonFindingsSchema, problems, root);
+  problems.push(...addressProblems(root));
   for (const f of walkJson(join(root, 'law'))) checkFile(f, LawSchema, problems, root);
   const dead = storePaths(root).deadEnds;
   if (existsSync(dead)) {

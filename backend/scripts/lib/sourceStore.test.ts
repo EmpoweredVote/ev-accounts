@@ -158,6 +158,19 @@ describe('validateStore', () => {
     expect(problems[0].file).toBe('dead-ends.jsonl:3');
     expect(problems[0].error).toMatch(/duplicate of line 1/);
   });
+  it('reports a new finding whose address holds a space, and leaves an older one alone', () => {
+    const put = (url: string, at: string) => {
+      const f = { kind: 'own-words' as const, url, date: '2024-01-02', date_precision: 'day' as const, passage: 'I support background checks.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: prov(at) };
+      rmSync(root, { recursive: true, force: true });
+      upsertFindings(root, { politician_id: PID, findings: [{ id: findingId(f), ...f }], searches: [] } as unknown as PersonFindings);
+      return validateStore(root);
+    };
+    const bad = put('https://example.org/vote?id=1 (403 via curl)', '2026-12-25T00:00:00.000Z');
+    expect(bad).toHaveLength(1);
+    expect(bad[0].error).toMatch(/holds a space/);
+    expect(put('https://example.org/vote?id=1', '2026-12-25T00:00:00.000Z')).toEqual([]);
+    expect(put('https://example.org/vote?id=1 (403 via curl)', '2026-12-23T00:00:00.000Z')).toEqual([]);
+  });
   it('is clean for an empty or missing store', () => {
     expect(validateStore(root)).toEqual([]);
     expect(validateStore(join(root, 'nope'))).toEqual([]);

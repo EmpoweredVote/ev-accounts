@@ -120,7 +120,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
       if (!code.success) { refuse(file, draft, ['code file unreadable: does not match the code schema']); continue; }
       const codeRecord = readCodeRecord(codePath);
       if ('error' in codeRecord) { refuse(file, draft, [`code file unreadable: ${codeRecord.error}`]); continue; }
-      const problems = [...lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText }), ...pronounProblems(draft)];
+      const problems = [...lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText }), ...pronounProblems(draft, person.name)];
       if (problems.length) { refuse(file, draft, problems); continue; }
       const built = buildSummary(draft, findings);
       if (rewrite && clean.has(draft.politician_id)) replaced.push(draft.politician_id);

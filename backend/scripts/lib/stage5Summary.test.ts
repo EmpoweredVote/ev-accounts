@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  actClaimProblems, gateAndSubjectProblems, billTextProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
+  actClaimProblems, pronounProblems, gateAndSubjectProblems, billTextProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
   type SummaryDraft, type SummaryCheck,
 } from './stage5Summary.js';
 import { shownSha256 } from './stage5QuoteCheck.js';
@@ -333,5 +333,18 @@ describe('billTextProblems: a bill described with no stored text (Ruling 8, 2026
   });
   it('names each textless bill once when a part cites one with text and one without', () => {
     expect(one('He voted for bills to require ID and to end drop boxes.', ['t1', 'n2'])).toEqual([expect.stringMatching(/UT-SB-9-2025/)]);
+  });
+});
+
+describe('pronounProblems and the surname Her', () => {
+  const d = (text: string): SummaryDraft => ({ politician_id: 'p', topic_key: 'gun-policy', sentences: [{ text, cites: ['f1'] }] }) as SummaryDraft;
+  it('lets the surname through for that person only', () => {
+    expect(pronounProblems(d('In the House, Her sponsored a bill.'), 'Kaohly Her')).toEqual([]);
+    expect(pronounProblems(d('Her sponsored a bill.'), 'Mary Lee')).toHaveLength(1);
+    expect(pronounProblems(d('Her sponsored a bill.'))).toHaveLength(1);
+  });
+  it('still refuses a real pronoun about a person named Her, even after the surname', () => {
+    expect(pronounProblems(d('Her voted for her bill.'), 'Kaohly Her')[0]).toMatch(/pronoun "her"/);
+    expect(pronounProblems(d('Her said she would vote yes.'), 'Kaohly Her')[0]).toMatch(/pronoun "she"/);
   });
 });

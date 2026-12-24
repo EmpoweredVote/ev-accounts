@@ -1,6 +1,91 @@
 {
   "politician_id": "e681bb38-218a-4eaf-a41a-3c3ee13866ba",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7227873776076551c517d58c0d274ab48d3cd1d6d854cf17034f80779c256769",
+      "kind": "own-words",
+      "url": "https://www.americas1stfreedom.org/articles/2019/9/2/california-sheriff-encourages-concealed-carry-holders-in-his-county-to-exercise-their-rights",
+      "date": "2019-09-02",
+      "date_precision": "day",
+      "passage": "It is my belief that the law-abiding citizen, who has gone through the Department of Justice, as well as local law enforcement background checks, with no red flags, should have the ability to carry a concealed weapon in the event something dangerous and tragic occurs,",
+      "note": "Statement to America's 1st Freedom on concealed carry permit holders",
+      "subjects": [
+        "concealed carry",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6ca44715da69c380d546ddf8439e12944f4b7ffff239b2b2419cd40adf2c06d8",
+      "kind": "own-words",
+      "url": "https://www.americas1stfreedom.org/articles/2019/9/2/california-sheriff-encourages-concealed-carry-holders-in-his-county-to-exercise-their-rights",
+      "date": "2019-09-02",
+      "date_precision": "day",
+      "passage": "I encourage all CCW holders in Tulare County to exercise your rights. Do so legally and only with a valid permit. Secure our communities and protect life by being able to defend ourselves against active shooters, threats to life and those who use guns for criminal behavior.",
+      "note": "Tweet encouraging county concealed carry permit holders to carry",
+      "subjects": [
+        "concealed carry",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "baf2d391861ae810252b4d0c176c16564cb7c7b7c17a6f9f2ef7b3d2c70fd79a",
+      "kind": "own-words",
+      "url": "https://kutv.com/news/nation-world/californias-new-gun-law-sparks-debate-some-sheriffs-object-kern-county-sheriff-donny-youngblood-senate-bill-2-governor-newsom-tulare-county-sheriff-mike-boudreaux",
+      "date": "2024-01-11",
+      "date_precision": "day",
+      "passage": "The data just doesn't support. The evidence does not support that law-abiding citizens are the ones abusing weapons or committing crimes. So I was very happy the appellate court ruled in favor of those who believe in the 2nd amendment,",
+      "note": "To KBAK/KBFX on the court ruling blocking California Senate Bill 2 limits on where permit holders may carry",
+      "subjects": [
+        "where guns may be carried",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8fbb9870014776726e603832a17a8eb5d1174758f513df7c3dee2dfc47e2bd9f",
+      "kind": "own-words",
+      "url": "https://www.americas1stfreedom.org/articles/2019/9/2/california-sheriff-encourages-concealed-carry-holders-in-his-county-to-exercise-their-rights",
+      "date": "2019-09-02",
+      "date_precision": "day",
+      "passage": "I have more than 10,000 gun permits issued in my county. In the thousands that we’ve issued, we’ve had zero issues with law abiding citizens who are carrying concealed weapons. But how many criminals are out there that were never issued guns, but got ahold of them anyway, and used them to commit crimes? It happens every day. So when you have people who aren’t going to obey the law anyway, and then you have those who will obey the law and use those guns responsibly and reasonably, why would we not want to level that playing field?",
+      "note": "To America's 1st Freedom on concealed carry permits issued in Tulare County",
+      "subjects": [
+        "concealed carry",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +116,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Mike Boudreaux\" Tulare County California guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }

@@ -1,6 +1,72 @@
 {
   "politician_id": "0314141a-3444-4382-a9ae-84394bbd486f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c58465da71eef1c392f8079c95f7558502c59ca94fcca37856976b49c546e93b",
+      "kind": "own-words",
+      "url": "https://www.smdp.com/council-asks-for-new-restrictions-on-gun-sales-and-ownership/",
+      "date": "2023-06-19",
+      "date_precision": "day",
+      "passage": "The reason we put this forward is to create greater transparency, and safeguards, checks and balances here to make sure that we’re making it as difficult as possible for these to get in the hands of people that might do something…",
+      "note": "Santa Monica council meeting, on her proposal for new local rules on gun sales and ownership",
+      "subjects": [
+        "gun sales rules",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b0432d5ad29cd13bedaac332d971da1209f2985622daacf9a3a1c8a5d14fe89d",
+      "kind": "own-words",
+      "url": "https://www.smdp.com/council-asks-for-new-restrictions-on-gun-sales-and-ownership/",
+      "date": "2023-06-19",
+      "date_precision": "day",
+      "passage": "I do want to say that we have seen these mass shootings close to home in Monterey Park and Half Moon Bay this year. I think it’s important and there is empirical evidence that cities that have additional restrictions on this guns and safety restrictions make it such that the surrounding community is safer",
+      "note": "Santa Monica council meeting, on local gun restrictions",
+      "subjects": [
+        "gun safety laws",
+        "gun sales rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a66f707ed9bf4adea7a762e1629f0cbf648ab616753d2ca6e9454f24fe483b3e",
+      "kind": "record",
+      "url": "https://www.smdp.com/council-asks-for-new-restrictions-on-gun-sales-and-ownership/",
+      "date": "2023-06-19",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "co-requested the council item directing staff to restrict gun sales and add ownership rules, June 13, 2023",
+      "local_record": true,
+      "note": "co-requested the council item directing staff to restrict gun sales and add ownership rules, June 13, 2023 The page says: On request of Councilmembers Caroline Torosis, Jesse Zwick, and Mayor Gleam Davis, the Council directed staff to restrict the sale of guns and establish new restrictions on ownership at their June 13 meeting.",
+      "subjects": [
+        "gun sales rules",
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 2",
+        "fetched_at": "2026-12-24T07:50:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +96,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Caroline Torosis\" Santa Monica California guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T07:50:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 2"
     }
   ]
 }
