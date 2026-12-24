@@ -2,24 +2,23 @@
   "politician_id": "f49b3e79-6f9e-4fa8-b777-b3f5743bfc04",
   "findings": [
     {
-      "id": "e514ac20037d80edcbdcbbe37658500085e985b894cd25b702afa04309bf3054",
+      "id": "dbd7ec56268a8fe0c6557d9e6ca1e1dadee21574861419be83d8b980e96c32d4",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/20833/race/2948/election/236",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "3. More restrictive gun control laws are needed now to protect public safety. Strongly Disagree",
-      "note": "His answer to a voter-guide questionnaire statement. The profile page is headed as a Kentucky state House district 89 race and lists his earlier races, so the answer is likely from an earlier campaign; the page gives no date for the answer.",
+      "url": "https://ballotpedia.org/Gerardo_Serrano#Campaign_themes",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will defend due process, privacy, the Second Amendment, and Congress’s constitutional responsibility to decide when America goes to war.",
+      "note": "Own answer to the Ballotpedia candidate survey of 2026 (main points for voters).",
       "subjects": [
-        "general statement on gun safety laws",
-        "more restrictive gun control laws"
+        "general statement on the Second Amendment"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T00:49:59.768Z",
-        "method": "webfetch"
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
       }
     }
   ],
@@ -47,6 +46,48 @@
       "found": 1,
       "at": "2026-10-31T00:49:59.768Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "e514ac20037d80edcbdcbbe37658500085e985b894cd25b702afa04309bf3054",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/20833/race/2948/election/236",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "3. More restrictive gun control laws are needed now to protect public safety. Strongly Disagree",
+        "note": "His answer to a voter-guide questionnaire statement. The profile page is headed as a Kentucky state House district 89 race and lists his earlier races, so the answer is likely from an earlier campaign; the page gives no date for the answer.",
+        "subjects": [
+          "general statement on gun safety laws",
+          "more restrictive gun control laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T00:49:59.768Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

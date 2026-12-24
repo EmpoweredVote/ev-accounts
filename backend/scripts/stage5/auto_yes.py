@@ -428,6 +428,9 @@ def c_held(x):
     if os.path.exists(q):   # the write makes pids-write.txt afresh, so a list older than the batch hides people from this check
         gone = [l.strip() for l in open(q) if l.strip() and l.strip() not in {*ids, *out, *cases}]
         if gone: return False, len(ids), f'pids-write.txt is older than the batch: {len(gone)} person(s) of pids.txt are neither in it nor held. Run the dry run again (write-batch.sh … 2), then this check.'
+        want = [l.strip() for l in open(q) if l.strip() and l.strip() not in {*out, *cases}]
+        if not bad and want != ids:   # the write replaces the list after this check hashed it, and the approval then refuses a batch already in the database
+            return False, len(ids), 'pids-write.txt is not the list the write will make from pids.txt (other people, or another order). Run the dry run again (write-batch.sh … 2), then this check.'
     return not bad, len(ids), (f'{len(bad)} held person(s) in pids-write.txt: ' + '; '.join(bad[:6]) + (' …' if len(bad) > 6 else '')) if bad \
         else f'none of {len(ids)} id(s) in pids-write.txt is held'
 

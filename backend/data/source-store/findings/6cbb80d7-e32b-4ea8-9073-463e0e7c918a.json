@@ -2015,27 +2015,6 @@
       }
     },
     {
-      "id": "3d3f6b2a9fa8d3a194e097e50d9ec251e88991feb77e15f24684f5e6e46540bb",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/57767/race/33802/election/1486",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "We have sufficent now",
-      "note": "Voter guide questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' (page headed 2nd Amendment); the page also shows him as Strongly Agree on a 2nd Amendment statement. Exact date of the answer not shown; page is the 2026 general election profile.",
-      "subjects": [
-        "limits on gun ownership",
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-15T21:14:42.187Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
       "kind": "record",
       "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
@@ -2874,6 +2853,33 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "3d3f6b2a9fa8d3a194e097e50d9ec251e88991feb77e15f24684f5e6e46540bb",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/57767/race/33802/election/1486",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "We have sufficent now",
+        "note": "Voter guide questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' (page headed 2nd Amendment); the page also shows him as Strongly Agree on a 2nd Amendment statement. Exact date of the answer not shown; page is the 2026 general election profile.",
+        "subjects": [
+          "limits on gun ownership",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-15T21:14:42.187Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

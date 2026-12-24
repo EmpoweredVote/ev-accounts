@@ -132,47 +132,6 @@
           "sha256": "1267ddbf1a17bf1ac7e955f88b3343875d1522d9fb8cfe802b769ceaeef61097"
         }
       }
-    },
-    {
-      "id": "0358e6ee03886b69a68e914e9cd855e2db40ab3c3b68e682ca2e18088ac18c38",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/75349/race/7007/election/1024",
-      "date": "2023",
-      "date_precision": "year",
-      "passage": "None.  2nd Amendment is quite clear.",
-      "note": "His answer on a 2023 voter-guide questionnaire (Senate District 42 race) to the question 'What restrictions on gun ownership are needed to protect public safety?'",
-      "subjects": [
-        "limits on who may own a gun",
-        "Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-18T03:03:46.080Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "f701e59fb9261a4955f561cb2d62ceab9682c2acf5617af6c81783d2716bc003",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/75349/race/7007/election/1024",
-      "date": "2023",
-      "date_precision": "year",
-      "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
-      "note": "His answer on the same 2023 voter-guide questionnaire: he strongly disagreed that victims of gun violence should be able to sue firearms dealers and manufacturers. The statement and the answer are shown together on the page.",
-      "subjects": [
-        "suing gun makers and dealers"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-18T03:03:46.080Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -327,6 +286,72 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "0358e6ee03886b69a68e914e9cd855e2db40ab3c3b68e682ca2e18088ac18c38",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/75349/race/7007/election/1024",
+        "date": "2023",
+        "date_precision": "year",
+        "passage": "None.  2nd Amendment is quite clear.",
+        "note": "His answer on a 2023 voter-guide questionnaire (Senate District 42 race) to the question 'What restrictions on gun ownership are needed to protect public safety?'",
+        "subjects": [
+          "limits on who may own a gun",
+          "Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-18T03:03:46.080Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "f701e59fb9261a4955f561cb2d62ceab9682c2acf5617af6c81783d2716bc003",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/75349/race/7007/election/1024",
+        "date": "2023",
+        "date_precision": "year",
+        "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
+        "note": "His answer on the same 2023 voter-guide questionnaire: he strongly disagreed that victims of gun violence should be able to sue firearms dealers and manufacturers. The statement and the answer are shown together on the page.",
+        "subjects": [
+          "suing gun makers and dealers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-18T03:03:46.080Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -2,27 +2,6 @@
   "politician_id": "cc08909a-99b4-47fe-a252-248fbc9a015b",
   "findings": [
     {
-      "id": "f47fa0ff91387f1cc7afedaa8c91b189d777c0fe220b86594cbaaafd0578987a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/94081",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Absolutely none. Self defense is a right that shall not be infringed.",
-      "note": "His voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?'",
-      "subjects": [
-        "no restrictions on gun ownership",
-        "general statement on gun rights / Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:02:32.048Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "2584f71d14e79dba399fba21a9b78c510d3b8a9ae98d5206b0d280c9217a7506",
       "kind": "own-words",
       "url": "https://jeremy-todd.com/issue-2",
@@ -83,6 +62,26 @@
         "fetched_at": "2026-10-30T15:02:32.048Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4e3f64dfef24d58acee992628dd7f25ea5df6dafe9d1e2c5f3c53698016fef00",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/jeremy-todd",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "I fully support the plain language of the Second Amendment: “shall not be infringed.” Our constitutional rights are not privileges handed out by bureaucrats, they are rights that belong to the people.",
+      "note": "First-person issue statement on the BallotReady profile; the page shows no date.",
+      "subjects": [
+        "general statement on the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, search for proof elsewhere (step 44)",
+        "fetched_at": "2026-12-24T21:30:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -107,6 +106,48 @@
       "found": 4,
       "at": "2026-10-30T15:02:32.048Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 1,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f47fa0ff91387f1cc7afedaa8c91b189d777c0fe220b86594cbaaafd0578987a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/94081",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Absolutely none. Self defense is a right that shall not be infringed.",
+        "note": "His voter-guide answer to the question 'What restrictions on gun ownership are needed to protect public safety?'",
+        "subjects": [
+          "no restrictions on gun ownership",
+          "general statement on gun rights / Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:02:32.048Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -80,69 +80,6 @@
       }
     },
     {
-      "id": "9c0465b261f66cfc8cd179528ea52603a57bd08bcabe7ccc2afc740c45203943",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/29571/race/11574/election/955",
-      "date": "2022",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
-      "note": "Same 2022 questionnaire (House District 13): the statement and the answer recorded as his.",
-      "subjects": [
-        "photo ID to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:23:45.573Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "5f487873db65c6485baa1fa066606e76fffaa3d509c67884baac13235e24284f",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/29571/race/11574/election/955",
-      "date": "2022",
-      "date_precision": "year",
-      "passage": "The ability of \"We the People\" to choose our elected representatives of government at every level is the most basic, most foundational privilege of our representative republic.  But is a privilege that must be jealously guarded and secured.",
-      "note": "Candidate questionnaire answer (iVoterGuide, 2022 general election race, House District 13) to the prompt 'People should be able to vote without photo identification', to which the questionnaire records his answer as 'Strongly Disagree'. This passage is his written explanation.",
-      "subjects": [
-        "photo ID to vote",
-        "election security in general"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:23:45.573Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "50d8e1d4ed67026c1138511a3dd0d98a827c28004e5ad86778f38876d063016e",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/29571/race/11574/election/955",
-      "date": "2022",
-      "date_precision": "year",
-      "passage": "I like same day voting, but I recognize the benefit of limited early voting.  I believe Kentucky is generally on track with current procedures, but we must always be on alert for those who would illegally circumvent our voting system.",
-      "note": "Same questionnaire, answer to 'What laws would you propose to change present voting practices?'.",
-      "subjects": [
-        "voting procedures in general",
-        "early voting",
-        "election integrity in general"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:23:45.573Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "e3056c6f9604e26bf6e6410e2c17b292da8eb08abaa1b489361e20769703c943",
       "kind": "own-words",
       "url": "https://www.wkms.org/2026-03-06/kentucky-house-oks-bill-authorizing-federal-citizen-verification-for-state-elections",
@@ -1084,6 +1021,83 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "9c0465b261f66cfc8cd179528ea52603a57bd08bcabe7ccc2afc740c45203943",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29571/race/11574/election/955",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+        "note": "Same 2022 questionnaire (House District 13): the statement and the answer recorded as his.",
+        "subjects": [
+          "photo ID to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:23:45.573Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "5f487873db65c6485baa1fa066606e76fffaa3d509c67884baac13235e24284f",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29571/race/11574/election/955",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "The ability of \"We the People\" to choose our elected representatives of government at every level is the most basic, most foundational privilege of our representative republic.  But is a privilege that must be jealously guarded and secured.",
+        "note": "Candidate questionnaire answer (iVoterGuide, 2022 general election race, House District 13) to the prompt 'People should be able to vote without photo identification', to which the questionnaire records his answer as 'Strongly Disagree'. This passage is his written explanation.",
+        "subjects": [
+          "photo ID to vote",
+          "election security in general"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:23:45.573Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "50d8e1d4ed67026c1138511a3dd0d98a827c28004e5ad86778f38876d063016e",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/29571/race/11574/election/955",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "I like same day voting, but I recognize the benefit of limited early voting.  I believe Kentucky is generally on track with current procedures, but we must always be on alert for those who would illegally circumvent our voting system.",
+        "note": "Same questionnaire, answer to 'What laws would you propose to change present voting practices?'.",
+        "subjects": [
+          "voting procedures in general",
+          "early voting",
+          "election integrity in general"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:23:45.573Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

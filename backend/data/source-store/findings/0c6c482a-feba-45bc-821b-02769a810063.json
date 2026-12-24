@@ -54,48 +54,6 @@
       }
     },
     {
-      "id": "2cb5679fff2525e9e019ab935b37dc7972582ac0ab8971f35b5ef6c3def86174",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? None.",
-      "note": "His answer to a voter-guide questionnaire (question and answer as shown on the page, which lists his 2022 and 2024 races; the year of this answer is not stated).",
-      "subjects": [
-        "restrictions on gun ownership",
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:08.474Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "36ba8e3153441b9afe2bc295eddaa0997060b98d00cd7cabf3bd03b553d8ccde",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "His answer to the same voter-guide questionnaire; year of the answer not stated on the page.",
-      "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:08.474Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "40bdd74171b6d037a4fc657814fe3725f5de590f8e53903ae8d6470c9a160e4f",
       "kind": "record",
       "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1596",
@@ -510,6 +468,58 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "2cb5679fff2525e9e019ab935b37dc7972582ac0ab8971f35b5ef6c3def86174",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? None.",
+        "note": "His answer to a voter-guide questionnaire (question and answer as shown on the page, which lists his 2022 and 2024 races; the year of this answer is not stated).",
+        "subjects": [
+          "restrictions on gun ownership",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:08.474Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "36ba8e3153441b9afe2bc295eddaa0997060b98d00cd7cabf3bd03b553d8ccde",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60422/race/11233/election/1214",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "His answer to the same voter-guide questionnaire; year of the answer not stated on the page.",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:08.474Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

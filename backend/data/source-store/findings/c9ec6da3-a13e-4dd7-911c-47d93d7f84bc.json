@@ -812,46 +812,6 @@
           "sha256": "c06a46720d1b166dceaa0ef272ed74e5f4a8f5c4f1148b046a8eff645bdb1f21"
         }
       }
-    },
-    {
-      "id": "89c5434c069fd1103924be1803b62372e951efde4a51ae83294745060d6a7112",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/39946/race/15382/election/956",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? None",
-      "note": "His answer on the iVoterGuide candidate questionnaire (Indiana Senate District 17); election year not shown on the page.",
-      "subjects": [
-        "limits on who may have a gun"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:34:10.759Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "72aa6b1273ac8118e49b0acee6ca3081ef8741a64b1a13ea44375eb614b5cd3a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/39946/race/15382/election/956",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
-      "note": "His answer on the same questionnaire to a question about lawsuits against gun sellers and makers.",
-      "subjects": [
-        "gun rights and the Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:34:10.759Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -923,6 +883,56 @@
       "found": 2,
       "at": "2026-10-31T20:34:10.759Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "89c5434c069fd1103924be1803b62372e951efde4a51ae83294745060d6a7112",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/39946/race/15382/election/956",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? None",
+        "note": "His answer on the iVoterGuide candidate questionnaire (Indiana Senate District 17); election year not shown on the page.",
+        "subjects": [
+          "limits on who may have a gun"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:34:10.759Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "72aa6b1273ac8118e49b0acee6ca3081ef8741a64b1a13ea44375eb614b5cd3a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/39946/race/15382/election/956",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Victims of gun violence should be able to sue firearms dealers and manufacturers. Strongly Disagree",
+        "note": "His answer on the same questionnaire to a question about lawsuits against gun sellers and makers.",
+        "subjects": [
+          "gun rights and the Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:34:10.759Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

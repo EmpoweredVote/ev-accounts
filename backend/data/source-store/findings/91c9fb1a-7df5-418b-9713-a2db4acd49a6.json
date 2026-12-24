@@ -1577,26 +1577,6 @@
       }
     },
     {
-      "id": "aea79fdd7840a8f081524aae335dda544aba92b7c6950b8799a24a915a9ba83f",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/66011/race/15598/election/979",
-      "date": "2022-11-08",
-      "date_precision": "year",
-      "passage": "I am pro-life, pro-second amendment, pro-law enforcement, EMS, and all other emergency services.",
-      "note": "Self-description in his 2022 candidate voter-guide profile for State House District 71. A general statement of support for the Second Amendment, with no specific policy named. The same profile lists membership in the Tennessee Firearms Association and Friends of the NRA, and founding membership of the NRA chapter at MTSU.",
-      "subjects": [
-        "general statement on gun rights and the Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-14T02:41:20.219Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "aefa63cb216b522c2267afc26ff2eb97593d8a51bc21faad4a782b7c05b6e07e",
       "kind": "record",
       "url": "https://capitol.tn.gov/Bills/114/Bill/HB1085.pdf",
@@ -1956,6 +1936,32 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "aea79fdd7840a8f081524aae335dda544aba92b7c6950b8799a24a915a9ba83f",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/66011/race/15598/election/979",
+        "date": "2022-11-08",
+        "date_precision": "year",
+        "passage": "I am pro-life, pro-second amendment, pro-law enforcement, EMS, and all other emergency services.",
+        "note": "Self-description in his 2022 candidate voter-guide profile for State House District 71. A general statement of support for the Second Amendment, with no specific policy named. The same profile lists membership in the Tennessee Firearms Association and Friends of the NRA, and founding membership of the NRA chapter at MTSU.",
+        "subjects": [
+          "general statement on gun rights and the Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-14T02:41:20.219Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

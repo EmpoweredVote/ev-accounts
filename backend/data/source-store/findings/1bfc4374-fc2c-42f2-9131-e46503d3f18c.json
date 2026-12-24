@@ -1107,27 +1107,6 @@
       }
     },
     {
-      "id": "124071dbbeb075c0cef33f66651ff26e1e824d880303501620f9cf7b4e62b86c",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/1996/race/24574/election/1371",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Freedom to own lethal weapons like guns unless a felon or mentally committed.",
-      "note": "His answer to the voter-guide question on what restrictions on gun ownership are needed to protect public safety (2026 race profile).",
-      "subjects": [
-        "who may own a gun",
-        "limits on gun ownership"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T14:01:21.237Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "6ffbc8791ebe988c94b1b0f24566cf13247d73a1e7ee12ad76ff756d909eab14",
       "kind": "own-words",
       "url": "https://ilerforhouse.com/2023/02/27/legislative-update-february-27-2023/",
@@ -1772,6 +1751,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "124071dbbeb075c0cef33f66651ff26e1e824d880303501620f9cf7b4e62b86c",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/1996/race/24574/election/1371",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Freedom to own lethal weapons like guns unless a felon or mentally committed.",
+        "note": "His answer to the voter-guide question on what restrictions on gun ownership are needed to protect public safety (2026 race profile).",
+        "subjects": [
+          "who may own a gun",
+          "limits on gun ownership"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T14:01:21.237Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

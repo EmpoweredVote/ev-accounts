@@ -1,29 +1,6 @@
 {
   "politician_id": "2c906e4d-5fd4-440c-bf97-358aa5b5dafb",
-  "findings": [
-    {
-      "id": "03bdece92ea143024e242170fd0e264b2cabe934783c749ef6d31f97da62511b",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/92267/race/30505/election/1455",
-      "date": "2026-07-21",
-      "date_precision": "unknown",
-      "passage": "We should enforce the laws on the books. I believe in the 2nd Amendment.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?'. Page is the guide for the July 21, 2026 primary; the answer itself is undated, so the primary date is only the page's election date.",
-      "subjects": [
-        "general statement on gun rights",
-        "enforce existing gun laws",
-        "Second Amendment"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:15:33.562Z",
-        "method": "webfetch"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -48,6 +25,49 @@
       "found": 1,
       "at": "2026-11-11T04:15:33.562Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "03bdece92ea143024e242170fd0e264b2cabe934783c749ef6d31f97da62511b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/92267/race/30505/election/1455",
+        "date": "2026-07-21",
+        "date_precision": "unknown",
+        "passage": "We should enforce the laws on the books. I believe in the 2nd Amendment.",
+        "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?'. Page is the guide for the July 21, 2026 primary; the answer itself is undated, so the primary date is only the page's election date.",
+        "subjects": [
+          "general statement on gun rights",
+          "enforce existing gun laws",
+          "Second Amendment"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:15:33.562Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

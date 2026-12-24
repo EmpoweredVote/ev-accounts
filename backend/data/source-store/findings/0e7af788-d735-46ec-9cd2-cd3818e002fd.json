@@ -246,47 +246,6 @@
       }
     },
     {
-      "id": "ef8cfe0e96536b40aaaebebbe82dd002ed30231423dcd065dcca2167140327ca",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/22105/race/15135/election/955",
-      "date": "2022",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree What laws would you propose to change present voting practices? I have passed three election integrity bills over the last three years.",
-      "note": "Candidate questionnaire answers (2022 general-election profile): disagrees strongly that people should be able to vote without photo ID, and answers the law-change question by citing election integrity bills he has passed.",
-      "subjects": [
-        "photo ID required to vote",
-        "election integrity laws"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:25:32.018Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "692f23c03c0711595f2cd23e2e2a77a8ea01d16e95954e68679b18dc29643c4a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/22105/race/477/election/490",
-      "date": "2016",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "Candidate questionnaire answer on the 2016 state House profile (District 11): disagrees strongly that people should be able to vote without photo ID.",
-      "subjects": [
-        "photo ID required to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:25:32.018Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "0f90a8426f42dca82d43dbff5baaf40d216d84a3bccf2d5e126e19d2fc446a9d",
       "kind": "own-words",
       "url": "https://spectrumlocalnews.com/ga/georgia/news/2020/01/23/kentucky-senate-passes-voter-id-bill",
@@ -1531,6 +1490,57 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "ef8cfe0e96536b40aaaebebbe82dd002ed30231423dcd065dcca2167140327ca",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/22105/race/15135/election/955",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree What laws would you propose to change present voting practices? I have passed three election integrity bills over the last three years.",
+        "note": "Candidate questionnaire answers (2022 general-election profile): disagrees strongly that people should be able to vote without photo ID, and answers the law-change question by citing election integrity bills he has passed.",
+        "subjects": [
+          "photo ID required to vote",
+          "election integrity laws"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:25:32.018Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "692f23c03c0711595f2cd23e2e2a77a8ea01d16e95954e68679b18dc29643c4a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/22105/race/477/election/490",
+        "date": "2016",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "Candidate questionnaire answer on the 2016 state House profile (District 11): disagrees strongly that people should be able to vote without photo ID.",
+        "subjects": [
+          "photo ID required to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:25:32.018Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

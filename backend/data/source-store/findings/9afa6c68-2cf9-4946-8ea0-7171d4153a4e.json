@@ -45,69 +45,6 @@
       }
     },
     {
-      "id": "6dce689c657b215dc6abb2e70c6ced67279accecd06bfd93b06d42efd18ebf9f",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/62092/race/11168/election/955",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "People should be able to vote without photo identification. Strongly Disagree",
-      "note": "iVoterGuide page for the 2022 Kentucky general election (Nov 8, 2022); ticked answer 'Strongly Disagree'. The same page shows 'Did not answer' for the free-text question on changes to voting practices. Date of answer not printed.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:42:15.705Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "d5e4f3634e220a33ad40fce5b8e4d1c6961e2d8c75e6994192611e2339990be3",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/62092/race/11168/election/1085",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "People should be able to vote without photo identification. Strongly Agree",
-      "note": "iVoterGuide page for the 2024 Kentucky primary (May 21, 2024); ticked answer 'Strongly Agree'. The page is marked as 'Public data' and shows '(Candidate did not provide)' in its biography section, and it conflicts with the 2022 and 2026 pages. The staff note on the 2024 general-election page for this person says the intended answer was the opposite (see that finding). Date of answer not printed.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:42:15.705Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "8dba18d05db4a76982cb7c434d171b6893e120637f8b47dc6fbc00908de33b2a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/62092/race/11168/election/1211",
-      "date": "",
-      "date_precision": "unknown",
-      "passage": "Staff note: After evaluations occurred, candidate notified iVoterGuide that the intended answer to this question should have been: STRONGLY DISAGREE.",
-      "note": "iVoterGuide page for the 2024 Kentucky general election (Nov 5, 2024). The ticked answer printed to 'People should be able to vote without photo identification.' is 'Strongly Agree', and the page's staff note says the candidate told iVoterGuide after evaluation that the intended answer was Strongly Disagree. The note is iVoterGuide's report of what the candidate told them, not a direct candidate quote.",
-      "subjects": [
-        "voter ID at the polls",
-        "photo ID to vote"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T18:42:15.705Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "e7f2db7bf0dd56f9c74757fcc8c8452c2686b9e51d390f17d787dcbb85ec0b58",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/62092/race/24420/election/1358",
@@ -938,6 +875,83 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "6dce689c657b215dc6abb2e70c6ced67279accecd06bfd93b06d42efd18ebf9f",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/62092/race/11168/election/955",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "People should be able to vote without photo identification. Strongly Disagree",
+        "note": "iVoterGuide page for the 2022 Kentucky general election (Nov 8, 2022); ticked answer 'Strongly Disagree'. The same page shows 'Did not answer' for the free-text question on changes to voting practices. Date of answer not printed.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:42:15.705Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/62092/race/11168/election/885; use finding 29e744146769b58ad6b4c27b97ab18f89fc336ab28c7b13a337bd7856b12d859.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "d5e4f3634e220a33ad40fce5b8e4d1c6961e2d8c75e6994192611e2339990be3",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/62092/race/11168/election/1085",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "People should be able to vote without photo identification. Strongly Agree",
+        "note": "iVoterGuide page for the 2024 Kentucky primary (May 21, 2024); ticked answer 'Strongly Agree'. The page is marked as 'Public data' and shows '(Candidate did not provide)' in its biography section, and it conflicts with the 2022 and 2026 pages. The staff note on the 2024 general-election page for this person says the intended answer was the opposite (see that finding). Date of answer not printed.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:42:15.705Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "8dba18d05db4a76982cb7c434d171b6893e120637f8b47dc6fbc00908de33b2a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/62092/race/11168/election/1211",
+        "date": "",
+        "date_precision": "unknown",
+        "passage": "Staff note: After evaluations occurred, candidate notified iVoterGuide that the intended answer to this question should have been: STRONGLY DISAGREE.",
+        "note": "iVoterGuide page for the 2024 Kentucky general election (Nov 5, 2024). The ticked answer printed to 'People should be able to vote without photo identification.' is 'Strongly Agree', and the page's staff note says the candidate told iVoterGuide after evaluation that the intended answer was Strongly Disagree. The note is iVoterGuide's report of what the candidate told them, not a direct candidate quote.",
+        "subjects": [
+          "voter ID at the polls",
+          "photo ID to vote"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T18:42:15.705Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: a note by the guide's own staff, not the person's words",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

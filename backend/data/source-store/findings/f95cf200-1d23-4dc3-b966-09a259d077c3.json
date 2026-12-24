@@ -157,27 +157,6 @@
       }
     },
     {
-      "id": "5017190b52ced4338a6345696b4b639fb9b088e2d177a3b70a4bf564b7377bb9",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/2150/race/11214/election/718",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "Convicted felons should not be allowed to posses a gun.",
-      "note": "His answer to the iVoterGuide questionnaire for the 2020 Senate District 42 primary, asked what restrictions on gun ownership are needed. Same page records a Yes to whether teachers should be allowed to carry guns at school.",
-      "subjects": [
-        "limits on who may have a gun",
-        "guns in schools"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-06T00:04:14.856Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "5091814fc8e25cd548a0899420c92824a5a12bc7a5297c9acbdbe66f6fae280f",
       "kind": "record",
       "url": "https://www.ncleg.gov/BillLookUp/2025/S280",
@@ -579,6 +558,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "5017190b52ced4338a6345696b4b639fb9b088e2d177a3b70a4bf564b7377bb9",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/2150/race/11214/election/718",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "Convicted felons should not be allowed to posses a gun.",
+        "note": "His answer to the iVoterGuide questionnaire for the 2020 Senate District 42 primary, asked what restrictions on gun ownership are needed. Same page records a Yes to whether teachers should be allowed to carry guns at school.",
+        "subjects": [
+          "limits on who may have a gun",
+          "guns in schools"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-06T00:04:14.856Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

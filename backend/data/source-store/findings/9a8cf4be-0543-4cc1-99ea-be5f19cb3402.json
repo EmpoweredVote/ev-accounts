@@ -349,35 +349,14 @@
       "id": "c3a9e70a7f82430197e2159322b4c5a89d03d99e4433e9a939413317d413abf3",
       "kind": "own-words",
       "url": "https://ivoterguide.com/candidate/57001/race/12653/election/815",
-      "date": "unknown",
-      "date_precision": "unknown",
+      "date": "2020-09-29",
+      "date_precision": "day",
       "passage": "I support Constitutional Carry, meaning if someone can legally purchase a gun, there should be zero restrictions on the type of gun or ammo, no permits or licensing, and he/she can carry it anywhere with no governmental fees.",
-      "note": "Her questionnaire answer on gun ownership restrictions, given as a candidate in the 2020 Senate District 30 special election. Page does not give the answer's date.",
+      "note": "Her questionnaire answer on gun ownership restrictions, given as a candidate in the 2020 Senate District 30 special election. Page does not give the answer's date. Date corrected 2026-12-24 from \"unknown\": the questionnaire is for the election of 2020-09-29.",
       "subjects": [
         "carry a gun without a permit",
         "no limits on type of gun or ammo",
         "no permit fees"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T23:47:54.381Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "30e5713e7f438537a5aa00a575cea1266c80748a6714d0a4c630203dd83041b2",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/57001/race/12653/election/815",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Your second amendment right is essential. I will fight to ensure that Texas leads with pro-gun laws by passing Constitutional Carry, legislation that is already in 15 other states. If you can legally purchase a firearm, you should be able to legally carry that firearm without having to pay the government and get permission.",
-      "note": "Text from her campaign issues page (shelleyluther.org/issues), as quoted on the voter guide page, during her 2020 Senate District 30 candidacy. Date of the page text not given.",
-      "subjects": [
-        "carry a gun without a permit",
-        "Second Amendment rights"
       ],
       "topic_keys": [
         "gun-policy"
@@ -627,6 +606,33 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "30e5713e7f438537a5aa00a575cea1266c80748a6714d0a4c630203dd83041b2",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/57001/race/12653/election/815",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Your second amendment right is essential. I will fight to ensure that Texas leads with pro-gun laws by passing Constitutional Carry, legislation that is already in 15 other states. If you can legally purchase a firearm, you should be able to legally carry that firearm without having to pay the government and get permission.",
+        "note": "Text from her campaign issues page (shelleyluther.org/issues), as quoted on the voter guide page, during her 2020 Senate District 30 candidacy. Date of the page text not given.",
+        "subjects": [
+          "carry a gun without a permit",
+          "Second Amendment rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T23:47:54.381Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Never evidence: the words stand in a note the guide's own staff put under the answer (\"iVoterGuide Notes\", taken from the campaign website)",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

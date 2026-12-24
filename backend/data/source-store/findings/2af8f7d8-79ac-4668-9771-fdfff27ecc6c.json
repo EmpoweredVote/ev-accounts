@@ -435,47 +435,6 @@
       }
     },
     {
-      "id": "4581ec481913c8cfb71bed3e3da77f9be82375ae7a1f9ba0696f296b4f5c4992",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/2164/race/5104/election/385",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "I am a strong supporter of the Second Amendment with an A rating from the NRA.",
-      "note": "From his candidate statement on a voter-guide profile headed 'AZ U.S. Rep., Dist. 5 candidate'. The page does not show the race year in the text I read, so the date is unknown (it is an earlier race than his 2026 one).",
-      "subjects": [
-        "Second Amendment general statement",
-        "rating from a gun-rights group"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:07:57.055Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "7b964f235f29c8dd0269bbdccae480729520ff4cd9015d1009cc2386f3ec8d27",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/2164/race/5104/election/385",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "More restrictive gun control laws are needed to protect public safety.",
-      "note": "A statement on the same voter-guide questionnaire. The answer shown for him is 'Strongly Disagree'. The statement is the guide's wording, so only the answer is his; the race year is not shown in the text I read.",
-      "subjects": [
-        "more restrictive gun control laws"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:07:57.055Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "487f7b7ccf8332217f6aacf01c31bf9de460916b5fdb8cd9e721734a62860762",
       "kind": "record",
       "url": "https://legiscan.com/AZ/rollcall/HCR2001/id/1709412",
@@ -945,6 +904,57 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "4581ec481913c8cfb71bed3e3da77f9be82375ae7a1f9ba0696f296b4f5c4992",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/2164/race/5104/election/385",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "I am a strong supporter of the Second Amendment with an A rating from the NRA.",
+        "note": "From his candidate statement on a voter-guide profile headed 'AZ U.S. Rep., Dist. 5 candidate'. The page does not show the race year in the text I read, so the date is unknown (it is an earlier race than his 2026 one).",
+        "subjects": [
+          "Second Amendment general statement",
+          "rating from a gun-rights group"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:07:57.055Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "7b964f235f29c8dd0269bbdccae480729520ff4cd9015d1009cc2386f3ec8d27",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/2164/race/5104/election/385",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "More restrictive gun control laws are needed to protect public safety.",
+        "note": "A statement on the same voter-guide questionnaire. The answer shown for him is 'Strongly Disagree'. The statement is the guide's wording, so only the answer is his; the race year is not shown in the text I read.",
+        "subjects": [
+          "more restrictive gun control laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:07:57.055Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

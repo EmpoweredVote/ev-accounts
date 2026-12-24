@@ -1844,68 +1844,6 @@
       }
     },
     {
-      "id": "1cbed8bde1d217e6e17d73b89c3fe73948e7cf484aa4574d208cd6c0ef8e2fd6",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/24005/race/3964/election/899",
-      "date": "2022",
-      "date_precision": "year",
-      "passage": "Age and mental health status",
-      "note": "Answer in a voter-guide questionnaire to 'What restrictions on gun ownership are needed to protect public safety?' Year inferred from page data (donor entries dated up to 2021).",
-      "subjects": [
-        "limits on who may have a gun",
-        "minimum age for gun buyers"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:46:36.351Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "ea5ec983e8cd7f190871158234efba0d59f47092ecb9d55cfb49e5026aec72b5",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/24005/race/3964/election/899",
-      "date": "2022",
-      "date_precision": "year",
-      "passage": "The individual is responsible",
-      "note": "Comment attached to his 'Disagree' answer on the statement 'Victims of gun violence should be able to sue firearms dealers and manufacturers.' Year inferred.",
-      "subjects": [
-        "suing gun makers and dealers"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:46:36.351Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "93911376a1e315ed6e50e26baf6ed5d68f6b49b13220131e11f98b8c78db798d",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/24005/race/3964/election/802",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "mental stability and prior felony crimes",
-      "note": "Answer in an earlier voter-guide questionnaire to 'What restrictions on gun ownership are needed to protect public safety?' Year inferred from page content (mentions Covid-19, donor entries dated 2019). Same answer on a second copy of the page (election/707).",
-      "subjects": [
-        "limits on who may have a gun",
-        "no guns for people with felony records or mental illness"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-13T20:46:36.351Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "f66d47154beb626a312ab82d3cbfcb25ac5b92b82649e9bf24619575c7b6bc08",
       "kind": "record",
       "url": "http://apps.leg.wa.gov/billinfo/summary.aspx?bill=5145&year=2019",
@@ -2230,6 +2168,82 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "1cbed8bde1d217e6e17d73b89c3fe73948e7cf484aa4574d208cd6c0ef8e2fd6",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/24005/race/3964/election/899",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "Age and mental health status",
+        "note": "Answer in a voter-guide questionnaire to 'What restrictions on gun ownership are needed to protect public safety?' Year inferred from page data (donor entries dated up to 2021).",
+        "subjects": [
+          "limits on who may have a gun",
+          "minimum age for gun buyers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:46:36.351Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "ea5ec983e8cd7f190871158234efba0d59f47092ecb9d55cfb49e5026aec72b5",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/24005/race/3964/election/899",
+        "date": "2022",
+        "date_precision": "year",
+        "passage": "The individual is responsible",
+        "note": "Comment attached to his 'Disagree' answer on the statement 'Victims of gun violence should be able to sue firearms dealers and manufacturers.' Year inferred.",
+        "subjects": [
+          "suing gun makers and dealers"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:46:36.351Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "93911376a1e315ed6e50e26baf6ed5d68f6b49b13220131e11f98b8c78db798d",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/24005/race/3964/election/802",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "mental stability and prior felony crimes",
+        "note": "Answer in an earlier voter-guide questionnaire to 'What restrictions on gun ownership are needed to protect public safety?' Year inferred from page content (mentions Covid-19, donor entries dated 2019). Same answer on a second copy of the page (election/707).",
+        "subjects": [
+          "limits on who may have a gun",
+          "no guns for people with felony records or mental illness"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-13T20:46:36.351Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

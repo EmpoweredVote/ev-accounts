@@ -309,27 +309,6 @@
       }
     },
     {
-      "id": "56157851ef761255058a092039b70e9c6eda18e399acc0a8a08efed1f3b13abd",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/47147/race/15858/election/900",
-      "date": "2022-08-02",
-      "date_precision": "year",
-      "passage": "I will always stand strong for our second amendment right to keep and bear arms.",
-      "note": "His answer on a voter guide profile for the 2022 state auditor race, to the question on what gun ownership restrictions are needed.",
-      "subjects": [
-        "Second Amendment",
-        "gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-12T21:23:45.861Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "7aba3ff23f4a6b041b81bdce891317422e6fd09ddf638accd0f6009d21f5ac23",
       "kind": "record",
       "url": "https://www.house.mo.gov/Bill.aspx?bill=HB126&year=2019&code=R",
@@ -590,6 +569,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "56157851ef761255058a092039b70e9c6eda18e399acc0a8a08efed1f3b13abd",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/47147/race/15858/election/900",
+        "date": "2022-08-02",
+        "date_precision": "year",
+        "passage": "I will always stand strong for our second amendment right to keep and bear arms.",
+        "note": "His answer on a voter guide profile for the 2022 state auditor race, to the question on what gun ownership restrictions are needed.",
+        "subjects": [
+          "Second Amendment",
+          "gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-12T21:23:45.861Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

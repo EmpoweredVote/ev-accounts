@@ -11340,6 +11340,11 @@ def auto_yes_refuses_a_write_list_older_than_the_batch(t):
     p = ay('batch-write', B, env=env); assert p.returncode == 1 and 'older than the batch' in p.stdout, p.stdout + p.stderr
     open(f'{B}/held.txt', 'w').write('c\n')   # held: rightly left out of the write list
     p = ay('batch-write', B, env=env); assert 'older than the batch' not in p.stdout, p.stdout
+    ay_w(f'{B}/pids.txt', 'c\nb\na\n')   # the same people in another order: the write would make the list afresh and the approval would be refused (fossil-fuels ky-r7, 2026-12-24)
+    assert open(f'{B}/pids-write.txt').read().split() == ['a', 'b'] and open(f'{B}/held.txt').read().split() == ['c']
+    p = ay('batch-write', B, env=env); assert p.returncode == 1 and 'not the list the write will make' in p.stdout, p.stdout + p.stderr
+    ay_w(f'{B}/pids-write.txt', 'b\na\n')
+    p = ay('batch-write', B, env=env); assert 'not the list the write will make' not in p.stdout, p.stdout
 
 
 @check

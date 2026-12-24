@@ -805,27 +805,6 @@
       }
     },
     {
-      "id": "067934c56a15d45b022c0f6b2e2a86104823d6d473a2666b09825b44c7d192c3",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/49238/race/30446/election/1455",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Nope. Even in the Animal Kingdom, a mama bear has the natural right to defend her cub at any cost, with any tool necessary. While from time to time, law-enforcement is able to intervene in life-threatening dangerous situations, more often than not, they’re five minutes too late.",
-      "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' The profile page does not date the answer; the page lists several of his races.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "gun rights in general"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:20:54.706Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "503cea938a2e075e070417e42607964363561215788b6c935bb4de089ae051a3",
       "kind": "record",
       "url": "https://www.azleg.gov/legtext/55leg/2r/bills/hcr2033p.pdf",
@@ -1765,6 +1744,33 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "067934c56a15d45b022c0f6b2e2a86104823d6d473a2666b09825b44c7d192c3",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/49238/race/30446/election/1455",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Nope. Even in the Animal Kingdom, a mama bear has the natural right to defend her cub at any cost, with any tool necessary. While from time to time, law-enforcement is able to intervene in life-threatening dangerous situations, more often than not, they’re five minutes too late.",
+        "note": "His written answer to the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?' The profile page does not date the answer; the page lists several of his races.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "gun rights in general"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:20:54.706Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -2,27 +2,6 @@
   "politician_id": "3429ecef-5857-496b-9de6-85412b5caaaa",
   "findings": [
     {
-      "id": "ce704ad28c61932ecbfa533602f024e40b53c4b1d2ab512d8726a0d22a796ca0",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/60748/race/24311/election/1358",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
-      "note": "Candidate questionnaire (iVoterGuide, 2026 cycle, State Senate District 10). The first line is the questionnaire statement; the second is the answer recorded as his. No written explanation printed for this item.",
-      "subjects": [
-        "photo ID to vote",
-        "voter ID at the polls"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T19:00:42.298Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "5dc5ff336a639ab5900ef167d3b3a549505deb4cea313cfb82eccf4bc309e626",
       "kind": "record",
       "url": "https://apps.legislature.ky.gov/record/24RS/sb80/vote_history.pdf",
@@ -773,6 +752,33 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "ce704ad28c61932ecbfa533602f024e40b53c4b1d2ab512d8726a0d22a796ca0",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/60748/race/24311/election/1358",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification.\nStrongly Disagree",
+        "note": "Candidate questionnaire (iVoterGuide, 2026 cycle, State Senate District 10). The first line is the questionnaire statement; the second is the answer recorded as his. No written explanation printed for this item.",
+        "subjects": [
+          "photo ID to vote",
+          "voter ID at the polls"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T19:00:42.298Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

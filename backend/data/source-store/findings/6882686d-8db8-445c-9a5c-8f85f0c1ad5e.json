@@ -994,28 +994,6 @@
           "sha256": "c06a46720d1b166dceaa0ef272ed74e5f4a8f5c4f1148b046a8eff645bdb1f21"
         }
       }
-    },
-    {
-      "id": "bfef096977806fe747de2a5355bad4a9e35f327dfbb3e69c924a2c006580415b",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/25249/race/24237/election/1357",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Convicted felons are already banned from owning firearms.  Law-abiding citizens have the right to own firearms.",
-      "note": "His iVoterGuide questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' He also answered Yes to 'Should teachers be allowed to carry guns at school?' The page lists several elections; the exact election of this profile was not shown, so only the year is given (page carries a 2026-05-05 date).",
-      "subjects": [
-        "limits on who may have a gun",
-        "teachers carrying guns at school",
-        "general statement on gun rights"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-31T20:33:56.664Z",
-        "method": "webfetch"
-      }
     }
   ],
   "searches": [
@@ -1080,6 +1058,34 @@
       "found": 1,
       "at": "2026-10-31T20:33:56.664Z",
       "by": "source-collector"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "bfef096977806fe747de2a5355bad4a9e35f327dfbb3e69c924a2c006580415b",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/25249/race/24237/election/1357",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Convicted felons are already banned from owning firearms.  Law-abiding citizens have the right to own firearms.",
+        "note": "His iVoterGuide questionnaire answer to 'What restrictions on gun ownership are needed to protect public safety?' He also answered Yes to 'Should teachers be allowed to carry guns at school?' The page lists several elections; the exact election of this profile was not shown, so only the year is given (page carries a 2026-05-05 date).",
+        "subjects": [
+          "limits on who may have a gun",
+          "teachers carrying guns at school",
+          "general statement on gun rights"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-31T20:33:56.664Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

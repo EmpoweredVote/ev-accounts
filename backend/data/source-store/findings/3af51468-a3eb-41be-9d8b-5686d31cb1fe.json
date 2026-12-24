@@ -1,29 +1,6 @@
 {
   "politician_id": "3af51468-a3eb-41be-9d8b-5686d31cb1fe",
-  "findings": [
-    {
-      "id": "342f85ea36ec959b5b1229da8857a7162da2c60e83312b32cf6fc8e8b666fa6a",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/77960/race/32319/election/1471",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "None. The Second Amendment affirms that the right of the people to keep and bear arms shall not be infringed. Public safety should be protected by enforcing laws against violent criminals, not by restricting the constitutional rights of law-abiding citizens.",
-      "note": "Her written answer to a voter-guide questionnaire item asking what restrictions on gun ownership are needed to protect public safety. Page undated; 2026 cycle.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "Second Amendment rights",
-        "enforce laws against violent criminals"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:01:22.949Z",
-        "method": "webfetch"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -46,6 +23,49 @@
       "found": 1,
       "at": "2026-10-30T15:01:22.949Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "342f85ea36ec959b5b1229da8857a7162da2c60e83312b32cf6fc8e8b666fa6a",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/77960/race/32319/election/1471",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "None. The Second Amendment affirms that the right of the people to keep and bear arms shall not be infringed. Public safety should be protected by enforcing laws against violent criminals, not by restricting the constitutional rights of law-abiding citizens.",
+        "note": "Her written answer to a voter-guide questionnaire item asking what restrictions on gun ownership are needed to protect public safety. Page undated; 2026 cycle.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "Second Amendment rights",
+          "enforce laws against violent criminals"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:01:22.949Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

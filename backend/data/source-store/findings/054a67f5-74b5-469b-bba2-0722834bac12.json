@@ -270,69 +270,6 @@
       }
     },
     {
-      "id": "c94520ed413b1696f90906e3e38e7f82c2c2245229a006dbd3022242b1ab2ad4",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/19468/race/6673/election/1214",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "I believe the 2nd Amendment is absolute for all law-abiding citizens.",
-      "note": "His answer to the voter guide question 'What restrictions on gun ownership are needed to protect public safety?'. The page lists his House District 94 runs of 2022 and 2024; the answer itself is undated.",
-      "subjects": [
-        "Second Amendment",
-        "who may own a gun"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:42.456Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "dd432f6f9dbdb57bb20db55108594230564db2638340a3e94fbb5c97cebabaf6",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/19468/race/6673/election/1214",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Yes",
-      "note": "His answer to 'Should teachers be allowed to carry guns at school?' on the same voter guide page. Undated.",
-      "subjects": [
-        "teachers carrying guns at school",
-        "places where carry is allowed"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:42.456Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "3e004fe4f90fa1b6939099d23673d4fd5e69e0b9eb02a24e3d28e38beb0659e6",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/19468/race/6673/election/791",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Restrictions on felons owning guns.",
-      "note": "His answer to 'What restrictions on gun ownership are needed to protect public safety?' on an earlier voter guide page (listed runs 2024 general and primary). Undated.",
-      "subjects": [
-        "who may own a gun",
-        "felons and guns"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-10-30T15:17:42.456Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "25ccc4cba8da8f532d667e4be8209e1325e1c69dfc8af6bae0af8f22ea0bae33",
       "kind": "record",
       "url": "https://txlege.texastribune.org/84/bills/HB937",
@@ -1485,6 +1422,83 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "c94520ed413b1696f90906e3e38e7f82c2c2245229a006dbd3022242b1ab2ad4",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/19468/race/6673/election/1214",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "I believe the 2nd Amendment is absolute for all law-abiding citizens.",
+        "note": "His answer to the voter guide question 'What restrictions on gun ownership are needed to protect public safety?'. The page lists his House District 94 runs of 2022 and 2024; the answer itself is undated.",
+        "subjects": [
+          "Second Amendment",
+          "who may own a gun"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:42.456Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "dd432f6f9dbdb57bb20db55108594230564db2638340a3e94fbb5c97cebabaf6",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/19468/race/6673/election/1214",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Yes",
+        "note": "His answer to 'Should teachers be allowed to carry guns at school?' on the same voter guide page. Undated.",
+        "subjects": [
+          "teachers carrying guns at school",
+          "places where carry is allowed"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:42.456Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "3e004fe4f90fa1b6939099d23673d4fd5e69e0b9eb02a24e3d28e38beb0659e6",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/19468/race/6673/election/791",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Restrictions on felons owning guns.",
+        "note": "His answer to 'What restrictions on gun ownership are needed to protect public safety?' on an earlier voter guide page (listed runs 2024 general and primary). Undated.",
+        "subjects": [
+          "who may own a gun",
+          "felons and guns"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-10-30T15:17:42.456Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

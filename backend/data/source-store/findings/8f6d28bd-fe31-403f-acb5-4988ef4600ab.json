@@ -1,29 +1,6 @@
 {
   "politician_id": "8f6d28bd-fe31-403f-acb5-4988ef4600ab",
-  "findings": [
-    {
-      "id": "f588f4cf58e50dd961f6919274d039f33beb3531da22230568092c0240fab391",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/89231/race/30505/election/1455",
-      "date": "2026",
-      "date_precision": "year",
-      "passage": "Law-abiding citizens have a constitutional right to keep and bear arms. The focus should be on enforcing existing laws, prosecuting violent criminals, and protecting due process, not creating new restrictions that punish responsible gun owners.",
-      "note": "His answer on the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?'. Page shows no exact answer date; it is the 2026 general-election guide.",
-      "subjects": [
-        "gun rights and the Second Amendment",
-        "no new gun restrictions",
-        "enforce existing gun laws"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:16:53.163Z",
-        "method": "webfetch"
-      }
-    }
-  ],
+  "findings": [],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -52,6 +29,49 @@
       "found": 1,
       "at": "2026-11-11T04:16:53.163Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three web searches: own site; candidate questionnaires; interviews, debates and opinion pieces, any year (robots.txt read first)"
+      ],
+      "found": 0,
+      "at": "2026-12-24T21:30:00.000Z",
+      "by": "gun-policy Stage 5, search for proof elsewhere (step 44)"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "f588f4cf58e50dd961f6919274d039f33beb3531da22230568092c0240fab391",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/89231/race/30505/election/1455",
+        "date": "2026",
+        "date_precision": "year",
+        "passage": "Law-abiding citizens have a constitutional right to keep and bear arms. The focus should be on enforcing existing laws, prosecuting violent criminals, and protecting due process, not creating new restrictions that punish responsible gun owners.",
+        "note": "His answer on the voter-guide question 'What restrictions on gun ownership are needed to protect public safety?'. Page shows no exact answer date; it is the 2026 general-election guide.",
+        "subjects": [
+          "gun rights and the Second Amendment",
+          "no new gun restrictions",
+          "enforce existing gun laws"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:16:53.163Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

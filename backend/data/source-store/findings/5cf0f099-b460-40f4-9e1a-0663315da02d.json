@@ -807,47 +807,6 @@
       }
     },
     {
-      "id": "a567fa0435f5fde021a63fc85b877ef2478a094ad1785bfa0927e95a8e8b3840",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/1634/race/3401/election/1251",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "What restrictions on gun ownership are needed to protect public safety? Current law is adequate",
-      "note": "Answer on a voter-guide '2nd Amendment' questionnaire for his Assembly District 24 race (Nov 5, 2024 general). Date of the answer unknown.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "Second Amendment statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.235Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "617fe888c1c1466f939441a2ef1798bd3199c6f05aa29b6042c8939c3abd07c4",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/1634/race/3401/election/1251",
-      "date": "unknown",
-      "date_precision": "unknown",
-      "passage": "Should teachers be allowed to carry guns at school? Yes",
-      "note": "Second answer on the same voter-guide questionnaire.",
-      "subjects": [
-        "school staff carrying guns"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-10T22:15:40.235Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "7dfaeed4423af2eba5bcbdfef6941ede1d99154ef80a3bbb705fcb18a2453612",
       "kind": "record",
       "url": "https://docs.legis.wisconsin.gov/2025/proposals/REG/AJR112",
@@ -1455,6 +1414,57 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "a567fa0435f5fde021a63fc85b877ef2478a094ad1785bfa0927e95a8e8b3840",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/1634/race/3401/election/1251",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "What restrictions on gun ownership are needed to protect public safety? Current law is adequate",
+        "note": "Answer on a voter-guide '2nd Amendment' questionnaire for his Assembly District 24 race (Nov 5, 2024 general). Date of the answer unknown.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "Second Amendment statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.235Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "617fe888c1c1466f939441a2ef1798bd3199c6f05aa29b6042c8939c3abd07c4",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/1634/race/3401/election/1251",
+        "date": "unknown",
+        "date_precision": "unknown",
+        "passage": "Should teachers be allowed to carry guns at school? Yes",
+        "note": "Second answer on the same voter-guide questionnaire.",
+        "subjects": [
+          "school staff carrying guns"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-10T22:15:40.235Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

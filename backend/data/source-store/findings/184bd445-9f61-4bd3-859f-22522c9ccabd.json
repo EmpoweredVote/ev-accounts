@@ -1118,34 +1118,13 @@
       }
     },
     {
-      "id": "60a70d0b5b1f4daab77c381f77f7666da7c06f8e1565ecc78131bd7931ad5db6",
+      "id": "d67781436ef4faec0b19f868ef84c743d7971a36b6edf65bc2ea7f3bb98493f4",
       "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/52994/race/9823/election/1243",
-      "date": "2024-11-05",
-      "date_precision": "day",
-      "passage": "Q: What restrictions on gun ownership are needed to protect public safety? A: None",
-      "note": "Her answer to the iVoterGuide questionnaire for the 2024 general election (Arizona House District 28). The page does not say who entered the answer; the one-word answer is as shown on the page.",
-      "subjects": [
-        "restrictions on gun ownership",
-        "general gun rights statement"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-11T04:05:16.984Z",
-        "method": "webfetch"
-      }
-    },
-    {
-      "id": "6f36a90ed5c0e9bfaf64beb3aef144f770a191439fa2167be3a8f9399534eaa4",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/52994/race/9823/election/1243",
-      "date": "2024-11-05",
+      "url": "https://ivoterguide.com/candidate/52994/race/9816/election/677",
+      "date": "2020-08-04",
       "date_precision": "day",
       "passage": "Q: Should teachers be allowed to carry guns at school? A: Yes",
-      "note": "Her answer to the iVoterGuide questionnaire for the 2024 general election (Arizona House District 28). The page does not say who entered the answer; the one-word answer is as shown on the page.",
+      "note": "Her answer to the iVoterGuide questionnaire for the 2024 general election (Arizona House District 28). The page does not say who entered the answer; the one-word answer is as shown on the page. Date corrected 2026-12-24 from \"2024-11-05\": the questionnaire is for the election of 2020-08-04. Address corrected 2026-12-24 to the race whose saved page holds the answer.",
       "subjects": [
         "guns for teachers at school"
       ],
@@ -1577,6 +1556,57 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "60a70d0b5b1f4daab77c381f77f7666da7c06f8e1565ecc78131bd7931ad5db6",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52994/race/9823/election/1243",
+        "date": "2024-11-05",
+        "date_precision": "day",
+        "passage": "Q: What restrictions on gun ownership are needed to protect public safety? A: None",
+        "note": "Her answer to the iVoterGuide questionnaire for the 2024 general election (Arizona House District 28). The page does not say who entered the answer; the one-word answer is as shown on the page.",
+        "subjects": [
+          "restrictions on gun ownership",
+          "general gun rights statement"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:05:16.984Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
+    },
+    {
+      "finding": {
+        "id": "6f36a90ed5c0e9bfaf64beb3aef144f770a191439fa2167be3a8f9399534eaa4",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/52994/race/9823/election/1243",
+        "date": "2024-11-05",
+        "date_precision": "day",
+        "passage": "Q: Should teachers be allowed to carry guns at school? A: Yes",
+        "note": "Her answer to the iVoterGuide questionnaire for the 2024 general election (Arizona House District 28). The page does not say who entered the answer; the one-word answer is as shown on the page.",
+        "subjects": [
+          "guns for teachers at school"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-11T04:05:16.984Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Address corrected: the saved page that proves this answer is https://ivoterguide.com/candidate/52994/race/9816/election/677; use finding d67781436ef4faec0b19f868ef84c743d7971a36b6edf65bc2ea7f3bb98493f4.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

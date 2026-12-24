@@ -376,6 +376,41 @@ const writeLaw = (r: string, l: any) => {
   writeFileSync(f, JSON.stringify(l));
 };
 
+describe('findings set aside', () => {
+  const f = (over: Partial<Finding> = {}): Finding => {
+    const b = { kind: 'own-words' as const, url: 'https://guide.example/1', date: '2026', date_precision: 'year' as const, passage: 'No new limits.', note: 'n', subjects: ['guns'], topic_keys: ['gun-policy'], provenance: prov('2026-11-01T00:00:00Z'), ...over };
+    return { id: findingId(b), ...b };
+  };
+  const file = () => JSON.parse(readFileSync(storePaths(root).findings(PID), 'utf8')) as PersonFindings;
+  const put = (x: Partial<PersonFindings>) => upsertFindings(root, { politician_id: PID, findings: [], searches: [], ...x });
+  const aside = (x: Finding) => ({ finding: x, reason: 'not proven', at: '2026-12-24T21:00:00Z' });
+
+  it('takes the finding out of use and leaves the others', () => {
+    const other = f({ passage: 'Something else.' });
+    put({ findings: [f(), other] });
+    put({ set_aside: [aside(f())] });
+    expect(file().findings.map((x) => x.id)).toEqual([other.id]);
+    expect(file().set_aside).toHaveLength(1);
+  });
+  it('is not brought back by an old copy, even one fetched later by a tool', () => {
+    put({ set_aside: [aside(f())] });
+    put({ findings: [f({ provenance: prov('2027-01-01T00:00:00Z') })] });
+    expect(file().findings).toEqual([]);
+  });
+  it('comes back when a person saved the page', () => {
+    put({ set_aside: [aside(f())] });
+    put({ findings: [f({ provenance: { ...prov('2027-01-01T00:00:00Z'), method: 'hand-saved' } })] });
+    expect(file().findings).toHaveLength(1);
+    expect(file().set_aside).toBeUndefined();
+  });
+  it('validate refuses a finding that is in use and set aside at once', () => {
+    put({ set_aside: [aside(f())] });
+    expect(validateStore(root)).toEqual([]);
+    writeFileSync(storePaths(root).findings(PID), JSON.stringify({ ...file(), findings: [f()] }));
+    expect(validateStore(root).map((x) => x.error).join()).toContain('set aside and in use at once');
+  });
+});
+
 describe('law', () => {
   it('law: a valid file validates', () => {
     expect(LawSchema.safeParse(law()).success).toBe(true);

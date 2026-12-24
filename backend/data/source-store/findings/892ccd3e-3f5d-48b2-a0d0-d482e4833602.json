@@ -2,26 +2,6 @@
   "politician_id": "892ccd3e-3f5d-48b2-a0d0-d482e4833602",
   "findings": [
     {
-      "id": "e810788b128757d58bb916940e1eb27097657cacd5478ffc8affb3e8ec47a701",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/53592/race/12042/election/800",
-      "date": "2020",
-      "date_precision": "year",
-      "passage": "People should be able to vote without photo identification.",
-      "note": "Questionnaire statement on his iVoterGuide profile (2020 candidacy); his recorded response to it was 'Strongly Disagree'. Same profile also asks about the Electoral College (answered 'Agree'), which is not on this subject.",
-      "subjects": [
-        "voter ID at the polls"
-      ],
-      "topic_keys": [
-        "voting-rights"
-      ],
-      "provenance": {
-        "fetched_by": "search-mo-2026-11-04",
-        "fetched_at": "2026-11-04T05:10:51.199Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "d1c2057c28b9a9de66314d9782a9a555af1fc83cfbd202012f15f99a2e9733c4",
       "kind": "record",
       "url": "https://documents.house.mo.gov/billtracking/bills261/jrnpdf/jrn068.pdf",
@@ -582,6 +562,32 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "e810788b128757d58bb916940e1eb27097657cacd5478ffc8affb3e8ec47a701",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/53592/race/12042/election/800",
+        "date": "2020",
+        "date_precision": "year",
+        "passage": "People should be able to vote without photo identification.",
+        "note": "Questionnaire statement on his iVoterGuide profile (2020 candidacy); his recorded response to it was 'Strongly Disagree'. Same profile also asks about the Electoral College (answered 'Agree'), which is not on this subject.",
+        "subjects": [
+          "voter ID at the polls"
+        ],
+        "topic_keys": [
+          "voting-rights"
+        ],
+        "provenance": {
+          "fetched_by": "search-mo-2026-11-04",
+          "fetched_at": "2026-11-04T05:10:51.199Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }

@@ -729,27 +729,6 @@
       }
     },
     {
-      "id": "dc128247184345927cb5372805e5749ee3e511d6e4567b4818adc74ba2ab0544",
-      "kind": "own-words",
-      "url": "https://ivoterguide.com/candidate/44654/race/6968/election/716",
-      "date": "2019",
-      "date_precision": "year",
-      "passage": "More restrictive gun control is needed to protect public safety. Strongly Disagree",
-      "note": "Answer to a 2Nd Amendment item on a voter-guide questionnaire in his 2019 Secretary of State race; the answers are marked as reported by the candidate. He answered Strongly Disagree to the statement that more restrictive gun control is needed.",
-      "subjects": [
-        "gun rights and the Second Amendment",
-        "more restrictive gun control"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "source-collector",
-        "fetched_at": "2026-11-18T03:07:32.166Z",
-        "method": "webfetch"
-      }
-    },
-    {
       "id": "a43d8035f3a2011a4189dc76b087ee334902212dd06360d384cb52c1a8094b91",
       "kind": "record",
       "url": "https://billstatus.ls.state.ms.us/2016/pdf/history/SB/SB2234.xml",
@@ -982,6 +961,33 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    }
+  ],
+  "set_aside": [
+    {
+      "finding": {
+        "id": "dc128247184345927cb5372805e5749ee3e511d6e4567b4818adc74ba2ab0544",
+        "kind": "own-words",
+        "url": "https://ivoterguide.com/candidate/44654/race/6968/election/716",
+        "date": "2019",
+        "date_precision": "year",
+        "passage": "More restrictive gun control is needed to protect public safety. Strongly Disagree",
+        "note": "Answer to a 2Nd Amendment item on a voter-guide questionnaire in his 2019 Secretary of State race; the answers are marked as reported by the candidate. He answered Strongly Disagree to the statement that more restrictive gun control is needed.",
+        "subjects": [
+          "gun rights and the Second Amendment",
+          "more restrictive gun control"
+        ],
+        "topic_keys": [
+          "gun-policy"
+        ],
+        "provenance": {
+          "fetched_by": "source-collector",
+          "fetched_at": "2026-11-18T03:07:32.166Z",
+          "method": "webfetch"
+        }
+      },
+      "reason": "Not proven: no saved copy of the page. The site bars our tools, so only a page a person saves can prove it.",
+      "at": "2026-12-24T21:30:00.000Z"
     }
   ]
 }
