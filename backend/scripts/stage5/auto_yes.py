@@ -476,18 +476,22 @@ def roster_name(raw):
 
 def names_at_levels(x, levels, names):
     """The names among `names` that the roster has at one of `levels`. A name the roster lacks, or a level no roster row
-    has (a typo would hold nobody), gives no verdict."""
+    has (a typo would hold nobody), gives no verdict. Two people can share a name, so when the batch's pids.txt lists one
+    of them, only that person's level counts (Senators Padilla and Young were read as local namesakes, 2026-12-24)."""
     import csv
     p = watch(os.path.join(x.stage5, 'roster.tsv'))
     if not os.path.exists(p): blind('roster.tsv is missing, and topic-profile.json names own_words_levels.')
-    at = {}
+    ids = watch(os.path.join(x.b, 'pids.txt'))
+    ids = {l.strip() for l in open(ids)} - {''} if os.path.exists(ids) else set()
+    at, mine, known = {}, {}, set()
     for r in csv.DictReader(open(p, newline='', encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
-        at.setdefault(roster_name(r.get('full_name') or ''), set()).add((r.get('level') or '').strip())
-    known = set().union(*at.values()) if at else set()
+        name, level = roster_name(r.get('full_name') or ''), (r.get('level') or '').strip()
+        at.setdefault(name, set()).add(level); known.add(level)
+        if (r.get('politician_id') or '').strip() in ids: mine.setdefault(name, set()).add(level)
     if set(levels) - known: blind(f'own_words_levels names {sorted(set(levels) - known)}, which no roster.tsv row has (levels there: {sorted(known)}).')
     lost = sorted(n for n in names if n.strip() not in at)
     if lost: blind(f'{len(lost)} seated name(s) in research.csv are not in roster.tsv, so their level is unknown.')
-    return {n for n in names if at[n.strip()] & set(levels)}
+    return {n for n in names if mine.get(n.strip(), at[n.strip()]) & set(levels)}
 
 
 def c_own_words(x):
