@@ -126,9 +126,9 @@
       }
     },
     {
-      "id": "30b6d3e376cba8066607fc25a4649a606fb8a6446484f5fa0d5f334b775a7191",
+      "id": "2af3e1f505f36fae2e42480bf8ae2f6f946d824fe2d7bee46c26f803d62844ec",
       "kind": "record",
-      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135 (403 via WebFetch and curl)",
+      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
       "date": "2016-05-19",
       "date_precision": "day",
       "instrument_id": "CA-AB-1135-2016",
@@ -3384,32 +3384,6 @@
           "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/CA-AB-29-2022.amended-2023-02-15.html",
           "sha256": "30e2012b06ed0f96a1be5bf5b2d555d940c199114f90341f77a2ca522022402e"
         }
-      }
-    },
-    {
-      "id": "2af3e1f505f36fae2e42480bf8ae2f6f946d824fe2d7bee46c26f803d62844ec",
-      "kind": "record",
-      "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=201520160AB1135",
-      "date": "2016-05-19",
-      "date_precision": "day",
-      "instrument_id": "CA-AB-1135-2016",
-      "act": "yea",
-      "motion": "Assembly 3rd Reading AB1135 Levine By Glazer",
-      "gate_by_topic": {
-        "gun-policy": "none"
-      },
-      "note": "CA Senate, Assembly 3rd Reading AB1135 Levine By Glazer, 2016-05-19: yea (tally 24–14); census gate: none.",
-      "subjects": [
-        "broader assault weapon definition (no fixed magazine)",
-        "registration of newly covered assault weapons by 2018"
-      ],
-      "topic_keys": [
-        "gun-policy"
-      ],
-      "provenance": {
-        "fetched_by": "E (source-collector subagents, gun-policy Stage 0, 2026-10-29)",
-        "fetched_at": "2026-10-29T23:15:37.091Z",
-        "method": "webfetch"
       }
     }
   ],

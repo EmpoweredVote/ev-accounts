@@ -1,6 +1,89 @@
 {
   "politician_id": "b942b79f-40d9-4ca9-b2ed-f987dc44e195",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a9b47e6b50a57925d22f72295ff98d2abd61106fc0b74d24f4b2ce009992e69d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0434&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-434-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-434-2019 (Open States sponsor list): SF434 (2019-2020 Regular): Firearms transfers and private party firearms transfers criminal background checks requirement.",
+      "subjects": [
+        "background check for private firearm sales",
+        "transfer record kept five years",
+        "transfer rules cover all firearms, not just pistols",
+        "monthly checks on carry-permit holders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (gun-policy Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduction; official copy, https://www.revisor.mn.gov/bills/91/2019/0/SF/434/versions/0/); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T20:27:28.037400Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MN-SF-434-2019.introduced.html",
+          "sha256": "59d7f046abb00e82e7efd6f990c623b8dd46255707da206e97ca43744456dd5e"
+        }
+      }
+    },
+    {
+      "id": "b87a794a0cf7f673d8a2090e226130dc1bdb284c4922451aadb00e6b0969d682",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2779&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2779-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-2779-2017 (Open States sponsor list): SF2779 (2017-2018 Regular): Centralized register of individuals voluntarily choosing to be ineligible to purchase firearms for a self-determined period of time creation by Bureau of Criminal Apprehension (BCA) requirement.",
+      "subjects": [
+        "voluntary do-not-sell register for firearm purchases",
+        "transfer checks look up the register"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (gun-policy Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduction; official copy, https://www.revisor.mn.gov/bills/90/2018/0/SF/2779/versions/0/); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T20:27:28.037400Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MN-SF-2779-2017.introduced.html",
+          "sha256": "29282e95c2a09a842ec69e85d6f26dacadc2d270fed026c5841df111d6d4a359"
+        }
+      }
+    },
+    {
+      "id": "c065ae9c733e96d992dab99e0617202e26aaf93ffd8365119cfd45771cd7a3e9",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3279&ssn=0&y=2018",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3279-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-3279-2017 (Open States sponsor list): SF3279 (2017-2018 Regular): Criminal background checks for firearm transfers requirement.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (gun-policy Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduction; official copy, https://www.revisor.mn.gov/bills/90/2018/0/SF/3279/versions/0/); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-19T20:27:28.037400Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MN-SF-3279-2017.introduced.html",
+          "sha256": "6583a26352d7dd801d5679d0454237722879c64b737c755cd311799e779034dd"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -65,6 +148,20 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 3,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

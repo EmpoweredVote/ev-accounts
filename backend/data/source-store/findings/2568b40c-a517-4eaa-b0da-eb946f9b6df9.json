@@ -24,27 +24,32 @@
       }
     },
     {
-      "id": "b691324768b0d9fcdd1fcd4639a187e0e3a36e621f028d65f5ab5c2d0947506e",
+      "id": "6ba9e88868807223e1c530f8082104401f6d6fee7ee0bd969b84f70cec9bb453",
       "kind": "record",
       "url": "https://clerk.house.gov/evs/2011/roll852.xml",
       "date": "2011-11-16",
       "date_precision": "day",
+      "instrument_id": "US-HR-822-2011",
       "act": "yea",
-      "motion": "floor vote, U.S. House, on passage of H.R. 822 (roll call 852)",
+      "motion": "On Passage (Roll 852)",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "As a member of the U.S. House: yea on H.R. 822 (National Right-to-Carry Reciprocity Act of 2011), 2011-11-16. The bill was to amend title 18, United States Code, to provide a national standard in accordance with which nonresidents of a State may carry concealed firearms in the State. Cast in Congress before the present local office; census gate: none (an earlier office counts, codebook 0.7).",
+      "note": "US House, On Passage (Roll 852), 2011-11-16: yea (tally 272–154); census gate: none. As a member of the U.S. House.",
       "subjects": [
-        "state gun bill, earlier office"
+        "carry permits honored in other states"
       ],
       "topic_keys": [
         "gun-policy"
       ],
       "provenance": {
-        "fetched_by": "gun-policy Stage 5 search of everyone, part 3",
-        "fetched_at": "2026-12-24T08:33:54.000Z",
-        "method": "api"
+        "fetched_by": "gun-policy Stage 5 step 42",
+        "fetched_at": "2026-12-24T18:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s103/pages/roll852.xml",
+          "sha256": "fb6322e3dade3dbf6f96a1485a40dcc96d22f73745436a6c67186cb6c47ad523"
+        }
       }
     }
   ],
@@ -92,6 +97,20 @@
       "found": 1,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 1,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

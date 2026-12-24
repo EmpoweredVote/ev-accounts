@@ -44,6 +44,98 @@
         "fetched_at": "2026-12-24T06:20:34.259Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "e9e92446cc752080a6f9076fa0974763b29c63f16236f79bb6ded8c718008ef5",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-HB-5187",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-5187-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 104",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 104, 2022-03-10: yea (tally 61–40); census gate: none.",
+      "subjects": [
+        "no emergency orders restricting gun possession, sale or carry",
+        "no emergency seizure or registration of firearms",
+        "gun stores and ranges may not be closed in an emergency",
+        "lawsuits with attorney fees for violations"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-05T19:47:07.650422Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MI-HB-5187-2021.engrossed.html",
+          "sha256": "a42b962726c7fec52708d285fa495132545408fa2fcc3beb9cd02c25327ff651"
+        }
+      }
+    },
+    {
+      "id": "4b98f17c2a78373c1211fea5d9f3d3451e082d58555240787b2269ad08e1dfd4",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-HB-4030",
+      "date": "2021-05-26",
+      "date_precision": "day",
+      "instrument_id": "MI-HB-4030-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 243",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 243, 2021-05-26: yea (tally 66–43); census gate: none.",
+      "subjects": [
+        "concealed pistol license fee lowered from $100 to not more than $45",
+        "fee split among county and state changed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-05T19:47:07.650422Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MI-HB-4030-2021.engrossed.html",
+          "sha256": "5ecf434c7560ccae9820e4a526f65edea6bef55174690c2a5d7f048eb19ccc65"
+        }
+      }
+    },
+    {
+      "id": "d64453e76fee58a412a82b5804be722c469b3326002eaea23ea994a66b317511",
+      "kind": "record",
+      "url": "http://legislature.mi.gov/doc.aspx?2021-SB-0011",
+      "date": "2022-03-10",
+      "date_precision": "day",
+      "instrument_id": "MI-SB-11-2021",
+      "act": "yea",
+      "motion": "House Third Reading: Given Immediate Effect Roll Call # 102",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "MI House, House Third Reading: Given Immediate Effect Roll Call # 102, 2022-03-10: yea (tally 58–43); census gate: none.",
+      "subjects": [
+        "concealed pistol licenses must still be issued during declared emergencies",
+        "renewal licensing and fingerprinting continue in emergencies"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "LegiScan bulk dataset (gun-policy Stage 5 LegiScan check); operative text read by source-collector (Sonnet) from the saved official copy; step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-11-05T19:47:07.650422Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/MI-SB-11-2021.enrolled.html",
+          "sha256": "35114fe1f622a657d2fac12d795729fb7df0287b3c6e7631c429413cc7ae28e6"
+        }
+      }
     }
   ],
   "searches": [
@@ -104,6 +196,20 @@
       "found": 1,
       "at": "2026-12-24T06:20:34.259Z",
       "by": "stage5-step25"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 3,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }

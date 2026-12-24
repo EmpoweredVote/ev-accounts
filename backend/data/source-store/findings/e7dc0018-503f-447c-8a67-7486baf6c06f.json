@@ -148,6 +148,58 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "4b65890fe23a1e790a320ee3d6123d14bef64591aa48e3cd3c0116cd2d0723eb",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1469&snum=128",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1469-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-1469-2017 (Open States sponsor list): LD1469 (128th Legislature (2017-2018)): An Act Relating To Firearms Exclusions In Certain Locations.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1008&item=1&snum=128; sha256 43dbeffe06a16b1968e4a7b5b4969501017c07c1208e60e097b1400b13b319fd); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1469-2017.introduced.pdf",
+          "sha256": "43dbeffe06a16b1968e4a7b5b4969501017c07c1208e60e097b1400b13b319fd"
+        }
+      }
+    },
+    {
+      "id": "73659541ecaa5c8706a94d8047769922789deff86931e42b693b306b099798e0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=574&snum=128",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-574-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-574-2017 (Open States sponsor list): LD574 (128th Legislature (2017-2018)): An Act To Amend The Provision Of Law Requiring Disclosure Of The Possession Of A Firearm Under Certain Circumstances.",
+      "subjects": [
+        "gun policy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0189&item=1&snum=128; sha256 36e1e730be62bde85a56042af115e98d469dfd845bf3bdb60736398d18f1c19f); step 42: matched to this person by the member id map or the legislature's own pages",
+        "fetched_at": "2026-12-01T21:30:47.106930Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-574-2017.introduced.pdf",
+          "sha256": "36e1e730be62bde85a56042af115e98d469dfd845bf3bdb60736398d18f1c19f"
+        }
+      }
     }
   ],
   "searches": [
@@ -265,6 +317,20 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "roll calls",
+        "sponsor lists"
+      ],
+      "places": [
+        "our gun bill files and official roll calls, matched by member id"
+      ],
+      "found": 2,
+      "at": "2026-12-24T14:44:01.576Z",
+      "by": "gun-policy Stage 5 step 42"
     }
   ]
 }
