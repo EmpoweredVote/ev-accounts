@@ -102,11 +102,17 @@ def canon_years(state, start, end, special):
 
 def live_url(u):
     """The address that answers today, for moved state sites the datasets still list under the old one (checked 2026-11-14 and
-    2026-11-16, data/legislatures/ky.json and oh.json; Michigan and North Carolina 2026-12-23). Every other address comes back as it is."""
+    2026-11-16, data/legislatures/ky.json and oh.json; Michigan, North Carolina, Texas and Pennsylvania 2026-12-23). Every other address comes back as it is."""
     m = re.fullmatch(r'https?://search-prod\.lis\.state\.oh\.us/solarapi/v1/general_assembly_(\d+)/(?:bills|resolutions)/([a-z]+\d+)/([A-Z]+)/(\d+)/[^/?]+\?format=pdf', u or '')
     if m: return f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_{m[1]}/legislation/{m[2]}/{m[4]}_{m[3]}/pdf/'
     u = re.sub(r'^https?://(?:www\.)?legislature\.mi\.gov/', 'https://www.legislature.mi.gov/', u or '')   # http answers 404 (2026-12-23)
     u = re.sub(r'^https?://(?:www\.)?ncga\.state\.nc\.us/', 'https://www.ncleg.gov/', u)
+    u = re.sub(r'^https?://(?:www\.)?legis\.state\.tx\.us/tlodocs/', 'https://capitol.texas.gov/tlodocs/', u)   # the old host only redirects (2026-12-23)
+    pa = re.match(r'https?://(?:www\.)?legis\.state\.pa\.us/cfdocs/legis/pn/public/btcheck\.cfm\?(.+)', u, re.I)   # so does Pennsylvania's
+    if pa:
+        q = {k.lower(): v[0] for k, v in urllib.parse.parse_qs(pa[1]).items()}
+        if all(q.get(k, '').isalnum() for k in ('sessyr', 'sessind', 'billbody', 'billtyp', 'billnbr', 'pn')):
+            return f"https://www.palegis.us/legislation/bills/text/PDF/{q['sessyr']}/{q['sessind']}/{q['billbody']}{q['billtyp']}{int(q['billnbr'])}/PN{q['pn'].zfill(4)}"
     return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
 
 
