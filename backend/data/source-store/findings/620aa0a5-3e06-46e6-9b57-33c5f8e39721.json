@@ -20,6 +20,48 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "485a52e1046ef41a0dcd3e396544f24ffb20189f932ad13746b60949e68d2ca5",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2026-03-31/idaho-gun-courthouse",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "People are being incarcerated while family members watch. People are being fined. Parents are potentially losing custody of their kids. Ex-spouses are battling over livelihoods,",
+      "note": "Said as Ada County Clerk about House Bill 621, which would let people carry guns in administrative areas of county courthouses; date from the page address",
+      "subjects": [
+        "guns in courthouses",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "311111a15f15c4632c51d8cd0dc8948972bb72bf21b0f5b4073eec97d8c58f25",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2026-03-31/idaho-gun-courthouse",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "All of those folks are interacting with my employees at the front counter and in the hallways before and after court.",
+      "note": "Said as Ada County Clerk about House Bill 621 on carrying guns in parts of county courthouses; continues the quote above; date from the page address",
+      "subjects": [
+        "guns in courthouses",
+        "carrying a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -67,6 +109,21 @@
       "found": 0,
       "at": "2026-12-24T08:33:54.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

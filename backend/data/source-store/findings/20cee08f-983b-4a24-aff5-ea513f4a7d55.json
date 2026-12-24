@@ -1,6 +1,51 @@
 {
   "politician_id": "20cee08f-983b-4a24-aff5-ea513f4a7d55",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b61f785644e47ed0bafe3d9547106db8ab6cb188b320274096a61140da803663",
+      "kind": "record",
+      "url": "https://hebervalleyradio.com/?p=86549",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "new office policy as Davis County Sheriff, in the reporter's paraphrase of Sparks, AP story on Heber Valley Radio.",
+      "local_record": true,
+      "note": "new office policy as Davis County Sheriff, in the reporter's paraphrase of Sparks, AP story on Heber Valley Radio. The page says: Sparks said the measure directs sheriff’s office personnel not to enforce orders on Second Amendment matters from the U.S. president or other federal, state or local entities that have not been approved by Congress or the state Legislature.",
+      "subjects": [
+        "sheriff enforcement of gun laws",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b574dad5b0d5ef484e8561f5eaaaa4b9f3876a0d28704c1925d71c3132938f15",
+      "kind": "own-words",
+      "url": "https://hebervalleyradio.com/?p=86549",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "passage": "This is really to make sure people know where we stand in case of these potentialities,",
+      "note": "Quoted as Davis County Sheriff in an AP story on Heber Valley Radio, about the office policy on enforcing gun measures.",
+      "subjects": [
+        "sheriff enforcement of gun laws",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +90,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -1,6 +1,72 @@
 {
   "politician_id": "f1f3e6ca-5532-4f33-8ec2-64791b08f59b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "86c7fe7127856615e3f123d081559db0a734d9fac5500b790ef5ccaa2937196a",
+      "kind": "own-words",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "I intend to do whatever is possible to protect Los Angeles County residents, particularly following the tragedy in the First District community of Monterey Park. Gun-related violence will continue to cause mass damage, trauma, and harm if we do not take the necessary steps at all levels of government. This includes supporting key gun safety legislation like Senator Feinstein’s recent action to reinstate the assault weapons and high capacity magazine ban. Today, living in the United States of America means being at risk of becoming a victim of a mass shooting. To that end, time is of the essence,",
+      "note": "Quoted as Los Angeles County Supervisor in a county news release after the Monterey Park shooting, about gun safety legislation and the assault weapons and magazine ban.",
+      "subjects": [
+        "assault weapons ban",
+        "large magazines",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d76bc2b82a8988d08b1cb4071d2def650a8e75f1b4e448edc0c4e7bc32d1f25f",
+      "kind": "record",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "named as an author of approved county motions on gun regulations, as Los Angeles County Supervisor.",
+      "note": "named as an author of approved county motions on gun regulations, as Los Angeles County Supervisor. The page says: the Los Angeles County Board of Supervisors unanimously approved a series of motions authored by Chair Janice Hahn, Supervisor Hilda L. Solis, and Supervisor Lindsey P. Horvath to strengthen gun regulations in Los Angeles County and support federal and state gun safety legislation.",
+      "subjects": [
+        "county gun regulations",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "db1a7f6aa4593873f2d7c74aad01212002b93f928e399e97c1169317ce88f39c",
+      "kind": "record",
+      "url": "https://hahn.lacounty.gov/hahn-wraps-year-long-effort-to-strengthen-gun-violence-prevention-policies/",
+      "date": "2023-11-28",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "directed a county public awareness campaign on gun violence restraining orders, as Los Angeles County Supervisor.",
+      "note": "directed a county public awareness campaign on gun violence restraining orders, as Los Angeles County Supervisor. The page says: To improve public information and awareness of Gun Violence Restraining Orders, Supervisors Janice Hahn and Hilda Solis directed the LA County Office of Violence Prevention to launch a public awareness campaign.",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +82,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

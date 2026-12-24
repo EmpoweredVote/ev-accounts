@@ -1,6 +1,29 @@
 {
   "politician_id": "f668f698-dc73-4b93-bc2f-b326cb30f842",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a7c5526e96aba37dddd73e90f850a3d9c7733e265760e90c81f0b4277747b7f7",
+      "kind": "record",
+      "url": "https://docs.southbendin.gov/WebLink/0/edoc/395501/04-28-2025%20Common%20Council%20Meeting%20Minutes.pdf",
+      "date": "2025-04-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes, named in the roll call, as a South Bend council member on Substitute Bill 26-25, which updates the city rules on discharging firearms and adds a self-defense exception",
+      "local_record": true,
+      "note": "voted yes, named in the roll call, as a South Bend council member on Substitute Bill 26-25, which updates the city rules on discharging firearms and adds a self-defense exception The page says: Councilmember Gooden-Rodgers moved for the passage of Substitute Bill No. 26-25, which was seconded by Council member White and carried by a vote of nine (9) ayes.",
+      "subjects": [
+        "discharging firearms in the city"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +68,21 @@
       "found": 0,
       "at": "2026-12-24T09:16:23.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

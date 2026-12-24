@@ -1,6 +1,51 @@
 {
   "politician_id": "dc00f7c1-54d1-46d8-8b35-545abdd38d8d",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e28213e3713e63232a2d687155b099235e2de02a10f015b83d49e780745b84f2",
+      "kind": "own-words",
+      "url": "https://www.opb.org/article/2026/02/20/portland-councilor-loretta-smith-open-carry",
+      "date": "2026-02-21",
+      "date_precision": "day",
+      "passage": "We should have fewer guns at government buildings, not more,",
+      "note": "Bluesky post as Portland city councilor, quoted by OPB, about a proposal to let city councilors openly carry firearms while conducting city business.",
+      "subjects": [
+        "open carry",
+        "guns in government buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4f2bb9315d5dfd42da6273622b5df5f08decdeac124cfd88b97b2ac7e69d4721",
+      "kind": "record",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings",
+      "local_record": true,
+      "note": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings The page says: On Wednesday, October 28 2026, Portland City Council voted 12-0 to pass Council President Jamie Dunphy's ordinance to end an exception that allowed Concealed Handgun License (CHL) holders to carry firearms into buildings the City uses for official meetings.",
+      "subjects": [
+        "guns in public buildings",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +90,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

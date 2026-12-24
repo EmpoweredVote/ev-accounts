@@ -40,6 +40,72 @@
         "fetched_at": "2026-12-24T04:52:50.063Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3ff1afa4341390d54f8552afe37d819cae176ed4fa23f573815e015fe89b163f",
+      "kind": "own-words",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "I’m proud to advance common sense gun safety guidelines and to join my Board colleagues in our continued demand to ban assault weapons and high-capacity magazines.",
+      "note": "Quoted as Los Angeles County Supervisor in a county news release, about gun safety guidelines and a ban on assault weapons and high-capacity magazines.",
+      "subjects": [
+        "assault weapons ban",
+        "large magazines",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "78352de9e417fd4032ebbeca57fe12b79004f8da89c4fcb2743a7f282eaaeaa7",
+      "kind": "own-words",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "passage": "We must do absolutely everything in our power to prevent and put an end to gun violence in our community. Today’s motions do exactly that,",
+      "note": "Quoted as Los Angeles County Supervisor in a county news release, about the county motions on gun regulations.",
+      "subjects": [
+        "county gun regulations",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "d76bc2b82a8988d08b1cb4071d2def650a8e75f1b4e448edc0c4e7bc32d1f25f",
+      "kind": "record",
+      "url": "https://hahn.lacounty.gov/supervisors-strengthen-gun-regulations-in-wake-of-monterey-park-mass-shooting",
+      "date": "2023-02-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "named as an author of approved county motions on gun regulations, as Los Angeles County Supervisor.",
+      "local_record": true,
+      "note": "named as an author of approved county motions on gun regulations, as Los Angeles County Supervisor. The page says: the Los Angeles County Board of Supervisors unanimously approved a series of motions authored by Chair Janice Hahn, Supervisor Hilda L. Solis, and Supervisor Lindsey P. Horvath to strengthen gun regulations in Los Angeles County and support federal and state gun safety legislation.",
+      "subjects": [
+        "county gun regulations",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -88,6 +154,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

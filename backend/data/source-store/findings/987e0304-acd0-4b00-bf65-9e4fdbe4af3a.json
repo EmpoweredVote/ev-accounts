@@ -1,6 +1,30 @@
 {
   "politician_id": "987e0304-acd0-4b00-bf65-9e4fdbe4af3a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4f2bb9315d5dfd42da6273622b5df5f08decdeac124cfd88b97b2ac7e69d4721",
+      "kind": "record",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings",
+      "local_record": true,
+      "note": "voted yes as a Portland city councilor (12-0, all 12 members) on the ordinance that bars licensed concealed handguns in city buildings used for public meetings The page says: On Wednesday, October 28 2026, Portland City Council voted 12-0 to pass Council President Jamie Dunphy's ordinance to end an exception that allowed Concealed Handgun License (CHL) holders to carry firearms into buildings the City uses for official meetings.",
+      "subjects": [
+        "guns in public buildings",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +69,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

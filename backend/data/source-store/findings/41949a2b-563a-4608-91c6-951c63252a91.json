@@ -60,6 +60,29 @@
         "fetched_at": "2026-12-24T04:52:50.063Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "274d1ce47769883bc9883cc9eca95f12f8b39465f25c5aed44cf79fa50390ef3",
+      "kind": "record",
+      "url": "https://sanjosespotlight.com/san-jose-mayor-candidates-sound-off-on-pension-reform-gun-policies-homelessness/",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "vote as San Jose councilmember against the annual gun owner fee, as reported from a 2022 mayoral candidate forum; the date is that of the article, not the vote",
+      "local_record": true,
+      "note": "vote as San Jose councilmember against the annual gun owner fee, as reported from a 2022 mayoral candidate forum; the date is that of the article, not the vote The page says: Mahan said he voted against requiring gun owners to pay an annual fee to the city because of potential problems with implementation and constitutionality.",
+      "subjects": [
+        "gun owner fee",
+        "local gun ordinance"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -106,6 +129,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }
