@@ -1,6 +1,70 @@
 {
   "politician_id": "826c4446-701b-5414-b5a6-8cbe4c1cfb7c",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8f0ebbed1e2cc8eec84523cc08605368cea77974463a38ec2caf7708931cd351",
+      "kind": "record",
+      "url": "https://www.953wiki.com/news/local-news/jennings-co-now-a-second-amendment-sanctuary",
+      "date": "2020-01-17",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed a resolution, as sheriff, that claims Second Amendment Sanctuary status for Jennings County",
+      "local_record": true,
+      "note": "signed a resolution, as sheriff, that claims Second Amendment Sanctuary status for Jennings County The page says: Jennings County Sheriff Kenny Freeman, along with State Rep. Jim Lucas and North Vernon Mayor Mike Ochs, signed a resolution to claim Second Amendment sanctuary status for the county",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dc9357bb933e8d0691cef9521af531fab9620371be84b6a51896e462cf3131a2",
+      "kind": "own-words",
+      "url": "https://www.953wiki.com/news/local-news/jennings-co-now-a-second-amendment-sanctuary",
+      "date": "2020-01-20",
+      "date_precision": "day",
+      "passage": "We are going to follow the laws that are currently in place, so if you add any new restrictions we are not going to pay attention to them",
+      "note": "Freeman, as sheriff, on what the Second Amendment Sanctuary resolution means for new gun limits",
+      "subjects": [
+        "Second Amendment sanctuary",
+        "enforcement of gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3222c7cc9a01edefeef6585750500ba9a3cf43c637ea9792de250548c731905b",
+      "kind": "own-words",
+      "url": "https://www.927therock.com/?p=61442",
+      "date": "2020-01-20",
+      "date_precision": "day",
+      "passage": "The more that the Virginia counties started to declare sanctuaries, I figured we better get prepared and go ahead and make a statement and do that",
+      "note": "Freeman on why the sheriff wrote the sanctuary resolution; the article says Freeman also pointed to a state bill that would have banned magazines of more than 10 rounds",
+      "subjects": [
+        "Second Amendment sanctuary"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 5",
+        "fetched_at": "2026-12-24T09:45:48.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -30,6 +94,21 @@
       "found": 0,
       "at": "2026-12-24T06:47:52Z",
       "by": "border-security search of everyone, part 4"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kenny Freeman\" Jennings County Indiana guns gun safety gun rights position candidate questionnaire: finished; 1 pages listed, 1 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T09:45:48.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 5"
     }
   ]
 }
