@@ -658,6 +658,13 @@ def evidence_bill_anchor_reads_a_zero_padded_number(t):
     assert pat('83').search('Legislation - HB0083 Legislative Services'), 'zero-padded HB0083 must anchor HB 83'
     assert pat('83').search('House Bill 83 of 2026') and pat('1502').search('HOUSE BILL NO. 1502'), 'plain forms must still anchor'
     assert not pat('83').search('Legislation - HB10083') and not pat('83').search('HB 830'), 'another bill must not anchor'
+    # Texas PDFs print an "A" for each space (tx-01, 2026-12-24): 121 cited bill pages had no snippet.
+    for num, txt in (('1515', 'Klick, Leach, H.B.ANo.A1515 AAAAAet al.'), ('1647', 'By:AAPerry, et al. S.B.ANo.A1647 A BILL'), ('80', 'Ramos H.J.R.ANo.A80 A JOINT RESOLUTION')):
+        assert pat(num).search(txt), f'Texas PDF spacing must anchor {num}'
+    assert not pat('151').search('H.B.ANo.A1515') and not pat('515').search('H.B.ANo.A1515'), 'part of a Texas number must not anchor'
+    w = re.search(r'(?m)^def window.*?return None\n', src, re.S)[0]; ns = {'names_party': lambda x: False}; exec(w, ns)
+    t_ = 'By: Rodr\ufffdguez Ramos H.J.R. No. 80 ' + ' '.join(f'w{i}' for i in range(60)); i_ = t_.index('H.J.R.')
+    got = ns['window'](t_, i_, i_ + 12); assert got and '\ufffd' not in got and 'No. 80' in got, 'an excerpt never carries an unreadable character when a clean one is there'
 
 
 @check

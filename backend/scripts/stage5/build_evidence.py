@@ -167,7 +167,7 @@ def window(t, i, j, n=30):
         for a in dict.fromkeys(starts):
             if a > pos or a + size < end: continue
             x = ' '.join(w[a:a + size])
-            if len(x.split()) >= 25 and not names_party(x): return x
+            if len(x.split()) >= 25 and not names_party(x) and '\ufffd' not in x: return x
     return None
 def _cites(num, u):
     # Federal: the old substring test. State: the bill number must stand alone in the URL ("Bill=SB1", "/SB00001F.htm"),
@@ -298,8 +298,9 @@ for r in rows:
             num = m.group(2)
             # Utah prints "H.B. 89" / "S.B. 50" (ut-01, 2026-11-15): [HS]\.\s?B\. first, or "S." would take the S and stop.
             # Mississippi prints "HOUSE BILL NO. 1502" (ms-01, 2026-11-18): an optional "No." between the kind and the number.
+            # Texas PDFs print "H.B.ANo.A1515", an "A" for each space (abortion tx-01, 2026-12-24): [\sA].
             # Maryland's bill page heads itself "Legislation - HB0083" (md-01, 2026-11-18): zero padding before the number.
-            for mm in re.finditer(r'\b([HS]\.\s?B\.|H\.?\s?R\.?|S\.|SB|HB|SJR|HJR|Senate Bill|House Bill)\s?(?:No\.?\s?)?0*' + num + r'\b', t, re.I):
+            for mm in re.finditer(r'\b([HS]\.\s?B\.|[HS]\.\s?J\.\s?R\.|H\.?\s?R\.?|S\.|SB|HB|SJR|HJR|Senate Bill|House Bill)[\sA]?(?:No\.?[\sA]?)?0*' + num + r'\b', t, re.I):
                 got.append(window(t, mm.start(), mm.end())); break
         got = [x for x in got if x]
         if not got: miss.append((r['full_name'], u, 'no anchor')); continue
