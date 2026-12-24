@@ -2234,6 +2234,32 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "2c0f04cdc806431323b4c19cc8e7f92ffccda6cbfebc6f383d335eb6fc887c3d",
+      "kind": "record",
+      "url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=259&year=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "HI-SB-259-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of HI-SB-259-2019 (Open States sponsor list): RELATING TO OFFSHORE DRILLING..",
+      "subjects": [
+        "Bans offshore oil and gas drilling in state marine waters"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (sponsors, votes) + shared bill-text store (fossil-fuels Stage 5)",
+        "fetched_at": "2026-12-24T04:21:48.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/state-texts-12/HI-SB-259-2019.introduced.txt",
+          "sha256": "0f47e542615631cc863019da6309cf2240d35698a5d4765f309973f108ab8ac0"
+        }
+      }
     }
   ],
   "searches": [

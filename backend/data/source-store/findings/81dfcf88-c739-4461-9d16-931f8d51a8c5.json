@@ -1,6 +1,47 @@
 {
   "politician_id": "81dfcf88-c739-4461-9d16-931f8d51a8c5",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f8f6ce961695cbdfc8f09037bc5bd22a593ef1249057d24f5212bd9893735e57",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/sustainability-and-the-environment/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She fully supports the phase out of neighborhood oil drilling and working with communities to support a just transition for impacted energy sector workers.",
+      "note": "Official office page.",
+      "subjects": [
+        "phasing out oil drilling in neighborhoods"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a9902649eac0c0699aa43c55807675f809292a9884fdec67a042ca948110fa5e",
+      "kind": "own-words",
+      "url": "https://lindseyhorvath.lacounty.gov/climate/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Los Angeles County has adopted some of the most ambitious climate strategies in the world, including the OurCounty Sustainability Plan, the 2045 Climate Action Plan, the Climate Ready Communities initiative, and a commitment to phase out oil drilling while expanding clean energy access.",
+      "note": "Official office page. Describes the county's commitment, not a personal one.",
+      "subjects": [
+        "phasing out oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

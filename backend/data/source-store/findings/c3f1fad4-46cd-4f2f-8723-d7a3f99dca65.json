@@ -1,6 +1,27 @@
 {
   "politician_id": "c3f1fad4-46cd-4f2f-8723-d7a3f99dca65",
-  "findings": [],
+  "findings": [
+    {
+      "id": "338713dfbeb22c14199b8760a968b7eeaea4cdfeaba56c4de6d9d063789d4ed2",
+      "kind": "own-words",
+      "url": "https://marnivonwilpert.com/issues/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Marni will protect our beaches and waters from Trump’s plan to drill for oil on our coast.",
+      "note": "Campaign site (for Congress). About the coast only.",
+      "subjects": [
+        "offshore oil drilling"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

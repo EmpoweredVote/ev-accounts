@@ -1,6 +1,27 @@
 {
   "politician_id": "4c9d7584-4e07-46f7-8f8c-770afc8dce94",
-  "findings": [],
+  "findings": [
+    {
+      "id": "51bdcbf5b3fed7b63eea36bfc7f8b83bfa7dcdefd5016deade670c1e11700f87",
+      "kind": "own-words",
+      "url": "https://www.longbeach.gov/mayor/mayor-priorities/climate-action-and-sustainability/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Mayor Richardson has led Long Beach to launch a long-term plan to phase out reliance on local oil revenues. In 2023, he committed to ending the use of oil production revenues in the City’s General Fund by 2030, reducing the city's exposure to volatile fossil fuel markets.",
+      "note": "Official office page. About the city's use of oil money and closing old wells, not about whether drilling goes on.",
+      "subjects": [
+        "city reliance on oil revenue"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

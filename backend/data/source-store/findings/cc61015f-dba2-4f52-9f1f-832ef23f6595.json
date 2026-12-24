@@ -1,6 +1,29 @@
 {
   "politician_id": "cc61015f-dba2-4f52-9f1f-832ef23f6595",
-  "findings": [],
+  "findings": [
+    {
+      "id": "0064f125dcad46dc78332ccc02f52af8a0b0aceb0ec2901b81e486661a36fff2",
+      "kind": "record",
+      "url": "https://cambridgema.iqm2.com/Citizens/FileOpen.aspx?Type=30&ID=111142&MeetingID=4654",
+      "date": "2025-06-02",
+      "date_precision": "day",
+      "instrument_id": "MA-CAMBRIDGE-POR-79-2025",
+      "act": "sponsor",
+      "local_record": true,
+      "note": "City resolution against any new offshore oil and gas exploration or leasing off the North Atlantic coast. Listed as a sponsor on the official copy.",
+      "subjects": [
+        "new offshore oil and gas leasing in the North Atlantic"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "fossil-fuels Stage 5 step 13 (head)",
+        "fetched_at": "2026-12-24T04:52:50.063Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

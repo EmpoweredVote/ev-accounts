@@ -254,6 +254,8 @@ describe('billName — federal ids as Congress prints them (2026-12-02)', () => 
   it.each([
     ['US-HR-1674-2025', 'H.R. 1674 (2025)'],
     ['US-S-65-2025', 'S. 65 (2025)'],
+    // Two House bills were stored with the dots of "H.R." as dashes; 19 people went to Opus for them (abortion, 2026-12-23).
+    ['US-H-R-26-2023', 'H.R. 26 (2023)'],
     ['US-HJRES-44-2023', 'H.J.Res. 44 (2023)'],
     ['US-SJRES-20-2023', 'S.J.Res. 20 (2023)'],
     ['CA-AB-1127-2025', 'AB 1127 (2025)'],
