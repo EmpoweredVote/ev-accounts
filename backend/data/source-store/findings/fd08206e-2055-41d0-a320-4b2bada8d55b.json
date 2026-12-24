@@ -1,6 +1,70 @@
 {
   "politician_id": "fd08206e-2055-41d0-a320-4b2bada8d55b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "cac9755c225b868f4e8d6305f4be704b809ab20a33c9cd1ef56f2a593d93c9ce",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2018/06/08/guns-for-self-defense-by-10-year-olds",
+      "date": "2018-05",
+      "date_precision": "month",
+      "passage": "When seconds count, the police are minutes away,",
+      "note": "State Board of Education member at May 9 board meeting, on guns for self-defense in a 4th-grade health standard",
+      "subjects": [
+        "gun rights",
+        "self-defense"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "446c5737b8306b4d2a9e1ea280837b25580321262ee0226f54b138caeeee1811",
+      "kind": "own-words",
+      "url": "https://www.coloradopolitics.com/2018/06/13/gun-self-defense-in-4th-grade-no-says-colorado-education-board",
+      "date": "2018-06-13",
+      "date_precision": "day",
+      "passage": "This chronic fear of the unknown, if parents understand proper use and instruct children in proper use, the evils are not likely to occur,",
+      "note": "State Board of Education member at June 13 meeting, on gun content in the health curriculum",
+      "subjects": [
+        "gun safety education"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "90eea3a28783b244ceb162912f4d94ce490653ce2a83abfa1a3023a0b2f3866a",
+      "kind": "record",
+      "url": "https://www.koaa.com/news/2018/06/13/co-board-of-education-rejects-proposal-to-have-students-discuss-gun-benefits/",
+      "date": "2018-06-13",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "State Board of Education vote on health standards lacking the proposed gun self-defense benefits language",
+      "note": "State Board of Education vote on health standards lacking the proposed gun self-defense benefits language The page says: Republicans Joyce Rankin of Carbondale and Steve Durham of Colorado Springs joined Scheffel in voting \"no\" on the gun language.",
+      "subjects": [
+        "gun safety education",
+        "vote"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -56,6 +120,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 14 pages listed, 9 opened and read, 5 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

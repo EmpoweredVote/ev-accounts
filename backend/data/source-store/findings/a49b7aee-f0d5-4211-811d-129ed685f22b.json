@@ -235,6 +235,84 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "c1d3477d60e18959b4e834fe5a07249f399489678d0aa79cb8786050ab8dde94",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=2238&snum=131",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-2238-2023",
+      "act": "nay",
+      "motion": "House Enactment",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House Enactment, 2024-04-17: nay (tally 73–70); census gate: none.",
+      "subjects": [
+        "72-hour waiting period before delivering a purchased firearm",
+        "exemptions for family, antique and relic sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "548d165777c13aad213ea2192f1356a42e64e59848698e2200d5c4775e1f37e0",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=60&snum=131",
+      "date": "2023-06-13",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-60-2023",
+      "act": "nay",
+      "motion": "House ACC MAJ OTP AS AMENDED REP",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OTP AS AMENDED REP, 2023-06-13: nay (tally 69–73); census gate: none.",
+      "subjects": [
+        "72-hour waiting period on firearm sales",
+        "civil fines for early delivery"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "7d05826275708040b999277a939f47a98851b164622266dab0e5987bc1967612",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1557&snum=131",
+      "date": "2023-06-08",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1557-2023",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2023-06-08: nay (tally 78–62); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "concealed carry permit holders may have handguns on school property"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "api"
+      }
     }
   ],
   "searches": [
@@ -351,6 +429,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 6 opened and read, 2 not (refused, robots.txt, gone or skipped); 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -39,6 +39,12 @@ SUF = {'Jr.', 'Sr.', 'II', 'III', 'IV', 'Jr', 'Sr'}
 # A degree set off by a comma ("Grant L. Campbell, MD") is never the surname: dropped as the verifier's
 # lastNameOf does (src/lib/researchVerifier.ts DEGREE), else the pair asks LegiScan for a member named "MD".
 DEGREE = re.compile(r'^(m\.?d|ph\.?d|d\.?d\.?s|d\.?m\.?d|d\.?o|d\.?v\.?m|r\.?n|j\.?d|ed\.?d|esq|c\.?p\.?a|m\.?p\.?h|m\.?b\.?a)\.?$', re.I)
+def maine_roll_number(h):
+    """The House or Senate roll-call number a Maine hit prints, in its description or in the roll-call file's name; None when it prints none."""
+    m = re.search(r'\bRC ?#\s*(\d+)\b', h.get('desc') or '') or re.search(r'/RollCalls/\d+\.(\d+)\.', h.get('state_link') or '')
+    return int(m[1]) if m else None
+
+
 def _strip_degrees(n):
     while ',' in n and DEGREE.match(n.rsplit(',', 1)[1].strip()): n = n.rsplit(',', 1)[0]
     return n
@@ -482,6 +488,10 @@ else:
                 rc = re.search(r'(?:Roll Call|RSN|RCS) ?#?\s*(\d+)', f.get('motion') or '', re.I)  # KY numbers roll calls RSN#/RCS# (ky-01)
                 if len(hs) > 1 and rc: hs = [h for h in hs if re.search(r'#\s*' + rc.group(1) + r'\b', h.get('desc') or '')] or hs
                 if len({(h.get('desc') or '').lower() for h in hs}) == 1: hs = sorted(hs, key=lambda h: int(h['roll_call_id']))[:1]
+                # Maine: LegiScan's copy ("Enactment RC #535") and the legislature's own copy (.../RollCalls/041.535.131R2.pdf)
+                # are one vote when both print the same roll number. Keep the copy that opens the legislature's page.
+                own = [h for h in hs if h.get('state_link')]
+                if len(hs) > 1 and len(own) == 1 and len({maine_roll_number(h) for h in hs}) == 1 and maine_roll_number(own[0]): hs = own
             if len(hs) != 1:
                 why = f'{act}: {len(hs)} LegiScan roll calls on {k["date"]} with {k["yea"]}-{k["nay"]}'
                 # a dataset is a snapshot: say so when the vote is later than its last roll call

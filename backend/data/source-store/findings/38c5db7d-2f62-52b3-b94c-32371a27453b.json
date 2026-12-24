@@ -1,6 +1,27 @@
 {
   "politician_id": "38c5db7d-2f62-52b3-b94c-32371a27453b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "b22da55954c4990e689e95e9d3b1210181e5a24bf0b9b82a63dd2645b65143a6",
+      "kind": "own-words",
+      "url": "https://delmayforflorida.com/#:~:text=Todd%20is%20ready%20to%20implement",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Todd is ready to implement common-sense gun reforms that will reduce not just mass shootings, but everyday gun violence.",
+      "note": "Campaign site for State House District 101, issues section on gun violence",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -104,6 +125,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 8 pages listed, 7 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

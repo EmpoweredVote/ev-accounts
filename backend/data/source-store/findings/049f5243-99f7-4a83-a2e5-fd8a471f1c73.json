@@ -1,6 +1,28 @@
 {
   "politician_id": "049f5243-99f7-4a83-a2e5-fd8a471f1c73",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c62e41c578542b507ef8aa7a0c22588f3ecce2966b2e6aa708942337f793943a",
+      "kind": "record",
+      "url": "https://boe.ca.gov/lieber/about.htm",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "office site bio says she authored law expanding the state assault weapons ban as Assemblymember",
+      "note": "office site bio says she authored law expanding the state assault weapons ban as Assemblymember The page says: Lieber also authored laws that made human trafficking a felony in California; established the Sexual Assault Victim's Bill of Rights; expanded the California Assault Weapons Ban;",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -96,6 +118,21 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 8 opened and read, 5 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,50 @@
 {
   "politician_id": "0d8a830f-73f7-4537-8804-828640e93dd7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "693a731316f40b15ff65195951bb0e1d6a9277f851bbb06ad07172afb00eb1a4",
+      "kind": "record",
+      "url": "https://edu.wyoming.gov/racines-degenfelder-push-for-right-to-constitutional-carry-of-firearms-at-capitol/",
+      "date": "2024-10-09",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "as State Auditor, co-brought an amendment at the State Building Commission on permitless concealed carry in the Capitol",
+      "note": "as State Auditor, co-brought an amendment at the State Building Commission on permitless concealed carry in the Capitol The page says: State Auditor Kristi Racines and State Superintendent of Public Instruction Megan Degenfelder brought an amendment to the State Building Commission (SBC) to propose a change to the draft rules under consideration. This change would amend the rules to allow for concealed carry of firearms by all citizens on state property, regardless of whether they have a permit, in areas of the Capitol which SBC has oversight.",
+      "subjects": [
+        "permitless carry",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3bbaf10455f3b1496976279df0e186d84639e6ce048e46fce7e49beec05791bc",
+      "kind": "own-words",
+      "url": "https://edu.wyoming.gov/racines-degenfelder-push-for-right-to-constitutional-carry-of-firearms-at-capitol/",
+      "date": "2024-10-09",
+      "date_precision": "day",
+      "passage": "This is a common sense move that will align state policy with the rights Wyoming citizens enjoy elsewhere. We look forward to continued work on this important issue with our colleagues on the SBC and in the Legislature,",
+      "note": "Quoted as State Auditor in Department of Education release on the Capitol carry amendment",
+      "subjects": [
+        "permitless carry",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "2020-election",
@@ -75,6 +119,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 15 opened and read, 3 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

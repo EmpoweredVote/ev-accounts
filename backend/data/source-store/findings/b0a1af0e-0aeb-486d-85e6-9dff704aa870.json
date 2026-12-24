@@ -1,6 +1,110 @@
 {
   "politician_id": "b0a1af0e-0aeb-486d-85e6-9dff704aa870",
-  "findings": [],
+  "findings": [
+    {
+      "id": "74130daaa546df527cb238ee544d9415a9bf9b92c8fc84ffc6c2b5d1b6ddc2b2",
+      "kind": "own-words",
+      "url": "https://samformontana.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Defend our constitutional rights. Whether it’s the Second Amendment of the U.S. Constitution, or Article II of the Montana Constitution, I’ll always fight to defend those rights and our way of life. Period.",
+      "note": "Campaign site for Congress, policies page: defending the right to bear arms",
+      "subjects": [
+        "second amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "dd22a9be3f86ff36c5a65c012a3792bbbeea9d76f60fd822a79f85b97b994061",
+      "kind": "own-words",
+      "url": "https://samformontana.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Invest in voluntary safe storage programs to help make sure that Montanans undergoing a mental health crisis have access to resources including crisis response, counseling, and third party temporary storage.",
+      "note": "Campaign site for Congress, policies page: voluntary safe storage and temporary storage in a mental health crisis",
+      "subjects": [
+        "safe storage",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "94e3859136d585582aee669c48ceba12c12b8a87ccc191e66ea72d7bc7aa4c1e",
+      "kind": "own-words",
+      "url": "https://samformontana.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Expand gun safety programs that help young and new gun-owners learn proper gun and hunter safety techniques.",
+      "note": "Campaign site for Congress, policies page: gun safety education for new owners",
+      "subjects": [
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ae6350ef9db3a8badfae4274c7f2495d4566be2c53f39c3108b5dae2a84587bd",
+      "kind": "own-words",
+      "url": "https://samformontana.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We deserve a Congressperson who’s ready to stand up for all of our constitutional rights. I’ll fight to do just that, and to build on programs that support responsible gun ownership and the safety of our communities.",
+      "note": "Campaign site for Congress, policies page, section on the right to bear arms",
+      "subjects": [
+        "gun rights",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b3adb62f2008e3a9a8f7ece406ab599f2f071fe74ee1bc7971e13e557823b8b6",
+      "kind": "own-words",
+      "url": "https://samformontana.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Here in Montana, we rely on firearms as a tool to provide for each other, to fill the freezer, and to protect ourselves and our loved ones. Article II of the Montana constitution lays it out plainly, protecting “the right of any person to keep or bear arms in defense of his own home, person, and property.”",
+      "note": "Campaign site for Congress, opening of the section on the right to bear arms",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +120,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 10 opened and read, 8 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

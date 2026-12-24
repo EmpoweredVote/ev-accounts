@@ -1,6 +1,28 @@
 {
   "politician_id": "fe897f7d-9eb0-4825-98ce-814caadcb476",
-  "findings": [],
+  "findings": [
+    {
+      "id": "1e464e8adbd41c76beb8e230691286a5fb59bd38a40498fb97ff328664bbecf6",
+      "kind": "own-words",
+      "url": "https://www.blakefiechterin.com/#:~:text=Safeguard%20Our%20Second%20Amendment%20Rights",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Safeguard Our Second Amendment Rights We will never surrender our constitutional rights. Blake Fiechter will shut down Indianapolis gun grabbers and keep Indiana safe and free.",
+      "note": "on the person's own campaign site",
+      "subjects": [
+        "red-flag orders",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +124,21 @@
       "found": 0,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 7 pages listed, 3 opened and read, 4 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,48 @@
 {
   "politician_id": "ffeb3bfa-b5b0-4233-8c3c-b4bfa4f8b207",
-  "findings": [],
+  "findings": [
+    {
+      "id": "66e616a42fc0da0c456964f76d6c396b68754643ddf037a2f550b2d2a548efc0",
+      "kind": "own-words",
+      "url": "https://www.murray4ma.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I was a founding member of Freedom From Fear, a student-led coalition advocating to reduce gun violence in Massachusetts.",
+      "note": "campaign site about page; role as a student advocate in 2018 after a school shooting",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fa8b750157d4e959297d295b672854496d1c261480409a771203130b0e9175cb",
+      "kind": "record",
+      "url": "https://www.murray4ma.com/about",
+      "date": "2026",
+      "date_precision": "year",
+      "act": "signed",
+      "motion": "campaign site about page; signed a 2024 op-ed on gun violence prevention as a college student",
+      "note": "campaign site about page; signed a 2024 op-ed on gun violence prevention as a college student The page says: In 2024, I was a main signatory on a nationally recognized op-ed on gun violence prevention that became the most widely published article across college newspapers in the country.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +58,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 5 pages listed, 5 opened and read, 0 not (refused, robots.txt, gone or skipped); 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
   "politician_id": "aacada00-5cff-4a4e-9bd6-c0e4935df79f",
-  "findings": [],
+  "findings": [
+    {
+      "id": "4978984af1e4439edee4491e048a82603a3b83eba8f66bf2ed93ed94746bb5ef",
+      "kind": "own-words",
+      "url": "https://jimkingston.org/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The Second Amendment is not up for negotiation. As a proud gun owner, I will oppose any attempt by radical gun control advocates to trample on our most fundamental right to protect our families, our property and our freedom.",
+      "note": "campaign site platform for U.S. House; Second Amendment and opposing gun control",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +38,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 9 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

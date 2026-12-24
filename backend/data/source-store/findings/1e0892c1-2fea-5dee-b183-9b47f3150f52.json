@@ -1,6 +1,109 @@
 {
   "politician_id": "1e0892c1-2fea-5dee-b183-9b47f3150f52",
-  "findings": [],
+  "findings": [
+    {
+      "id": "145b41a9ea8921971470690232cf2695ca6d3619e50cc979b711783ed9b6d01c",
+      "kind": "own-words",
+      "url": "https://jessefor97.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "First, we need to repeal permit-less carry. Allowing people to purchase guns without so much as a background check is a frightening idea, and we should at least require proof that they know how to safely operate a gun before we allow them to carry loaded firearms publicly.",
+      "note": "campaign site policies page; repealing permitless carry, background checks, training to carry",
+      "subjects": [
+        "carry permits",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e56df878989f1d360fad984226f14c993060db0ee1bd5233dc7a3548aae2c50e",
+      "kind": "own-words",
+      "url": "https://jessefor97.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We should also allow courts to issue extreme risk orders of protection, temporarily restricting access to individuals who are at risk of harming themselves or others.",
+      "note": "campaign site policies page; extreme risk orders",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f263b3746631542bf34b969b5544f08248be1ab45a66d1d5bb3bf9b3bf7bd367",
+      "kind": "own-words",
+      "url": "https://jessefor97.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "The fact that it is now legal to store guns carelessly in cars is the direct cause of this problem, and contributes massively to the proliferation of illegal guns in our community. We should immediately require SECURE storage of guns in all vehicles.",
+      "note": "campaign site policies page; secure storage of guns in vehicles",
+      "subjects": [
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "639b8ad285f77534e22a0cb3ad1b66605b3729aa56da93adc19d9aa37547e378",
+      "kind": "own-words",
+      "url": "https://jessefor97.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "We MUST address the proliferation of guns in our state, and especially in our district. Gun violence is now the leading cause of death for Tennessee children. Our legislature has made it entirely too easy for criminals to get guns, and a few simple changes can begin to reverse some negative trends.",
+      "note": "campaign site policies page; general statement on state gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2c7f7b0ae700321cc09db00c79c36081cb8112a9aa0eadbb61229d55338696fc",
+      "kind": "own-words",
+      "url": "https://jessefor97.com/policies/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "They would dramatically increase public safety without infringing on our rights. Again, support for these measures should be bipartisan, but extremist Republicans have shown that they will defy public opinion, and law enforcement, to protect the gun lobby.",
+      "note": "campaign site policies page; on the proposed gun measures and rights",
+      "subjects": [
+        "gun safety laws",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -102,6 +205,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 15 pages listed, 10 opened and read, 5 not (refused, robots.txt, gone or skipped); 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

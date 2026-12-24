@@ -1,6 +1,29 @@
 {
   "politician_id": "b2e3445e-02eb-5b62-bc43-093aba6880e1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "99f8a7c77f1f2ef6986f14e7d37362977ea5423d2fd958a005d6852c685e5529",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Daniel_McDow#Campaign_themes",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Our kids feel unsafe in their schools. This travesty can be addressed in part by closing the more gaping background check loopholes, banning bump stocks, denying guns to \"red flagged\" individuals with restraining orders against them, freezing production of domestic assault weapons and ensuring those who have weapons store them responsibly. Most of this is common sense. Our kids deserve to feel safe in their schools and arming teachers is NOT an answer.",
+      "note": "Ballotpedia survey answer as candidate for Congress, Florida District 8 (then West Melbourne City Council member), on gun measures",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -104,6 +127,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 5 pages listed, 2 opened and read, 3 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

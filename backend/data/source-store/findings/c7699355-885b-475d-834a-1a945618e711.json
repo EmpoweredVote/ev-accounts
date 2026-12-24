@@ -1,6 +1,27 @@
 {
   "politician_id": "c7699355-885b-475d-834a-1a945618e711",
-  "findings": [],
+  "findings": [
+    {
+      "id": "59ba85296e4360eb47bbb252faf1fa6d487c153c7bdaf30625a7b3e543921c8f",
+      "kind": "own-words",
+      "url": "https://teixeiraforcongress.com/issues/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Protect the God-given right to keep and bear arms from any infringement, federal or otherwise.",
+      "note": "on the person's own campaign site, issues text",
+      "subjects": [
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 16 pages listed, 6 opened and read, 10 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

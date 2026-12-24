@@ -1,6 +1,27 @@
 {
   "politician_id": "4b3850c4-debb-4b92-a796-3cf15cf31e80",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2cdbec76c5f2bbce192af1e28c9d0c7be04422186c0033306434fbf2c70a7b32",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Shannon_Taylor_(Virginia)#Campaign_themes",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Taylor knows how to beat powerful interests that get in the way of progress: she’s taken on the gun lobby to reduce illegal guns on our streets,",
+      "note": "Own answer in 2025 Ballotpedia candidate survey for the Virginia Attorney General campaign, while Henrico Commonwealth's Attorney",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 7 opened and read, 6 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

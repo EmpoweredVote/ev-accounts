@@ -1,6 +1,28 @@
 {
   "politician_id": "89604caf-b2c6-4f3a-84a5-bcefcf1aa04e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "93833089f613ab546d69b78b433012fd83b08b3e833ad8cb393da52541eb7c9f",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/democrats/exclusive-left-wing-michigan-house-hopeful-william-lawrence-called-for-abolishing-the-institution-of-marriage/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "He declared that \"we should not have guns\" and \"need to move beyond the Second Amendment,\"",
+      "note": "Quoted from a campus debate held while he was a Swarthmore College student, before his congressional campaign",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +38,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 18 pages listed, 9 opened and read, 9 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

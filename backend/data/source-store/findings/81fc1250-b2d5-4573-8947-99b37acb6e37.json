@@ -48,6 +48,28 @@
         "fetched_at": "2026-10-27T20:36:30.466Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "2b232db03690367435aa0bdb6dd5f03ccade1f9de8b4d42b2e346f545824b3d1",
+      "kind": "own-words",
+      "url": "https://www.jonahgarson.com/on-the-issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Too many families have suffered the tragedy of losing a loved one to gun violence. It’s time we pass common-sense laws to address this needless loss. We need: Background checks on every gun sale. Courts with the power to issue Extreme Risk Protection Orders to take weapons out of the hands of people who pose imminent danger to themselves or others. Stronger laws requiring safe storage of firearms and reporting of lost or stolen weapons. Greater investment in community-based violence prevention and violence interruption systems to help break cycles of retaliatory violence. Prohibition on concealed carry of firearms in churches and all school property.",
+      "note": "campaign site issues page; background checks, extreme risk orders, safe storage, carry in churches and schools",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -134,6 +156,21 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 11 pages listed, 10 opened and read, 1 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

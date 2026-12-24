@@ -1,6 +1,27 @@
 {
   "politician_id": "f3c7b671-a50a-4d3a-9e60-7a169a2aeb21",
-  "findings": [],
+  "findings": [
+    {
+      "id": "aff0981dab0fa5738e458ece9e4a39d555418dc56be95c516c09292e00d5d928",
+      "kind": "own-words",
+      "url": "https://wesbennettfordistrict57.com/#:~:text=Defending%20the%20Second%20Amendment",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Defending the Second Amendment",
+      "note": "on the person's own campaign site",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -101,6 +122,21 @@
       "found": 0,
       "at": "2026-12-24T09:45:48.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 5"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 4 pages listed, 2 opened and read, 2 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

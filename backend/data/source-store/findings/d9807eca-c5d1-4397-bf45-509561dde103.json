@@ -1,6 +1,29 @@
 {
   "politician_id": "d9807eca-c5d1-4397-bf45-509561dde103",
-  "findings": [],
+  "findings": [
+    {
+      "id": "60fab00229c6e2ba14f5d3cf1d357af30a2f42251ac4f70539e388da10637011",
+      "kind": "own-words",
+      "url": "https://will.illinois.edu/transcript/am/democrat-paul-nolley",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I don't support an assault weapon ban, for example, and some of my supporters and Democratic friends don't agree with me on that. But here's what I would say: I'm focused on my campaign and what I stand for. I support the Second Amendment. I support respect for firearms. I think that's one thing that is lost — having respect for what they are, how to use them — and I think it's important to have that. And, you know, I'm someone that does believe in making sure we have background checks and that they don't get into the wrong hands.",
+      "note": "Radio interview transcript as candidate for IL-16; on assault weapon ban, Second Amendment and background checks",
+      "subjects": [
+        "assault weapon ban",
+        "background checks",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -86,6 +109,21 @@
       "found": 0,
       "at": "2026-10-31T00:45:51.193Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 13 pages listed, 11 opened and read, 2 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

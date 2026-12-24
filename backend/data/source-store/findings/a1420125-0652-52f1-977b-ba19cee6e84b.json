@@ -1,6 +1,28 @@
 {
   "politician_id": "a1420125-0652-52f1-977b-ba19cee6e84b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "8ad8c6aa033568e88555b89d686fa48a739a66d807ac172555d210720e871549",
+      "kind": "own-words",
+      "url": "https://geyerforidaho.com/#:~:text=I%20will%20defend%20the%20Second%20Amendment%20without%20apology",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I will defend the Second Amendment without apology and oppose any legislation that infringes on the rights of law-abiding Idaho gun owners.",
+      "note": "on the person's own campaign site",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)",
+        "fetched_at": "2026-12-24T22:56:38.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -98,6 +120,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "three searches (own site; questionnaires; interviews and letters): finished; 9 pages listed, 5 opened and read, 4 not (refused, robots.txt, gone or skipped); 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T22:56:38.000Z",
+      "by": "gun-policy Stage 5, three searches a person, state and federal (steps 45 and 46)"
     }
   ]
 }

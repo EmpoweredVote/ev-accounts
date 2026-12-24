@@ -385,9 +385,15 @@ Each cost at least one re-code round or a store fix. Check them before coding a 
   one). On a page about one person keep every passage: a questionnaire prints the name once, at the top.
   Of a voter guide only the person's own questionnaire answers count (ruling `stage5.guide-questionnaires`), and the store
   refuses a new finding on a barred site unless a person saved the page.
+  **BallotReady** prints lines taken from elsewhere: open the page its "Learn more" link names (robots.txt first) and cite
+  that page, only when the same words stand there. No such page: a lead, not evidence.
+  On a one-page site, store the address of the section or a link that opens at the words
+  (`https://site/#:~:text=First%20words`): the save tool refuses a person whose only source is a front page.
   A stored finding that turns out not to be evidence, or cannot be proven, moves to the person's `set_aside` list in the
   store with its reason; a merge never brings it back, except from a page a person saved. Then judge everybody whose
   result cited it again, and take its passages out of the draft: `check-explained.ts` names every row that still quotes one.
+- **Look up our own votes and bills before any search** (gun-policy, 2026-12-24: 16 of 99 new finds, 8 of 23 placements).
+  A script that copies a roll call to another member must compare the chamber of the vote with the member's chamber.
 - **Ballotpedia words: check them before the readers.** After storing findings run `npx tsx
   scripts/stage5/check-survey-passages.ts --topic <key> --pages <saved page folders>`. It refuses campaign-site text that
   Ballotpedia only reprints. The gate does not see "fits no rung" rows, so nothing else checks those.
