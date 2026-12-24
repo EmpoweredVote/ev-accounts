@@ -101,9 +101,16 @@ def openstates_bill(letters, num, year, sp):
     return hit[0][3] if len(hit) == 1 else None
 
 
+# LegiScan's own letters for a measure of Congress: H.R. 36 is HB36 there, and its HR36 is H.Res. 36, another measure.
+CONGRESS = {'HR': 'HB', 'S': 'SB', 'HRES': 'HR', 'SRES': 'SR', 'HJRES': 'HJR', 'SJRES': 'SJR', 'HCONRES': 'HCR', 'SCONRES': 'SCR'}
+# The store holds a few House bills as US-H-R-26-2023.
+store_id = lambda i: re.sub(r'^US-H-R-', 'US-HR-', i or '')
+
+
 def bill_of(letters, num, year, sp=None):
     """(LegiScan bill number, the year its bill page is named by). From the datasets when exactly one regular session
-    covering the year holds the bill; else from the flags."""
+    covering the year holds the bill; else from the flags. A measure of Congress takes the first year of its Congress."""
+    if ST == 'US': return CONGRESS.get(letters, letters) + str(int(num)), year - 1 + year % 2
     hit = [] if sp else [e for e in DS.get((letters, int(num)), []) if e[0] <= year <= e[1]]
     # An older store id form can carry 'HB'/'SB' where the datasets use one letter (fl-01: FL-HB-543-2023 is H0543).
     if not hit and not sp and len(letters) == 2 and letters[1] == 'B':
@@ -392,7 +399,7 @@ VOTE = ('yea', 'nay', 'abstain'); AUTH =('author', 'coauthor', 'sponsor', 'cospo
 
 def key(f):
     """bill, year, chamber, tally and date of a vote finding; None when any is missing."""
-    m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', f.get('instrument_id') or '')  # MO-HB-16-SP1-2020: a special session (mo-01); CO-SB25-003-2025: year in the number (co-01)
+    m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', store_id(f.get('instrument_id')))  # MO-HB-16-SP1-2020: a special session (mo-01); CO-SB25-003-2025: year in the number (co-01)
     if not m: return None
     txt = (f.get('note') or '') + ' ' + (f.get('motion') or '')
     # A note that opens with the voting body ("CA Assembly, SB 2 ... Senate Third Reading") names the chamber; the
@@ -496,7 +503,7 @@ else:
                 e = {'url': got[0], 'official': u, 'act': act, 'instrument': ins}
                 if e not in needs.setdefault(n, []): needs[n].append(e)
                 text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': got[0], 'snippet': got[1], 'snippet_index': ''}); continue
-            m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', ins)
+            m = re.match(ST + r'-([A-Z]+)(?:\d{2})?-(\d+)-(?:SP?(\d)-)?(\d{4})$', store_id(ins))
             if m and (bf := openstates_bill(m.group(1), m.group(2), int(m.group(4)) + YS, m.group(3))):
                 # A sponsorship on a bill converted from Open States data has no LegiScan page to line. It keeps the
                 # official page it is cited on, and the verifier reads that page's own words as for any source,

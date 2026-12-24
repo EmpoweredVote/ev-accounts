@@ -267,6 +267,16 @@ describe('verifyLegiscanLine', () => {
     expect(verifyLegiscanLine(tasha, BILL_URL, rec, { fullName: 'Tasha Boerner', lastName: 'Boerner' }).verdict).toBe('verified');
     expect(verifyLegiscanLine(tasha, BILL_URL, rec, { fullName: 'Mary Boerner', lastName: 'Boerner' }).verdict).toBe('name_not_present');
   });
+  it("fits a name LegiScan prints without its apostrophe or okina (Kaiali'i Kahele, 2026-12-24)", () => {
+    const sess = '89th Legislature Regular Session';
+    const rec = JSON.stringify({ kind: 'bill', state: 'TX', bill_number: 'HB5337', bills: [{ session_name: sess, signed: [],
+      sponsors: [{ ...person(1, 'Kaialii', 'Kahele'), sponsor_type_id: 2, sponsor_order: 1 }, { ...person(2, 'Pat', 'ONeill'), sponsor_type_id: 2, sponsor_order: 2 }] }] });
+    const line = (n: string) => `LegiScan TX ${sess} HB5337: ${n} is listed as a cosponsor.`;
+    for (const full of ["Kaiali'i Kahele", 'Kaiali\u2019i Kahele', 'Kaiali\u02BBi Kahele'])
+      expect(legiscanLinesFor(BILL_URL, rec, { fullName: full, lastName: 'Kahele' }), full).toEqual([line('Kaialii Kahele')]);
+    expect(verifyLegiscanLine(line('Pat ONeill'), BILL_URL, rec, { fullName: "Pat O'Neill", lastName: "O'Neill" }).verdict).toBe('verified');
+    expect(verifyLegiscanLine(line('Kaialii Kahele'), BILL_URL, rec, { fullName: "Gil Kahele", lastName: 'Kahele' }).verdict).toBe('name_not_present');
+  });
   it('fits a person who goes by a middle name, only when no one else of that surname in the record fits (SC 2026-11-14)', () => {
     const sess = '89th Legislature Regular Session';
     const sp = (id: number, first: string, last: string, extra: Record<string, unknown> = {}) =>
