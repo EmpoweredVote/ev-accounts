@@ -1,6 +1,27 @@
 {
   "politician_id": "a2a6161f-9307-43c7-bc9f-f7ab4d0ec012",
-  "findings": [],
+  "findings": [
+    {
+      "id": "02d726c9ea32eb5b13dea6deec4ceb87bdbef65b981313d3fa1d54d65f5a0cba",
+      "kind": "own-words",
+      "url": "https://www.northcarolinahealthnews.org/?p=57099",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Abortion is an issue that should be discussed in a doctor’s office between a patient and their doctor. There’s no room for the government in that conversation. Abortion is a medical procedure and should have been codified into law nationally long ago.",
+      "note": "Words from his campaign website, quoted by a health news outlet; says abortion should have been made national law",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +37,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Chuck Hubbard\" North Carolina Congress abortion position ban weeks exceptions Roe viability: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

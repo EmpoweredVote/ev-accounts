@@ -184,6 +184,88 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4a6b5d03c12eedb0e71219dba32130d342fafa0545adc6b38681014c0a2e8c9f",
+      "kind": "own-words",
+      "url": "https://www.sevendaysvt.com/news/scott-vetoes-gun-purchase-waiting-period-signs-abortion-bill-27705201/",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "passage": "Like many Vermonters, I have consistently supported a woman’s right to choose, which is why today I signed H.57 into law,",
+      "note": "His written statement on signing H.57 in 2019.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "895bd9bef9f6d1c82ad931e051c7db3cd51636a7180da59944b13aa23f156113",
+      "kind": "own-words",
+      "url": "https://www.sevendaysvt.com/news/scott-vetoes-gun-purchase-waiting-period-signs-abortion-bill-27705201/",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "passage": "This legislation affirms what is already allowable in Vermont — protecting reproductive rights and ensuring those decisions remain between a woman and her health care provider.",
+      "note": "Same written statement on H.57 (2019).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ca2fd31f4defbb39c259d43d63cf331f125126bfeecd85670f4bb966d7896ad1",
+      "kind": "record",
+      "url": "https://vermontbiz.com/node/232967",
+      "date": "2019-06-10",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed H.57 (abortion rights bill) in June 2019.",
+      "note": "signed H.57 (abortion rights bill) in June 2019. The page says: Monday evening, Governor Phil Scott signed into law the abortion rights bill, as well as several other pieces of legislation passed by the Legislature.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "21af198b97295dbf65cee408c0f0dbcebc20c208015100a3789c39572c0ef5f6",
+      "kind": "record",
+      "url": "https://www.wshu.org/2023-05-10/phil-scott-signs-shield-bills-to-protect-abortion-providers-in-vermont-from-out-of-state-prosecution",
+      "date": "2023-05",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed two shield bills in 2023 (bill numbers not printed in the passage); headline of the page.",
+      "note": "signed two shield bills in 2023 (bill numbers not printed in the passage); headline of the page. The page says: Phil Scott signs 'shield bills' to protect abortion providers in Vermont from out-of-state prosecution",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -272,6 +354,19 @@
       "found": 6,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Phil Scott\" Vermont governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 7 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

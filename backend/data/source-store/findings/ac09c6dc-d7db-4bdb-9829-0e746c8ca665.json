@@ -42,6 +42,26 @@
         "fetched_at": "2026-12-01T22:34:45.260Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "37a0341346e86be2c1d09ac4a33a3a0457f8add87ebc1d6fed7eba107dacf754",
+      "kind": "own-words",
+      "url": "https://www.bangordailynews.com/2026/07/23/politics/elections/maine-election-governor-hannah-pingree-planned-parenthood-endorsement/",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "I have lived it. I saw people who had nowhere else to go walk in and get treated like they mattered. I saw patients access critical preventative care screenings that literally saved their lives, and that’s why this fight is personal to me. It always has been, and right now it could not be more urgent,",
+      "note": "Her statement on Planned Parenthood's endorsement of her for governor; speaks of Planned Parenthood care, does not name a point in pregnancy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -84,6 +104,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Hannah Pingree\" Maine candidate for governor abortion position ban weeks exceptions Roe viability: finished; 4 pages listed, 2 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

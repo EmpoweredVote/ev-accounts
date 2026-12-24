@@ -1164,6 +1164,27 @@
         "fetched_at": "2026-12-24T04:03:26.000Z",
         "method": "api"
       }
+    },
+    {
+      "id": "def1c7fde3d6c6483fd1cd5f4f45b69a10a53e06837df2c4a7ea6063fc0f0814",
+      "kind": "record",
+      "url": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/white01?ys=2025RS",
+      "date": "2025",
+      "date_precision": "year",
+      "act": "sponsor",
+      "motion": "co-sponsored Maryland HB0930 (2025), Public Health Abortion Grant Program - Establishment; page shows it approved by the Governor as Chapter 435",
+      "note": "co-sponsored Maryland HB0930 (2025), Public Health Abortion Grant Program - Establishment; page shows it approved by the Governor as Chapter 435 The page says: HB0930 /CH0435 (SB0848/CH0436) Title Public Health Abortion Grant Program - Establishment Sponsorship Type Co-Sponsor",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -1247,6 +1268,19 @@
       "found": 0,
       "at": "2026-12-24T05:55:00Z",
       "by": "border-security search of everyone, part 3"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Jennifer White Holland\" Maryland state representative abortion position ban weeks exceptions candidate questionnaire: finished; 6 pages listed, 6 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

@@ -86,6 +86,88 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bd97062ce29bdd6c52257b70b868a3c8be04c14171ca896c60ad23babf13a801",
+      "kind": "own-words",
+      "url": "https://ago.nebraska.gov/node/2551",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "passage": "The Dobbs decision returned the issue of abortion to the States,",
+      "note": "Statement in press release on a mifepristone amicus brief.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "4ed62f647109c72a5f9bc48a45163b7f8bc3ef223365d1e787bf818023fe010d",
+      "kind": "own-words",
+      "url": "https://ago.nebraska.gov/node/2551",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "passage": "The people of Nebraska have enacted regulations on chemical abortion drugs like Mifepristone. This Rule allowed doctors in other jurisdictions to openly flout Nebraska law. We think the lower court correctly stayed the rule, and we are hopeful the Supreme Court will leave the stay in place.",
+      "note": "Statement in press release on the mifepristone amicus brief.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a579727e5e7d66443eedcaadb66a5ce543f8987ed3a855656d631382d689b6c",
+      "kind": "record",
+      "url": "https://ago.nebraska.gov/node/2551",
+      "date": "2026-05-07",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "amicus brief to the U.S. Supreme Court as Nebraska Attorney General, in support of Louisiana's suit against the FDA.",
+      "note": "amicus brief to the U.S. Supreme Court as Nebraska Attorney General, in support of Louisiana's suit against the FDA. The page says: Today, Nebraska Attorney General Michael Hilgers filed an amicus brief on behalf of 23 states asking the Supreme Court to leave in place a lower court’s stay of a federal regulation that removed the longstanding in-person dispensing requirement for the chemical abortion drug mifepristone.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "08fc13ffcd3e83999ad6a19457da836e18d4d75e7603c697ef8a8d5f4cf3a09b",
+      "kind": "record",
+      "url": "https://www.3newsnow.com/news/local-news/nebraska-attorney-general-pushes-against-expansion-of-federal-reproductive-health-privacy",
+      "date": "2023-06",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed a June 16 multistate letter against a proposed federal health privacy rule; year inferred from other pages.",
+      "note": "signed a June 16 multistate letter against a proposed federal health privacy rule; year inferred from other pages. The page says: Nebraska Attorney General Mike Hilgers last month joined nearly 20 state attorneys general in signing a letter opposing a proposed federal rule change for reproductive health privacy.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -152,6 +234,19 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Mike Hilgers\" Nebraska attorney general abortion position ban weeks exceptions viability statement: finished; 7 pages listed, 6 opened, 1 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

@@ -205,6 +205,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "1fdae2df68f12b701db2560a15fa9c30ebf4178e19c834fbec398e4e3bd9e2c4",
+      "kind": "own-words",
+      "url": "https://www.jenaforcolorado.com/issues/issue-1",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Jena will protect Coloradans’ access to reproductive health care from attempts to restrict it. She will also protect abortion access in Colorado, and will stand against any attempt to prosecute women or doctors over reproductive healthcare.",
+      "note": "Campaign site issues page, attorney general campaign.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -303,6 +323,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Jena Griswold\" Colorado attorney general abortion position ban weeks exceptions viability statement: finished; 12 pages listed, 6 opened, 6 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

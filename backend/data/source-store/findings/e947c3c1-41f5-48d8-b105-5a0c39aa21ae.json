@@ -440,6 +440,87 @@
         "fetched_at": "2026-12-22T15:26:31Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "eecfeec9149d33fdf75eb5898dac6978153a43b4f7eded1d5af30281bb671062",
+      "kind": "own-words",
+      "url": "https://www.azag.gov/press-release/attorney-general-mayes-issues-statement-arizona-supreme-court-decision-grant-review",
+      "date": "2023-08-23",
+      "date_precision": "day",
+      "passage": "The Arizona Court of Appeals made the right decision by ensuring that the territorial-era ban is harmonized with more recent laws regulating abortion. While the 15-week ban is far from an ideal status quo, lacking crucial exceptions for rape or incest, it is much preferable to a law passed during the Civil War, before Arizona was a state, and decades before women gained the right to vote. I urge the Arizona Supreme Court to affirm this decision.",
+      "note": "Statement from the attorney general's office on the state Supreme Court review in Planned Parenthood of Arizona v. Mayes.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fef2e06438767559c7053952b28ee639df2624321dd03237a4332be2bc52530a",
+      "kind": "record",
+      "url": "https://www.kjzz.org/news/2024-06-27/az-doctors-can-perform-later-term-abortions-in-emergencies-ag-says",
+      "date": "2024-06-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "issued a legal opinion on the life and health exceptions to the 15-week law, 2024, as attorney general.",
+      "note": "issued a legal opinion on the life and health exceptions to the 15-week law, 2024, as attorney general. The page says: Mayes clarified the exceptions to Arizona law in an opinion released Thursday.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ebfb5b203a4ec66c94224aaa3e6789f734b01d96be19386156768ba630717437",
+      "kind": "own-words",
+      "url": "https://www.kjzz.org/news/2024-06-27/az-doctors-can-perform-later-term-abortions-in-emergencies-ag-says",
+      "date": "2024-06-27",
+      "date_precision": "day",
+      "passage": "There is nothing in the 15-week abortion ban that says that doctors have to allow women to get close to death’s door,",
+      "note": "Said to reporters at a press conference on exceptions to the 15-week law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "391b0c635b947e7c5fe242ccf3384e6ef15cdbd0322492104097c308bea1db64",
+      "kind": "own-words",
+      "url": "https://www.fox5atlanta.com/news/abortion-arizona-kris-mayes-legal-opinion",
+      "date": "2024-06-27",
+      "date_precision": "day",
+      "passage": "Once a treating physician forms a good faith clinical judgment that one of these circumstances is satisfied, the statute allows her to perform an immediate abortion, and she need not wait for the patient to deterioriate or inch closer to death,",
+      "note": "Said at a June 27 news conference on the medical emergency exception to the 15-week law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -551,6 +632,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Kris Mayes\" Arizona attorney general abortion position ban weeks exceptions viability statement: finished; 8 pages listed, 5 opened, 3 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

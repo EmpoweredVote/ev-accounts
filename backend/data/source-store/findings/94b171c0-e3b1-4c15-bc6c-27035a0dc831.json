@@ -545,7 +545,170 @@
           "sha256": "80ace63448f67130d0d9f0b16eb78086b9189170d5c7c26fd3a501f3cdfe64c0"
         }
       }
+    },
+    {
+      "id": "8668512f533aa440ff6a24d0ce36ed2e66dc5c11b82a6241ad791778bd2354e2",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of NV-SJR-7-2023 (Open States sponsor list): SJR 7 (Senate Joint Resolution 7) (2023 (82nd); first legislative passage of a constitutional amendment) — Proposes new Nevada Constitution Art. 1 Sec. 25: fundamental right to reproductive freedom, viability line with life/health exception.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "f91d95fdbaf7d9f198be89f5cf79064382ba069e67ccb32cdf9e595f5094ada5",
+      "kind": "record",
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview",
+      "date": "2023-04-17",
+      "date_precision": "day",
+      "instrument_id": "NV-SJR-7-2023",
+      "act": "yea",
+      "motion": "Roll call on SJR 7 (passed, as amended)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "NV Senate, Roll call on SJR 7 (passed, as amended), 2023-04-17: yea (tally 13–8); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
+      "id": "afcec0623144dc8c5333175d19938adc4432ee818307ea1242478c789fb26c65",
+      "kind": "own-words",
+      "url": "https://www.nicolecannizzaro.com/womens-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "As Attorney General, Nicole will use every tool at her disposal to protect Nevadans’ reproductive rights, including abortion rights, birth control, and the right to IVF.",
+      "note": "Campaign site for Attorney General, issues page on reproductive rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a7aff8b4355429be26d45258343d0e3988b365346eeeea7159e2647cf2566a87",
+      "kind": "record",
+      "url": "https://www.nicolecannizzaro.com/womens-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "campaign site describing her work in the Nevada Legislature; no bill number printed.",
+      "note": "campaign site describing her work in the Nevada Legislature; no bill number printed. The page says: She led the fight to pass a state constitutional amendment protecting abortion rights.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "56024fe85c07542563e7c2a39f5d7b035a343efb40e9512f9bf6db3ce06e3430",
+      "kind": "record",
+      "url": "https://www.nicolecannizzaro.com/womens-rights",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "campaign site describing bills she passed in the Nevada Legislature; no bill numbers printed.",
+      "note": "campaign site describing bills she passed in the Nevada Legislature; no bill numbers printed. The page says: She’s passed bills to expand access to birth control and to remove outdated criminal penalties for abortion from Nevada law.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e79d0ead7a0a938a2a4ebc54e6bd43d3099e1840a2a658d58792a5577c187080",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2026/jun/25/nevada-abortion-rights-advocates-say-question-6-is/",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "We will not let the MAGA agenda roll back decades of progress, and here we will continue to fight to ensure that Nevadans have access to abortion, to birth control, to fertility treatments, and to all of the reproductive health care that they need.",
+      "note": "Spoken at a news conference as Senate Majority Leader, on Question 6 abortion rights measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a0ee4770f87dbe39a78745ee19f412393a56c6514c6175e692aad4a53221b512",
+      "kind": "own-words",
+      "url": "https://lasvegassun.com/news/2026/jun/25/nevada-abortion-rights-advocates-say-question-6-is/",
+      "date": "2026-06",
+      "date_precision": "month",
+      "passage": "We know that attacks on reproductive rights don’t stop at abortion,",
+      "note": "Spoken at a news conference on Question 6, the abortion rights ballot measure.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Nicole Cannizzaro\" Nevada attorney general abortion position ban weeks exceptions viability statement: finished; 8 pages listed, 7 opened, 1 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
+    }
+  ]
 }

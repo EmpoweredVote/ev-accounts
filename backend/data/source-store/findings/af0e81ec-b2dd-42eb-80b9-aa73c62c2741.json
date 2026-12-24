@@ -440,6 +440,67 @@
         "fetched_at": "2026-12-24T05:03:24Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "42bfec04ef560b56c3b01334f4ecc242f647596d9988d67d2c45e03c1fc062a1",
+      "kind": "own-words",
+      "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-pro-life-bills-support-mothers-protect-children-and-unborn",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "passage": "West Virginia has a proud history of standing for the value of and dignity of life,",
+      "note": "Statement at a ceremonial signing of three bills, 2025, as governor.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "88aec04ff3ba8958119d865e93de7f5c9e96fe2c86bea46d7f7cf75ef59b5f1f",
+      "kind": "record",
+      "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-pro-life-bills-support-mothers-protect-children-and-unborn",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed SB 537 (2025), as governor; one of three bills signed.",
+      "note": "signed SB 537 (2025), as governor; one of three bills signed. The page says: Senate Bill 537 strengthens the West Virginia Mothers and Babies Pregnancy Support Program by expanding the use of state funds for pregnancy help organizations.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a71ef65daac56ee01b9dac4baaedf7fc0f3500e02044ffdb3544f28044e03e3b",
+      "kind": "own-words",
+      "url": "https://wvpublic.org/story/government/morrisey-ceremonially-signs-three-pro-life-bills/",
+      "date": "2025-05-29",
+      "date_precision": "day",
+      "passage": "I think God knew us before we were formed in our mother’s womb. And as governor, I’m going to make sure I do everything to make sure that we never forget that,",
+      "note": "Said at the bill signing ceremony about protecting life.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -527,6 +588,19 @@
       "found": 6,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Patrick Morrisey\" West Virginia governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 5 pages listed, 2 opened, 3 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

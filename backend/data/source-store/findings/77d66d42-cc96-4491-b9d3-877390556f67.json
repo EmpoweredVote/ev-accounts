@@ -82,6 +82,73 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "f2842ccc8f73c1dbbf6fb10855cbd19243e080005606d7ce012a414400bceefd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2975/all-info",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2975-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-2975-2019 (LegiScan sponsor list): Women’s Health Protection Act of 2019.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-2975-2019/US-HR-2975-2019.introduced.txt",
+          "sha256": "54fd063e168ac98c4fecd049b770d8277ee00716c49c3864be2c95f91ad1fe52"
+        }
+      }
+    },
+    {
+      "id": "5cf45bc636f84f52ef27ab1e293d1829f4139a3192434aaabd1b7af960be8e9f",
+      "kind": "record",
+      "url": "https://debhaaland.com/2025/10/deb-haaland-earns-planned-parenthood-votes-new-mexico-endorsement-for-governor/",
+      "date": "2025-10-03",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "campaign press release describing her cosponsorship of the Woman's Health Protection Act of 2019 while in Congress.",
+      "note": "campaign press release describing her cosponsorship of the Woman's Health Protection Act of 2019 while in Congress. The page says: She also co-sponsored the Woman’s Health Protection Act of 2019 to establish a statutory right to provide and receive abortion care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8ba8b9e391fc77a8d94cde10551e4ea62a062476b2fd442a12c1cdf98fc0f714",
+      "kind": "own-words",
+      "url": "https://debhaaland.com/2025/10/deb-haaland-earns-planned-parenthood-votes-new-mexico-endorsement-for-governor/",
+      "date": "2025-10-03",
+      "date_precision": "day",
+      "passage": "When I was younger, I would not have received the care that I needed if it were not for Planned Parenthood. The providers at Planned Parenthood were with me every step of the way and I will fight fiercely to protect the work they do",
+      "note": "Her quoted statement in campaign press release on a Planned Parenthood endorsement.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -99,6 +166,19 @@
       "found": 4,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Debra Haaland\" New Mexico candidate for governor abortion position ban weeks exceptions Roe viability: finished; 10 pages listed, 7 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

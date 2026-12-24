@@ -151,7 +151,10 @@ store, and before federal is coded or coded again, run `earlier_offices.py --top
 (tools README). Exit 1 = acts are missing: file them, then code those people. The other way round, look up the federal
 votes of every state official with a `bioguide` id in `essentials.legislative_politician_id_map`, and read the stored
 sponsor lists of the federal bills for their names. `essentials.legislative_*` alone is not enough: it holds few former
-members (fossil-fuels: 152 acts from the database, 112 more from our own bill files).
+members (fossil-fuels: 152 acts from the database, 112 more from our own bill files). Before any web search, run it once more with
+`--level all` and a roster of the people who have no result: it costs no model tokens and found 44 acts of 20 people on
+abortion, more placements than 130 searches did (18 of the 24 new placements). For governors, also read the bill pages for
+"Signed by Governor". Check each match for a namesake: office, place and years.
 
 ### 3. Search, one unit at a time
 

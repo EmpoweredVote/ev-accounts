@@ -527,6 +527,27 @@
         "fetched_at": "2026-12-23T08:14:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "41cccc642db91541fcaaa0a47172fa07f86c7d9deca3dc4d1ad85d98771490c8",
+      "kind": "record",
+      "url": "https://www.jacksonfreepress.com/news/2020/jul/02/mississippi-bans-abortion-based-race-sex-genetic-i/",
+      "date": "2020-07",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed a Mississippi law (AP report, July 2020) banning abortion for race, sex or genetic anomaly; no bill number printed.",
+      "note": "signed a Mississippi law (AP report, July 2020) banning abortion for race, sex or genetic anomaly; no bill number printed. The page says: Mississippi Republican Gov. Tate Reeves signed a law Wednesday that bans abortion based on the race, sex or genetic anomalies of a fetus, adding new limits in a state that already has some of the strictest abortion laws in the U.S.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -656,6 +677,19 @@
       "found": 6,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Tate Reeves\" Mississippi governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 5 opened, 3 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

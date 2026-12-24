@@ -179,6 +179,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // leniency here cannot admit anything canonicalizeInstrumentId would not already collapse to "ab123".
   /\bA\.?B\.?-?\s?\d+\b/,
   /\bLD\s?\d+\b/,
+  // Nebraska's one chamber numbers every bill "LB 574", and its pages print "LB574" (abortion, 2026-12-24).
+  /\bLB\s?\d{1,4}\b/,
   // Maine's bill texts head the bill "Legislative Document No. 1103" (me-01, 2026-12-01: a sponsorship cited on the
   // bill as printed, the only page that names its sponsors). Folds to "ld1103" through SPELLED_OUT.
   /\bLegislative Document No\.\s?\d{1,4}\b/,

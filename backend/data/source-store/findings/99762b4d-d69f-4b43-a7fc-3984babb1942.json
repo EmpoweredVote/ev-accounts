@@ -316,6 +316,108 @@
         "fetched_at": "2026-12-23T08:14:12Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "b74a33e6ddd01807fee2051ec632f4cd90ad51ab911297ea963f6dd0f3825db3",
+      "kind": "record",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-files-brief-urging-supreme-court-stay-restrictions-mifepristone",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "joined multistate amicus brief in the U.S. Supreme Court on mifepristone dispensing; no bill number printed.",
+      "note": "joined multistate amicus brief in the U.S. Supreme Court on mifepristone dispensing; no bill number printed. The page says: Attorney General Nick Brown today joined a coalition of 22 states and the District of Columbia in urging the U.S. Supreme Court to stay a ruling by the U.S. Court of Appeals for the Fifth Circuit that would restrict access to mifepristone, a safe and effective abortion medication.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "f746ca1231e2fc027ba80df1e67f6ce74ab02465749f2d54d741baf38c8abfa3",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/ag-brown-files-brief-urging-supreme-court-stay-restrictions-mifepristone",
+      "date": "2026-05-04",
+      "date_precision": "day",
+      "passage": "This ridiculous ruling cuts against science and further erodes reproductive rights nationwide, threatening access to medication abortion in states like Washington that still protect abortion rights.",
+      "note": "Statement in his office's news release on the Fifth Circuit mifepristone ruling.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "33f61ffda72442fde38b8d56374b25a94697be748eed2c6b74826a212496e3b5",
+      "kind": "record",
+      "url": "https://www.atg.wa.gov/news/news-releases/attorneys-general-issue-joint-statement-affirming-safety-and-access-medical",
+      "date": "2025-09-29",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "joined joint statement of attorneys general on mifepristone safety and access.",
+      "note": "joined joint statement of attorneys general on mifepristone safety and access. The page says: Attorney General Nick Brown today joined a coalition of 20 attorneys general in issuing a joint statement addressing concerns over a U.S. Food and Drug Administration (FDA) review of mifepristone.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6245035ad82c71fa0e888b068211ee16b70b155fa07525aa03f578207bd1be54",
+      "kind": "own-words",
+      "url": "https://www.atg.wa.gov/news/news-releases/attorneys-general-issue-joint-statement-affirming-safety-and-access-medical",
+      "date": "2025-09-29",
+      "date_precision": "day",
+      "passage": "As state attorneys general, we have a responsibility to enforce state laws and protect our residents, including their access to reproductive care. If access to mifepristone is challenged, we will take action to protect it.",
+      "note": "Part of the joint statement of 20 attorneys general that he joined.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "442e6ec3c1f37eb844a242af4da14efb7864c2cd121298695a7157e3b2a6d3fa",
+      "kind": "own-words",
+      "url": "https://www.spokanepublicradio.org/regional-news/2025-08-22/brown-other-state-ags-ask-fda-to-reduce-restrictions-on-drug-used-in-medication-abortion",
+      "date": "2025-08",
+      "date_precision": "month",
+      "passage": "Mifepristone has been safely used by millions of women in this country over the last 25 years",
+      "note": "Statement on a filing with 15 other attorneys general asking the FDA to drop mifepristone restrictions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -426,6 +528,19 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Nick Brown\" Washington attorney general abortion position ban weeks exceptions viability statement: finished; 7 pages listed, 6 opened, 1 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

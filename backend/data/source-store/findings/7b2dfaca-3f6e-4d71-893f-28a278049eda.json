@@ -148,6 +148,107 @@
         "fetched_at": "2026-12-24T06:32:28.291Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a040337a15f9a2f749a15ff95d82411cd6ce7a0a2395daea696f561c5b7c4b5f",
+      "kind": "record",
+      "url": "https://ago.vermont.gov/blog/2023/04/14/attorney-general-clark-argues-continued-medication-abortion-access-supreme-court-brief",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "joined a multistate amicus brief to the U.S. Supreme Court on mifepristone, April 2023.",
+      "note": "joined a multistate amicus brief to the U.S. Supreme Court on mifepristone, April 2023. The page says: Attorney General Charity Clark today joined a multistate coalition challenging the decision issued by the U.S. Court of Appeals for the Fifth Circuit that would leave in place restrictions on access to mifepristone imposed by a Texas trial court and restrict access to medication abortion nationwide.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5aa67dbb17bd1db8dbd53c928b8e92bc9a89aee693a84cc29428ce916d24671d",
+      "kind": "own-words",
+      "url": "https://ago.vermont.gov/blog/2023/05/02/attorney-general-clark-continues-fight-protect-medication-abortion-access-reproductive-health-care",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "I’ve said it before: I will do everything in my power as Attorney General to ensure that Vermonters maintain their right to reproductive liberty and access to abortion,",
+      "note": "Statement in office press release on mifepristone briefs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7a2967d5645f5347958472dba44a4c5289c5d679fbf1e31ac5bff29450aeae5e",
+      "kind": "own-words",
+      "url": "https://ago.vermont.gov/blog/2023/05/02/attorney-general-clark-continues-fight-protect-medication-abortion-access-reproductive-health-care",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "I will do everything in my power as Attorney General to make sure that our right to an abortion is preserved and our bodily autonomy is respected.",
+      "note": "Statement in office press release on mifepristone briefs.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b087b15bc0afc989d9708fe329cf0ff067b8e5a935d46bac69056f2b9c9719db",
+      "kind": "own-words",
+      "url": "https://vtdigger.org/2022/07/13/former-attorney-general-tj-donovan-looms-over-democratic-ag-debate/",
+      "date": "2022-07",
+      "date_precision": "month",
+      "passage": "A fundamental right was taken from us,",
+      "note": "Said as a candidate for Attorney General in a debate on the Roe v. Wade reversal.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a645efa2b7affdb6483270a25a3e92715a4ef79fad5304ee2ebddb1e90206bf7",
+      "kind": "own-words",
+      "url": "https://dems.ag/?p=6523",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "passage": "So I was given a very clear mandate by Vermonters, and that is protect our abortion rights.",
+      "note": "MSNBC interview, referring to the state constitutional abortion amendment.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -223,6 +324,19 @@
       "found": 2,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Charity Clark\" Vermont attorney general abortion position ban weeks exceptions viability statement: finished; 7 pages listed, 6 opened, 1 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

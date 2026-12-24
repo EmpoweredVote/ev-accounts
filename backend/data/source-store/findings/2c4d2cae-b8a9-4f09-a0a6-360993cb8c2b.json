@@ -1,6 +1,33 @@
 {
   "politician_id": "2c4d2cae-b8a9-4f09-a0a6-360993cb8c2b",
-  "findings": [],
+  "findings": [
+    {
+      "id": "30013b9d54c609aa05ecdc625148d0fdc95925a2b4764d46048dd09b12b9c546",
+      "kind": "record",
+      "url": "https://www.ncleg.gov/BillLookUp/2021/H1119",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "NC-H-1119-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of NC-H-1119-2021 (LegiScan sponsor list): Reproductive Freedom Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/NC-H-1119-2021/NC-H-1119-2021.amended.txt",
+          "sha256": "a1a85937b4407bd96b898b53ba7c933f5c14040892fc614fc66dbac90b027c6e"
+        }
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",

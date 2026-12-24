@@ -102,6 +102,69 @@
         "fetched_at": "2026-12-23T08:12:53Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "000270ae288d8352afb0b6f8afb8091571bb95ea27ecb2facbfb59835ee95e57",
+      "kind": "record",
+      "url": "https://governor.nebraska.gov/node/9144",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "passage": "The bill includes a 12-week abortion ban, which takes effect immediately",
+      "act": "signed",
+      "motion": "Signed LB 574 (2023)",
+      "note": "Signed LB 574 (2023) into law as governor; the governor's own release. The law bans abortion from 12 weeks.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "865ab36959ee506cf442acd6c195510dd5cf70b078606c13170a3fc273340b1c",
+      "kind": "record",
+      "url": "https://governor.nebraska.gov/node/9144",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed LB574 (2023), which includes a 12-week abortion ban; from his office's release.",
+      "note": "signed LB574 (2023), which includes a 12-week abortion ban; from his office's release. The page says: Today, Governor Jim Pillen, joined by over 30 senators, signed LB574 into law. The bill includes a 12-week abortion ban, which takes effect immediately, and includes regulation of puberty blockers for minors and a ban on gender-altering surgeries for minors, which both take effect on October 1.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7bf1c7929912b013ff7f645286fc8710e232c747baf8b72a005bea62a0e63cb6",
+      "kind": "own-words",
+      "url": "https://www.thedailybeast.com/nebraska-gov-jim-pillen-signs-bill-banning-12-week-abortions-trans-youth-care",
+      "date": "2023-05-22",
+      "date_precision": "day",
+      "passage": "It’s about protecting our kids and saving babies. Pure and simple",
+      "note": "Said at the signing ceremony for LB574.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -174,6 +237,19 @@
       "found": 2,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Jim Pillen\" Nebraska governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 7 pages listed, 3 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }
