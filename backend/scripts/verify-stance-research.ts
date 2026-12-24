@@ -29,6 +29,9 @@
  *     --apply rewrites the context row and its evidence in one transaction per pair, never the value, after writing
  *     the old content to <dir>/refresh-undo-<batch>.jsonl. A row holding a written position summary or a pending
  *     review row is left `unchanged` and says why. Not queued for review: the batch's yes covers the new wording.
+ *     --text-only (2026-12-23): rewrite the reasoning and keep the stored sources and evidence, only when the new text
+ *     quotes the same passages as the stored one (stanceRefresh.textOnlyPlan). Use it for a wording pass:
+ *     without it, a page that fails to load during the run drops that source from the stored row, or queues the seat.
  *
  *   REVIEW-ALL IS THE DEFAULT. Without --auto-push, a row that passes every check
  *     goes to the review queue with reason `review-all-mode` instead of being
@@ -39,7 +42,7 @@
  *
  * Usage:
  *   npx tsx scripts/verify-stance-research.ts --dir data/stance-research/<batch> \
- *     [--threshold 2] [--batch-id <id>] [--apply] [--auto-push] [--re-researched] [--editor-id <uuid>]
+ *     [--threshold 2] [--batch-id <id>] [--apply] [--auto-push] [--re-researched] [--text-only] [--editor-id <uuid>]
  * Requires <dir>/gate-findings.json from scripts/stance-gate.ts, and <dir>/topics.json
  * from scripts/build-stance-topic-bundle.ts: every scored row's ladder must still be the open
  * season's — the same pin AND the same served revision (ADR 0006; a clarifying publish moves the
@@ -126,7 +129,7 @@ import {
   resolveSeasonTarget, seasonSpecFromArgv, assertBundleSeason, SeasonTargetError, type SeasonTarget,
 } from './lib/seasonTarget.js';
 import { decidePublish, type Decision, type StoredContextState } from './lib/stancePublishPolicy.js';
-import { planRefresh, applyRefresh, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
+import { planRefresh, textOnlyPlan, applyRefresh, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
 import { GATE_CHECK_IDS, checkBlankExaminedFallback, type GateFinding } from './lib/stanceGate.js';
 import { buildLedgerFile, politicianIdsInBatch, type LedgerRow } from './lib/writtenLedger.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
@@ -179,6 +182,9 @@ const AUTO_PUSH = flag('--auto-push');
 // Stamps re_research_attempted on queued rows that are actually below-threshold re-research
 // attempts — not on every queued row (R7; see the queued-rows loop below).
 const RE_RESEARCHED = flag('--re-researched');
+// Reword stored reasoning only: a row whose sources or evidence would change, or that would be queued, is left alone.
+const TEXT_ONLY = flag('--text-only');
+if (TEXT_ONLY && AUTO_PUSH) { console.error('ERROR: --text-only never publishes a seat; drop --auto-push'); process.exit(2); }
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const EDITOR_ID = opt('--editor-id', process.env.EV_EDITOR_ID) ?? null;
@@ -660,6 +666,8 @@ await fetchSession.close();
 // For a pair whose target-season value already equals the proposed one, read the stored context row, its evidence and
 // any pending review row, and plan what a refresh would rewrite (scripts/lib/stanceRefresh.ts). decidePublish turns a
 // non-empty plan into `refresh`, unless a written position summary (summary_sha256 set) or a pending review owns it.
+const LADDER_TEXTS = (bundleTopicsRaw as { stances?: { text?: string }[] }[])
+  .flatMap((b) => (b.stances ?? []).map((s) => s.text ?? '')).filter(Boolean);
 const refreshPlans = new Map<VerifiedRow, RefreshPlan>();
 const storedState = new Map<VerifiedRow, StoredContextState>();
 {
@@ -687,12 +695,13 @@ const storedState = new Map<VerifiedRow, StoredContextState>();
     const reasoning = isBlankRow(row.stance)
       ? blankContextReasoning(season.number, row.stance.blank_reason as string, today, row.stance.reasoning)
       : row.stance.reasoning;
-    const plan = planRefresh({ ...ctx[0], evidence: ev }, {
+    const planned = planRefresh({ ...ctx[0], evidence: ev }, {
       reasoning,
       sources: row.verifiedSources.map((s) => s.url),
       evidence: buildEvidenceRowsForInsert({ row, politicianId: pid, topicId: tid, batchId: BATCH_ID })
         .map((e) => ({ source_url: e.source_url, snippet_index: e.snippet_index, snippet: e.snippet })),
     });
+    const plan = TEXT_ONLY ? textOnlyPlan(planned, LADDER_TEXTS) : planned;
     refreshPlans.set(row, plan);
     storedState.set(row, { changed: plan.changed, summaryWritten: ctx[0].summary_sha256 !== null, pendingReview: pend.length > 0 });
   }
@@ -715,6 +724,7 @@ const decided: Decided[] = [...pushable, ...needsReResearch].map((row) => {
     autoPushEnabled: AUTO_PUSH,
     humanSavedSourceCount: humanSavedCount.get(row) ?? 0,
     storedContext: storedState.get(row) ?? null,
+    textOnly: TEXT_ONLY,
   });
   return { row, pid, tid, decision };
 });
