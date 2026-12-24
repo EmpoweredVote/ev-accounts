@@ -1,6 +1,91 @@
 {
   "politician_id": "1e099a11-9f5e-44e4-806f-d9b81204cfa1",
-  "findings": [],
+  "findings": [
+    {
+      "id": "24cde192f3d66cb8ddd8988e4c4a5e1a5b41f93eb20c5492bc1d6c7d3270db07",
+      "kind": "own-words",
+      "url": "https://hebervalleyradio.com/?p=86549",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "passage": "The Second Amendment, if it starts to be eroded away with what rights we were given, we’ll start the process of eroding the entire Constitution away,",
+      "note": "Quoted as Davis County commissioner in an AP story on Heber Valley Radio, about the sheriff's office policy on gun rights.",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e7d7303666a5187e67a25c05040dd1d75f312f142e0e68505be0a11ffc48ef00",
+      "kind": "own-words",
+      "url": "https://hebervalleyradio.com/?p=86549",
+      "date": "2021-06-02",
+      "date_precision": "day",
+      "passage": "I think that we have to make sure that we stand up in all areas of this country for what that Constitution is.",
+      "note": "Quoted as Davis County commissioner in the same AP story, directly after the remark on the Second Amendment.",
+      "subjects": [
+        "Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6511960a5aab73b04d4102e2c9d607f1ec52f872368bfda95d3fe111ba616add",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50180298/is-davis-county-sheriffs-office-new-second-amendment-gun-policy-symbolic-or-functional",
+      "date": "2021-06-05",
+      "date_precision": "day",
+      "passage": "There's been some concerns because of what we've seen with these mass shootings. I do not believe these mass shootings are being caused because someone owns a gun; I believe it's because people need to seek treatment. Guns do not shoot themselves,",
+      "note": "Quoted by KSL.com as commission chair at a Davis County Commission meeting, about the sheriff's office gun policy and mass shootings.",
+      "subjects": [
+        "gun ownership",
+        "mass shootings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6835205cc9925365ffb3357e4239331b08dae18f50480de1d93174232528a9e0",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/50180298/is-davis-county-sheriffs-office-new-second-amendment-gun-policy-symbolic-or-functional",
+      "date": "2021-06-05",
+      "date_precision": "day",
+      "passage": "And we will never resolve that problem until we resolve the mental illness issue in this country.",
+      "note": "Quoted by KSL.com as commission chair, continuing the remark on mass shootings and gun ownership.",
+      "subjects": [
+        "mass shootings",
+        "mental health"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +130,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -1,6 +1,47 @@
 {
   "politician_id": "224a5725-a1bd-4cfd-99a9-63a63e0c8857",
-  "findings": [],
+  "findings": [
+    {
+      "id": "e03bffd293ee56bf1900022e734f3659e93e39207557f64f90e104ddc435b3fd",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/41f4a9e",
+      "date": "2026-07-15",
+      "date_precision": "day",
+      "passage": "As part of a pilot program to help prevent firearm-related harm and mass shootings, the DA’s Office is launching a new website expanding access to information on Gun Violence Restraining Orders (GVROs). The site explains how GVROs work, who is eligible, and how to request one if someone you know may pose a risk. All required forms are also available for download. This initiative allows the DA’s Office to take a more proactive role in assessing threats and preventing violence before it occurs. Supported by U.S. Department of Justice research showing GVROs can help reduce gun violence and mass shootings, the program is a key step in strengthening public safety and saving lives in Alameda County.",
+      "note": "Text of the District Attorney's office newsletter, in the third person, about a resource hub on Gun Violence Restraining Orders.",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "241a9d5c7a6854609495ce9dfffdfddaed9095d87b6069f42966817083e83af8",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/CAALAME/bulletins/41f4a9e",
+      "date": "2026-07-15",
+      "date_precision": "day",
+      "passage": "This issue highlights several important efforts, including our new Gun Violence Restraining Order resource hub, the launch of our Hate Crime Hotline, our observance of National Crime Victims’ Rights Week, and our continued work to protect survivor services, address organized retail theft, and secure justice.",
+      "note": "From the signed District Attorney's message in the office newsletter, listing the Gun Violence Restraining Order hub among the office's efforts.",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +86,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

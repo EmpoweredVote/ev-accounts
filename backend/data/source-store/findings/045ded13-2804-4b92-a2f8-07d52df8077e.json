@@ -1,6 +1,28 @@
 {
   "politician_id": "045ded13-2804-4b92-a2f8-07d52df8077e",
-  "findings": [],
+  "findings": [
+    {
+      "id": "7f5ba66705f42a8f4fe5a7deb00e223ee524290858bb06bd6b3eca61d0256674",
+      "kind": "own-words",
+      "url": "https://www.stpaul.gov/news/city-saint-paul-introduce-gun-violence-prevention-ordinance-october-22",
+      "date": "2025-10-16",
+      "date_precision": "day",
+      "passage": "We are ready to take action at the city level that sends out an important message to all—we can no longer accept excuses and inaction when it comes to addressing the epidemic of gun violence.",
+      "note": "Statement as Ward 6 councilmember in a City of Saint Paul news release on a gun violence prevention ordinance to be introduced October 22 (year not shown in the passage).",
+      "subjects": [
+        "local gun ordinance",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +68,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

@@ -20,6 +20,27 @@
         "fetched_at": "2026-12-24T12:54:47.809Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "515bfa3c202ca6d4ca596631eb7cd72ed2b45e8a2aa642bc9b13a73ecec1360b",
+      "kind": "own-words",
+      "url": "https://voiceofoc.org/2024/06/oc-supervisors-consider-gun-storage-law-spark-constitutional-questions/",
+      "date": "2024-06",
+      "date_precision": "month",
+      "passage": "One incident of gun violence is enough to make sure that we do as much as we can to keep our residents safe,",
+      "note": "Said as county supervisor at a Board of Supervisors meeting, about a proposed safe gun storage ordinance for unincorporated Orange County; date from the page address",
+      "subjects": [
+        "safe gun storage",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -81,6 +102,21 @@
       "found": 1,
       "at": "2026-12-24T12:54:47.809Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

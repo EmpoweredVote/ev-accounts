@@ -1,6 +1,110 @@
 {
   "politician_id": "2ff00db1-25ad-49d8-b510-2cf3f12d4f89",
-  "findings": [],
+  "findings": [
+    {
+      "id": "df11d1548b2ef197102461f34a38c9a5300f1ce17a354179a798b72c8a234050",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/581175-gregory-tony-tells-broward-delegation-hes-against-permitless-gun-carry",
+      "date": "2023-01-13",
+      "date_precision": "day",
+      "passage": "Let’s keep the checks and expand",
+      "note": "Florida Politics report on remarks as Sheriff to the Broward legislative delegation; said after remarks on permitless carry and access to firearms",
+      "subjects": [
+        "background checks",
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e6fbbcfe702725c00ae643ccaacd890c10b75da0895a51ec5f3921fa6b7ba81c",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/581175-gregory-tony-tells-broward-delegation-hes-against-permitless-gun-carry",
+      "date": "2023-01-13",
+      "date_precision": "day",
+      "passage": "100,000 plus 10%",
+      "note": "Florida Politics report on remarks as Sheriff to the Broward legislative delegation; the reporter writes that Tony said he is this much in disagreement with permitless carry",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "26aa1098ba14dcff60e223602836a4bb0001fd6e55b1ff76665084c9e8f39851",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/581175-gregory-tony-tells-broward-delegation-hes-against-permitless-gun-carry",
+      "date": "2023-01-13",
+      "date_precision": "day",
+      "passage": "That creates some alarm and activation of 1,000 different variables that are not good for public safety.",
+      "note": "Florida Politics report on remarks as Sheriff to the Broward legislative delegation; about calls reporting someone walking through a school campus with a rifle",
+      "subjects": [
+        "open carry",
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ea0a21b0ba1b936f20833d92cc1a7f7e1b9369a488e2910fbb557bb746c9e572",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/581175-gregory-tony-tells-broward-delegation-hes-against-permitless-gun-carry",
+      "date": "2023-01-13",
+      "date_precision": "day",
+      "passage": "They’ve shared their experiences of the dynamics of calls that, ‘Hey, we have someone walking through school campus with a rifle over their shoulder,’",
+      "note": "Florida Politics report on remarks as Sheriff to the Broward legislative delegation; about what sheriffs from larger jurisdictions reported, in the discussion of permitless carry",
+      "subjects": [
+        "permitless carry",
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "2ef59723127d70603c0cb9f3a72cc64b2d3b0a068a751ee32c483193f9789217",
+      "kind": "own-words",
+      "url": "https://floridapolitics.com/archives/581175-gregory-tony-tells-broward-delegation-hes-against-permitless-gun-carry",
+      "date": "2023-01-13",
+      "date_precision": "day",
+      "passage": "I have too much experience with mass shootings and dealing with mass shooter events",
+      "note": "Florida Politics report on remarks as Sheriff to the Broward legislative delegation; reason given in the discussion of permitless carry",
+      "subjects": [
+        "permitless carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +150,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

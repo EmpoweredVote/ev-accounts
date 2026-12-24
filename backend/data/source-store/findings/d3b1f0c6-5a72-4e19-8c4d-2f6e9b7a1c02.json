@@ -1,6 +1,28 @@
 {
   "politician_id": "d3b1f0c6-5a72-4e19-8c4d-2f6e9b7a1c02",
-  "findings": [],
+  "findings": [
+    {
+      "id": "18c4666ed52893e5c070a686a61737e6107569db2dde90d75dcaafb4ffa5a727",
+      "kind": "own-words",
+      "url": "https://ballotpedia.org/Nicole_Crosby#Campaign_themes",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I led San Diego's nationally recognized Gun Violence Response Unit and have prosecuted hate crimes and domestic violence abusers. I will ensure full police and firefighter staffing, keep illegal guns off our streets, and protect communities from wildfires.",
+      "note": "Key messages answer in the Ballotpedia candidate survey, as a Deputy City Attorney running for City Council; about the gun violence unit and illegal guns",
+      "subjects": [
+        "illegal guns",
+        "gun violence prevention"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +67,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

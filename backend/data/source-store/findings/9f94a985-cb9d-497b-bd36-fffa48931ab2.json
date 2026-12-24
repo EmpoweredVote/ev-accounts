@@ -1,6 +1,30 @@
 {
   "politician_id": "9f94a985-cb9d-497b-bd36-fffa48931ab2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "ccc9b01ce4122cca6f0f9d6bd7e51aa51ee1db527eb9da9fd973b785746a533b",
+      "kind": "record",
+      "url": "https://thescopeboston.org/8979/q-a-changemakers/brian-worrell-on-gun-violence/",
+      "date": "2023-10-02",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "says they signed on to an ordinance on illegal gun trafficking; interview with The Scope as Boston District 4 councillor, held in March and published October 2, 2023",
+      "local_record": true,
+      "note": "says they signed on to an ordinance on illegal gun trafficking; interview with The Scope as Boston District 4 councillor, held in March and published October 2, 2023 The page says: We are also signed on to an ordinance to amend the trafficking of illegal guns, so we want to ensure that we have all the data about how guns are coming into our community. We could start taking more proactive measures to stop guns from coming in.",
+      "subjects": [
+        "illegal gun trafficking",
+        "gun data"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +69,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

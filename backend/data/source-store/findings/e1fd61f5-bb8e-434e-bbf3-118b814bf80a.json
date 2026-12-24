@@ -1,6 +1,49 @@
 {
   "politician_id": "e1fd61f5-bb8e-434e-bbf3-118b814bf80a",
-  "findings": [],
+  "findings": [
+    {
+      "id": "2421b55684780eca2cf39c344d71ebf002e7da0540058ba7c2d076e46ff590c5",
+      "kind": "own-words",
+      "url": "https://boulderweekly.com/content-archives/michael-dougherty-district-attorney-reelection-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Reducing gun violence will remain a priority. We vigorously prosecute cases involving gun violence, fight for sensible legislative reforms, and engage in efforts to increase gun safety – including passing out free gun safes and trigger locks. Safe gun storage reduces gun violence because many shootings are committed with stolen guns.",
+      "note": "Boulder Weekly questionnaire for the 2024 election, as District Attorney running for re-election, on priorities.",
+      "subjects": [
+        "gun legislation",
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3f1631820fc85e62ef99aa18cb435a5457bb6f4f8805b25f41a06de747ccf242",
+      "kind": "own-words",
+      "url": "https://boulderweekly.com/content-archives/michael-dougherty-district-attorney-reelection-2024/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "As I noted above, reducing gun violence is a priority for our office. We are making progress through our successful prosecution of cases, work with the legislature and safe gun storage programs. We will continue to push hard in each one of these areas.",
+      "note": "Same Boulder Weekly questionnaire for the 2024 election, as District Attorney, on top issues facing the county.",
+      "subjects": [
+        "gun legislation",
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +89,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

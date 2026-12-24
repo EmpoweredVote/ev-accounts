@@ -1,6 +1,97 @@
 {
   "politician_id": "c2d842e7-c5d5-4d3a-843b-14d6ae36da30",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a82a0512b15dbd91974f391c2626843fb754d2c26bf6d133ed6f535db4066948",
+      "kind": "own-words",
+      "url": "https://www.wtxl.com/downtown-tallahassee/leon-county-directs-hired-lobbyists-to-push-for-gun-reform-laws-during-next-legislative-session",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "Policy is limited with gun reform efforts locally because the state has preempted it. That's why we're sort of limited to our action being advocating at that level,",
+      "note": "Quoted as Leon County commissioner by WTXL ABC 27, about county lobbying for state and federal gun laws (the story refers to 2025 as the current year).",
+      "subjects": [
+        "state preemption",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fbef65cf7ec029970b3529cc11714f8136a937889fee7b41c57d480f60e4b0cd",
+      "kind": "record",
+      "url": "https://www.wtxl.com/downtown-tallahassee/leon-county-directs-hired-lobbyists-to-push-for-gun-reform-laws-during-next-legislative-session",
+      "date": "2025",
+      "date_precision": "year",
+      "act": "signed",
+      "motion": "letter to fellow Leon County commissioners that led to a county lobbying priority on gun laws, as reported by WTXL ABC 27 (the story refers to 2025 as the current year).",
+      "local_record": true,
+      "note": "letter to fellow Leon County commissioners that led to a county lobbying priority on gun laws, as reported by WTXL ABC 27 (the story refers to 2025 as the current year). The page says: Commissioner David O’Keefe sparked the conversation, sending a letter to commissioners after talking with the Tallahassee chapter of Moms Demand Action.",
+      "subjects": [
+        "gun safety laws",
+        "background checks",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6b44e330ceb80baf2c8dc9ee0e345a4e3171958d9ba64141f2dfa3045ab3ccfa",
+      "kind": "own-words",
+      "url": "https://www.wtxl.com/downtown-tallahassee/leon-county-directs-hired-lobbyists-to-push-for-gun-reform-laws-during-next-legislative-session",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "It is a public health epidemic, and it is no longer a matter of if there will be another shooting; it's a matter of when until we change what we're doing,",
+      "note": "Quoted as Leon County commissioner by WTXL ABC 27, about shootings and the push for gun laws (the story refers to 2025 as the current year).",
+      "subjects": [
+        "gun safety laws",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e56ce6ea62086a103d20fb25a7f55d8b629fdad9d117c97c6279904d0e747a17",
+      "kind": "record",
+      "url": "https://tallahasseereports.com/?p=241667",
+      "date": "2025-11-11",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "voted yes as Leon County commissioner (5-2; the two No votes are named) to ask the state and Congress for universal background checks, secure storage laws, red-flag orders and reports of lost or stolen guns, and moved th",
+      "local_record": true,
+      "note": "voted yes as Leon County commissioner (5-2; the two No votes are named) to ask the state and Congress for universal background checks, secure storage laws, red-flag orders and reports of lost or stolen guns, and moved the item The page says: The commonsense gun policies were passed 5-2, with Commissioner Welch and Caban in opposition.",
+      "subjects": [
+        "background checks",
+        "red-flag orders",
+        "secure storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -46,6 +137,21 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

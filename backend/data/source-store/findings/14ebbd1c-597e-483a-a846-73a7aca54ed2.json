@@ -1,6 +1,92 @@
 {
   "politician_id": "14ebbd1c-597e-483a-a846-73a7aca54ed2",
-  "findings": [],
+  "findings": [
+    {
+      "id": "edf5f5e4d438adefb4ad5f826aab6e989871fb1d60dc8a6fa1adfd7d43f7184b",
+      "kind": "record",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-28",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "city news page on the councilor's own ordinance on concealed handguns in City meeting buildings, passed 12-0.",
+      "local_record": true,
+      "note": "city news page on the councilor's own ordinance on concealed handguns in City meeting buildings, passed 12-0. The page says: On Wednesday, October 28 2026, Portland City Council voted 12-0 to pass Council President Jamie Dunphy's ordinance to end an exception that allowed Concealed Handgun License (CHL) holders to carry firearms into buildings the City uses for official meetings.",
+      "subjects": [
+        "concealed carry",
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "20db4f8eaf1eb347b7c919e483585548542a3e1da6a819969016983ae70b6df0",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-29",
+      "date_precision": "day",
+      "passage": "In a tight, intense environment where activists are intentionally trying to get each other to over-react, the correct number of guns not in the hands of professional security is zero,",
+      "note": "Quoted in a city news article about guns in Council Chambers and City meeting buildings.",
+      "subjects": [
+        "guns in public buildings",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3959fe95ccd9dbf9e856cdc3b1d8bdf919e7094a78b4580b8d3e0f789cad47e2",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-29",
+      "date_precision": "day",
+      "passage": "The only folks who would be allowed to bring a gun into the buildings where we hold public meetings would be police, security, and a few other groups that are required by state law,",
+      "note": "Quoted in a city news article explaining who may bring a gun into covered City buildings under the ordinance.",
+      "subjects": [
+        "guns in public buildings",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cfe0154342426506d18a158f4384edc1397dcae59083108fbd80bf2e7fcc4b39",
+      "kind": "own-words",
+      "url": "https://www.portland.gov/council/districts/1/jamie-dunphy/news/2026/10/29/portland-unanimously-votes-ban-concealed-handguns",
+      "date": "2026-10-29",
+      "date_precision": "day",
+      "passage": "This took longer and was harder than it should have been, but I'm glad I stuck with it to get this across the finish line today,",
+      "note": "Quoted in a city news article about passage of the ordinance on concealed handguns in City buildings.",
+      "subjects": [
+        "guns in public buildings"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -45,6 +131,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }

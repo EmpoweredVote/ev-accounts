@@ -1,6 +1,28 @@
 {
   "politician_id": "492b8b02-d778-4c83-ae81-ca8e0653ea81",
-  "findings": [],
+  "findings": [
+    {
+      "id": "09a3c5f00b154d5b4ccc3ed91ecc6b0f4f67516304007e48a7f16d57e0e3bf7c",
+      "kind": "own-words",
+      "url": "https://www.progressivemass.com/lora-wondolowski-2026-questionnaire",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Will you vote YES to protect the 2024 gun safety bill on the ballot in November 2026? YES",
+      "note": "Answer to the Progressive Massachusetts 2026 questionnaire, as candidate for State Representative, on the ballot question about the 2024 state gun law; the question is the group's wording, the answer is YES",
+      "subjects": [
+        "2024 Massachusetts gun law",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)",
+        "fetched_at": "2026-12-24T13:39:55Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -16,6 +38,21 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "no new search: the pages saved by the first search read again, without a date limit and with robots.txt respected; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T13:39:55Z",
+      "by": "gun-policy Stage 5, saved pages read again without a date limit (step 40)"
     }
   ]
 }
