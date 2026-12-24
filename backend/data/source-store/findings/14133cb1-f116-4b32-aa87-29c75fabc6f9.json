@@ -25,6 +25,93 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "35116329770fbdd561d0d28b52ef465c1e2be4b5f093ad54dd3dfae68d9cfbb6",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2025/legislation/H0048/",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "ID-H-48-2025",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 35 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 35 nays 0, 2025-03-06: yea (tally 35–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-48-2025.introduced.txt",
+          "sha256": "3a8ce974e33d9eda6d83b192babddfb709a16d7b9482b163b7f0ae27ebfa5b3c"
+        }
+      }
+    },
+    {
+      "id": "dff7432fcc268d95592a3d6818dd89bfac739cc7af3eae4538f1bb9571ff34a9",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0573/",
+      "date": "2026-03-23",
+      "date_precision": "day",
+      "instrument_id": "ID-H-573-2026",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 33 nays 0",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 33 nays 0, 2026-03-23: yea (tally 33–0); census gate: near-unanimous.",
+      "subjects": [
+        "who may teach the enhanced carry licence class"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-H-573-2026.introduced.txt",
+          "sha256": "d5c9b5a734c63d256b00b8e7b9d53cfd79f376f44c4a8479912d917495e8df28"
+        }
+      }
+    },
+    {
+      "id": "48014c3a89c1f2efc00e797e47ee11b258cb8cd4d747b83855c9eb1edf1fe68f",
+      "kind": "record",
+      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1430/",
+      "date": "2026-03-30",
+      "date_precision": "day",
+      "instrument_id": "ID-S-1430-2026",
+      "act": "yea",
+      "motion": "Senate Third Reading, passed, yeas 31 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "near-unanimous"
+      },
+      "note": "ID Senate, Senate Third Reading, passed, yeas 31 nays 3, 2026-03-30: yea (tally 31–3); census gate: near-unanimous.",
+      "subjects": [
+        "penalties for local gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Idaho bill page and text",
+        "fetched_at": "2026-12-24T06:50:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/search-all/p31/bills-ak-id/ID-S-1430-2026.introduced.txt",
+          "sha256": "dd1c249169116d37a26902ba3b82f7c936fe6f55f086382a52bf4650bb689af6"
+        }
+      }
     }
   ],
   "searches": [

@@ -27,6 +27,58 @@
       }
     },
     {
+      "id": "97272db1c5d766276ef2da7014d49b31154c5b0354835a9ebe6315631798598d",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB179",
+      "date": "2021-04-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-179-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor of AK-HB-179-2021, AK House member, named on the official bill page as \"Nelson\"; date the bill was introduced.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-HB179-A.html",
+          "sha256": "1cc32b5f2d21aa77471dca82340e3498514d83c908b0acbf766050472b9cb284"
+        }
+      }
+    },
+    {
+      "id": "eef4f1343abc5333fd9bc4c0360489438957dbeec64f76244baf479971011f60",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=SB136",
+      "date": "2022-03-31",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-136-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, official bill page",
+      "note": "co-sponsor from the other chamber of AK-SB-136-2021, AK House member, named on the official bill page as \"Nelson\"; date the page shows the name added.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/32-SB136-A.html",
+          "sha256": "b20be21a675e3ae846e529e0a7c14c898842b4d5f61555313ede8ddc2398bfff"
+        }
+      }
+    },
+    {
       "id": "8142e02ab2984b099f41a004d9997b0b621b3f5358cf4622ff910b78bae6ef0e",
       "kind": "record",
       "url": "https://www.akleg.gov/basis/Bill/Detail/32?Root=HB349",

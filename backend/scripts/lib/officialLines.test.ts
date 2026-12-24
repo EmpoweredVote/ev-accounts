@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parseOfficialLine } from '../../src/lib/officialRecordEvidence.js';
-import { takeOfficialLines, withOwnPages, type PersonLine } from './officialLines.js';
+import { takeOfficialLines, takeUnmapped, withOwnPages, type PersonLine, type Unmapped } from './officialLines.js';
 
 const J = 'https://le.utah.gov/~2021/journal/h0045.pdf';
 const V = 'https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2021GS&voteid=1298&house=H';
@@ -73,4 +73,29 @@ describe('takeOfficialLines', () => {
     const r = takeOfficialLines(needs, {}, head, new Map([['Liz M. May', [{ url: U, line: s, parsed: parseOfficialLine(s)! }]]]), new Map(), sponsored);
     expect(r.added).toEqual([{ name: 'Liz M. May', url: U, line: s }]); expect(r.left).toBe(0);
   });
+});
+
+describe('takeUnmapped', () => {
+  const H = 'https://le.utah.gov/~2021/bills/static/SCR008.html';
+  const vote = (over: Partial<Record<0 | 1 | 2 | 3, string>> = {}): Unmapped =>
+    Object.assign(['Walt Brooks', H, 'UT-SCR-8-2021', 'yea: 0 LegiScan roll calls on 2021-03-05 with 55-16'], over) as Unmapped;
+  it('answers a vote older than the datasets from the saved page', () => {
+    const r = takeUnmapped({ 'Walt Brooks': [need] }, [vote()], lines, tallies);
+    expect(r.added).toEqual([{ name: 'Walt Brooks', url: J, line }]); expect(r.left).toEqual([]);
+    expect(r.needs['Walt Brooks']).toEqual([need, { url: J, official: H, act: 'yea', instrument: 'UT-SCR-8-2021' }]);
+  });
+  it('keeps the act of the finding, so the merge sees a side that differs', () => {
+    const r = takeUnmapped({}, [vote({ 3: 'nay: 0 LegiScan roll calls on 2021-03-05 with 55-16' })], lines, tallies);
+    expect(r.needs['Walt Brooks'][0].act).toBe('nay');
+  });
+  it.each([
+    ['another person', { 0: 'Someone Else' }], ['another bill', { 2: 'UT-SCR-80-2021' }],
+    ['another day', { 3: 'yea: 0 LegiScan roll calls on 2021-03-04 with 55-16' }],
+    ['another tally', { 3: 'yea: 0 LegiScan roll calls on 2021-03-05 with 54-16' }],
+    ['a tie LegiScan does hold', { 3: 'yea: 2 LegiScan roll calls on 2021-03-05 with 55-16' }],
+    ['a signature', { 3: 'act signed' }],
+  ])('leaves %s unmapped', (_, over) => {
+    const r = takeUnmapped({}, [vote(over)], lines, tallies); expect(r.added).toEqual([]); expect(r.left).toHaveLength(1); expect(r.needs).toEqual({});
+  });
+  it('refuses two votes of one person on one page', () => { expect(() => takeUnmapped({}, [vote(), vote()], lines, tallies)).toThrow(/two votes/); });
 });

@@ -91,6 +91,10 @@ describe('checkStanceRow — every planted defect is caught (positive controls)'
     it('is still held to the length on a site that is not official', () => {
       expect(at('https://example.com/votes/1', line)).toContain('snippet-too-short');
     });
+    it("is checked by the verifier when it is a governor's signature", () => {
+      const signed = 'Official record ID 2023 Regular Session H1001: Signed by the Governor on 2023-03-07.';
+      expect(at(url, signed)).toEqual([]); expect(at('https://example.com/votes/1', signed)).toContain('snippet-too-short');
+    });
     it('is still held to the length when it is not in the canonical form', () => {
       expect(at(url, line.replace('voted Yea', 'liked it'))).toContain('snippet-too-short');
     });

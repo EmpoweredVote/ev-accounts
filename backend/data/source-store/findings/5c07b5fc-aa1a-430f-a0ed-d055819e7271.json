@@ -48,6 +48,116 @@
       }
     },
     {
+      "id": "194dfcb0fb8056695bc67ccdbbec72b7c525836f347a5db76dc6b2e389c26b13",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HB%20%2061&Page=01211",
+      "date": "2023-05-16",
+      "date_precision": "day",
+      "instrument_id": "AK-HB-61-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 17 nays 3",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 17 nays 3, 2023-05-16: nay (tally 17–3); census gate: none.",
+      "subjects": [
+        "gun rules during a declared disaster"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HB0061Z.html",
+          "sha256": "ef23829a8751190a7fefeb2ff45f2ebc5856c4486cd3f6a19d8ec0b8b5f1fc95"
+        }
+      }
+    },
+    {
+      "id": "a6d6e9f51dea87e62fa410d44d36fc6af192d337862d2e85eb2669e84e5d8d54",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Journal/Pages/33?Chamber=S&Bill=HJR%20%203&Page=02599",
+      "date": "2024-05-11",
+      "date_precision": "day",
+      "instrument_id": "AK-HJR-3-2023",
+      "act": "nay",
+      "motion": "Senate Third Reading - Final Passage, passed, yeas 14 nays 5",
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "AK Senate, Senate Third Reading - Final Passage, passed, yeas 14 nays 5, 2024-05-11: nay (tally 14–5); census gate: none.",
+      "subjects": [
+        "national recognition of concealed carry rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/Text_33_Hsid_HJR003Z.html",
+          "sha256": "ad748d2be39c6be00e44b8bc9cb3a18a8b082e9f690c5874deac45be81ed86de"
+        }
+      }
+    },
+    {
+      "id": "36ab1ac23fa6e853285614593b7115a069030f5852224f470cd6c91d94685a6f",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/33?Root=SB229",
+      "date": "2024-02-14",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-229-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, official bill page",
+      "note": "Prime sponsor of AK-SB-229-2024, AK Senate member, named on the official bill page as \"TOBIN\"; date the bill was introduced.",
+      "subjects": [
+        "court orders to take guns from a person in danger of harming self or others"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/33-SB229-A.html",
+          "sha256": "5b5757228be438eab06464f10a3b01e32a001efabe9d42df18986b28554445dd"
+        }
+      }
+    },
+    {
+      "id": "fe1c8ba65f0b43ebf57c88e40fbebe05f4c9e567b0258ada99d259c3566e83dc",
+      "kind": "record",
+      "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB203",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "instrument_id": "AK-SB-203-2026",
+      "act": "sponsor",
+      "motion": "prime sponsor, official bill page",
+      "note": "Prime sponsor of AK-SB-203-2026, AK Senate member, named on the official bill page as \"TOBIN\"; date the bill was introduced.",
+      "subjects": [
+        "devices that turn a handgun into a machine gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 step 31 (2026-12-24): official Alaska bill page, text and journal",
+        "fetched_at": "2026-12-24T07:00:00.000Z",
+        "method": "curl",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s92/ak/pages/34-SB203-A.html",
+          "sha256": "ad379ad0503004aeca24f09c03c15030b8c8dbf824e6984056fb2252e8fef5ac"
+        }
+      }
+    },
+    {
       "id": "63de00879f1601def54309eeb674223d9fb8fdf79a3b24c6b628aba956577183",
       "kind": "own-words",
       "url": "https://lgtobin.substack.com/p/sen-tobins-statement-on-the-indictment?utm_source=substack&utm_medium=email",

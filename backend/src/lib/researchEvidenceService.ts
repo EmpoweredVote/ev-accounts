@@ -12,7 +12,7 @@ import { isLegiscanUrl, parseLegiscanLine } from './legiscanEvidence.js';
 import { isIgaRollCallUrl, parseIgaRollCallLine } from './igaRollCallEvidence.js';
 import { isMaRollCallUrl, parseMaRollCallLine } from './maRollCallEvidence.js';
 import { isStateRollCallUrl, parseStateRollCallLine } from './stateRollCallEvidence.js';
-import { isOfficialHost, isOfficialLine, parseOfficialLine } from './officialRecordEvidence.js';
+import { isOfficialHost, isOfficialLine, parseOfficialLine, parseSignedLine } from './officialRecordEvidence.js';
 import { BLANK_REASONS, isBlankReason } from './blankReasons.js';
 import { namesParty } from './partyLabels.js';
 // Type-only: erased at runtime, so it does not pull db.js in before a test's mock (see below).
@@ -1036,9 +1036,9 @@ export function validStoredSpan(snippet: string, span: string | undefined, url?:
   if (url !== undefined && isMaRollCallUrl(url) && parseMaRollCallLine(t) && snippet.trim() === t) return t;
   // A legislature's own roll-call page (le.utah.gov svotes.jsp), the Open States path.
   if (url !== undefined && isStateRollCallUrl(url) && parseStateRollCallLine(t) && snippet.trim() === t) return t;
-  // A saved official vote or sponsor list (officialRecordEvidence.ts). Such a line never falls through to the
+  // A saved official vote, sponsor list or governor's signature (officialRecordEvidence.ts). Such a line never falls through to the
   // word-run rule below, which knows neither the site nor the form.
-  if (isOfficialLine(t)) return url !== undefined && isOfficialHost(url) && parseOfficialLine(t) && snippet.trim() === t ? t : null;
+  if (isOfficialLine(t)) return url !== undefined && isOfficialHost(url) && (parseOfficialLine(t) ?? parseSignedLine(t)) && snippet.trim() === t ? t : null;
   // Same normalizer as the verifier, padded so the run must sit on whole words.
   const norm = (x: string) => ` ${normalizeText(x)} `;
   const words = normalizeText(t).split(' ').filter(Boolean).length;
