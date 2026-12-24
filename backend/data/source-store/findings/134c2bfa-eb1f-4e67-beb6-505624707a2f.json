@@ -205,6 +205,109 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "bf71a8cb8a0bf6ce71d0f25367442570bdd36290f9765eb21816f4330cf25b36",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-files-supreme-court-brief-defending-ct-post-sandy-hook-ar-15-ban",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "The facts and the law all point to an undeniable conclusion—AR-15s are unusually dangerous and excessively lethal, and Connecticut’s ban is consistent with our nation’s long history of regulating such weapons. Both the district court and the appellate court agreed that the law is fully constitutional and the U.S. Supreme Court should uphold it. We are prepared for this fight, and we are going to give them everything we’ve got to keep these weapons of war off our streets, out of our schools, and away from our families",
+      "note": "AG press release on Supreme Court brief defending Connecticut's AR-15 ban",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3c8d2302c809229c9185364ff53d7ebdb1141547e63667948fe0c6e74042a476",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-statement-on-scotus-certification-in-challenge-to-connecticut-assault-weapon-ban",
+      "date": "2026-06-30",
+      "date_precision": "day",
+      "passage": "Connecticut’s assault weapon ban is lawful, lifesaving, and broadly supported. The gun lobby has flooded the courts in states across the country to get an assault weapons case up to this Supreme Court. We are prepared for this fight, and we are going to go in with everything we’ve got to keep these weapons of war off our streets, out of our schools, and away from our families",
+      "note": "AG statement on Supreme Court agreeing to hear challenge to Connecticut's assault weapon ban",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "399943cc13e529d62d62f63ba57cca006a98c8d5fcf60f8732c8d6c97bdd5687",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-issues-statement-following-federal-decision-upholding-handgun-age-restriction",
+      "date": "2026-07-27",
+      "date_precision": "day",
+      "passage": "This is a major victory for commonsense gun safety and for Connecticut families. The court rejected another radical challenge to dismantle Connecticut’s gun safety laws and affirmed what we’ve argued from the start. These age restrictions are constitutional and they save lives. We will continue to fight the reckless attempts to weaken Connecticut’s gun safety protections",
+      "note": "AG statement on federal ruling upholding under-21 handgun restrictions",
+      "subjects": [
+        "minimum age",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "40ef0b4c3ea93ba3627562746ff04b35e4d6702d9e3a2fe0f9ccb1febed2365a",
+      "kind": "own-words",
+      "url": "https://portal.ct.gov/ag/press-releases/2025-press-releases/attorney-general-tong-backs-legislation-to-increase-accountability-for-gun-industry-bad-actors",
+      "date": "2025-03-12",
+      "date_precision": "day",
+      "passage": "The Office of the Attorney General stands ready to enforce this law to go after improper practices within the firearm industry that threaten the lives and safety of Connecticut residents. Connecticut has long been a national leader for gun safety, and, in honor of our painful history, we should stand up again to hold the firearm industry responsible for their actions. By passing this bill Connecticut will continue to lead and to keep its citizens safe",
+      "note": "AG testimony backing a bill on firearm industry accountability",
+      "subjects": [
+        "gun industry liability",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9b6a65945192533261373ba15080fdb146d8828fe51a98af50029565302a1163",
+      "kind": "record",
+      "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-files-supreme-court-brief-defending-ct-post-sandy-hook-ar-15-ban",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "sponsor",
+      "motion": "filed Supreme Court brief defending Connecticut's AR-15 ban",
+      "note": "filed Supreme Court brief defending Connecticut's AR-15 ban The page says: Attorney General Tong Files Supreme Court Brief Defending CT Post Sandy Hook AR 15 Ban",
+      "subjects": [
+        "assault weapons ban"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -261,6 +364,21 @@
       "found": 1,
       "at": "2026-12-22T23:00:00Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"William Tong\" Connecticut Attorney General guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

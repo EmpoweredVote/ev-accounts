@@ -145,6 +145,26 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "4d8577435c3839053d6aeb8ac91c7acff49fb68aad506b138809c2559add4826",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/anchorage-lawmaker-proposes-red-flag-130016521.html",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "You have created a firestorm in the state over this bill …. What crime have they committed? Simple as that: What crime have they committed?",
+      "note": "House State Affairs hearing remark on HB 89 extreme risk protection order bill",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -309,6 +329,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Sarah Vance\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

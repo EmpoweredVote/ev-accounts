@@ -250,6 +250,49 @@
           "sha256": "a34e8ccaada07c4b7590354f7b9288090decd55236f8e1f8df2995c0ed60f447"
         }
       }
+    },
+    {
+      "id": "0b6be9290e4fd552d3a6a8b283daf324ed8b0a51c760a6dcf7c0d209e9075f66",
+      "kind": "own-words",
+      "url": "https://www.spokanepublicradio.org/regional-news/2026-04-03/idaho-house-gop-passes-courthouse-gun-bill-citing-nra-score",
+      "date": "2026-04",
+      "date_precision": "month",
+      "passage": "[Counties are] using this law to be able to block you from carrying a firearm into the county building where you should be able to do your normal, daily duties or daily activities … while being able to carry [your gun] at the same time,",
+      "note": "Quoted in House debate on House Bill 621, carrying guns in county courthouse administrative areas",
+      "subjects": [
+        "carry locations",
+        "courthouses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fd2bc1f92b67bd2d962e6c3a3820d25fd235fba6e4621d1ac1a7b6758830e37d",
+      "kind": "record",
+      "url": "https://www.spokanepublicradio.org/regional-news/2026-04-03/idaho-house-gop-passes-courthouse-gun-bill-citing-nra-score",
+      "date": "2026-04",
+      "date_precision": "month",
+      "act": "sponsor",
+      "motion": "sponsored House Bill 621 allowing guns in administrative areas of county courthouses",
+      "note": "sponsored House Bill 621 allowing guns in administrative areas of county courthouses The page says: Rep. Brandon Mitchell (R-Moscow), who sponsored the measure, said the restriction should not apply to people paying their property taxes, getting a marriage license or talking to their county commissioners.",
+      "subjects": [
+        "carry locations",
+        "courthouses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -266,6 +309,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Brandon Mitchell\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

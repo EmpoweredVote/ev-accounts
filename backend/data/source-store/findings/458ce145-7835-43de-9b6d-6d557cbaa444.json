@@ -1,6 +1,27 @@
 {
   "politician_id": "458ce145-7835-43de-9b6d-6d557cbaa444",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f8033e2bcceb1b2a52af8bf8066e9d0b3f806eae165db7e990dc14dc6acc4e0a",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/60413/race/11031/election/943",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Teachers who are licensed to carry should be allowed to carry guns at school. Neutral I have a voting record, as a School Board Trustee, to allow school staff that has an LTC to keep a firearm in their vehicle. As a school district, we adopted a \"don't ask, don't tell\" policy because teachers often run errands after school and I wanted to ensure their safety off campus if they choose to conceal carry. Also, I am a proponent for The School Marshall Program where police response time is slow in rural areas and in districts where it makes financial sense.",
+      "note": "Questionnaire answer on teachers carrying guns, staff firearms in vehicles and School Marshal program",
+      "subjects": [
+        "carry in schools"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -31,6 +52,21 @@
       "found": 0,
       "at": "2026-12-24T02:54:31Z",
       "by": "border-security search of everyone, part 1"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Julie Pickren\" Texas State Board of Education Member, District 7 guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

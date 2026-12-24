@@ -25,6 +25,27 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "429ac6435d1547832e06685264a6264b82ed276c5f0cbcab869fc3adb7383ba7",
+      "kind": "own-words",
+      "url": "https://www.akleg.gov/basis/get_documents.asp?docid=3039",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "REPRESENTATIVE ANDY JOSEPHSON HB89: Extreme Risk Protective Orders Important Study on Gun Mortality and Regulation",
+      "note": "Office handout on his letterhead for HB89, extreme risk protective orders, citing a study on state gun laws",
+      "subjects": [
+        "red-flag orders",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -112,6 +133,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Andy Josephson\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

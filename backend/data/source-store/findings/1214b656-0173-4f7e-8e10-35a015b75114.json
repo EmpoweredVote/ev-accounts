@@ -1,6 +1,50 @@
 {
   "politician_id": "1214b656-0173-4f7e-8e10-35a015b75114",
-  "findings": [],
+  "findings": [
+    {
+      "id": "25ee620a78a511d13d06781cdb05cdf990be52533ccd2bb2e16bf60f64f5d40d",
+      "kind": "record",
+      "url": "https://www.michiganpublic.org/public-safety/2023-09-08/msu-trustees-ban-concealed-firearms-from-campus",
+      "date": "2023-09-08",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "introduced MSU policy change banning public concealed carry on campus; comment on it",
+      "note": "introduced MSU policy change banning public concealed carry on campus; comment on it The page says: “This has been a long time coming,” said Trustee Kelly Tebay, who introduced the change.",
+      "subjects": [
+        "carry locations",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "c1d99f1639c3f5988e526ba1ed644fe11cf871419aea0701e05a907956f790bb",
+      "kind": "own-words",
+      "url": "https://www.wkar.org/wkar-news/2023-09-08/msu-trustees-update-firearm-restrictions-hear-from-nassar-survivors",
+      "date": "2023-09-08",
+      "date_precision": "day",
+      "passage": "I want to sort of give them credit for this, they’re the ones that brought this ordinance to me and have subsequently continued to engage and educate us",
+      "note": "MSU trustees meeting, on student advocates behind the campus concealed weapons ordinance",
+      "subjects": [
+        "carry locations",
+        "concealed carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
@@ -34,6 +78,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kelly Tebay\" Michigan Michigan State University Trustee guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

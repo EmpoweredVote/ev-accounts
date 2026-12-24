@@ -25,6 +25,46 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "45c9b9f08926061aa96e40df5798bf088f53cbce3f941d61f14ff5baf89e90cb",
+      "kind": "own-words",
+      "url": "https://juneauempire.com/news/guns-a-low-caliber-issue-at-capitol-this-session",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "As a caucus we haven’t identified that as a priority to put forward caucus legislation on that",
+      "note": "Juneau Empire, media availability as House Minority Leader, on whether the caucus will put forward gun safety legislation",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3a684f8f03923c722c3606d4bab12b1e360c8f0cefd1459811a31ec19f87b6f9",
+      "kind": "own-words",
+      "url": "https://juneauempire.com/news/guns-a-low-caliber-issue-at-capitol-this-session",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "I wouldn’t be surprised to see potential legislation come forward at a future date",
+      "note": "Juneau Empire, on possible gun legislation from individual legislators",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -152,6 +192,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Calvin Schrage\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

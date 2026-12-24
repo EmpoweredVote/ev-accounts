@@ -25,6 +25,49 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "8597d2ce80be39064716ec91ecbbe7be73e8713fadfa96ed73380214022c501c",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2026-03-31/idaho-gun-courthouse",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "passage": "I still have to disarm myself to walk in to pay my taxes, to register to vote, to talk to my county commissioners",
+      "note": "Quoted in a news report on House Bill 621, which would allow carrying guns in courthouse administrative areas",
+      "subjects": [
+        "carry locations",
+        "courthouses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "5bd681dd5a5b3ddde864a3e0ca99ccfafbfb906b27b52c6ce1636cfd70a3e35e",
+      "kind": "record",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2026-03-31/idaho-gun-courthouse",
+      "date": "2026-03-31",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Named as sponsor of House Bill 621, which would require counties to allow firearms in courthouse administrative areas",
+      "note": "Named as sponsor of House Bill 621, which would require counties to allow firearms in courthouse administrative areas The page says: The newly-renovated Nez Perce County courthouse, like several courthouses in the state, has a security checkpoint at the entrance, according to Rep. Kyle Harris (R-Lewiston), who sponsors the bill.",
+      "subjects": [
+        "carry locations",
+        "courthouses"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -113,6 +156,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Kyle Harris\" Idaho state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

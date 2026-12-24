@@ -80,6 +80,46 @@
         "fetched_at": "2026-12-23T16:47:37.014Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "01ae748745f0f568904853cae9d2b685dad368b3c054ad3d15c0ccd83e1f2e2c",
+      "kind": "own-words",
+      "url": "https://komonews.com/news/nation-world/philly-da-knocks-nra-state-gun-laws-after-mass-shooting-philadelphia-district-attorney-larry-krasner-kimbrady-carriker-danielle-outlaw",
+      "date": "2023-07-05",
+      "date_precision": "day",
+      "passage": "Pennsylvania's gun regulation is crap. It is crap,\" Krasner said. \"It is time for this legislature and, frankly, legislatures across the country, to swear off their addiction to NRA money and to swear off their addiction to this gun fetish that is really only shared by a moderate quantity of the U.S. population.",
+      "note": "CNN interview after a mass shooting, on Pennsylvania's gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "fba5cf4c23ed9c2e415437c1c91a9bba3a70f4709621390d98f68502be70e544",
+      "kind": "own-words",
+      "url": "https://epgn.com/2025/04/01/district-attorney-candidate-interview-larry-krasner",
+      "date": "2025-04-01",
+      "date_precision": "day",
+      "passage": "And this is how at the end of 2024, we saw so much journalism about Philadelphia leading the nation in terms of big city public safety improvements, despite Philadelphia’s relative poverty and Pennsylvania’s awful gun laws.",
+      "note": "Candidate interview on public safety, mentioning state gun laws",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -121,6 +161,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Larry Krasner\" Philadelphia Pennsylvania guns gun safety gun rights position candidate questionnaire: finished; 4 pages listed, 4 opened, 0 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

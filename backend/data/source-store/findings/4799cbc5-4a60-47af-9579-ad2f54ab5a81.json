@@ -1,0 +1,44 @@
+{
+  "politician_id": "4799cbc5-4a60-47af-9579-ad2f54ab5a81",
+  "findings": [
+    {
+      "id": "9ff719b8947479ac53761fed3021f1cbd6e3efe4b13d8c847a6522f263b6d40c",
+      "kind": "own-words",
+      "url": "https://vermontbiz.com/node/168337",
+      "date": "2022-05-25",
+      "date_precision": "day",
+      "passage": "In those ten years, Vermont has taken steps to reform our gun laws -- we've raised the gun purchase age to 21, expanded background checks, limited the capacity of magazines, and banned guns from hospitals. Still, much more must be done to prevent senseless acts of violence like today’s shooting. At the national level, America has failed to act. Stronger laws must be enacted across the nation in order to provide our schools, grocery stores, concerts, businesses, and places of worship the greatest possible protection from gun violence.",
+      "note": "Statement after the Uvalde school shooting on Vermont and national gun laws",
+      "subjects": [
+        "gun safety laws",
+        "background checks",
+        "large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Molly Gray\" Vermont Lieutenant Governor guns gun safety gun rights position candidate questionnaire: finished; 3 pages listed, 3 opened, 0 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
+    }
+  ]
+}

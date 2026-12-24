@@ -25,6 +25,66 @@
         "fetched_at": "2026-12-23T21:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "ae199ae2cdf16280e4107cc72d9bf53e2733b1eccdc55b399110b88ed3e6e144",
+      "kind": "own-words",
+      "url": "https://elections.alaska.gov/doc/oep/2026/Tomaszewski,%20Frank_Sen%20Q_Eng_07.21.26-PWeb.pdf",
+      "date": "2026-07",
+      "date_precision": "month",
+      "passage": "Defending the 2nd Amendment: Standing firm for our constitutional rights and freedoms.",
+      "note": "Candidate statement for Senate District Q, listed among top priorities",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "7160077935f4c3e5036ff111f1ab789937e79d96c755d401f502f2798317e8c2",
+      "kind": "own-words",
+      "url": "https://www.elections.alaska.gov/doc/oep/2024/Tomaszewski,%20Frank_HD%2034_Eng_07.28.24-PWeb.pdf",
+      "date": "2024-07",
+      "date_precision": "month",
+      "passage": "Protect our 2nd Amendment Rights",
+      "note": "Candidate statement for House District 34, listed among continued priorities",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "28ee6830abc9667a0cc2560cf2de50f07d0b28e88eb204ff7b345e037498db69",
+      "kind": "own-words",
+      "url": "https://www.akleg.gov/basis/Member/Detail/34?code=tmz",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Protect our 2nd Amendment Rights",
+      "note": "Legislature member page biography, listed among continued priorities",
+      "subjects": [
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -113,6 +173,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Frank Tomaszewski\" Alaska state representative guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

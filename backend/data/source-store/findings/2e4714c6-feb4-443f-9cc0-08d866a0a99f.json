@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "c8609ff7107e9a2ab4164c522534bb30be92a873d23078e5d2be90ea2910f3a7",
+      "kind": "own-words",
+      "url": "https://seattle.gov/council/members/dan-strauss/about-dan",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "In Olympia as a legislative aide, Strauss spearheaded the first version of Washington’s Extreme Risk Protection Order, a law designed to temporarily restrict access to firearms from people who demonstrate a threat to themselves or others. When the legislature failed to pass responsible gun legislation, he went to work for the Alliance for Gun Responsibility on the Extreme Risk Protection Orders Initiative (I-1491), which he helped get passed in 2016 with over 70 percent of the vote.",
+      "note": "Council office biography page on his work for Washington's extreme risk protection order law",
+      "subjects": [
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -51,6 +71,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Dan Strauss\" Seattle Washington guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 3 opened, 2 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

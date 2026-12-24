@@ -297,6 +297,108 @@
           "sha256": "46dca241aa5f49cc75b9479aebe46c094351c88b806d71a575201a9b2dcaf303"
         }
       }
+    },
+    {
+      "id": "3ae23a2dcc7879e2d1ca46bb774067c8bc703b177b5aff307a8fcae4dd4d9e71",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/news/2022-06-06/guns-gun-violence-idaho-firearms-mass-shooting-violence-legislature-capitol-statehouse-melissa-wintrow",
+      "date": "2022-06-06",
+      "date_precision": "day",
+      "passage": "I do not think that firearms belong in this building just like they don't belong in the Supreme Court where decisions are being made. I would respectfully request that we explore that again … please!",
+      "note": "Remark at Idaho Legislative Council meeting on guns in the Capitol",
+      "subjects": [
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "6e9241b828e675e743b005f5281b27870d6c2917eb9bc097686bdec0f6faec8f",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/news/2022-06-06/guns-gun-violence-idaho-firearms-mass-shooting-violence-legislature-capitol-statehouse-melissa-wintrow",
+      "date": "2022-06-06",
+      "date_precision": "day",
+      "passage": "For the record, I still want to put out there, to disallow deadly weapons into committee rooms and chambers where we're making decisions that upset people,",
+      "note": "Remark at Idaho Legislative Council meeting on barring weapons from legislative rooms",
+      "subjects": [
+        "where guns may be carried"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a35b5e351bd5af2a65b7fefe9b8734329e0a1ba171162ac0b59836a565bb2167",
+      "kind": "record",
+      "url": "https://www.boisestatepublicradio.org/show/idaho-matters/2022-05-27/idaho-lawmaker-talks-about-gun-safety",
+      "date": "2022-05-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "crafted a legislative resolution on safe firearm access and storage",
+      "note": "crafted a legislative resolution on safe firearm access and storage The page says: Democratic Senator Melissa Wintrow listened to the stories of these students and worked with them for months to craft a resolution that would get the legislature to “encourage Idaho's residents and institutions to continue to educate, promote, and implement safety precautions for firearms access and storage.”",
+      "subjects": [
+        "gun safety laws",
+        "safe storage"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a6c880028a29ec5f7932cf97e91cc67300fd046b5202f1364e8f4358235d8f42",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2020-03-04/idaho-sexual-assault-survivor-bill-stalls-after-nra-lobbying",
+      "date": "2020-03-04",
+      "date_precision": "day",
+      "passage": "We again, have allowed a big, special interest group to make an unsubstantiated claim on the table, and then we just back away, and now we've turned our back on sexual assault victims,",
+      "note": "On NRA lobbying claim that her protection order bill would affect firearm rights",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "85a98f09bf6732ad4d6028d55f95f83053d73fd15af7170ca60ab49a4d7c26ed",
+      "kind": "own-words",
+      "url": "https://www.boisestatepublicradio.org/politics-government/2019-07-02/idaho-politicians-activists-prepare-more-gun-legislation",
+      "date": "2019-07-02",
+      "date_precision": "day",
+      "passage": "Just look at the numbers of fatalities in our state in the last year-and-a-half and it’s pretty high,",
+      "note": "On continuing push to remove guns from convicted abusers",
+      "subjects": [
+        "who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -411,6 +513,21 @@
       "found": 0,
       "at": "2026-12-24T04:03:19Z",
       "by": "border-security search of everyone, part 2"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Melissa Wintrow\" Idaho state senator guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 5 opened, 0 would not open; 5 passages or acts kept"
+      ],
+      "found": 5,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }

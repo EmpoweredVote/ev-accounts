@@ -20,6 +20,26 @@
         "fetched_at": "2026-12-22T23:55:00Z",
         "method": "unrecorded"
       }
+    },
+    {
+      "id": "c5a78143d14a309168882d17b497c9b2b5140574e2c05c74068f72f01f37c9ec",
+      "kind": "own-words",
+      "url": "https://bdc2020-php8.o0bc.com/news/politics/2023/10/27/boston-city-council-at-large-race-henry-santana",
+      "date": "2023-10",
+      "date_precision": "month",
+      "passage": "I will prioritize the implementation of evidence-based strategies to reduce gun violence and ensure the safety of our neighborhoods. This includes supporting community-based violence prevention programs, advocating for stricter enforcement of gun laws, investing in youth employment and educational opportunities, and strengthening partnerships between law enforcement and community organizations.",
+      "note": "Candidate answer to Boston Globe questionnaire on priorities, incl. gun law enforcement",
+      "subjects": [
+        "gun law enforcement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "gun-policy Stage 5 search of everyone, part 1",
+        "fetched_at": "2026-12-24T05:15:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -37,6 +57,21 @@
       "found": 0,
       "at": "2026-12-23T17:38:29Z",
       "by": "voting-rights Stage 5 web search of 2026-12-22, step 7"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun laws",
+        "gun rights",
+        "gun safety"
+      ],
+      "places": [
+        "search 1 \"Henry Santana\" Boston Massachusetts guns gun safety gun rights position candidate questionnaire: finished; 5 pages listed, 4 opened, 1 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T05:15:00.000Z",
+      "by": "gun-policy Stage 5 search of everyone, part 1"
     }
   ]
 }
