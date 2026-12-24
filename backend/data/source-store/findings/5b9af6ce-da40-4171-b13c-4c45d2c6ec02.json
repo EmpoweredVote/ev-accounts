@@ -1,6 +1,27 @@
 {
   "politician_id": "5b9af6ce-da40-4171-b13c-4c45d2c6ec02",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c29359ee379d6431e5274d8b572edbdc5410aec00c83e489cac0882c0ac67330",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/video/2024-tallahassee-town-hall-the-village-square-if8e93",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "BECAUSE GUNS ARE SO EASILY AVAILABLE TO YOUNG PEOPLE, PARTICULARLY, THESE DAYS, BUT WHAT WE KNOW FROM OUR POLICE STAFF 53% OF THE POLICE -- GUN VIOLENCE IN OUR COMMUNITY COME FROM GUNS THAT WERE STOLEN FROM UNLOCKED CARS. LOADED GUNS FROM UNLOCKED CARS.",
+      "note": "Town hall on public television, as a city commissioner, asked what the city can do about gun violence.",
+      "subjects": [
+        "access to guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-22T18:24:56Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,49 @@
 {
   "politician_id": "fb923f76-bf7e-441e-bf4b-0651c36ccdb8",
-  "findings": [],
+  "findings": [
+    {
+      "id": "517ef34f09dce94ec022567221d6e4998531329ffc9476f945672ff928a456e9",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/legisladores/M-911-AL",
+      "date": "2025-10-30",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Puerto Rico Senate Bill 835 (2025), to amend the Weapons Act of 2020 to allow silencers only at gun shops with licensed shooting ranges",
+      "note": "The legislature's own page of the senator, in the list of measures. In English: to allow a limited use of silencers, only at gun shops with licensed shooting ranges. Only the title is on file, and the page does not say if the senator is the main author. The page says: Medida: (PS0835)Radicada: 10/30/2025Título: Para enmendar el Artículo 1.02, 2.16, 3.05, 4.01, 4.03, 4.04 y 6.10 de la Ley 168-2019, conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de autorizar el uso limitado de los supresores de sonido exclusivamente en las armerías con polígonos de tiro debidamente autorizados, como medida de protección auditiva y de salud ocupacional; y para otros fines relacionados.",
+      "subjects": [
+        "silencers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T10:35:27Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b538b370ac4fd32522280ad45710316eecdb29a2f99c54b8a9310eecac858bb3",
+      "kind": "record",
+      "url": "https://sutra.oslpr.org/legisladores/M-911-AL",
+      "date": "2026-01-29",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Puerto Rico Senate Bill 1010 (2026), to add to the Weapons Act of 2020 a protection order for people harmed by a violent crime with a weapon",
+      "note": "The same list. In English: a way for people harmed by a violent crime with a weapon to ask for a protection order. Only the title is on file. The page says: Medida: (PS1010)Radicada: 01/29/2026Título: Para añadir los nuevos Artículos 6.27, 6.28 y 6.29 a la Ley 168-2019, según enmendada, conocida como “Ley de Armas de Puerto Rico de 2020”, a los fines de establecer el mecanismo de solicitud de orden de protección para aquellas personas perjudicadas de un delito violento o su tentativa, cometido con un arma, según tipificado por esta Ley; y para otros fines relacionados.",
+      "subjects": [
+        "protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T10:35:27Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

@@ -1,6 +1,50 @@
 {
   "politician_id": "d588452f-4ff0-4032-8391-090fe34eee20",
-  "findings": [],
+  "findings": [
+    {
+      "id": "c60d2d6812dde207827713d49096615efc29d056b5e9f0b37524d286b82fd494",
+      "kind": "record",
+      "url": "https://boulderbeat.news/2023/10/02/aaron-brockett-mayor/",
+      "date": "2022-06-07",
+      "date_precision": "day",
+      "act": "yea",
+      "motion": "Boulder City Council, June 7, 2022: a set of gun ordinances that raise the age of purchase from 18 to 21 and ban assault weapons",
+      "local_record": true,
+      "note": "A news site's list of council votes, as a city council member. The page says: June 7, 2022 — Brockett voted to approve a suite of gun control legislation, including raising the age of purchase from 18 to 21 and banning assault weapons.",
+      "subjects": [
+        "assault weapons",
+        "minimum age"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-22T18:43:16Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "cc09e9e4ac607de6e30b95d7fd95fbeea406e24d0d8feaeab6d9e74e672ee1d4",
+      "kind": "own-words",
+      "url": "https://archives.boulderweekly.com/?p=101318",
+      "date": "2023-10-04",
+      "date_precision": "day",
+      "passage": "We’ve passed some important ordinances in the last 8 years including things like increasing affordable housing, gun violence prevention, flood mitigation, immigrant protections, public safety, and many other, but there is so much work left to be done",
+      "note": "Written answer to a newspaper questionnaire, as a candidate for mayor.",
+      "subjects": [
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T00:19:18Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

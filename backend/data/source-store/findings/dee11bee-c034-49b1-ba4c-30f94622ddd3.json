@@ -1,6 +1,27 @@
 {
   "politician_id": "dee11bee-c034-49b1-ba4c-30f94622ddd3",
-  "findings": [],
+  "findings": [
+    {
+      "id": "a7a9fd4b7fdeb2d1f8612474c395b339890eb7a465447e91c96295ced0d27b13",
+      "kind": "own-words",
+      "url": "https://www.charmfornewton.org/endorsements",
+      "date": "2025",
+      "date_precision": "year",
+      "passage": "I am proud that my campaign has been awarded the Moms Demand Action Gun Sense Candidate distinction based on my positions around gun violence prevention. Massachusetts has the lowest rate of gun violence in the country, thanks in large part to our position as a national leader in common-sense gun laws (see rankings). Communities like ours with strong gun laws are safer, and I will do my part to keep ours that way.",
+      "note": "Own campaign site for city council.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T12:22:36Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

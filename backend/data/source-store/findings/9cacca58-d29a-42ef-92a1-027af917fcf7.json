@@ -1,6 +1,27 @@
 {
   "politician_id": "9cacca58-d29a-42ef-92a1-027af917fcf7",
-  "findings": [],
+  "findings": [
+    {
+      "id": "be0a4d73e8cc67cecdeb97a3e3049dc51f5c7dccff5bcd942a5fc8d26eba57f0",
+      "kind": "own-words",
+      "url": "https://jeannine4culvercity.com/about/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "She is a climate, workers’ rights, and gun control advocate, actively supporting causes and organizations such as Moms Demand Action, Planned Parenthood, the World Wildlife Fund, Californians for the Arts, Sierra Club, and ACLU.",
+      "note": "Own campaign site for city council, in the third person.",
+      "subjects": [
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T12:47:54Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",

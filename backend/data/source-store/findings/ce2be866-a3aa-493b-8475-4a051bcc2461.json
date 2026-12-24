@@ -1,6 +1,69 @@
 {
   "politician_id": "ce2be866-a3aa-493b-8475-4a051bcc2461",
-  "findings": [],
+  "findings": [
+    {
+      "id": "3d819085d07161d3f477ea5220d3247daef7cd5a783e4db2cafead0ba1dbd28d",
+      "kind": "own-words",
+      "url": "https://alextimes.com/2021/04/candidate-profile-sarah-bagley-2021/",
+      "date": "2021-04",
+      "date_precision": "month",
+      "passage": "For me, it felt like an area in which we could do better and that regular people like myself and the other volunteer members of Moms could make an impact and could reduce the presence of guns in our society,",
+      "note": "Newspaper profile, as a candidate for city council, on speaking to the council the year before in favor of a ban on guns on city property.",
+      "subjects": [
+        "guns in public places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:00:40Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "55ae4150c73f4ec59ded3c79789aa07b34603b88b964be6276335e66255bb12d",
+      "kind": "record",
+      "url": "https://alextimes.com/2021/04/candidate-profile-sarah-bagley-2021/",
+      "date": "2021-04",
+      "date_precision": "month",
+      "act": "other",
+      "motion": "Spoke to the Alexandria City Council in 2020, as a volunteer, for a ban on guns on city property",
+      "local_record": true,
+      "note": "The same profile. The page says: Last year, Bagley spoke before Alexandria’s City Council, encouraging them to pass the ban on guns on city property, which City Council ultimately ended up adopting.",
+      "subjects": [
+        "guns in public places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:00:40Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "a83499cabca28f67e27bd3967d4137d951efa3bdcda8fd162d9941ff1208f624",
+      "kind": "own-words",
+      "url": "https://actheogony.com/7940/news/election-2024-city-council/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "The three main tenets of my campaign and first term have been gun violence prevention, the environment and housing. Your generation has been and will be most impacted by those things — You have grown up doing school shooter drills and you go to school through metal detectors. I have been advocating for years at the local, state and federal levels to reduce gun violence in our communities, and I think that’s an issue that young people are fed up with.",
+      "note": "Student newspaper interview, as a city council member running again.",
+      "subjects": [
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "person-pages, re-read of saved pages (step 11)",
+        "fetched_at": "2026-12-24T11:00:24Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
