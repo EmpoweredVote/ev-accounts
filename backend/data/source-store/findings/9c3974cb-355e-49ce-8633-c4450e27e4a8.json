@@ -299,6 +299,313 @@
         "fetched_at": "2026-12-24T08:33:59.676Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "18cbcdff7b3427f7d10159ee25d276b9b143c5512dc5aa0369a350ab13583552",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1146",
+      "date": "2019-09-12",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1146-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 530)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 530), 2019-09-12: nay (tally 225–193); census gate: none.",
+      "subjects": [
+        "repeals the oil and gas program on the Arctic refuge's Coastal Plain"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:24:47.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1146-2019.introduced.txt",
+          "sha256": "87e2f91c2bbc07f7fe96a79d552e99de1e3ccedfac0359a6a10e25a19b069054"
+        }
+      }
+    },
+    {
+      "id": "c563eb4fb4a17ce28c75d3734253c8077ef23effe94013354293910577b043bd",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/823",
+      "date": "2019-10-31",
+      "date_precision": "day",
+      "instrument_id": "US-HR-823-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 609)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 609), 2019-10-31: nay (tally 227–182); census gate: none.",
+      "subjects": [
+        "Withdraws the Thompson Divide area from mineral leasing",
+        "Withdraws San Juan Mountains land and Naturita Canyon from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:38:13.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-823-2019.introduced.txt",
+          "sha256": "54a19020cd75294fb171f9e9bd19c1e6a46b1e191a9d2c06bf8ed9e23b4f75a4"
+        }
+      }
+    },
+    {
+      "id": "3fc323f3e77a10ef99064ff9d56f2b347650694e13dfcc76a49ea3c2b685269d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/2181",
+      "date": "2019-10-30",
+      "date_precision": "day",
+      "instrument_id": "US-HR-2181-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 597)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 597), 2019-10-30: nay (tally 245–174); census gate: none.",
+      "subjects": [
+        "Withdraws federal land around Chaco from mineral leasing",
+        "Ends non-producing oil and gas leases in the area"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:41:11.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-2181-2019.introduced.txt",
+          "sha256": "30bf51561cd907d12b678a8fd12f5e9d23b82066fb7bb75f886de4e0a47f7ec2"
+        }
+      }
+    },
+    {
+      "id": "6f90324bcb4b4624f27ebe2964e0c9b603886b3db65eab48ade207ec7a47d7d7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017-02-01",
+      "date_precision": "day",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "yea",
+      "motion": "On passage (Roll 73)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 73), 2017-02-01: yea (tally 228–194); census gate: none.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "4cca2ccfd46227be02d838f59ae616c1257522f6443d549bf0a9b6afa5dd726f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/1941",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-1941-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 525)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 525), 2019-09-11: nay (tally 238–189); census gate: none.",
+      "subjects": [
+        "Bars Atlantic and Pacific areas from any offshore leasing program"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:35:44.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-1941-2019.introduced.txt",
+          "sha256": "c310f66d340aa55944ca1fd8405fd356aee79075b16f333009d70f23c9fe8e02"
+        }
+      }
+    },
+    {
+      "id": "6a3b825659acf81f93e42b088eae25cb50ec95dc234786970125d404e112b81f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/116th-congress/house-bill/205",
+      "date": "2019-09-11",
+      "date_precision": "day",
+      "instrument_id": "US-HR-205-2019",
+      "act": "nay",
+      "motion": "On passage (Roll 521)",
+      "gate_by_topic": {
+        "fossil-fuels": "none"
+      },
+      "note": "US House, On passage (Roll 521), 2019-09-11: nay (tally 248–180); census gate: none.",
+      "subjects": [
+        "makes the leasing moratorium in certain Gulf areas permanent"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:30:49.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-205-2019.introduced.txt",
+          "sha256": "e96d0bd84cc6e101815eb99483a2374221b72d3edfe233268ca04e09a8c192d0"
+        }
+      }
+    },
+    {
+      "id": "20ce69fb5d8114d29cf230b2529faddb065b6774e77ccb0cf8138c9d83c8e732",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-joint-resolution/38",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HJRES-38-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-01-30",
+      "note": "co sponsor of US-HJRES-38-2017 (cosponsor 2017-01-30): HJRES 38 (115th Congress): Disapproving the rule submitted by the Department of the Interior known as the Stream Protection Rule.",
+      "subjects": [
+        "Cancels the Stream Protection Rule issued by the surface mining office"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:46:00.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HJRES-38-2017.introduced.txt",
+          "sha256": "ab5a2cb603f36dbb2f7f180953e304e12db1bdecc53f94ce11239ae3a9b51fd0"
+        }
+      }
+    },
+    {
+      "id": "e4da834546769332e9bc19c4e2a46fa7931fe03f2da0be11503bb4bf6966b66e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/4558",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4558-2017",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2017-12-06",
+      "note": "co sponsor of US-HR-4558-2017 (cosponsor 2017-12-06): HR 4558 (115th Congress): Grand Staircase Escalante Enhancement Act.",
+      "subjects": [
+        "opens land cut from the national monument to mineral leasing",
+        "withdraws the new national park and preserve from mineral leasing"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:42:06.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-4558-2017.introduced.txt",
+          "sha256": "35aa45bc6882e661518d4599dd664f7cb0f4f3a8ae0b50fcbf35a14851057c85"
+        }
+      }
+    },
+    {
+      "id": "b594a512e9ac11da667e08a66a6a7dd4d69dbca7f62f54d055f62cda4d519008",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6088",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6088-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-13",
+      "note": "co sponsor of US-HR-6088-2018 (cosponsor 2018-06-13): HR 6088 (115th Congress): SPEED Act.",
+      "subjects": [
+        "lets operators drill after sending a notice instead of getting a drilling permit"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:42:35.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6088-2018.introduced.txt",
+          "sha256": "3b4258012c75c3855e0a41503127ca4654a1bce36ee806c315aaffe8ec554bf0"
+        }
+      }
+    },
+    {
+      "id": "de0eff2ac5d6c1604ba186b03bb99f9afff96146ad8e920b0989824a03016f48",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6106",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6106-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-14",
+      "note": "co sponsor of US-HR-6106-2018 (cosponsor 2018-06-14): HR 6106 (115th Congress): Common Sense Permitting Act.",
+      "subjects": [
+        "Exempts many oil and gas drilling activities on federal land from further environmental review"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:32:26.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6106-2018.introduced.txt",
+          "sha256": "1a1fa8893a0d1b86a8387b790f6efaa09ea7d11356cd7dc0d4e44cf3115edb9e"
+        }
+      }
+    },
+    {
+      "id": "038f23addd30d95e7965f69853d17fc8242f27bfc1b40c4b1f6f8a5647ae17b6",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/115th-congress/house-bill/6107",
+      "date": "2018",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6107-2018",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2018-06-14",
+      "note": "co sponsor of US-HR-6107-2018 (cosponsor 2018-06-14): HR 6107 (115th Congress): Ending Duplicative Permitting Act.",
+      "subjects": [
+        "drops the federal drilling permit where the surface is non-federal and the federal mineral share is under half"
+      ],
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "provenance": {
+        "fetched_by": "votes in essentials.legislative_* and the stored sponsor list, from an earlier seat in Congress; roll call and bill text already in the store (fossil-fuels Stage 5, step 21)",
+        "fetched_at": "2026-12-22T19:37:33.000Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-fossil-fuel-policy/stage5/texts/US-HR-6107-2018.introduced.txt",
+          "sha256": "f171b1482da8104f5bdc5ff3e7cb46e8ec73bbb7fe0511eda7f7d2a978834a5b"
+        }
+      }
     }
   ],
   "searches": [
