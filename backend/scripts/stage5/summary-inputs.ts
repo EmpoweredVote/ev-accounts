@@ -137,7 +137,7 @@ export function seatLine(code: Pick<Stage5Code, 'outcome' | 'value'> & Partial<P
     return `seat: none (doesnt-fit); nothing in the findings fits one position\nwhy it fits none (for the last sentence)${kind ? ` [${kind}]` : ''}: ${code.open_note?.trim() || 'not recorded; say only what the findings show'}`;
   }
   const side = sideOf(code.value, sides);
-  return `seat: seated, value ${code.value}${side ? `; the person's side is ${side}, so nothing may point to the other side` : ''}`;
+  return `seat: seated, value ${code.value}${side ? `; the person's side is ${side}; name evidence that could point to another position only with the reason it weighed less` : ''}`;
 }
 
 /** The side of "1,2,3/4,5" a value is on, as the group text ("1,2,3"); null with no sides or no match. */

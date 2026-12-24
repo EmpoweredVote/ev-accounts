@@ -75,8 +75,12 @@ text.** The tool numbers the sources and writes the reference list from the find
 
 1. Every part after the opening line carries at least one citation, and each cited finding supports that part.
 2. Describe views and acts; never name a rung, a rung number or the ladder's wording.
-3. Agree with the seat. For a seated person, nothing in the summary may point to the other side of the ladder
-   (`sides`: {{SIDES}}). A two-sided record may be described as two-sided only if the person is not seated.
+3. Agree with the seat (`sides`: {{SIDES}}). For a seated person the summary supports the position they hold, and the
+   record is not called mixed or two-sided. **If a finding could point to another position, on either side, say so**
+   (Chris, 2026-12-23): name the act or statement with its cite, and say in the same sentence why it weighed less:
+   "Lee also co-sponsored a bill to make a carry license easier to get, but we gave it less weight because it kept the
+   license itself." The reason must be one the findings show. Do not name the other position. The opening line must
+   stay true of the whole record: do not name one direction when a finding points the other way.
 4. No inference from silence, party or office. No party names or colours.
 5. Quantity words need support: "often", "consistently", "repeatedly" need at least three cited acts; "more than
    once" needs two. In the opening line, count every finding the summary cites.

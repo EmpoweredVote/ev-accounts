@@ -46,8 +46,13 @@ summary cites, taken together. A sentence **fails** if any of these is true:
 
 1. A cited finding does not support what the sentence says, or the sentence says more than its findings show.
 2. The sentence names a rung, a rung number or the ladder's wording.
-3. The summary points to the other side from the person's seat. For a seated person, nothing may point to the other
-   side (`sides`: {{SIDES}}). A two-sided record may be described as two-sided only if the person is not seated.
+3. The summary points to the other side from the person's seat (`sides`: {{SIDES}}), or reads as if the person were
+   not seated. **One kind of sentence is wanted and is not a fault** (Chris, 2026-12-23: "make sure we indicate the
+   evidence that might push them to another rung"): a sentence that names an act or statement which could point to
+   another position, and says why it weighed less. It passes only if the act is cited and described truthfully, the
+   reason is stated in the same sentence or the next one, and the findings bear the reason out. With no reason, or
+   with a reason the findings contradict or do not show, it fails. The other rules still apply to it, and the opening
+   line must stay true of the whole record. A seated person's record is not called mixed or two-sided.
    A vote marked `against_bill` is a vote against the bill, so a Yea on it is the opposite of support.
 4. The sentence infers a view from silence, party or office, or names a party or party colour.
 5. A quantity word lacks support: "often", "consistently", "repeatedly" need at least three cited acts; "more than
