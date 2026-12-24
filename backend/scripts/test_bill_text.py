@@ -293,6 +293,49 @@ class T(unittest.TestCase):
         for k in ({'listed': None}, {'u': u.replace('HB108', 'HB1080')}, {'u': u.replace('17RS', '18RS')}, {'t': t.replace('17 RS', '18 RS')}, {'c': {**c, 'title': 'AN ACT relating to public school libraries and books'}}, {'c': {**c, 'state': 'OH'}}):
             with self.assertRaises(bt.Refusal, msg=k): go(**k)
 
+    def test_hawaii_orders_its_versions_by_the_file_name(self):
+        """Hawaii lists every version as "Introduced", with no date, in any order: HB 648's House draft was given for the text as filed (2026-12-24)."""
+        t = lambda *n: [{'type': 'Introduced', 'date': '', 'state_link': f'https://data.capitol.hawaii.gov/sessions/session2023/bills/{x}.PDF'} for x in n]
+        first = lambda *n: bt.wanted(t(*n), 'introduced')['state_link'].split('/')[-1]; last = lambda *n: bt.wanted(t(*n), None)['state_link'].split('/')[-1]
+        self.assertEqual(first('HB648_HD1_', 'HB648_'), 'HB648_.PDF'); self.assertEqual(last('HB648_HD1_', 'HB648_'), 'HB648_HD1_.PDF')
+        self.assertEqual(last('HB9_CD1_', 'HB9_SD2_', 'HB9_HD1_', 'HB9_'), 'HB9_CD1_.PDF')
+        self.assertEqual(last('HB9_SD1_', 'HB9_HD2_', 'HB9_'), 'HB9_SD1_.PDF')   # a House bill's Senate draft comes after its House drafts
+        self.assertEqual(last('SB9_SD2_', 'SB9_HD1_', 'SB9_'), 'SB9_HD1_.PDF')   # and the other way round
+        self.assertEqual(last('SB9_SD1_SFA10_', 'SB9_HD1_PROPOSED_', 'SB9_SD1_', 'SB9_'), 'SB9_SD1_.PDF')   # a floor amendment or a proposal is not a version
+        self.assertEqual([bt.wanted(t('HB9_HD1_', 'HB9_'), v)['type'] for v in ('introduced', None)], ['Introduced', 'HD1'])   # a later draft is not saved as "Introduced"
+        with self.assertRaisesRegex(bt.Stop, 'as filed is not listed'): bt.wanted(t('HB648_HD1_'), 'introduced')
+
+    def test_a_hawaii_stamp_that_does_not_scan_needs_its_listed_address(self):
+        """Hawaii stamps the number by hand and the page text loses it ("H B N _ _"): 28 good bills were refused (2026-12-24)."""
+        c = {'state': 'HI', 'kind': 'HB', 'number': '1489', 'start': 2025, 'end': 2025, 'special': '', 'title': 'RELATING TO HOMELESSNESS.', 'title2': None}
+        u = 'https://data.capitol.hawaii.gov/sessions/session2025/bills/HB1489_.PDF'
+        t = 'HOUSE OF REPRESENTATIVES THIRTY-THIRD LEGISLATURE, 2025 STATE 0F HAWAII H B N _ _ A BILL FOR AN ACT RELATING TO HOMELESSNESS. BE IT ENACTED BY THE LEGISLATURE' + FILL
+        def go(c=c, u=u, t=t, listed='listed'): return bt.check_identity(c, t.encode(), 'pdf', t, u, listed)
+        self.assertIn('listed address names the bill', go())
+        self.assertIn('listed address names the bill', go(t='STATE OF HAWAII H B NO a a A BILL FOR AN ACT RELATING TO HOMELESSNESS. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF HAWAII' + FILL))   # the header can be lost too: only a contradiction refuses
+        self.assertIn('listed address names the bill', go(t=t.replace('H B N _ _', 'H B. N 0. .')))   # the O of "NO." read as a zero is not another number
+        for k in ({'listed': None}, {'u': u.replace('HB1489', 'HB14890')}, {'u': u.replace('HB1489', 'SB1489')}, {'u': u.replace('session2025', 'session2024')}, {'t': t.replace('LEGISLATURE, 2025', 'LEGISLATURE, 2024')},
+                  {'t': t.replace('H B N _ _', 'H.B. NO. 1488')}, {'t': t.replace('H B N _ _', 'H.C.R. NO. 88')}, {'t': t.replace('HOUSE OF REPRESENTATIVES', 'THE SENATE')}, {'c': {**c, 'title': 'RELATING TO PUBLIC SCHOOL LIBRARIES.'}}, {'t': t.replace('HAWAII', 'OHIO')}):
+            with self.assertRaises(bt.Refusal, msg=k): go(**k)
+
+    def test_pennsylvania_moved(self):
+        old = 'http://www.legis.state.pa.us/CFDOCS/Legis/PN/Public/btCheck.cfm?txtType=PDF&sessYr=2021&sessInd=0&billBody=H&billTyp=B&billNbr=0653&pn=0609'
+        self.assertEqual(bt.live_url(old), 'https://www.palegis.us/legislation/bills/text/PDF/2021/0/HB0653/PN0609')
+        self.assertEqual(bt.live_url(old.replace('PDF', 'HTM').replace('http:', 'https:')), 'https://www.palegis.us/legislation/bills/text/HTM/2021/0/HB0653/PN0609')
+        self.assertEqual(bt.live_url(old.split('&pn=')[0]), old.split('&pn=')[0])
+
+    def test_a_tennessee_amendment_is_not_taken_for_the_bill(self):
+        L = [{'type': 'Introduced', 'date': '', 'state_link': 'https://capitol.tn.gov/Bills/114/Bill/SB1240.pdf'}, {'type': 'Amended', 'date': '', 'state_link': 'https://capitol.tn.gov/Bills/114/Amend/HA0400.pdf'}]
+        self.assertEqual(bt.wanted(L, None), L[0])
+
+    def test_one_session_listed_by_two_sources_is_one_bill(self):
+        """Wisconsin's and Georgia's two-year sessions are one year long in Open States' lists: 17 bills stopped as "2 sessions" (2026-12-24)."""
+        b = {'id': 'WI-AB-689-2023', 'special': None}; x = {'state': 'WI', 'kind': 'AB', 'number': '689', 'special': '', 'title2': '', 'session': 's', 'texts': [{'state_link': 'https://x'}]}
+        own = dict(x, start=2023, end=2024, title='Pay for performance grant requirements, use of public lands', legiscan_id=5); os_ = dict(x, start=2023, end=2023, title='Relating to: pay for performance grant requirements, use of public lands', legiscan_id=None, bill_uuid='u')
+        for L in ([own, os_], [os_, own]): got = bt.choose(b, [dict(y) for y in L]); self.assertEqual((got['end'], got.get('bill_uuid')), (2024, 'u'))
+        for k in ({'title': 'Relating to: hunting licenses for minors'}, {'special': '1'}, {'start': 2025, 'end': 2025}):
+            with self.assertRaisesRegex(bt.Stop, '2 sessions', msg=k): bt.choose(b, [dict(own), dict(os_, **k)])
+
     def test_200_that_is_not_a_text_is_not_saved(self):
         for p in ('/shell', '/empty'):
             self.plant(cand(p))
