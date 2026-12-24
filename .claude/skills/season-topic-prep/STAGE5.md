@@ -743,6 +743,9 @@ Steps:
    Run it before the state is coded. Exit 1: take the votes off that person, in the finding and in the instrument, and
    code the person again; with nothing left, the person is "not searched yet", never "nothing found". Sessions with no
    real LegiScan copy are listed as not checked: compare those with the official member list of that session.
+   **Then check that each stored vote is the right roll call of its day:** `same_day_votes.py --store <source-store dir>
+   --datasets <LegiScan datasets dir>`. A dataset can give the previous question, an amendment and passage one label. For each
+   vote it lists, open the official page or journal and store passage. MO HB 194 and GA SB 98 were stored wrong (2026-12-24).
 
 Every LegiScan call counts against the monthly cap (`LEGISCAN_API_KEY`). The lines print no party.
 
