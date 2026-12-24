@@ -98,6 +98,14 @@ def canon_years(state, start, end, special):
     return start, max(end, start)
 
 
+def live_url(u):
+    """The address that answers today, for two moved state sites the datasets still list under the old one (checked 2026-11-14 and
+    2026-11-16, data/legislatures/ky.json and oh.json). Every other address comes back as it is."""
+    m = re.fullmatch(r'https?://search-prod\.lis\.state\.oh\.us/solarapi/v1/general_assembly_(\d+)/(?:bills|resolutions)/([a-z]+\d+)/([A-Z]+)/(\d+)/[^/?]+\?format=pdf', u or '')
+    if m: return f'https://search-prod.lis.state.oh.us/api/v2/general_assembly_{m[1]}/legislation/{m[2]}/{m[4]}_{m[3]}/pdf/'
+    return re.sub(r'^https?://(?:www\.)?lrc\.ky\.gov/recorddocuments/', 'https://apps.legislature.ky.gov/recorddocuments/', u or '')
+
+
 def dataset_candidates(b):
     """The bill in the datasets on this Mac (no request). 9000xx folders come from Open States: no LegiScan id, but they list
     the state's own addresses too."""
@@ -115,7 +123,7 @@ def dataset_candidates(b):
             a, z = canon_years(b['state'], s.get('year_start') or int(m[1]), s.get('year_end') or int(m[2] or m[1]), sp)
             out.append({'state': b['state'], 'kind': b['kind'], 'number': b['number'], 'start': a, 'end': z, 'special': sp,
                         'title': j['title'], 'title2': j.get('description') or '', 'legiscan_id': j['bill_id'] if own else None, 'session': s['session_name'],
-                        'texts': [t for t in j.get('texts') or [] if t.get('state_link')]})
+                        'texts': [dict(t, state_link=live_url(t['state_link'])) for t in j.get('texts') or [] if t.get('state_link')]})
     return out
 
 
@@ -494,8 +502,12 @@ def save(store, c, version, vdate, url, blob, obtained, method, evidence, fetche
 def is_final(name): return bool(re.search(r'(?i)enrolled|chaptered|public ?act|enr\b', name or ''))
 
 
+AMENDMENT = re.compile(r'(?i)legislature\.ky\.gov/.*/[hs][fc]a\d+\.pdf$|leg\.colorado\.gov/.*_[hs]_[a-z]+_\d{3}\.pdf$')   # one amendment, never the bill
+
+
 def wanted(texts, version):
     """The listed text to read: the version asked for, else the enrolled or chaptered one, else the latest."""
+    texts = [t for t in texts if not AMENDMENT.search(t['state_link'])] or texts   # Kentucky and Colorado list them beside the bill's versions, last
     L = [t for t in texts if version.lower() in (t.get('type') or '').lower()] if version else ([t for t in texts if is_final(t.get('type'))] or texts)
     return L[-1] if L else None
 
