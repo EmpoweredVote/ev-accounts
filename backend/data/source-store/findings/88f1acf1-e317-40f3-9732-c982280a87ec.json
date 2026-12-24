@@ -21,6 +21,46 @@
         "fetched_at": "2026-12-23T15:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c81bf7703225769ade4b7161e24489fca26eee5385133f093f963b424f2de2f2",
+      "kind": "own-words",
+      "url": "https://www.clerkandrecorder.org/news-blog/colorado-county-clerks-association-vow-to-defend-democracy-against-election-deniers",
+      "date": "2022-04-03",
+      "date_precision": "day",
+      "passage": "“Unfortunately, over the last several months, there have been claims from election deniers that purport to prove fraudulent elections in Colorado,” Fitzpatrick said. “These claims are often lengthy, and they’re often full of jargon, and they do not provide proof or data. They consistently demonstrate a lack of understanding of our process.",
+      "note": "News conference of Colorado county clerks, reported by the Boulder Daily Camera and printed again by the clerks' association. The words between quotation marks are those of the person. The article says in its own words that the claims are about fraud in Colorado, among them that dead people voted in the 2020 election.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-opus-5-6",
+        "fetched_at": "2026-12-24T12:08:52.021Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c750a8fc07838aa4e07d75f2aeb320fa9e65c57c5d0f4da43ac6ab5d3b03b012",
+      "kind": "own-words",
+      "url": "https://longmontleader.com/news-releases/molly-fitzpatrick-releases-statement-on-boulder-county-voting-system-4226083",
+      "date": "2021-08-17",
+      "date_precision": "day",
+      "passage": "We want to assure Boulder County voters that this in no way impacts the integrity of our county’s voting system or last year's election results nor should it be a reflection on any other Colorado county clerk's office.",
+      "note": "News release of Boulder County Elections, published as the statement of the county clerk, on the breach of the voting system in Mesa County. \"Last year's election\" is the election of 2020.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-opus-5-6",
+        "fetched_at": "2026-12-24T12:08:52.021Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -73,6 +113,20 @@
       "found": 0,
       "at": "2026-12-24T07:50:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 2"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://www.clerkandrecorder.org/news-blog/colorado-county-clerks-association-vow-to-defend-democracy-against-election-deniers",
+        "opened by script: https://longmontleader.com/news-releases/molly-fitzpatrick-releases-statement-on-boulder-county-voting-system-4226083"
+      ],
+      "found": 2,
+      "at": "2026-12-24T12:08:52.021Z",
+      "by": "claude-opus-5-6"
     }
   ]
 }

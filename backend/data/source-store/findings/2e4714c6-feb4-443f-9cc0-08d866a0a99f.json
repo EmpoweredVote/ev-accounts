@@ -40,6 +40,28 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "6ffc25e44b98bd002807a4a7720e7e7b94eac523d159693d113a46d9ab74cfe9",
+      "kind": "record",
+      "url": "https://clerk.seattle.gov/~archives/Resolutions/Resn_31985.pdf",
+      "date": "2021-01-11",
+      "date_precision": "day",
+      "passage": "WHEREAS, President Trump has repeatedly made false claims that he won the November 2020 presidential election and, according to ABC News, said on January 6, 2021, “We will never give up, we will never concede,” even though it has been confirmed by election officials and the courts that President-elected Joe Biden not only won approximately 7,000,000 million more popular votes but also earned 306 electoral votes compared to the loser Trump, who earned only 232 electoral votes under the election process established by the U.S. Constitution",
+      "act": "yea",
+      "motion": "Voted yes: Seattle City Council Resolution 31985, January 11, 2021, calling on federal officials to remove President Trump from office; adopted 9 to 0",
+      "note": "The printed line numbers and page furniture of the paper are left out of the passage. The roll call was read from the captions of the city's own recording (seattlechannel.org, council_011121): nine in favor, none opposed. The sponsors were Herbold and Pedersen.",
+      "subjects": [
+        "the result of the 2020 presidential election"
+      ],
+      "topic_keys": [
+        "2020-election"
+      ],
+      "provenance": {
+        "fetched_by": "claude-opus-5-6",
+        "fetched_at": "2026-12-24T12:08:52.021Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -86,6 +108,19 @@
       "found": 1,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "2020-election",
+      "season": 3,
+      "subjects": [
+        "own words, from one search by name"
+      ],
+      "places": [
+        "opened by script: https://clerk.seattle.gov/~archives/Resolutions/Resn_31985.pdf"
+      ],
+      "found": 1,
+      "at": "2026-12-24T12:08:52.021Z",
+      "by": "claude-opus-5-6"
     }
   ]
 }
