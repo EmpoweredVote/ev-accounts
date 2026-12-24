@@ -573,6 +573,110 @@
           "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
         }
       }
+    },
+    {
+      "id": "51daa96c0b9e0151e7968b39b29b4a71f086fc196de5b7d752c8e74a6ddb0296",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/175/all-info",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-175-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-175-2023 (LegiScan sponsor list): Heartbeat Protection Act of 2023.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-175-2023/US-HR-175-2023.introduced.txt",
+          "sha256": "86df1e805d31266380e4988dca52ced39d1e4fc151631889607fe005d1669dc1"
+        }
+      }
+    },
+    {
+      "id": "4bf9663e10f277231dd035506779d66336828ade6e0e3f502f8c5d72943e4415",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/1080/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1080-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-1080-2021 (LegiScan sponsor list): Pain-Capable Unborn Child Protection Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-1080-2021/US-HR-1080-2021.introduced.txt",
+          "sha256": "90fbd5c37374896f24d5d28dee91d39defef67cb9e57cd87a30eac760ce39232"
+        }
+      }
+    },
+    {
+      "id": "958adfcb4babdc57d16c2a2374adc86644a57ec791a4d5044764ef53fe96253c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/705/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-705-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-705-2021 (LegiScan sponsor list): Heartbeat Protection Act of 2021.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-705-2021/US-HR-705-2021.introduced.txt",
+          "sha256": "3a297cb2d692f344e233eb589d098b365238a76ae55312e0c92d38f7cdb5e1bc"
+        }
+      }
+    },
+    {
+      "id": "d15cc350ebf7d035dc3ab9746744cfd88ad757c7fe6eafe59efe7023dc5a6901",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/117th-congress/house-bill/8814/all-info",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8814-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of US-HR-8814-2021 (LegiScan sponsor list): Protecting Pain-Capable Unborn Children from Late-Term Abortions Act.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/US-HR-8814-2021/US-HR-8814-2021.introduced.txt",
+          "sha256": "3573bc48aa4fd830c79c62791970ff7d6921f3b7dd4f4f80c5ae794e0fcce1d2"
+        }
+      }
     }
   ],
   "searches": [

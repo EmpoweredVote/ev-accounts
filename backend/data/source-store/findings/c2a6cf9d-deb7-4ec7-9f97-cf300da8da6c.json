@@ -291,6 +291,48 @@
         "fetched_at": "2026-12-24T16:00:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "efa4c8ad6c6e083dd9edeed5bc380a38f8f87902db6e953683ca6a0ca16c79e4",
+      "kind": "record",
+      "url": "https://gov.louisiana.gov/news/4523",
+      "date": "2024-05-24",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed SB 276 (2024) as governor, with this statement.",
+      "note": "signed SB 276 (2024) as governor, with this statement. The page says: Requiring an abortion inducing drug to be obtained with a prescription and criminalizing the use of an abortion drug on an unsuspecting mother is nothing short of common sense. This bill protects women across Louisiana and I was proud to sign this bill into law today,",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "276794076c41645c970db7d75788e415a1e9e09eb02f81cab929440784dea8e8",
+      "kind": "record",
+      "url": "https://www.cbsnews.com/news/louisiana-abortion-pill-law",
+      "date": "2024-05-25",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed bill making two abortion pills controlled substances, 2024, as governor.",
+      "note": "signed bill making two abortion pills controlled substances, 2024, as governor. The page says: Gov. Jeff Landry, a Republican, signed legislation that reclassifies misoprostol and mifepristone — a two-step regimen used to terminate early pregnancies — as Schedule IV drugs into law on Friday after it passed the state legislature earlier this week.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -396,6 +438,19 @@
       "found": 5,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Jeff Landry\" Louisiana governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 3 opened, 5 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

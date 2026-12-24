@@ -448,6 +448,27 @@
           "sha256": "0aa74bf72a6d0a463a9b107cc575fc1c78330b7756b1ab964829f4d74dc35a09"
         }
       }
+    },
+    {
+      "id": "cececf484b0f9ad5498ec3cf61d226bed291d7ad606eb5d4804af853a2e11868",
+      "kind": "record",
+      "url": "https://www.kcur.org/politics-elections-and-government/2026-07-13/missouri-governor-abortion-born-alive-birth-control-pills",
+      "date": "2026-07",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed the Born Alive Abortion Survivors Protection Act in 2026; bill number not printed.",
+      "note": "signed the Born Alive Abortion Survivors Protection Act in 2026; bill number not printed. The page says: Additionally, Kehoe signed a bill that provides rights to \"a child born alive during or after an abortion or attempted abortion.\"",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -580,6 +601,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Mike Kehoe\" Missouri governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 3 opened, 5 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

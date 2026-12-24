@@ -251,6 +251,87 @@
         "fetched_at": "2026-12-23T08:14:03Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "05fa230d12a9faf5d68aa698bb961411f10a9a604e68a962578c4d65673dd258",
+      "kind": "record",
+      "url": "https://www.pbs.org/newshour/politics/kentucky-governor-vetoes-proposed-15-week-abortion-ban",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "vetoed a 15-week abortion ban bill in April 2022 (bill number not printed).",
+      "note": "vetoed a 15-week abortion ban bill in April 2022 (bill number not printed). The page says: Democratic Gov. Andy Beshear vetoed a Republican-priority measure on Friday that would ban abortions in Kentucky after 15 weeks of pregnancy and regulate the dispensing of abortion pills.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "15ccd12946b0fe83aa66857f5ec03eac521a45b139da4f60d03b992ec09e893e",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/kentucky-governor-vetoes-proposed-15-week-abortion-ban",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "passage": "Rape and incest are violent crimes,",
+      "note": "His veto message on the 15-week ban, which had no rape or incest exception.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "74f09fb772ccf3983192da290478464832cf0f6ddbf4a9ec8b9d31947b034910",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/kentucky-governor-vetoes-proposed-15-week-abortion-ban",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "passage": "Victims of these crimes should have options, not be further scarred through a process that exposes them to more harm from their rapists or that treats them like offenders themselves.",
+      "note": "Same veto message.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "3cdfa9b1681b6f23410024b666134d36432c451310ba54b160432051629852e2",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/kentucky-governor-vetoes-proposed-15-week-abortion-ban",
+      "date": "2022-04-08",
+      "date_precision": "day",
+      "passage": "The Supreme Court has ruled such requirements unconstitutional as it makes it impossible for women, including a child who is a victim of rape or incest, to obtain a procedure in certain areas of the state,",
+      "note": "Same veto message, on hospital admitting privileges in the bill.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -388,6 +469,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Andy Beshear\" Kentucky governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 1 opened, 7 would not open; 4 passages or acts kept"
+      ],
+      "found": 4,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

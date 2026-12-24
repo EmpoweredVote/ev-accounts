@@ -610,6 +610,57 @@
       }
     },
     {
+      "id": "2eb9e019aad45efa7f2afc7c9a2fa7d5166d2ce4cf5ce48b5cc73ab4eb407993",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/75305",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "AZ-HB-2650-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, LegiScan sponsor list",
+      "note": "co sponsor of AZ-HB-2650-2021 (LegiScan sponsor list): Abortion prohibition; licensure repealed.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-abortion/stage5/bills/texts/AZ-HB-2650-2021/AZ-HB-2650-2021.introduced.txt",
+          "sha256": "5226a104d131467a6bb6d4aa671cbaa2709333b5a07c2ac8643e311796dead21"
+        }
+      }
+    },
+    {
+      "id": "69220970b521e2957a007511e321da6eeec324577611ec26aad6ed9b835f5065",
+      "kind": "record",
+      "url": "https://apps.azleg.gov/BillStatus/BillOverview/76636",
+      "date": "2022-03-24",
+      "date_precision": "day",
+      "instrument_id": "AZ-SB-1164-2022",
+      "act": "yea",
+      "motion": "Third reading: passed (final)",
+      "gate_by_topic": {
+        "abortion": "none"
+      },
+      "note": "AZ House, Third reading: passed (final), 2022-03-24: yea (tally 31–26); census gate: none.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "bill dataset on disk (sponsors, votes) + shared bill-text store (abortion Stage 5)",
+        "fetched_at": "2026-12-24T23:55:00Z",
+        "method": "api"
+      }
+    },
+    {
       "id": "da8423a5c9187d543477e888a14850a5174d2ef95a8d526dd5dafc8317e12c08",
       "kind": "record",
       "url": "https://apps.azleg.gov/BillStatus/BillOverview/81356",

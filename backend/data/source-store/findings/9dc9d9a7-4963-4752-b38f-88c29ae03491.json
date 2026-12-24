@@ -444,6 +444,27 @@
         "fetched_at": "2026-11-06T13:55:45Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "d361b3308976f7dcb8302d396f5639ea83c92b352249ae84bf1a26f1d9ebd640",
+      "kind": "record",
+      "url": "https://www.fox9.com/news/mississippi-argues-supreme-court-should-overturn-roe-v-wade-ruling",
+      "date": "2021-07",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "attorney general's office filed a Supreme Court brief in the Mississippi 15-week ban case asking to overturn Roe v. Wade, 2021.",
+      "note": "attorney general's office filed a Supreme Court brief in the Mississippi 15-week ban case asking to overturn Roe v. Wade, 2021. The page says: Under the Constitution, may a State prohibit elective abortions before viability? Yes. Why? Because nothing in constitutional text, structure, history, or tradition supports a right to abortion",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -569,6 +590,19 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Lynn Fitch\" Mississippi attorney general abortion position ban weeks exceptions viability statement: finished; 8 pages listed, 1 opened, 7 would not open; 1 passages or acts kept"
+      ],
+      "found": 1,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

@@ -363,6 +363,89 @@
         "fetched_at": "2026-11-21T20:40:10.374Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "51ca981a472999cc93bf6eb3aa502da00bd5f0d2e83c178868ff0154784436de",
+      "kind": "record",
+      "url": "https://governor.hawaii.gov/featured/office-of-the-governor-news-release-gov-green-signs-first-bills-into-law/",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "instrument_id": "HI-SB-1-2023",
+      "act": "signed",
+      "note": "Signed SB 1 (2023) into law as governor on 2023-03-22; the governor's own release says SB 1 became Act 2 upon the signature.",
+      "subjects": [
+        "time limits and bans on abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ff3fd05d31c258216c41fb322ce038e736029dd2c4bcfb93d46e15f4c4ea8e2a",
+      "kind": "own-words",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-03-23/new-law-expands-abortion-access-protects-local-providers-from-out-of-state-authorities",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "passage": "Women have a right to choose to have an abortion. Doctors, nurses, physician assistants, health care providers have a right to care for their patients in a way that they think is best for them in a private way with those in need. That’s what's at stake here,",
+      "note": "Said at the signing of Senate Bill 1 (2023).",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "ec4fe69c80ec79a081e308653ffdb28f68eeca708e12b29b6b3f80263625cbac",
+      "kind": "record",
+      "url": "https://www.hawaiipublicradio.org/local-news/2023-03-23/new-law-expands-abortion-access-protects-local-providers-from-out-of-state-authorities",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed Senate Bill 1 in 2023.",
+      "note": "signed Senate Bill 1 in 2023. The page says: Gov. Josh Green on Wednesday signed legislation expanding access to abortion and putting into law recent executive orders protecting local health care providers from prosecution by out-of-state authorities.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "b8beb75f5301bbb88b4a1d384ca8317a379b3130738a3eb0488996f0d1d8ab4a",
+      "kind": "record",
+      "url": "https://mauinow.com/2023/03/23/gov-green-signs-first-bills-into-law-relating-to-felony-prosecutions-and-reproductive-rights/",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed Senate Bill 1 in 2023 (page describes the bill he signed).",
+      "note": "signed Senate Bill 1 in 2023 (page describes the bill he signed). The page says: Another measure, Senate Bill 1 seeks to provide stronger, clearer protections for reproductive health care services, and increases access to those services.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -470,6 +553,19 @@
       "found": 0,
       "at": "2026-12-24T05:13:20.455Z",
       "by": "fossil-fuels Stage 5 step 14 search"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Josh Green\" Hawaii governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 4 opened, 4 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

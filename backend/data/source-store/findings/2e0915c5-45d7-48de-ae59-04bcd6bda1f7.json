@@ -232,6 +232,66 @@
         "fetched_at": "2026-12-22T17:16:50Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0d9aef6da82dde9dbeb66e7ee83e59759892a7a00d770d4f0b854522a4a058b7",
+      "kind": "own-words",
+      "url": "https://wusf.org/text/politics-issues/2026-10-30/what-florida-governor-attorney-general-candidates-say-about-abortion",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "I'm excited to go fight for truth, fight for life and take the enemy down using any tool we have above and beyond just our Heartbeat bill",
+      "note": "Said on an anti-abortion activist's podcast, about going further than the six-week ban.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e56fb7bf2c0a662a4c5e1ff5675844ab2345244cf3fd15a10406800acc5e2df5",
+      "kind": "own-words",
+      "url": "https://www.wgcu.org/government-politics/2026-10-30/what-florida-governor-attorney-general-candidates-say-about-abortion",
+      "date": "2026-10",
+      "date_precision": "month",
+      "passage": "I certainly pray so.",
+      "note": "Answer on the podcast when asked if Florida will see an end to all abortions.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "8719470ab1c417622db24aa800f6b3898deacb30126fd40f7c2df206183095fe",
+      "kind": "own-words",
+      "url": "https://www.wlrn.org/health/2025-09-17/uthmeier-explains-states-intervention-in-challenge-to-fdas-mifepristone-approval",
+      "date": "2025-09",
+      "date_precision": "month",
+      "passage": "Now we’ve got serious legal concerns about Florida’s parental consent laws, heartbeat protection laws, you name it.",
+      "note": "At a Tampa news conference about the state's role in the federal mifepristone case.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -309,6 +369,19 @@
       "found": 0,
       "at": "2026-12-24T18:00:00Z",
       "by": "border-security whole career, part 2"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"James Uthmeier\" Florida attorney general abortion position ban weeks exceptions viability statement: finished; 6 pages listed, 4 opened, 2 would not open; 3 passages or acts kept"
+      ],
+      "found": 3,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

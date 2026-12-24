@@ -88,6 +88,47 @@
           "sha256": "5cbf6123ec6d0ee19de0b8748333db8dffcc46d276dd1e80d1692c182b9872fb"
         }
       }
+    },
+    {
+      "id": "a8e873404f0a0164c99f8821734eb5d53200bcca1007e32560d806943db8b3e8",
+      "kind": "record",
+      "url": "https://wzid.com/news/042240-ayotte-vetoes-bill-that-would-have-allowed-medical-professionals-to-object-in-taking-part-in-abortion-care/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "act": "other",
+      "motion": "vetoed House Bill 232 (conscience right to decline abortion care); year not printed in the passage.",
+      "note": "vetoed House Bill 232 (conscience right to decline abortion care); year not printed in the passage. The page says: has vetoed a bill which would have given medical professionals an affirmative right of conscience when it comes to performing abortion care.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "eeb92194723fc8d28fb1c4e8ef769e6018e7532e7229d4f853d6b78d01a507f8",
+      "kind": "own-words",
+      "url": "https://wzid.com/news/042240-ayotte-vetoes-bill-that-would-have-allowed-medical-professionals-to-object-in-taking-part-in-abortion-care/",
+      "date": "unknown",
+      "date_precision": "unknown",
+      "passage": "Federal law has long protected the religious beliefs or moral convictions of medical professionals and the right to decline to perform or assist an abortion. This federal right of conscience protects those in New Hampshire who work for abortion providers.",
+      "note": "Her statement with the veto of House Bill 232.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -180,6 +221,19 @@
       "found": 0,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Kelly Ayotte\" New Hampshire governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 4 opened, 4 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

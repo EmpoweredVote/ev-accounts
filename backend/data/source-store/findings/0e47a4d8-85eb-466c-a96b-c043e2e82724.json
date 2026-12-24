@@ -83,6 +83,47 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "a4e3c2dc8d23c603bf6da39ccd77ea04cc5f929463c6804481ca2cda0c1b9cc9",
+      "kind": "own-words",
+      "url": "https://boltsmag.org/?p=2926",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "passage": "Categorically, we’re not prosecuting abortion in Washtenaw County. We’re not prosecuting people that obtain abortions. We’re not prosecuting doctors. We’re not prosecuting medical providers. We’re not prosecuting under that law.",
+      "note": "Interview answer as county prosecutor about Michigan's 1931 abortion law if Roe is overturned.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "9ac7ab41c62d6c191df68a623c4604a0f81ce2c48f2034a6938d32c357883b3a",
+      "kind": "record",
+      "url": "https://boltsmag.org/?p=2926",
+      "date": "2022-05-03",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "signed a joint letter with six other prosecutors, 2022, as county prosecutor; quoted in the interviewer's question.",
+      "note": "signed a joint letter with six other prosecutors, 2022, as county prosecutor; quoted in the interviewer's question. The page says: cannot and will not support criminalizing reproductive freedom.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -100,6 +141,19 @@
       "found": 4,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Eli Savit\" Michigan attorney general abortion position ban weeks exceptions viability statement: finished; 6 pages listed, 3 opened, 3 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

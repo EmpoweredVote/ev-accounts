@@ -81,6 +81,48 @@
         "fetched_at": "2026-12-24T05:15:00.000Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3d99b170eca8dbba00387de56f562fa2fb64beebf530208ae244a8ea986947c2",
+      "kind": "record",
+      "url": "https://www.delawarepublic.org/politics-government/2025-07-21/gov-meyer-continues-bill-signing-streak-slate-of-healthcare-bills-gain-final-approval",
+      "date": "2025-07",
+      "date_precision": "month",
+      "act": "signed",
+      "motion": "signed House Bill 205 in 2025, which protects providers of lawful care including abortion from suits over care unlawful elsewhere.",
+      "note": "signed House Bill 205 in 2025, which protects providers of lawful care including abortion from suits over care unlawful elsewhere. The page says: Gov. Meyer also signed House Bill 205, a blanket healthcare provider protection bill sponsored by State Rep. Cyndi Romer (D-Newark)",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
+    },
+    {
+      "id": "e503eb2ff7cd1be9986eddf444c8a264bd7001940240c204d2a4acf3a55837d2",
+      "kind": "record",
+      "url": "https://news.delaware.gov/?p=226934",
+      "date": "2025-06-17",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "joined the Reproductive Freedom Alliance; text of his office's press release.",
+      "note": "joined the Reproductive Freedom Alliance; text of his office's press release. The page says: Governor Matt Meyer announced today that he will represent Delaware as a continuing member of the Reproductive Freedom Alliance (RFA), a nonpartisan coalition of governors committed to protecting and expanding reproductive health care in the wake of the U.S. Supreme Court’s decision to overturn Roe v. Wade.",
+      "subjects": [
+        "abortion"
+      ],
+      "topic_keys": [
+        "abortion"
+      ],
+      "provenance": {
+        "fetched_by": "abortion Stage 5 search of everyone, trial (step 13)",
+        "fetched_at": "2026-12-24T23:55:00.000Z",
+        "method": "curl"
+      }
     }
   ],
   "searches": [
@@ -173,6 +215,19 @@
       "found": 4,
       "at": "2026-12-24T05:15:00.000Z",
       "by": "gun-policy Stage 5 search of everyone, part 1"
+    },
+    {
+      "topic_key": "abortion",
+      "season": 3,
+      "subjects": [
+        "abortion"
+      ],
+      "places": [
+        "search 1 \"Matt Meyer\" Delaware governor abortion law signed OR vetoed ban weeks exceptions viability: finished; 8 pages listed, 7 opened, 1 would not open; 2 passages or acts kept"
+      ],
+      "found": 2,
+      "at": "2026-12-24T23:55:00.000Z",
+      "by": "abortion Stage 5 search of everyone, trial (step 13)"
     }
   ]
 }

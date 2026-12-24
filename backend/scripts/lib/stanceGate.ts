@@ -179,6 +179,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // leniency here cannot admit anything canonicalizeInstrumentId would not already collapse to "ab123".
   /\bA\.?B\.?-?\s?\d+\b/,
   /\bLD\s?\d+\b/,
+  // Nebraska's one chamber numbers every bill "LB 574", and its pages print "LB574" (abortion, 2026-12-24).
+  /\bLB\s?\d{1,4}\b/,
   // Maine's bill texts head the bill "Legislative Document No. 1103" (me-01, 2026-12-01: a sponsorship cited on the
   // bill as printed, the only page that names its sponsors). Folds to "ld1103" through SPELLED_OUT.
   /\bLegislative Document No\.\s?\d{1,4}\b/,
@@ -279,8 +281,9 @@ export function officialBillPageIdentifiers(url: string): string[] {
     return [`${house ? 'H' : 'S'}${kind} ${us[3]}`];
   }
   // LegiScan's US pages name the bill its own way: HB is H.R., SB is S., HR is H.Res., HJR is H.J.Res. A roll-call line
-  // prints only that form when the motion does not name the bill (fossil-fuels fed-01, 2026-12-23).
-  const ls = url.trim().match(/^https?:\/\/(?:www\.)?legiscan\.com\/US\/rollcall\/([HS])(B|R|JR|CR)(\d{1,5})\/id\/\d+\/?$/);
+  // prints only that form when the motion does not name the bill (fossil-fuels fed-01, 2026-12-23), and a sponsor line
+  // always (abortion fed-us2-c16, 2026-12-24).
+  const ls = url.trim().match(/^https?:\/\/(?:www\.)?legiscan\.com\/US\/(?:rollcall|bill)\/([HS])(B|R|JR|CR)(\d{1,5})\/(?:id\/\d+|\d{4})\/?$/);
   if (ls) {
     const kind = { B: ls[1] === 'H' ? 'R' : '', R: 'RES', JR: 'JRES', CR: 'CONRES' }[ls[2]];
     return [`${ls[1]}${kind} ${ls[3]}`];

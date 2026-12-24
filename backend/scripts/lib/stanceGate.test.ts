@@ -458,6 +458,11 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(ids('HOUSE RESOLUTION NO.283')).toEqual(ids('HR 283 (2024)'));
     expect(ids('House Resolution 5')).not.toContain('hr5');
   });
+  it('reads a Nebraska bill, with or without the space', () => {
+    expect(extractInstrumentIdentifiers('signed LB 574 (2023)')).toEqual(['LB 574']);
+    expect(canonicalizeInstrumentId('LB574')).toBe(canonicalizeInstrumentId('LB 574'));
+    expect(extractInstrumentIdentifiers('150 lb 5 of them, and the LB passed')).toEqual([]);
+  });
   it('reads a memorial\'s number (Washington)', () => expect(extractInstrumentIdentifiers('co-sponsored HJM 4003 (2025)')).toEqual(['HJM 4003']));
   it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
   it('passes a record row that names its bill either way', () => {
@@ -475,6 +480,11 @@ describe('federal bills written without dots (2026-12-02)', () => {
     expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HB1121/id/1').map(canonicalizeInstrumentId)).toEqual(['hr1121']);
     expect(officialBillPageIdentifiers('https://legiscan.com/US/rollcall/HR5/id/1').map(canonicalizeInstrumentId)).toEqual(['hres5']);
     expect(officialBillPageIdentifiers('https://legiscan.com/MI/rollcall/HJR38/id/1')).toEqual([]);
+    // the bill's own page, for a sponsorship (abortion step 16, 2026-12-24)
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/HB784/2019').map(canonicalizeInstrumentId)).toEqual(['hr784']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/SB160/2019').map(canonicalizeInstrumentId)).toEqual(['s160']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/US/bill/HR36/2017').map(canonicalizeInstrumentId)).toEqual(['hres36']);
+    expect(officialBillPageIdentifiers('https://legiscan.com/MI/bill/HB784/2019')).toEqual([]);
   });
   it('reads the bill from a Massachusetts bill page or PDF address (2026-12-23), and no other page there', () => {
     const at = (p: string) => officialBillPageIdentifiers(`https://malegislature.gov/${p}`).map(canonicalizeInstrumentId);
