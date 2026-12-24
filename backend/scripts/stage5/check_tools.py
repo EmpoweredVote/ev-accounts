@@ -248,6 +248,30 @@ def state_legiscan_reads_an_open_states_date_that_is_one_day_late(t):
 
 
 @check
+def state_legiscan_reads_marylands_legislative_date(t):
+    """Maryland's vote sheets print a legislative date and a calendar date (abortion md-01: SB 169, 2026, House third
+    reading: Mar 17 and Apr 2). A finding that carries the legislative date maps to the third-reading roll call of the
+    same bill, chamber and tally at most 45 days later, when there is exactly one. Nowhere but Maryland."""
+    def go(st):
+        B = batch(f'{t}/{st}', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [f'https://off.gov/hb{i}' for i in range(1, 7)]}], ncols=6)
+        os.makedirs(f'{t}/{st}/f')
+        v = lambda i, mo='On Third Reading': {'kind': 'record', 'url': f'https://off.gov/hb{i}', 'act': 'yea', 'instrument_id': f'{st}-HB-{i}-2025', 'chamber': 'H', 'date': '2025-03-03', 'note': 'tally 98-37', 'motion': mo}
+        json.dump({'findings': [v(1), v(2), v(3), v(4), v(5, 'Floor Amendment (Delegate Able)'), v(6)]}, open(f'{t}/{st}/f/a.json', 'w'))
+        h = lambda rc, i, d='2025-03-13', de='House Third Reading Passed': {'roll_call_id': rc, 'date': d, 'desc': de, 'bill_url': f'https://legiscan.com/{st}/bill/HB{i}/2025'}
+        hits = {1: [h(11, 1)], 2: [h(21, 2), h(22, 2, '2025-03-14')], 3: [h(31, 3, '2025-02-27')], 4: [h(41, 4, '2025-04-25')], 5: [h(51, 5)], 6: [h(61, 6, de='House Floor Amendment Rejected')]}
+        os.makedirs(f'{B}/legiscan', exist_ok=True)
+        json.dump([{'url': f'{st}-HB-{i}-2025|H|2025-03-03|98-37', 'hits': x} for i, x in hits.items()], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+        out = run('state_legiscan.py', 'pairs', B, f'{t}/{st}/f', '--state', st, '--host', 'off.gov', '--topic', 'tp').stdout
+        return [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')], out, sorted(u[2] for u in json.load(open(f'{B}/legiscan/unmapped.json')))
+    got, out, un = go('MD')
+    assert got == ['https://legiscan.com/MD/rollcall/HB1/id/11'], got
+    assert 'stored on its legislative date' in out, out
+    assert un == [f'MD-HB-{i}-2025' for i in (2, 3, 4, 5, 6)], un
+    got, out, un = go('XX')
+    assert got == [] and len(un) == 6, (got, un)
+
+
+@check
 def state_legiscan_places_a_conference_report_and_names_bills_as_the_datasets_do(t):
     """A vote on a conference report is a floor vote however the motion words it; a real committee vote is still left
     out, and says so. With the datasets on disk, a sponsorship's LegiScan page takes LegiScan's own bill number and
@@ -344,6 +368,33 @@ def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
     no = json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))
     assert sorted(x[0] for x in no) == ['Emerson Levy'], no
     assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [], 'no Oregon sponsorship is left on the Overview page'
+
+
+@check
+def nevada_sponsor_line_reads_a_curly_apostrophe(t):
+    """Nevada's bills print D\u2019SILVA with a curly apostrophe; the record has a straight one (abortion nv-01: SJR 7, 2023).
+    A name the list does not print (B'Silva) still gets no line."""
+    people = [("Reuben D'Silva", 'a'), ("Ann B'Silva", 'b')]
+    page = 'https://www.leg.state.nv.us/App/NELIS/REL/82nd2023/Bill/10170/Overview'
+    tx = 'https://www.leg.state.nv.us/Session/82nd2023/Bills/SJR/SJR7.pdf'
+    B = batch(f'{t}/b', people, [{'full_name': n, 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [page]} for n, _ in people])
+    os.makedirs(f'{t}/f')
+    for n, q in people:
+        json.dump({'findings': [{'kind': 'record', 'url': page, 'act': 'sponsor', 'instrument_id': 'NV-SJR-7-2023'}]}, open(f'{t}/f/{q}.json', 'w'))
+    d = f'{t}/ds/NV-1/NV/82nd/bill'; os.makedirs(d); open(f'{t}/ds/NV-1/.openstates.json', 'w').write('{}')
+    json.dump({'bill': {'bill_number': 'SJR7', 'state_link': page, 'session': {'year_start': 2023, 'year_end': 2023, 'special': 0},
+                        'texts': [{'type': 'Introduced', 'state_link': tx}]}}, open(f'{d}/SJR7.json', 'w'))
+    os.makedirs(f'{B}/pages')
+    open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt', 'w').write(
+        'SENATE JOINT RESOLUTION NO. 7\u2013SENATORS CANNIZZARO, LANGE; DALY AND PAZINA MARCH 16, 2023 JOINT SPONSORS: ASSEMBLYMEN '
+        'JAUREGUI, CONSIDINE, D\u2019SILVA, DURAN AND YEAGER Referred to Committee on Legislative Operations and Elections SUMMARY')
+    env = {'LEGISCAN_DATASETS': f'{t}/ds'}
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'NV', '--host', 'leg.state.nv.us', env=env)
+    json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'NV', '--host', 'leg.state.nv.us', '--topic', 'tp', env=env)
+    got = [r['full_name'] for r in read_csv(f'{B}/legiscan/sponsor-text-lines.csv')]
+    assert got == ["Reuben D'Silva"], got
+    assert [x[0] for x in json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))] == ["Ann B'Silva"]
 
 
 @check

@@ -1,6 +1,27 @@
 {
   "politician_id": "a8f48816-2ebc-4ae4-9667-a12d4c18f5ec",
-  "findings": [],
+  "findings": [
+    {
+      "id": "52b9f9f0a15b5e13aee3377b09ac2b7be7d0c7813dfc00171c8832e333d81de0",
+      "kind": "own-words",
+      "url": "https://thecrimson.com/article/2019/4/16/mcgovern-sanctuary-fox",
+      "date": "2019-04-14",
+      "date_precision": "day",
+      "passage": "At the end of the day, we have to have a real conversation and understand that these folks seeking asylum are people,” McGovern said. “They are not cargo",
+      "note": "As mayor, on national television.",
+      "subjects": [
+        "asylum seekers"
+      ],
+      "topic_keys": [
+        "border-security"
+      ],
+      "provenance": {
+        "fetched_by": "border-security Stage 5, whole career part 2",
+        "fetched_at": "2026-12-24T18:00:00Z",
+        "method": "curl"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "voting-rights",
