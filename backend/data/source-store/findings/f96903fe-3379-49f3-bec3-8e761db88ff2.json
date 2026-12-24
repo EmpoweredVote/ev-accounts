@@ -2506,6 +2506,136 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "086b7bb6389145847103779df5428dd09915a8956d7684948026526b92980c08",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/151",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-151-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-151-2023 (cosponsor 2023-01-09): HR 151 (118th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-151-2023.introduced.txt",
+          "sha256": "5da864917396a0e7f9b55a873caf13c0369f4b9c96e7352244a802ea655d0b00"
+        }
+      }
+    },
+    {
+      "id": "54d9f2b1313041efc664704deeedfd6763ba3737731609978f15ed73b2fd6669",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-24",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-04-24): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "36138095252a03622764388da017f228ea95c695c7fcf1eeba73733ed3d8ae92",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3034",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3034-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-04-29",
+      "note": "co sponsor of US-HR-3034-2025 (cosponsor 2025-04-29): HR 3034 (119th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3034-2025.introduced.txt",
+          "sha256": "4032e3218716ea351f6824175aa9a52b5dfc89601ab34a31ab94e366357d9b81"
+        }
+      }
+    },
+    {
+      "id": "a27f7ce0f76192e319ce5f0815722dcd53256c3006927f78629910bcd42218c7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4546",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-4546-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-07-29",
+      "note": "co sponsor of US-HR-4546-2025 (cosponsor 2025-07-29): HR 4546 (119th Congress): FIRE Act.",
+      "subjects": [
+        "end of state and local limits on magazine size"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-4546-2025.introduced.txt",
+          "sha256": "697cfac8ff1c5f112c888ab3d97ee47736a254949ee75788f64436cb2c979736"
+        }
+      }
+    },
+    {
+      "id": "e325640601cad432d808d8d788ba196c3c46f5d550b3124f009947fba4633a7c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9719",
+      "date": "2026",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9719-2026",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-09-21",
+      "note": "co sponsor of US-HR-9719-2026 (cosponsor 2026-09-21): HR 9719 (119th Congress): Federal Lands Lawful Carry Act.",
+      "subjects": [
+        "carrying guns in visitor areas of federal lands"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9719-2026.introduced.txt",
+          "sha256": "437049c6160fea13c3f43817ce262b9c0e7e477bff568dd3fc4f9839b8fd6f19"
+        }
+      }
     }
   ],
   "searches": [

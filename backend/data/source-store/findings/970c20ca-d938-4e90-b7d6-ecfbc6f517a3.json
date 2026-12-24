@@ -1837,6 +1837,32 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "3e83a65bb7014198d29d72677d310dc34a86915128d565e47e07b4e3c4e5e775",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8364-2024",
+      "act": "sponsor",
+      "motion": "prime sponsor, introduced",
+      "note": "prime sponsor of US-HR-8364-2024 (introduced): HR 8364 (118th Congress): Firearms Interstate Commerce Reform Act.",
+      "subjects": [
+        "dealer sales of handguns to buyers from other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8364-2024.introduced.txt",
+          "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
+        }
+      }
     }
   ],
   "searches": [

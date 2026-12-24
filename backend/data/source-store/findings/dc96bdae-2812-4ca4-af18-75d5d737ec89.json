@@ -1514,6 +1514,58 @@
         "fetched_at": "2026-12-23T08:23:22.263Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "439862b7aee3d5007e2a29325cf07811c9388c73ec944021fdb3394c25654b40",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2930",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2930-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-29",
+      "note": "co sponsor of US-HR-2930-2025 (cosponsor 2025-05-29): HR 2930 (119th Congress): PROTECT the Second Amendment Act.",
+      "subjects": [
+        "having and carrying guns in federally assisted rental housing"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2930-2025.introduced.txt",
+          "sha256": "ebdc4b4a140ed943944dbac0d5b0ef4905949e1a2951400012fae32cd2124aa1"
+        }
+      }
+    },
+    {
+      "id": "7d253d3b8094b0bcb82dadd30c57c6972d03c1c921b42d9085dc16e25c1b878b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/645",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-645-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2026-04-20",
+      "note": "co sponsor of US-HR-645-2025 (cosponsor 2026-04-20): HR 645 (119th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-645-2025.introduced.txt",
+          "sha256": "170de7ca64b7aca6662bc9ca83913f965f104316135e23f74d7b0d71111d4d15"
+        }
+      }
     }
   ],
   "searches": [

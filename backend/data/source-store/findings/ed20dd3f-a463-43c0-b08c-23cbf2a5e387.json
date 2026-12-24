@@ -802,6 +802,136 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "0b51024d782d465d6aa6cf64f249fad22b82ad34160e682c466faadaebe5be3a",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1643",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-1643-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-15",
+      "note": "co sponsor of US-HR-1643-2025 (cosponsor 2025-05-15): HR 1643 (119th Congress): SAFER Voter Act.",
+      "subjects": [
+        "age to buy a handgun from a dealer lowered from 21 to 18"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-1643-2025.introduced.txt",
+          "sha256": "a85fa10e77578bbd6f16defaee463a04bd0ba3c0f6c1c216fb91264de2b4e740"
+        }
+      }
+    },
+    {
+      "id": "eb861b5a7b3f68a1da7d688be5bec03043bcbd9d3869911d19d7518ccf1f5d72",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2395",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2395-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-15",
+      "note": "co sponsor of US-HR-2395-2025 (cosponsor 2025-05-15): HR 2395 (119th Congress): SHORT Act.",
+      "subjects": [
+        "end of federal registration for short-barreled rifles and shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2395-2025.introduced.txt",
+          "sha256": "85f7f37493644db98e4ef609d2514f0a8ed61185343d0ffe61c8773ebf72c69b"
+        }
+      }
+    },
+    {
+      "id": "3153a0cbe9d4828f286ad5a27470d9cd062b4ded236684c252a788e8cc9d10b8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2930",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-2930-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-15",
+      "note": "co sponsor of US-HR-2930-2025 (cosponsor 2025-05-15): HR 2930 (119th Congress): PROTECT the Second Amendment Act.",
+      "subjects": [
+        "having and carrying guns in federally assisted rental housing"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2930-2025.introduced.txt",
+          "sha256": "ebdc4b4a140ed943944dbac0d5b0ef4905949e1a2951400012fae32cd2124aa1"
+        }
+      }
+    },
+    {
+      "id": "4e1717c387676d05c9675e7ff489779b37c66c88ae798df3bc0ca27a172dc4f8",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3034",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-3034-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-15",
+      "note": "co sponsor of US-HR-3034-2025 (cosponsor 2025-05-15): HR 3034 (119th Congress): NFA SBS Act.",
+      "subjects": [
+        "end of federal registration for short-barreled shotguns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3034-2025.introduced.txt",
+          "sha256": "4032e3218716ea351f6824175aa9a52b5dfc89601ab34a31ab94e366357d9b81"
+        }
+      }
+    },
+    {
+      "id": "1db419e9d7e95e2c36d52cacc20a1a0f7b2afc6784dad1581349b7d2bb487428",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/373",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-373-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-05-19",
+      "note": "co sponsor of US-HR-373-2025 (cosponsor 2025-05-19): HR 373 (119th Congress): SAGA Act.",
+      "subjects": [
+        "end of state registration, licence and type-ban laws for rifles and shotguns beyond federal law"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-373-2025.introduced.txt",
+          "sha256": "eac703c96f01ed9fce8a612b17f392c6f9dc164917943833b2a08e936e0fe8f2"
+        }
+      }
     }
   ],
   "searches": [

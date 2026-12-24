@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-4191-2023",
+  "scope": "federal",
+  "title": "HR 4191 (118th Congress): Disarming Felons Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/4191",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr4191ih/xml/BILLS-118hr4191ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To prohibit the disposition of a firearm to, and the possession of a firearm by, an adult who, while a juvenile who had attained 15 years of age but not 18 years of age, committed an offense that would have been a felony if committed by an adult.\n2. Prohibition on disposition of firearm to, and possession of firearm by, an adult who, while a juvenile who had attained 15 years of age but not 18 years of age, committed an offense that would have been a felony if committed by an adult (a) Prohibition on disposition Section 922(d) of title 18, United States Code, is amended in the 1st sentence— (1) by striking or at the end of paragraph (10); (2) by striking the period at the end of paragraph (11) and inserting ; or; and (3) by inserting after paragraph (11) the following: (12) while a juvenile who had attained 15 years of age but not 18 years of age, committed an act of juvenile delinquency that would have been a felony if committed by an adult.. (b) Prohibition on possession Section 922(g) of title 18, United States Code, is amended— (1) by striking or at the end of paragraph (8)(C)(ii); (2) by striking the comma at the end of paragraph (9) and inserting ; or; and (3) by inserting after paragraph (9) the following: (10) who, while a juvenile who had attained 15 years of age but not 18 years of age, committed an act of juvenile delinquency that would have been a felony if committed by an adult,.",
+  "sponsors": [
+    {
+      "name": "Beth Van Duyne",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "510f7802-7b58-4e4a-9824-37e169e65680"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-4191-2023.introduced.txt",
+      "sha256": "c8538b2b57ada819c9d2f8191b605addf7b20bc905f6451515bce08674dcd80c"
+    }
+  }
+}

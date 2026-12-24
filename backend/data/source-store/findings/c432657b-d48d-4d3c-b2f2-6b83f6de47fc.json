@@ -521,6 +521,32 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "693e07dc57b0bd7546f410b9a7b9c5a1978a433d578a96180106293c525ab61f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/335",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-335-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-01-16",
+      "note": "co sponsor of US-HR-335-2025 (cosponsor 2025-01-16): HR 335 (119th Congress): Repeal the NFA Act.",
+      "subjects": [
+        "repeal of the National Firearms Act, including its gun registration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-335-2025.introduced.txt",
+          "sha256": "c7f444a2b47a12e2c9b70822d11d49e0d2c90c5a61e6016b668fc06c3bde56db"
+        }
+      }
     }
   ],
   "searches": [

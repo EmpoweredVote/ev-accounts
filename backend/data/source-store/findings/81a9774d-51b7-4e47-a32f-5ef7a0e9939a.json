@@ -660,6 +660,32 @@
         "fetched_at": "2026-12-23T03:26:29.079Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "f6def972bc717528c01c10e4187647535e31668cbd7b372b9211b600be336ac9",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6035",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "US-HR-6035-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2025-11-18",
+      "note": "co sponsor of US-HR-6035-2025 (cosponsor 2025-11-18): HR 6035 (119th Congress): Second Amendment Restoration Act of 2025.",
+      "subjects": [
+        "repeal of the gun parts of the 2022 Bipartisan Safer Communities Act, including the extra check on buyers under 21"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-6035-2025.introduced.txt",
+          "sha256": "d1ab000ee64a463fc43a41125e75bfe1b561b5bc8129612ce4802625dbcad438"
+        }
+      }
     }
   ],
   "searches": [

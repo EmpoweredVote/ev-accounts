@@ -709,6 +709,113 @@
           "sha256": "a4d2cc604925280957158aaf85aca48e3efbe66d9a07e594c112002b08509712"
         }
       }
+    },
+    {
+      "id": "393e3812da849aa7c43902f86149878eb4296efe244b6dd236ae60b5c288107f",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/38",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HR-38-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-09",
+      "note": "co sponsor of US-HR-38-2023 (cosponsor 2023-01-09): HR 38 (118th Congress): Concealed Carry Reciprocity Act.",
+      "subjects": [
+        "concealed-carry permits honored across state lines",
+        "state and local carry laws overridden",
+        "carry allowed on national park and federal public land",
+        "no arrest without probable cause; lawsuits and legal fees for violations"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk + House Clerk roll calls + LegiScan Senate roll calls (gun-policy Stage 5 federal check); operative text read by source-collector (Sonnet) from the saved official copy; signers refreshed from govinfo BILLSTATUS bulk of 2026-12-23",
+        "fetched_at": "2026-10-31T00:23:59.657689Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/congress/texts/US-HR-38-2023.htm",
+          "sha256": "4635abba51a3eccdcabcc6c5c5391b1b76e152755d02e61584f24d1c2495ebef"
+        }
+      }
+    },
+    {
+      "id": "56898a6db752358e66976da57c71ddc92b6e946d7f3c2a327e4d5cdb399c617e",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8364-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-05-10",
+      "note": "co sponsor of US-HR-8364-2024 (cosponsor 2024-05-10): HR 8364 (118th Congress): Firearms Interstate Commerce Reform Act.",
+      "subjects": [
+        "dealer sales of handguns to buyers from other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8364-2024.introduced.txt",
+          "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
+        }
+      }
+    },
+    {
+      "id": "c1d916b8a4d77e7a4facdf0326d8fb7a74979c988f6f9fb9610cebd7abdc066d",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9388",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9388-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-03",
+      "note": "co sponsor of US-HR-9388-2024 (cosponsor 2024-09-03): HR 9388 (118th Congress): Modern Firearm Safety Act.",
+      "subjects": [
+        "end of state handgun safety-feature and microstamping rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9388-2024.introduced.txt",
+          "sha256": "241a11dd3deb1b54937cf2ffb1b2ce0ec89aa50592f9cd9e4aa25e699643440f"
+        }
+      }
+    },
+    {
+      "id": "4fedd9c48d36514224de940984045945ac79b1fe6cec28962d16e7e95ab372b2",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9534",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9534-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-09-11",
+      "note": "co sponsor of US-HR-9534-2024 (cosponsor 2024-09-11): HR 9534 (118th Congress): National Constitutional Carry Act.",
+      "subjects": [
+        "carrying a gun in public without a state permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s78/texts/US-HR-9534-2024.introduced.txt",
+          "sha256": "28e4ca6990ec54c2e470df9b5da592f5af77cefb044afc2a11e61cb96ffb6ac2"
+        }
+      }
     }
   ],
   "searches": [

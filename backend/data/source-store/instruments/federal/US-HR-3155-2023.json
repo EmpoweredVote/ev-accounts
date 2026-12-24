@@ -1,0 +1,38 @@
+{
+  "id": "US-HR-3155-2023",
+  "scope": "federal",
+  "title": "HR 3155 (118th Congress): Protecting the Second Amendment through Responsible Gun Ownership Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/3155",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr3155ih/xml/BILLS-118hr3155ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend title 18, United States Code, to prohibit the purchase of a semiautomatic assault weapon by, and the sale of such a weapon to, individuals under 25 years of age, and for other purposes.\n2. Prohibition on purchase of a semiautomatic assault weapon by, and sale of such a weapon to, individuals under 25 years of age (a) Definitions Section 921(a) of title 18, United States Code, is amended—(1) by inserting after paragraph (30) the following:(31) [...] device that is permanently fixed to the firearm in such a manner that it cannot be removed without disassembly of the firearm.(43) The term folding, telescoping, or detachable stock means a stock that folds, telescopes, detaches or otherwise operates to reduce the length, size, or any other dimension, or otherwise enhances the concealability, of a firearm.(44) The term forward grip means a grip located forward of the trigger that functions as a pistol grip.(45) The term grenade launcher means an attachment for use on a firearm that is designed to propel a grenade or other similar destructive device.(46) The term pistol grip means a grip, a thumbhole stock or Thordsen-type grip or stock, or any other characteristic that can function as a grip.(47) The term threaded barrel means a feature or characteristic that is designed in such a manner to allow for the attachment of a device such as a firearm silencer or a flash suppressor.(48) The term belt-fed semiautomatic firearm means any repeating firearm that—(A) utilizes a portion of the energy of a firing cartridge to extract the fired cartridge case and chamber the next round;(B) requires a separate pull of the trigger to fire each cartridge; and(C) has the capacity to accept a belt ammunition feeding device..(b) Prohibitions Chapter 44 of title 18, United States Code, is amended—(1) in section 922(x)—(A) in paragraph (3)(B), by striking juvenile and inserting person who is less than 25 years of age;(B) by redesignating paragraphs (3) through (6) as paragraphs (5) through (8), respectively; and(C) by inserting after paragraph (2) the following:(3) It shall be unlawful for a person to sell a semiautomatic assault weapon to another person who the seller knows or has reasonable cause to believe is less than 25 years of age.(4) It shall be unlawful for a person who is less than 25 years of age to purchase a semiautomatic assault weapon.; and(2) in section 924(a)(6)(B)(ii)—(A) by striking handgun each place the term appears and inserting handgun, a semiautomatic assault weapon,;(B) by inserting , or sold a semiautomatic assault weapons to a person who is less than 25 years of age, after juvenile the 1st place the term appears; and(C) by inserting or purchaser, as the case may be, after juvenile the 2nd place the term appears.",
+  "sponsors": [
+    {
+      "name": "Jared Moskowitz",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "1cb8827c-6ae0-4fcf-884c-94ad2246f15d"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-3155-2023.introduced.txt",
+      "sha256": "410283017c5e9ee485e90e1c5f400713c2c0ba05e7566d7775c653abfed52109"
+    }
+  }
+}

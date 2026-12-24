@@ -1,0 +1,44 @@
+{
+  "id": "US-HR-2477-2023",
+  "scope": "federal",
+  "title": "HR 2477 (118th Congress): PASS Act",
+  "urls": [
+    "https://www.congress.gov/bill/118th-congress/house-bill/2477",
+    "https://www.govinfo.gov/content/pkg/BILLS-118hr2477ih/xml/BILLS-118hr2477ih.xml"
+  ],
+  "version": "as-filed",
+  "operative_text": "Long title: To amend the Gun-Free School Zones Act of 1990 to permit qualified law enforcement officers, qualified retired law enforcement officers, and persons not prohibited by State law from carrying a concealed firearm to carry a firearm, and to discharge a firearm in defense of self or others, in a school zone.\n2. Use of firearms in school zones by qualified law enforcement officers, qualified retired law enforcement officers, and persons not prohibited by State law from carrying a concealed firearm Section 922(q) of title 18, United States Code, is amended—(1) in paragraph (2)(B)—(A) in clause (vi), by striking or at the end;(B) in clause (vii), by striking the period at the end and inserting ; or; and(C) by adding at the end the following:(viii) by a person who, under section 926B or 926C or the law of a State, may carry a concealed firearm.; and(2) in paragraph (3)(B)—(A) in clause (iii), by striking or at the end;(B) in clause (iv), by striking the period at the end and inserting ; or; and(C) by adding at the end the following:(v) by a person who, under section 926B or 926C or the law of a State, may carry a concealed firearm..",
+  "sponsors": [
+    {
+      "name": "Randy K. Weber Sr.",
+      "role": "prime",
+      "version": "introduced",
+      "politician_id": "d5b43e69-b0df-44d5-83ba-a4baca56dd3b"
+    },
+    {
+      "name": "Andy Biggs",
+      "role": "co",
+      "version": "cosponsor 2023-04-17",
+      "politician_id": "8118811a-aadd-4eb9-9208-de0f5d3b29ad"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+    "fetched_at": "2026-12-24T00:39:06.008457Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-2477-2023.introduced.txt",
+      "sha256": "7d2ab125a06338dd793c19de3fc8248670691a58cbc4f1fdcb0c0170d0f49935"
+    }
+  }
+}

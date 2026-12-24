@@ -2266,6 +2266,84 @@
         "fetched_at": "2026-12-22T23:59:00Z",
         "method": "curl"
       }
+    },
+    {
+      "id": "c6209db4a40b53ef5f4a272ba042d749731156b46adf7220dd2b03478bb337a7",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/8364",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-8364-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-06-04",
+      "note": "co sponsor of US-HR-8364-2024 (cosponsor 2024-06-04): HR 8364 (118th Congress): Firearms Interstate Commerce Reform Act.",
+      "subjects": [
+        "dealer sales of handguns to buyers from other states"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-8364-2024.introduced.txt",
+          "sha256": "dabea26cbd5dd452b58e6b51bf0b641b675510a3778f46a092817b27d63bf6cf"
+        }
+      }
+    },
+    {
+      "id": "565b3d66c37bae239ddf04fe5899533f0c312c13b98540de57faf916ecd5f14c",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-bill/9388",
+      "date": "2024",
+      "date_precision": "year",
+      "instrument_id": "US-HR-9388-2024",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2024-08-20",
+      "note": "co sponsor of US-HR-9388-2024 (cosponsor 2024-08-20): HR 9388 (118th Congress): Modern Firearm Safety Act.",
+      "subjects": [
+        "end of state handgun safety-feature and microstamping rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HR-9388-2024.introduced.txt",
+          "sha256": "241a11dd3deb1b54937cf2ffb1b2ce0ec89aa50592f9cd9e4aa25e699643440f"
+        }
+      }
+    },
+    {
+      "id": "008d67396d1c52cf68d155e15c32030bd7c6d5622ef9d3b33d206b553f1f4b3b",
+      "kind": "record",
+      "url": "https://www.congress.gov/bill/118th-congress/house-resolution/45",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "US-HRES-45-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, cosponsor 2023-01-17",
+      "note": "co sponsor of US-HRES-45-2023 (cosponsor 2023-01-17): HRES 45 (118th Congress): Expressing the sense of the House of Representatives that New York State's Concealed Carry Improvement Act is unconstitutional..",
+      "subjects": [
+        "resolution against New York's Concealed Carry Improvement Act"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "govinfo BILLSTATUS bulk of 2026-12-23, withdrawn signers left out (gun-policy Stage 5 steps 23 and 24); operative text cut by script from the shared bill text store copy",
+        "fetched_at": "2026-12-24T00:39:06.008457Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/recode-s77/texts/US-HRES-45-2023.introduced.txt",
+          "sha256": "3879a08f417536bfea9865ce707261d0dc9cc1ab7fd34ec5dc1590ea11d9539b"
+        }
+      }
     }
   ],
   "searches": [
